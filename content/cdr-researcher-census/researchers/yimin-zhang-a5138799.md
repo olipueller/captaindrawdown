@@ -1,7 +1,7 @@
 ---
 title: "Yimin Zhang"
 description: "Yimin Zhang. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 196 by activity, 84 by citations). 1 publications, h-index 1, 17 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/yimin-zhang-a5138799/"
 layout: "researcher"
 pathway: "BECCS"
@@ -37,7 +37,7 @@ robots: "index, follow"
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Best Practices for Life Cycle Assessment (LCA) of Biomass Carbon Removal and Storage (BiCRS) Technologies](https://doi.org/10.13140/rg.2.2.30891.81448)<br><small>with [Eric C. D. Tan](/cdr-researcher-census/researchers/eric-c-d-tan-a5003973/), [Greg Cooney](/cdr-researcher-census/researchers/greg-cooney-a5110104/), [Hao Cai](/cdr-researcher-census/researchers/hao-cai-a5138781/), [Michael Wang](/cdr-researcher-census/researchers/michael-wang-a5138760/), [T. H. Hawkins](/cdr-researcher-census/researchers/t-h-hawkins-a5022963/) and 4 more</small> | BECCS; Biochar; Biomass Burial | 17 |
+| 2025 | [Best Practices for Life Cycle Assessment (LCA) of Biomass Carbon Removal and Storage (BiCRS) Technologies](https://doi.org/10.13140/rg.2.2.30891.81448)<br><small>with [Eric C. D. Tan](/cdr-researcher-census/researchers/eric-c-d-tan-a5003973/), [Greg Cooney](/cdr-researcher-census/researchers/greg-cooney-a5110104/), [Hao Cai](/cdr-researcher-census/researchers/hao-cai-a5138781/), [Michael Wang](/cdr-researcher-census/researchers/michael-wang-a5138760/), [T. H. Hawkins](/cdr-researcher-census/researchers/t-h-hawkins-a5022963/) and 3 more</small> | BECCS; Biochar; Biomass Burial | 17 |
 
 ---
 

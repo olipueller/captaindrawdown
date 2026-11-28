@@ -1,7 +1,7 @@
 ---
 title: "C. A. Miller"
 description: "C. A. Miller, Universiteit Utrecht, Netherlands. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 93 by activity, 1249 by citations; Europe rank 50 by activity, 427 by citations). 64 publications, h-index 10, 913 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/c-a-miller-a5011327/"
 layout: "researcher"
 pathway: "Ocean CDR"

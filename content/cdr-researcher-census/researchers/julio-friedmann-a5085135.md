@@ -1,7 +1,7 @@
 ---
 title: "Julio Friedmann"
 description: "Julio Friedmann, Carbon Direct, Canada. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 377 by activity, 29 by citations). 35 publications, h-index 10, 611 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/julio-friedmann-a5085135/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,7 +44,7 @@ robots: "index, follow"
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Enhancing Profit and CO2 Mitigation: Commercial Direct Air Capture Design and Operation with Power Market Volatility](https://doi.org/10.1016/j.eng.2026.02.025)<br><small>ArXiv.org (preprint) · with Zhiyuan Fan, David J. Goldberg, Elizabeth Dentzer, James Glynn, Bolun Xu</small> | DAC | 4 |
-| 2021 | [Biomass Carbon Removal and Storage (BiRCS) Roadmap](https://doi.org/10.2172/1763937)<br><small>with [David Sandalow](/cdr-researcher-census/researchers/david-sandalow-a5000876/), [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/), [Roger D. Aines](/cdr-researcher-census/researchers/roger-d-aines-a5055698/), [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/) and 1 more</small> | BECCS; Biomass Burial | 70 |
+| 2021 | [Biomass Carbon Removal and Storage (BiRCS) Roadmap](https://doi.org/10.2172/1763937)<br><small>with [David Sandalow](/cdr-researcher-census/researchers/david-sandalow-a5000876/), [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/), [Roger D. Aines](/cdr-researcher-census/researchers/roger-d-aines-a5055698/), [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/)</small> | BECCS; Biomass Burial | 70 |
 | 2021 | [Carbon Mineralization Roadmap Draft October 2021](https://openalex.org/W4286910708)<br><small>with [David Sandalow](/cdr-researcher-census/researchers/david-sandalow-a5000876/), Briana Schmidt, [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/), [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), P. B. Kelemen, [Roger D. Aines](/cdr-researcher-census/researchers/roger-d-aines-a5055698/) and 1 more</small> | Mineralization | 38 |
 
 ---

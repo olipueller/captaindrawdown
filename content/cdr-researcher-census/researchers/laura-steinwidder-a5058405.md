@@ -1,7 +1,7 @@
 ---
 title: "Laura Steinwidder"
 description: "Laura Steinwidder, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 11 by activity, 110 by citations; Europe rank 7 by activity, 70 by citations), Mineralization (worldwide rank 73 by activity, 679 by citations; Europe rank 16 by activity, 164 by citations). 41 publications, h-index 7, 198 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/laura-steinwidder-a5058405/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

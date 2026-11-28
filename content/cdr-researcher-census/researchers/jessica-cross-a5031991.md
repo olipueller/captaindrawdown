@@ -1,7 +1,7 @@
 ---
 title: "Jessica Cross"
 description: "Jessica Cross, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 25 by activity, 109 by citations). 149 publications, h-index 28, 3,903 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/jessica-cross-a5031991/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -52,10 +52,10 @@ robots: "index, follow"
 | 2025 | [Regional ocean biogeochemical modeling challenges for predicting the effectiveness of marine carbon dioxide removal](https://doi.org/10.3389/fclim.2025.1640617)<br><small>Frontiers in Climate · with [Nicholas Ward](/cdr-researcher-census/researchers/nicholas-ward-a5016338/), [Chinmayee V. Subban](/cdr-researcher-census/researchers/chinmayee-v-subban-a5062579/), Claudine Hauri, Jilian Xiong, Kyle E. Hinson, Marjorie A. M. Friedrichs and 4 more</small> | Ocean CDR | 9 |
 | 2025 | [Assessing the limitations of commercial sensors and models for supporting marine carbon dioxide removal monitoring: a case study](https://doi.org/10.3389/fclim.2025.1649723)<br><small>Frontiers in Climate · with Thomas A. Stewart, Carolina Torres Sanchez, Kyle E. Hinson, [Nicholas Ward](/cdr-researcher-census/researchers/nicholas-ward-a5016338/), Peter Regier, Quinn Mackay</small> | Ocean CDR | 1 |
 | 2025 | [Top-down life cycle assessment protocols for all mineralization-based CO2 removal methods](https://doi.org/10.2139/ssrn.5070948)<br><small>SSRN Electronic Journal (repository) · with Corey Myers, [Chinmayee V. Subban](/cdr-researcher-census/researchers/chinmayee-v-subban-a5062579/), [Hannah Goldstein](/cdr-researcher-census/researchers/hannah-goldstein-a5078253/), [Herbert T. Schaef](/cdr-researcher-census/researchers/herbert-t-schaef-a5038521/), Matt Villante, [Emily T. Nienhuis](/cdr-researcher-census/researchers/emily-t-nienhuis-a5076183/)</small> | Mineralization | 0 |
-| 2024 | [Towards Marine Carbon Dioxide Removal (mCDR) Centers of Excellence](https://doi.org/10.2172/2426023)<br><small>with [Chinmayee V. Subban](/cdr-researcher-census/researchers/chinmayee-v-subban-a5062579/), Christian Meinig, M.R. Pinza, Nichols Ward, Simon Geerlofs and 3 more</small> | Ocean CDR | 3 |
+| 2024 | [Towards Marine Carbon Dioxide Removal (mCDR) Centers of Excellence](https://doi.org/10.2172/2426023)<br><small>with [Chinmayee V. Subban](/cdr-researcher-census/researchers/chinmayee-v-subban-a5062579/), Christian Meinig, M.R. Pinza, Nichols Ward, Simon Geerlofs and 2 more</small> | Ocean CDR | 3 |
 | 2023 | [Simulated Impact of Ocean Alkalinity Enhancement on Atmospheric CO<sub>2</sub> Removal in the Bering Sea](https://doi.org/10.1029/2022ef002816)<br><small>Earth s Future · with Hongjie Wang, Darren Pilcher, Kelly Kearney, [Matthew D. Eisaman](/cdr-researcher-census/researchers/matthew-d-eisaman-a5005365/), O. Melissa Shugart, [Brendan R. Carter](/cdr-researcher-census/researchers/brendan-r-carter-a5008670/)</small> | Ocean CDR | 124 |
 | 2023 | [The Science We Need to Assess Marine Carbon Dioxide Removal](https://doi.org/10.1029/2023eo230214)<br><small>Eos · with [Jaime B. Palter](/cdr-researcher-census/researchers/jaime-b-palter-a5056289/), [Matthew C. Long](/cdr-researcher-census/researchers/matthew-c-long-a5055580/), Patrick A. Rafter, Clare E. Reimers</small> | Ocean CDR | 25 |
-| 2023 | [Marine carbon dioxide removal (mCDR) test site needs: A joint PNNL-PMEL workshop report](https://doi.org/10.2172/2345755)<br><small>with [Chinmayee V. Subban](/cdr-researcher-census/researchers/chinmayee-v-subban-a5062579/), Simon Geerlofs, Christian Meinig and 3 more</small> | Ocean CDR | 2 |
+| 2023 | [Marine carbon dioxide removal (mCDR) test site needs: A joint PNNL-PMEL workshop report](https://doi.org/10.2172/2345755)<br><small>with [Chinmayee V. Subban](/cdr-researcher-census/researchers/chinmayee-v-subban-a5062579/), Simon Geerlofs, Christian Meinig</small> | Ocean CDR | 2 |
 
 ---
 

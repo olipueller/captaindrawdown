@@ -1,7 +1,7 @@
 ---
 title: "Johanna Beiron"
 description: "Johanna Beiron, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 260 by activity, 74 by citations; Europe rank 151 by activity, 42 by citations). 32 publications, h-index 10, 413 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/johanna-beiron-a5012902/"
 layout: "researcher"
 pathway: "BECCS"

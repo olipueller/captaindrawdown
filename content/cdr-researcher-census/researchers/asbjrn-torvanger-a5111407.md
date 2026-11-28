@@ -1,7 +1,7 @@
 ---
 title: "Asbjørn Torvanger"
 description: "Asbjørn Torvanger, CICERO Center for International Climate Research, Norway. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 548 by activity, 89 by citations). 148 publications, h-index 25, 4,083 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/asbjrn-torvanger-a5111407/"
 layout: "researcher"
 pathway: "BECCS"

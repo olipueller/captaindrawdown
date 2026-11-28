@@ -1,7 +1,7 @@
 ---
 title: "Isabel P. Montañez"
 description: "Isabel P. Montañez, University of California, Davis, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 90 by activity, 207 by citations). 351 publications, h-index 59, 11,994 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/isabel-p-montanez-a5081538/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

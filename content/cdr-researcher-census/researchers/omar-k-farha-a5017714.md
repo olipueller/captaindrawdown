@@ -1,7 +1,7 @@
 ---
 title: "Omar K. Farha"
 description: "Omar K. Farha, Northwestern University, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 61 by activity, 66 by citations). 1,235 publications, h-index 173, 122,784 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:08+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/omar-k-farha-a5017714/"
 layout: "researcher"
 pathway: "DAC"

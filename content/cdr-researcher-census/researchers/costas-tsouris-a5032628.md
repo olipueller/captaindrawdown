@@ -1,7 +1,7 @@
 ---
 title: "Costas Tsouris"
 description: "Costas Tsouris, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 90 by activity, 327 by citations). 382 publications, h-index 57, 13,205 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/costas-tsouris-a5032628/"
 layout: "researcher"
 pathway: "DAC"

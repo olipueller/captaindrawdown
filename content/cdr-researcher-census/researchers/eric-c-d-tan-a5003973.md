@@ -1,7 +1,7 @@
 ---
 title: "Eric C. D. Tan"
 description: "Eric C. D. Tan, National Laboratory of the Rockies, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 189 by activity, 77 by citations). 129 publications, h-index 37, 5,256 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/eric-c-d-tan-a5003973/"
 layout: "researcher"
 pathway: "BECCS"
@@ -46,7 +46,7 @@ robots: "index, follow"
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Best Practices for Life Cycle Assessment (LCA) of Biomass Carbon Removal and Storage (BiCRS) Technologies](https://doi.org/10.13140/rg.2.2.30891.81448)<br><small>with [Greg Cooney](/cdr-researcher-census/researchers/greg-cooney-a5110104/), [Hao Cai](/cdr-researcher-census/researchers/hao-cai-a5138781/), [Michael Wang](/cdr-researcher-census/researchers/michael-wang-a5138760/), [T. H. Hawkins](/cdr-researcher-census/researchers/t-h-hawkins-a5022963/), [Udayan Singh](/cdr-researcher-census/researchers/udayan-singh-a5009334/) and 4 more</small> | BECCS; Biochar; Biomass Burial | 17 |
+| 2025 | [Best Practices for Life Cycle Assessment (LCA) of Biomass Carbon Removal and Storage (BiCRS) Technologies](https://doi.org/10.13140/rg.2.2.30891.81448)<br><small>with [Greg Cooney](/cdr-researcher-census/researchers/greg-cooney-a5110104/), [Hao Cai](/cdr-researcher-census/researchers/hao-cai-a5138781/), [Michael Wang](/cdr-researcher-census/researchers/michael-wang-a5138760/), [T. H. Hawkins](/cdr-researcher-census/researchers/t-h-hawkins-a5022963/), [Udayan Singh](/cdr-researcher-census/researchers/udayan-singh-a5009334/) and 3 more</small> | BECCS; Biochar; Biomass Burial | 17 |
 | 2025 | [Carbon‐negative hydrogen from ethanol via catalytic oxidative reforming](https://doi.org/10.1002/bbb.2760)<br><small>with Jeffrey B. Harrison, Ryan Davis, Timothy Fogarty</small> | BECCS | 0 |
 | 2024 | [Decarbonizing Hydrogen Production: Assessing A Net-Negative Pathway](https://openalex.org/W4403995648)<br><small>with Jefferey Harrison, Ryan Davis, Tim Fogarty</small> | BECCS | 0 |
 

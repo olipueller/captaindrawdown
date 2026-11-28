@@ -1,7 +1,7 @@
 ---
 title: "Francesco Pittau"
 description: "Francesco Pittau, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 350 by activity, 7 by citations; Europe rank 137 by activity, 2 by citations). 126 publications, h-index 22, 2,145 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/francesco-pittau-a5067742/"
 layout: "researcher"
 pathway: "Biomass Burial"

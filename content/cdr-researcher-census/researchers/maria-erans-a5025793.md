@@ -1,7 +1,7 @@
 ---
 title: "María Erans"
 description: "María Erans, Universitat de València, Spain. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 3832 by activity, 29 by citations; Europe rank 754 by activity, 11 by citations). 43 publications, h-index 16, 1,736 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/maria-erans-a5025793/"
 layout: "researcher"
 pathway: "DAC"

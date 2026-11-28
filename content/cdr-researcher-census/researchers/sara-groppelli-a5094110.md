@@ -1,7 +1,7 @@
 ---
 title: "Sara Groppelli"
 description: "Sara Groppelli, University of Milano-Bicocca, Italy. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 85 by activity, 1174 by citations; Europe rank 46 by activity, 404 by citations). 13 publications, h-index 2, 20 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/sara-groppelli-a5094110/"
 layout: "researcher"
 pathway: "Ocean CDR"

@@ -1,7 +1,7 @@
 ---
 title: "Harish Kumar Jeswani"
 description: "Harish Kumar Jeswani, University of Manchester, United Kingdom. CDR Researcher Census top lists (2026-12): Biomass Burial (Europe rank 88 by activity, 42 by citations). 81 publications, h-index 35, 5,714 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/harish-kumar-jeswani-a5059938/"
 layout: "researcher"
 pathway: "BECCS"

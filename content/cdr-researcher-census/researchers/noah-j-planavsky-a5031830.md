@@ -1,7 +1,7 @@
 ---
 title: "Noah J. Planavsky"
 description: "Noah J. Planavsky, Yale University, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 1 by activity, 3 by citations), Ocean CDR (worldwide rank 97 by activity, 91 by citations). 557 publications, h-index 87, 31,118 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

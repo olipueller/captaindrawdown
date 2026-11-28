@@ -1,7 +1,7 @@
 ---
 title: "Paul S. Fennell"
 description: "Paul S. Fennell, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 447 by activity, 83 by citations; Europe rank 113 by activity, 25 by citations). 214 publications, h-index 62, 27,351 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/paul-s-fennell-a5053737/"
 layout: "researcher"
 pathway: "DAC"

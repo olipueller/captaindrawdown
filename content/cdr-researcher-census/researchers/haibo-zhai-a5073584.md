@@ -1,7 +1,7 @@
 ---
 title: "Haibo Zhai"
 description: "Haibo Zhai, University of Wyoming, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 29 by activity, 589 by citations). 102 publications, h-index 30, 3,645 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/haibo-zhai-a5073584/"
 layout: "researcher"
 pathway: "BECCS"

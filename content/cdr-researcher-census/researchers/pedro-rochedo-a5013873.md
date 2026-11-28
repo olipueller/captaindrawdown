@@ -1,7 +1,7 @@
 ---
 title: "Pedro Rochedo"
 description: "Pedro Rochedo, Khalifa University of Science and Technology, United Arab Emirates. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 19 by activity, 491 by citations). 127 publications, h-index 35, 4,327 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/pedro-rochedo-a5013873/"
 layout: "researcher"
 pathway: "BECCS"

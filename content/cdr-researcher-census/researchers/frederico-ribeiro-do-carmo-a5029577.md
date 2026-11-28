@@ -1,7 +1,7 @@
 ---
 title: "Frederico Ribeiro do Carmo"
 description: "Frederico Ribeiro do Carmo, Universidade Federal Rural do Semi-Árido, Brazil. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 36 by activity, 1778 by citations). 68 publications, h-index 12, 393 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/frederico-ribeiro-do-carmo-a5029577/"
 layout: "researcher"
 pathway: "Biochar"

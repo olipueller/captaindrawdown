@@ -1,7 +1,7 @@
 ---
 title: "Peter Wade"
 description: "Peter Wade, UNDO Carbon Ltd, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 415 by activity, 25 by citations; Europe rank 187 by activity, 17 by citations). 11 publications, h-index 7, 1,998 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/peter-wade-a5078655/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

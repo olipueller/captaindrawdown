@@ -1,7 +1,7 @@
 ---
 title: "Manuel Ojeda"
 description: "Manuel Ojeda, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (Europe rank 370 by activity, 40 by citations). 112 publications, h-index 48, 8,688 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/manuel-ojeda-a5051569/"
 layout: "researcher"
 pathway: "DAC"

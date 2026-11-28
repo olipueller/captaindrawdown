@@ -1,7 +1,7 @@
 ---
 title: "Edward Young"
 description: "Edward Young, University of California, Los Angeles, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 75 by activity, 180 by citations). 928 publications, h-index 64, 14,994 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/edward-young-a5051840/"
 layout: "researcher"
 pathway_row: "Biomass Burial"

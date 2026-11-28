@@ -1,7 +1,7 @@
 ---
 title: "Zihui Zhou"
 description: "Zihui Zhou, Tsinghua University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 121 by activity, 27 by citations). 19 publications, h-index 10, 1,350 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/zihui-zhou-a5066774/"
 layout: "researcher"
 pathway: "DAC"

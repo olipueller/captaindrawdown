@@ -1,7 +1,7 @@
 ---
 title: "Junghyun Lee"
 description: "Junghyun Lee, Nanyang Technological University, Singapore. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 92 by activity, 4283 by citations). 64 publications, h-index 15, 1,028 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/junghyun-lee-a5100373/"
 layout: "researcher"
 pathway: "Biochar"

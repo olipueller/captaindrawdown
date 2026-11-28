@@ -1,7 +1,7 @@
 ---
 title: "Jerry Tjiputra"
 description: "Jerry Tjiputra, NORCE Research AS, Norway. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 53 by activity, 493 by citations; Europe rank 38 by activity, 242 by citations). 312 publications, h-index 54, 14,202 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/jerry-tjiputra-a5063959/"
 layout: "researcher"
 pathway: "CDR in general"

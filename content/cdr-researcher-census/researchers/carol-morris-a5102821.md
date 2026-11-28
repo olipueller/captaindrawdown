@@ -1,7 +1,7 @@
 ---
 title: "Carol Morris"
 description: "Carol Morris, University of Nottingham, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 56 by activity, 1256 by citations; Europe rank 25 by activity, 245 by citations). 101 publications, h-index 34, 6,017 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/carol-morris-a5102821/"
 layout: "researcher"
 pathway: "Biochar"

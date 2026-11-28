@@ -1,7 +1,7 @@
 ---
 title: "Ángel Galán‐Martín"
 description: "Ángel Galán‐Martín, Universidad de Jaén, Spain. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 91 by activity, 54 by citations; Europe rank 67 by activity, 29 by citations), CDR in general (worldwide rank 79 by activity, 346 by citations). 81 publications, h-index 29, 2,789 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/angel-galanmartin-a5067787/"
 layout: "researcher"
 pathway: "BECCS"

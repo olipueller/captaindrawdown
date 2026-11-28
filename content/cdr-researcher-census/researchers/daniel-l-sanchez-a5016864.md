@@ -1,7 +1,7 @@
 ---
 title: "Daniel L. Sanchez"
 description: "Daniel L. Sanchez, University of California, Berkeley, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 2 by activity, 1 by citations), BECCS (worldwide rank 6 by activity, 13 by citations), Biochar (worldwide rank 50 by activity, 164 by citations), CDR in general (worldwide rank 461 by activity, 50 by citations). 96 publications, h-index 29, 4,937 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/"
 layout: "researcher"
 pathway: "BECCS"
@@ -63,7 +63,7 @@ robots: "index, follow"
 | 2021 | [Assessment of carbon dioxide removal potential<i>via</i>BECCS in a carbon-neutral Europe](https://doi.org/10.1039/d1ee00642h)<br><small>Energy & Environmental Science · with [Lorenzo Rosa](/cdr-researcher-census/researchers/lorenzo-rosa-a5027453/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | BECCS | 265 |
 | 2021 | [Carbon Dioxide Removal Policy in the Making: Assessing Developments in 9 OECD Cases](https://doi.org/10.3389/fclim.2021.638805)<br><small>Frontiers in Climate · with [Felix Schenuit](/cdr-researcher-census/researchers/felix-schenuit-a5054371/), [Andy Reisinger](/cdr-researcher-census/researchers/andy-reisinger-a5042253/), [Anita Wreford](/cdr-researcher-census/researchers/anita-wreford-a5080018/), [Asbjørn Torvanger](/cdr-researcher-census/researchers/asbjrn-torvanger-a5111407/), [Barry McMullin](/cdr-researcher-census/researchers/barry-mcmullin-a5052239/), [Mathias Fridahl](/cdr-researcher-census/researchers/mathias-fridahl-a5081929/) and 3 more</small> | CDR in general | 189 |
 | 2021 | [Market prospects for biochar production and application in California](https://doi.org/10.1002/bbb.2280)<br><small>with C. Jim Lim, Haris R. Gilani, Josiah Hunt, Kevin S. Kung, Shahabaddine Sokhansanj, Sonal K. Thengane</small> | Biochar | 159 |
-| 2021 | [Biomass Carbon Removal and Storage (BiRCS) Roadmap](https://doi.org/10.2172/1763937)<br><small>with [David Sandalow](/cdr-researcher-census/researchers/david-sandalow-a5000876/), [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/), [Julio Friedmann](/cdr-researcher-census/researchers/julio-friedmann-a5085135/), [Roger D. Aines](/cdr-researcher-census/researchers/roger-d-aines-a5055698/) and 1 more</small> | BECCS; Biomass Burial | 70 |
+| 2021 | [Biomass Carbon Removal and Storage (BiRCS) Roadmap](https://doi.org/10.2172/1763937)<br><small>with [David Sandalow](/cdr-researcher-census/researchers/david-sandalow-a5000876/), [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/), [Julio Friedmann](/cdr-researcher-census/researchers/julio-friedmann-a5085135/), [Roger D. Aines](/cdr-researcher-census/researchers/roger-d-aines-a5055698/)</small> | BECCS; Biomass Burial | 70 |
 | 2021 | [The Role Of Beccs To Deliver Negative CO2 Emissions In Europe](https://hdl.handle.net/11250/2780214)<br><small>Duo Research Archive (University of Oslo) · with [Lorenzo Rosa](/cdr-researcher-census/researchers/lorenzo-rosa-a5027453/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | BECCS | 1 |
 
 ---

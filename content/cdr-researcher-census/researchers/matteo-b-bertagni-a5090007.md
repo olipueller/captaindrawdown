@@ -1,7 +1,7 @@
 ---
 title: "Matteo B. Bertagni"
 description: "Matteo B. Bertagni, Politecnico di Torino, Italy. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 57 by activity, 76 by citations; Europe rank 36 by activity, 54 by citations). 67 publications, h-index 14, 871 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/matteo-b-bertagni-a5090007/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

@@ -1,7 +1,7 @@
 ---
 title: "Chen Huang"
 description: "Chen Huang, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 1083 by activity, 78 by citations; Europe rank 495 by activity, 44 by citations). 50 publications, h-index 20, 1,307 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/chen-huang-a5101546/"
 layout: "researcher"
 pathway: "BECCS"

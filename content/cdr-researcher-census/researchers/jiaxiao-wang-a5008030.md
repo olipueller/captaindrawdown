@@ -1,7 +1,7 @@
 ---
 title: "Jiaxiao Wang"
 description: "Jiaxiao Wang, Chinese Academy of Sciences, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 1370 by activity, 89 by citations). 13 publications, h-index 8, 508 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/jiaxiao-wang-a5008030/"
 layout: "researcher"
 pathway: "Biochar"

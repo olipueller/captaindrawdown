@@ -1,7 +1,7 @@
 ---
 title: "S.C. Lenny Koh"
 description: "S.C. Lenny Koh, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 105 by activity, 27 by citations; Europe rank 59 by activity, 19 by citations). 223 publications, h-index 60, 15,683 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/sc-lenny-koh-a5112728/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

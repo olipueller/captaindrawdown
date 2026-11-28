@@ -1,7 +1,7 @@
 ---
 title: "Baoshan Xing"
 description: "Baoshan Xing, University of Massachusetts Amherst, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 74 by activity, 61 by citations). 1,321 publications, h-index 158, 106,753 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:08+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/baoshan-xing-a5035633/"
 layout: "researcher"
 pathway: "Biochar"

@@ -1,7 +1,7 @@
 ---
 title: "Loren L. Looger"
 description: "Loren L. Looger, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1016 by activity, 62 by citations). 280 publications, h-index 83, 38,607 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/loren-l-looger-a5054436/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

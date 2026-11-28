@@ -1,7 +1,7 @@
 ---
 title: "Nicolas Antunes Morgado"
 description: "Nicolas Antunes Morgado, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): DAC (Europe rank 36 by activity, 572 by citations). 5 publications, h-index 4, 26 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/nicolas-antunes-morgado-a5061697/"
 layout: "researcher"
 pathway: "DAC"

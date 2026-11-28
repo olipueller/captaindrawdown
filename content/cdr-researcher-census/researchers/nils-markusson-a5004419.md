@@ -1,7 +1,7 @@
 ---
 title: "Nils Markusson"
 description: "Nils Markusson, Lancaster University, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 23 by activity, 11 by citations; Europe rank 17 by activity, 10 by citations). 85 publications, h-index 24, 2,900 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/nils-markusson-a5004419/"
 layout: "researcher"
 pathway: "CDR in general"

@@ -1,7 +1,7 @@
 ---
 title: "Tareq Al‐Ansari"
 description: "Tareq Al‐Ansari, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 252 by activity, 11 by citations), DAC (worldwide rank 75 by activity, 86 by citations). 417 publications, h-index 65, 15,769 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/tareq-alansari-a5086098/"
 layout: "researcher"
 pathway: "DAC"

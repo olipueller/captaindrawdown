@@ -1,7 +1,7 @@
 ---
 title: "Kentaro Nakamura"
 description: "Kentaro Nakamura, Horiba (Japan), Japan. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 364 by activity, 90 by citations). 518 publications, h-index 59, 13,256 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/kentaro-nakamura-a5073995/"
 layout: "researcher"
 pathway_row: "Biomass Burial"

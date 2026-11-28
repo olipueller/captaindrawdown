@@ -1,7 +1,7 @@
 ---
 title: "Grit Walther"
 description: "Grit Walther, RWTH Aachen University, Germany. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 46 by activity, 685 by citations). 186 publications, h-index 34, 4,193 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/grit-walther-a5091010/"
 layout: "researcher"
 pathway: "Biochar"

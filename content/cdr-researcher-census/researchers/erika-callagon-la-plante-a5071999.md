@@ -1,7 +1,7 @@
 ---
 title: "Erika Callagon La Plante"
 description: "Erika Callagon La Plante, University of California, Davis, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 25 by activity, 6 by citations), Ocean CDR (worldwide rank 71 by activity, 51 by citations). 71 publications, h-index 20, 1,372 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/erika-callagon-la-plante-a5071999/"
 layout: "researcher"
 pathway: "Ocean CDR"

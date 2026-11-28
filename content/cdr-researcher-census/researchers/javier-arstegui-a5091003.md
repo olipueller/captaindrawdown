@@ -1,7 +1,7 @@
 ---
 title: "Javier Arı́stegui"
 description: "Javier Arı́stegui, Universidad de Las Palmas de Gran Canaria, Spain. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 48 by activity, 16 by citations; Europe rank 25 by activity, 9 by citations). 307 publications, h-index 60, 12,318 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/javier-arstegui-a5091003/"
 layout: "researcher"
 pathway: "Ocean CDR"

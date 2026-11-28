@@ -1,7 +1,7 @@
 ---
 title: "Andrés F. Clarens"
 description: "Andrés F. Clarens, University of Virginia, United States. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 118 by activity, 52 by citations). 153 publications, h-index 36, 5,656 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/andres-f-clarens-a5019693/"
 layout: "researcher"
 pathway: "DAC"

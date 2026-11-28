@@ -1,7 +1,7 @@
 ---
 title: "Hari Mantripragada"
 description: "Hari Mantripragada, National Energy Technology Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 81 by activity, 500 by citations). 28 publications, h-index 14, 1,158 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/hari-mantripragada-a5024061/"
 layout: "researcher"
 pathway: "DAC"
@@ -46,14 +46,14 @@ robots: "index, follow"
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [A comparative assessment of the economic viability of nuclear-integrated direct air capture systems](https://doi.org/10.1016/j.ijggc.2026.104611)<br><small>International journal of greenhouse gas control · with Iza Lantgios, Mark Woods, [Sally Homsy](/cdr-researcher-census/researchers/sally-homsy-a5087798/), Sarah Leptinsky, Jia Zhou, Nicolas Stauff</small> | DAC | 3 |
-| 2025 | [Direct Air Capture Case Studies: Sorbent System (Rev. 1)](https://doi.org/10.2172/2520078)<br><small>with Kshitij Patel, Alexander Zoelle, Mark Woods, [Sally Homsy](/cdr-researcher-census/researchers/sally-homsy-a5087798/), Samuel Henry and 3 more</small> | DAC | 7 |
+| 2025 | [Direct Air Capture Case Studies: Sorbent System (Rev. 1)](https://doi.org/10.2172/2520078)<br><small>with Kshitij Patel, Alexander Zoelle, Mark Woods, [Sally Homsy](/cdr-researcher-census/researchers/sally-homsy-a5087798/), Samuel Henry and 2 more</small> | DAC | 7 |
 | 2025 | [Techno-Economic Analysis of Sorbent-Based Direct Air Capture Informed by EPC Input and Recent Technological Advancements](https://doi.org/10.2139/ssrn.5069626)<br><small>SSRN Electronic Journal (repository) · with Kshitij Patel, Alexander Zoelle, Samuel Henry, Timothy Fout, Troy Teel, [Sally Homsy](/cdr-researcher-census/researchers/sally-homsy-a5087798/)</small> | DAC | 2 |
-| 2025 | [Direct Air Capture Case Studies: Limestone Looping Screening-Level Analysis](https://doi.org/10.2172/2587275)<br><small>with Sarah Leptinsky, Alexander Zoelle, Anderson Soares Chinen, Mark Woods, [Sally Homsy](/cdr-researcher-census/researchers/sally-homsy-a5087798/) and 3 more</small> | DAC | 1 |
+| 2025 | [Direct Air Capture Case Studies: Limestone Looping Screening-Level Analysis](https://doi.org/10.2172/2587275)<br><small>with Sarah Leptinsky, Alexander Zoelle, Anderson Soares Chinen, Mark Woods, [Sally Homsy](/cdr-researcher-census/researchers/sally-homsy-a5087798/) and 2 more</small> | DAC | 1 |
 | 2025 | [Techno-Economic Performance of Nuclear Reactors to Power Direct Air Capture Technologies](https://doi.org/10.13182/t140-48212)<br><small>with Nicolas Stauff, Iza Lantgios, Jia Zhou, Sarah Leptinsky, [Sally Homsy](/cdr-researcher-census/researchers/sally-homsy-a5087798/)</small> | DAC | 0 |
 | 2024 | [Techno-economic Analysis of CO2 Capture From Pulp/Paper Plants](https://openalex.org/W4389515446) | BECCS | 0 |
 | 2024 | [Updates to Direct Air Capture Sorbent Case Studies](https://doi.org/10.2172/2452805)<br><small>with Kshitij Patel, Alexander Zoelle, Mark Woods, Samuel Henry, Timothy Fout, Troy Teel and 1 more</small> | DAC | 0 |
 | 2024 | [Screening Analysis of Enhanced Weathering of Igneous Rocks and Industrial Waste Materials](https://doi.org/10.2139/ssrn.5069951)<br><small>SSRN Electronic Journal (repository) · with Sarah Leptinsky, [Sally Homsy](/cdr-researcher-census/researchers/sally-homsy-a5087798/), Timothy Fout</small> | Enhanced Weathering | 0 |
-| 2023 | [Assessment of Nuclear Energy to Support Negative Emission Technologies](https://doi.org/10.2172/1998558)<br><small>with Nicolas Stauff, A. Moisseytsev, P. J. Mann, Venkat Durvasulu, W. Mann and 2 more</small> | DAC | 17 |
+| 2023 | [Assessment of Nuclear Energy to Support Negative Emission Technologies](https://doi.org/10.2172/1998558)<br><small>with Nicolas Stauff, A. Moisseytsev, P. J. Mann, Venkat Durvasulu, W. Mann and 1 more</small> | DAC | 17 |
 | 2022 | [Direct Air Capture Case Studies: Sorbent System](https://doi.org/10.2172/1879535)<br><small>with Jessica Valentine, Aaron Kilstofte, Alexander Zoelle, Mark Steutermann, Mark Woods, Mike Sturdivan and 4 more</small> | DAC | 57 |
 | 2022 | [Direct Air Capture Case Studies: Solvent System](https://doi.org/10.2172/1893369)<br><small>with Jessica Valentine, Aaron Kilstofte, Alexander Zoelle, Mark Steutermann, Mike Sturdivan, [Sally Homsy](/cdr-researcher-census/researchers/sally-homsy-a5087798/) and 1 more</small> | DAC | 25 |
 | 2022 | [High Capture Rate and Biomass Fraction Update to Technoeconomic Analysis of BECCS SYSTEMS](https://doi.org/10.52202/066314-0009)<br><small>with Timothy Fout, Kyle Buchheit, [Sally Homsy](/cdr-researcher-census/researchers/sally-homsy-a5087798/), Mark Woods</small> | BECCS | 0 |

@@ -1,7 +1,7 @@
 ---
 title: "Wilson Thau Lym Yong"
 description: "Wilson Thau Lym Yong, Universiti of Malaysia Sabah, Malaysia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 2825 by activity, 87 by citations). 95 publications, h-index 25, 2,281 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/wilson-thau-lym-yong-a5062731/"
 layout: "researcher"
 pathway_row: "Ocean CDR"

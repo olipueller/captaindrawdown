@@ -1,7 +1,7 @@
 ---
 title: "Emilia Jankowska"
 description: "Emilia Jankowska, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 63 by activity, 229 by citations). 37 publications, h-index 18, 3,040 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/emilia-jankowska-a5055160/"
 layout: "researcher"
 pathway: "Ocean CDR"

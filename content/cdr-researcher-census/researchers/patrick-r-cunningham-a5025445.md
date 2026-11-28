@@ -1,7 +1,7 @@
 ---
 title: "Patrick R. Cunningham"
 description: "Patrick R. Cunningham, University of California, Germany. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 29 by activity, 197 by citations). 26 publications, h-index 13, 639 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/patrick-r-cunningham-a5025445/"
 layout: "researcher"
 pathway: "Mineralization"

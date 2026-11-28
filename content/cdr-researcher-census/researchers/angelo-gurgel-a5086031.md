@@ -1,7 +1,7 @@
 ---
 title: "Angelo Gurgel"
 description: "Angelo Gurgel, Massachusetts Institute of Technology, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2353 by activity, 17 by citations). 231 publications, h-index 29, 3,629 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/angelo-gurgel-a5086031/"
 layout: "researcher"
 pathway: "DAC"

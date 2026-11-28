@@ -1,7 +1,7 @@
 ---
 title: "Florian Humpenöder"
 description: "Florian Humpenöder, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 225 by activity, 63 by citations; Europe rank 141 by activity, 42 by citations). 174 publications, h-index 55, 24,077 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/florian-humpenoder-a5060104/"
 layout: "researcher"
 pathway: "CDR in general"

@@ -1,7 +1,7 @@
 ---
 title: "Mohamed Pourkashanian"
 description: "Mohamed Pourkashanian, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 8 by activity, 36 by citations; Europe rank 6 by activity, 18 by citations), DAC (worldwide rank 6194 by activity, 100 by citations; Europe rank 1278 by activity, 31 by citations). 624 publications, h-index 73, 21,588 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/mohamed-pourkashanian-a5052499/"
 layout: "researcher"
 pathway: "BECCS"

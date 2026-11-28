@@ -1,7 +1,7 @@
 ---
 title: "Ivo Roghair"
 description: "Ivo Roghair, Eindhoven University of Technology, Netherlands. CDR Researcher Census top lists (2026-12): DAC (Europe rank 40 by activity, 443 by citations). 116 publications, h-index 21, 1,862 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/ivo-roghair-a5036150/"
 layout: "researcher"
 pathway: "DAC"

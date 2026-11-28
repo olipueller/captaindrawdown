@@ -1,7 +1,7 @@
 ---
 title: "Teresa Mendiara"
 description: "Teresa Mendiara, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 35 by activity, 183 by citations; Europe rank 27 by activity, 103 by citations). 118 publications, h-index 34, 4,141 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/teresa-mendiara-a5039958/"
 layout: "researcher"
 pathway: "BECCS"

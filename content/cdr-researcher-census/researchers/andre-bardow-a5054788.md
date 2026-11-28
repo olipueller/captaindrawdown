@@ -1,7 +1,7 @@
 ---
 title: "André Bardow"
 description: "André Bardow, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 9 by activity, 8 by citations; Europe rank 3 by activity, 1 by citations), Mineralization (worldwide rank 1350 by activity, 10 by citations; Europe rank 255 by activity, 2 by citations). 889 publications, h-index 71, 26,344 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/andre-bardow-a5054788/"
 layout: "researcher"
 pathway: "DAC"

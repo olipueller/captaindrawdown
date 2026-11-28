@@ -1,7 +1,7 @@
 ---
 title: "Cliff S. Law"
 description: "Cliff S. Law, National Institute of Water and Atmospheric Research, New Zealand. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 155 by activity, 52 by citations). 191 publications, h-index 57, 18,175 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/cliff-s-law-a5017572/"
 layout: "researcher"
 pathway: "Ocean CDR"

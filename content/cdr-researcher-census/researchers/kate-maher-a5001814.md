@@ -1,7 +1,7 @@
 ---
 title: "Kate Maher"
 description: "Kate Maher, Stanford University, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 74 by activity, 493 by citations), Biochar (worldwide rank 77 by activity, 976 by citations). 343 publications, h-index 53, 10,963 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/kate-maher-a5001814/"
 layout: "researcher"
 pathway: "Biochar"
@@ -50,8 +50,8 @@ robots: "index, follow"
 | 2026 | [An uncertainty-aware framework for solid-phase measurement and verification of enhanced weathering](https://doi.org/10.3389/fclim.2025.1688361)<br><small>Frontiers in Climate · with Brian Rogers</small> | Enhanced Weathering | 5 |
 | 2026 | [Surface Proton Reservoirs Constrain Alkalinity Export from Enhanced Weathering](https://doi.org/10.1021/acs.est.6c03236)<br><small>with David B. Rogers, Zach Perzan, [Tyler Kukla](/cdr-researcher-census/researchers/tyler-kukla-a5044186/)</small> | Enhanced Weathering | 3 |
 | 2026 | [Closing the carbon removal attribution gap requires an objective atmospheric basis](https://doi.org/10.70212/cdrxiv.2026303.v1)<br><small>with [Alexandra J. Ringsby](/cdr-researcher-census/researchers/alexandra-j-ringsby-a5082283/), Gian Maria Mallarino, Marc Roston, Mislav Radić</small> | Biochar | 2 |
-| 2026 | [Molecular-to-system scale analysis of biochar and its role in carbon dioxide removal markets](https://doi.org/10.25740/rf146wg8328)<br><small>with [Alexandra J. Ringsby](/cdr-researcher-census/researchers/alexandra-j-ringsby-a5082283/), Katharine Maher, William Abraham Tarpeh, Zhenan Bao and 2 more</small> | Biochar | 0 |
-| 2026 | [Mechanistic and measurement constraints on soil alkalinity enhancement for carbon dioxide removal](https://doi.org/10.25740/ty118xz8869)<br><small>with David B. Rogers, Alison M. Hoyt, Jef Caers, Katharine Maher, Steven M. Gorelick and 2 more</small> | Enhanced Weathering | 0 |
+| 2026 | [Molecular-to-system scale analysis of biochar and its role in carbon dioxide removal markets](https://doi.org/10.25740/rf146wg8328)<br><small>with [Alexandra J. Ringsby](/cdr-researcher-census/researchers/alexandra-j-ringsby-a5082283/), Katharine Maher, William Abraham Tarpeh, Zhenan Bao</small> | Biochar | 0 |
+| 2026 | [Mechanistic and measurement constraints on soil alkalinity enhancement for carbon dioxide removal](https://doi.org/10.25740/ty118xz8869)<br><small>with David B. Rogers, Alison M. Hoyt, Jef Caers, Katharine Maher, Steven M. Gorelick and 1 more</small> | Enhanced Weathering | 0 |
 | 2025 | [Do oversimplified durability metrics undervalue biochar carbon dioxide removal?](https://doi.org/10.1088/1748-9326/adac7b)<br><small>Environmental Research Letters · with [Alexandra J. Ringsby](/cdr-researcher-census/researchers/alexandra-j-ringsby-a5082283/)</small> | Biochar | 8 |
 | 2025 | [Reactive transport simulation of organic and inorganic carbon cycling following carbon dioxide sorption onto soil amendments in drylands](https://doi.org/10.3389/fclim.2025.1505472)<br><small>Frontiers in Climate · with Stefanie Helmrich, [Alexandra J. Ringsby](/cdr-researcher-census/researchers/alexandra-j-ringsby-a5082283/)</small> | Biochar | 2 |
 | 2024 | [Sorption of Soil Carbon Dioxide by Biochar and Engineered Porous Carbons](https://doi.org/10.1021/acs.est.4c02015)<br><small>Environmental Science & Technology · with [Alexandra J. Ringsby](/cdr-researcher-census/researchers/alexandra-j-ringsby-a5082283/), Cynthia M. Ross</small> | Biochar | 57 |

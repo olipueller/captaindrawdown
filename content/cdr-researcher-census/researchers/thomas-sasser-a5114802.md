@@ -1,7 +1,7 @@
 ---
 title: "Thomas Sasser"
 description: "Thomas Sasser, Northern Arizona University, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 49 by activity, 521 by citations). 2 publications, h-index 1, 7 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/thomas-sasser-a5114802/"
 layout: "researcher"
 pathway: "Mineralization"

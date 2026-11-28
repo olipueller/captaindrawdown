@@ -1,7 +1,7 @@
 ---
 title: "Yasser M. Abdullatif"
 description: "Yasser M. Abdullatif, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 46 by activity, 44 by citations). 23 publications, h-index 11, 1,168 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/yasser-m-abdullatif-a5059366/"
 layout: "researcher"
 pathway: "DAC"

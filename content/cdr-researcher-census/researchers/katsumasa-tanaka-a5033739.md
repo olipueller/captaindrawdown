@@ -1,7 +1,7 @@
 ---
 title: "Katsumasa Tanaka"
 description: "Katsumasa Tanaka, LSCE, France. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 621 by activity, 53 by citations; Europe rank 249 by activity, 37 by citations). 207 publications, h-index 33, 6,551 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/katsumasa-tanaka-a5033739/"
 layout: "researcher"
 pathway: "BECCS"

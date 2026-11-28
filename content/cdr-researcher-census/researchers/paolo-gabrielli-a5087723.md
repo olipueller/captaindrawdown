@@ -1,7 +1,7 @@
 ---
 title: "Paolo Gabrielli"
 description: "Paolo Gabrielli, Carnegie Institution for Science, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 1584 by activity, 38 by citations), Mineralization (worldwide rank 1879 by activity, 73 by citations). 239 publications, h-index 35, 3,677 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/paolo-gabrielli-a5087723/"
 layout: "researcher"
 pathway: "BECCS"

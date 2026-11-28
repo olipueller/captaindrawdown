@@ -1,7 +1,7 @@
 ---
 title: "Syed Ali Ammar Taqvi"
 description: "Syed Ali Ammar Taqvi, NED University of Engineering and Technology, Pakistan. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 96 by activity, 777 by citations). 143 publications, h-index 36, 4,089 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/syed-ali-ammar-taqvi-a5054299/"
 layout: "researcher"
 pathway: "BECCS"

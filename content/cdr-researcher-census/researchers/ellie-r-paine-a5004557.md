@@ -1,7 +1,7 @@
 ---
 title: "Ellie R. Paine"
 description: "Ellie R. Paine, University of Tasmania Institute for Marine and Antarctic Studies, Australia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 826 by activity, 26 by citations). 17 publications, h-index 11, 721 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/ellie-r-paine-a5004557/"
 layout: "researcher"
 pathway: "Ocean CDR"

@@ -1,7 +1,7 @@
 ---
 title: "Simone Beutle"
 description: "Simone Beutle, REACH Innovation GmbH, Germany. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 70 by activity, 1960 by citations). 4 publications, h-index n/a, 0 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/simone-beutle-a5124336/"
 layout: "researcher"
 pathway: "BECCS"

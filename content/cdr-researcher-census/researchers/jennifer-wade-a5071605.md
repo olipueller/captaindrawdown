@@ -1,7 +1,7 @@
 ---
 title: "Jennifer Wade"
 description: "Jennifer Wade, Northern Arizona University, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 54 by activity, 751 by citations). 19 publications, h-index 7, 364 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/jennifer-wade-a5071605/"
 layout: "researcher"
 pathway: "DAC"

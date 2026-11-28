@@ -1,7 +1,7 @@
 ---
 title: "Quinn Zacharias"
 description: "Quinn Zacharias, Yale University, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 95 by activity, 692 by citations). 8 publications, h-index 2, 18 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/quinn-zacharias-a5086059/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

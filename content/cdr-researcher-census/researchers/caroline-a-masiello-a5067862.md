@@ -1,7 +1,7 @@
 ---
 title: "Caroline A. Masiello"
 description: "Caroline A. Masiello, Rice University, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 1240 by activity, 26 by citations). 202 publications, h-index 51, 19,344 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/caroline-a-masiello-a5067862/"
 layout: "researcher"
 pathway: "Biochar"

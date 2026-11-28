@@ -1,7 +1,7 @@
 ---
 title: "Muftah H. El‐Naas"
 description: "Muftah H. El‐Naas, Qatar University, Qatar. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 1299 by activity, 70 by citations). 201 publications, h-index 53, 11,356 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/muftah-h-elnaas-a5011669/"
 layout: "researcher"
 pathway: "DAC"

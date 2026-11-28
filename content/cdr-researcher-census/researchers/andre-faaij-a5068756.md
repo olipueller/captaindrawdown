@@ -1,7 +1,7 @@
 ---
 title: "André Faaij"
 description: "André Faaij, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 200 by activity, 51 by citations; Europe rank 124 by activity, 28 by citations). 637 publications, h-index 105, 42,558 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:08+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/andre-faaij-a5068756/"
 layout: "researcher"
 pathway: "BECCS"

@@ -1,7 +1,7 @@
 ---
 title: "Colin McCormick"
 description: "Colin McCormick, Georgetown University, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 3872 by activity, 21 by citations), Biomass Burial (worldwide rank 35 by activity, 21 by citations). 63 publications, h-index 11, 1,197 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/colin-mccormick-a5064487/"
 layout: "researcher"
 pathway: "DAC"
@@ -51,7 +51,7 @@ robots: "index, follow"
 | 2022 | [Towards Responsible and Informed Ocean-Based Carbon Dioxide Removal: Research and Governance Priorities](https://doi.org/10.46830/wrirpt.21.00090)<br><small>with [Katie Lebling](/cdr-researcher-census/researchers/katie-lebling-a5029759/), Eliza Northrop, Elizabeth Bridgwater</small> | Ocean CDR | 24 |
 | 2022 | [Assessing the optimal uses of biomass: Carbon and energy price conditions for the Aines Principle to apply](https://doi.org/10.3389/fclim.2022.993230)<br><small>Frontiers in Climate · with Caleb M. Woodall</small> | BECCS; Biomass Burial | 12 |
 | 2021 | [A review of direct air capture (DAC): scaling up commercial technologies and innovating for the future](https://doi.org/10.1088/2516-1083/abf1ce)<br><small>Progress in Energy · with [Noah McQueen](/cdr-researcher-census/researchers/noah-mcqueen-a5036880/), [Katherine Blumanthal](/cdr-researcher-census/researchers/katherine-blumanthal-a5007121/), [Katherine Vaz Gomes](/cdr-researcher-census/researchers/katherine-vaz-gomes-a5056999/), [Maxwell Pisciotta](/cdr-researcher-census/researchers/maxwell-pisciotta-a5082529/), [Jennifer Wilcox](/cdr-researcher-census/researchers/jennifer-wilcox-a5062642/)</small> | DAC | 852 |
-| 2021 | [Biomass Carbon Removal and Storage (BiRCS) Roadmap](https://doi.org/10.2172/1763937)<br><small>with [David Sandalow](/cdr-researcher-census/researchers/david-sandalow-a5000876/), [Julio Friedmann](/cdr-researcher-census/researchers/julio-friedmann-a5085135/), [Roger D. Aines](/cdr-researcher-census/researchers/roger-d-aines-a5055698/), [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/) and 1 more</small> | BECCS; Biomass Burial | 70 |
+| 2021 | [Biomass Carbon Removal and Storage (BiRCS) Roadmap](https://doi.org/10.2172/1763937)<br><small>with [David Sandalow](/cdr-researcher-census/researchers/david-sandalow-a5000876/), [Julio Friedmann](/cdr-researcher-census/researchers/julio-friedmann-a5085135/), [Roger D. Aines](/cdr-researcher-census/researchers/roger-d-aines-a5055698/), [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/)</small> | BECCS; Biomass Burial | 70 |
 | 2021 | [Carbon Mineralization Roadmap Draft October 2021](https://openalex.org/W4286910708)<br><small>with [David Sandalow](/cdr-researcher-census/researchers/david-sandalow-a5000876/), Briana Schmidt, [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), [Julio Friedmann](/cdr-researcher-census/researchers/julio-friedmann-a5085135/), P. B. Kelemen, [Roger D. Aines](/cdr-researcher-census/researchers/roger-d-aines-a5055698/) and 1 more</small> | Mineralization | 38 |
 
 ---

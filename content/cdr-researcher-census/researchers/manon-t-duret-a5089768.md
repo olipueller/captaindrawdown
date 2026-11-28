@@ -1,7 +1,7 @@
 ---
 title: "Manon T. Duret"
 description: "Manon T. Duret, University of Chicago, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 54 by activity, 796 by citations). 15 publications, h-index 7, 288 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/manon-t-duret-a5089768/"
 layout: "researcher"
 pathway: "Mineralization"

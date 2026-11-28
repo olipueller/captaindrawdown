@@ -1,7 +1,7 @@
 ---
 title: "Jessica G. Shepherd"
 description: "Jessica G. Shepherd, University of Edinburgh, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 8213 by activity, 18 by citations; Europe rank 1485 by activity, 5 by citations). 13 publications, h-index 11, 2,364 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/jessica-g-shepherd-a5039483/"
 layout: "researcher"
 pathway: "Biochar"

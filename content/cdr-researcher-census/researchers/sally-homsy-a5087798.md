@@ -1,7 +1,7 @@
 ---
 title: "Sally Homsy"
 description: "Sally Homsy, National Energy Technology Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 45 by activity, 580 by citations). 54 publications, h-index 10, 625 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/sally-homsy-a5087798/"
 layout: "researcher"
 pathway: "DAC"
@@ -46,9 +46,9 @@ robots: "index, follow"
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [A comparative assessment of the economic viability of nuclear-integrated direct air capture systems](https://doi.org/10.1016/j.ijggc.2026.104611)<br><small>International journal of greenhouse gas control · with Iza Lantgios, [Hari Mantripragada](/cdr-researcher-census/researchers/hari-mantripragada-a5024061/), Mark Woods, Sarah Leptinsky, Jia Zhou, Nicolas Stauff</small> | DAC | 3 |
-| 2025 | [Direct Air Capture Case Studies: Sorbent System (Rev. 1)](https://doi.org/10.2172/2520078)<br><small>with Kshitij Patel, Alexander Zoelle, [Hari Mantripragada](/cdr-researcher-census/researchers/hari-mantripragada-a5024061/), Mark Woods, Samuel Henry and 3 more</small> | DAC | 7 |
+| 2025 | [Direct Air Capture Case Studies: Sorbent System (Rev. 1)](https://doi.org/10.2172/2520078)<br><small>with Kshitij Patel, Alexander Zoelle, [Hari Mantripragada](/cdr-researcher-census/researchers/hari-mantripragada-a5024061/), Mark Woods, Samuel Henry and 2 more</small> | DAC | 7 |
 | 2025 | [Techno-Economic Analysis of Sorbent-Based Direct Air Capture Informed by EPC Input and Recent Technological Advancements](https://doi.org/10.2139/ssrn.5069626)<br><small>SSRN Electronic Journal (repository) · with Kshitij Patel, Alexander Zoelle, [Hari Mantripragada](/cdr-researcher-census/researchers/hari-mantripragada-a5024061/), Samuel Henry, Timothy Fout, Troy Teel</small> | DAC | 2 |
-| 2025 | [Direct Air Capture Case Studies: Limestone Looping Screening-Level Analysis](https://doi.org/10.2172/2587275)<br><small>with Sarah Leptinsky, Alexander Zoelle, Anderson Soares Chinen, [Hari Mantripragada](/cdr-researcher-census/researchers/hari-mantripragada-a5024061/), Mark Woods and 3 more</small> | DAC | 1 |
+| 2025 | [Direct Air Capture Case Studies: Limestone Looping Screening-Level Analysis](https://doi.org/10.2172/2587275)<br><small>with Sarah Leptinsky, Alexander Zoelle, Anderson Soares Chinen, [Hari Mantripragada](/cdr-researcher-census/researchers/hari-mantripragada-a5024061/), Mark Woods and 2 more</small> | DAC | 1 |
 | 2025 | [Techno-Economic Performance of Nuclear Reactors to Power Direct Air Capture Technologies](https://doi.org/10.13182/t140-48212)<br><small>with Nicolas Stauff, [Hari Mantripragada](/cdr-researcher-census/researchers/hari-mantripragada-a5024061/), Iza Lantgios, Jia Zhou, Sarah Leptinsky</small> | DAC | 0 |
 | 2024 | [Updates to Direct Air Capture Sorbent Case Studies](https://doi.org/10.2172/2452805)<br><small>with Kshitij Patel, Alexander Zoelle, [Hari Mantripragada](/cdr-researcher-census/researchers/hari-mantripragada-a5024061/), Mark Woods, Samuel Henry, Timothy Fout and 1 more</small> | DAC | 0 |
 | 2024 | [Enhanced Rock Weathering for Carbon Dioxide Removal: Life Cycle Analysis and Techno-Economic Assessment](https://doi.org/10.2172/2483332)<br><small>with NFN Priyadarshini, Derrick Carlson, Jorge Izar-Tenorio, Michael Whiston, Sarah Leptinsky, Matthew Jamieson</small> | Enhanced Weathering | 0 |

@@ -1,7 +1,7 @@
 ---
 title: "Richard L. Axelbaum"
 description: "Richard L. Axelbaum, Washington University in St. Louis, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 46 by activity, 967 by citations). 212 publications, h-index 33, 4,254 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/richard-l-axelbaum-a5091399/"
 layout: "researcher"
 pathway: "BECCS"
@@ -48,7 +48,7 @@ robots: "index, follow"
 | 2025 | [A full-scale staged, pressurized oxy-biomass combustion towards BECCS: Performance assessment via CFD approach](https://doi.org/10.1016/j.energy.2025.136262)<br><small>Energy · with Xiangdong Li, Gaofeng Dai, Guan Wang, Houzhang Tan, Hui Lin, Jiaye Zhang and 4 more</small> | BECCS | 10 |
 | 2025 | [Innovative performance evaluation and process simulation of a 550 MW staged, pressurized oxy-biomass combustion power plant for negative carbon emissions](https://doi.org/10.1016/j.renene.2025.124534)<br><small>Renewable Energy · with Xiangdong Li, Bin Liu, Gaofeng Dai, Guan Wang, Hui Lin, Jiaye Zhang and 3 more</small> | BECCS | 5 |
 | 2025 | [The Staged, Pressurized Oxy-Combustion Technology: Status and Application to Boiler Retrofits to Yield Carbon-Negative Power via Biomass](https://doi.org/10.1016/j.eng.2025.11.016)<br><small>with Duarte Magalhães, Mao Cheng, Zachariah Wargel</small> | BECCS | 1 |
-| 2024 | [Process Design and Techno-Economic Analysis of the Modular Staged Pressurized Oxy-Combustion (SPOC) Power Plant for Biomass](https://doi.org/10.2172/3023632)<br><small>with Andrew Maxson, Babul Patel, Duarte Magalhães, Gabrielle Farrell, Mao Cheng and 3 more</small> | BECCS | 0 |
+| 2024 | [Process Design and Techno-Economic Analysis of the Modular Staged Pressurized Oxy-Combustion (SPOC) Power Plant for Biomass](https://doi.org/10.2172/3023632)<br><small>with Andrew Maxson, Babul Patel, Duarte Magalhães, Gabrielle Farrell, Mao Cheng and 2 more</small> | BECCS | 0 |
 
 ---
 

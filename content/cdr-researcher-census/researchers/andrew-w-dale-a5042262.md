@@ -1,7 +1,7 @@
 ---
 title: "Andrew W. Dale"
 description: "Andrew W. Dale, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 108 by activity, 24 by citations; Europe rank 55 by activity, 16 by citations). 217 publications, h-index 48, 8,106 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/andrew-w-dale-a5042262/"
 layout: "researcher"
 pathway: "Ocean CDR"

@@ -1,7 +1,7 @@
 ---
 title: "Robert F. Strzepek"
 description: "Robert F. Strzepek, University of Tasmania, Australia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 87 by activity, 58 by citations). 85 publications, h-index 36, 7,133 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/robert-f-strzepek-a5087477/"
 layout: "researcher"
 pathway: "Ocean CDR"

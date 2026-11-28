@@ -1,7 +1,7 @@
 ---
 title: "Mark Schmidt"
 description: "Mark Schmidt, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 387 by activity, 56 by citations; Europe rank 166 by activity, 26 by citations). 381 publications, h-index 46, 5,734 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/mark-schmidt-a5010139/"
 layout: "researcher"
 pathway: "Ocean CDR"

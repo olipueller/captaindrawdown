@@ -1,7 +1,7 @@
 ---
 title: "Ruiling Ma"
 description: "Ruiling Ma, Nanjing Agricultural University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 58 by activity, 526 by citations). 18 publications, h-index 5, 134 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/ruiling-ma-a5064604/"
 layout: "researcher"
 pathway: "Biochar"

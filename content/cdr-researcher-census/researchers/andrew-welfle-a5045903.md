@@ -1,7 +1,7 @@
 ---
 title: "Andrew Welfle"
 description: "Andrew Welfle, University of Manchester, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 1583 by activity, 27 by citations; Europe rank 658 by activity, 15 by citations). 174 publications, h-index 21, 3,197 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/andrew-welfle-a5045903/"
 layout: "researcher"
 pathway: "BECCS"

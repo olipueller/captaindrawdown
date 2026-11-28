@@ -1,7 +1,7 @@
 ---
 title: "Omar M. Yaghi"
 description: "Omar M. Yaghi, University of California Berkeley, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 55 by activity, 3 by citations). 945 publications, h-index 201, 256,849 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:08+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/omar-m-yaghi-a5044268/"
 layout: "researcher"
 pathway: "DAC"

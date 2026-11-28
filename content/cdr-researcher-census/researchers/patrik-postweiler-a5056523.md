@@ -1,7 +1,7 @@
 ---
 title: "Patrik Postweiler"
 description: "Patrik Postweiler, RWTH Aachen University, Germany. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 42 by activity, 406 by citations; Europe rank 17 by activity, 129 by citations). 28 publications, h-index 6, 135 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/patrik-postweiler-a5056523/"
 layout: "researcher"
 pathway: "DAC"

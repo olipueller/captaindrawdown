@@ -1,7 +1,7 @@
 ---
 title: "Joana Barcelos e Ramos"
 description: "Joana Barcelos e Ramos, Universidade dos Açores, Portugal. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 100 by activity, 1005 by citations). 50 publications, h-index 15, 1,201 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/joana-barcelos-e-ramos-a5050702/"
 layout: "researcher"
 pathway: "Ocean CDR"

@@ -1,7 +1,7 @@
 ---
 title: "Burcu Gurkan"
 description: "Burcu Gurkan, Case Western Reserve University, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 201 by activity, 76 by citations). 155 publications, h-index 36, 9,462 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/burcu-gurkan-a5003053/"
 layout: "researcher"
 pathway: "DAC"

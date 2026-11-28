@@ -1,7 +1,7 @@
 ---
 title: "Kai G. Schulz"
 description: "Kai G. Schulz, Southern Cross University, Australia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 16 by activity, 5 by citations). 272 publications, h-index 53, 9,203 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/kai-g-schulz-a5091734/"
 layout: "researcher"
 pathway: "Ocean CDR"

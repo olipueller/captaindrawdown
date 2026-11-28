@@ -1,7 +1,7 @@
 ---
 title: "Jan Steinhauser"
 description: "Jan Steinhauser, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 285 by activity, 99 by citations). 36 publications, h-index 10, 708 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/jan-steinhauser-a5062853/"
 layout: "researcher"
 pathway: "CDR in general"

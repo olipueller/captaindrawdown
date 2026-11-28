@@ -1,7 +1,7 @@
 ---
 title: "Diāna Stamberga"
 description: "Diāna Stamberga, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 14 by activity, 108 by citations). 31 publications, h-index 14, 497 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/diana-stamberga-a5070443/"
 layout: "researcher"
 pathway: "DAC"

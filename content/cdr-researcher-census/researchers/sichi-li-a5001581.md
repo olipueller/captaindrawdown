@@ -1,7 +1,7 @@
 ---
 title: "Sichi Li"
 description: "Sichi Li, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 24 by activity, 164 by citations). 65 publications, h-index 22, 2,224 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/sichi-li-a5001581/"
 layout: "researcher"
 pathway: "DAC"
@@ -46,7 +46,7 @@ robots: "index, follow"
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Understanding and mitigating degradation in amine-based sorbents for CO2 direct air capture](https://doi.org/10.1016/j.chempr.2026.102958)<br><small>Chem · with Anthony J. Varni, Amitesh Maiti, [Carsten Sievers](/cdr-researcher-census/researchers/carsten-sievers-a5088976/), [Christopher W. Jones](/cdr-researcher-census/researchers/christopher-w-jones-a5052807/), [Elwin Hunter‐Sellars](/cdr-researcher-census/researchers/elwin-huntersellars-a5057320/), G. Michael Carroll and 10 more</small> | DAC | 27 |
-| 2026 | [Development of Next-Generation Additive Chemistry for Direct Air Capture Sorbents (CRADA Final Report)](https://doi.org/10.2172/3021677)<br><small>with [Simon H. Pang](/cdr-researcher-census/researchers/simon-h-pang-a5037709/), Benjamin Greydanus and 2 more</small> | DAC | 0 |
+| 2026 | [Development of Next-Generation Additive Chemistry for Direct Air Capture Sorbents (CRADA Final Report)](https://doi.org/10.2172/3021677)<br><small>with [Simon H. Pang](/cdr-researcher-census/researchers/simon-h-pang-a5037709/), Benjamin Greydanus</small> | DAC | 0 |
 | 2026 | [Speciation-Resolved Mechanistic Insights into Amine Degradation in PEI-based Sorbents Across a Wide Range of Humidities](https://doi.org/10.1016/j.ccst.2026.100717)<br><small>with Jiaqi Zhang, [Carsten Sievers](/cdr-researcher-census/researchers/carsten-sievers-a5088976/), [Simon H. Pang](/cdr-researcher-census/researchers/simon-h-pang-a5037709/), [Christopher W. Jones](/cdr-researcher-census/researchers/christopher-w-jones-a5052807/)</small> | DAC | 0 |
 | 2026 | [Predicting Oxidative Degradation of Aminopolymer Adsorbents for CO2 Direct Air Capture via Time−Temperature Superposition of Accelerated Aging Data](https://doi.org/10.1021/acsengineeringau.6c00121)<br><small>with Amitesh Maiti, [Carsten Sievers](/cdr-researcher-census/researchers/carsten-sievers-a5088976/), [Christopher W. Jones](/cdr-researcher-census/researchers/christopher-w-jones-a5052807/), [Elwin Hunter‐Sellars](/cdr-researcher-census/researchers/elwin-huntersellars-a5057320/), [Simon H. Pang](/cdr-researcher-census/researchers/simon-h-pang-a5037709/), Yoseph A. Guta</small> | DAC | 0 |
 | 2025 | [Understanding the Role of Hydroxyl Functionalization in Linear Poly(Ethylenimine) for Oxidation‐Resistant Direct Air Capture of CO <sub>2</sub>](https://doi.org/10.1002/adsu.202400960)<br><small>Advanced Sustainable Systems · with Anthony J. Varni, Amitesh Maiti, [Elwin Hunter‐Sellars](/cdr-researcher-census/researchers/elwin-huntersellars-a5057320/), L. Thigpen, Marcos F. Calegari Andrade, Maxwell A. T. Marple and 1 more</small> | DAC | 11 |

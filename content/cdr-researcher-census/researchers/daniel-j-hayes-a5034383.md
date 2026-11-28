@@ -1,7 +1,7 @@
 ---
 title: "Daniel J. Hayes"
 description: "Daniel J. Hayes, University of Maine, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 360 by activity, 64 by citations). 206 publications, h-index 46, 13,732 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/daniel-j-hayes-a5034383/"
 layout: "researcher"
 pathway_row: "Biomass Burial"

@@ -1,7 +1,7 @@
 ---
 title: "Nick Pidgeon"
 description: "Nick Pidgeon, Cardiff University, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 73 by activity, 19 by citations; Europe rank 46 by activity, 14 by citations). 291 publications, h-index 83, 28,835 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/nick-pidgeon-a5053365/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

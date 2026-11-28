@@ -1,7 +1,7 @@
 ---
 title: "Jan‐Hendrik Hehemann"
 description: "Jan‐Hendrik Hehemann, University of Bremen, Germany. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 57 by activity, 146 by citations; Europe rank 30 by activity, 51 by citations). 217 publications, h-index 44, 8,326 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/janhendrik-hehemann-a5062026/"
 layout: "researcher"
 pathway: "Biomass Burial"

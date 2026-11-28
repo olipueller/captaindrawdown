@@ -1,7 +1,7 @@
 ---
 title: "Buz Barstow"
 description: "Buz Barstow, Cornell University, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 12 by activity, 291 by citations). 78 publications, h-index 18, 1,113 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/buz-barstow-a5008906/"
 layout: "researcher"
 pathway: "Mineralization"

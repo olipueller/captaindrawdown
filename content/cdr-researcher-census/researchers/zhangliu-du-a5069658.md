@@ -1,7 +1,7 @@
 ---
 title: "Zhangliu Du"
 description: "Zhangliu Du, China Agricultural University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 21 by activity, 57 by citations). 95 publications, h-index 36, 3,426 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/zhangliu-du-a5069658/"
 layout: "researcher"
 pathway: "Biochar"

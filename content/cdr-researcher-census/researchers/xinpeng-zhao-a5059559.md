@@ -1,7 +1,7 @@
 ---
 title: "Xinpeng Zhao"
 description: "Xinpeng Zhao, Michigan State University, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 287 by activity, 45 by citations). 91 publications, h-index 38, 11,482 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/xinpeng-zhao-a5059559/"
 layout: "researcher"
 pathway: "Biomass Burial"

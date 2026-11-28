@@ -1,7 +1,7 @@
 ---
 title: "Korey Silverman-Roati"
 description: "Korey Silverman-Roati, Columbia University, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 69 by activity, 952 by citations). 32 publications, h-index 3, 44 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/korey-silverman-roati-a5071203/"
 layout: "researcher"
 pathway: "Ocean CDR"

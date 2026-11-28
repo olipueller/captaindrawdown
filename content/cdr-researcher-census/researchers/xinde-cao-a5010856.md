@@ -1,7 +1,7 @@
 ---
 title: "Xinde Cao"
 description: "Xinde Cao, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 27 by activity, 32 by citations). 293 publications, h-index 95, 35,549 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/xinde-cao-a5010856/"
 layout: "researcher"
 pathway: "Biochar"

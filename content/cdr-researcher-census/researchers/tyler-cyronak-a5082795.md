@@ -1,7 +1,7 @@
 ---
 title: "Tyler Cyronak"
 description: "Tyler Cyronak, Georgia Southern University, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 230 by activity, 38 by citations). 111 publications, h-index 29, 3,371 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/tyler-cyronak-a5082795/"
 layout: "researcher"
 pathway: "Ocean CDR"

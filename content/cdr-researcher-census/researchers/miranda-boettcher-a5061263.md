@@ -1,7 +1,7 @@
 ---
 title: "Miranda Boettcher"
 description: "Miranda Boettcher, Stiftung Wissenschaft und Politik, German Institute for International and Security Affairs, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 5 by activity, 70 by citations; Europe rank 4 by activity, 31 by citations), CDR in general (worldwide rank 137 by activity, 65 by citations; Europe rank 94 by activity, 44 by citations). 86 publications, h-index 18, 1,027 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/miranda-boettcher-a5061263/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -51,7 +51,7 @@ robots: "index, follow"
 | 2026 | [Pollution or protection? The International Tribunal for the Law of the Sea’s advisory opinion on climate change and its relevance for marine carbon dioxide removal (mCDR)](https://doi.org/10.1007/s10784-026-09727-y)<br><small>with Rakhyun E. Kim</small> | Ocean CDR | 1 |
 | 2026 | [Monitoring Environmental Impacts of mCDR Field Tests: CDRmare HUB Workshop Report](https://openalex.org/W7149214733)<br><small>with Christian-Benjamin Sarpey, Alexander Proelß, [Andreas Oschlies](/cdr-researcher-census/researchers/andreas-oschlies-a5063745/), [Nadine Mengis](/cdr-researcher-census/researchers/nadine-mengis-a5079879/), Robert C. Steenkamp, Sandy Avrutin and 2 more</small> | Ocean CDR | 0 |
 | 2026 | [Ocean Alkalinity Enhancement Scenarios for Germany in 2040 – Foresight Workshop Report (Milestone 1.1.1)](https://doi.org/10.3289/cdrmare.62) | Ocean CDR | 0 |
-| 2026 | [Foresight Workshop Report: Ocean Alkalinity Enhancement Scenarios for Germany in 2040](https://openalex.org/W7164103639)<br><small>with  and 1 more</small> | Ocean CDR | 0 |
+| 2026 | [Foresight Workshop Report: Ocean Alkalinity Enhancement Scenarios for Germany in 2040](https://openalex.org/W7164103639) | Ocean CDR | 0 |
 | 2026 | [Ambiguity in ocean governance](https://doi.org/10.18449/2026c24) | Ocean CDR | 0 |
 | 2026 | [A Research Strategy for Ocean-based Carbon Dioxide Removal and Sequestration: Governance: Legal, Policy, Justice, and Social Considerations](https://openalex.org/W7213989323)<br><small>with [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/), Adam Subhas, [David A. Siegel](/cdr-researcher-census/researchers/david-a-siegel-a5015835/), David M. Karl, [Elizabeth B. Jewett](/cdr-researcher-census/researchers/elizabeth-b-jewett-a5060285/), [Gabriella D. Kitch](/cdr-researcher-census/researchers/gabriella-d-kitch-a5080740/) and 13 more</small> | Ocean CDR | 0 |
 | 2025 | [A prudent planetary limit for geologic carbon storage](https://doi.org/10.1038/s41586-025-09423-y)<br><small>Nature · with [Matthew Gidden](/cdr-researcher-census/researchers/matthew-gidden-a5012881/), Alexandre C. Köberle, Alina-Berenice Christ, [Carl‐Friedrich Schleussner](/cdr-researcher-census/researchers/carlfriedrich-schleussner-a5033036/), [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), [Hans Joachim Schellnhuber](/cdr-researcher-census/researchers/hans-joachim-schellnhuber-a5010661/) and 4 more</small> | CDR in general | 140 |

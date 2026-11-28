@@ -1,7 +1,7 @@
 ---
 title: "Daniel De La Torre Ugarte"
 description: "Daniel De La Torre Ugarte, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 89 by activity, 201 by citations). 85 publications, h-index 27, 3,385 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/daniel-de-la-torre-ugarte-a5017581/"
 layout: "researcher"
 pathway: "BECCS"

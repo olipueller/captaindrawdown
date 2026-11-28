@@ -1,7 +1,7 @@
 ---
 title: "Zeynep Clulow"
 description: "Zeynep Clulow, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 1562 by activity, 24 by citations; Europe rank 337 by activity, 7 by citations). 17 publications, h-index 6, 942 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/zeynep-clulow-a5091372/"
 layout: "researcher"
 pathway: "DAC"

@@ -1,7 +1,7 @@
 ---
 title: "Peter Markgraf"
 description: "Peter Markgraf. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 16 by activity, 263 by citations). 1 publications, h-index n/a, 0 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/peter-markgraf-a5125948/"
 layout: "researcher"
 pathway: "Biomass Burial"
@@ -36,7 +36,7 @@ robots: "index, follow"
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Neue methodische Ansätze zur potenziell langfristigen Kohlenstoffspeicherung in landwirtschaftlichen Böden](https://doi.org/10.5281/zenodo.18634540)<br><small>with [Tobias Till Keye](/cdr-researcher-census/researchers/tobias-till-keye-a5125937/) and 1 more</small> | Biomass Burial | 0 |
+| 2026 | [Neue methodische Ansätze zur potenziell langfristigen Kohlenstoffspeicherung in landwirtschaftlichen Böden](https://doi.org/10.5281/zenodo.18634540)<br><small>with [Tobias Till Keye](/cdr-researcher-census/researchers/tobias-till-keye-a5125937/)</small> | Biomass Burial | 0 |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Miguel Ángel Sanjuán"
 description: "Miguel Ángel Sanjuán, Universidad Politécnica de Madrid, Spain. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 38 by activity, 185 by citations). 171 publications, h-index 32, 3,789 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/miguel-angel-sanjuan-a5058681/"
 layout: "researcher"
 pathway: "Mineralization"

@@ -1,7 +1,7 @@
 ---
 title: "Matteo Gazzani"
 description: "Matteo Gazzani, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 174 by activity, 19 by citations; Europe rank 45 by activity, 5 by citations). 141 publications, h-index 38, 7,232 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/matteo-gazzani-a5040380/"
 layout: "researcher"
 pathway: "DAC"

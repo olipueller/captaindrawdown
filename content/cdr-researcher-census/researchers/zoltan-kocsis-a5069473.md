@@ -1,7 +1,7 @@
 ---
 title: "Zoltán Kocsis"
 description: "Zoltán Kocsis, University of Sopron, Hungary. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 40 by activity, 51 by citations; Europe rank 17 by activity, 20 by citations). 27 publications, h-index 6, 109 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/zoltan-kocsis-a5069473/"
 layout: "researcher"
 pathway_row: "Biomass Burial"

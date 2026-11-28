@@ -1,7 +1,7 @@
 ---
 title: "Mirek Trnka"
 description: "Mirek Trnka, Czech Academy of Sciences, Czech Republic. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 81 by activity, 186 by citations; Europe rank 46 by activity, 72 by citations). 18 publications, h-index 1, 2 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/mirek-trnka-a5121908/"
 layout: "researcher"
 pathway: "Biomass Burial"

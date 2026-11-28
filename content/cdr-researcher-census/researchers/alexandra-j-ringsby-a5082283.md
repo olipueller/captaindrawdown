@@ -1,7 +1,7 @@
 ---
 title: "Alexandra J. Ringsby"
 description: "Alexandra J. Ringsby, Stanford University, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 76 by activity, 975 by citations). 8 publications, h-index 4, 200 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/alexandra-j-ringsby-a5082283/"
 layout: "researcher"
 pathway: "Biochar"
@@ -46,7 +46,7 @@ robots: "index, follow"
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Closing the carbon removal attribution gap requires an objective atmospheric basis](https://doi.org/10.70212/cdrxiv.2026303.v1)<br><small>with Gian Maria Mallarino, Marc Roston, Mislav Radić, [Kate Maher](/cdr-researcher-census/researchers/kate-maher-a5001814/)</small> | Biochar | 2 |
-| 2026 | [Molecular-to-system scale analysis of biochar and its role in carbon dioxide removal markets](https://doi.org/10.25740/rf146wg8328)<br><small>with [Kate Maher](/cdr-researcher-census/researchers/kate-maher-a5001814/), Katharine Maher, William Abraham Tarpeh, Zhenan Bao and 2 more</small> | Biochar | 0 |
+| 2026 | [Molecular-to-system scale analysis of biochar and its role in carbon dioxide removal markets](https://doi.org/10.25740/rf146wg8328)<br><small>with [Kate Maher](/cdr-researcher-census/researchers/kate-maher-a5001814/), Katharine Maher, William Abraham Tarpeh, Zhenan Bao</small> | Biochar | 0 |
 | 2025 | [Do oversimplified durability metrics undervalue biochar carbon dioxide removal?](https://doi.org/10.1088/1748-9326/adac7b)<br><small>Environmental Research Letters · with [Kate Maher](/cdr-researcher-census/researchers/kate-maher-a5001814/)</small> | Biochar | 8 |
 | 2025 | [Reactive transport simulation of organic and inorganic carbon cycling following carbon dioxide sorption onto soil amendments in drylands](https://doi.org/10.3389/fclim.2025.1505472)<br><small>Frontiers in Climate · with Stefanie Helmrich, [Kate Maher](/cdr-researcher-census/researchers/kate-maher-a5001814/)</small> | Biochar | 2 |
 | 2024 | [Sorption of Soil Carbon Dioxide by Biochar and Engineered Porous Carbons](https://doi.org/10.1021/acs.est.4c02015)<br><small>Environmental Science & Technology · with Cynthia M. Ross, [Kate Maher](/cdr-researcher-census/researchers/kate-maher-a5001814/)</small> | Biochar | 57 |

@@ -1,7 +1,7 @@
 ---
 title: "Roger D. Aines"
 description: "Roger D. Aines, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 378 by activity, 30 by citations). 173 publications, h-index 37, 5,068 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/roger-d-aines-a5055698/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -43,9 +43,9 @@ robots: "index, follow"
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Preparing California’s Cap-and-Trade Program for 2045: Integrating Carbon Dioxide Removal](https://doi.org/10.2172/3022913)<br><small>with Caspar Donnison and 2 more</small> | CDR in general | 0 |
+| 2026 | [Preparing California’s Cap-and-Trade Program for 2045: Integrating Carbon Dioxide Removal](https://doi.org/10.2172/3022913)<br><small>with Caspar Donnison</small> | CDR in general | 0 |
 | 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/) and 72 more</small> | CDR in general | 75 |
-| 2021 | [Biomass Carbon Removal and Storage (BiRCS) Roadmap](https://doi.org/10.2172/1763937)<br><small>with [David Sandalow](/cdr-researcher-census/researchers/david-sandalow-a5000876/), [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/), [Julio Friedmann](/cdr-researcher-census/researchers/julio-friedmann-a5085135/), [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/) and 1 more</small> | BECCS; Biomass Burial | 70 |
+| 2021 | [Biomass Carbon Removal and Storage (BiRCS) Roadmap](https://doi.org/10.2172/1763937)<br><small>with [David Sandalow](/cdr-researcher-census/researchers/david-sandalow-a5000876/), [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/), [Julio Friedmann](/cdr-researcher-census/researchers/julio-friedmann-a5085135/), [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/)</small> | BECCS; Biomass Burial | 70 |
 | 2021 | [Transport Cost for Carbon Removal Projects With Biomass and CO2 Storage](https://doi.org/10.3389/fenrg.2021.639943)<br><small>with [Hannah Goldstein](/cdr-researcher-census/researchers/hannah-goldstein-a5078253/), Joshuah K. Stolaroff, Sarah E. Baker, [Simon H. Pang](/cdr-researcher-census/researchers/simon-h-pang-a5037709/), Wenqin Li, Whitney Kirkendall</small> | BECCS | 61 |
 | 2021 | [Carbon Mineralization Roadmap Draft October 2021](https://openalex.org/W4286910708)<br><small>with [David Sandalow](/cdr-researcher-census/researchers/david-sandalow-a5000876/), Briana Schmidt, [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/), [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), [Julio Friedmann](/cdr-researcher-census/researchers/julio-friedmann-a5085135/), P. B. Kelemen and 1 more</small> | Mineralization | 38 |
 | 2021 | [Misconceptions and myths surrounding “negative emissions”](https://doi.org/10.1016/j.chempr.2021.10.002)<br><small>with [Christopher W. Jones](/cdr-researcher-census/researchers/christopher-w-jones-a5052807/), Jordi Cabana, Rachel D. Davidson, Sarbajit Banerjee</small> | CDR in general | 3 |

@@ -1,7 +1,7 @@
 ---
 title: "Ali Zavabeti"
 description: "Ali Zavabeti, RMIT University, Australia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 62 by activity, 461 by citations). 200 publications, h-index 56, 10,352 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/ali-zavabeti-a5014874/"
 layout: "researcher"
 pathway: "DAC"

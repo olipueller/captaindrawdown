@@ -1,7 +1,7 @@
 ---
 title: "Shu-Yuan Pan"
 description: "Shu-Yuan Pan, National Taiwan University, Taiwan. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1962 by activity, 76 by citations). 193 publications, h-index 61, 13,935 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/shu-yuan-pan-a5073623/"
 layout: "researcher"
 pathway: "Biochar"

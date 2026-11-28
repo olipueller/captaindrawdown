@@ -1,7 +1,7 @@
 ---
 title: "Florence Schubotz"
 description: "Florence Schubotz, University of Bremen, Germany. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 55 by activity, 144 by citations; Europe rank 29 by activity, 50 by citations). 199 publications, h-index 31, 3,573 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/florence-schubotz-a5072462/"
 layout: "researcher"
 pathway: "Biomass Burial"

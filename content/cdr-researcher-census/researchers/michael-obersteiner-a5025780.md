@@ -1,7 +1,7 @@
 ---
 title: "Michael Obersteiner"
 description: "Michael Obersteiner, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 1596 by activity, 56 by citations; Europe rank 476 by activity, 39 by citations), CDR in general (worldwide rank 98 by activity, 70 by citations; Europe rank 68 by activity, 48 by citations). 678 publications, h-index 115, 54,583 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:08+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/michael-obersteiner-a5025780/"
 layout: "researcher"
 pathway: "CDR in general"

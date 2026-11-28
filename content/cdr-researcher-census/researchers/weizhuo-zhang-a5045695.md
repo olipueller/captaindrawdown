@@ -1,7 +1,7 @@
 ---
 title: "Weizhuo Zhang"
 description: "Weizhuo Zhang, Shenzhen University, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1001 by activity, 40 by citations). 19 publications, h-index 9, 486 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/weizhuo-zhang-a5045695/"
 layout: "researcher"
 pathway: "Biochar"

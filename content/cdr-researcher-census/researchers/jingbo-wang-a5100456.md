@@ -1,7 +1,7 @@
 ---
 title: "Jingbo Wang"
 description: "Jingbo Wang, University of Liverpool, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1011 by activity, 33 by citations; Europe rank 192 by activity, 14 by citations), Ocean CDR (Europe rank 527 by activity, 48 by citations). 82 publications, h-index 20, 1,592 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/jingbo-wang-a5100456/"
 layout: "researcher"
 pathway: "Ocean CDR"

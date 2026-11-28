@@ -1,7 +1,7 @@
 ---
 title: "Stéphanie Grand"
 description: "Stéphanie Grand, University of Lausanne, Switzerland. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 55 by activity, 91 by citations; Europe rank 35 by activity, 59 by citations). 58 publications, h-index 18, 2,881 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/stephanie-grand-a5023581/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

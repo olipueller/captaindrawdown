@@ -1,7 +1,7 @@
 ---
 title: "Allegra Mayer"
 description: "Allegra Mayer, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 9 by activity, 229 by citations). 26 publications, h-index 7, 484 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/allegra-mayer-a5032848/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -47,7 +47,7 @@ robots: "index, follow"
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [The Value of Reversible Carbon Storage in a Zero-Emissions World](https://doi.org/10.1021/acs.est.6c00333)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Jerome Dumortier, [Zeke Hausfather](/cdr-researcher-census/researchers/zeke-hausfather-a5085329/), Eric Slessarev</small> | CDR in general | 3 |
-| 2026 | [A Comprehensive Greenhouse Gas Assessment of Biomass-Based Carbon Dioxide Removal and Storage](https://doi.org/10.2172/3021935)<br><small>with  and 2 more</small> | BECCS; Biochar; Biomass Burial | 1 |
+| 2026 | [A Comprehensive Greenhouse Gas Assessment of Biomass-Based Carbon Dioxide Removal and Storage](https://doi.org/10.2172/3021935) | BECCS; Biochar; Biomass Burial | 1 |
 | 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, Alvin Aui and 72 more</small> | CDR in general | 75 |
 
 ---

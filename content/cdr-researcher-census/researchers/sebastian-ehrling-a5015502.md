@@ -1,7 +1,7 @@
 ---
 title: "Sebastian Ehrling"
 description: "Sebastian Ehrling, 3P Instruments. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 5233 by activity, 62 by citations). 78 publications, h-index 25, 2,224 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/sebastian-ehrling-a5015502/"
 layout: "researcher"
 pathway: "DAC"

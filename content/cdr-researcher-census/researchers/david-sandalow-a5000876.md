@@ -1,7 +1,7 @@
 ---
 title: "David Sandalow"
 description: "David Sandalow, Center on Global Energy Policy, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 376 by activity, 28 by citations). 21 publications, h-index 11, 1,457 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/david-sandalow-a5000876/"
 layout: "researcher"
 pathway: "BECCS"
@@ -43,7 +43,7 @@ robots: "index, follow"
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2021 | [Biomass Carbon Removal and Storage (BiRCS) Roadmap](https://doi.org/10.2172/1763937)<br><small>with [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/), [Julio Friedmann](/cdr-researcher-census/researchers/julio-friedmann-a5085135/), [Roger D. Aines](/cdr-researcher-census/researchers/roger-d-aines-a5055698/), [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/) and 1 more</small> | BECCS; Biomass Burial | 70 |
+| 2021 | [Biomass Carbon Removal and Storage (BiRCS) Roadmap](https://doi.org/10.2172/1763937)<br><small>with [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/), [Julio Friedmann](/cdr-researcher-census/researchers/julio-friedmann-a5085135/), [Roger D. Aines](/cdr-researcher-census/researchers/roger-d-aines-a5055698/), [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/)</small> | BECCS; Biomass Burial | 70 |
 | 2021 | [Carbon Mineralization Roadmap Draft October 2021](https://openalex.org/W4286910708)<br><small>with Briana Schmidt, [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/), [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), [Julio Friedmann](/cdr-researcher-census/researchers/julio-friedmann-a5085135/), P. B. Kelemen, [Roger D. Aines](/cdr-researcher-census/researchers/roger-d-aines-a5055698/) and 1 more</small> | Mineralization | 38 |
 
 ---

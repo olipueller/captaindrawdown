@@ -1,7 +1,7 @@
 ---
 title: "D.W.F. Brilman"
 description: "D.W.F. Brilman, University of Twente, Netherlands. CDR Researcher Census top lists (2026-12): DAC (Europe rank 28 by activity, 52 by citations). 181 publications, h-index 53, 9,518 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/dwf-brilman-a5004982/"
 layout: "researcher"
 pathway: "DAC"

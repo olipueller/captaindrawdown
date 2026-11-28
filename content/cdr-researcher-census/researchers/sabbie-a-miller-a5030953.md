@@ -1,7 +1,7 @@
 ---
 title: "Sabbie A. Miller"
 description: "Sabbie A. Miller, University of California, Davis, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 19 by activity, 3 by citations), Mineralization (worldwide rank 14 by activity, 14 by citations). 108 publications, h-index 36, 11,118 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/sabbie-a-miller-a5030953/"
 layout: "researcher"
 pathway: "Mineralization"

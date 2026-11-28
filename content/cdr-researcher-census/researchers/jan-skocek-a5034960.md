@@ -1,7 +1,7 @@
 ---
 title: "Jan Skoček"
 description: "Jan Skoček, HeidelbergCement (Germany), Germany. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1959 by activity, 28 by citations; Europe rank 381 by activity, 12 by citations). 68 publications, h-index 30, 4,060 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/jan-skocek-a5034960/"
 layout: "researcher"
 pathway: "DAC"

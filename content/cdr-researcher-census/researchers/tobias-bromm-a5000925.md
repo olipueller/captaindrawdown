@@ -1,7 +1,7 @@
 ---
 title: "Tobias Bromm"
 description: "Tobias Bromm, Martin Luther University Halle-Wittenberg, Germany. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 87 by activity, 92 by citations; Europe rank 35 by activity, 28 by citations). 57 publications, h-index 11, 728 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/tobias-bromm-a5000925/"
 layout: "researcher"
 pathway: "Biochar"

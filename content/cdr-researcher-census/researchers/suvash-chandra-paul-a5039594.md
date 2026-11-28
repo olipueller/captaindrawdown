@@ -1,7 +1,7 @@
 ---
 title: "Suvash Chandra Paul"
 description: "Suvash Chandra Paul, International University of Business Agriculture and Technology, Bangladesh. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 94 by activity, 4285 by citations). 117 publications, h-index 39, 8,795 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/suvash-chandra-paul-a5039594/"
 layout: "researcher"
 pathway: "Biochar"

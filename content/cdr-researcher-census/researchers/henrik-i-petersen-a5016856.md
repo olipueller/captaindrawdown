@@ -1,7 +1,7 @@
 ---
 title: "Henrik I. Petersen"
 description: "Henrik I. Petersen, Geological Survey of Denmark and Greenland, Denmark. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 13 by activity, 123 by citations; Europe rank 9 by activity, 34 by citations). 166 publications, h-index 34, 4,305 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/henrik-i-petersen-a5016856/"
 layout: "researcher"
 pathway: "Biochar"

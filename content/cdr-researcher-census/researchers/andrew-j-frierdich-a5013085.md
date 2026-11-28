@@ -1,7 +1,7 @@
 ---
 title: "Andrew J. Frierdich"
 description: "Andrew J. Frierdich, Monash University, Australia. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 100 by activity, 1125 by citations). 67 publications, h-index 25, 1,960 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/andrew-j-frierdich-a5013085/"
 layout: "researcher"
 pathway: "Mineralization"

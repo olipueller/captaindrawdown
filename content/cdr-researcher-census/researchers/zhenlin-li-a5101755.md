@@ -1,7 +1,7 @@
 ---
 title: "Zhenlin Li"
 description: "Zhenlin Li, Hong Kong Polytechnic University, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1002 by activity, 41 by citations). 104 publications, h-index 29, 2,580 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/zhenlin-li-a5101755/"
 layout: "researcher"
 pathway: "Biochar"

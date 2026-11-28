@@ -1,7 +1,7 @@
 ---
 title: "Wim Carton"
 description: "Wim Carton, Lund University, Sweden. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 136 by activity, 6 by citations; Europe rank 93 by activity, 5 by citations). 69 publications, h-index 23, 2,917 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/wim-carton-a5059900/"
 layout: "researcher"
 pathway: "CDR in general"

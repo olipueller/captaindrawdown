@@ -1,7 +1,7 @@
 ---
 title: "Giacomo Grassi"
 description: "Giacomo Grassi, Joint Research Centre, Italy. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 95 by activity, 34 by citations; Europe rank 65 by activity, 27 by citations). 233 publications, h-index 60, 18,635 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/giacomo-grassi-a5015410/"
 layout: "researcher"
 pathway: "CDR in general"

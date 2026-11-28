@@ -1,7 +1,7 @@
 ---
 title: "Kunlei Liu"
 description: "Kunlei Liu, University of Kentucky, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 65 by activity, 1679 by citations). 303 publications, h-index 44, 6,409 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/kunlei-liu-a5055349/"
 layout: "researcher"
 pathway: "DAC"
@@ -50,7 +50,7 @@ robots: "index, follow"
 | 2025 | [A Bench-Scale Demonstration of Direct Air Capture Using an Enhanced Electrochemical System](https://doi.org/10.3390/cleantechnol7020050)<br><small>Clean Technologies · with Jinwen Wang, Adam Berger, Aron Patrick, Ayokunle Omosebi, Tingfei Chen, [Xin Gao](/cdr-researcher-census/researchers/xin-gao-a5102004/)</small> | DAC | 4 |
 | 2024 | [Electrochemical stripping of CO2 from potassium-based salts to facilitate direct air capture](https://doi.org/10.1016/j.electacta.2024.145521)<br><small>Electrochimica Acta · with Emmanuel Ohiomoba, Ayokunle Omosebi, Pom Kharel, [Xin Gao](/cdr-researcher-census/researchers/xin-gao-a5102004/)</small> | DAC | 8 |
 | 2024 | [Optimizing Direct Air Capture Solvents to Minimize Energy Consumption of CO<sub>2</sub> Release in a Carbonate Electrolyzer](https://doi.org/10.1149/2754-2734/ad3928)<br><small>ECS Advances · with [Xin Gao](/cdr-researcher-census/researchers/xin-gao-a5102004/), Aron Patrick, Ayokunle Omosebi</small> | DAC | 5 |
-| 2024 | [Electrochemically Regenerated Solvent for Direct Air Capture with Co-generation of Hydrogen at Bench-scale](https://doi.org/10.2172/2349461)<br><small>with Jinwen Wang, Ayokunle Omosebi, [Xin Gao](/cdr-researcher-census/researchers/xin-gao-a5102004/) and 3 more</small> | DAC | 1 |
+| 2024 | [Electrochemically Regenerated Solvent for Direct Air Capture with Co-generation of Hydrogen at Bench-scale](https://doi.org/10.2172/2349461)<br><small>with Jinwen Wang, Ayokunle Omosebi, [Xin Gao](/cdr-researcher-census/researchers/xin-gao-a5102004/)</small> | DAC | 1 |
 | 2023 | [Micropatterning of alumina tubular membranes via laser carving for enhanced direct air capture](https://doi.org/10.1111/ijac.14390)<br><small>International Journal of Applied Ceramic Technology · with Jinwen Wang, Aron Patrick, Ayokunle Omosebi, Feng Zhu, Jesse Thompson, [Xin Gao](/cdr-researcher-census/researchers/xin-gao-a5102004/)</small> | DAC | 2 |
 | 2022 | [Promoting CO <sub>2</sub> Release from CO <sub>3</sub> <sup>2−</sup> -Containing Solvents during Water Electrolysis for Direct Air Capture](https://doi.org/10.1149/1945-7111/ac5fef)<br><small>Journal of The Electrochemical Society · with [Xin Gao](/cdr-researcher-census/researchers/xin-gao-a5102004/), Ayokunle Omosebi, Roger Perrone</small> | DAC | 10 |
 | 2022 | [Enhanced Depolarized Electro-Membrance System for Direct Capture of Carbon Dioxide from Ambient Air](https://doi.org/10.52202/066314-0047)<br><small>with Ayo Omesebi, Aron Patrick, Emmanuel Ohiomoba, Jesse Thompson, Jinwen Wang, [Xin Gao](/cdr-researcher-census/researchers/xin-gao-a5102004/)</small> | DAC | 0 |

@@ -1,7 +1,7 @@
 ---
 title: "Howard J. Herzog"
 description: "Howard J. Herzog, Massachusetts Institute of Technology, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2354 by activity, 18 by citations). 268 publications, h-index 45, 15,952 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/howard-j-herzog-a5108415/"
 layout: "researcher"
 pathway: "DAC"

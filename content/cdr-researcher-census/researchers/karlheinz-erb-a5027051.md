@@ -1,7 +1,7 @@
 ---
 title: "Karl‐Heinz Erb"
 description: "Karl‐Heinz Erb, BOKU University, Austria. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2371 by activity, 100 by citations). 264 publications, h-index 83, 31,444 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:32+00:00
 url: "/cdr-researcher-census/researchers/karlheinz-erb-a5027051/"
 layout: "researcher"
 pathway: "BECCS"

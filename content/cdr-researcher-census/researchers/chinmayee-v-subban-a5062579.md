@@ -1,7 +1,7 @@
 ---
 title: "Chinmayee V. Subban"
 description: "Chinmayee V. Subban, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 30 by activity, 286 by citations). 61 publications, h-index 14, 912 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/chinmayee-v-subban-a5062579/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -54,8 +54,8 @@ robots: "index, follow"
 | 2025 | [Top-down life cycle assessment protocols for all mineralization-based CO2 removal methods](https://doi.org/10.2139/ssrn.5070948)<br><small>SSRN Electronic Journal (repository) · with Corey Myers, [Hannah Goldstein](/cdr-researcher-census/researchers/hannah-goldstein-a5078253/), [Herbert T. Schaef](/cdr-researcher-census/researchers/herbert-t-schaef-a5038521/), [Jessica Cross](/cdr-researcher-census/researchers/jessica-cross-a5031991/), Matt Villante, [Emily T. Nienhuis](/cdr-researcher-census/researchers/emily-t-nienhuis-a5076183/)</small> | Mineralization | 0 |
 | 2024 | [Mixing and dilution controls on marine CO<sub>2</sub> removal using alkalinity enhancement](https://doi.org/10.1088/1748-9326/ad7521)<br><small>Environmental Research Letters · with Tarang Khangaonkar, [Brendan R. Carter](/cdr-researcher-census/researchers/brendan-r-carter-a5008670/), Carolina Torres Sanchez, Krti Tallam, Lakshitha Premathilake, Lenaïg G. Hemery and 8 more</small> | Ocean CDR | 25 |
 | 2024 | [Maximizing Marine Carbon Removal by Coupling Electrochemical and Biological Methods](https://doi.org/10.1021/acs.estlett.4c00107)<br><small>with Charles F. Hibbeln, Paul Marsh, Peter J. Valdez, Scott Edmundson</small> | Ocean CDR | 11 |
-| 2024 | [Towards Marine Carbon Dioxide Removal (mCDR) Centers of Excellence](https://doi.org/10.2172/2426023)<br><small>with [Jessica Cross](/cdr-researcher-census/researchers/jessica-cross-a5031991/), Christian Meinig, M.R. Pinza, Nichols Ward, Simon Geerlofs and 3 more</small> | Ocean CDR | 3 |
-| 2023 | [Marine carbon dioxide removal (mCDR) test site needs: A joint PNNL-PMEL workshop report](https://doi.org/10.2172/2345755)<br><small>with [Jessica Cross](/cdr-researcher-census/researchers/jessica-cross-a5031991/), Simon Geerlofs, Christian Meinig and 3 more</small> | Ocean CDR | 2 |
+| 2024 | [Towards Marine Carbon Dioxide Removal (mCDR) Centers of Excellence](https://doi.org/10.2172/2426023)<br><small>with [Jessica Cross](/cdr-researcher-census/researchers/jessica-cross-a5031991/), Christian Meinig, M.R. Pinza, Nichols Ward, Simon Geerlofs and 2 more</small> | Ocean CDR | 3 |
+| 2023 | [Marine carbon dioxide removal (mCDR) test site needs: A joint PNNL-PMEL workshop report](https://doi.org/10.2172/2345755)<br><small>with [Jessica Cross](/cdr-researcher-census/researchers/jessica-cross-a5031991/), Simon Geerlofs, Christian Meinig</small> | Ocean CDR | 2 |
 | 2022 | [Optimizing biological carbon uptake by regulating carbonate-bicarbonate equilibrium](https://doi.org/10.2172/1988300)<br><small>with Christopher R. Myers, Charles F. Hibbeln, Scott Edmundson</small> | Ocean CDR | 0 |
 
 ---

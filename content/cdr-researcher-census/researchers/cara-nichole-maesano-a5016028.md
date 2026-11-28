@@ -1,7 +1,7 @@
 ---
 title: "Cara Nichole Maesano"
 description: "Cara Nichole Maesano, Rocky Mountain Institute, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1012 by activity, 58 by citations), Enhanced Weathering (worldwide rank 407 by activity, 83 by citations). 56 publications, h-index 22, 2,051 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:20:09+00:00
+date: 2026-11-28T23:25:33+00:00
 url: "/cdr-researcher-census/researchers/cara-nichole-maesano-a5016028/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
