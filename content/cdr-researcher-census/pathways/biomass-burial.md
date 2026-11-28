@@ -1,14 +1,14 @@
 ---
 title: "Research on biomass burial"
-description: "113 scientific works on storing biomass or bio-oil without burning it since 2010, by 424 researchers: growth per year, kind of work, evidence and funders."
+description: "113 scientific works on storing biomass or bio-oil without burning it since 2010, by 415 researchers: growth per year, kind of work, evidence and funders."
 url: "/cdr-researcher-census/pathways/biomass-burial/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--biomass-burial" aria-hidden="true"></span>Biomass burial</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **113 scientific works** on storing biomass or bio-oil without burning it published since 2010, written by **424 researchers**. A work counts when biomass burial is its subject, judged from title and abstract ([method](/cdr-researcher-census/method/)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<span class="cd-pwchip"><span class="cd-pw cd-pw--biomass-burial" aria-hidden="true"></span>Biomass burial</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **113 scientific works** on storing biomass or bio-oil without burning it published since 2010, written by **415 researchers**. A work counts when biomass burial is its subject, judged from title and abstract ([method](/cdr-researcher-census/method/)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
 
 - **26** works in 2025, **0** in 2020
 - **32** works in 2026 up to 28 Nov
-- **116** researchers publishing in 2025, **108** of them with their first work in the field
+- **111** researchers publishing in 2025, **104** of them with their first work in the field
 
 ## Works per year
 
@@ -18,7 +18,7 @@ url: "/cdr-researcher-census/pathways/biomass-burial/"
 
 ## Researchers
 
-116 researchers published on biomass burial in 2025; 108 of them had not published in the field before. In 2020 it was 0 researchers.
+111 researchers published on biomass burial in 2025; 104 of them had not published in the field before. In 2020 it was 0 researchers.
 
 ![Researchers publishing per year on biomass burial](/charts/pathways/biomass-burial-researchers-per-year.png)
 
@@ -66,8 +66,8 @@ What the 77 works with an abstract are about, by variant of the method.
 | European Commission | 4 |
 | Grantham Foundation for the Protection of the Environment | 4 |
 | National Oceanic and Atmospheric Administration | 3 |
-| National Institute of Standards and Technology | 3 |
 | Climate Program Office | 3 |
+| National Institute of Standards and Technology | 3 |
 
 ## More
 

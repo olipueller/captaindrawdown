@@ -1,14 +1,14 @@
 ---
 title: "Research on carbon removal across methods"
-description: "1,255 scientific works on carbon removal as a whole: portfolios, policy, verification, markets since 2010, by 2,854 researchers: growth per year, kind of work, evidence and funders."
+description: "1,255 scientific works on carbon removal as a whole: portfolios, policy, verification, markets since 2010, by 2,787 researchers: growth per year, kind of work, evidence and funders."
 url: "/cdr-researcher-census/pathways/cross-cutting-cdr/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--cross-cutting-cdr" aria-hidden="true"></span>Cross-cutting</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **1,255 scientific works** on carbon removal as a whole: portfolios, policy, verification, markets published since 2010, written by **2,854 researchers**. A work counts when carbon removal across methods is its subject, judged from title and abstract ([method](/cdr-researcher-census/method/)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<span class="cd-pwchip"><span class="cd-pw cd-pw--cross-cutting-cdr" aria-hidden="true"></span>Cross-cutting</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **1,255 scientific works** on carbon removal as a whole: portfolios, policy, verification, markets published since 2010, written by **2,787 researchers**. A work counts when carbon removal across methods is its subject, judged from title and abstract ([method](/cdr-researcher-census/method/)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
 
 - **219** works in 2025, **64** in 2020 (factor ×3.4)
 - **267** works in 2026 up to 28 Nov
-- **630** researchers publishing in 2025, **422** of them with their first work in the field
+- **614** researchers publishing in 2025, **407** of them with their first work in the field
 
 ## Works per year
 
@@ -18,7 +18,7 @@ url: "/cdr-researcher-census/pathways/cross-cutting-cdr/"
 
 ## Researchers
 
-630 researchers published on carbon removal across methods in 2025; 422 of them had not published in the field before. In 2020 it was 192 researchers.
+614 researchers published on carbon removal across methods in 2025; 407 of them had not published in the field before. In 2020 it was 189 researchers.
 
 ![Researchers publishing per year on carbon removal across methods](/charts/pathways/cross-cutting-cdr-researchers-per-year.png)
 

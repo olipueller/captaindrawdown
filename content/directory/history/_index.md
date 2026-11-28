@@ -80,19 +80,19 @@ Read it as: where do the likely-dead companies sit by size? Micro firms going qu
 
 ## How the research workforce forms and turns over
 
-The charts above track companies; this section tracks people, the researchers in my [CDR Researcher Census](/cdr-researcher-census/). Each researcher is placed, year by year, above the line when they published a CDR-relevant paper that year (active) and below it when they did not (dormant, split by whether they published the year before). The top envelope is the working research workforce each year; the pool below is the accumulation of one-paper-and-gone researchers. New entrants join at the base of the active band (teal block, no incoming ribbon).
+The charts above track companies; this section tracks people, the researchers behind the works my [CDR Researcher Census](/cdr-researcher-census/) counts. Each researcher is placed, year by year, above the line when they published a counted work that year (active) and below it when they did not (dormant, split by whether they published the year before). The top envelope is the research community at work each year; the pool below collects everyone who published earlier and not in that year. New entrants join at the base of the active band (teal block, no incoming ribbon). The charts start in 2010 and end with the last complete year.
 
 **Researchers publishing per pathway since 2010.** Everyone who is an author of a work counted for the pathway in that year. Many publish once and move on, so each point is the working community of one year and not a cumulative headcount.
 
 ![Researchers publishing per year by pathway since 2010](/charts/pathways/all-researchers-per-year.png)
 
-**All pathways combined.** The active workforce roughly tripled from 2021 to 2025 while the dormant pool grew faster underneath. The current active workforce per pathway is on the [census page](/cdr-researcher-census/). The flow charts count the 18,183 researchers with a counted paper in 2021 to 2025; the census lists 25,050. Nearly all the others (6,863) published their first counted paper after 2025, in a year the charts leave out because it is not complete.
+**All pathways combined.** 247 researchers published a counted work in 2010, 1,659 in 2020 and 7,906 in 2025. Of the 22,729 who published one between 2010 and 2025, 14,823 did not publish in 2025. The researchers at work in the last complete year, pathway by pathway, are on the [census page](/cdr-researcher-census/). The census lists 25,050 researchers, everyone with a counted work since 2021. 6,961 of them published their first counted work after 2025, in a year the charts leave out because it is not complete. 4,560 researchers in the charts published only before 2021 and are not listed.
 
 ![Researcher trajectories, all pathways](/charts/census-trajectory-all.png)
 
 ### By pathway
 
-The same view, one pathway at a time. Younger pathways (enhanced weathering, ocean CDR) show a steep active band over a shallow dormant floor; the broad ones (biochar, cross-cutting CDR) carry a much deeper pool of past one-time contributors.
+The same view, one pathway at a time; a researcher who works on two pathways appears in both. The share of a pathway's researchers since 2010 who published in 2025 runs from 24 % (BECCS) to 47 % (ocean CDR).
 
 **Cross-cutting CDR**
 

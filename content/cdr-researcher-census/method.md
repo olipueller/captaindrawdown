@@ -47,6 +47,10 @@ Soil carbon through management and forests, peatland and blue carbon are classif
 
 Articles, reviews, preprints, theses, book chapters, reports and conference papers. Datasets, code archives, supplements, comments, corrections and editorials are not works. Meeting abstracts are not works either. A preprint and its journal version are one work, matched by DOI or title.
 
+## Who is a researcher
+
+Every author of a counted work, in the year of that work; a preprint and its journal version count in the year of the published version. Author records that belong to the same person count once, and organisations that appear as authors are left out. The pathway pages, the flow charts on the [history page](/directory/history/) and the chart of active researchers on the [census page](/cdr-researcher-census/) all use this one count.
+
 ## What is read out of each abstract
 
 For every core work with an abstract, the strong model also notes the main kind of work (field trial, laboratory, model, assessment, policy, review), the strongest evidence on the removal that the work itself reports, and the variant of the method. The pathway pages show these as shares per period. One such label is weak evidence, an abstract advertises its results; the shares over many works are the measure. Read twice by the same model, 850 works got the same kind of work in 96 % and the same evidence class in 94 % of cases.
