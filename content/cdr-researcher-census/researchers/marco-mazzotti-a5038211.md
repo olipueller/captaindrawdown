@@ -1,7 +1,7 @@
 ---
 title: "Marco Mazzotti"
-description: "Marco Mazzotti, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 116 by activity, 3 by citations; Europe rank 75 by activity, 3 by citations), DAC (worldwide rank 12 by activity, 25 by citations; Europe rank 10 by activity, 18 by citations). 657 publications, h-index 89, 31,177 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Marco Mazzotti, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 123 by activity, 1 by citations; Europe rank 83 by activity, 1 by citations), DAC (worldwide rank 10 by activity, 18 by citations; Europe rank 4 by activity, 4 by citations), Mineralization (worldwide rank 1353 by activity, 32 by citations; Europe rank 258 by activity, 13 by citations), Cross-cutting CDR (worldwide rank 151 by activity, 20 by citations; Europe rank 101 by activity, 17 by citations). 657 publications, h-index 89, 31,177 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/marco-mazzotti-a5038211/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,8 +29,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>ETH Zurich</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 116 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 3 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 75 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 3 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 12 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 25 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 10 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 18 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 123 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 1 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 83 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 1 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 10 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 18 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 4 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 4 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1353 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 32 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 258 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 13 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 151 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 20 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 101 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 17 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>89</td></tr>
   <tr><th>Citations</th><td>31,177</td></tr>

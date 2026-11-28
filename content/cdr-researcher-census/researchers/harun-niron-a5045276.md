@@ -1,7 +1,7 @@
 ---
 title: "Harun Niron"
-description: "Harun Niron, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 7 by activity, 96 by citations; Europe rank 5 by activity, 67 by citations). 50 publications, h-index 9, 374 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Harun Niron, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 6 by activity, 78 by citations; Europe rank 4 by activity, 56 by citations), Mineralization (Europe rank 28 by activity, 154 by citations). 50 publications, h-index 9, 374 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/harun-niron-a5045276/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Antwerp</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 7 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 96 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 5 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 67 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 6 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 78 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 4 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 56 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>Europe: rank 28 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 154 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>9</td></tr>
   <tr><th>Citations</th><td>374</td></tr>

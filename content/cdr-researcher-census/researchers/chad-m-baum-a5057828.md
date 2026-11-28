@@ -1,7 +1,7 @@
 ---
 title: "Chad M. Baum"
-description: "Chad M. Baum, Aarhus University, Denmark. CDR Researcher Census top lists (2026-11.5): Cross-cutting CDR (worldwide rank 25 by activity, 86 by citations; Europe rank 15 by activity, 64 by citations), DAC (worldwide rank 24 by activity, 92 by citations; Europe rank 17 by activity, 44 by citations). 85 publications, h-index 26, 1,980 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Chad M. Baum, Aarhus University, Denmark. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 3 by activity, 3 by citations; Europe rank 2 by activity, 2 by citations). 85 publications, h-index 26, 1,980 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/chad-m-baum-a5057828/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,8 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Aarhus University</td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 25 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 86 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 15 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 64 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 24 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 92 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 17 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 44 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 3 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 3 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 2 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 2 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>26</td></tr>
   <tr><th>Citations</th><td>1,980</td></tr>

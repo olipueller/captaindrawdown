@@ -1,7 +1,7 @@
 ---
 title: "Kaiyu Wang"
-description: "Kaiyu Wang, Chinese Academy of Sciences, China. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 4422 by activity, 79 by citations). 62 publications, h-index 18, 2,212 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Kaiyu Wang, Chinese Academy of Sciences, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 763 by activity, 4 by citations). 62 publications, h-index 18, 2,212 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/kaiyu-wang-a5100626/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Chinese Academy of Sciences</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 4422 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 79 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 763 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 4 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>18</td></tr>
   <tr><th>Citations</th><td>2,212</td></tr>

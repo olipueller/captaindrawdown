@@ -1,7 +1,7 @@
 ---
 title: "Colin E. Snape"
-description: "Colin E. Snape, University of Nottingham, United Kingdom. CDR Researcher Census top lists (2026-11.5): Biochar (Europe rank 41 by activity, 156 by citations). 557 publications, h-index 76, 20,630 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Colin E. Snape, University of Nottingham, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 99 by activity, 502 by citations; Europe rank 38 by activity, 91 by citations). 557 publications, h-index 76, 20,630 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/colin-e-snape-a5038069/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Nottingham</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>Europe: rank 41 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 156 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 99 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 502 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 38 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 91 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>76</td></tr>
   <tr><th>Citations</th><td>20,630</td></tr>

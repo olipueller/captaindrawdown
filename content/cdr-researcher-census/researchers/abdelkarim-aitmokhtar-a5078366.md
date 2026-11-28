@@ -1,7 +1,7 @@
 ---
 title: "Abdelkarim Aït‐Mokhtar"
-description: "Abdelkarim Aït‐Mokhtar, Centre National de la Recherche Scientifique, France. 233 publications, h-index 42, 5,081 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Abdelkarim Aït‐Mokhtar, Centre National de la Recherche Scientifique, France. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 160 by activity, 89 by citations; Europe rank 30 by activity, 31 by citations). 233 publications, h-index 42, 5,081 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/abdelkarim-aitmokhtar-a5078366/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Centre National de la Recherche Scientifique</td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 160 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 89 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 30 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 31 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>42</td></tr>
   <tr><th>Citations</th><td>5,081</td></tr>

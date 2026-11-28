@@ -1,7 +1,7 @@
 ---
 title: "Cornelia Rosu"
-description: "Cornelia Rosu, Georgia Institute of Technology, United States. 37 publications, h-index 14, 962 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Cornelia Rosu, Georgia Institute of Technology, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 831 by activity, 67 by citations). 37 publications, h-index 14, 962 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/cornelia-rosu-a5018108/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Georgia Institute of Technology</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 831 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 67 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>14</td></tr>
   <tr><th>Citations</th><td>962</td></tr>

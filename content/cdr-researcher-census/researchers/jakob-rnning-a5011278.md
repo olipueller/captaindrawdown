@@ -1,7 +1,7 @@
 ---
 title: "Jakob Rønning"
-description: "Jakob Rønning, University of Southern Denmark, Denmark. CDR Researcher Census top lists (2026-11.5): Ocean CDR (Europe rank 101 by activity, 45 by citations). 10 publications, h-index 3, 165 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Jakob Rønning, University of Southern Denmark, Denmark. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 356 by activity, 72 by citations; Europe rank 153 by activity, 32 by citations). 10 publications, h-index 3, 165 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/jakob-rnning-a5011278/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Southern Denmark</td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>Europe: rank 101 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 45 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 356 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 72 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 153 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 32 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>3</td></tr>
   <tr><th>Citations</th><td>165</td></tr>

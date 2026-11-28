@@ -1,7 +1,7 @@
 ---
 title: "Annette Cowie"
-description: "Annette Cowie, University of New England, United States. CDR Researcher Census top lists (2026-11.5): Biochar (worldwide rank 117 by activity, 9 by citations). 285 publications, h-index 69, 23,571 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Annette Cowie, University of New England, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 86 by activity, 3 by citations). 285 publications, h-index 69, 23,571 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/annette-cowie-a5018651/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of New England</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 117 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 9 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 86 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 3 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>69</td></tr>
   <tr><th>Citations</th><td>23,571</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Sibel Eker"
-description: "Sibel Eker, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 4895 by activity, 67 by citations; Europe rank 1326 by activity, 48 by citations). 119 publications, h-index 22, 1,794 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Sibel Eker, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 2012 by activity, 63 by citations; Europe rank 576 by activity, 43 by citations). 119 publications, h-index 22, 1,794 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/sibel-eker-a5013637/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>International Institute for Applied Systems Analysis</td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 4895 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 67 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 1326 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 48 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 2012 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 63 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 576 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 43 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>22</td></tr>
   <tr><th>Citations</th><td>1,794</td></tr>

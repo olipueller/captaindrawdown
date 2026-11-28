@@ -1,7 +1,7 @@
 ---
 title: "Martin Meiller"
-description: "Martin Meiller, Fraunhofer Institute for Environmental, Safety and Energy Technology UMSICHT, Germany. 50 publications, h-index 7, 142 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Martin Meiller, Fraunhofer Institute for Environmental, Safety and Energy Technology UMSICHT, Germany. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 22 by activity, 1948 by citations; Europe rank 16 by activity, 832 by citations). 50 publications, h-index 7, 142 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/martin-meiller-a5032272/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Fraunhofer Institute for Environmental, Safety and Energy Technology UMSICHT</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 22 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 1948 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 16 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 832 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>7</td></tr>
   <tr><th>Citations</th><td>142</td></tr>

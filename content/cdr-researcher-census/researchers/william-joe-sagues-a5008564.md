@@ -1,7 +1,7 @@
 ---
 title: "William Joe Sagues"
-description: "William Joe Sagues, North Carolina State University, United States. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 21 by activity, 255 by citations). 60 publications, h-index 19, 1,431 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "William Joe Sagues, North Carolina State University, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 1 by activity, 157 by citations), Biomass Burial (worldwide rank 11 by activity, 19 by citations). 60 publications, h-index 19, 1,431 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/william-joe-sagues-a5008564/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>North Carolina State University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 21 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 255 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 1 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 157 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 11 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 19 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>19</td></tr>
   <tr><th>Citations</th><td>1,431</td></tr>

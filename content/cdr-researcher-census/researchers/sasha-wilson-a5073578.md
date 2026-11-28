@@ -1,7 +1,7 @@
 ---
 title: "Sasha Wilson"
-description: "Sasha Wilson, University of Alberta, Canada. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 18 by activity, 54 by citations). 175 publications, h-index 37, 4,470 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Sasha Wilson, University of Alberta, Canada. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 2 by activity, 8 by citations). 175 publications, h-index 37, 4,470 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/sasha-wilson-a5073578/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Alberta</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 18 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 54 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 2 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 8 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>37</td></tr>
   <tr><th>Citations</th><td>4,470</td></tr>

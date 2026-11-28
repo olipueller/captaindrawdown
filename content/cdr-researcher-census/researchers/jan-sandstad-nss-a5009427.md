@@ -1,7 +1,7 @@
 ---
 title: "Jan Sandstad Næss"
-description: "Jan Sandstad Næss, Norwegian University of Science and Technology, Norway. 38 publications, h-index 11, 781 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Jan Sandstad Næss, Norwegian University of Science and Technology, Norway. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 320 by activity, 85 by citations; Europe rank 177 by activity, 49 by citations). 38 publications, h-index 11, 781 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/jan-sandstad-nss-a5009427/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Norwegian University of Science and Technology</td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 320 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 85 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 177 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 49 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>11</td></tr>
   <tr><th>Citations</th><td>781</td></tr>

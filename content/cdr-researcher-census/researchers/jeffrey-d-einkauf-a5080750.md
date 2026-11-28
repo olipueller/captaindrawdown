@@ -1,7 +1,7 @@
 ---
 title: "Jeffrey D. Einkauf"
-description: "Jeffrey D. Einkauf, Oak Ridge National Laboratory, United States. 122 publications, h-index 13, 618 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Jeffrey D. Einkauf, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 68 by activity, 723 by citations). 122 publications, h-index 13, 618 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/jeffrey-d-einkauf-a5080750/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Oak Ridge National Laboratory</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 68 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 723 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>13</td></tr>
   <tr><th>Citations</th><td>618</td></tr>

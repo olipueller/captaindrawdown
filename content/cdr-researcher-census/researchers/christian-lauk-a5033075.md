@@ -1,7 +1,7 @@
 ---
 title: "Christian Lauk"
-description: "Christian Lauk, BOKU University, Austria. 88 publications, h-index 33, 8,042 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Christian Lauk, BOKU University, Austria. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 363 by activity, 89 by citations; Europe rank 141 by activity, 23 by citations). 88 publications, h-index 33, 8,042 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/christian-lauk-a5033075/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>BOKU University</td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 363 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 89 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 141 <a href="/data/researchers/biomass-burial/#most-active-europe-top-50">by activity</a>, rank 23 <a href="/data/researchers/biomass-burial/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>33</td></tr>
   <tr><th>Citations</th><td>8,042</td></tr>

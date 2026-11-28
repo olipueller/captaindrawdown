@@ -1,7 +1,7 @@
 ---
 title: "Francesco Cherubini"
-description: "Francesco Cherubini, Norwegian University of Science and Technology, Norway. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 176 by activity, 33 by citations; Europe rank 115 by activity, 13 by citations). 216 publications, h-index 67, 17,441 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Francesco Cherubini, Norwegian University of Science and Technology, Norway. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 372 by activity, 15 by citations; Europe rank 145 by activity, 9 by citations), BECCS (worldwide rank 265 by activity, 55 by citations; Europe rank 154 by activity, 30 by citations). 216 publications, h-index 67, 17,441 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/francesco-cherubini-a5074207/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Norwegian University of Science and Technology</td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 176 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 33 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 115 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 13 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 372 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 15 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 145 <a href="/data/researchers/biomass-burial/#most-active-europe-top-50">by activity</a>, rank 9 <a href="/data/researchers/biomass-burial/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 265 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 55 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 154 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 30 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>67</td></tr>
   <tr><th>Citations</th><td>17,441</td></tr>

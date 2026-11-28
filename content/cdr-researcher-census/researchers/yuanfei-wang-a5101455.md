@@ -1,7 +1,7 @@
 ---
 title: "Yuanfei Wang"
-description: "Yuanfei Wang, Qingdao University, China. CDR Researcher Census top lists (2026-11.5): Biochar (worldwide rank 52 by activity, 2987 by citations). 143 publications, h-index 34, 3,708 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Yuanfei Wang, Qingdao University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 43 by activity, 1122 by citations). 143 publications, h-index 34, 3,708 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/yuanfei-wang-a5101455/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Qingdao University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 52 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 2987 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 43 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 1122 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>34</td></tr>
   <tr><th>Citations</th><td>3,708</td></tr>

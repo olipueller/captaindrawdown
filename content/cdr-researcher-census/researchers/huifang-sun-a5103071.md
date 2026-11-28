@@ -1,7 +1,7 @@
 ---
 title: "Huifang Sun"
-description: "Huifang Sun, South Central Minzu University, China. 185 publications, h-index 39, 5,922 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Huifang Sun, South Central Minzu University, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 79 by activity, 925 by citations). 185 publications, h-index 39, 5,922 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/huifang-sun-a5103071/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>South Central Minzu University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 79 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 925 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>39</td></tr>
   <tr><th>Citations</th><td>5,922</td></tr>

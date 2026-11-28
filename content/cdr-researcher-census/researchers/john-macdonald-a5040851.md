@@ -1,7 +1,7 @@
 ---
 title: "John MacDonald"
-description: "John MacDonald, University of Glasgow, United Kingdom. 155 publications, h-index 18, 821 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "John MacDonald, University of Glasgow, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 30 by activity, 87 by citations; Europe rank 7 by activity, 29 by citations). 155 publications, h-index 18, 821 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/john-macdonald-a5040851/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Glasgow</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 30 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 87 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 7 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 29 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>18</td></tr>
   <tr><th>Citations</th><td>821</td></tr>

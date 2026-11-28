@@ -1,7 +1,7 @@
 ---
 title: "Mark W. Langley"
-description: "Mark W. Langley, University of Michigan, United States. 10 publications, h-index 5, 77 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Mark W. Langley, University of Michigan, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 67 by activity, 1957 by citations). 10 publications, h-index 5, 77 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/mark-w-langley-a5013641/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Michigan</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 67 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 1957 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>5</td></tr>
   <tr><th>Citations</th><td>77</td></tr>

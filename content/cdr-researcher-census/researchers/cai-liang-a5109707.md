@@ -1,7 +1,7 @@
 ---
 title: "Cai Liang"
-description: "Cai Liang, Southeast University, China. 156 publications, h-index 24, 2,058 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Cai Liang, Southeast University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 94 by activity, 806 by citations). 156 publications, h-index 24, 2,058 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/cai-liang-a5109707/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Southeast University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 94 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 806 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>24</td></tr>
   <tr><th>Citations</th><td>2,058</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Jufeng Zheng"
-description: "Jufeng Zheng, Nanjing Agricultural University, China. CDR Researcher Census top lists (2026-11.5): Biochar (worldwide rank 18 by activity, 294 by citations). 136 publications, h-index 49, 8,347 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Jufeng Zheng, Nanjing Agricultural University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 14 by activity, 113 by citations). 136 publications, h-index 49, 8,347 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/jufeng-zheng-a5100736/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Nanjing Agricultural University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 18 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 294 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 14 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 113 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>49</td></tr>
   <tr><th>Citations</th><td>8,347</td></tr>

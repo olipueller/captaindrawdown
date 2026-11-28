@@ -1,7 +1,7 @@
 ---
 title: "Christina Larkin"
-description: "Christina Larkin, InPlanet GmbH, Germany. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 74 by activity, 115 by citations). 27 publications, h-index 10, 690 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Christina Larkin, InPlanet GmbH, Germany. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 204 by activity, 92 by citations). 27 publications, h-index 10, 690 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/christina-larkin-a5074798/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>InPlanet GmbH</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 74 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 115 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 204 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 92 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>10</td></tr>
   <tr><th>Citations</th><td>690</td></tr>

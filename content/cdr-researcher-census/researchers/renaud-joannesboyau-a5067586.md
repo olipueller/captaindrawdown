@@ -1,7 +1,7 @@
 ---
 title: "Renaud Joannes‐Boyau"
-description: "Renaud Joannes‐Boyau, Southern Cross University, Australia. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 548 by activity, 73 by citations). 186 publications, h-index 31, 4,464 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Renaud Joannes‐Boyau, Southern Cross University, Australia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 648 by activity, 50 by citations). 186 publications, h-index 31, 4,464 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/renaud-joannesboyau-a5067586/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Southern Cross University</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 548 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 73 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 648 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 50 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>31</td></tr>
   <tr><th>Citations</th><td>4,464</td></tr>

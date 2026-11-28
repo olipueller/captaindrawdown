@@ -1,7 +1,7 @@
 ---
 title: "Steven A. Banwart"
-description: "Steven A. Banwart, University of Leeds, United Kingdom. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 220 by activity, 11 by citations; Europe rank 116 by activity, 9 by citations). 281 publications, h-index 70, 15,220 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Steven A. Banwart, University of Leeds, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 124 by activity, 6 by citations; Europe rank 67 by activity, 4 by citations). 281 publications, h-index 70, 15,220 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/steven-a-banwart-a5021505/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Leeds</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 220 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 11 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 116 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 9 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 124 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 6 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 67 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 4 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>70</td></tr>
   <tr><th>Citations</th><td>15,220</td></tr>

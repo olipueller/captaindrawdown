@@ -1,7 +1,7 @@
 ---
 title: "Mohammad Sadr"
-description: "Mohammad Sadr, Helmholtz Centre for Environmental Research, Germany. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 28 by activity, 918 by citations; Europe rank 18 by activity, 386 by citations). 13 publications, h-index 6, 77 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Mohammad Sadr, Helmholtz Centre for Environmental Research, Germany. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 48 by activity, 599 by citations; Europe rank 34 by activity, 288 by citations). 13 publications, h-index 6, 77 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/mohammad-sadr-a5038945/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Helmholtz Centre for Environmental Research</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 28 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 918 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 18 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 386 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 48 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 599 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 34 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 288 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>6</td></tr>
   <tr><th>Citations</th><td>77</td></tr>

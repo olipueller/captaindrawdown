@@ -1,7 +1,7 @@
 ---
 title: "Hancheng Dai"
-description: "Hancheng Dai, Peking University, China. 156 publications, h-index 57, 10,303 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Hancheng Dai, Peking University, China. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 1084 by activity, 79 by citations). 156 publications, h-index 57, 10,303 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/hancheng-dai-a5076104/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Peking University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 1084 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 79 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>57</td></tr>
   <tr><th>Citations</th><td>10,303</td></tr>

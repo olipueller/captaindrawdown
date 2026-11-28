@@ -1,7 +1,7 @@
 ---
 title: "Thomas Jusselme"
-description: "Thomas Jusselme, HES-SO University of Applied Sciences and Arts Western Switzerland, Switzerland. 90 publications, h-index 19, 1,138 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Thomas Jusselme, HES-SO University of Applied Sciences and Arts Western Switzerland, Switzerland. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 45 by activity, 117 by citations; Europe rank 21 by activity, 32 by citations). 90 publications, h-index 19, 1,138 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/thomas-jusselme-a5065368/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>HES-SO University of Applied Sciences and Arts Western Switzerland</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 45 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 117 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 21 <a href="/data/researchers/biomass-burial/#most-active-europe-top-50">by activity</a>, rank 32 <a href="/data/researchers/biomass-burial/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>19</td></tr>
   <tr><th>Citations</th><td>1,138</td></tr>

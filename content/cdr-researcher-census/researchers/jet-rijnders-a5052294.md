@@ -1,7 +1,7 @@
 ---
 title: "Jet Rijnders"
-description: "Jet Rijnders, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 28 by activity, 39 by citations; Europe rank 19 by activity, 30 by citations). 34 publications, h-index 10, 451 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Jet Rijnders, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 18 by activity, 37 by citations; Europe rank 11 by activity, 28 by citations). 34 publications, h-index 10, 451 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/jet-rijnders-a5052294/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Antwerp</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 28 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 39 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 19 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 30 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 18 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 37 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 11 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 28 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>10</td></tr>
   <tr><th>Citations</th><td>451</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Serena De Marco"
-description: "Serena De Marco, Politecnico di Milano, Italy. 8 publications, h-index 5, 206 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Serena De Marco, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12): Ocean CDR (Europe rank 217 by activity, 45 by citations). 8 publications, h-index 5, 206 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/serena-de-marco-a5004353/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Politecnico di Milano</td></tr>
   <tr><th>Country</th><td>Italy</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>Europe: rank 217 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 45 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>5</td></tr>
   <tr><th>Citations</th><td>206</td></tr>

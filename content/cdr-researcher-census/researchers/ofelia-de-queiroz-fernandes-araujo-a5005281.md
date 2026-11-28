@@ -1,7 +1,7 @@
 ---
 title: "Ofélia de Queiroz Fernandes Araújo"
-description: "Ofélia de Queiroz Fernandes Araújo, Universidade Federal do Rio de Janeiro, Brazil. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 45 by activity, 174 by citations). 221 publications, h-index 36, 3,802 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Ofélia de Queiroz Fernandes Araújo, Universidade Federal do Rio de Janeiro, Brazil. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 44 by activity, 124 by citations). 221 publications, h-index 36, 3,802 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/ofelia-de-queiroz-fernandes-araujo-a5005281/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Universidade Federal do Rio de Janeiro</td></tr>
   <tr><th>Country</th><td>Brazil</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 45 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 174 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 44 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 124 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>36</td></tr>
   <tr><th>Citations</th><td>3,802</td></tr>

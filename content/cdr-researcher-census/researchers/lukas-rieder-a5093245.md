@@ -1,7 +1,7 @@
 ---
 title: "Lukas Rieder"
-description: "Lukas Rieder, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 54 by activity, 270 by citations; Europe rank 39 by activity, 123 by citations). 19 publications, h-index 5, 80 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Lukas Rieder, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 42 by activity, 193 by citations; Europe rank 26 by activity, 101 by citations). 19 publications, h-index 5, 80 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/lukas-rieder-a5093245/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Universität Hamburg</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 54 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 270 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 39 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 123 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 42 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 193 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 26 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 101 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>5</td></tr>
   <tr><th>Citations</th><td>80</td></tr>

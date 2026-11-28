@@ -1,7 +1,7 @@
 ---
 title: "Stefan Grönkvist"
-description: "Stefan Grönkvist, KTH Royal Institute of Technology, Sweden. 81 publications, h-index 22, 2,768 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Stefan Grönkvist, KTH Royal Institute of Technology, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 201 by activity, 88 by citations; Europe rank 125 by activity, 50 by citations). 81 publications, h-index 22, 2,768 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/stefan-gronkvist-a5027184/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>KTH Royal Institute of Technology</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 201 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 88 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 125 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 50 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>22</td></tr>
   <tr><th>Citations</th><td>2,768</td></tr>

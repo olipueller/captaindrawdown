@@ -1,7 +1,7 @@
 ---
 title: "Paul N. Nelson"
-description: "Paul N. Nelson, James Cook University, Australia. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 876 by activity, 79 by citations). 195 publications, h-index 42, 8,193 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Paul N. Nelson, James Cook University, Australia. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 516 by activity, 47 by citations). 195 publications, h-index 42, 8,193 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/paul-n-nelson-a5042039/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>James Cook University</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 876 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 79 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 516 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 47 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>42</td></tr>
   <tr><th>Citations</th><td>8,193</td></tr>

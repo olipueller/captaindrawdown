@@ -1,7 +1,7 @@
 ---
 title: "Andrés F. Clarens"
-description: "Andrés F. Clarens, University of Virginia, United States. 153 publications, h-index 36, 5,656 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Andrés F. Clarens, University of Virginia, United States. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 118 by activity, 52 by citations). 153 publications, h-index 36, 5,656 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/andres-f-clarens-a5019693/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Virginia</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 118 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 52 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>36</td></tr>
   <tr><th>Citations</th><td>5,656</td></tr>

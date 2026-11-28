@@ -1,7 +1,7 @@
 ---
 title: "Filip Johnsson"
-description: "Filip Johnsson, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 145 by activity, 76 by citations; Europe rank 94 by activity, 27 by citations). 578 publications, h-index 74, 18,436 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Filip Johnsson, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 12 by activity, 20 by citations; Europe rank 10 by activity, 12 by citations). 578 publications, h-index 74, 18,436 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/filip-johnsson-a5027528/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Chalmers University of Technology</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 145 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 76 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 94 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 27 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 12 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 20 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 10 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 12 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>74</td></tr>
   <tr><th>Citations</th><td>18,436</td></tr>

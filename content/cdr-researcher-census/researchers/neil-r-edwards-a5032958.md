@@ -1,7 +1,7 @@
 ---
 title: "Neil R. Edwards"
-description: "Neil R. Edwards, The Open University, United Kingdom. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 415 by activity, 20 by citations; Europe rank 189 by activity, 17 by citations). 190 publications, h-index 51, 10,612 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Neil R. Edwards, The Open University, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 260 by activity, 31 by citations; Europe rank 133 by activity, 23 by citations). 190 publications, h-index 51, 10,612 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/neil-r-edwards-a5032958/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>The Open University</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 415 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 20 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 189 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 17 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 260 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 31 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 133 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 23 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>51</td></tr>
   <tr><th>Citations</th><td>10,612</td></tr>

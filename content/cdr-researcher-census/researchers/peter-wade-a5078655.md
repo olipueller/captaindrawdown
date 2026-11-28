@@ -1,7 +1,7 @@
 ---
 title: "Peter Wade"
-description: "Peter Wade, UNDO Carbon Ltd, United Kingdom. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 621 by activity, 33 by citations; Europe rank 268 by activity, 25 by citations). 11 publications, h-index 7, 1,998 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Peter Wade, UNDO Carbon Ltd, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 415 by activity, 25 by citations; Europe rank 187 by activity, 17 by citations). 11 publications, h-index 7, 1,998 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/peter-wade-a5078655/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>UNDO Carbon Ltd</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 621 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 33 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 268 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 25 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 415 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 25 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 187 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 17 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>7</td></tr>
   <tr><th>Citations</th><td>1,998</td></tr>

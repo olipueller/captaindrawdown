@@ -1,7 +1,7 @@
 ---
 title: "Elin Svensson"
-description: "Elin Svensson, Chalmers University of Technology, Sweden. 78 publications, h-index 16, 714 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Elin Svensson, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 33 by activity, 242 by citations; Europe rank 25 by activity, 135 by citations). 78 publications, h-index 16, 714 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/elin-svensson-a5078271/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Chalmers University of Technology</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 33 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 242 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 25 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 135 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>16</td></tr>
   <tr><th>Citations</th><td>714</td></tr>

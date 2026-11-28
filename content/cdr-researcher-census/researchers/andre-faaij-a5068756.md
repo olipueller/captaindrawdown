@@ -1,7 +1,7 @@
 ---
 title: "André Faaij"
-description: "André Faaij, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 36 by activity, 351 by citations; Europe rank 23 by activity, 152 by citations). 637 publications, h-index 105, 42,558 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "André Faaij, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 200 by activity, 51 by citations; Europe rank 124 by activity, 28 by citations). 637 publications, h-index 105, 42,558 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/andre-faaij-a5068756/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Utrecht University</td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 36 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 351 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 23 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 152 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 200 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 51 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 124 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 28 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>105</td></tr>
   <tr><th>Citations</th><td>42,558</td></tr>

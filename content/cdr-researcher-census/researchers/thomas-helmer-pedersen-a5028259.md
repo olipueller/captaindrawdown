@@ -1,7 +1,7 @@
 ---
 title: "Thomas Helmer Pedersen"
-description: "Thomas Helmer Pedersen, Aalborg University, Denmark. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 37 by activity, 582 by citations; Europe rank 21 by activity, 237 by citations). 135 publications, h-index 32, 3,503 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Thomas Helmer Pedersen, Aalborg University, Denmark. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 77 by activity, 677 by citations; Europe rank 24 by activity, 201 by citations). 135 publications, h-index 32, 3,503 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/thomas-helmer-pedersen-a5028259/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Aalborg University</td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 37 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 582 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 21 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 237 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 77 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 677 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 24 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 201 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>32</td></tr>
   <tr><th>Citations</th><td>3,503</td></tr>

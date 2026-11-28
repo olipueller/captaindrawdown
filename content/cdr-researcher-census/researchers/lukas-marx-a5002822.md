@@ -1,7 +1,7 @@
 ---
 title: "Lukas Marx"
-description: "Lukas Marx, Woods Hole Oceanographic Institution, United States. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 78 by activity, 207 by citations). 20 publications, h-index 6, 147 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Lukas Marx, Woods Hole Oceanographic Institution, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 57 by activity, 175 by citations). 20 publications, h-index 6, 147 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/lukas-marx-a5002822/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Woods Hole Oceanographic Institution</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 78 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 207 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 57 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 175 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>6</td></tr>
   <tr><th>Citations</th><td>147</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Sezai Erċışlı"
-description: "Sezai Erċışlı, Atatürk University, Turkey. 876 publications, h-index 71, 23,222 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Sezai Erċışlı, Atatürk University, Turkey. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 1251 by activity, 45 by citations). 876 publications, h-index 71, 23,222 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/sezai-ercsl-a5005566/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Atatürk University</td></tr>
   <tr><th>Country</th><td>Turkey</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biochar</th><td>Europe: rank 1251 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 45 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>71</td></tr>
   <tr><th>Citations</th><td>23,222</td></tr>

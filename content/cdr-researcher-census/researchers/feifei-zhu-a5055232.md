@@ -1,7 +1,7 @@
 ---
 title: "Feifei Zhu"
-description: "Feifei Zhu, Chinese Academy of Sciences, China. 59 publications, h-index 24, 1,694 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Feifei Zhu, Chinese Academy of Sciences, China. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 92 by activity, 304 by citations). 59 publications, h-index 24, 1,694 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/feifei-zhu-a5055232/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Chinese Academy of Sciences</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 92 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 304 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>24</td></tr>
   <tr><th>Citations</th><td>1,694</td></tr>

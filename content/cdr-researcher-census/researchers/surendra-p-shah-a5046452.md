@@ -1,7 +1,7 @@
 ---
 title: "Surendra P. Shah"
-description: "Surendra P. Shah, The University of Texas at Arlington, United States. 733 publications, h-index 122, 44,952 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Surendra P. Shah, The University of Texas at Arlington, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 264 by activity, 38 by citations). 733 publications, h-index 122, 44,952 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/surendra-p-shah-a5046452/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>The University of Texas at Arlington</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 264 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 38 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>122</td></tr>
   <tr><th>Citations</th><td>44,952</td></tr>

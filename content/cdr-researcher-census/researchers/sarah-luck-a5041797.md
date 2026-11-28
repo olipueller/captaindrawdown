@@ -1,7 +1,7 @@
 ---
 title: "Sarah Lück"
-description: "Sarah Lück, Mercator Research Institute on Global Commons and Climate Change, Germany. CDR Researcher Census top lists (2026-11.5): Cross-cutting CDR (worldwide rank 54 by activity, 261 by citations; Europe rank 37 by activity, 145 by citations). 27 publications, h-index 11, 644 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Sarah Lück, Mercator Research Institute on Global Commons and Climate Change, Germany. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 46 by activity, 67 by citations; Europe rank 34 by activity, 46 by citations). 27 publications, h-index 11, 644 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/sarah-luck-a5041797/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Mercator Research Institute on Global Commons and Climate Change</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 54 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 261 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 37 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 145 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 46 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 67 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 34 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 46 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>11</td></tr>
   <tr><th>Citations</th><td>644</td></tr>

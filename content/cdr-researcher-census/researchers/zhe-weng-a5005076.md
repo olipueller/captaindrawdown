@@ -1,7 +1,7 @@
 ---
 title: "Zhe Weng"
-description: "Zhe Weng, The University of Adelaide, Australia. 62 publications, h-index 22, 3,398 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Zhe Weng, The University of Adelaide, Australia. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 262 by activity, 10 by citations). 62 publications, h-index 22, 3,398 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/zhe-weng-a5005076/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>The University of Adelaide</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 262 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 10 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>22</td></tr>
   <tr><th>Citations</th><td>3,398</td></tr>

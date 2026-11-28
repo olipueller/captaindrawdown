@@ -1,7 +1,7 @@
 ---
 title: "Patricia Grasse"
-description: "Patricia Grasse, German Centre for Integrative Biodiversity Research, Germany. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 100 by activity, 105 by citations; Europe rank 61 by activity, 44 by citations). 118 publications, h-index 25, 1,796 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Patricia Grasse, German Centre for Integrative Biodiversity Research, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 72 by activity, 68 by citations; Europe rank 37 by activity, 29 by citations). 118 publications, h-index 25, 1,796 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/patricia-grasse-a5066845/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>German Centre for Integrative Biodiversity Research</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 100 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 105 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 61 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 44 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 72 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 68 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 37 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 29 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>25</td></tr>
   <tr><th>Citations</th><td>1,796</td></tr>

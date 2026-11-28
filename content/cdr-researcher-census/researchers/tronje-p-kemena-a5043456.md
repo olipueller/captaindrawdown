@@ -1,7 +1,7 @@
 ---
 title: "Tronje P. Kemena"
-description: "Tronje P. Kemena, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 41 by activity, 1872 by citations; Europe rank 25 by activity, 589 by citations). 43 publications, h-index 5, 126 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Tronje P. Kemena, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 68 by activity, 1033 by citations; Europe rank 35 by activity, 365 by citations). 43 publications, h-index 5, 126 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/tronje-p-kemena-a5043456/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>GEOMAR Helmholtz Centre for Ocean Research Kiel</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 41 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 1872 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 25 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 589 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 68 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 1033 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 35 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 365 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>5</td></tr>
   <tr><th>Citations</th><td>126</td></tr>

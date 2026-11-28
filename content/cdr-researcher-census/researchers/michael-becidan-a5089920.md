@@ -1,7 +1,7 @@
 ---
 title: "Michaël Becidan"
-description: "Michaël Becidan, SINTEF Energy Research, Norway. 68 publications, h-index 21, 1,563 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Michaël Becidan, SINTEF Energy Research, Norway. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 14 by activity, 649 by citations; Europe rank 11 by activity, 309 by citations). 68 publications, h-index 21, 1,563 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/michael-becidan-a5089920/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>SINTEF Energy Research</td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 14 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 649 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 11 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 309 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>21</td></tr>
   <tr><th>Citations</th><td>1,563</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Barbara Lothenbach"
-description: "Barbara Lothenbach, Empa, Switzerland. 507 publications, h-index 114, 56,662 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Barbara Lothenbach, Empa, Switzerland. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 999 by activity, 16 by citations; Europe rank 188 by activity, 7 by citations). 507 publications, h-index 114, 56,662 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/barbara-lothenbach-a5073259/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Empa</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 999 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 16 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 188 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 7 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>114</td></tr>
   <tr><th>Citations</th><td>56,662</td></tr>

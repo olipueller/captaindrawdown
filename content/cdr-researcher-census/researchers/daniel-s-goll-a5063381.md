@@ -1,7 +1,7 @@
 ---
 title: "Daniel S. Goll"
-description: "Daniel S. Goll, Laboratoire des Sciences du Climat et de l’Environnement, France. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 67 by activity, 7 by citations; Europe rank 48 by activity, 6 by citations), BECCS (Europe rank 76 by activity, 45 by citations). 276 publications, h-index 60, 17,972 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Daniel S. Goll, Laboratoire des Sciences du Climat et de l’Environnement, France. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 51 by activity, 9 by citations; Europe rank 32 by activity, 7 by citations), BECCS (worldwide rank 105 by activity, 64 by citations; Europe rank 73 by activity, 35 by citations). 276 publications, h-index 60, 17,972 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/daniel-s-goll-a5063381/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,8 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Laboratoire des Sciences du Climat et de l’Environnement</td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 67 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 7 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 48 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 6 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, BECCS</th><td>Europe: rank 76 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 45 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 51 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 9 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 32 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 7 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 105 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 64 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 73 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 35 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>60</td></tr>
   <tr><th>Citations</th><td>17,972</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Karel Van Acker"
-description: "Karel Van Acker, KU Leuven, Belgium. 276 publications, h-index 47, 9,020 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Karel Van Acker, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 72 by activity, 678 by citations; Europe rank 15 by activity, 163 by citations). 276 publications, h-index 47, 9,020 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/karel-van-acker-a5020224/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>KU Leuven</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 72 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 678 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 15 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 163 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>47</td></tr>
   <tr><th>Citations</th><td>9,020</td></tr>

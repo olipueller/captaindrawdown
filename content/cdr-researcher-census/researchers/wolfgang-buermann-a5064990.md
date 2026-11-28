@@ -1,7 +1,7 @@
 ---
 title: "Wolfgang Buermann"
-description: "Wolfgang Buermann, University of Augsburg, Germany. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 4896 by activity, 68 by citations; Europe rank 1327 by activity, 49 by citations). 142 publications, h-index 48, 11,525 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Wolfgang Buermann, University of Augsburg, Germany. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 2013 by activity, 64 by citations; Europe rank 577 by activity, 44 by citations). 142 publications, h-index 48, 11,525 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/wolfgang-buermann-a5064990/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,7 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Augsburg</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 4896 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 68 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 1327 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 49 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 2013 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 64 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 577 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 44 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>48</td></tr>
   <tr><th>Citations</th><td>11,525</td></tr>

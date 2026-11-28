@@ -1,7 +1,7 @@
 ---
 title: "Satoshi Kita"
-description: "Satoshi Kita, Sumitomo Forestry Co., Ltd. (Japan), Japan. 12 publications, h-index 4, 238 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Satoshi Kita, Sumitomo Forestry Co., Ltd. (Japan), Japan. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 367 by activity, 93 by citations). 12 publications, h-index 4, 238 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/satoshi-kita-a5100999/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Sumitomo Forestry Co., Ltd. (Japan)</td></tr>
   <tr><th>Country</th><td>Japan</td></tr>
   <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 367 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 93 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>4</td></tr>
   <tr><th>Citations</th><td>238</td></tr>

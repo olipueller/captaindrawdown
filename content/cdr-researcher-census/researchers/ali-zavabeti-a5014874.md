@@ -1,7 +1,7 @@
 ---
 title: "Ali Zavabeti"
-description: "Ali Zavabeti, RMIT University, Australia. 200 publications, h-index 56, 10,352 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Ali Zavabeti, RMIT University, Australia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 62 by activity, 461 by citations). 200 publications, h-index 56, 10,352 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/ali-zavabeti-a5014874/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>RMIT University</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 62 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 461 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>56</td></tr>
   <tr><th>Citations</th><td>10,352</td></tr>

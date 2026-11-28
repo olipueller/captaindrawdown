@@ -1,7 +1,7 @@
 ---
 title: "Loren L. Looger"
-description: "Loren L. Looger, Howard Hughes Medical Institute, United States. 280 publications, h-index 83, 38,607 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Loren L. Looger, Howard Hughes Medical Institute, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1016 by activity, 62 by citations). 280 publications, h-index 83, 38,607 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/loren-l-looger-a5054436/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Howard Hughes Medical Institute</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1016 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 62 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>83</td></tr>
   <tr><th>Citations</th><td>38,607</td></tr>

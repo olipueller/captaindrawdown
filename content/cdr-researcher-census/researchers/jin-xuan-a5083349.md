@@ -1,7 +1,7 @@
 ---
 title: "Jin Xuan"
-description: "Jin Xuan, University of Surrey, United Kingdom. 262 publications, h-index 58, 13,190 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Jin Xuan, University of Surrey, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 41 by activity, 222 by citations). 262 publications, h-index 58, 13,190 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/jin-xuan-a5083349/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Surrey</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>Europe: rank 41 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 222 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>58</td></tr>
   <tr><th>Citations</th><td>13,190</td></tr>

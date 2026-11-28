@@ -1,7 +1,7 @@
 ---
 title: "Karl‐Heinz Erb"
-description: "Karl‐Heinz Erb, BOKU University, Austria. 264 publications, h-index 83, 31,444 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Karl‐Heinz Erb, BOKU University, Austria. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2371 by activity, 100 by citations). 264 publications, h-index 83, 31,444 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/karlheinz-erb-a5027051/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>BOKU University</td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 2371 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 100 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>83</td></tr>
   <tr><th>Citations</th><td>31,444</td></tr>

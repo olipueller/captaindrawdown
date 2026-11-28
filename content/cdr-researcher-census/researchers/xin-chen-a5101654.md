@@ -1,7 +1,7 @@
 ---
 title: "Xin Chen"
-description: "Xin Chen, University of California, Los Angeles, United States. 80 publications, h-index 28, 2,852 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Xin Chen, University of California, Los Angeles, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 53 by activity, 20 by citations), Ocean CDR (worldwide rank 388 by activity, 67 by citations). 80 publications, h-index 28, 2,852 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/xin-chen-a5101654/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of California, Los Angeles</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 53 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 20 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 388 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 67 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>28</td></tr>
   <tr><th>Citations</th><td>2,852</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Gabriel Steffen"
-description: "Gabriel Steffen, REACH Innovation. 11 publications, h-index n/a, 0 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Gabriel Steffen, REACH Innovation. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 64 by activity, 1954 by citations). 11 publications, h-index n/a, 0 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/gabriel-steffen-a5124337/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -25,6 +25,7 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>REACH Innovation</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 64 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 1954 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>n/a</td></tr>
   <tr><th>Citations</th><td>0</td></tr>

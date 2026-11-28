@@ -1,7 +1,7 @@
 ---
 title: "Yi Wai Chiang"
-description: "Yi Wai Chiang, University of Guelph, Canada. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 47 by activity, 125 by citations). 124 publications, h-index 30, 3,350 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Yi Wai Chiang, University of Guelph, Canada. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 28 by activity, 105 by citations). 124 publications, h-index 30, 3,350 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/yi-wai-chiang-a5024380/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Guelph</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 47 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 125 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 28 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 105 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>30</td></tr>
   <tr><th>Citations</th><td>3,350</td></tr>

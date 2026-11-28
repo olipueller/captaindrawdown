@@ -1,7 +1,7 @@
 ---
 title: "Iris Holzer"
-description: "Iris Holzer, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 92 by activity, 121 by citations). 20 publications, h-index 7, 235 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Iris Holzer, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 96 by activity, 94 by citations). 20 publications, h-index 7, 235 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/iris-holzer-a5020373/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of California, Santa Barbara</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 92 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 121 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 96 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 94 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>7</td></tr>
   <tr><th>Citations</th><td>235</td></tr>

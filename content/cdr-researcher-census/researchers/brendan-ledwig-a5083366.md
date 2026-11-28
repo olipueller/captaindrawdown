@@ -1,7 +1,7 @@
 ---
 title: "Brendan Ledwig"
-description: "Brendan Ledwig, Christian-Albrechts-Universität zu Kiel, Germany. 4 publications, h-index 3, 195 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Brendan Ledwig, Christian-Albrechts-Universität zu Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (Europe rank 745 by activity, 41 by citations). 4 publications, h-index 3, 195 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/brendan-ledwig-a5083366/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Christian-Albrechts-Universität zu Kiel</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>Europe: rank 745 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 41 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>3</td></tr>
   <tr><th>Citations</th><td>195</td></tr>

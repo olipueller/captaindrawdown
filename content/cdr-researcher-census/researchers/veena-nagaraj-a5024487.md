@@ -1,7 +1,7 @@
 ---
 title: "Veena Nagaraj"
-description: "Veena Nagaraj, CSIRO, Australia. 13 publications, h-index 8, 366 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Veena Nagaraj, CSIRO, Australia. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 43 by activity, 445 by citations). 13 publications, h-index 8, 366 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/veena-nagaraj-a5024487/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>CSIRO</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 43 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 445 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>8</td></tr>
   <tr><th>Citations</th><td>366</td></tr>

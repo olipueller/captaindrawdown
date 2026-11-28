@@ -1,7 +1,7 @@
 ---
 title: "Gunter Flipkens"
-description: "Gunter Flipkens, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 627 by activity, 92 by citations). 16 publications, h-index 5, 215 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Gunter Flipkens, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 194 by activity, 82 by citations; Europe rank 85 by activity, 35 by citations). 16 publications, h-index 5, 215 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/gunter-flipkens-a5082394/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Antwerp</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 627 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 92 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 194 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 82 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 85 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 35 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>5</td></tr>
   <tr><th>Citations</th><td>215</td></tr>

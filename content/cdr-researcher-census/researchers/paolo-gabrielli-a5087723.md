@@ -1,7 +1,7 @@
 ---
 title: "Paolo Gabrielli"
-description: "Paolo Gabrielli, Carnegie Institution for Science, United States. 239 publications, h-index 35, 3,677 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Paolo Gabrielli, Carnegie Institution for Science, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 1584 by activity, 38 by citations), Mineralization (worldwide rank 1879 by activity, 73 by citations). 239 publications, h-index 35, 3,677 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/paolo-gabrielli-a5087723/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Carnegie Institution for Science</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 1584 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 38 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1879 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 73 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>35</td></tr>
   <tr><th>Citations</th><td>3,677</td></tr>

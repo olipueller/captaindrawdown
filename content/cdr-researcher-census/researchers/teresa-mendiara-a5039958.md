@@ -1,7 +1,7 @@
 ---
 title: "Teresa Mendiara"
-description: "Teresa Mendiara, Instituto de Carboquímica, Spain. 118 publications, h-index 34, 4,141 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Teresa Mendiara, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 35 by activity, 183 by citations; Europe rank 27 by activity, 103 by citations). 118 publications, h-index 34, 4,141 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/teresa-mendiara-a5039958/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Instituto de Carboquímica</td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 35 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 183 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 27 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 103 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>34</td></tr>
   <tr><th>Citations</th><td>4,141</td></tr>

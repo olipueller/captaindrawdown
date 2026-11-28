@@ -1,7 +1,7 @@
 ---
 title: "Naomi E. Vaughan"
-description: "Naomi E. Vaughan, University of East Anglia, United Kingdom. CDR Researcher Census top lists (2026-11.5): Cross-cutting CDR (worldwide rank 23 by activity, 930 by citations; Europe rank 14 by activity, 399 by citations). 65 publications, h-index 33, 4,445 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Naomi E. Vaughan, University of East Anglia, United Kingdom. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 18 by activity, 44 by citations; Europe rank 13 by activity, 34 by citations). 65 publications, h-index 33, 4,445 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/naomi-e-vaughan-a5022069/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of East Anglia</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 23 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 930 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 14 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 399 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 18 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 44 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 13 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 34 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>33</td></tr>
   <tr><th>Citations</th><td>4,445</td></tr>

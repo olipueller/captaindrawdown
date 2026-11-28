@@ -1,7 +1,7 @@
 ---
 title: "Chris Jones"
-description: "Chris Jones, Met Office, United Kingdom. CDR Researcher Census top lists (2026-11.5): Cross-cutting CDR (worldwide rank 53 by activity, 89 by citations; Europe rank 36 by activity, 67 by citations). 499 publications, h-index 97, 61,233 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Chris Jones, Met Office, United Kingdom. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 58 by activity, 41 by citations; Europe rank 41 by activity, 32 by citations). 499 publications, h-index 97, 61,233 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/chris-jones-a5025928/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Met Office</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 53 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 89 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 36 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 67 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 58 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 41 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 41 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 32 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>97</td></tr>
   <tr><th>Citations</th><td>61,233</td></tr>

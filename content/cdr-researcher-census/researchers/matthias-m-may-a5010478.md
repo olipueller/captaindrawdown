@@ -1,7 +1,7 @@
 ---
 title: "Matthias M. May"
-description: "Matthias M. May, University of Tübingen, Germany. CDR Researcher Census top lists (2026-11.5): Cross-cutting CDR (worldwide rank 73 by activity, 6065 by citations; Europe rank 49 by activity, 1733 by citations). 104 publications, h-index 20, 2,829 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Matthias M. May, University of Tübingen, Germany. CDR Researcher Census top lists (2026-12): DAC (Europe rank 46 by activity, 385 by citations). 104 publications, h-index 20, 2,829 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/matthias-m-may-a5010478/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Tübingen</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 73 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 6065 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 49 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 1733 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, DAC</th><td>Europe: rank 46 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 385 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>20</td></tr>
   <tr><th>Citations</th><td>2,829</td></tr>

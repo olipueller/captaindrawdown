@@ -1,7 +1,7 @@
 ---
 title: "Yuwei Weng"
-description: "Yuwei Weng, Tsinghua University, China. 9 publications, h-index 7, 546 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Yuwei Weng, Tsinghua University, China. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 1591 by activity, 53 by citations). 9 publications, h-index 7, 546 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/yuwei-weng-a5044770/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Tsinghua University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 1591 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 53 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>7</td></tr>
   <tr><th>Citations</th><td>546</td></tr>

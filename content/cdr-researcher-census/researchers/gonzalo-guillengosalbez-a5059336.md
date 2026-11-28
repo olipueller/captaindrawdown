@@ -1,7 +1,7 @@
 ---
 title: "Gonzalo Guillén‐Gosálbez"
-description: "Gonzalo Guillén‐Gosálbez, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 96 by activity, 94 by citations; Europe rank 64 by activity, 38 by citations). 468 publications, h-index 63, 13,833 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Gonzalo Guillén‐Gosálbez, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 124 by activity, 57 by citations; Europe rank 84 by activity, 32 by citations), Cross-cutting CDR (worldwide rank 62 by activity, 228 by citations; Europe rank 43 by activity, 147 by citations). 468 publications, h-index 63, 13,833 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>ETH Zurich</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 96 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 94 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 64 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 38 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 124 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 57 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 84 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 32 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 62 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 228 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 43 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 147 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>63</td></tr>
   <tr><th>Citations</th><td>13,833</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Sonja G. Keel"
-description: "Sonja G. Keel, Agroscope, Switzerland. 86 publications, h-index 23, 3,552 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Sonja G. Keel, Agroscope, Switzerland. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 50 by activity, 82 by citations). 86 publications, h-index 23, 3,552 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/sonja-g-keel-a5055705/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Agroscope</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biochar</th><td>Europe: rank 50 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 82 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>23</td></tr>
   <tr><th>Citations</th><td>3,552</td></tr>

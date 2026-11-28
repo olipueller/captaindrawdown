@@ -1,7 +1,7 @@
 ---
 title: "Peter A. Raymond"
-description: "Peter A. Raymond, Yale University, United States. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 51 by activity, 149 by citations). 380 publications, h-index 93, 40,280 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Peter A. Raymond, Yale University, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 25 by activity, 101 by citations). 380 publications, h-index 93, 40,280 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/peter-a-raymond-a5064092/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Yale University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 51 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 149 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 25 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 101 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>93</td></tr>
   <tr><th>Citations</th><td>40,280</td></tr>

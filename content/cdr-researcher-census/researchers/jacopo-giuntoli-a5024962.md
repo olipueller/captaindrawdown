@@ -1,7 +1,7 @@
 ---
 title: "Jacopo Giuntoli"
-description: "Jacopo Giuntoli, Joint Research Centre, Italy. 84 publications, h-index 28, 2,779 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Jacopo Giuntoli, Joint Research Centre, Italy. CDR Researcher Census top lists (2026-12): Biomass Burial (Europe rank 129 by activity, 37 by citations). 84 publications, h-index 28, 2,779 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/jacopo-giuntoli-a5024962/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Joint Research Centre</td></tr>
   <tr><th>Country</th><td>Italy</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>Europe: rank 129 <a href="/data/researchers/biomass-burial/#most-active-europe-top-50">by activity</a>, rank 37 <a href="/data/researchers/biomass-burial/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>28</td></tr>
   <tr><th>Citations</th><td>2,779</td></tr>

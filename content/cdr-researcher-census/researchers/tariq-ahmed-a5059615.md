@@ -1,7 +1,7 @@
 ---
 title: "Tariq Ahmed"
-description: "Tariq Ahmed, Teesside University, United Kingdom. 44 publications, h-index 14, 905 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Tariq Ahmed, Teesside University, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 322 by activity, 39 by citations). 44 publications, h-index 14, 905 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/tariq-ahmed-a5059615/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Teesside University</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>Europe: rank 322 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 39 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>14</td></tr>
   <tr><th>Citations</th><td>905</td></tr>

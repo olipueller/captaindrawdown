@@ -1,7 +1,7 @@
 ---
 title: "Aaron R. Weiskittel"
-description: "Aaron R. Weiskittel, University of Maine, United States. 372 publications, h-index 47, 8,003 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Aaron R. Weiskittel, University of Maine, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 357 by activity, 61 by citations). 372 publications, h-index 47, 8,003 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/aaron-r-weiskittel-a5011502/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Maine</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 357 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 61 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>47</td></tr>
   <tr><th>Citations</th><td>8,003</td></tr>

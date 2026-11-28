@@ -1,7 +1,7 @@
 ---
 title: "Péter Baumli"
-description: "Péter Baumli, University of Miskolc, Hungary. 76 publications, h-index 20, 1,504 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Péter Baumli, University of Miskolc, Hungary. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1876 by activity, 70 by citations; Europe rank 369 by activity, 24 by citations). 76 publications, h-index 20, 1,504 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/peter-baumli-a5035099/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Miskolc</td></tr>
   <tr><th>Country</th><td>Hungary</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1876 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 70 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 369 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 24 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>20</td></tr>
   <tr><th>Citations</th><td>1,504</td></tr>

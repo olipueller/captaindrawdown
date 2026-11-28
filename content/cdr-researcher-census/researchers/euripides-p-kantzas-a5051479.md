@@ -1,7 +1,7 @@
 ---
 title: "Euripides P. Kantzas"
-description: "Euripides P. Kantzas, Leverhulme Centre for Climate Change Mitigation, United Kingdom. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 182 by activity, 14 by citations; Europe rank 100 by activity, 11 by citations). 42 publications, h-index 17, 2,228 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Euripides P. Kantzas, Leverhulme Centre for Climate Change Mitigation, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 145 by activity, 26 by citations; Europe rank 78 by activity, 18 by citations). 42 publications, h-index 17, 2,228 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/euripides-p-kantzas-a5051479/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Leverhulme Centre for Climate Change Mitigation</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 182 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 14 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 100 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 11 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 145 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 26 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 78 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 18 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>17</td></tr>
   <tr><th>Citations</th><td>2,228</td></tr>

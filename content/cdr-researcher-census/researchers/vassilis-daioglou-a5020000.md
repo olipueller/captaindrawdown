@@ -1,7 +1,7 @@
 ---
 title: "Vassilis Daioglou"
-description: "Vassilis Daioglou, Netherlands Environmental Assessment Agency, Netherlands. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 377 by activity, 6 by citations; Europe rank 139 by activity, 4 by citations), BECCS (worldwide rank 5 by activity, 162 by citations; Europe rank 5 by activity, 75 by citations), Cross-cutting CDR (worldwide rank 51 by activity, 157 by citations; Europe rank 35 by activity, 101 by citations). 171 publications, h-index 48, 11,016 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Vassilis Daioglou, Netherlands Environmental Assessment Agency, Netherlands. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 127 by activity, 49 by citations; Europe rank 87 by activity, 27 by citations). 171 publications, h-index 48, 11,016 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/vassilis-daioglou-a5020000/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,9 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Netherlands Environmental Assessment Agency</td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 377 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 6 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 139 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 4 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 5 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 162 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 5 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 75 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 51 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 157 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 35 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 101 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 127 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 49 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 87 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 27 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>48</td></tr>
   <tr><th>Citations</th><td>11,016</td></tr>

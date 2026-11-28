@@ -1,7 +1,7 @@
 ---
 title: "Haewon McJeon"
-description: "Haewon McJeon, Korea Advanced Institute of Science and Technology, South Korea. CDR Researcher Census top lists (2026-11.5): Cross-cutting CDR (worldwide rank 8 by activity, 102 by citations), DAC (worldwide rank 100 by activity, 60 by citations). 186 publications, h-index 47, 8,249 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Haewon McJeon, Korea Advanced Institute of Science and Technology, South Korea. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 12 by activity, 18 by citations). 186 publications, h-index 47, 8,249 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/haewon-mcjeon-a5062879/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,8 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Korea Advanced Institute of Science and Technology</td></tr>
   <tr><th>Country</th><td>South Korea</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 8 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 102 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 100 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 60 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 12 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 18 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>47</td></tr>
   <tr><th>Citations</th><td>8,249</td></tr>

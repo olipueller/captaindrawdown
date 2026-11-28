@@ -1,7 +1,7 @@
 ---
 title: "Hirdan Katarina de Medeiros Costa"
-description: "Hirdan Katarina de Medeiros Costa, Universidade de São Paulo, Brazil. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 31 by activity, 653 by citations). 58 publications, h-index 7, 961 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Hirdan Katarina de Medeiros Costa, Universidade de São Paulo, Brazil. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 41 by activity, 492 by citations). 58 publications, h-index 7, 961 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/hirdan-katarina-de-medeiros-costa-a5070667/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Universidade de São Paulo</td></tr>
   <tr><th>Country</th><td>Brazil</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 31 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 653 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 41 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 492 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>7</td></tr>
   <tr><th>Citations</th><td>961</td></tr>

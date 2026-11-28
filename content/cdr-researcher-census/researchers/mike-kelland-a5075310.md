@@ -1,7 +1,7 @@
 ---
 title: "Mike Kelland"
-description: "Mike Kelland, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 57 by activity, 1493 by citations). 21 publications, h-index 5, 1,022 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Mike Kelland, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 70 by activity, 96 by citations; Europe rank 45 by activity, 63 by citations). 21 publications, h-index 5, 1,022 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/mike-kelland-a5075310/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Sheffield</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 57 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 1493 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 70 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 96 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 45 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 63 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>5</td></tr>
   <tr><th>Citations</th><td>1,022</td></tr>

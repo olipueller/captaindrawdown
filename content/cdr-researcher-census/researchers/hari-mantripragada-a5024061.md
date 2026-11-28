@@ -1,7 +1,7 @@
 ---
 title: "Hari Mantripragada"
-description: "Hari Mantripragada, National Energy Technology Laboratory, United States. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 71 by activity, 1265 by citations). 28 publications, h-index 14, 1,158 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Hari Mantripragada, National Energy Technology Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 81 by activity, 500 by citations). 28 publications, h-index 14, 1,158 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/hari-mantripragada-a5024061/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>National Energy Technology Laboratory</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 71 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 1265 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 81 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 500 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>14</td></tr>
   <tr><th>Citations</th><td>1,158</td></tr>

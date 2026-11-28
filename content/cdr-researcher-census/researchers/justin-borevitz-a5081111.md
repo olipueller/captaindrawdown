@@ -1,7 +1,7 @@
 ---
 title: "Justin Borevitz"
-description: "Justin Borevitz, Australian National University, Australia. 188 publications, h-index 60, 17,470 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Justin Borevitz, Australian National University, Australia. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 303 by activity, 89 by citations). 188 publications, h-index 60, 17,470 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/justin-borevitz-a5081111/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Australian National University</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 303 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 89 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>60</td></tr>
   <tr><th>Citations</th><td>17,470</td></tr>

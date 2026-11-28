@@ -1,7 +1,7 @@
 ---
 title: "Robert D. Bennett"
-description: "Robert D. Bennett, Commonwealth Scientific and Industrial Research Organisation, Australia. 55 publications, h-index 20, 1,580 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Robert D. Bennett, Commonwealth Scientific and Industrial Research Organisation, Australia. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 96 by activity, 1027 by citations). 55 publications, h-index 20, 1,580 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/robert-d-bennett-a5037756/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Commonwealth Scientific and Industrial Research Organisation</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 96 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 1027 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>20</td></tr>
   <tr><th>Citations</th><td>1,580</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Nicoletta Brazzola"
-description: "Nicoletta Brazzola, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 16 by activity, 472 by citations; Europe rank 13 by activity, 195 by citations). 31 publications, h-index 5, 225 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Nicoletta Brazzola, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 60 by activity, 708 by citations; Europe rank 21 by activity, 218 by citations). 31 publications, h-index 5, 225 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/nicoletta-brazzola-a5030128/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Oxford</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 16 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 472 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 13 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 195 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 60 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 708 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 21 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 218 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>5</td></tr>
   <tr><th>Citations</th><td>225</td></tr>

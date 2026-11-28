@@ -1,7 +1,7 @@
 ---
 title: "David Reiner"
-description: "David Reiner, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 368 by activity, 13 by citations; Europe rank 135 by activity, 6 by citations). 271 publications, h-index 42, 11,697 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "David Reiner, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 2022 by activity, 25 by citations; Europe rank 427 by activity, 8 by citations). 271 publications, h-index 42, 11,697 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/david-reiner-a5085217/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Cambridge</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 368 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 13 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 135 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 6 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 2022 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 25 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 427 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 8 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>42</td></tr>
   <tr><th>Citations</th><td>11,697</td></tr>

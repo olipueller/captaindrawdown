@@ -1,7 +1,7 @@
 ---
 title: "Kevin J. Hughes"
-description: "Kevin J. Hughes, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 101 by activity, 84 by citations; Europe rank 67 by activity, 31 by citations), DAC (Europe rank 196 by activity, 50 by citations). 247 publications, h-index 43, 5,777 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Kevin J. Hughes, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 85 by activity, 45 by citations; Europe rank 62 by activity, 24 by citations). 247 publications, h-index 43, 5,777 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/kevin-j-hughes-a5049610/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,8 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Sheffield</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 101 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 84 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 67 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 31 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, DAC</th><td>Europe: rank 196 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 50 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 85 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 45 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 62 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 24 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>43</td></tr>
   <tr><th>Citations</th><td>5,777</td></tr>

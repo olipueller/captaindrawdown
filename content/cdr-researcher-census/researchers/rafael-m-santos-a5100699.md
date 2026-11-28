@@ -1,7 +1,7 @@
 ---
 title: "Rafael M. Santos"
-description: "Rafael M. Santos, University of Guelph, Canada. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 14 by activity, 110 by citations). 218 publications, h-index 40, 6,700 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Rafael M. Santos, University of Guelph, Canada. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 14 by activity, 59 by citations). 218 publications, h-index 40, 6,700 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/rafael-m-santos-a5100699/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Guelph</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 14 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 110 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 14 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 59 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>40</td></tr>
   <tr><th>Citations</th><td>6,700</td></tr>

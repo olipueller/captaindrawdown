@@ -1,7 +1,7 @@
 ---
 title: "Ahmed AlNouss"
-description: "Ahmed AlNouss, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 1330 by activity, 34 by citations). 98 publications, h-index 28, 2,785 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Ahmed AlNouss, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 438 by activity, 19 by citations). 98 publications, h-index 28, 2,785 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/ahmed-alnouss-a5082948/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Hamad bin Khalifa University</td></tr>
   <tr><th>Country</th><td>Qatar</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 1330 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 34 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 438 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 19 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>28</td></tr>
   <tr><th>Citations</th><td>2,785</td></tr>

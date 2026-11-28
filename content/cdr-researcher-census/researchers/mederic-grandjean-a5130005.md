@@ -1,7 +1,7 @@
 ---
 title: "Médéric Grandjean"
-description: "Médéric Grandjean. 4 publications, h-index n/a, 0 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Médéric Grandjean. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 96 by activity, 6611 by citations). 4 publications, h-index n/a, 0 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/mederic-grandjean-a5130005/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -20,6 +20,7 @@ robots: "index, follow"
 
 <table class="company-facts cd-facts">
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 96 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 6611 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>n/a</td></tr>
   <tr><th>Citations</th><td>0</td></tr>

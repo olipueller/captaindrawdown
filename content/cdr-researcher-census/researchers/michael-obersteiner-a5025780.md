@@ -1,7 +1,7 @@
 ---
 title: "Michael Obersteiner"
-description: "Michael Obersteiner, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-11.5): Cross-cutting CDR (worldwide rank 514 by activity, 9 by citations; Europe rank 288 by activity, 6 by citations), Enhanced Weathering (worldwide rank 4894 by activity, 66 by citations; Europe rank 1325 by activity, 47 by citations). 678 publications, h-index 115, 54,583 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Michael Obersteiner, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 1596 by activity, 56 by citations; Europe rank 476 by activity, 39 by citations), Cross-cutting CDR (worldwide rank 98 by activity, 70 by citations; Europe rank 68 by activity, 48 by citations). 678 publications, h-index 115, 54,583 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/michael-obersteiner-a5025780/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,8 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Oxford</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 514 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 9 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 288 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 6 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 4894 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 66 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 1325 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 47 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 1596 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 56 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 476 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 39 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 98 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 70 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 68 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 48 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>115</td></tr>
   <tr><th>Citations</th><td>54,583</td></tr>

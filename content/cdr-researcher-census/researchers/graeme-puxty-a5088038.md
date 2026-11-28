@@ -1,7 +1,7 @@
 ---
 title: "Graeme Puxty"
-description: "Graeme Puxty, Commonwealth Scientific and Industrial Research Organisation, Australia. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 32 by activity, 840 by citations). 154 publications, h-index 38, 10,026 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Graeme Puxty, Commonwealth Scientific and Industrial Research Organisation, Australia. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 10 by activity, 285 by citations), DAC (worldwide rank 69 by activity, 510 by citations). 154 publications, h-index 38, 10,026 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/graeme-puxty-a5088038/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Commonwealth Scientific and Industrial Research Organisation</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 32 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 840 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 10 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 285 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 69 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 510 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>38</td></tr>
   <tr><th>Citations</th><td>10,026</td></tr>

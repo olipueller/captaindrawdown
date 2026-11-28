@@ -1,7 +1,7 @@
 ---
 title: "Christina G. Vassileva"
-description: "Christina G. Vassileva, Bulgarian Academy of Sciences, Bulgaria. 62 publications, h-index 33, 11,294 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Christina G. Vassileva, Bulgarian Academy of Sciences, Bulgaria. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 382 by activity, 45 by citations). 62 publications, h-index 33, 11,294 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/christina-g-vassileva-a5041972/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Bulgarian Academy of Sciences</td></tr>
   <tr><th>Country</th><td>Bulgaria</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>Europe: rank 382 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 45 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>33</td></tr>
   <tr><th>Citations</th><td>11,294</td></tr>

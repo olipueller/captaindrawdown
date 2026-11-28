@@ -1,7 +1,7 @@
 ---
 title: "Gregory M. Dipple"
-description: "Gregory M. Dipple, University of British Columbia, Canada. 208 publications, h-index 51, 8,947 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Gregory M. Dipple, University of British Columbia, Canada. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 261 by activity, 82 by citations). 208 publications, h-index 51, 8,947 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/gregory-m-dipple-a5043936/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of British Columbia</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 261 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 82 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>51</td></tr>
   <tr><th>Citations</th><td>8,947</td></tr>

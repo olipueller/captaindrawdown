@@ -1,7 +1,7 @@
 ---
 title: "Olivia Andrea Wrenn"
-description: "Olivia Andrea Wrenn, Northern Arizona University, United States. 2 publications, h-index 1, 7 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Olivia Andrea Wrenn, Northern Arizona University, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 48 by activity, 520 by citations). 2 publications, h-index 1, 7 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/olivia-andrea-wrenn-a5114802/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Northern Arizona University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 48 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 520 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>1</td></tr>
   <tr><th>Citations</th><td>7</td></tr>

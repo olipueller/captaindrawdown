@@ -1,7 +1,7 @@
 ---
 title: "Federico Viganò"
-description: "Federico Viganò, Politecnico di Milano, Italy. 43 publications, h-index 11, 656 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Federico Viganò, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 83 by activity, 941 by citations). 43 publications, h-index 11, 656 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/federico-vigano-a5050500/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Politecnico di Milano</td></tr>
   <tr><th>Country</th><td>Italy</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 83 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 941 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>11</td></tr>
   <tr><th>Citations</th><td>656</td></tr>

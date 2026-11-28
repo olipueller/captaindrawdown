@@ -1,7 +1,7 @@
 ---
 title: "Sandylove Afrane"
-description: "Sandylove Afrane, Tianjin University, China. CDR Researcher Census top lists (2026-11.5): Cross-cutting CDR (worldwide rank 21 by activity, 248 by citations). 53 publications, h-index 27, 2,374 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Sandylove Afrane, Tianjin University, China. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 36 by activity, 94 by citations). 53 publications, h-index 27, 2,374 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/sandylove-afrane-a5021147/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,7 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Tianjin University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 21 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 248 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 36 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 94 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>27</td></tr>
   <tr><th>Citations</th><td>2,374</td></tr>

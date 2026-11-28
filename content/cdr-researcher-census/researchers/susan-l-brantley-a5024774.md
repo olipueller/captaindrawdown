@@ -1,7 +1,7 @@
 ---
 title: "Susan L. Brantley"
-description: "Susan L. Brantley, Pennsylvania State University, United States. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 77 by activity, 38 by citations). 309 publications, h-index 80, 20,487 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Susan L. Brantley, Pennsylvania State University, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 97 by activity, 366 by citations). 309 publications, h-index 80, 20,487 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/susan-l-brantley-a5024774/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Pennsylvania State University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 77 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 38 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 97 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 366 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>80</td></tr>
   <tr><th>Citations</th><td>20,487</td></tr>

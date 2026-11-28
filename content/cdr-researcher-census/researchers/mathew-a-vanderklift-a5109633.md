@@ -1,7 +1,7 @@
 ---
 title: "Mathew A. Vanderklift"
-description: "Mathew A. Vanderklift, CSIRO Environment, Australia. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 4439 by activity, 97 by citations). 96 publications, h-index 38, 8,357 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Mathew A. Vanderklift, CSIRO Environment, Australia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 2600 by activity, 75 by citations). 96 publications, h-index 38, 8,357 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/mathew-a-vanderklift-a5109633/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,7 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>CSIRO Environment</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 4439 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 97 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 2600 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 75 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>38</td></tr>
   <tr><th>Citations</th><td>8,357</td></tr>

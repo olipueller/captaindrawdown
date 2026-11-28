@@ -1,7 +1,7 @@
 ---
 title: "Spyros Foteinis"
-description: "Spyros Foteinis, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 9 by activity, 49 by citations; Europe rank 7 by activity, 27 by citations), DAC (worldwide rank 143 by activity, 58 by citations; Europe rank 55 by activity, 30 by citations), Enhanced Weathering (worldwide rank 363 by activity, 95 by citations). 126 publications, h-index 37, 4,308 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Spyros Foteinis, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 13 by activity, 6 by citations; Europe rank 7 by activity, 3 by citations), Mineralization (worldwide rank 244 by activity, 39 by citations; Europe rank 51 by activity, 15 by citations), DAC (Europe rank 256 by activity, 35 by citations). 126 publications, h-index 37, 4,308 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/spyros-foteinis-a5057305/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,9 +29,9 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Heriot-Watt University</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 9 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 49 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 7 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 27 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 143 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 58 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 55 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 30 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 363 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 95 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 13 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 6 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 7 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 3 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 244 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 39 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 51 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 15 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>Europe: rank 256 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 35 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>37</td></tr>
   <tr><th>Citations</th><td>4,308</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Chunfei Wu"
-description: "Chunfei Wu, Queen's University Belfast, United Kingdom. CDR Researcher Census top lists (2026-11.5): Biochar (Europe rank 191 by activity, 24 by citations). 285 publications, h-index 80, 20,508 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Chunfei Wu, Queen's University Belfast, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 1386 by activity, 35 by citations). 285 publications, h-index 80, 20,508 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/chunfei-wu-a5032589/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Queen's University Belfast</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>Europe: rank 191 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 24 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>Europe: rank 1386 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 35 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>80</td></tr>
   <tr><th>Citations</th><td>20,508</td></tr>

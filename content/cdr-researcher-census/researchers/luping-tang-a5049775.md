@@ -1,7 +1,7 @@
 ---
 title: "Luping Tang"
-description: "Luping Tang, Chalmers University of Technology, Sweden. 264 publications, h-index 44, 6,886 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Luping Tang, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 374 by activity, 44 by citations), Biochar (Europe rank 763 by activity, 50 by citations). 264 publications, h-index 44, 6,886 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/luping-tang-a5049775/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Chalmers University of Technology</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>Europe: rank 374 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 44 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>Europe: rank 763 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 50 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>44</td></tr>
   <tr><th>Citations</th><td>6,886</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Silvan Aeschlimann"
-description: "Silvan Aeschlimann, Rehman Medical Institute, Pakistan. 4 publications, h-index 3, 233 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Silvan Aeschlimann, Rehman Medical Institute, Pakistan. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1017 by activity, 63 by citations). 4 publications, h-index 3, 233 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/silvan-aeschlimann-a5069235/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Rehman Medical Institute</td></tr>
   <tr><th>Country</th><td>Pakistan</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1017 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 63 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>3</td></tr>
   <tr><th>Citations</th><td>233</td></tr>

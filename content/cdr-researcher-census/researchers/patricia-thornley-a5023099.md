@@ -1,7 +1,7 @@
 ---
 title: "Patricia Thornley"
-description: "Patricia Thornley, Aston University, United Kingdom. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 2305 by activity, 51 by citations; Europe rank 857 by activity, 20 by citations). 179 publications, h-index 33, 4,210 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Patricia Thornley, Aston University, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 367 by activity, 9 by citations; Europe rank 202 by activity, 8 by citations). 179 publications, h-index 33, 4,210 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/patricia-thornley-a5023099/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Aston University</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 2305 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 51 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 857 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 20 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 367 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 9 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 202 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 8 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>33</td></tr>
   <tr><th>Citations</th><td>4,210</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "David P. Keller"
-description: "David P. Keller, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 5 by activity, 40 by citations; Europe rank 4 by activity, 22 by citations), Cross-cutting CDR (worldwide rank 62 by activity, 4107 by citations; Europe rank 43 by activity, 1265 by citations). 140 publications, h-index 26, 2,633 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "David P. Keller, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 6 by activity, 27 by citations; Europe rank 5 by activity, 17 by citations). 140 publications, h-index 26, 2,633 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/david-p-keller-a5068205/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,8 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>GEOMAR Helmholtz Centre for Ocean Research Kiel</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 5 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 40 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 4 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 22 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 62 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 4107 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 43 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 1265 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 6 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 27 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 5 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 17 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>26</td></tr>
   <tr><th>Citations</th><td>2,633</td></tr>

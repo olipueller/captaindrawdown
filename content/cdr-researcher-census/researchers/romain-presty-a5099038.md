@@ -1,7 +1,7 @@
 ---
 title: "Romain Presty"
-description: "Romain Presty, IFP Énergies nouvelles, France. 11 publications, h-index 2, 14 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Romain Presty, IFP Énergies nouvelles, France. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 60 by activity, 797 by citations; Europe rank 42 by activity, 365 by citations). 11 publications, h-index 2, 14 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/romain-presty-a5099038/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>IFP Énergies nouvelles</td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 60 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 797 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 42 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 365 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>2</td></tr>
   <tr><th>Citations</th><td>14</td></tr>

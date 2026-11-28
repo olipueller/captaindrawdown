@@ -1,7 +1,7 @@
 ---
 title: "Nina Miladinović"
-description: "Nina Miladinović, KU Leuven, Belgium. 10 publications, h-index 4, 33 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Nina Miladinović, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 32 by activity, 552 by citations; Europe rank 8 by activity, 126 by citations). 10 publications, h-index 4, 33 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/nina-miladinovic-a5114157/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>KU Leuven</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 32 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 552 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 8 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 126 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>4</td></tr>
   <tr><th>Citations</th><td>33</td></tr>

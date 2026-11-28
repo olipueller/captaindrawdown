@@ -1,7 +1,7 @@
 ---
 title: "Gábor Kis-Kovács"
-description: "Gábor Kis-Kovács, HungaroMet Zrt, Hungary. 10 publications, h-index 3, 48 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Gábor Kis-Kovács, HungaroMet Zrt, Hungary. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 299 by activity, 97 by citations; Europe rank 116 by activity, 24 by citations). 10 publications, h-index 3, 48 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/gabor-kis-kovacs-a5075704/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>HungaroMet Zrt</td></tr>
   <tr><th>Country</th><td>Hungary</td></tr>
   <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 299 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 97 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 116 <a href="/data/researchers/biomass-burial/#most-active-europe-top-50">by activity</a>, rank 24 <a href="/data/researchers/biomass-burial/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>3</td></tr>
   <tr><th>Citations</th><td>48</td></tr>

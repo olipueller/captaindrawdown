@@ -1,7 +1,7 @@
 ---
 title: "Xiangping Hu"
-description: "Xiangping Hu, Norwegian University of Science and Technology, Norway. 127 publications, h-index 28, 2,576 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Xiangping Hu, Norwegian University of Science and Technology, Norway. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 392 by activity, 84 by citations; Europe rank 216 by activity, 48 by citations). 127 publications, h-index 28, 2,576 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/xiangping-hu-a5044551/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Norwegian University of Science and Technology</td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 392 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 84 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 216 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 48 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>28</td></tr>
   <tr><th>Citations</th><td>2,576</td></tr>

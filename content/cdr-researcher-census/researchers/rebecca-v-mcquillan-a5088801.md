@@ -1,7 +1,7 @@
 ---
 title: "Rebecca V. McQuillan"
-description: "Rebecca V. McQuillan, The University of Melbourne, Australia. 20 publications, h-index 10, 441 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Rebecca V. McQuillan, The University of Melbourne, Australia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 97 by activity, 351 by citations). 20 publications, h-index 10, 441 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/rebecca-v-mcquillan-a5088801/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>The University of Melbourne</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 97 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 351 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>10</td></tr>
   <tr><th>Citations</th><td>441</td></tr>

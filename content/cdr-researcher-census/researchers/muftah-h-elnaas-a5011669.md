@@ -1,7 +1,7 @@
 ---
 title: "Muftah H. El‐Naas"
-description: "Muftah H. El‐Naas, Qatar University, Qatar. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 731 by activity, 50 by citations). 201 publications, h-index 53, 11,356 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Muftah H. El‐Naas, Qatar University, Qatar. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 1299 by activity, 70 by citations). 201 publications, h-index 53, 11,356 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/muftah-h-elnaas-a5011669/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Qatar University</td></tr>
   <tr><th>Country</th><td>Qatar</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 731 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 50 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 1299 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 70 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>53</td></tr>
   <tr><th>Citations</th><td>11,356</td></tr>

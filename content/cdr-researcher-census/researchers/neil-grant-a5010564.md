@@ -1,7 +1,7 @@
 ---
 title: "Neil Grant"
-description: "Neil Grant, Imperial College London, United Kingdom. 25 publications, h-index 12, 819 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Neil Grant, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 1515 by activity, 85 by citations). 25 publications, h-index 12, 819 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/neil-grant-a5010564/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Imperial College London</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 1515 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 85 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>12</td></tr>
   <tr><th>Citations</th><td>819</td></tr>

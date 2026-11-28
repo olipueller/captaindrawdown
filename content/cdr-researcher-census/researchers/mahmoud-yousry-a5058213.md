@@ -1,7 +1,7 @@
 ---
 title: "Mahmoud Yousry"
-description: "Mahmoud Yousry, Ain Shams University, Egypt. CDR Researcher Census top lists (2026-11.5): Biochar (worldwide rank 24924 by activity, 80 by citations). 3 publications, h-index 2, 661 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Mahmoud Yousry, Ain Shams University, Egypt. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 7713 by activity, 50 by citations). 3 publications, h-index 2, 661 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/mahmoud-yousry-a5058213/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,7 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Ain Shams University</td></tr>
   <tr><th>Country</th><td>Egypt</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 24924 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 80 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 7713 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 50 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>2</td></tr>
   <tr><th>Citations</th><td>661</td></tr>

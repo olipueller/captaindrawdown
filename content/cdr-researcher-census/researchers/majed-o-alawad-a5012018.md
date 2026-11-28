@@ -1,7 +1,7 @@
 ---
 title: "Majed O. Alawad"
-description: "Majed O. Alawad, King Abdulaziz City for Science and Technology, Saudi Arabia. 42 publications, h-index 18, 1,338 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Majed O. Alawad, King Abdulaziz City for Science and Technology, Saudi Arabia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 5230 by activity, 59 by citations). 42 publications, h-index 18, 1,338 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/majed-o-alawad-a5012018/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>King Abdulaziz City for Science and Technology</td></tr>
   <tr><th>Country</th><td>Saudi Arabia</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 5230 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 59 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>18</td></tr>
   <tr><th>Citations</th><td>1,338</td></tr>

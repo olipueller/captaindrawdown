@@ -1,7 +1,7 @@
 ---
 title: "Sílvia Poblador"
-description: "Sílvia Poblador, Universitat de Barcelona, Spain. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 219 by activity, 30 by citations; Europe rank 115 by activity, 22 by citations). 66 publications, h-index 14, 857 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Sílvia Poblador, Universitat de Barcelona, Spain. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 161 by activity, 34 by citations; Europe rank 86 by activity, 25 by citations). 66 publications, h-index 14, 857 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/silvia-poblador-a5084556/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Universitat de Barcelona</td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 219 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 30 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 115 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 22 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 161 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 34 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 86 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 25 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>14</td></tr>
   <tr><th>Citations</th><td>857</td></tr>

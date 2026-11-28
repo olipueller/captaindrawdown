@@ -1,7 +1,7 @@
 ---
 title: "Erika Callagon La Plante"
-description: "Erika Callagon La Plante, University of California, Davis, United States. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 79 by activity, 198 by citations). 71 publications, h-index 20, 1,372 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Erika Callagon La Plante, University of California, Davis, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 25 by activity, 6 by citations), Ocean CDR (worldwide rank 71 by activity, 51 by citations). 71 publications, h-index 20, 1,372 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/erika-callagon-la-plante-a5071999/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of California, Davis</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 79 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 198 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 25 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 6 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 71 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 51 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>20</td></tr>
   <tr><th>Citations</th><td>1,372</td></tr>

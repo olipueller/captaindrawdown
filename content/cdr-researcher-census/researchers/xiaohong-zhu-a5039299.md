@@ -1,7 +1,7 @@
 ---
 title: "Xiaohong Zhu"
-description: "Xiaohong Zhu, University of California, Berkeley, United States. CDR Researcher Census top lists (2026-11.5): Biochar (worldwide rank 65 by activity, 4120 by citations). 94 publications, h-index 37, 3,797 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Xiaohong Zhu, University of California, Berkeley, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 26 by activity, 464 by citations). 94 publications, h-index 37, 3,797 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/xiaohong-zhu-a5039299/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of California, Berkeley</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 65 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 4120 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 26 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 464 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>37</td></tr>
   <tr><th>Citations</th><td>3,797</td></tr>

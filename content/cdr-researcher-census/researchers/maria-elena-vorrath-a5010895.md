@@ -1,7 +1,7 @@
 ---
 title: "Maria-Elena Vorrath"
-description: "Maria-Elena Vorrath, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-11.5): Biochar (worldwide rank 31 by activity, 6079 by citations; Europe rank 10 by activity, 824 by citations), Enhanced Weathering (worldwide rank 48 by activity, 691 by citations; Europe rank 35 by activity, 230 by citations). 64 publications, h-index 13, 467 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Maria-Elena Vorrath, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 40 by activity, 1816 by citations; Europe rank 20 by activity, 366 by citations), Enhanced Weathering (worldwide rank 58 by activity, 392 by citations; Europe rank 37 by activity, 170 by citations). 64 publications, h-index 13, 467 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/maria-elena-vorrath-a5010895/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,8 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Universität Hamburg</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 31 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 6079 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 10 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 824 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 48 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 691 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 35 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 230 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 40 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 1816 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 20 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 366 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 58 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 392 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 37 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 170 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>13</td></tr>
   <tr><th>Citations</th><td>467</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Xiaoyuan Yan"
-description: "Xiaoyuan Yan, State Key Laboratory of Soil and Sustainable Agriculture, China. 298 publications, h-index 74, 23,187 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Xiaoyuan Yan, State Key Laboratory of Soil and Sustainable Agriculture, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 175 by activity, 94 by citations). 298 publications, h-index 74, 23,187 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/xiaoyuan-yan-a5059825/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>State Key Laboratory of Soil and Sustainable Agriculture</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 175 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 94 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>74</td></tr>
   <tr><th>Citations</th><td>23,187</td></tr>

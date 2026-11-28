@@ -1,7 +1,7 @@
 ---
 title: "Tomas van Haasterecht"
-description: "Tomas van Haasterecht, Wageningen University & Research, Netherlands. 67 publications, h-index 12, 563 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Tomas van Haasterecht, Wageningen University & Research, Netherlands. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 35 by activity, 607 by citations; Europe rank 15 by activity, 181 by citations). 67 publications, h-index 12, 563 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/tomas-van-haasterecht-a5013459/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Wageningen University & Research</td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 35 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 607 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 15 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 181 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>12</td></tr>
   <tr><th>Citations</th><td>563</td></tr>

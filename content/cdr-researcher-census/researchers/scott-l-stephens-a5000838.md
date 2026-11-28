@@ -1,7 +1,7 @@
 ---
 title: "Scott L. Stephens"
-description: "Scott L. Stephens, University of California, Berkeley, United States. 367 publications, h-index 82, 28,695 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Scott L. Stephens, University of California, Berkeley, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 8215 by activity, 20 by citations). 367 publications, h-index 82, 28,695 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/scott-l-stephens-a5000838/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of California, Berkeley</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 8215 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 20 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>82</td></tr>
   <tr><th>Citations</th><td>28,695</td></tr>

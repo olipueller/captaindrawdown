@@ -1,7 +1,7 @@
 ---
 title: "Johanna Beiron"
-description: "Johanna Beiron, Chalmers University of Technology, Sweden. 32 publications, h-index 10, 413 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Johanna Beiron, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 260 by activity, 74 by citations; Europe rank 151 by activity, 42 by citations). 32 publications, h-index 10, 413 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/johanna-beiron-a5012902/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Chalmers University of Technology</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 260 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 74 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 151 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 42 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>10</td></tr>
   <tr><th>Citations</th><td>413</td></tr>

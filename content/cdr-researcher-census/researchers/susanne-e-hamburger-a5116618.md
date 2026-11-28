@@ -1,7 +1,7 @@
 ---
 title: "Susanne E. Hamburger"
-description: "Susanne E. Hamburger, Hochschule Geisenheim University, Germany. CDR Researcher Census top lists (2026-11.5): Biochar (worldwide rank 60 by activity, 13689 by citations; Europe rank 19 by activity, 1933 by citations). 11 publications, h-index 2, 8 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Susanne E. Hamburger, Hochschule Geisenheim University, Germany. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 41 by activity, 826 by citations). 11 publications, h-index 2, 8 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/susanne-e-hamburger-a5116618/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Hochschule Geisenheim University</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 60 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 13689 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 19 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 1933 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>Europe: rank 41 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 826 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>2</td></tr>
   <tr><th>Citations</th><td>8</td></tr>

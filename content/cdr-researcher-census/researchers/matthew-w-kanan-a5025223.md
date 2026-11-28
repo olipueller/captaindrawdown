@@ -1,7 +1,7 @@
 ---
 title: "Matthew W. Kanan"
-description: "Matthew W. Kanan, Stanford University, United States. 105 publications, h-index 38, 20,923 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Matthew W. Kanan, Stanford University, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 62 by activity, 122 by citations). 105 publications, h-index 38, 20,923 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/matthew-w-kanan-a5025223/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Stanford University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 62 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 122 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>38</td></tr>
   <tr><th>Citations</th><td>20,923</td></tr>

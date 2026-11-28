@@ -1,7 +1,7 @@
 ---
 title: "Enric Prats‐Salvado"
-description: "Enric Prats‐Salvado, Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR), Germany. CDR Researcher Census top lists (2026-11.5): DAC (Europe rank 46 by activity, 278 by citations). 33 publications, h-index 5, 154 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Enric Prats‐Salvado, Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR), Germany. CDR Researcher Census top lists (2026-12): DAC (Europe rank 43 by activity, 160 by citations). 33 publications, h-index 5, 154 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/enric-pratssalvado-a5076762/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>Europe: rank 46 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 278 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, DAC</th><td>Europe: rank 43 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 160 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>5</td></tr>
   <tr><th>Citations</th><td>154</td></tr>

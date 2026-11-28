@@ -1,7 +1,7 @@
 ---
 title: "Carlos Paulo"
-description: "Carlos Paulo, Trent University, Canada. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 55 by activity, 47 by citations). 60 publications, h-index 17, 874 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Carlos Paulo, Trent University, Canada. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 5 by activity, 4 by citations), Enhanced Weathering (worldwide rank 115 by activity, 82 by citations). 60 publications, h-index 17, 874 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/carlos-paulo-a5077581/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Trent University</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 55 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 47 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 5 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 4 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 115 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 82 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>17</td></tr>
   <tr><th>Citations</th><td>874</td></tr>

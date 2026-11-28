@@ -1,7 +1,7 @@
 ---
 title: "Nikol Kirova"
-description: "Nikol Kirova, Institute for Advanced Architecture of Catalonia, Spain. 10 publications, h-index 3, 11 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Nikol Kirova, Institute for Advanced Architecture of Catalonia, Spain. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 90 by activity, 3607 by citations; Europe rank 36 by activity, 725 by citations). 10 publications, h-index 3, 11 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/nikol-kirova-a5042136/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Institute for Advanced Architecture of Catalonia</td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 90 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 3607 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 36 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 725 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>3</td></tr>
   <tr><th>Citations</th><td>11</td></tr>

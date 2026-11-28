@@ -1,7 +1,7 @@
 ---
 title: "Dirk Paessler"
-description: "Dirk Paessler, Carbon Drawdown Initiative, Germany. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 32 by activity, 1671 by citations; Europe rank 23 by activity, 489 by citations). 26 publications, h-index 3, 26 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Dirk Paessler, Carbon Drawdown Initiative, Germany. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 37 by activity, 639 by citations; Europe rank 24 by activity, 257 by citations). 26 publications, h-index 3, 26 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/dirk-paessler-a5009555/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Carbon Drawdown Initiative</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 32 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 1671 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 23 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 489 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 37 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 639 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 24 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 257 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>3</td></tr>
   <tr><th>Citations</th><td>26</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Carolin R. Löscher"
-description: "Carolin R. Löscher, University of Southern Denmark, Denmark. 151 publications, h-index 38, 4,756 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Carolin R. Löscher, University of Southern Denmark, Denmark. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 314 by activity, 78 by citations; Europe rank 135 by activity, 33 by citations). 151 publications, h-index 38, 4,756 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/carolin-r-loscher-a5003302/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Southern Denmark</td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 314 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 78 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 135 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 33 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>38</td></tr>
   <tr><th>Citations</th><td>4,756</td></tr>

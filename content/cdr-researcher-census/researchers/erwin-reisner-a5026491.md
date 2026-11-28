@@ -1,7 +1,7 @@
 ---
 title: "Erwin Reisner"
-description: "Erwin Reisner, University of Cambridge, United Kingdom. 615 publications, h-index 103, 33,750 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Erwin Reisner, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (Europe rank 97 by activity, 43 by citations). 615 publications, h-index 103, 33,750 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/erwin-reisner-a5026491/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Cambridge</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, DAC</th><td>Europe: rank 97 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 43 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>103</td></tr>
   <tr><th>Citations</th><td>33,750</td></tr>

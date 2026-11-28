@@ -1,7 +1,7 @@
 ---
 title: "Amilcare Porporato"
-description: "Amilcare Porporato, Princeton University, United States. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 106 by activity, 45 by citations). 569 publications, h-index 82, 30,178 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Amilcare Porporato, Princeton University, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 110 by activity, 44 by citations). 569 publications, h-index 82, 30,178 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/amilcare-porporato-a5010484/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Princeton University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 106 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 45 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 110 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 44 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>82</td></tr>
   <tr><th>Citations</th><td>30,178</td></tr>

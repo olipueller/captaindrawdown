@@ -1,7 +1,7 @@
 ---
 title: "Sean Low"
-description: "Sean Low, Aarhus University, Denmark. CDR Researcher Census top lists (2026-11.5): Cross-cutting CDR (worldwide rank 81 by activity, 98 by citations). 77 publications, h-index 25, 2,028 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Sean Low, Aarhus University, Denmark. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 10 by activity, 4 by citations; Europe rank 8 by activity, 3 by citations), Ocean CDR (worldwide rank 821 by activity, 90 by citations; Europe rank 315 by activity, 38 by citations). 77 publications, h-index 25, 2,028 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/sean-low-a5005320/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Aarhus University</td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 81 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 98 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 10 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 4 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 8 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 3 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 821 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 90 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 315 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 38 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>25</td></tr>
   <tr><th>Citations</th><td>2,028</td></tr>

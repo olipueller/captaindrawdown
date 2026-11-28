@@ -1,7 +1,7 @@
 ---
 title: "Friedrich A. Burger"
-description: "Friedrich A. Burger, University of Bern, Switzerland. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 10 by activity, 2217 by citations; Europe rank 8 by activity, 665 by citations). 59 publications, h-index 16, 1,270 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Friedrich A. Burger, University of Bern, Switzerland. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 82 by activity, 1137 by citations; Europe rank 43 by activity, 393 by citations). 59 publications, h-index 16, 1,270 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/friedrich-a-burger-a5063499/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Bern</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 10 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 2217 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 8 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 665 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 82 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 1137 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 43 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 393 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>16</td></tr>
   <tr><th>Citations</th><td>1,270</td></tr>

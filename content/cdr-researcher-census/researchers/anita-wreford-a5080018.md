@@ -1,7 +1,7 @@
 ---
 title: "Anita Wreford"
-description: "Anita Wreford, Lincoln University, New Zealand. 157 publications, h-index 28, 5,845 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Anita Wreford, Lincoln University, New Zealand. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 2232 by activity, 90 by citations). 157 publications, h-index 28, 5,845 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/anita-wreford-a5080018/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Lincoln University</td></tr>
   <tr><th>Country</th><td>New Zealand</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 2232 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 90 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>28</td></tr>
   <tr><th>Citations</th><td>5,845</td></tr>

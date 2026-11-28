@@ -1,7 +1,7 @@
 ---
 title: "Thomas Gasser"
-description: "Thomas Gasser, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 29 by activity, 53 by citations; Europe rank 19 by activity, 22 by citations), Cross-cutting CDR (worldwide rank 37 by activity, 140 by citations; Europe rank 25 by activity, 93 by citations). 240 publications, h-index 51, 21,159 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Thomas Gasser, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 50 by activity, 29 by citations; Europe rank 36 by activity, 16 by citations), Cross-cutting CDR (worldwide rank 25 by activity, 27 by citations; Europe rank 19 by activity, 23 by citations). 240 publications, h-index 51, 21,159 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/thomas-gasser-a5062044/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,8 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>International Institute for Applied Systems Analysis</td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 29 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 53 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 19 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 22 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 37 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 140 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 25 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 93 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 50 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 29 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 36 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 16 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 25 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 27 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 19 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 23 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>51</td></tr>
   <tr><th>Citations</th><td>21,159</td></tr>

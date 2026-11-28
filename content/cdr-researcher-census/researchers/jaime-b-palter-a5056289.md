@@ -1,7 +1,7 @@
 ---
 title: "Jaime B. Palter"
-description: "Jaime B. Palter, University of Rhode Island, United States. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 255 by activity, 75 by citations). 115 publications, h-index 33, 3,507 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Jaime B. Palter, University of Rhode Island, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 193 by activity, 47 by citations). 115 publications, h-index 33, 3,507 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/jaime-b-palter-a5056289/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Rhode Island</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 255 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 75 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 193 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 47 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>33</td></tr>
   <tr><th>Citations</th><td>3,507</td></tr>

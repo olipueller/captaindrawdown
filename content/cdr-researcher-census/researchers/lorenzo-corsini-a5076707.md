@@ -1,7 +1,7 @@
 ---
 title: "Lorenzo Corsini"
-description: "Lorenzo Corsini, BioNTech R&D (Austria) GmbH, Germany. 40 publications, h-index 18, 1,448 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Lorenzo Corsini, BioNTech R&D (Austria) GmbH, Germany. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 67 by activity, 103 by citations; Europe rank 14 by activity, 36 by citations). 40 publications, h-index 18, 1,448 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/lorenzo-corsini-a5076707/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>BioNTech R&D (Austria) GmbH</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 67 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 103 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 14 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 36 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>18</td></tr>
   <tr><th>Citations</th><td>1,448</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Juan Adánez"
-description: "Juan Adánez, Instituto de Carboquímica, Spain. 361 publications, h-index 76, 21,928 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Juan Adánez, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 55 by activity, 417 by citations; Europe rank 41 by activity, 214 by citations). 361 publications, h-index 76, 21,928 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/juan-adanez-a5005651/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Instituto de Carboquímica</td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 55 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 417 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 41 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 214 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>76</td></tr>
   <tr><th>Citations</th><td>21,928</td></tr>

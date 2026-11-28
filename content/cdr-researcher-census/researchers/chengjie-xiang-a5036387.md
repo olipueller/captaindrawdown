@@ -1,7 +1,7 @@
 ---
 title: "Chengjie Xiang"
-description: "Chengjie Xiang, Shanghai Jiao Tong University, China. 28 publications, h-index 17, 1,787 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Chengjie Xiang, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 6876 by activity, 71 by citations). 28 publications, h-index 17, 1,787 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/chengjie-xiang-a5036387/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Shanghai Jiao Tong University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 6876 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 71 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>17</td></tr>
   <tr><th>Citations</th><td>1,787</td></tr>

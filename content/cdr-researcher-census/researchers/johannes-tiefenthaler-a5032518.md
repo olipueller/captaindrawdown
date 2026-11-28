@@ -1,7 +1,7 @@
 ---
 title: "Johannes Tiefenthaler"
-description: "Johannes Tiefenthaler, Neustark AG, Switzerland. 11 publications, h-index 6, 228 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Johannes Tiefenthaler, Neustark AG, Switzerland. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 385 by activity, 48 by citations). 11 publications, h-index 6, 228 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/johannes-tiefenthaler-a5032518/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Neustark AG</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>Europe: rank 385 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 48 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>6</td></tr>
   <tr><th>Citations</th><td>228</td></tr>

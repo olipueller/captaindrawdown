@@ -1,7 +1,7 @@
 ---
 title: "Miguel Ángel Sanjuán"
-description: "Miguel Ángel Sanjuán, Universidad Politécnica de Madrid, Spain. 171 publications, h-index 32, 3,789 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Miguel Ángel Sanjuán, Universidad Politécnica de Madrid, Spain. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 38 by activity, 185 by citations). 171 publications, h-index 32, 3,789 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/miguel-angel-sanjuan-a5058681/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Universidad Politécnica de Madrid</td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>Europe: rank 38 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 185 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>32</td></tr>
   <tr><th>Citations</th><td>3,789</td></tr>

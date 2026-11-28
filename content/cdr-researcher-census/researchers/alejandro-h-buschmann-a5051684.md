@@ -1,7 +1,7 @@
 ---
 title: "Alejandro H. Buschmann"
-description: "Alejandro H. Buschmann, Universidad de Los Lagos, Chile. 196 publications, h-index 60, 18,575 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Alejandro H. Buschmann, Universidad de Los Lagos, Chile. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 722 by activity, 81 by citations). 196 publications, h-index 60, 18,575 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/alejandro-h-buschmann-a5051684/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Universidad de Los Lagos</td></tr>
   <tr><th>Country</th><td>Chile</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 722 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 81 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>60</td></tr>
   <tr><th>Citations</th><td>18,575</td></tr>

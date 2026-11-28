@@ -1,7 +1,7 @@
 ---
 title: "Karen Allacker"
-description: "Karen Allacker, KU Leuven, Belgium. 275 publications, h-index 33, 4,175 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Karen Allacker, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 28 by activity, 176 by citations; Europe rank 9 by activity, 67 by citations), Mineralization (worldwide rank 77 by activity, 877 by citations; Europe rank 18 by activity, 194 by citations). 275 publications, h-index 33, 4,175 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/karen-allacker-a5076772/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>KU Leuven</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 28 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 176 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 9 <a href="/data/researchers/biomass-burial/#most-active-europe-top-50">by activity</a>, rank 67 <a href="/data/researchers/biomass-burial/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 77 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 877 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 18 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 194 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>33</td></tr>
   <tr><th>Citations</th><td>4,175</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Can Wang"
-description: "Can Wang, Tsinghua University, China. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 296 by activity, 90 by citations). 351 publications, h-index 69, 13,354 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Can Wang, Tsinghua University, China. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 1590 by activity, 52 by citations). 351 publications, h-index 69, 13,354 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/can-wang-a5100428/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Tsinghua University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 296 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 90 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 1590 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 52 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>69</td></tr>
   <tr><th>Citations</th><td>13,354</td></tr>

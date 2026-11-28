@@ -1,7 +1,7 @@
 ---
 title: "Christian Groves"
-description: "Christian Groves, Fraunhofer Institute for Environmental, Safety and Energy Technology UMSICHT, Germany. 25 publications, h-index 3, 113 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Christian Groves, Fraunhofer Institute for Environmental, Safety and Energy Technology UMSICHT, Germany. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 59 by activity, 1949 by citations; Europe rank 44 by activity, 833 by citations). 25 publications, h-index 3, 113 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/christian-groves-a5029536/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Fraunhofer Institute for Environmental, Safety and Energy Technology UMSICHT</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 59 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 1949 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 44 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 833 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>3</td></tr>
   <tr><th>Citations</th><td>113</td></tr>

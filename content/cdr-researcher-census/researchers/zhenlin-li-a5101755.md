@@ -1,7 +1,7 @@
 ---
 title: "Zhenlin Li"
-description: "Zhenlin Li, Hong Kong Polytechnic University, China. 104 publications, h-index 29, 2,580 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Zhenlin Li, Hong Kong Polytechnic University, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1002 by activity, 41 by citations). 104 publications, h-index 29, 2,580 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/zhenlin-li-a5101755/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Hong Kong Polytechnic University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1002 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 41 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>29</td></tr>
   <tr><th>Citations</th><td>2,580</td></tr>

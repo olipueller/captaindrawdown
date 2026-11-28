@@ -1,7 +1,7 @@
 ---
 title: "Aaron M. Martinez"
-description: "Aaron M. Martinez, University of California, Santa Barbara, United States. 25 publications, h-index 10, 319 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Aaron M. Martinez, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 10 by activity, 109 by citations). 25 publications, h-index 10, 319 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of California, Santa Barbara</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 10 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 109 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>10</td></tr>
   <tr><th>Citations</th><td>319</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Lina Röschel"
-description: "Lina Röschel, Research Institute for Sustainability at GFZ, Germany. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 28 by activity, 704 by citations; Europe rank 17 by activity, 256 by citations). 32 publications, h-index 7, 442 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Lina Röschel, Research Institute for Sustainability at GFZ, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 15 by activity, 448 by citations; Europe rank 8 by activity, 157 by citations). 32 publications, h-index 7, 442 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/lina-roschel-a5025340/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,7 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Research Institute for Sustainability at GFZ</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 28 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 704 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 17 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 256 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 15 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 448 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 8 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 157 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>7</td></tr>
   <tr><th>Citations</th><td>442</td></tr>

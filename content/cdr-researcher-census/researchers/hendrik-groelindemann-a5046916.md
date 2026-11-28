@@ -1,7 +1,7 @@
 ---
 title: "Hendrik Großelindemann"
-description: "Hendrik Großelindemann, University of Bern, Switzerland. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 50 by activity, 2085 by citations; Europe rank 31 by activity, 643 by citations). 16 publications, h-index 3, 67 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Hendrik Großelindemann, University of Bern, Switzerland. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 83 by activity, 1138 by citations; Europe rank 44 by activity, 394 by citations). 16 publications, h-index 3, 67 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/hendrik-groelindemann-a5046916/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Bern</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 50 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 2085 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 31 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 643 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 83 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 1138 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 44 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 394 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>3</td></tr>
   <tr><th>Citations</th><td>67</td></tr>

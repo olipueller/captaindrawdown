@@ -1,7 +1,7 @@
 ---
 title: "Hongxi Luo"
-description: "Hongxi Luo, Princeton University, United States. 60 publications, h-index 23, 1,957 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Hongxi Luo, Princeton University, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 73 by activity, 305 by citations). 60 publications, h-index 23, 1,957 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/hongxi-luo-a5040314/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Princeton University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 73 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 305 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>23</td></tr>
   <tr><th>Citations</th><td>1,957</td></tr>

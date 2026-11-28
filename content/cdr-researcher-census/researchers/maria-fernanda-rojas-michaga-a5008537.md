@@ -1,7 +1,7 @@
 ---
 title: "Maria Fernanda Rojas Michaga"
-description: "Maria Fernanda Rojas Michaga, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 1177 by activity, 30 by citations; Europe rank 347 by activity, 22 by citations). 16 publications, h-index 5, 718 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Maria Fernanda Rojas Michaga, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 6193 by activity, 99 by citations; Europe rank 1277 by activity, 30 by citations). 16 publications, h-index 5, 718 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/maria-fernanda-rojas-michaga-a5008537/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Sheffield</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 1177 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 30 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 347 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 22 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 6193 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 99 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 1277 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 30 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>5</td></tr>
   <tr><th>Citations</th><td>718</td></tr>

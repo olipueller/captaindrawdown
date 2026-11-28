@@ -1,7 +1,7 @@
 ---
 title: "Soon‐Il An"
-description: "Soon‐Il An, Yonsei University, South Korea. CDR Researcher Census top lists (2026-11.5): Cross-cutting CDR (worldwide rank 44 by activity, 220 by citations). 368 publications, h-index 53, 15,280 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Soon‐Il An, Yonsei University, South Korea. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 21 by activity, 68 by citations). 368 publications, h-index 53, 15,280 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/soonil-an-a5033866/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Yonsei University</td></tr>
   <tr><th>Country</th><td>South Korea</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 44 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 220 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 21 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 68 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>53</td></tr>
   <tr><th>Citations</th><td>15,280</td></tr>

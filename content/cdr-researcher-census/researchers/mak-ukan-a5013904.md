@@ -1,7 +1,7 @@
 ---
 title: "Mak Đukan"
-description: "Mak Đukan, Forschungszentrum Jülich, Germany. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 30 by activity, 2746 by citations; Europe rank 19 by activity, 835 by citations). 53 publications, h-index 11, 326 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Mak Đukan, Forschungszentrum Jülich, Germany. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 38 by activity, 4435 by citations; Europe rank 16 by activity, 930 by citations). 53 publications, h-index 11, 326 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/mak-ukan-a5013904/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Forschungszentrum Jülich</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 30 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 2746 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 19 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 835 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 38 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 4435 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 16 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 930 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>11</td></tr>
   <tr><th>Citations</th><td>326</td></tr>

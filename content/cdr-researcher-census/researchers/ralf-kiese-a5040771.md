@@ -1,7 +1,7 @@
 ---
 title: "Ralf Kiese"
-description: "Ralf Kiese, Karlsruhe Institute of Technology, Germany. 411 publications, h-index 63, 16,331 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Ralf Kiese, Karlsruhe Institute of Technology, Germany. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 1248 by activity, 40 by citations). 411 publications, h-index 63, 16,331 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/ralf-kiese-a5040771/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Karlsruhe Institute of Technology</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biochar</th><td>Europe: rank 1248 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 40 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>63</td></tr>
   <tr><th>Citations</th><td>16,331</td></tr>

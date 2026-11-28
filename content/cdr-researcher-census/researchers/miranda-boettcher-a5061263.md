@@ -1,7 +1,7 @@
 ---
 title: "Miranda Boettcher"
-description: "Miranda Boettcher, Stiftung Wissenschaft und Politik, German Institute for International and Security Affairs, Germany. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 7 by activity, 165 by citations; Europe rank 5 by activity, 64 by citations). 86 publications, h-index 18, 1,027 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Miranda Boettcher, Stiftung Wissenschaft und Politik, German Institute for International and Security Affairs, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 5 by activity, 70 by citations; Europe rank 4 by activity, 31 by citations), Cross-cutting CDR (worldwide rank 137 by activity, 65 by citations; Europe rank 94 by activity, 44 by citations). 86 publications, h-index 18, 1,027 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/miranda-boettcher-a5061263/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Stiftung Wissenschaft und Politik, German Institute for International and Security Affairs</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 7 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 165 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 5 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 64 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 5 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 70 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 4 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 31 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 137 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 65 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 94 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 44 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>18</td></tr>
   <tr><th>Citations</th><td>1,027</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Christopher T. Reinhard"
-description: "Christopher T. Reinhard, Georgia Institute of Technology, United States. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 6 by activity, 8 by citations). 246 publications, h-index 59, 15,527 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Christopher T. Reinhard, Georgia Institute of Technology, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 3 by activity, 4 by citations), Ocean CDR (worldwide rank 177 by activity, 95 by citations). 246 publications, h-index 59, 15,527 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Georgia Institute of Technology</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 6 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 8 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 3 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 4 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 177 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 95 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>59</td></tr>
   <tr><th>Citations</th><td>15,527</td></tr>

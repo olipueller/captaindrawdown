@@ -1,7 +1,7 @@
 ---
 title: "Francesco Pietro Campo"
-description: "Francesco Pietro Campo, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 75 by activity, 1473 by citations; Europe rank 45 by activity, 495 by citations). 23 publications, h-index 7, 335 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Francesco Pietro Campo, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 309 by activity, 69 by citations; Europe rank 131 by activity, 30 by citations). 23 publications, h-index 7, 335 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/francesco-pietro-campo-a5047434/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Politecnico di Milano</td></tr>
   <tr><th>Country</th><td>Italy</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 75 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 1473 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 45 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 495 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 309 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 69 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 131 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 30 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>7</td></tr>
   <tr><th>Citations</th><td>335</td></tr>

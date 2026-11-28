@@ -1,7 +1,7 @@
 ---
 title: "Jens Hartmann"
-description: "Jens Hartmann, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 4 by activity, 3 by citations; Europe rank 3 by activity, 3 by citations), Ocean CDR (worldwide rank 20 by activity, 19 by citations; Europe rank 11 by activity, 8 by citations), Biochar (worldwide rank 68 by activity, 6704 by citations; Europe rank 21 by activity, 929 by citations). 365 publications, h-index 71, 25,415 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Jens Hartmann, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 4 by activity, 5 by citations; Europe rank 2 by activity, 3 by citations), Ocean CDR (worldwide rank 61 by activity, 18 by citations; Europe rank 31 by activity, 11 by citations), Biochar (worldwide rank 60 by activity, 2049 by citations; Europe rank 26 by activity, 407 by citations). 365 publications, h-index 71, 25,415 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/jens-hartmann-a5019869/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,9 +29,9 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Universität Hamburg</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 4 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 3 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 3 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 3 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 20 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 19 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 11 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 8 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 68 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 6704 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 21 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 929 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 4 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 5 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 2 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 3 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 61 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 18 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 31 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 11 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 60 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 2049 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 26 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 407 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>71</td></tr>
   <tr><th>Citations</th><td>25,415</td></tr>

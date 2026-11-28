@@ -1,7 +1,7 @@
 ---
 title: "Leonard Jan Müller"
-description: "Leonard Jan Müller, RWTH Aachen University, Germany. 33 publications, h-index 11, 1,613 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Leonard Jan Müller, RWTH Aachen University, Germany. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1352 by activity, 12 by citations; Europe rank 257 by activity, 4 by citations). 33 publications, h-index 11, 1,613 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/leonard-jan-muller-a5007621/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>RWTH Aachen University</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1352 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 12 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 257 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 4 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>11</td></tr>
   <tr><th>Citations</th><td>1,613</td></tr>

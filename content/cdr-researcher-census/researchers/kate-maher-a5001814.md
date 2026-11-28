@@ -1,7 +1,7 @@
 ---
 title: "Kate Maher"
-description: "Kate Maher, Stanford University, United States. 343 publications, h-index 53, 10,963 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Kate Maher, Stanford University, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 74 by activity, 493 by citations), Biochar (worldwide rank 77 by activity, 976 by citations). 343 publications, h-index 53, 10,963 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/kate-maher-a5001814/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Stanford University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 74 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 493 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 77 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 976 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>53</td></tr>
   <tr><th>Citations</th><td>10,963</td></tr>

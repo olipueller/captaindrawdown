@@ -1,7 +1,7 @@
 ---
 title: "Benjamin Möller"
-description: "Benjamin Möller, ETH Zurich, Switzerland. 4 publications, h-index 1, 26 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Benjamin Möller, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 67 by activity, 103 by citations; Europe rank 44 by activity, 66 by citations). 4 publications, h-index 1, 26 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/benjamin-moller-a5120556/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>ETH Zurich</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 67 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 103 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 44 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 66 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>1</td></tr>
   <tr><th>Citations</th><td>26</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Shu-Yuan Pan"
-description: "Shu-Yuan Pan, National Taiwan University, Taiwan. 193 publications, h-index 61, 13,935 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Shu-Yuan Pan, National Taiwan University, Taiwan. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1962 by activity, 76 by citations). 193 publications, h-index 61, 13,935 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/shu-yuan-pan-a5073623/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>National Taiwan University</td></tr>
   <tr><th>Country</th><td>Taiwan</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1962 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 76 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>61</td></tr>
   <tr><th>Citations</th><td>13,935</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Anna P. M. Michel"
-description: "Anna P. M. Michel, Woods Hole Oceanographic Institution, United States. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 69 by activity, 722 by citations). 154 publications, h-index 23, 1,960 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Anna P. M. Michel, Woods Hole Oceanographic Institution, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 49 by activity, 478 by citations). 154 publications, h-index 23, 1,960 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/anna-p-m-michel-a5024026/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Woods Hole Oceanographic Institution</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 69 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 722 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 49 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 478 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>23</td></tr>
   <tr><th>Citations</th><td>1,960</td></tr>

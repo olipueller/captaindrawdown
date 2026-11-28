@@ -1,7 +1,7 @@
 ---
 title: "Eric D. Larson"
-description: "Eric D. Larson, Princeton University, United States. 134 publications, h-index 44, 8,149 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Eric D. Larson, Princeton University, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 72 by activity, 304 by citations). 134 publications, h-index 44, 8,149 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/eric-d-larson-a5101782/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Princeton University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 72 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 304 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>44</td></tr>
   <tr><th>Citations</th><td>8,149</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Josep Peñuelas"
-description: "Josep Peñuelas, Consejo Superior de Investigaciones Científicas, Spain. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 1121 by activity, 16 by citations; Europe rank 430 by activity, 13 by citations), BECCS (worldwide rank 461 by activity, 58 by citations; Europe rank 261 by activity, 23 by citations). 2563 publications, h-index 196, 169,515 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Josep Peñuelas, Consejo Superior de Investigaciones Científicas, Spain. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 251 by activity, 18 by citations; Europe rank 131 by activity, 13 by citations), BECCS (worldwide rank 370 by activity, 31 by citations; Europe rank 204 by activity, 17 by citations), Biochar (worldwide rank 49 by activity, 152 by citations; Europe rank 24 by activity, 38 by citations). 2563 publications, h-index 196, 169,515 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/josep-penuelas-a5016893/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,8 +29,9 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Consejo Superior de Investigaciones Científicas</td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 1121 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 16 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 430 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 13 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 461 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 58 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 261 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 23 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 251 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 18 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 131 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 13 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 370 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 31 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 204 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 17 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 49 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 152 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 24 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 38 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>196</td></tr>
   <tr><th>Citations</th><td>169,515</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Zhengang Liu"
-description: "Zhengang Liu, Northwestern Polytechnical University, China. 120 publications, h-index 35, 4,059 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Zhengang Liu, Northwestern Polytechnical University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 1062 by activity, 70 by citations). 120 publications, h-index 35, 4,059 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/zhengang-liu-a5101703/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Northwestern Polytechnical University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 1062 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 70 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>35</td></tr>
   <tr><th>Citations</th><td>4,059</td></tr>

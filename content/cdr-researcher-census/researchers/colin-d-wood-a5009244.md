@@ -1,7 +1,7 @@
 ---
 title: "Colin D. Wood"
-description: "Colin D. Wood, Commonwealth Scientific and Industrial Research Organisation, Australia. 144 publications, h-index 39, 8,766 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Colin D. Wood, Commonwealth Scientific and Industrial Research Organisation, Australia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 98 by activity, 539 by citations). 144 publications, h-index 39, 8,766 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/colin-d-wood-a5009244/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Commonwealth Scientific and Industrial Research Organisation</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 98 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 539 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>39</td></tr>
   <tr><th>Citations</th><td>8,766</td></tr>

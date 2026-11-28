@@ -1,7 +1,7 @@
 ---
 title: "Ei Ei Khine"
-description: "Ei Ei Khine, Yangon Technological University, MM. 7 publications, h-index 4, 144 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Ei Ei Khine, Yangon Technological University, MM. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1872 by activity, 66 by citations). 7 publications, h-index 4, 144 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/ei-ei-khine-a5049594/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Yangon Technological University</td></tr>
   <tr><th>Country</th><td>MM</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1872 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 66 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>4</td></tr>
   <tr><th>Citations</th><td>144</td></tr>

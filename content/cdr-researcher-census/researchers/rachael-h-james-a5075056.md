@@ -1,7 +1,7 @@
 ---
 title: "Rachael H. James"
-description: "Rachael H. James, University of Southampton, United Kingdom. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 40 by activity, 70 by citations; Europe rank 28 by activity, 51 by citations). 219 publications, h-index 58, 10,313 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Rachael H. James, University of Southampton, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 43 by activity, 20 by citations; Europe rank 27 by activity, 15 by citations), Mineralization (worldwide rank 138 by activity, 92 by citations; Europe rank 27 by activity, 34 by citations). 219 publications, h-index 58, 10,313 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/rachael-h-james-a5075056/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Southampton</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 40 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 70 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 28 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 51 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 43 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 20 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 27 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 15 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 138 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 92 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 27 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 34 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>58</td></tr>
   <tr><th>Citations</th><td>10,313</td></tr>

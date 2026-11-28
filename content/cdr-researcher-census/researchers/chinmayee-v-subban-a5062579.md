@@ -1,7 +1,7 @@
 ---
 title: "Chinmayee V. Subban"
-description: "Chinmayee V. Subban, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 74 by activity, 533 by citations). 61 publications, h-index 14, 912 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Chinmayee V. Subban, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 30 by activity, 286 by citations). 61 publications, h-index 14, 912 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/chinmayee-v-subban-a5062579/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Pacific Northwest National Laboratory</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 74 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 533 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 30 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 286 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>14</td></tr>
   <tr><th>Citations</th><td>912</td></tr>

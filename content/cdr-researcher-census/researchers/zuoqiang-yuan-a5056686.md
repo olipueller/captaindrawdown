@@ -1,7 +1,7 @@
 ---
 title: "Zuoqiang Yuan"
-description: "Zuoqiang Yuan, Northwestern Polytechnical University, China. 133 publications, h-index 36, 5,535 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Zuoqiang Yuan, Northwestern Polytechnical University, China. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 160 by activity, 87 by citations). 133 publications, h-index 36, 5,535 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/zuoqiang-yuan-a5056686/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Northwestern Polytechnical University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 160 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 87 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>36</td></tr>
   <tr><th>Citations</th><td>5,535</td></tr>

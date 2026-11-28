@@ -1,7 +1,7 @@
 ---
 title: "Raynald Giovine"
-description: "Raynald Giovine, University of California, Berkeley, United States. 93 publications, h-index 24, 2,329 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Raynald Giovine, University of California, Berkeley, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 767 by activity, 53 by citations). 93 publications, h-index 24, 2,329 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/raynald-giovine-a5041154/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of California, Berkeley</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 767 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 53 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>24</td></tr>
   <tr><th>Citations</th><td>2,329</td></tr>

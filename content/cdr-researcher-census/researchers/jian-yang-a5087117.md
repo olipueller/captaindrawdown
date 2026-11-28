@@ -1,7 +1,7 @@
 ---
 title: "Jian Yang"
-description: "Jian Yang, Shanghai Jiao Tong University, China. 1050 publications, h-index 74, 23,620 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Jian Yang, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 3946 by activity, 96 by citations). 1050 publications, h-index 74, 23,620 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/jian-yang-a5087117/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Shanghai Jiao Tong University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 3946 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 96 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>74</td></tr>
   <tr><th>Citations</th><td>23,620</td></tr>

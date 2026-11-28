@@ -1,7 +1,7 @@
 ---
 title: "Jan‐Hendrik Hehemann"
-description: "Jan‐Hendrik Hehemann, University of Bremen, Germany. 217 publications, h-index 44, 8,326 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Jan‐Hendrik Hehemann, University of Bremen, Germany. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 57 by activity, 146 by citations; Europe rank 30 by activity, 51 by citations). 217 publications, h-index 44, 8,326 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/janhendrik-hehemann-a5062026/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Bremen</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 57 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 146 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 30 <a href="/data/researchers/biomass-burial/#most-active-europe-top-50">by activity</a>, rank 51 <a href="/data/researchers/biomass-burial/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>44</td></tr>
   <tr><th>Citations</th><td>8,326</td></tr>

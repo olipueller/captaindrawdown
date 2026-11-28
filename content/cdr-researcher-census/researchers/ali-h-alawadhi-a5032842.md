@@ -1,7 +1,7 @@
 ---
 title: "Ali H. Alawadhi"
-description: "Ali H. Alawadhi, United Arab Emirates University, United Arab Emirates. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 4417 by activity, 74 by citations). 23 publications, h-index 13, 1,953 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Ali H. Alawadhi, United Arab Emirates University, United Arab Emirates. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 1096 by activity, 11 by citations). 23 publications, h-index 13, 1,953 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/ali-h-alawadhi-a5032842/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>United Arab Emirates University</td></tr>
   <tr><th>Country</th><td>United Arab Emirates</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 4417 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 74 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 1096 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 11 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>13</td></tr>
   <tr><th>Citations</th><td>1,953</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Scott C. Doney"
-description: "Scott C. Doney, University of Virginia, United States. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 298 by activity, 38 by citations). 660 publications, h-index 134, 84,856 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Scott C. Doney, University of Virginia, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 174 by activity, 28 by citations), Cross-cutting CDR (worldwide rank 119 by activity, 53 by citations). 660 publications, h-index 134, 84,856 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/scott-c-doney-a5019762/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Virginia</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 298 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 38 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 174 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 28 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 119 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 53 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>134</td></tr>
   <tr><th>Citations</th><td>84,856</td></tr>

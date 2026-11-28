@@ -1,7 +1,7 @@
 ---
 title: "Joachim Sauer"
-description: "Joachim Sauer, Humboldt-Universität zu Berlin, Germany. 588 publications, h-index 99, 32,355 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Joachim Sauer, Humboldt-Universität zu Berlin, Germany. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 5229 by activity, 58 by citations; Europe rank 1091 by activity, 20 by citations). 588 publications, h-index 99, 32,355 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/joachim-sauer-a5079038/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Humboldt-Universität zu Berlin</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 5229 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 58 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 1091 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 20 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>99</td></tr>
   <tr><th>Citations</th><td>32,355</td></tr>

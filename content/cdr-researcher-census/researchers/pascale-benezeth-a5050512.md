@@ -1,7 +1,7 @@
 ---
 title: "Pascale Bénézeth"
-description: "Pascale Bénézeth, Centre National de la Recherche Scientifique, France. 164 publications, h-index 44, 5,247 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Pascale Bénézeth, Centre National de la Recherche Scientifique, France. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 43 by activity, 224 by citations). 164 publications, h-index 44, 5,247 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/pascale-benezeth-a5050512/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Centre National de la Recherche Scientifique</td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>Europe: rank 43 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 224 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>44</td></tr>
   <tr><th>Citations</th><td>5,247</td></tr>

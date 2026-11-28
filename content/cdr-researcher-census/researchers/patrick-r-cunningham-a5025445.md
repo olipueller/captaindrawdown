@@ -1,7 +1,7 @@
 ---
 title: "Patrick R. Cunningham"
-description: "Patrick R. Cunningham, University of California, Germany. 26 publications, h-index 13, 639 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Patrick R. Cunningham, University of California, Germany. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 29 by activity, 197 by citations). 26 publications, h-index 13, 639 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/patrick-r-cunningham-a5025445/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of California</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>Europe: rank 29 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 197 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>13</td></tr>
   <tr><th>Citations</th><td>639</td></tr>

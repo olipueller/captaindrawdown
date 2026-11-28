@@ -1,7 +1,7 @@
 ---
 title: "Simon Roussanaly"
-description: "Simon Roussanaly, SINTEF Energy Research, Norway. 156 publications, h-index 39, 5,402 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Simon Roussanaly, SINTEF Energy Research, Norway. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 18 by activity, 811 by citations; Europe rank 15 by activity, 390 by citations). 156 publications, h-index 39, 5,402 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/simon-roussanaly-a5006945/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>SINTEF Energy Research</td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 18 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 811 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 15 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 390 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>39</td></tr>
   <tr><th>Citations</th><td>5,402</td></tr>

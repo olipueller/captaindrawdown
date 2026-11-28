@@ -1,7 +1,7 @@
 ---
 title: "Cecilia Sundberg"
-description: "Cecilia Sundberg, Swedish University of Agricultural Sciences, Sweden. CDR Researcher Census top lists (2026-11.5): Biochar (worldwide rank 44 by activity, 103 by citations; Europe rank 14 by activity, 19 by citations). 152 publications, h-index 42, 5,284 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Cecilia Sundberg, Swedish University of Agricultural Sciences, Sweden. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 16 by activity, 58 by citations; Europe rank 10 by activity, 17 by citations). 152 publications, h-index 42, 5,284 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/cecilia-sundberg-a5031213/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Swedish University of Agricultural Sciences</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 44 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 103 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 14 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 19 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 16 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 58 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 10 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 17 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>42</td></tr>
   <tr><th>Citations</th><td>5,284</td></tr>

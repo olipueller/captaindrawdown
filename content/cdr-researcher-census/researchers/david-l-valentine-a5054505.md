@@ -1,7 +1,7 @@
 ---
 title: "David L. Valentine"
-description: "David L. Valentine, University of California, Santa Barbara, United States. 272 publications, h-index 55, 14,141 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "David L. Valentine, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 294 by activity, 73 by citations). 272 publications, h-index 55, 14,141 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/david-l-valentine-a5054505/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of California, Santa Barbara</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 294 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 73 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>55</td></tr>
   <tr><th>Citations</th><td>14,141</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Emilia Jankowska"
-description: "Emilia Jankowska, Montclair Hospital Medical Center, United States. 37 publications, h-index 18, 3,040 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Emilia Jankowska, Montclair Hospital Medical Center, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 63 by activity, 229 by citations). 37 publications, h-index 18, 3,040 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/emilia-jankowska-a5055160/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Montclair Hospital Medical Center</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 63 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 229 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>18</td></tr>
   <tr><th>Citations</th><td>3,040</td></tr>

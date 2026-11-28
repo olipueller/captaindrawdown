@@ -1,7 +1,7 @@
 ---
 title: "Andreas Leemann"
-description: "Andreas Leemann, Empa, Switzerland. 193 publications, h-index 49, 7,642 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Andreas Leemann, Empa, Switzerland. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1868 by activity, 21 by citations; Europe rank 364 by activity, 9 by citations). 193 publications, h-index 49, 7,642 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/andreas-leemann-a5084088/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Empa</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1868 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 21 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 364 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 9 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>49</td></tr>
   <tr><th>Citations</th><td>7,642</td></tr>

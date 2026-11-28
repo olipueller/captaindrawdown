@@ -1,7 +1,7 @@
 ---
 title: "Peter Wade"
-description: "Peter Wade, University of Manchester, United Kingdom. 345 publications, h-index 41, 6,832 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Peter Wade, University of Manchester, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 144 by activity, 77 by citations). 345 publications, h-index 41, 6,832 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/peter-wade-a5048347/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Manchester</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 144 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 77 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>41</td></tr>
   <tr><th>Citations</th><td>6,832</td></tr>

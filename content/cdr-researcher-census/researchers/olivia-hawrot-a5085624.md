@@ -1,7 +1,7 @@
 ---
 title: "Olivia Hawrot"
-description: "Olivia Hawrot, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 267 by activity, 64 by citations), Ocean CDR (worldwide rank 1092 by activity, 74 by citations). 11 publications, h-index 7, 540 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Olivia Hawrot, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 126 by activity, 42 by citations; Europe rank 25 by activity, 16 by citations), Ocean CDR (worldwide rank 572 by activity, 41 by citations; Europe rank 224 by activity, 20 by citations), DAC (Europe rank 109 by activity, 36 by citations). 11 publications, h-index 7, 540 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/olivia-hawrot-a5085624/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,8 +26,9 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Heriot-Watt University</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 267 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 64 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 1092 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 74 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 126 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 42 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 25 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 16 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 572 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 41 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 224 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 20 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>Europe: rank 109 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 36 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>7</td></tr>
   <tr><th>Citations</th><td>540</td></tr>

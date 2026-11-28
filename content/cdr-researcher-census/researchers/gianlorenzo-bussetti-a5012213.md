@@ -1,7 +1,7 @@
 ---
 title: "Gianlorenzo Bussetti"
-description: "Gianlorenzo Bussetti, Politecnico di Milano, Italy. 245 publications, h-index 28, 2,818 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Gianlorenzo Bussetti, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 55 by activity, 484 by citations; Europe rank 12 by activity, 111 by citations). 245 publications, h-index 28, 2,818 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/gianlorenzo-bussetti-a5012213/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Politecnico di Milano</td></tr>
   <tr><th>Country</th><td>Italy</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 55 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 484 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 12 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 111 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>28</td></tr>
   <tr><th>Citations</th><td>2,818</td></tr>

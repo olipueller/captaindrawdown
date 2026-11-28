@@ -1,7 +1,7 @@
 ---
 title: "Arianna Azzellino"
-description: "Arianna Azzellino, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 40 by activity, 721 by citations; Europe rank 24 by activity, 258 by citations). 235 publications, h-index 30, 3,254 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Arianna Azzellino, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 74 by activity, 415 by citations; Europe rank 38 by activity, 139 by citations). 235 publications, h-index 30, 3,254 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/arianna-azzellino-a5025068/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Politecnico di Milano</td></tr>
   <tr><th>Country</th><td>Italy</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 40 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 721 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 24 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 258 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 74 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 415 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 38 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 139 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>30</td></tr>
   <tr><th>Citations</th><td>3,254</td></tr>

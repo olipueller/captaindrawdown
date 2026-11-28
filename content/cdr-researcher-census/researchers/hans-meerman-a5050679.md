@@ -1,7 +1,7 @@
 ---
 title: "Hans Meerman"
-description: "Hans Meerman, Hogeschool van Arnhem en Nijmegen, Netherlands. 38 publications, h-index 22, 1,521 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Hans Meerman, Hogeschool van Arnhem en Nijmegen, Netherlands. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 1068 by activity, 63 by citations; Europe rank 489 by activity, 34 by citations). 38 publications, h-index 22, 1,521 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/hans-meerman-a5050679/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Hogeschool van Arnhem en Nijmegen</td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 1068 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 63 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 489 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 34 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>22</td></tr>
   <tr><th>Citations</th><td>1,521</td></tr>

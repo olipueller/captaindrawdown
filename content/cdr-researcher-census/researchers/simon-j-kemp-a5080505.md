@@ -1,7 +1,7 @@
 ---
 title: "Simon J. Kemp"
-description: "Simon J. Kemp, British Geological Survey, United Kingdom. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 3560 by activity, 87 by citations). 125 publications, h-index 26, 2,234 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Simon J. Kemp, British Geological Survey, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 619 by activity, 52 by citations; Europe rank 248 by activity, 36 by citations). 125 publications, h-index 26, 2,234 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/simon-j-kemp-a5080505/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>British Geological Survey</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 3560 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 87 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 619 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 52 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 248 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 36 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>26</td></tr>
   <tr><th>Citations</th><td>2,234</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Laura Steinwidder"
-description: "Laura Steinwidder, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 11 by activity, 171 by citations; Europe rank 8 by activity, 91 by citations). 41 publications, h-index 7, 198 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Laura Steinwidder, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 11 by activity, 110 by citations; Europe rank 7 by activity, 70 by citations), Mineralization (worldwide rank 73 by activity, 679 by citations; Europe rank 16 by activity, 164 by citations). 41 publications, h-index 7, 198 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/laura-steinwidder-a5058405/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Antwerp</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 11 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 171 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 8 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 91 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 11 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 110 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 7 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 70 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 73 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 679 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 16 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 164 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>7</td></tr>
   <tr><th>Citations</th><td>198</td></tr>

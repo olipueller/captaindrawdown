@@ -1,7 +1,7 @@
 ---
 title: "Artem Baklanov"
-description: "Artem Baklanov, International Institute for Applied Systems Analysis, Austria. 53 publications, h-index 9, 633 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Artem Baklanov, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 210 by activity, 71 by citations; Europe rank 135 by activity, 49 by citations). 53 publications, h-index 9, 633 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/artem-baklanov-a5010965/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>International Institute for Applied Systems Analysis</td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 210 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 71 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 135 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 49 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>9</td></tr>
   <tr><th>Citations</th><td>633</td></tr>

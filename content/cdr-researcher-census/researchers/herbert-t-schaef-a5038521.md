@@ -1,7 +1,7 @@
 ---
 title: "Herbert T. Schaef"
-description: "Herbert T. Schaef, Pacific Northwest National Laboratory, United States. 241 publications, h-index 49, 9,319 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Herbert T. Schaef, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 11 by activity, 55 by citations). 241 publications, h-index 49, 9,319 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/herbert-t-schaef-a5038521/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Pacific Northwest National Laboratory</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 11 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 55 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>49</td></tr>
   <tr><th>Citations</th><td>9,319</td></tr>

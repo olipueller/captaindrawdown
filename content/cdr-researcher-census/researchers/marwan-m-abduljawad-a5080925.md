@@ -1,7 +1,7 @@
 ---
 title: "Marwan M. Abduljawad"
-description: "Marwan M. Abduljawad, King Abdulaziz City for Science and Technology, Saudi Arabia. 31 publications, h-index 13, 1,197 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Marwan M. Abduljawad, King Abdulaziz City for Science and Technology, Saudi Arabia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 5231 by activity, 60 by citations). 31 publications, h-index 13, 1,197 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/marwan-m-abduljawad-a5080925/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>King Abdulaziz City for Science and Technology</td></tr>
   <tr><th>Country</th><td>Saudi Arabia</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 5231 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 60 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>13</td></tr>
   <tr><th>Citations</th><td>1,197</td></tr>

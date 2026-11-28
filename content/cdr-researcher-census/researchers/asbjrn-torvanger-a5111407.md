@@ -1,7 +1,7 @@
 ---
 title: "Asbjørn Torvanger"
-description: "Asbjørn Torvanger, CICERO Center for International Climate Research, Norway. 148 publications, h-index 25, 4,083 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Asbjørn Torvanger, CICERO Center for International Climate Research, Norway. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 548 by activity, 89 by citations). 148 publications, h-index 25, 4,083 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/asbjrn-torvanger-a5111407/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>CICERO Center for International Climate Research</td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 548 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 89 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>25</td></tr>
   <tr><th>Citations</th><td>4,083</td></tr>

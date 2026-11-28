@@ -1,7 +1,7 @@
 ---
 title: "Juerg Matter"
-description: "Juerg Matter, University of Southampton, United Kingdom. 205 publications, h-index 37, 7,006 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Juerg Matter, University of Southampton, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 187 by activity, 88 by citations; Europe rank 40 by activity, 30 by citations). 205 publications, h-index 37, 7,006 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/juerg-matter-a5022955/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Southampton</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 187 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 88 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 40 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 30 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>37</td></tr>
   <tr><th>Citations</th><td>7,006</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Charly A. Moras"
-description: "Charly A. Moras, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 23 by activity, 25 by citations; Europe rank 13 by activity, 12 by citations). 36 publications, h-index 8, 429 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Charly A. Moras, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 24 by activity, 20 by citations; Europe rank 12 by activity, 12 by citations). 36 publications, h-index 8, 429 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/charly-a-moras-a5020057/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Universität Hamburg</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 23 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 25 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 13 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 12 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 24 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 20 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 12 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 12 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>8</td></tr>
   <tr><th>Citations</th><td>429</td></tr>

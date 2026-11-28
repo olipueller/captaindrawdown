@@ -1,7 +1,7 @@
 ---
 title: "D.A.H. Teagle"
-description: "D.A.H. Teagle, University of Southampton, United Kingdom. 477 publications, h-index 56, 9,834 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "D.A.H. Teagle, University of Southampton, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 137 by activity, 91 by citations; Europe rank 26 by activity, 33 by citations). 477 publications, h-index 56, 9,834 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/dah-teagle-a5086777/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Southampton</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 137 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 91 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 26 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 33 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>56</td></tr>
   <tr><th>Citations</th><td>9,834</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Simone Beutle"
-description: "Simone Beutle, REACH Innovation GmbH, Germany. 4 publications, h-index n/a, 0 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Simone Beutle, REACH Innovation GmbH, Germany. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 70 by activity, 1960 by citations). 4 publications, h-index n/a, 0 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/simone-beutle-a5124336/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>REACH Innovation GmbH</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 70 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 1960 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>n/a</td></tr>
   <tr><th>Citations</th><td>0</td></tr>

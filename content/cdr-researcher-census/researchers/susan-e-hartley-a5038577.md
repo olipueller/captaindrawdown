@@ -1,7 +1,7 @@
 ---
 title: "Susan E. Hartley"
-description: "Susan E. Hartley, University of Sheffield, United Kingdom. 253 publications, h-index 69, 17,939 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Susan E. Hartley, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 408 by activity, 69 by citations; Europe rank 185 by activity, 49 by citations). 253 publications, h-index 69, 17,939 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/susan-e-hartley-a5038577/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Sheffield</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 408 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 69 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 185 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 49 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>69</td></tr>
   <tr><th>Citations</th><td>17,939</td></tr>

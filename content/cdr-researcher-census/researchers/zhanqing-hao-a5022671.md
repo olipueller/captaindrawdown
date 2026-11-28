@@ -1,7 +1,7 @@
 ---
 title: "Zhanqing Hao"
-description: "Zhanqing Hao, Northwestern Polytechnical University, China. 220 publications, h-index 52, 10,030 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Zhanqing Hao, Northwestern Polytechnical University, China. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 233 by activity, 99 by citations). 220 publications, h-index 52, 10,030 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/zhanqing-hao-a5022671/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Northwestern Polytechnical University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 233 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 99 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>52</td></tr>
   <tr><th>Citations</th><td>10,030</td></tr>

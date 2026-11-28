@@ -1,7 +1,7 @@
 ---
 title: "Rong Wang"
-description: "Rong Wang, Fudan University, China. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 216 by activity, 54 by citations). 149 publications, h-index 57, 11,495 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Rong Wang, Fudan University, China. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 371 by activity, 32 by citations). 149 publications, h-index 57, 11,495 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/rong-wang-a5100324/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Fudan University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 216 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 54 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 371 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 32 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>57</td></tr>
   <tr><th>Citations</th><td>11,495</td></tr>

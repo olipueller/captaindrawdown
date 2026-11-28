@@ -1,7 +1,7 @@
 ---
 title: "Jiayin Yuan"
-description: "Jiayin Yuan, Stockholm University, Sweden. 376 publications, h-index 72, 20,234 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Jiayin Yuan, Stockholm University, Sweden. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 56 by activity, 1120 by citations; Europe rank 20 by activity, 288 by citations). 376 publications, h-index 72, 20,234 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/jiayin-yuan-a5045716/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Stockholm University</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 56 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 1120 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 20 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 288 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>72</td></tr>
   <tr><th>Citations</th><td>20,234</td></tr>

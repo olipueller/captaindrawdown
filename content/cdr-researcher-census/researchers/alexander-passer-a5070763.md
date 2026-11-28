@@ -1,7 +1,7 @@
 ---
 title: "Alexander Passer"
-description: "Alexander Passer, Graz University of Technology, Austria. 318 publications, h-index 34, 6,140 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Alexander Passer, Graz University of Technology, Austria. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 26 by activity, 174 by citations; Europe rank 8 by activity, 66 by citations). 318 publications, h-index 34, 6,140 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/alexander-passer-a5070763/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Graz University of Technology</td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 26 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 174 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 8 <a href="/data/researchers/biomass-burial/#most-active-europe-top-50">by activity</a>, rank 66 <a href="/data/researchers/biomass-burial/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>34</td></tr>
   <tr><th>Citations</th><td>6,140</td></tr>

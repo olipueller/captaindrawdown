@@ -1,7 +1,7 @@
 ---
 title: "Darliane Cristina Soares de Souza"
-description: "Darliane Cristina Soares de Souza, Universidade Federal Rural do Semi-Árido, Brazil. 18 publications, h-index 3, 45 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Darliane Cristina Soares de Souza, Universidade Federal Rural do Semi-Árido, Brazil. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 61 by activity, 2394 by citations). 18 publications, h-index 3, 45 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/darliane-cristina-soares-de-souza-a5031281/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Universidade Federal Rural do Semi-Árido</td></tr>
   <tr><th>Country</th><td>Brazil</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 61 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 2394 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>3</td></tr>
   <tr><th>Citations</th><td>45</td></tr>

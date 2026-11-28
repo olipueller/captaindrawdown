@@ -1,7 +1,7 @@
 ---
 title: "Emily T. Nienhuis"
-description: "Emily T. Nienhuis, Pacific Northwest National Laboratory, United States. 98 publications, h-index 15, 620 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Emily T. Nienhuis, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 23 by activity, 292 by citations). 98 publications, h-index 15, 620 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/emily-t-nienhuis-a5076183/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Pacific Northwest National Laboratory</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 23 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 292 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>15</td></tr>
   <tr><th>Citations</th><td>620</td></tr>

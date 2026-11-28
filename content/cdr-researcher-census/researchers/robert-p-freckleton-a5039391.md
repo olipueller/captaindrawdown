@@ -1,7 +1,7 @@
 ---
 title: "Robert P. Freckleton"
-description: "Robert P. Freckleton, University of Sheffield, United Kingdom. 287 publications, h-index 82, 31,725 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Robert P. Freckleton, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 518 by activity, 40 by citations; Europe rank 221 by activity, 30 by citations). 287 publications, h-index 82, 31,725 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/robert-p-freckleton-a5039391/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Sheffield</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 518 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 40 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 221 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 30 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>82</td></tr>
   <tr><th>Citations</th><td>31,725</td></tr>

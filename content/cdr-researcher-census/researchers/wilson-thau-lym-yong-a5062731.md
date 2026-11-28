@@ -1,7 +1,7 @@
 ---
 title: "Wilson Thau Lym Yong"
-description: "Wilson Thau Lym Yong, Universiti of Malaysia Sabah, Malaysia. 95 publications, h-index 25, 2,281 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Wilson Thau Lym Yong, Universiti of Malaysia Sabah, Malaysia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 2825 by activity, 87 by citations). 95 publications, h-index 25, 2,281 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/wilson-thau-lym-yong-a5062731/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Universiti of Malaysia Sabah</td></tr>
   <tr><th>Country</th><td>Malaysia</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 2825 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 87 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>25</td></tr>
   <tr><th>Citations</th><td>2,281</td></tr>

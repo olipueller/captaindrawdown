@@ -1,7 +1,7 @@
 ---
 title: "C. Heath Stanfield"
-description: "C. Heath Stanfield, Pacific Northwest National Laboratory, United States. 29 publications, h-index 8, 160 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "C. Heath Stanfield, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 50 by activity, 293 by citations). 29 publications, h-index 8, 160 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/c-heath-stanfield-a5094005/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Pacific Northwest National Laboratory</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 50 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 293 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>8</td></tr>
   <tr><th>Citations</th><td>160</td></tr>

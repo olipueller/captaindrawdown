@@ -1,7 +1,7 @@
 ---
 title: "Harry William Deckman"
-description: "Harry William Deckman, University of California, Berkeley, United States. 106 publications, h-index 33, 5,553 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Harry William Deckman, University of California, Berkeley, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 356 by activity, 54 by citations). 106 publications, h-index 33, 5,553 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/harry-william-deckman-a5113995/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of California, Berkeley</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 356 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 54 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>33</td></tr>
   <tr><th>Citations</th><td>5,553</td></tr>

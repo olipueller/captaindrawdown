@@ -1,7 +1,7 @@
 ---
 title: "Alberto Calloni"
-description: "Alberto Calloni, Politecnico di Milano, Italy. 132 publications, h-index 24, 1,695 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Alberto Calloni, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 34 by activity, 179 by citations). 132 publications, h-index 24, 1,695 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/alberto-calloni-a5035253/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Politecnico di Milano</td></tr>
   <tr><th>Country</th><td>Italy</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>Europe: rank 34 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 179 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>24</td></tr>
   <tr><th>Citations</th><td>1,695</td></tr>

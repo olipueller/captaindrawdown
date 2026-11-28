@@ -1,7 +1,7 @@
 ---
 title: "Mihrimah Ozkan"
-description: "Mihrimah Ozkan, University of California, Riverside, United States. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 145 by activity, 26 by citations). 196 publications, h-index 46, 6,975 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Mihrimah Ozkan, University of California, Riverside, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 425 by activity, 52 by citations). 196 publications, h-index 46, 6,975 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/mihrimah-ozkan-a5039562/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of California, Riverside</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 145 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 26 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 425 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 52 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>46</td></tr>
   <tr><th>Citations</th><td>6,975</td></tr>

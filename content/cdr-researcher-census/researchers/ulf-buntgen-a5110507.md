@@ -1,7 +1,7 @@
 ---
 title: "Ulf Büntgen"
-description: "Ulf Büntgen, Czech Academy of Sciences, Czech Republic. 848 publications, h-index 91, 42,331 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Ulf Büntgen, Czech Academy of Sciences, Czech Republic. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 85 by activity, 190 by citations; Europe rank 49 by activity, 75 by citations). 848 publications, h-index 91, 42,331 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/ulf-buntgen-a5110507/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Czech Academy of Sciences</td></tr>
   <tr><th>Country</th><td>Czech Republic</td></tr>
   <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 85 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 190 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 49 <a href="/data/researchers/biomass-burial/#most-active-europe-top-50">by activity</a>, rank 75 <a href="/data/researchers/biomass-burial/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>91</td></tr>
   <tr><th>Citations</th><td>42,331</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Carol Hunsberger"
-description: "Carol Hunsberger, Western University, Canada. 56 publications, h-index 22, 1,804 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Carol Hunsberger, Western University, Canada. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2367 by activity, 96 by citations). 56 publications, h-index 22, 1,804 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/carol-hunsberger-a5050430/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Western University</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 2367 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 96 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>22</td></tr>
   <tr><th>Citations</th><td>1,804</td></tr>

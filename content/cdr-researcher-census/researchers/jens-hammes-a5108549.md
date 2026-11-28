@@ -1,7 +1,7 @@
 ---
 title: "Jens Hammes"
-description: "Jens Hammes, Carbon Drawdown Initiative, Germany. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 27 by activity, 612 by citations; Europe rank 18 by activity, 211 by citations). 3 publications, h-index 2, 10 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Jens Hammes, Carbon Drawdown Initiative, Germany. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 36 by activity, 347 by citations; Europe rank 23 by activity, 156 by citations). 3 publications, h-index 2, 10 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/jens-hammes-a5108549/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Carbon Drawdown Initiative</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 27 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 612 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 18 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 211 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 36 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 347 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 23 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 156 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>2</td></tr>
   <tr><th>Citations</th><td>10</td></tr>

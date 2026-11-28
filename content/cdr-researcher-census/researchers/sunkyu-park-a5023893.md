@@ -1,7 +1,7 @@
 ---
 title: "Sunkyu Park"
-description: "Sunkyu Park, North Carolina State University, United States. 214 publications, h-index 52, 12,091 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Sunkyu Park, North Carolina State University, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 42 by activity, 797 by citations). 214 publications, h-index 52, 12,091 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/sunkyu-park-a5023893/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>North Carolina State University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 42 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 797 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>52</td></tr>
   <tr><th>Citations</th><td>12,091</td></tr>

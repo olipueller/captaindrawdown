@@ -1,7 +1,7 @@
 ---
 title: "Mark E. Hodson"
-description: "Mark E. Hodson, University of York, United Kingdom. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 4898 by activity, 91 by citations). 278 publications, h-index 54, 10,732 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Mark E. Hodson, University of York, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 2015 by activity, 81 by citations). 278 publications, h-index 54, 10,732 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/mark-e-hodson-a5023190/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of York</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 4898 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 91 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 2015 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 81 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>54</td></tr>
   <tr><th>Citations</th><td>10,732</td></tr>

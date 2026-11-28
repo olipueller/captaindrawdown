@@ -1,7 +1,7 @@
 ---
 title: "Donata Chiari"
-description: "Donata Chiari, University of Bologna, Italy. 5 publications, h-index n/a, 0 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Donata Chiari, University of Bologna, Italy. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 62 by activity, 1952 by citations; Europe rank 47 by activity, 836 by citations). 5 publications, h-index n/a, 0 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/donata-chiari-a5127581/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Bologna</td></tr>
   <tr><th>Country</th><td>Italy</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 62 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 1952 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 47 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 836 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>n/a</td></tr>
   <tr><th>Citations</th><td>0</td></tr>

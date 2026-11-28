@@ -1,7 +1,7 @@
 ---
 title: "Meng Lin"
-description: "Meng Lin, Southern University of Science and Technology, China. 120 publications, h-index 28, 3,351 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Meng Lin, Southern University of Science and Technology, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 82 by activity, 928 by citations). 120 publications, h-index 28, 3,351 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/meng-lin-a5000861/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Southern University of Science and Technology</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 82 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 928 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>28</td></tr>
   <tr><th>Citations</th><td>3,351</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Tullia Calogiuri"
-description: "Tullia Calogiuri, Wageningen University & Research, Netherlands. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 45 by activity, 352 by citations; Europe rank 33 by activity, 147 by citations). 28 publications, h-index 5, 134 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Tullia Calogiuri, Wageningen University & Research, Netherlands. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 31 by activity, 234 by citations; Europe rank 20 by activity, 117 by citations). 28 publications, h-index 5, 134 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/tullia-calogiuri-a5091603/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Wageningen University & Research</td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 45 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 352 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 33 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 147 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 31 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 234 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 20 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 117 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>5</td></tr>
   <tr><th>Citations</th><td>134</td></tr>

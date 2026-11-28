@@ -1,7 +1,7 @@
 ---
 title: "Tatiana Bebchuk"
-description: "Tatiana Bebchuk, University of Cambridge, United Kingdom. 41 publications, h-index 9, 218 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Tatiana Bebchuk, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 83 by activity, 188 by citations; Europe rank 47 by activity, 73 by citations). 41 publications, h-index 9, 218 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/tatiana-bebchuk-a5071786/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Cambridge</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 83 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 188 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 47 <a href="/data/researchers/biomass-burial/#most-active-europe-top-50">by activity</a>, rank 73 <a href="/data/researchers/biomass-burial/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>9</td></tr>
   <tr><th>Citations</th><td>218</td></tr>

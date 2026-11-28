@@ -1,7 +1,7 @@
 ---
 title: "Holly Jean Buck"
-description: "Holly Jean Buck, University at Buffalo, State University of New York, United States. CDR Researcher Census top lists (2026-11.5): Cross-cutting CDR (worldwide rank 152 by activity, 93 by citations). 77 publications, h-index 29, 2,640 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Holly Jean Buck, University at Buffalo, State University of New York, United States. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 140 by activity, 31 by citations). 77 publications, h-index 29, 2,640 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/holly-jean-buck-a5039348/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University at Buffalo, State University of New York</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 152 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 93 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 140 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 31 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>29</td></tr>
   <tr><th>Citations</th><td>2,640</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Tung‐Chai Ling"
-description: "Tung‐Chai Ling, Hunan University, China. 240 publications, h-index 82, 20,329 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Tung‐Chai Ling, Hunan University, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 208 by activity, 2 by citations). 240 publications, h-index 82, 20,329 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/tungchai-ling-a5043422/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Hunan University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 208 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 2 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>82</td></tr>
   <tr><th>Citations</th><td>20,329</td></tr>

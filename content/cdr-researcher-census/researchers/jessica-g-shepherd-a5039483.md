@@ -1,7 +1,7 @@
 ---
 title: "Jessica G. Shepherd"
-description: "Jessica G. Shepherd, University of Edinburgh, United Kingdom. 13 publications, h-index 11, 2,364 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Jessica G. Shepherd, University of Edinburgh, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 8213 by activity, 18 by citations; Europe rank 1485 by activity, 5 by citations). 13 publications, h-index 11, 2,364 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/jessica-g-shepherd-a5039483/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Edinburgh</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 8213 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 18 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 1485 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 5 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>11</td></tr>
   <tr><th>Citations</th><td>2,364</td></tr>

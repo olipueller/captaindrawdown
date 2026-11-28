@@ -1,7 +1,7 @@
 ---
 title: "Pete Christensen"
-description: "Pete Christensen. 1 publications, h-index 1, 2 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Pete Christensen. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 100 by activity, 212 by citations). 1 publications, h-index 1, 2 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/pete-christensen-a5136780/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -20,6 +20,7 @@ robots: "index, follow"
 
 <table class="company-facts cd-facts">
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 100 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 212 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>1</td></tr>
   <tr><th>Citations</th><td>2</td></tr>

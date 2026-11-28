@@ -1,7 +1,7 @@
 ---
 title: "Jan Willem van Groenigen"
-description: "Jan Willem van Groenigen, Wageningen University & Research, Netherlands. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 126 by activity, 80 by citations). 253 publications, h-index 67, 19,148 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Jan Willem van Groenigen, Wageningen University & Research, Netherlands. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 84 by activity, 68 by citations; Europe rank 53 by activity, 48 by citations). 253 publications, h-index 67, 19,148 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/jan-willem-van-groenigen-a5048230/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Wageningen University & Research</td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 126 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 80 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 84 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 68 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 53 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 48 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>67</td></tr>
   <tr><th>Citations</th><td>19,148</td></tr>

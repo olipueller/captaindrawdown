@@ -1,7 +1,7 @@
 ---
 title: "Mengxiang Fang"
-description: "Mengxiang Fang, Zhejiang University, China. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 70 by activity, 359 by citations). 332 publications, h-index 51, 9,716 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Mengxiang Fang, Zhejiang University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 99 by activity, 412 by citations). 332 publications, h-index 51, 9,716 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/mengxiang-fang-a5054422/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Zhejiang University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 70 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 359 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 99 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 412 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>51</td></tr>
   <tr><th>Citations</th><td>9,716</td></tr>

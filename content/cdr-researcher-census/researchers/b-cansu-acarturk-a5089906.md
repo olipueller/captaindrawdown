@@ -1,7 +1,7 @@
 ---
 title: "B. Cansu Acarturk"
-description: "B. Cansu Acarturk, University of Colorado Boulder, United States. 13 publications, h-index 8, 199 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "B. Cansu Acarturk, University of Colorado Boulder, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 289 by activity, 55 by citations). 13 publications, h-index 8, 199 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/b-cansu-acarturk-a5089906/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Colorado Boulder</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 289 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 55 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>8</td></tr>
   <tr><th>Citations</th><td>199</td></tr>

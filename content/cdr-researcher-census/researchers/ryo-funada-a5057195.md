@@ -1,7 +1,7 @@
 ---
 title: "Ryo Funada"
-description: "Ryo Funada, Tokyo University of Agriculture and Technology, Japan. 217 publications, h-index 44, 6,335 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Ryo Funada, Tokyo University of Agriculture and Technology, Japan. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 365 by activity, 91 by citations). 217 publications, h-index 44, 6,335 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/ryo-funada-a5057195/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Tokyo University of Agriculture and Technology</td></tr>
   <tr><th>Country</th><td>Japan</td></tr>
   <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 365 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 91 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>44</td></tr>
   <tr><th>Citations</th><td>6,335</td></tr>

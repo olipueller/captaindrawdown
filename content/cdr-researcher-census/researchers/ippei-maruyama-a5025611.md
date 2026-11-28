@@ -1,7 +1,7 @@
 ---
 title: "Ippei Maruyama"
-description: "Ippei Maruyama, The University of Tokyo, Japan. 379 publications, h-index 44, 7,009 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Ippei Maruyama, The University of Tokyo, Japan. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 70 by activity, 206 by citations). 379 publications, h-index 44, 7,009 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/ippei-maruyama-a5025611/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>The University of Tokyo</td></tr>
   <tr><th>Country</th><td>Japan</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 70 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 206 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>44</td></tr>
   <tr><th>Citations</th><td>7,009</td></tr>

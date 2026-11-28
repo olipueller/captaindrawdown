@@ -1,7 +1,7 @@
 ---
 title: "Feng Xing"
-description: "Feng Xing, Jinan University, China. 702 publications, h-index 86, 26,824 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Feng Xing, Jinan University, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 205 by activity, 29 by citations). 702 publications, h-index 86, 26,824 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/feng-xing-a5100432/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Jinan University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 205 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 29 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>86</td></tr>
   <tr><th>Citations</th><td>26,824</td></tr>

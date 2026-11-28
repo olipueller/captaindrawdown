@@ -1,7 +1,7 @@
 ---
 title: "Aidong Yang"
-description: "Aidong Yang, University of Oxford, United Kingdom. 216 publications, h-index 42, 6,192 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Aidong Yang, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 52 by activity, 128 by citations; Europe rank 11 by activity, 41 by citations). 216 publications, h-index 42, 6,192 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/aidong-yang-a5067371/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Oxford</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 52 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 128 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 11 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 41 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>42</td></tr>
   <tr><th>Citations</th><td>6,192</td></tr>

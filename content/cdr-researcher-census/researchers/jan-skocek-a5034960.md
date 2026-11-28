@@ -1,7 +1,7 @@
 ---
 title: "Jan Skoček"
-description: "Jan Skoček, HeidelbergCement (Germany), Germany. 68 publications, h-index 30, 4,060 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Jan Skoček, HeidelbergCement (Germany), Germany. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1959 by activity, 28 by citations; Europe rank 381 by activity, 12 by citations). 68 publications, h-index 30, 4,060 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/jan-skocek-a5034960/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>HeidelbergCement (Germany)</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1959 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 28 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 381 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 12 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>30</td></tr>
   <tr><th>Citations</th><td>4,060</td></tr>

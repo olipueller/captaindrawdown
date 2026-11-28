@@ -1,7 +1,7 @@
 ---
 title: "Robert W. Brown"
-description: "Robert W. Brown, Bangor University, United Kingdom. CDR Researcher Census top lists (2026-11.5): Biochar (Europe rank 28 by activity, 507 by citations). 39 publications, h-index 18, 1,336 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Robert W. Brown, Bangor University, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 35 by activity, 1223 by citations; Europe rank 19 by activity, 236 by citations). 39 publications, h-index 18, 1,336 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/robert-w-brown-a5003791/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Bangor University</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>Europe: rank 28 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 507 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 35 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 1223 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 19 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 236 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>18</td></tr>
   <tr><th>Citations</th><td>1,336</td></tr>

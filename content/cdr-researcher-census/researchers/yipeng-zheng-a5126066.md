@@ -1,7 +1,7 @@
 ---
 title: "Yipeng Zheng"
-description: "Yipeng Zheng, Shanxi University, China. 2 publications, h-index 1, 3 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Yipeng Zheng, Shanxi University, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 86 by activity, 932 by citations). 2 publications, h-index 1, 3 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/yipeng-zheng-a5126066/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Shanxi University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 86 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 932 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>1</td></tr>
   <tr><th>Citations</th><td>3</td></tr>

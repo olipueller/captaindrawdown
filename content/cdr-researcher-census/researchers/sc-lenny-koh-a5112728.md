@@ -1,7 +1,7 @@
 ---
 title: "S.C. Lenny Koh"
-description: "S.C. Lenny Koh, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 203 by activity, 19 by citations; Europe rank 109 by activity, 16 by citations). 223 publications, h-index 60, 15,683 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "S.C. Lenny Koh, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 105 by activity, 27 by citations; Europe rank 59 by activity, 19 by citations). 223 publications, h-index 60, 15,683 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/sc-lenny-koh-a5112728/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Sheffield</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 203 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 19 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 109 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 16 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 105 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 27 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 59 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 19 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>60</td></tr>
   <tr><th>Citations</th><td>15,683</td></tr>

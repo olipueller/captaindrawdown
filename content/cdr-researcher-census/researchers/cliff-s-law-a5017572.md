@@ -1,7 +1,7 @@
 ---
 title: "Cliff S. Law"
-description: "Cliff S. Law, National Institute of Water and Atmospheric Research, New Zealand. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 115 by activity, 77 by citations). 191 publications, h-index 57, 18,175 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Cliff S. Law, National Institute of Water and Atmospheric Research, New Zealand. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 155 by activity, 52 by citations). 191 publications, h-index 57, 18,175 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/cliff-s-law-a5017572/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>National Institute of Water and Atmospheric Research</td></tr>
   <tr><th>Country</th><td>New Zealand</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 115 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 77 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 155 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 52 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>57</td></tr>
   <tr><th>Citations</th><td>18,175</td></tr>

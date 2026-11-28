@@ -1,7 +1,7 @@
 ---
 title: "David W. Rooney"
-description: "David W. Rooney, Queen's University Belfast, United Kingdom. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 400 by activity, 2 by citations; Europe rank 223 by activity, 2 by citations), Biochar (worldwide rank 1145 by activity, 7 by citations; Europe rank 206 by activity, 4 by citations), Cross-cutting CDR (worldwide rank 3223 by activity, 4 by citations; Europe rank 1140 by activity, 4 by citations). 354 publications, h-index 95, 36,912 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "David W. Rooney, Queen's University Belfast, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 1410 by activity, 27 by citations; Europe rank 324 by activity, 8 by citations). 354 publications, h-index 95, 36,912 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/david-w-rooney-a5103043/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,9 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Queen's University Belfast</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 400 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 2 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 223 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 2 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 1145 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 7 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 206 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 4 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 3223 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 4 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 1140 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 4 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 1410 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 27 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 324 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 8 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>95</td></tr>
   <tr><th>Citations</th><td>36,912</td></tr>

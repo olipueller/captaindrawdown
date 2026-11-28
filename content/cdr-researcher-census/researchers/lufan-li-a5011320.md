@@ -1,7 +1,7 @@
 ---
 title: "Lufan Li"
-description: "Lufan Li, Zhongnan Hospital of Wuhan University, China. 48 publications, h-index 17, 1,383 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Lufan Li, Zhongnan Hospital of Wuhan University, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1961 by activity, 75 by citations). 48 publications, h-index 17, 1,383 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/lufan-li-a5011320/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Zhongnan Hospital of Wuhan University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1961 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 75 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>17</td></tr>
   <tr><th>Citations</th><td>1,383</td></tr>

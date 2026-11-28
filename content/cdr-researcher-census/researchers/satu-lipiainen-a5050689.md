@@ -1,7 +1,7 @@
 ---
 title: "Satu Lipiäinen"
-description: "Satu Lipiäinen, Lappeenranta-Lahti University of Technology, Finland. 20 publications, h-index 8, 421 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Satu Lipiäinen, Lappeenranta-Lahti University of Technology, Finland. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 82 by activity, 558 by citations). 20 publications, h-index 8, 421 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/satu-lipiainen-a5050689/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Lappeenranta-Lahti University of Technology</td></tr>
   <tr><th>Country</th><td>Finland</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 82 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 558 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>8</td></tr>
   <tr><th>Citations</th><td>421</td></tr>

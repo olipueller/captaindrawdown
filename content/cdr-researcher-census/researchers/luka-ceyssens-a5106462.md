@@ -1,7 +1,7 @@
 ---
 title: "Luka Ceyssens"
-description: "Luka Ceyssens, KU Leuven, Belgium. 7 publications, h-index 3, 34 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Luka Ceyssens, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 95 by activity, 1026 by citations; Europe rank 19 by activity, 204 by citations). 7 publications, h-index 3, 34 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/luka-ceyssens-a5106462/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>KU Leuven</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 95 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 1026 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 19 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 204 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>3</td></tr>
   <tr><th>Citations</th><td>34</td></tr>

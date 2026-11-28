@@ -1,7 +1,7 @@
 ---
 title: "David Hughes"
-description: "David Hughes, Teesside University, United Kingdom. 123 publications, h-index 18, 1,139 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "David Hughes, Teesside University, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 27 by activity, 80 by citations; Europe rank 5 by activity, 27 by citations). 123 publications, h-index 18, 1,139 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/david-hughes-a5060863/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Teesside University</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 27 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 80 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 5 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 27 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>18</td></tr>
   <tr><th>Citations</th><td>1,139</td></tr>

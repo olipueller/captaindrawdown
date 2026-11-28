@@ -1,7 +1,7 @@
 ---
 title: "Frank Venmans"
-description: "Frank Venmans, London School of Economics and Political Science, United Kingdom. 107 publications, h-index 19, 2,271 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Frank Venmans, London School of Economics and Political Science, United Kingdom. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 89 by activity, 784 by citations). 107 publications, h-index 19, 2,271 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/frank-venmans-a5029232/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>London School of Economics and Political Science</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 89 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 784 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>19</td></tr>
   <tr><th>Citations</th><td>2,271</td></tr>

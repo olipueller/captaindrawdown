@@ -1,7 +1,7 @@
 ---
 title: "Tim DeVries"
-description: "Tim DeVries, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 257 by activity, 8 by citations). 143 publications, h-index 46, 8,421 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Tim DeVries, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 209 by activity, 63 by citations). 143 publications, h-index 46, 8,421 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/tim-devries-a5063318/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of California, Santa Barbara</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 257 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 8 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 209 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 63 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>46</td></tr>
   <tr><th>Citations</th><td>8,421</td></tr>

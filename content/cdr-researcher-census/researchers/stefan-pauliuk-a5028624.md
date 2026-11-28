@@ -1,7 +1,7 @@
 ---
 title: "Stefan Pauliuk"
-description: "Stefan Pauliuk, University of Freiburg, Germany. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 3289 by activity, 90 by citations; Europe rank 799 by activity, 42 by citations). 177 publications, h-index 47, 9,381 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Stefan Pauliuk, University of Freiburg, Germany. CDR Researcher Census top lists (2026-12): DAC (Europe rank 1484 by activity, 48 by citations). 177 publications, h-index 47, 9,381 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/stefan-pauliuk-a5028624/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Freiburg</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 3289 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 90 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 799 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 42 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, DAC</th><td>Europe: rank 1484 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 48 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>47</td></tr>
   <tr><th>Citations</th><td>9,381</td></tr>

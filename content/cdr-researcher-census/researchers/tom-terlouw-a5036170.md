@@ -1,7 +1,7 @@
 ---
 title: "Tom Terlouw"
-description: "Tom Terlouw, PSI, Switzerland. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 59 by activity, 2 by citations; Europe rank 30 by activity, 1 by citations). 52 publications, h-index 16, 3,198 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Tom Terlouw, PSI, Switzerland. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 2230 by activity, 23 by citations; Europe rank 908 by activity, 19 by citations), DAC (worldwide rank 502 by activity, 80 by citations; Europe rank 127 by activity, 24 by citations). 52 publications, h-index 16, 3,198 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/tom-terlouw-a5036170/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>PSI</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 59 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 2 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 30 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 1 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 2230 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 23 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 908 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 19 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 502 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 80 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 127 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 24 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>16</td></tr>
   <tr><th>Citations</th><td>3,198</td></tr>

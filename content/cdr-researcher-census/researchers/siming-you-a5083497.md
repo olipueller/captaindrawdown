@@ -1,7 +1,7 @@
 ---
 title: "Siming You"
-description: "Siming You, University of Glasgow, United Kingdom. CDR Researcher Census top lists (2026-11.5): Biochar (Europe rank 129 by activity, 22 by citations). 221 publications, h-index 59, 12,821 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Siming You, University of Glasgow, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 163 by activity, 30 by citations). 221 publications, h-index 59, 12,821 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/siming-you-a5083497/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Glasgow</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>Europe: rank 129 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 22 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>Europe: rank 163 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 30 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>59</td></tr>
   <tr><th>Citations</th><td>12,821</td></tr>

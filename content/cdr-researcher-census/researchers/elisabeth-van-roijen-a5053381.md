@@ -1,7 +1,7 @@
 ---
 title: "Elisabeth Van Roijen"
-description: "Elisabeth Van Roijen, University of California, Davis, United States. 18 publications, h-index 10, 622 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Elisabeth Van Roijen, University of California, Davis, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 18 by activity, 2 by citations), Mineralization (worldwide rank 217 by activity, 18 by citations). 18 publications, h-index 10, 622 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/elisabeth-van-roijen-a5053381/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of California, Davis</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 18 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 2 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 217 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 18 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>10</td></tr>
   <tr><th>Citations</th><td>622</td></tr>

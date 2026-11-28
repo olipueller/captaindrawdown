@@ -1,7 +1,7 @@
 ---
 title: "Abbas Abdullah Ajlan"
-description: "Abbas Abdullah Ajlan, Taiz University, YE. CDR Researcher Census top lists (2026-11.5): Biochar (worldwide rank 24922 by activity, 78 by citations). 4 publications, h-index 2, 592 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Abbas Abdullah Ajlan, Taiz University, YE. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 7710 by activity, 47 by citations). 4 publications, h-index 2, 592 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/abbas-abdullah-ajlan-a5070433/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Taiz University</td></tr>
   <tr><th>Country</th><td>YE</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 24922 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 78 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 7710 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 47 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>2</td></tr>
   <tr><th>Citations</th><td>592</td></tr>

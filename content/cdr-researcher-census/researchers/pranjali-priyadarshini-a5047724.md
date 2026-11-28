@@ -1,7 +1,7 @@
 ---
 title: "Pranjali Priyadarshini"
-description: "Pranjali Priyadarshini, Nanyang Technological University, Singapore. 15 publications, h-index 14, 1,121 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Pranjali Priyadarshini, Nanyang Technological University, Singapore. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 583 by activity, 38 by citations). 15 publications, h-index 14, 1,121 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/pranjali-priyadarshini-a5047724/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Nanyang Technological University</td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 583 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 38 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>14</td></tr>
   <tr><th>Citations</th><td>1,121</td></tr>

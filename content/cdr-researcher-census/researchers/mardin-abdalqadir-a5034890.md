@@ -1,7 +1,7 @@
 ---
 title: "Mardin Abdalqadir"
-description: "Mardin Abdalqadir, Teesside University, United Kingdom. 31 publications, h-index 10, 312 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Mardin Abdalqadir, Teesside University, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 60 by activity, 522 by citations; Europe rank 13 by activity, 119 by citations). 31 publications, h-index 10, 312 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/mardin-abdalqadir-a5034890/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Teesside University</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 60 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 522 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 13 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 119 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>10</td></tr>
   <tr><th>Citations</th><td>312</td></tr>

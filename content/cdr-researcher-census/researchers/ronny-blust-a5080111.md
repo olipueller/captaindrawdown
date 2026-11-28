@@ -1,7 +1,7 @@
 ---
 title: "Ronny Blust"
-description: "Ronny Blust, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 629 by activity, 94 by citations). 365 publications, h-index 83, 20,310 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Ronny Blust, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 571 by activity, 89 by citations; Europe rank 223 by activity, 37 by citations). 365 publications, h-index 83, 20,310 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/ronny-blust-a5080111/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Antwerp</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 629 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 94 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 571 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 89 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 223 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 37 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>83</td></tr>
   <tr><th>Citations</th><td>20,310</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Nina Zeyen"
-description: "Nina Zeyen, University of Geneva, Switzerland. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 212 by activity, 60 by citations; Europe rank 113 by activity, 45 by citations). 67 publications, h-index 16, 806 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Nina Zeyen, University of Geneva, Switzerland. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 20 by activity, 13 by citations; Europe rank 4 by activity, 5 by citations). 67 publications, h-index 16, 806 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/nina-zeyen-a5054079/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Geneva</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 212 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 60 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 113 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 45 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 20 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 13 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 4 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 5 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>16</td></tr>
   <tr><th>Citations</th><td>806</td></tr>

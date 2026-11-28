@@ -1,7 +1,7 @@
 ---
 title: "Uisung Lee"
-description: "Uisung Lee, Argonne National Laboratory, United States. 86 publications, h-index 34, 3,782 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Uisung Lee, Argonne National Laboratory, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 195 by activity, 83 by citations). 86 publications, h-index 34, 3,782 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/uisung-lee-a5020188/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Argonne National Laboratory</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 195 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 83 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>34</td></tr>
   <tr><th>Citations</th><td>3,782</td></tr>

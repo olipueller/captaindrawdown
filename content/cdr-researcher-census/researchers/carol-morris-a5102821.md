@@ -1,7 +1,7 @@
 ---
 title: "Carol Morris"
-description: "Carol Morris, University of Nottingham, United Kingdom. 101 publications, h-index 34, 6,017 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Carol Morris, University of Nottingham, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 56 by activity, 1256 by citations; Europe rank 25 by activity, 245 by citations). 101 publications, h-index 34, 6,017 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/carol-morris-a5102821/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Nottingham</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 56 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 1256 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 25 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 245 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>34</td></tr>
   <tr><th>Citations</th><td>6,017</td></tr>

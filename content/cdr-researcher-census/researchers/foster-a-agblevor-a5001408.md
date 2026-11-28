@@ -1,7 +1,7 @@
 ---
 title: "Foster A. Agblevor"
-description: "Foster A. Agblevor, Utah State University, United States. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 3869 by activity, 27 by citations). 152 publications, h-index 50, 6,542 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Foster A. Agblevor, Utah State University, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 8218 by activity, 73 by citations). 152 publications, h-index 50, 6,542 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/foster-a-agblevor-a5001408/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Utah State University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 3869 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 27 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 8218 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 73 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>50</td></tr>
   <tr><th>Citations</th><td>6,542</td></tr>

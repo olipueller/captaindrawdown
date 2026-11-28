@@ -1,7 +1,7 @@
 ---
 title: "Alessandro Andreotti"
-description: "Alessandro Andreotti, Istituto Superiore per la Protezione e la Ricerca Ambientale, Italy. 51 publications, h-index 12, 509 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Alessandro Andreotti, Istituto Superiore per la Protezione e la Ricerca Ambientale, Italy. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1877 by activity, 71 by citations; Europe rank 370 by activity, 25 by citations). 51 publications, h-index 12, 509 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/alessandro-andreotti-a5087426/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Istituto Superiore per la Protezione e la Ricerca Ambientale</td></tr>
   <tr><th>Country</th><td>Italy</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1877 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 71 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 370 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 25 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>12</td></tr>
   <tr><th>Citations</th><td>509</td></tr>

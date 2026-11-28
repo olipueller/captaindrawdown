@@ -1,7 +1,7 @@
 ---
 title: "Richard L. Axelbaum"
-description: "Richard L. Axelbaum, Washington University in St. Louis, United States. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 98 by activity, 1420 by citations). 212 publications, h-index 33, 4,254 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Richard L. Axelbaum, Washington University in St. Louis, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 46 by activity, 967 by citations). 212 publications, h-index 33, 4,254 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/richard-l-axelbaum-a5091399/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Washington University in St. Louis</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 98 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 1420 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 46 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 967 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>33</td></tr>
   <tr><th>Citations</th><td>4,254</td></tr>

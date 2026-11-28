@@ -1,7 +1,7 @@
 ---
 title: "Mirjam Perner"
-description: "Mirjam Perner, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. 101 publications, h-index 24, 1,630 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Mirjam Perner, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 86 by activity, 292 by citations; Europe rank 47 by activity, 100 by citations). 101 publications, h-index 24, 1,630 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/mirjam-perner-a5015166/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>GEOMAR Helmholtz Centre for Ocean Research Kiel</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 86 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 292 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 47 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 100 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>24</td></tr>
   <tr><th>Citations</th><td>1,630</td></tr>

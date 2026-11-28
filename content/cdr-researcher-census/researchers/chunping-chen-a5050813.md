@@ -1,7 +1,7 @@
 ---
 title: "Chunping Chen"
-description: "Chunping Chen, University of Oxford, United Kingdom. 86 publications, h-index 32, 3,894 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Chunping Chen, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 678 by activity, 48 by citations; Europe rank 177 by activity, 17 by citations). 86 publications, h-index 32, 3,894 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/chunping-chen-a5050813/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Oxford</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 678 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 48 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 177 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 17 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>32</td></tr>
   <tr><th>Citations</th><td>3,894</td></tr>

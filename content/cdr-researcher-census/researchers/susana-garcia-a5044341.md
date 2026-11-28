@@ -1,7 +1,7 @@
 ---
 title: "Susana García"
-description: "Susana García, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 82 by activity, 95 by citations; Europe rank 37 by activity, 47 by citations). 148 publications, h-index 36, 5,276 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Susana García, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 47 by activity, 26 by citations; Europe rank 18 by activity, 9 by citations). 148 publications, h-index 36, 5,276 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/susana-garcia-a5044341/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Heriot-Watt University</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 82 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 95 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 37 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 47 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 47 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 26 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 18 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 9 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>36</td></tr>
   <tr><th>Citations</th><td>5,276</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Michael D. Masters"
-description: "Michael D. Masters, University of Illinois Urbana-Champaign, United States. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 172 by activity, 27 by citations). 67 publications, h-index 23, 2,480 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Michael D. Masters, University of Illinois Urbana-Champaign, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 89 by activity, 12 by citations). 67 publications, h-index 23, 2,480 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/michael-d-masters-a5031536/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Illinois Urbana-Champaign</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 172 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 27 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 89 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 12 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>23</td></tr>
   <tr><th>Citations</th><td>2,480</td></tr>

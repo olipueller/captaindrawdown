@@ -1,7 +1,7 @@
 ---
 title: "Christopher R. Pearce"
-description: "Christopher R. Pearce, National Oceanography Centre, United Kingdom. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 52 by activity, 52 by citations; Europe rank 37 by activity, 39 by citations). 117 publications, h-index 35, 4,619 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Christopher R. Pearce, National Oceanography Centre, United Kingdom. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 52 by activity, 141 by citations; Europe rank 27 by activity, 48 by citations), Enhanced Weathering (worldwide rank 111 by activity, 38 by citations; Europe rank 62 by activity, 29 by citations). 117 publications, h-index 35, 4,619 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/christopher-r-pearce-a5070628/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>National Oceanography Centre</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 52 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 52 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 37 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 39 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 52 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 141 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 27 <a href="/data/researchers/biomass-burial/#most-active-europe-top-50">by activity</a>, rank 48 <a href="/data/researchers/biomass-burial/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 111 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 38 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 62 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 29 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>35</td></tr>
   <tr><th>Citations</th><td>4,619</td></tr>

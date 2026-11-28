@@ -1,7 +1,7 @@
 ---
 title: "Tareq Al‐Ansari"
-description: "Tareq Al‐Ansari, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 393 by activity, 18 by citations), Biochar (worldwide rank 336 by activity, 25 by citations), DAC (worldwide rank 101 by activity, 81 by citations). 417 publications, h-index 65, 15,769 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Tareq Al‐Ansari, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 252 by activity, 11 by citations), DAC (worldwide rank 75 by activity, 86 by citations). 417 publications, h-index 65, 15,769 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/tareq-alansari-a5086098/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,9 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Hamad bin Khalifa University</td></tr>
   <tr><th>Country</th><td>Qatar</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 393 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 18 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 336 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 25 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 101 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 81 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 252 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 11 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 75 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 86 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>65</td></tr>
   <tr><th>Citations</th><td>15,769</td></tr>

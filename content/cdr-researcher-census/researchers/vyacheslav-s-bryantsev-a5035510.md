@@ -1,7 +1,7 @@
 ---
 title: "Vyacheslav S. Bryantsev"
-description: "Vyacheslav S. Bryantsev, Oak Ridge National Laboratory, United States. 303 publications, h-index 52, 10,143 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Vyacheslav S. Bryantsev, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 31 by activity, 262 by citations). 303 publications, h-index 52, 10,143 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/vyacheslav-s-bryantsev-a5035510/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Oak Ridge National Laboratory</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 31 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 262 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>52</td></tr>
   <tr><th>Citations</th><td>10,143</td></tr>

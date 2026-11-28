@@ -1,7 +1,7 @@
 ---
 title: "Haifeng Liu"
-description: "Haifeng Liu, Tianjin University, China. CDR Researcher Census top lists (2026-11.5): Cross-cutting CDR (worldwide rank 48 by activity, 386 by citations). 547 publications, h-index 68, 16,774 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Haifeng Liu, Tianjin University, China. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 40 by activity, 120 by citations). 547 publications, h-index 68, 16,774 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/haifeng-liu-a5100325/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Tianjin University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 48 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 386 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 40 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 120 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>68</td></tr>
   <tr><th>Citations</th><td>16,774</td></tr>

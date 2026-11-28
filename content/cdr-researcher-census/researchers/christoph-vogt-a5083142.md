@@ -1,7 +1,7 @@
 ---
 title: "Christoph Vogt"
-description: "Christoph Vogt, University of Bremen, Germany. 404 publications, h-index 37, 3,872 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Christoph Vogt, University of Bremen, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (Europe rank 746 by activity, 42 by citations). 404 publications, h-index 37, 3,872 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/christoph-vogt-a5083142/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Bremen</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>Europe: rank 746 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 42 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>37</td></tr>
   <tr><th>Citations</th><td>3,872</td></tr>

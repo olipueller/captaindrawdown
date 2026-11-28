@@ -1,7 +1,7 @@
 ---
 title: "Rattan Lal"
-description: "Rattan Lal, The Ohio State University, United States. 1417 publications, h-index 176, 132,258 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Rattan Lal, The Ohio State University, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 97 by activity, 60 by citations). 1417 publications, h-index 176, 132,258 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/rattan-lal-a5049890/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>The Ohio State University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 97 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 60 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>176</td></tr>
   <tr><th>Citations</th><td>132,258</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Nicolás M. Clauser"
-description: "Nicolás M. Clauser, Consejo Nacional de Investigaciones Científicas y Técnicas, Argentina. 50 publications, h-index 15, 1,009 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Nicolás M. Clauser, Consejo Nacional de Investigaciones Científicas y Técnicas, Argentina. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 199 by activity, 96 by citations). 50 publications, h-index 15, 1,009 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/nicolas-m-clauser-a5072899/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Consejo Nacional de Investigaciones Científicas y Técnicas</td></tr>
   <tr><th>Country</th><td>Argentina</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 199 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 96 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>15</td></tr>
   <tr><th>Citations</th><td>1,009</td></tr>

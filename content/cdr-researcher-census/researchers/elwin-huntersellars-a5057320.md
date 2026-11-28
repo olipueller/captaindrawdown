@@ -1,7 +1,7 @@
 ---
 title: "Elwin Hunter‐Sellars"
-description: "Elwin Hunter‐Sellars, Lawrence Livermore National Laboratory, United States. 29 publications, h-index 14, 786 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Elwin Hunter‐Sellars, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 50 by activity, 453 by citations). 29 publications, h-index 14, 786 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/elwin-huntersellars-a5057320/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Lawrence Livermore National Laboratory</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 50 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 453 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>14</td></tr>
   <tr><th>Citations</th><td>786</td></tr>

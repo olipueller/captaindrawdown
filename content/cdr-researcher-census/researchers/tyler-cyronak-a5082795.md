@@ -1,7 +1,7 @@
 ---
 title: "Tyler Cyronak"
-description: "Tyler Cyronak, Georgia Southern University, United States. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 227 by activity, 52 by citations). 111 publications, h-index 29, 3,371 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Tyler Cyronak, Georgia Southern University, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 230 by activity, 38 by citations). 111 publications, h-index 29, 3,371 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/tyler-cyronak-a5082795/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Georgia Southern University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 227 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 52 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 230 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 38 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>29</td></tr>
   <tr><th>Citations</th><td>3,371</td></tr>

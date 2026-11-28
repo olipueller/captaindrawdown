@@ -1,7 +1,7 @@
 ---
 title: "James L. Weber"
-description: "James L. Weber, University of Reading, United Kingdom. 135 publications, h-index 59, 21,669 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "James L. Weber, University of Reading, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 459 by activity, 70 by citations; Europe rank 209 by activity, 50 by citations). 135 publications, h-index 59, 21,669 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/james-l-weber-a5110229/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Reading</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 459 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 70 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 209 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 50 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>59</td></tr>
   <tr><th>Citations</th><td>21,669</td></tr>

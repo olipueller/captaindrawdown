@@ -1,7 +1,7 @@
 ---
 title: "Alberto Abad"
-description: "Alberto Abad, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 42 by activity, 341 by citations; Europe rank 28 by activity, 145 by citations). 279 publications, h-index 76, 21,212 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Alberto Abad, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 10 by activity, 149 by citations; Europe rank 8 by activity, 83 by citations). 279 publications, h-index 76, 21,212 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/alberto-abad-a5100666/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Instituto de Carboquímica</td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 42 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 341 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 28 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 145 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 10 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 149 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 8 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 83 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>76</td></tr>
   <tr><th>Citations</th><td>21,212</td></tr>

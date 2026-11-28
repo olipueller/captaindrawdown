@@ -1,7 +1,7 @@
 ---
 title: "Henrik I. Petersen"
-description: "Henrik I. Petersen, Geological Survey of Denmark and Greenland, Denmark. CDR Researcher Census top lists (2026-11.5): Biochar (worldwide rank 40 by activity, 630 by citations; Europe rank 13 by activity, 88 by citations). 166 publications, h-index 34, 4,305 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Henrik I. Petersen, Geological Survey of Denmark and Greenland, Denmark. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 13 by activity, 123 by citations; Europe rank 9 by activity, 34 by citations). 166 publications, h-index 34, 4,305 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/henrik-i-petersen-a5016856/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Geological Survey of Denmark and Greenland</td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 40 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 630 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 13 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 88 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 13 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 123 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 9 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 34 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>34</td></tr>
   <tr><th>Citations</th><td>4,305</td></tr>

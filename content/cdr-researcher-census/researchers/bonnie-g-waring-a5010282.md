@@ -1,7 +1,7 @@
 ---
 title: "Bonnie G. Waring"
-description: "Bonnie G. Waring, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 43 by activity, 771 by citations; Europe rank 31 by activity, 250 by citations). 155 publications, h-index 29, 4,745 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Bonnie G. Waring, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 47 by activity, 413 by citations; Europe rank 29 by activity, 180 by citations). 155 publications, h-index 29, 4,745 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/bonnie-g-waring-a5010282/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Imperial College London</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 43 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 771 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 31 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 250 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 47 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 413 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 29 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 180 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>29</td></tr>
   <tr><th>Citations</th><td>4,745</td></tr>

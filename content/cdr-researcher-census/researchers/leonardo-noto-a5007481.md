@@ -1,7 +1,7 @@
 ---
 title: "Leonardo Noto"
-description: "Leonardo Noto, University of Palermo, Italy. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 87 by activity, 74 by citations). 283 publications, h-index 40, 5,220 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Leonardo Noto, University of Palermo, Italy. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 114 by activity, 67 by citations; Europe rank 65 by activity, 47 by citations). 283 publications, h-index 40, 5,220 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/leonardo-noto-a5007481/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Palermo</td></tr>
   <tr><th>Country</th><td>Italy</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 87 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 74 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 114 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 67 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 65 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 47 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>40</td></tr>
   <tr><th>Citations</th><td>5,220</td></tr>

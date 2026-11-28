@@ -1,7 +1,7 @@
 ---
 title: "José Luiz de Medeiros"
-description: "José Luiz de Medeiros, Universidade Federal do Rio de Janeiro, Brazil. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 44 by activity, 173 by citations). 198 publications, h-index 33, 3,261 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "José Luiz de Medeiros, Universidade Federal do Rio de Janeiro, Brazil. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 43 by activity, 123 by citations). 198 publications, h-index 33, 3,261 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/jose-luiz-de-medeiros-a5004811/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Universidade Federal do Rio de Janeiro</td></tr>
   <tr><th>Country</th><td>Brazil</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 44 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 173 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 43 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 123 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>33</td></tr>
   <tr><th>Citations</th><td>3,261</td></tr>

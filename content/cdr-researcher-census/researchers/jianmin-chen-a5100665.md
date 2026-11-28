@@ -1,7 +1,7 @@
 ---
 title: "Jianmin Chen"
-description: "Jianmin Chen, Fudan University, China. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 460 by activity, 57 by citations). 1685 publications, h-index 118, 66,655 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Jianmin Chen, Fudan University, China. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 369 by activity, 30 by citations). 1685 publications, h-index 118, 66,655 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/jianmin-chen-a5100665/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Fudan University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 460 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 57 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 369 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 30 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>118</td></tr>
   <tr><th>Citations</th><td>66,655</td></tr>

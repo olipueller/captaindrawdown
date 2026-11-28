@@ -1,7 +1,7 @@
 ---
 title: "James Campbell"
-description: "James Campbell, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 96 by activity, 37 by citations; Europe rank 59 by activity, 29 by citations), Ocean CDR (worldwide rank 108 by activity, 56 by citations; Europe rank 64 by activity, 29 by citations). 56 publications, h-index 10, 717 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "James Campbell, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 76 by activity, 15 by citations; Europe rank 39 by activity, 8 by citations), Mineralization (worldwide rank 260 by activity, 57 by citations; Europe rank 55 by activity, 17 by citations), Enhanced Weathering (worldwide rank 146 by activity, 57 by citations; Europe rank 79 by activity, 40 by citations). 56 publications, h-index 10, 717 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/james-campbell-a5089134/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,8 +29,9 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Heriot-Watt University</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 96 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 37 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 59 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 29 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 108 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 56 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 64 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 29 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 76 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 15 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 39 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 8 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 260 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 57 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 55 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 17 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 146 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 57 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 79 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 40 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>10</td></tr>
   <tr><th>Citations</th><td>717</td></tr>

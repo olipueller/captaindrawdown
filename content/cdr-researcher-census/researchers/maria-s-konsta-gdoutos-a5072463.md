@@ -1,7 +1,7 @@
 ---
 title: "Maria S. Konsta-Gdoutos"
-description: "Maria S. Konsta-Gdoutos, The University of Texas at Arlington, United States. 124 publications, h-index 26, 5,041 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Maria S. Konsta-Gdoutos, The University of Texas at Arlington, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1662 by activity, 50 by citations). 124 publications, h-index 26, 5,041 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/maria-s-konsta-gdoutos-a5072463/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>The University of Texas at Arlington</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1662 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 50 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>26</td></tr>
   <tr><th>Citations</th><td>5,041</td></tr>

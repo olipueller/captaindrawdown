@@ -1,7 +1,7 @@
 ---
 title: "Jukka Konttinen"
-description: "Jukka Konttinen, Tampere University, Finland. 87 publications, h-index 29, 2,707 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Jukka Konttinen, Tampere University, Finland. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2108 by activity, 69 by citations; Europe rank 847 by activity, 40 by citations). 87 publications, h-index 29, 2,707 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/jukka-konttinen-a5070416/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Tampere University</td></tr>
   <tr><th>Country</th><td>Finland</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 2108 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 69 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 847 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 40 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>29</td></tr>
   <tr><th>Citations</th><td>2,707</td></tr>

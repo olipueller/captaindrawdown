@@ -1,7 +1,7 @@
 ---
 title: "Robert F. Strzepek"
-description: "Robert F. Strzepek, University of Tasmania, Australia. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 107 by activity, 78 by citations). 85 publications, h-index 36, 7,133 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Robert F. Strzepek, University of Tasmania, Australia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 87 by activity, 58 by citations). 85 publications, h-index 36, 7,133 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/robert-f-strzepek-a5087477/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Tasmania</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 107 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 78 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 87 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 58 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>36</td></tr>
   <tr><th>Citations</th><td>7,133</td></tr>

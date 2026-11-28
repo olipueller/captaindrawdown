@@ -1,7 +1,7 @@
 ---
 title: "Wolfram Buss"
-description: "Wolfram Buss, Australian National University, Australia. 65 publications, h-index 30, 4,677 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Wolfram Buss, Australian National University, Australia. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 130 by activity, 12 by citations), Enhanced Weathering (worldwide rank 304 by activity, 90 by citations). 65 publications, h-index 30, 4,677 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/wolfram-buss-a5038598/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Australian National University</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 130 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 12 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 304 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 90 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>30</td></tr>
   <tr><th>Citations</th><td>4,677</td></tr>

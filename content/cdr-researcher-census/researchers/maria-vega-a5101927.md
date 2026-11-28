@@ -1,7 +1,7 @@
 ---
 title: "Maria Vega"
-description: "Maria Vega, Leitat Technological Center, Spain. 17 publications, h-index 4, 39 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Maria Vega, Leitat Technological Center, Spain. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 66 by activity, 1956 by citations; Europe rank 50 by activity, 839 by citations). 17 publications, h-index 4, 39 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/maria-vega-a5101927/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Leitat Technological Center</td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 66 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 1956 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 50 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 839 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>4</td></tr>
   <tr><th>Citations</th><td>39</td></tr>

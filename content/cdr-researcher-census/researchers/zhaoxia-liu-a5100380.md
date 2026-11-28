@@ -1,7 +1,7 @@
 ---
 title: "Zhaoxia Liu"
-description: "Zhaoxia Liu, Shandong University of Science and Technology, China. 59 publications, h-index 18, 1,537 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Zhaoxia Liu, Shandong University of Science and Technology, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1660 by activity, 48 by citations). 59 publications, h-index 18, 1,537 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/zhaoxia-liu-a5100380/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Shandong University of Science and Technology</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1660 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 48 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>18</td></tr>
   <tr><th>Citations</th><td>1,537</td></tr>

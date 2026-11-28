@@ -1,7 +1,7 @@
 ---
 title: "Christian Hof"
-description: "Christian Hof, University of Würzburg, Germany. 116 publications, h-index 41, 8,754 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Christian Hof, University of Würzburg, Germany. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2368 by activity, 97 by citations). 116 publications, h-index 41, 8,754 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/christian-hof-a5088523/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Würzburg</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 2368 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 97 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>41</td></tr>
   <tr><th>Citations</th><td>8,754</td></tr>

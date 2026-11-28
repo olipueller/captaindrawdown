@@ -1,7 +1,7 @@
 ---
 title: "Jingbo Wang"
-description: "Jingbo Wang, University of Liverpool, United Kingdom. 82 publications, h-index 20, 1,592 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Jingbo Wang, University of Liverpool, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1011 by activity, 33 by citations; Europe rank 192 by activity, 14 by citations), Ocean CDR (Europe rank 527 by activity, 48 by citations). 82 publications, h-index 20, 1,592 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/jingbo-wang-a5100456/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Liverpool</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1011 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 33 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 192 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 14 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>Europe: rank 527 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 48 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>20</td></tr>
   <tr><th>Citations</th><td>1,592</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Gábor Karacs"
-description: "Gábor Karacs, University of Miskolc, Hungary. 29 publications, h-index 9, 313 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Gábor Karacs, University of Miskolc, Hungary. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1875 by activity, 69 by citations; Europe rank 368 by activity, 23 by citations). 29 publications, h-index 9, 313 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/gabor-karacs-a5007663/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Miskolc</td></tr>
   <tr><th>Country</th><td>Hungary</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1875 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 69 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 368 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 23 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>9</td></tr>
   <tr><th>Citations</th><td>313</td></tr>

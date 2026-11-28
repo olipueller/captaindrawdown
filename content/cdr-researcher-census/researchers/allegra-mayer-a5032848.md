@@ -1,7 +1,7 @@
 ---
 title: "Allegra Mayer"
-description: "Allegra Mayer, Lawrence Livermore National Laboratory, United States. 26 publications, h-index 7, 484 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Allegra Mayer, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 9 by activity, 229 by citations). 26 publications, h-index 7, 484 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/allegra-mayer-a5032848/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Lawrence Livermore National Laboratory</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 9 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 229 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>7</td></tr>
   <tr><th>Citations</th><td>484</td></tr>

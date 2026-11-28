@@ -1,7 +1,7 @@
 ---
 title: "Niklas Hartmann"
-description: "Niklas Hartmann, Offenburg University of Applied Sciences, Germany. 71 publications, h-index 11, 967 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Niklas Hartmann, Offenburg University of Applied Sciences, Germany. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 85 by activity, 2210 by citations; Europe rank 34 by activity, 440 by citations). 71 publications, h-index 11, 967 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/niklas-hartmann-a5005409/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Offenburg University of Applied Sciences</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 85 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 2210 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 34 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 440 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>11</td></tr>
   <tr><th>Citations</th><td>967</td></tr>

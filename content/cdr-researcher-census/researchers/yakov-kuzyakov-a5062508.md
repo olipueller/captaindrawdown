@@ -1,7 +1,7 @@
 ---
 title: "Yakov Kuzyakov"
-description: "Yakov Kuzyakov, Georg-August-Universität Göttingen, Germany. CDR Researcher Census top lists (2026-11.5): Biochar (worldwide rank 46 by activity, 19 by citations; Europe rank 15 by activity, 7 by citations). 1613 publications, h-index 154, 105,246 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Yakov Kuzyakov, Georg-August-Universität Göttingen, Germany. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 24 by activity, 4 by citations; Europe rank 15 by activity, 2 by citations). 1613 publications, h-index 154, 105,246 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/yakov-kuzyakov-a5062508/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Georg-August-Universität Göttingen</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 46 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 19 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 15 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 7 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 24 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 4 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 15 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 2 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>154</td></tr>
   <tr><th>Citations</th><td>105,246</td></tr>

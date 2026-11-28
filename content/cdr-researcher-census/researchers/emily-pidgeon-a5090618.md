@@ -1,7 +1,7 @@
 ---
 title: "Emily Pidgeon"
-description: "Emily Pidgeon, Conservation International, United States. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 1213 by activity, 57 by citations). 34 publications, h-index 15, 4,158 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Emily Pidgeon, Conservation International, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 865 by activity, 39 by citations). 34 publications, h-index 15, 4,158 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/emily-pidgeon-a5090618/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,7 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Conservation International</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 1213 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 57 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 865 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 39 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>15</td></tr>
   <tr><th>Citations</th><td>4,158</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Alexander German"
-description: "Alexander German, Empa, Switzerland. 18 publications, h-index 11, 681 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Alexander German, Empa, Switzerland. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 998 by activity, 15 by citations; Europe rank 187 by activity, 6 by citations). 18 publications, h-index 11, 681 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/alexander-german-a5007740/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Empa</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 998 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 15 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 187 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 6 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>11</td></tr>
   <tr><th>Citations</th><td>681</td></tr>

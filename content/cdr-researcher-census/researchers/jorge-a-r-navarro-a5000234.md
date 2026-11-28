@@ -1,7 +1,7 @@
 ---
 title: "Jorge A. R. Navarro"
-description: "Jorge A. R. Navarro, Universidad de Granada, Spain. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 4421 by activity, 78 by citations; Europe rank 1121 by activity, 35 by citations). 328 publications, h-index 52, 11,010 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Jorge A. R. Navarro, Universidad de Granada, Spain. CDR Researcher Census top lists (2026-12): DAC (Europe rank 1093 by activity, 39 by citations). 328 publications, h-index 52, 11,010 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/jorge-a-r-navarro-a5000234/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Universidad de Granada</td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 4421 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 78 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 1121 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 35 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, DAC</th><td>Europe: rank 1093 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 39 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>52</td></tr>
   <tr><th>Citations</th><td>11,010</td></tr>

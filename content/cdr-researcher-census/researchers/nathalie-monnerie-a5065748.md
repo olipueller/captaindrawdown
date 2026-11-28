@@ -1,7 +1,7 @@
 ---
 title: "Nathalie Monnerie"
-description: "Nathalie Monnerie, Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR), Germany. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 76 by activity, 683 by citations; Europe rank 35 by activity, 276 by citations). 118 publications, h-index 20, 1,510 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Nathalie Monnerie, Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR), Germany. CDR Researcher Census top lists (2026-12): DAC (Europe rank 47 by activity, 161 by citations). 118 publications, h-index 20, 1,510 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/nathalie-monnerie-a5065748/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 76 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 683 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 35 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 276 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, DAC</th><td>Europe: rank 47 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 161 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>20</td></tr>
   <tr><th>Citations</th><td>1,510</td></tr>

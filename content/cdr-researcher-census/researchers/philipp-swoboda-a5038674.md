@@ -1,7 +1,7 @@
 ---
 title: "Philipp Swoboda"
-description: "Philipp Swoboda, InPlanet GmbH, Germany. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 121 by activity, 9 by citations; Europe rank 73 by activity, 7 by citations). 18 publications, h-index 4, 545 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Philipp Swoboda, InPlanet GmbH, Germany. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 291 by activity, 51 by citations; Europe rank 141 by activity, 35 by citations). 18 publications, h-index 4, 545 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/philipp-swoboda-a5038674/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,7 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>InPlanet GmbH</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 121 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 9 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 73 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 7 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 291 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 51 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 141 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 35 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>4</td></tr>
   <tr><th>Citations</th><td>545</td></tr>

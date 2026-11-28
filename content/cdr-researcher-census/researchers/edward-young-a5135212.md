@@ -1,7 +1,7 @@
 ---
 title: "Edward Young"
-description: "Edward Young, The University of Adelaide, Australia. 5 publications, h-index 1, 2 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Edward Young, The University of Adelaide, Australia. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 76 by activity, 181 by citations). 5 publications, h-index 1, 2 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/edward-young-a5135212/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>The University of Adelaide</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 76 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 181 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>1</td></tr>
   <tr><th>Citations</th><td>2</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Gert Jan Kramer"
-description: "Gert Jan Kramer, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 3261 by activity, 48 by citations; Europe rank 789 by activity, 28 by citations). 207 publications, h-index 51, 12,579 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Gert Jan Kramer, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 3825 by activity, 69 by citations; Europe rank 752 by activity, 22 by citations). 207 publications, h-index 51, 12,579 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/gert-jan-kramer-a5057459/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Utrecht University</td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 3261 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 48 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 789 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 28 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 3825 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 69 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 752 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 22 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>51</td></tr>
   <tr><th>Citations</th><td>12,579</td></tr>

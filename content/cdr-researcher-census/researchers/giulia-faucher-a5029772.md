@@ -1,7 +1,7 @@
 ---
 title: "Giulia Faucher"
-description: "Giulia Faucher, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 25 by activity, 171 by citations; Europe rank 14 by activity, 68 by citations). 66 publications, h-index 12, 482 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Giulia Faucher, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 23 by activity, 107 by citations; Europe rank 11 by activity, 44 by citations). 66 publications, h-index 12, 482 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/giulia-faucher-a5029772/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>GEOMAR Helmholtz Centre for Ocean Research Kiel</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 25 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 171 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 14 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 68 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 23 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 107 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 11 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 44 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>12</td></tr>
   <tr><th>Citations</th><td>482</td></tr>

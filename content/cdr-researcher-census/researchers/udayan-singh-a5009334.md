@@ -1,7 +1,7 @@
 ---
 title: "Udayan Singh"
-description: "Udayan Singh, Argonne National Laboratory, United States. 65 publications, h-index 19, 1,076 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Udayan Singh, Argonne National Laboratory, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 194 by activity, 82 by citations). 65 publications, h-index 19, 1,076 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/udayan-singh-a5009334/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Argonne National Laboratory</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 194 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 82 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>19</td></tr>
   <tr><th>Citations</th><td>1,076</td></tr>

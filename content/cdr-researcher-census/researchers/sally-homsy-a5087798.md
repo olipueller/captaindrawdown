@@ -1,7 +1,7 @@
 ---
 title: "Sally Homsy"
-description: "Sally Homsy, National Energy Technology Laboratory, United States. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 25 by activity, 2319 by citations). 54 publications, h-index 10, 625 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Sally Homsy, National Energy Technology Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 45 by activity, 580 by citations). 54 publications, h-index 10, 625 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/sally-homsy-a5087798/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>National Energy Technology Laboratory</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 25 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 2319 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 45 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 580 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>10</td></tr>
   <tr><th>Citations</th><td>625</td></tr>

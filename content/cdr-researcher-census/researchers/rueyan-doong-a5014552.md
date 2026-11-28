@@ -1,7 +1,7 @@
 ---
 title: "Ruey‐an Doong"
-description: "Ruey‐an Doong, National Tsing Hua University, Taiwan. 372 publications, h-index 72, 16,396 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Ruey‐an Doong, National Tsing Hua University, Taiwan. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 298 by activity, 87 by citations). 372 publications, h-index 72, 16,396 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/rueyan-doong-a5014552/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>National Tsing Hua University</td></tr>
   <tr><th>Country</th><td>Taiwan</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 298 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 87 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>72</td></tr>
   <tr><th>Citations</th><td>16,396</td></tr>

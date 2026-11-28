@@ -1,7 +1,7 @@
 ---
 title: "Jordi Sardans"
-description: "Jordi Sardans, CREAF - Centre de Recerca Ecològica i Aplicacions Forestals, Spain. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 738 by activity, 81 by citations). 864 publications, h-index 92, 34,400 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Jordi Sardans, CREAF - Centre de Recerca Ecològica i Aplicacions Forestals, Spain. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 48 by activity, 151 by citations; Europe rank 23 by activity, 37 by citations), Enhanced Weathering (worldwide rank 178 by activity, 65 by citations; Europe rank 91 by activity, 45 by citations). 864 publications, h-index 92, 34,400 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/jordi-sardans-a5061849/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>CREAF - Centre de Recerca Ecològica i Aplicacions Forestals</td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 738 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 81 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 48 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 151 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 23 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 37 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 178 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 65 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 91 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 45 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>92</td></tr>
   <tr><th>Citations</th><td>34,400</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Filip J. R. Meysman"
-description: "Filip J. R. Meysman, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 29 by activity, 137 by citations; Europe rank 18 by activity, 58 by citations), Enhanced Weathering (worldwide rank 42 by activity, 178 by citations; Europe rank 30 by activity, 97 by citations). 420 publications, h-index 66, 15,082 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Filip J. R. Meysman, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 37 by activity, 94 by citations; Europe rank 20 by activity, 40 by citations). 420 publications, h-index 66, 15,082 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/filip-j-r-meysman-a5039479/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,8 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Antwerp</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 29 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 137 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 18 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 58 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 42 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 178 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 30 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 97 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 37 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 94 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 20 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 40 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>66</td></tr>
   <tr><th>Citations</th><td>15,082</td></tr>

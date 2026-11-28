@@ -1,7 +1,7 @@
 ---
 title: "Isabela Schmidt Tagomori"
-description: "Isabela Schmidt Tagomori, Netherlands Environmental Assessment Agency, Netherlands. 49 publications, h-index 12, 748 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Isabela Schmidt Tagomori, Netherlands Environmental Assessment Agency, Netherlands. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 487 by activity, 95 by citations). 49 publications, h-index 12, 748 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/isabela-schmidt-tagomori-a5004479/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Netherlands Environmental Assessment Agency</td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 487 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 95 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>12</td></tr>
   <tr><th>Citations</th><td>748</td></tr>

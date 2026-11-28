@@ -1,7 +1,7 @@
 ---
 title: "Stephen M. Smith"
-description: "Stephen M. Smith, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-11.5): Cross-cutting CDR (worldwide rank 38 by activity, 2 by citations; Europe rank 26 by activity, 2 by citations). 575 publications, h-index 156, 213,994 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Stephen M. Smith, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 24 by activity, 8 by citations; Europe rank 18 by activity, 7 by citations). 575 publications, h-index 156, 213,994 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/stephen-m-smith-a5066553/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Oxford</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 38 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 2 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 26 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 2 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 24 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 8 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 18 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 7 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>156</td></tr>
   <tr><th>Citations</th><td>213,994</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Yi Jiang"
-description: "Yi Jiang, Hong Kong Polytechnic University, Hong Kong. 64 publications, h-index 28, 4,760 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Yi Jiang, Hong Kong Polytechnic University, Hong Kong. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1963 by activity, 77 by citations). 64 publications, h-index 28, 4,760 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/yi-jiang-a5010788/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Hong Kong Polytechnic University</td></tr>
   <tr><th>Country</th><td>Hong Kong</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1963 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 77 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>28</td></tr>
   <tr><th>Citations</th><td>4,760</td></tr>

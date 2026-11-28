@@ -1,7 +1,7 @@
 ---
 title: "Robert Miehe"
-description: "Robert Miehe, Fraunhofer Institute for Manufacturing Engineering and Automation, Germany. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 50 by activity, 121 by citations; Europe rank 33 by activity, 56 by citations). 176 publications, h-index 22, 1,996 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Robert Miehe, Fraunhofer Institute for Manufacturing Engineering and Automation, Germany. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 110 by activity, 83 by citations; Europe rank 76 by activity, 47 by citations). 176 publications, h-index 22, 1,996 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/robert-miehe-a5070424/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Fraunhofer Institute for Manufacturing Engineering and Automation</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 50 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 121 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 33 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 56 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 110 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 83 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 76 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 47 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>22</td></tr>
   <tr><th>Citations</th><td>1,996</td></tr>

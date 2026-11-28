@@ -1,7 +1,7 @@
 ---
 title: "Andrew G. Dickson"
-description: "Andrew G. Dickson, Scripps Institution of Oceanography, United States. 151 publications, h-index 54, 20,373 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Andrew G. Dickson, Scripps Institution of Oceanography, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 215 by activity, 100 by citations). 151 publications, h-index 54, 20,373 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/andrew-g-dickson-a5058554/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Scripps Institution of Oceanography</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 215 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 100 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>54</td></tr>
   <tr><th>Citations</th><td>20,373</td></tr>

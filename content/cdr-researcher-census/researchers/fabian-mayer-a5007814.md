@@ -1,7 +1,7 @@
 ---
 title: "Fabian Mayer"
-description: "Fabian Mayer, ETH Zurich, Switzerland. 11 publications, h-index 5, 166 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Fabian Mayer, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 372 by activity, 40 by citations). 11 publications, h-index 5, 166 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/fabian-mayer-a5007814/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>ETH Zurich</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>Europe: rank 372 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 40 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>5</td></tr>
   <tr><th>Citations</th><td>166</td></tr>

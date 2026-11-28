@@ -1,7 +1,7 @@
 ---
 title: "Rita Melo Franco-Santos"
-description: "Rita Melo Franco-Santos, The University of Western Australia, Australia. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 4440 by activity, 98 by citations). 54 publications, h-index 10, 1,146 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Rita Melo Franco-Santos, The University of Western Australia, Australia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 2601 by activity, 76 by citations). 54 publications, h-index 10, 1,146 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/rita-melo-franco-santos-a5036415/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>The University of Western Australia</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 4440 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 98 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 2601 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 76 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>10</td></tr>
   <tr><th>Citations</th><td>1,146</td></tr>

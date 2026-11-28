@@ -1,7 +1,7 @@
 ---
 title: "Mirjam Röder"
-description: "Mirjam Röder, Aston University, United Kingdom. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 69 by activity, 16 by citations; Europe rank 49 by activity, 10 by citations). 202 publications, h-index 27, 3,101 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Mirjam Röder, Aston University, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 38 by activity, 4 by citations; Europe rank 29 by activity, 3 by citations). 202 publications, h-index 27, 3,101 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/mirjam-roder-a5033669/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Aston University</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 69 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 16 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 49 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 10 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 38 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 4 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 29 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 3 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>27</td></tr>
   <tr><th>Citations</th><td>3,101</td></tr>

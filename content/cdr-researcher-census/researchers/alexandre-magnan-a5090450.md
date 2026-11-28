@@ -1,7 +1,7 @@
 ---
 title: "Alexandre Magnan"
-description: "Alexandre Magnan, Cawthron Institute, New Zealand. 196 publications, h-index 33, 7,336 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Alexandre Magnan, Cawthron Institute, New Zealand. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2363 by activity, 91 by citations). 196 publications, h-index 33, 7,336 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/alexandre-magnan-a5090450/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Cawthron Institute</td></tr>
   <tr><th>Country</th><td>New Zealand</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 2363 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 91 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>33</td></tr>
   <tr><th>Citations</th><td>7,336</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Abdelghafour Zaabout"
-description: "Abdelghafour Zaabout, Université Mohammed VI Polytechnique, Morocco. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 48 by activity, 154 by citations). 104 publications, h-index 24, 2,030 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Abdelghafour Zaabout, Université Mohammed VI Polytechnique, Morocco. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 36 by activity, 277 by citations), DAC (worldwide rank 40 by activity, 165 by citations). 104 publications, h-index 24, 2,030 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/abdelghafour-zaabout-a5089623/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Université Mohammed VI Polytechnique</td></tr>
   <tr><th>Country</th><td>Morocco</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 48 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 154 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 36 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 277 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 40 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 165 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>24</td></tr>
   <tr><th>Citations</th><td>2,030</td></tr>

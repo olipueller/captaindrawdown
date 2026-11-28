@@ -1,7 +1,7 @@
 ---
 title: "Shareq Mohd Nazir"
-description: "Shareq Mohd Nazir, KTH Royal Institute of Technology, Sweden. 49 publications, h-index 16, 972 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Shareq Mohd Nazir, KTH Royal Institute of Technology, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 97 by activity, 1750 by citations). 49 publications, h-index 16, 972 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/shareq-mohd-nazir-a5033121/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>KTH Royal Institute of Technology</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 97 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 1750 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>16</td></tr>
   <tr><th>Citations</th><td>972</td></tr>

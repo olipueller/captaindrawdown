@@ -1,7 +1,7 @@
 ---
 title: "Pranay Lal"
-description: "Pranay Lal, Indian Institute of Technology Delhi, India. 1 publications, h-index 1, 4 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Pranay Lal, Indian Institute of Technology Delhi, India. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 64 by activity, 153 by citations). 1 publications, h-index 1, 4 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/pranay-lal-a5122383/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Indian Institute of Technology Delhi</td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 64 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 153 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>1</td></tr>
   <tr><th>Citations</th><td>4</td></tr>

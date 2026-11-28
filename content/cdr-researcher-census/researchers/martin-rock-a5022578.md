@@ -1,7 +1,7 @@
 ---
 title: "Martin Röck"
-description: "Martin Röck, KU Leuven, Belgium. 102 publications, h-index 26, 3,902 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Martin Röck, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 8 by activity, 172 by citations; Europe rank 2 by activity, 64 by citations). 102 publications, h-index 26, 3,902 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/martin-rock-a5022578/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>KU Leuven</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 8 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 172 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 2 <a href="/data/researchers/biomass-burial/#most-active-europe-top-50">by activity</a>, rank 64 <a href="/data/researchers/biomass-burial/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>26</td></tr>
   <tr><th>Citations</th><td>3,902</td></tr>

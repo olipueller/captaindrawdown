@@ -1,7 +1,7 @@
 ---
 title: "Yihong Tang"
-description: "Yihong Tang, Hong Kong University of Science and Technology, Hong Kong. 18 publications, h-index 7, 476 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Yihong Tang, Hong Kong University of Science and Technology, Hong Kong. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 42 by activity, 226 by citations). 18 publications, h-index 7, 476 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/yihong-tang-a5066451/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Hong Kong University of Science and Technology</td></tr>
   <tr><th>Country</th><td>Hong Kong</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 42 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 226 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>7</td></tr>
   <tr><th>Citations</th><td>476</td></tr>

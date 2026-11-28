@@ -1,7 +1,7 @@
 ---
 title: "John A. Raven"
-description: "John A. Raven, University of Dundee, United Kingdom. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 2358 by activity, 61 by citations; Europe rank 762 by activity, 31 by citations). 670 publications, h-index 124, 60,062 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "John A. Raven, University of Dundee, United Kingdom. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 1779 by activity, 43 by citations; Europe rank 530 by activity, 22 by citations). 670 publications, h-index 124, 60,062 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/john-a-raven-a5041675/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Dundee</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 2358 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 61 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 762 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 31 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 1779 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 43 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 530 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 22 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>124</td></tr>
   <tr><th>Citations</th><td>60,062</td></tr>

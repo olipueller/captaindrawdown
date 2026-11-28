@@ -1,7 +1,7 @@
 ---
 title: "David A. Foster"
-description: "David A. Foster, University of Florida, United States. 352 publications, h-index 59, 11,659 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "David A. Foster, University of Florida, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 94 by activity, 783 by citations). 352 publications, h-index 59, 11,659 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/david-a-foster-a5078660/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Florida</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 94 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 783 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>59</td></tr>
   <tr><th>Citations</th><td>11,659</td></tr>

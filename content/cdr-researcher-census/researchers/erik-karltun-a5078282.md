@@ -1,7 +1,7 @@
 ---
 title: "Erik Karltun"
-description: "Erik Karltun, Swedish University of Agricultural Sciences, Sweden. 107 publications, h-index 35, 4,590 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Erik Karltun, Swedish University of Agricultural Sciences, Sweden. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 80 by activity, 137 by citations; Europe rank 31 by activity, 36 by citations). 107 publications, h-index 35, 4,590 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/erik-karltun-a5078282/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Swedish University of Agricultural Sciences</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 80 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 137 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 31 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 36 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>35</td></tr>
   <tr><th>Citations</th><td>4,590</td></tr>

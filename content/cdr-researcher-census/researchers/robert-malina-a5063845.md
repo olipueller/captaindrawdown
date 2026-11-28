@@ -1,7 +1,7 @@
 ---
 title: "Robert Malina"
-description: "Robert Malina, Hasselt University, Belgium. CDR Researcher Census top lists (2026-11.5): Biochar (Europe rank 198 by activity, 28 by citations). 224 publications, h-index 43, 5,666 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Robert Malina, Hasselt University, Belgium. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 428 by activity, 81 by citations; Europe rank 116 by activity, 23 by citations). 224 publications, h-index 43, 5,666 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/robert-malina-a5063845/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Hasselt University</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>Europe: rank 198 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 28 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 428 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 81 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 116 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 23 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>43</td></tr>
   <tr><th>Citations</th><td>5,666</td></tr>

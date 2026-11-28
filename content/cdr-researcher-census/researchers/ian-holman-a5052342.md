@@ -1,7 +1,7 @@
 ---
 title: "Ian Holman"
-description: "Ian Holman, Cranfield University, United Kingdom. 228 publications, h-index 57, 11,440 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Ian Holman, Cranfield University, United Kingdom. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 77 by activity, 182 by citations; Europe rank 43 by activity, 69 by citations). 228 publications, h-index 57, 11,440 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/ian-holman-a5052342/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Cranfield University</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 77 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 182 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 43 <a href="/data/researchers/biomass-burial/#most-active-europe-top-50">by activity</a>, rank 69 <a href="/data/researchers/biomass-burial/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>57</td></tr>
   <tr><th>Citations</th><td>11,440</td></tr>

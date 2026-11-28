@@ -1,7 +1,7 @@
 ---
 title: "Linwen He"
-description: "Linwen He, Hainan University, China. 42 publications, h-index 15, 1,028 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Linwen He, Hainan University, China. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 2999 by activity, 97 by citations). 42 publications, h-index 15, 1,028 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/linwen-he-a5113517/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Hainan University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 2999 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 97 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>15</td></tr>
   <tr><th>Citations</th><td>1,028</td></tr>

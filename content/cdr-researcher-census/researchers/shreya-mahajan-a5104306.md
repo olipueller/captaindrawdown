@@ -1,7 +1,7 @@
 ---
 title: "Shreya Mahajan"
-description: "Shreya Mahajan, University of Jyväskylä, Finland. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 5741 by activity, 70 by citations). 41 publications, h-index 7, 500 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Shreya Mahajan, University of Jyväskylä, Finland. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 2025 by activity, 95 by citations; Europe rank 429 by activity, 29 by citations). 41 publications, h-index 7, 500 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/shreya-mahajan-a5104306/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Jyväskylä</td></tr>
   <tr><th>Country</th><td>Finland</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 5741 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 70 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 2025 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 95 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 429 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 29 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>7</td></tr>
   <tr><th>Citations</th><td>500</td></tr>

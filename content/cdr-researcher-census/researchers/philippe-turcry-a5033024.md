@@ -1,7 +1,7 @@
 ---
 title: "Philippe Turcry"
-description: "Philippe Turcry, Centre National de la Recherche Scientifique, France. 148 publications, h-index 31, 3,468 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Philippe Turcry, Centre National de la Recherche Scientifique, France. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 161 by activity, 90 by citations; Europe rank 31 by activity, 32 by citations). 148 publications, h-index 31, 3,468 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/philippe-turcry-a5033024/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Centre National de la Recherche Scientifique</td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 161 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 90 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 31 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 32 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>31</td></tr>
   <tr><th>Citations</th><td>3,468</td></tr>

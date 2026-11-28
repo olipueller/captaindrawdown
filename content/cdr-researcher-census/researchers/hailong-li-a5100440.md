@@ -1,7 +1,7 @@
 ---
 title: "Hailong Li"
-description: "Hailong Li, Mälardalen University, Sweden. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 41 by activity, 654 by citations; Europe rank 27 by activity, 280 by citations). 457 publications, h-index 75, 21,306 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Hailong Li, Mälardalen University, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 37 by activity, 416 by citations; Europe rank 28 by activity, 213 by citations). 457 publications, h-index 75, 21,306 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/hailong-li-a5100440/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Mälardalen University</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 41 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 654 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 27 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 280 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 37 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 416 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 28 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 213 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>75</td></tr>
   <tr><th>Citations</th><td>21,306</td></tr>

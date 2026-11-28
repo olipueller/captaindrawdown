@@ -1,7 +1,7 @@
 ---
 title: "Jundong Wang"
-description: "Jundong Wang, Shanxi Agricultural University, China. 194 publications, h-index 42, 6,268 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Jundong Wang, Shanxi Agricultural University, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 80 by activity, 926 by citations). 194 publications, h-index 42, 6,268 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/jundong-wang-a5077000/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Shanxi Agricultural University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 80 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 926 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>42</td></tr>
   <tr><th>Citations</th><td>6,268</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Matthias Poralla"
-description: "Matthias Poralla, Perspectives Climate Research gGmbH. 17 publications, h-index 5, 253 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Matthias Poralla, Perspectives Climate Research gGmbH. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 277 by activity, 55 by citations). 17 publications, h-index 5, 253 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/matthias-poralla-a5077202/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -28,6 +28,7 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>Perspectives Climate Research gGmbH</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 277 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 55 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>5</td></tr>
   <tr><th>Citations</th><td>253</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Yoana G. Voynova"
-description: "Yoana G. Voynova, Helmholtz-Zentrum Hereon, Germany. 84 publications, h-index 15, 536 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Yoana G. Voynova, Helmholtz-Zentrum Hereon, Germany. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 71 by activity, 160 by citations; Europe rank 41 by activity, 62 by citations). 84 publications, h-index 15, 536 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/yoana-g-voynova-a5015272/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Helmholtz-Zentrum Hereon</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 71 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 160 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 41 <a href="/data/researchers/biomass-burial/#most-active-europe-top-50">by activity</a>, rank 62 <a href="/data/researchers/biomass-burial/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>15</td></tr>
   <tr><th>Citations</th><td>536</td></tr>

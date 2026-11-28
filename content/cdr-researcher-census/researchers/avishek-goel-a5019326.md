@@ -1,7 +1,7 @@
 ---
 title: "Avishek Goel"
-description: "Avishek Goel, Tampere University, Finland. 12 publications, h-index 6, 387 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Avishek Goel, Tampere University, Finland. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2105 by activity, 66 by citations; Europe rank 844 by activity, 37 by citations). 12 publications, h-index 6, 387 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/avishek-goel-a5019326/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Tampere University</td></tr>
   <tr><th>Country</th><td>Finland</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 2105 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 66 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 844 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 37 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>6</td></tr>
   <tr><th>Citations</th><td>387</td></tr>

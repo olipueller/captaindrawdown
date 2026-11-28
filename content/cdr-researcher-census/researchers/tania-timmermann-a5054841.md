@@ -1,7 +1,7 @@
 ---
 title: "Tania Timmermann"
-description: "Tania Timmermann, Andes Ag, Inc. (United States), United States. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 71 by activity, 921 by citations). 28 publications, h-index 16, 1,157 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Tania Timmermann, Andes Ag, Inc. (United States), United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 46 by activity, 352 by citations). 28 publications, h-index 16, 1,157 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/tania-timmermann-a5054841/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,7 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Andes Ag, Inc. (United States)</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 71 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 921 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 46 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 352 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>16</td></tr>
   <tr><th>Citations</th><td>1,157</td></tr>

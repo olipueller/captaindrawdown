@@ -1,7 +1,7 @@
 ---
 title: "Nicolas Antunes Morgado"
-description: "Nicolas Antunes Morgado, ETH Zurich, Switzerland. 5 publications, h-index 4, 26 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Nicolas Antunes Morgado, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): DAC (Europe rank 36 by activity, 572 by citations). 5 publications, h-index 4, 26 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/nicolas-antunes-morgado-a5061697/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>ETH Zurich</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, DAC</th><td>Europe: rank 36 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 572 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>4</td></tr>
   <tr><th>Citations</th><td>26</td></tr>

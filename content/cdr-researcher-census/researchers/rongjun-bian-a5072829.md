@@ -1,7 +1,7 @@
 ---
 title: "Rongjun Bian"
-description: "Rongjun Bian, Nanjing Agricultural University, China. CDR Researcher Census top lists (2026-11.5): Biochar (worldwide rank 11 by activity, 293 by citations). 122 publications, h-index 41, 7,435 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Rongjun Bian, Nanjing Agricultural University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 15 by activity, 114 by citations). 122 publications, h-index 41, 7,435 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/rongjun-bian-a5072829/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Nanjing Agricultural University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 11 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 293 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 15 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 114 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>41</td></tr>
   <tr><th>Citations</th><td>7,435</td></tr>

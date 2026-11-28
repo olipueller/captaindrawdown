@@ -1,7 +1,7 @@
 ---
 title: "Ponnapat Watjanatepin"
-description: "Ponnapat Watjanatepin, KU Leuven, Belgium. 27 publications, h-index 7, 175 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Ponnapat Watjanatepin, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 74 by activity, 680 by citations; Europe rank 17 by activity, 165 by citations). 27 publications, h-index 7, 175 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/ponnapat-watjanatepin-a5034762/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>KU Leuven</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 74 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 680 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 17 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 165 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>7</td></tr>
   <tr><th>Citations</th><td>175</td></tr>

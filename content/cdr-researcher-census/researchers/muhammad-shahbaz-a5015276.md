@@ -1,7 +1,7 @@
 ---
 title: "Muhammad Shahbaz"
-description: "Muhammad Shahbaz, Teesside University, United Kingdom. CDR Researcher Census top lists (2026-11.5): Biochar (worldwide rank 4263 by activity, 33 by citations; Europe rank 675 by activity, 9 by citations), BECCS (worldwide rank 392 by activity, 17 by citations; Europe rank 219 by activity, 11 by citations). 114 publications, h-index 43, 6,976 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Muhammad Shahbaz, Teesside University, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 331 by activity, 12 by citations; Europe rank 186 by activity, 10 by citations). 114 publications, h-index 43, 6,976 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/muhammad-shahbaz-a5015276/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,8 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Teesside University</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 4263 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 33 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 675 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 9 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 392 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 17 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 219 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 11 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 331 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 12 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 186 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 10 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>43</td></tr>
   <tr><th>Citations</th><td>6,976</td></tr>

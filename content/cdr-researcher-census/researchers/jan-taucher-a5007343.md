@@ -1,7 +1,7 @@
 ---
 title: "Jan Taucher"
-description: "Jan Taucher, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 97 by activity, 26 by citations; Europe rank 59 by activity, 13 by citations). 151 publications, h-index 28, 2,343 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Jan Taucher, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 58 by activity, 17 by citations; Europe rank 29 by activity, 10 by citations). 151 publications, h-index 28, 2,343 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/jan-taucher-a5007343/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>GEOMAR Helmholtz Centre for Ocean Research Kiel</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 97 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 26 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 59 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 13 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 58 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 17 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 29 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 10 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>28</td></tr>
   <tr><th>Citations</th><td>2,343</td></tr>

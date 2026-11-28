@@ -1,7 +1,7 @@
 ---
 title: "Alexander Sauer"
-description: "Alexander Sauer, Fraunhofer Institute for Manufacturing Engineering and Automation, Germany. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 49 by activity, 120 by citations; Europe rank 32 by activity, 55 by citations). 335 publications, h-index 25, 2,606 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Alexander Sauer, Fraunhofer Institute for Manufacturing Engineering and Automation, Germany. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 108 by activity, 81 by citations; Europe rank 74 by activity, 45 by citations). 335 publications, h-index 25, 2,606 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/alexander-sauer-a5037568/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Fraunhofer Institute for Manufacturing Engineering and Automation</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 49 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 120 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 32 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 55 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 108 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 81 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 74 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 45 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>25</td></tr>
   <tr><th>Citations</th><td>2,606</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Hesam Ostovari"
-description: "Hesam Ostovari, RWTH Aachen University, Germany. 18 publications, h-index 8, 533 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Hesam Ostovari, RWTH Aachen University, Germany. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1351 by activity, 11 by citations; Europe rank 256 by activity, 3 by citations). 18 publications, h-index 8, 533 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/hesam-ostovari-a5078071/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>RWTH Aachen University</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1351 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 11 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 256 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 3 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>8</td></tr>
   <tr><th>Citations</th><td>533</td></tr>

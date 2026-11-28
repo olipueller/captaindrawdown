@@ -1,7 +1,7 @@
 ---
 title: "Selene Cobo"
-description: "Selene Cobo, Universidad de Cantabria, Spain. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 68 by activity, 135 by citations; Europe rank 48 by activity, 64 by citations). 37 publications, h-index 13, 827 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Selene Cobo, Universidad de Cantabria, Spain. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 75 by activity, 242 by citations; Europe rank 50 by activity, 154 by citations). 37 publications, h-index 13, 827 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/selene-cobo-a5082806/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Universidad de Cantabria</td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 68 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 135 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 48 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 64 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 75 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 242 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 50 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 154 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>13</td></tr>
   <tr><th>Citations</th><td>827</td></tr>

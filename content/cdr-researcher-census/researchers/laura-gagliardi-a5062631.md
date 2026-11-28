@@ -1,7 +1,7 @@
 ---
 title: "Laura Gagliardi"
-description: "Laura Gagliardi, University of Chicago, United States. 973 publications, h-index 100, 40,299 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:43+00:00
+description: "Laura Gagliardi, University of Chicago, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 224 by activity, 55 by citations). 973 publications, h-index 100, 40,299 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:06+00:00
 url: "/cdr-researcher-census/researchers/laura-gagliardi-a5062631/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Chicago</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 224 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 55 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>100</td></tr>
   <tr><th>Citations</th><td>40,299</td></tr>

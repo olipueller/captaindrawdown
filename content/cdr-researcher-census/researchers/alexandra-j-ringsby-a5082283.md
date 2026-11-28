@@ -1,7 +1,7 @@
 ---
 title: "Alexandra J. Ringsby"
-description: "Alexandra J. Ringsby, Stanford University, United States. 8 publications, h-index 4, 200 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Alexandra J. Ringsby, Stanford University, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 76 by activity, 975 by citations). 8 publications, h-index 4, 200 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/alexandra-j-ringsby-a5082283/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Stanford University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 76 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 975 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>4</td></tr>
   <tr><th>Citations</th><td>200</td></tr>

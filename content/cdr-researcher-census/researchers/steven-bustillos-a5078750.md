@@ -1,7 +1,7 @@
 ---
 title: "Steven Bustillos"
-description: "Steven Bustillos, University of California, Los Angeles, United States. 14 publications, h-index 7, 190 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Steven Bustillos, University of California, Los Angeles, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 68 by activity, 104 by citations). 14 publications, h-index 7, 190 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/steven-bustillos-a5078750/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of California, Los Angeles</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 68 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 104 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>7</td></tr>
   <tr><th>Citations</th><td>190</td></tr>

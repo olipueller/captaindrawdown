@@ -1,7 +1,7 @@
 ---
 title: "Claudia Labianca"
-description: "Claudia Labianca, The Hong Kong Polytechnic University, Hong Kong. 38 publications, h-index 17, 1,363 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Claudia Labianca, The Hong Kong Polytechnic University, Hong Kong. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 378 by activity, 90 by citations). 38 publications, h-index 17, 1,363 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/claudia-labianca-a5077531/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>The Hong Kong Polytechnic University</td></tr>
   <tr><th>Country</th><td>Hong Kong</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 378 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 90 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>17</td></tr>
   <tr><th>Citations</th><td>1,363</td></tr>

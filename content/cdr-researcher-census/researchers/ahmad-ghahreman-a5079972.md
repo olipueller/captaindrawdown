@@ -1,7 +1,7 @@
 ---
 title: "Ahmad Ghahreman"
-description: "Ahmad Ghahreman, Queen's University, Canada. 108 publications, h-index 32, 4,939 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Ahmad Ghahreman, Queen's University, Canada. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1004 by activity, 93 by citations). 108 publications, h-index 32, 4,939 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/ahmad-ghahreman-a5079972/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,6 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Queen's University</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1004 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 93 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>32</td></tr>
   <tr><th>Citations</th><td>4,939</td></tr>

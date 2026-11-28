@@ -1,7 +1,7 @@
 ---
 title: "Diego Marazza"
-description: "Diego Marazza, University of Bologna, Italy. CDR Researcher Census top lists (2026-11.5): Biochar (Europe rank 34 by activity, 348 by citations). 76 publications, h-index 16, 833 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Diego Marazza, University of Bologna, Italy. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 42 by activity, 962 by citations; Europe rank 21 by activity, 186 by citations), BECCS (worldwide rank 61 by activity, 1951 by citations; Europe rank 46 by activity, 835 by citations). 76 publications, h-index 16, 833 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/diego-marazza-a5076670/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Bologna</td></tr>
   <tr><th>Country</th><td>Italy</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>Europe: rank 34 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 348 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 42 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 962 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 21 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 186 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 61 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 1951 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 46 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 835 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>16</td></tr>
   <tr><th>Citations</th><td>833</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Wei Wang"
-description: "Wei Wang, Shaoxing University, China. 163 publications, h-index 30, 2,555 citations (OpenAlex, all fields)."
-date: 2026-11-28T09:59:44+00:00
+description: "Wei Wang, Shaoxing University, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 78 by activity, 878 by citations). 163 publications, h-index 30, 2,555 citations (OpenAlex, all fields)."
+date: 2026-11-28T13:45:07+00:00
 url: "/cdr-researcher-census/researchers/wei-wang-a5100779/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,6 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Shaoxing University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 78 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 878 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>30</td></tr>
   <tr><th>Citations</th><td>2,555</td></tr>
