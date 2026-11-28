@@ -16,6 +16,7 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
   <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
@@ -23,7 +24,7 @@ company_country: "Switzerland"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/energie360/" target="_blank" rel="noopener">energie360</a></td></tr>
   <tr><th>Status</th><td>Active (score: 70/100)</td></tr>
   <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About

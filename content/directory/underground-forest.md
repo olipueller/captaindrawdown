@@ -16,13 +16,14 @@ company_country: "Netherlands"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://www.undergroundforest.nl" target="_blank" rel="noopener">https://www.undergroundforest.nl</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/underground-forest-b-v/" target="_blank" rel="noopener">underground-forest-b-v</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About

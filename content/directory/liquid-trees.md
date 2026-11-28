@@ -16,7 +16,8 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
   <tr><th>Method</th><td>Ocean fertilisation<br><small>Adds nutrients such as iron so that plankton growth carries carbon to depth.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.liquidtrees.org/" target="_blank" rel="noopener">https://www.liquidtrees.org/</a></td></tr>
@@ -24,7 +25,7 @@ company_country: "United States"
   <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About

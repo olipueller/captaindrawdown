@@ -15,11 +15,12 @@ company_country: "Sweden"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Method</th><td>Waste-to-energy with CCS<br><small>Captures CO2 at waste incinerators; the biogenic share counts as removal.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.renova.se" target="_blank" rel="noopener">https://www.renova.se</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About

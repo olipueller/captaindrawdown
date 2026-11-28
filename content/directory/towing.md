@@ -16,14 +16,15 @@ company_country: "Japan"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Japan</td></tr>
   <tr><th>Website</th><td><a href="https://towing.co.jp/" target="_blank" rel="noopener">https://towing.co.jp/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/towing-co-ltd/" target="_blank" rel="noopener">towing-co-ltd</a></td></tr>
   <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>12 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -39,6 +40,7 @@ TOWING is a Nagoya University spinout founded in February 2020 that develops and
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://towing.co.jp/))
 - **2026-11-28** — Method set to Biochar products ([source](https://towing.co.jp/))
 - **2026-10-08** — News: Zayed Sustainability Prize Unveils 2027 Finalists Following Record-Breaking Global Entry | ESG Mena ([source](https://esgmena.com/zayed-sustainability-prize-unveils-2027-finalists-following-record-breaking-global-entry/))
 - **2026-09-30** — News: Investors back Cotierra’s bid to scale biochar across tropical agriculture ([source](https://www.agnavigator.com/Article/2026/09/30/investors-back-cotierras-bid-to-scale-biochar-across-tropical-agriculture/))

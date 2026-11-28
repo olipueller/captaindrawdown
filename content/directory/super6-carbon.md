@@ -16,14 +16,15 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
+  <tr><th>Method</th><td>Project developer<br><small>Develops BECCS projects at plants it does not own or that are not built yet, and plans to sell the removals.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.super6carbon.com/" target="_blank" rel="noopener">https://www.super6carbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/super6-carbon-inc/" target="_blank" rel="noopener">super6-carbon-inc</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Super6 Carbon is a U.S. engineered-CDR project developer that aggregates concent
 
 ## History
 
+- **2026-11-28** — Method set to Project developer ([source](https://www.super6carbon.com/))
 - **2026-11-28** — Method set to Capture technology and project development ([source](https://www.super6carbon.com/))
 - **2026-09-01** — News: Super6 Carbon: Excited to share some big news: Super6 Carbon, Inc. and ADM have signed an MOU to… ([source](https://www.linkedin.com/company/super6-carbon-inc/#post-0d3ba0d48e01))
 - **2026-08-15** — Status Suspect → Active ([source](https://carbonherald.com/adm-teams-up-with-super6-carbon-to-monetise-carbon-removal-at-decatur-site/))

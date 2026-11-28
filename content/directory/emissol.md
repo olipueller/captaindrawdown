@@ -6,7 +6,7 @@ description: "Develops and licenses a low-sorbent, low-pressure-drop contactor f
 url: "/directory/emissol/"
 pathway: "DAC"
 liveliness: "🟡 Moderate"
-seo_title: "Emissol: direct air capture as a side business, United States | Captain Drawdown"
+seo_title: "Emissol: direct air capture equipment and inputs, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.emissol.com/"
 company_linkedin: "https://www.linkedin.com/company/emissol/"
@@ -16,14 +16,15 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
   <tr><th>Method</th><td>Sorbents and components<br><small>Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.emissol.com/" target="_blank" rel="noopener">https://www.emissol.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/emissol/" target="_blank" rel="noopener">emissol</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About

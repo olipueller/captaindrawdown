@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Carbon project developer, environmental credit trader, and sustainability consultancy handling offsets, RECs, plastic credits, certification programs, and some CDR pathway projects (biochar, NBS)."
 url: "/directory/climeco/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "ClimeCo: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "ClimeCo: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.climeco.com/"
 company_linkedin: "https://www.linkedin.com/company/climeco/"
@@ -15,7 +15,8 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Afforestation</td></tr>
   <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
@@ -23,7 +24,7 @@ company_country: "United States"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/climeco/" target="_blank" rel="noopener">climeco</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,8 @@ ClimeCo is a US-based global sustainability and decarbonization solutions firm p
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
+- **2026-11-28** — Focus set to side business: Most of ClimeCo's portfolio is avoidance and nature-based credits (N2O abatement, RECs, NBS), but its carbon… ([source](https://www.climeco.com/carbon-project-development/))
 - **2026-11-28** — Method set to Advisory and project development ([source](https://www.climeco.com/))
 - **2026-09-15** — Status Moderate → Active
 - **2026-09-02** — News: Gold Standard: Hard-to-abate sectors need real action today, not just 2050 targets We are seeing… ([source](https://www.linkedin.com/company/gold-standard/#post-981c9cca2bfb))

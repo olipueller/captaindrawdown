@@ -6,7 +6,7 @@ description: "Farms and harvests pelagic Sargassum in floating AlgaePonix paddoc
 url: "/directory/seafields/"
 pathway: "Ocean CDR"
 liveliness: "🔴 Likely Dead"
-seo_title: "Seafields: ocean CDR company, United Kingdom | Captain Drawdown"
+seo_title: "Seafields: ocean CDR equipment and inputs, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.seafields.eco"
 company_linkedin: "https://www.linkedin.com/company/seafieldssl/"
@@ -14,8 +14,11 @@ company_country: "United Kingdom"
 ---
 
 
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the Sargassum pulp supplied to downstream partners for biochar in cement and concrete relates to carbon removal, and the partners make that removal; the coastal Sargassum management, the biostimulants and the biomaterials do not count.</p></div>
+
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
   <tr><th>Method</th><td>Other<br><small>No method of the list fits; the company page says what it does.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
@@ -23,7 +26,7 @@ company_country: "United Kingdom"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/seafieldssl/" target="_blank" rel="noopener">seafieldssl</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +39,7 @@ Seafields is a UK-based aquaculture carbon-removal company that intercepts, farm
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Other)
 - **2026-11-28** — Method set to Other ([source](https://www.seafields.eco))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://carbonherald.com/seafields-is-gathering-funds-to-turn-coastal-seaweed-crisis-into-a-cdr-solution/))
 - **2026-08-15** — Status Suspect → Active ([source](https://carbonherald.com/seafields-is-gathering-funds-to-turn-coastal-seaweed-crisis-into-a-cdr-solution/))

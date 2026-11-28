@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Carbon credit marketplace and procurement platform with a proprietary 600+ data-point quality vetting framework (Sustainability Integrity Index), offering forward purchase agreements via acquired Ivy…"
 url: "/directory/senken/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Senken: CDR enabling technology, Germany | Captain Drawdown"
+seo_title: "Senken: carbon removal services across pathways, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.senken.io/"
 company_linkedin: "https://www.linkedin.com/company/senken/"
@@ -15,14 +15,15 @@ company_country: "Germany"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.senken.io/" target="_blank" rel="noopener">https://www.senken.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/senken/" target="_blank" rel="noopener">senken</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Senken is a Berlin-based carbon credit procurement platform and marketplace that
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.senken.io/))
 - **2026-11-23** — News: Senken: Today Senken publishes Pace of Change 2026, the first edition of our annual Fortune 500... ([source](https://www.linkedin.com/company/senken/#post-411b34186ee1))
 - **2026-11-16** — News: Senken: Net-Zero Carbon Removals Could Cost European Companies €60B a Year ([source](https://onestopesg.com/esg-news/senken-carbon-removal-costs-europe-pace-of-change-2026-report))
@@ -64,7 +66,6 @@ Senken is a Berlin-based carbon credit procurement platform and marketplace that
 - **2026-08-17** — News: Senken And Carbonsate Ink Europe’s Largest Biomass Storage Deal To Date ([source](https://carbonherald.com/senken-and-carbonsate-ink-europes-largest-biomass-storage-deal-to-date/?utm_source=rss&utm_medium=rss&utm_campaign=senken-and-carbonsate-ink-europes-largest-biomass-storage-deal-to-date))
 - **2026-08-07** — News: Welcome, senken! | Deutscher Verband für negative Emissionen e.V. (DVNE) ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7490262133469986816/))
 - **2026-08-06** — News: Senken: Senken is partnering with Envoria to bring high-quality carbon credits directly to… ([source](https://www.linkedin.com/company/senken/#post-00e8aee51158))
-- **2026-07-22** — News: Senken: Most corporate net zero targets are a press release with a date attached, or not? ISO just… ([source](https://www.linkedin.com/company/senken/#post-a0a72af1e879))
 
 ---
 

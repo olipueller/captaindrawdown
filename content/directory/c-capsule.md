@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Registry and certification service issuing Carbon Removal Units (CRUs) for durable CDR, operated by Evident and aligned with the Absolute Carbon Standard."
 url: "/directory/c-capsule/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "C-Capsule: CDR enabling technology, Netherlands | Captain Drawdown"
+seo_title: "C-Capsule: carbon removal services across pathways, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://c-capsule.com/"
 company_linkedin: "https://www.linkedin.com/company/c-capsule/"
@@ -15,14 +15,15 @@ company_country: "Netherlands"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://c-capsule.com/" target="_blank" rel="noopener">https://c-capsule.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/c-capsule/" target="_blank" rel="noopener">c-capsule</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ C-Capsule is a carbon removal certification and registry service operated by Evi
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Registry and standard ([source](https://c-capsule.com/))
 - **2026-09-07** — News: C-Capsule: Weâre excited to support Cowboy Clean Fuels and Absolute Climate raising the bar for… ([source](https://www.linkedin.com/company/c-capsule/#post-97784a80b61f))
 - **2026-08-30** — News: C-Capsule: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership to… ([source](https://www.linkedin.com/company/c-capsule/#post-c510d507effe))

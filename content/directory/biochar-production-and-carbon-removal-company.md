@@ -6,7 +6,7 @@ description: "CapChar develops on-farm pyrolysis kiln systems that convert wood-
 url: "/directory/biochar-production-and-carbon-removal-company/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "CapChar: biochar company, United Kingdom | Captain Drawdown"
+seo_title: "CapChar: biochar equipment and inputs, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://capchar.com/"
 company_linkedin: "https://www.linkedin.com/company/capchar/"
@@ -16,14 +16,15 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://capchar.com/" target="_blank" rel="noopener">https://capchar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/capchar/" target="_blank" rel="noopener">capchar</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ CapChar is a UK carbon removal company developing on-farm biochar production tec
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://capchar.com/))
 - **2026-11-16** — renamed: 'Biochar Production and Carbon Removal Company' was the page title, the company is CapChar ([source](https://capchar.com/))
 - **2026-11-07** — News: Biochar Production and Carbon Removal Company: From pilot to commercial deployment: an important... ([source](https://www.linkedin.com/company/capchar/#post-da83e6692925))

@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Carbon credit brokerage and portfolio management firm offering due-diligence-as-a-service for corporate buyers of nature-based carbon and removal credits."
 url: "/directory/nature-broking/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Nature Broking: CDR enabling technology, United Kingdom | Captain Drawdown"
+seo_title: "Nature Broking: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.naturebroking.com/"
 company_linkedin: "https://www.linkedin.com/company/nature-broking/"
@@ -15,7 +15,8 @@ company_country: "United Kingdom"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
@@ -23,7 +24,7 @@ company_country: "United Kingdom"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nature-broking/" target="_blank" rel="noopener">nature-broking</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Nature Broking is a UK-based natural capital brokerage that builds and manages t
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.naturebroking.com/))
 - **2026-11-27** — News: Nature Broking: In the first half of 2026, UK companies spent £1.8m on carbon credits from UK... ([source](https://www.linkedin.com/company/nature-broking/#post-817efd30df45))
 - **2026-08-29** — News: Nature Broking: CCP approval covers 95% of the market. Real progress, although not a substitute for ([source](https://www.linkedin.com/company/nature-broking/#post-a9f693da1c3c))

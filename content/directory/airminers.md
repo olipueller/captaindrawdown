@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Nonprofit-style community, education (BootUp) and accelerator (Launchpad) platform supporting early-stage CDR founders across all pathways."
 url: "/directory/airminers/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "AirMiners: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "AirMiners: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://airminers.com/"
 company_linkedin: "https://www.linkedin.com/company/airminers/"
@@ -15,14 +15,15 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://airminers.com/" target="_blank" rel="noopener">https://airminers.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/airminers/" target="_blank" rel="noopener">airminers</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ AirMiners is a community, education, and accelerator organization for the carbon
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Research and field building ([source](https://airminers.com/))
 - **2026-09-15** — Status Moderate → Active
 - **2026-09-05** — News: AirMiners: How can a standardized purchase contract unlock carbon removal? Join us on Thursday… ([source](https://www.linkedin.com/company/airminers/#post-9a00464d888e))

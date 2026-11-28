@@ -14,8 +14,11 @@ company_country: "United Kingdom"
 ---
 
 
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Storegga's development of CO2 transport and geological storage at Acorn counts as enabling carbon removal where it stores biogenic or air-captured CO2, including CO2 from its planned DAC facility with Carbon Engineering; storage of fossil industrial CO2 and its hydrogen work do not count as removal.</p></div>
+
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
   <tr><th>Method</th><td>Project developer<br><small>Builds or operates DAC plants and hubs with capture technology licensed from others.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
@@ -23,7 +26,7 @@ company_country: "United Kingdom"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/storegga/" target="_blank" rel="noopener">storegga</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About

@@ -6,7 +6,7 @@ description: "Manufactures biochar-mineral matrix aggregates (OSTO® for concret
 url: "/directory/low-carbon-materials/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "Low Carbon Materials: biochar company, United Kingdom | Captain Drawdown"
+seo_title: "Low Carbon Materials: biochar services, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.lowcarbonmaterials.com/"
 company_linkedin: "https://www.linkedin.com/company/lowcarbonmaterials/"
@@ -16,14 +16,15 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar made by others into products (soil blends, feed, building materials, filters) or trades them; makes no char itself.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.lowcarbonmaterials.com/" target="_blank" rel="noopener">https://www.lowcarbonmaterials.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/lowcarbonmaterials/" target="_blank" rel="noopener">lowcarbonmaterials</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Low Carbon Materials (LCM) is a Durham University spin-out based in Seaham, UK, 
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Biochar products)
 - **2026-11-28** — Method set to Biochar products ([source](https://www.lowcarbonmaterials.com/))
 - **2026-11-16** — News: Global CO2 Initiative (University of Michigan): Following the incredible feature shared on our... ([source](https://www.linkedin.com/company/global-co2-initiative/#post-bee69e68c94f))
 - **2026-10-29** — News: Low Carbon Materials: ACLA® has been used to enable net zero asphalt to surface the roads of a… ([source](https://www.linkedin.com/company/lowcarbonmaterials/#post-4ce840250044))

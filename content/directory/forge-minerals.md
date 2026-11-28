@@ -14,15 +14,18 @@ company_country: "United Kingdom"
 ---
 
 
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Biogenic CO2 that Forge Minerals binds as magnesium carbonate counts as removal where the mineral stays in durable products such as construction materials; carbonate that is later heated or ingested and releases its CO2, as in some flame-retardant, pharmaceutical or supplement uses, does not.</p></div>
+
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Method</th><td>Mineral carbonation process<br><small>Runs a reactor process that turns CO2 and minerals into solid carbonate, not tied to one waste stream.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://forgeminerals.com/" target="_blank" rel="noopener">https://forgeminerals.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/forge-minerals/" target="_blank" rel="noopener">forge-minerals</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About

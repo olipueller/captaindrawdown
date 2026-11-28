@@ -16,13 +16,14 @@ company_country: "France"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Method</th><td>CO2 in concrete and building materials<br><small>Binds CO2 as carbonate in concrete, aggregates or other building products.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.carborok.com/" target="_blank" rel="noopener">https://www.carborok.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carborok/" target="_blank" rel="noopener">carborok</a></td></tr>
   <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
   <tr><th>Open roles</th><td>2 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About

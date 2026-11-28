@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Operates the CBL spot exchange, Evolution Markets brokerage, and Xpansiv Connect registry integration layer for trading and settling carbon credits, RECs and other environmental commodities."
 url: "/directory/xpansiv/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Xpansiv: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "Xpansiv: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.xpansiv.com/"
 company_linkedin: "https://www.linkedin.com/company/xpansiv-data-systems/"
@@ -15,14 +15,15 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.xpansiv.com/" target="_blank" rel="noopener">https://www.xpansiv.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/xpansiv-data-systems/" target="_blank" rel="noopener">xpansiv-data-systems</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Xpansiv operates market infrastructure for environmental commodities, including 
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.xpansiv.com/))
 - **2026-09-24** — News: Xpansiv raises $150m in growth capital from Verdane ([source](https://asymmetrixintelligence.substack.com/p/xpansiv-raises-150m-in-growth-capital))
 - **2026-09-02** — News: Xpansiv: SouthStar Energy Services Services has purchased 5 million MiQ - Methane Intelligence… ([source](https://www.linkedin.com/company/xpansiv-data-systems/#post-6368737fbfb7))

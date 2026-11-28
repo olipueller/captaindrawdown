@@ -25,14 +25,17 @@
       </ul>
     </section>
     <section>
-      <h2>Companies <span>{{ lang.FormatNumber 0 (add $companies (add (len $rows) 2)) }} pages</span></h2>
+      <h2>Companies <span>{{ lang.FormatNumber 0 (add $companies (add (len $rows) 3)) }} pages</span></h2>
       <ul>
         <li><a href="/directory/">Company directory</a><small>search, filter, map</small></li>
         {{- range $rows }}
-        <li><a href="{{ .url_companies }}">{{ .directory_label }} companies</a><small>{{ lang.FormatNumber 0 .companies }}</small></li>
+        <li><a href="{{ .url_companies }}">{{ .directory_label }} companies</a><small>{{ if .companies }}{{ lang.FormatNumber 0 .companies }} suppliers{{ if .enabling }}, {{ lang.FormatNumber 0 .enabling }} enabling{{ end }}{{ else }}{{ lang.FormatNumber 0 .enabling }} enabling{{ end }}</small></li>
         {{- end }}
         <li><span>Company pages</span><small>{{ lang.FormatNumber 0 $companies }}, reached from the directory</small></li>
         <li><a href="/directory/history/">Industry history</a><small>founding years, structure</small></li>
+        {{- with site.GetPage "/directory/closed" }}
+        <li><a href="{{ .RelPermalink }}">Closed companies</a><small>documented ends, with source</small></li>
+        {{- end }}
       </ul>
     </section>
     <section>

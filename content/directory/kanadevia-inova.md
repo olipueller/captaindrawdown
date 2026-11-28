@@ -6,7 +6,7 @@ description: "Amine-scrubbing carbon capture integrated with waste-to-energy pla
 url: "/directory/kanadevia-inova/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
-seo_title: "Kanadevia Inova: BECCS as a side business, Switzerland | Captain Drawdown"
+seo_title: "Kanadevia Inova: BECCS equipment and inputs, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.kanadevia-inova.com/"
 company_linkedin: "https://www.linkedin.com/company/kanadevia-inova/"
@@ -16,14 +16,15 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
+  <tr><th>Method</th><td>Capture technology<br><small>Supplies capture equipment for biogenic CO2 sources and runs no storage project of its own.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.kanadevia-inova.com/" target="_blank" rel="noopener">https://www.kanadevia-inova.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/kanadevia-inova/" target="_blank" rel="noopener">kanadevia-inova</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Kanadevia Inova (formerly Hitachi Zosen Inova) is a Swiss-based Waste-to-Energy 
 
 ## History
 
+- **2026-11-28** — Method set to Capture technology ([source](https://kanadevia-inova.com/discover/news/encyclis-green-lights-kanadevia-inova-to-build-uks-first-full-scale-carbon-capture-facility-at-protos))
 - **2026-11-28** — Method set to Capture technology and project development ([source](https://www.kanadevia-inova.com/))
 - **2026-09-15** — News: Kanadevia Inova strengthens Northern European biogas platform with BioValue acquisition - Europe ([source](https://www.europesays.com/europe/138473/))
 - **2026-09-01** — News: Kanadevia Inova: We competed on a landfill tender with a Waste-to-X solution, and we won on price.… ([source](https://www.linkedin.com/company/kanadevia-inova/#post-8750bb8ab464))

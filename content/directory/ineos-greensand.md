@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "It ships liquefied CO2 through a terminal at Port Esbjerg and injects it into the depleted Nini oil field, about 1,800 m below the Danish North Sea seabed."
 url: "/directory/ineos-greensand/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "INEOS Greensand: CDR enabling technology, Denmark | Captain Drawdown"
+seo_title: "INEOS Greensand: carbon removal services across pathways, Denmark | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.ineos.com/businesses/ineos-energy/"
 company_linkedin: "https://www.linkedin.com/company/ineos/"
@@ -14,8 +14,11 @@ company_country: "Denmark"
 ---
 
 
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the geological storage of biogenic or air-captured CO2 at the Greensand site supports carbon removal; storage of fossil CO2 and INEOS Energy's oil, gas and trading activities do not count as removal.</p></div>
+
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
   <tr><th>Method</th><td>CO2 transport and storage<br><small>Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
@@ -23,7 +26,7 @@ company_country: "Denmark"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ineos/" target="_blank" rel="noopener">ineos</a></td></tr>
   <tr><th>Status</th><td>Active (score: 70/100)</td></tr>
   <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About
@@ -36,6 +39,7 @@ INEOS Greensand is an offshore CO2 storage project in the Danish North Sea. INEO
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Pathway changed from BECCS to Enabling Tech; Method set to CO2 transport and storage ([source](https://www.ineos.com/businesses/ineos-energy/))
 - **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://www.ineos.com/news/shared-news/ineos-opens-the-first-full-scale-co%E2%82%82-storage-site-in-the-eu/))
 - **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/biocirc/#post-554bbe27b3e1))

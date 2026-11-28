@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Carbon offset broker/marketplace and ETS/CORSIA compliance services for business aviation, reselling third-party avoidance and removal credits."
 url: "/directory/azzera/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Azzera: CDR enabling technology, Switzerland | Captain Drawdown"
+seo_title: "Azzera: carbon removal services across pathways, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://azzera.com"
 company_linkedin: "https://www.linkedin.com/company/azzera/"
@@ -15,14 +15,15 @@ company_country: "Switzerland"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://azzera.com" target="_blank" rel="noopener">https://azzera.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/azzera/" target="_blank" rel="noopener">azzera</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,8 @@ Azzera is a carbon offset marketplace and aviation compliance services provider,
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
+- **2026-11-28** — Focus set to side business: Azzera's carbon credit portfolio is mostly avoidance and nature-based, but it also includes biochar removal… ([source](https://azzera.com/carbon-credits))
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://azzera.com))
 - **2026-11-15** — Status Moderate → Active
 - **2026-11-10** — News: Azzera: The 2025 CORSIA Sector’s Growth Factor is out. Here is what airlines need to know. On 31... ([source](https://www.linkedin.com/company/azzera/#post-8369fb09279d))

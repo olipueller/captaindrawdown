@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Online searchable database and dashboard that tracks CDR deals, projects, policies and research papers, with every record dated and linked to its source."
 url: "/directory/carbon-curve-intelligence/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟡 Moderate"
-seo_title: "Carbon Curve Intelligence: CDR enabling technology, Canada | Captain Drawdown"
+seo_title: "Carbon Curve Intelligence: carbon removal services across pathways, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://intelligence.carboncurve.co"
 company_country: "Canada"
@@ -14,12 +14,13 @@ company_country: "Canada"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Software and data<br><small>Software, data or analytics for the removal market that is not MRV.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://intelligence.carboncurve.co" target="_blank" rel="noopener">https://intelligence.carboncurve.co</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -32,6 +33,7 @@ Carbon Curve Intelligence is a carbon removal market-intelligence platform launc
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Software and data ([source](https://intelligence.carboncurve.co))
 - **2026-11-28** — News: The Rock Paradox: New Studies Warn Enhanced Weathering May Undermine Crop Yields ([source](https://www.scitech.top/en/news/the-rock-paradox-new-studies-warn-enhanced-weathering-may-undermine-crop-yields))
 - **2026-11-28** — News: Only 1.2% of Contracted Carbon Removal Was Delivered in 2025 ([source](https://circularwire.com/articles/only-1-2-of-contracted-carbon-removal-was-delivered))
@@ -61,7 +63,6 @@ Carbon Curve Intelligence is a carbon removal market-intelligence platform launc
 - **2026-11-22** — News: The Canadian federal government announced a national carbon removal credit standing offer under... ([source](https://nglobenews.com/article/canada-carbon-dioxide-removal-credits-standing-offers-2026-11-19))
 - **2026-11-21** — News: Indonesia urges fair coastal gains in blue carbon trading push ([source](https://en.antaranews.com/news/443979/indonesia-urges-fair-coastal-gains-in-blue-carbon-trading-push))
 - **2026-11-21** — News: The Carbon at Risk measure for managing carbon removal risk and guiding portfolio construction ([source](https://www.lse.ac.uk/granthaminstitute/publication/the-carbon-at-risk-measure-for-managing-carbon-removal-risk-and-guiding-portfolio-construction))
-- **2026-11-21** — News: 캐나다, 세계 첫 탄소제거 크레딧 경쟁조달...19개 사업 구매대상 선정 ([source](https://www.impacton.net/news/articleView.html?idxno=30760))
 
 ---
 

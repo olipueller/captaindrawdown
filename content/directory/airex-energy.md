@@ -6,7 +6,7 @@ description: "Develops proprietary CarbonFX pyrolysis and DryFX biomass drying t
 url: "/directory/airex-energy/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "Airex Energy: biochar company, Canada | Captain Drawdown"
+seo_title: "Airex Energy: biochar equipment and inputs, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://airex-energy.com/"
 company_linkedin: "https://www.linkedin.com/company/airex-energy/"
@@ -16,6 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://airex-energy.com/" target="_blank" rel="noopener">https://airex-energy.com/</a></td></tr>
@@ -23,7 +24,7 @@ company_country: "Canada"
   <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>6 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -39,6 +40,7 @@ Airex Energy is a Québec-based biochar technology company that licenses and ope
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://airex-energy.com/))
 - **2026-10-12** — News: Biochar Market Size, Share, Trends, Competitive Landscape, Regional Analysis and Forecast 2026–2035 ([source](https://www.marketbusinessinsights.com/biochar-market))
 - **2026-09-19** — News: Airex Energy: We are proud to see our portfolio company, Airex Energy , alongside Arbec Forest… ([source](https://www.linkedin.com/company/airex-energy/#post-389c81698361))

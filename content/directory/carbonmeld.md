@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "AI/LLM-based scoring pipeline that evaluates carbon credit projects on integrity, transparency, claim safety and documentation from public registry documents."
 url: "/directory/carbonmeld/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "CarbonMeld: CDR enabling technology, Italy | Captain Drawdown"
+seo_title: "CarbonMeld: carbon removal services across pathways, Italy | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carbonmeld.com"
 company_linkedin: "https://www.linkedin.com/company/carbonmeld/"
@@ -15,13 +15,14 @@ company_country: "Italy"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Rating and insurance<br><small>Rates removal projects or insures their delivery.</small></td></tr>
   <tr><th>Country</th><td>Italy</td></tr>
   <tr><th>Website</th><td><a href="https://carbonmeld.com" target="_blank" rel="noopener">https://carbonmeld.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonmeld/" target="_blank" rel="noopener">carbonmeld</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -34,6 +35,7 @@ CarbonMeld is an independent carbon-credit screening and scoring platform based 
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Rating and insurance ([source](https://carbonmeld.com))
 - **2026-11-15** — News: CarbonMeld: The EU's central carbon removal registry is pencilled in for the end of 2028, and its... ([source](https://www.linkedin.com/company/carbonmeld/#post-28989bc1a797))
 - **2026-11-06** — Country set to Italy and description updated at the company's request (e-mail from the CarbonMeld team, 6 November 2026) ([source](https://carbonmeld.com/methodology/))
@@ -63,7 +65,6 @@ CarbonMeld is an independent carbon-credit screening and scoring platform based 
 - **2026-06-03** — News: @PIK_Climate @xring59 Edenhofer's framing matters: CDR sits inside a strict carbon budget, not… ([source](https://x.com/CaptainDrawdown/status/2062281402750570911))
 - **2026-05-30** — News: Why a Forward Price Curve Could Change How the Voluntary Carbon Market Prices Risk · CarbonMeld ([source](https://carbonmeld.com/en/articles/why-a-forward-price-curve-could-change-how-the-voluntary-carbon-market-prices-risk/))
 - **2026-05-29** — News: Why North America’s Carbon Markets May Need a Common Rulebook Before They Can Scale · CarbonMeld ([source](https://carbonmeld.com/en/articles/why-north-america-s-carbon-markets-may-need-a-common-rulebook-before-they-can-scale/))
-- **2026-05-28** — News: Why the EU Carbon Rally May Be About Market Design, Not Just Higher Prices · CarbonMeld ([source](https://carbonmeld.com/en/articles/why-the-eu-carbon-rally-may-be-about-market-design-not-just-higher-prices/))
 
 ---
 

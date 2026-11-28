@@ -6,7 +6,7 @@ description: "Builds Blue Flame™ downdraft biomass gasification systems for en
 url: "/directory/renewables-plus/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "Renewables Plus: biochar as a side business, Malaysia | Captain Drawdown"
+seo_title: "Renewables Plus: biochar equipment and inputs, Malaysia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.renewablesplus.com/"
 company_linkedin: "https://www.linkedin.com/company/renewables-plus/"
@@ -16,6 +16,7 @@ company_country: "Malaysia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Malaysia</td></tr>
@@ -23,7 +24,7 @@ company_country: "Malaysia"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/renewables-plus/" target="_blank" rel="noopener">renewables-plus</a></td></tr>
   <tr><th>Status</th><td>Active (score: 70/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About

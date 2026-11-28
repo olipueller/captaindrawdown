@@ -6,7 +6,7 @@ description: "Electrochemical process that upcycles sulfate waste (e.g. phosphog
 url: "/directory/travertine/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
-seo_title: "Travertine: mineralization company, United States | Captain Drawdown"
+seo_title: "Travertine: mineralization as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://travertinetech.com/"
 company_linkedin: "https://www.linkedin.com/company/travertine/"
@@ -17,6 +17,7 @@ aliases: ["/directory/travertine-technologies/"]
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Secondary pathways</th><td>DAC</td></tr>
   <tr><th>Method</th><td>Carbonation of waste and tailings<br><small>Reacts CO2 with industrial residues, slags, ashes or mine tailings in a plant or heap.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
@@ -25,7 +26,7 @@ aliases: ["/directory/travertine-technologies/"]
   <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>2 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About
@@ -41,6 +42,7 @@ Travertine Technologies is a Boulder, Colorado-based CDR company that spun out o
 
 ## History
 
+- **2026-11-28** — Focus set to side business: Demonstration Plant, Rochester, New York (company website); Carbon Removal Credits product listing (company… ([source](https://travertinetech.com/))
 - **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://travertinetech.com/))
 - **2026-10-06** — News: Travertine: NEWS RELEASE: Arianne Phosphate has completed the production of purified phosphoric… ([source](https://www.linkedin.com/company/travertine/#post-917e551bd6ec))
 - **2026-07-30** — News: Travertine: NEWS RELEASE: Arianne Phosphate has completed the production of purified phosphoric… ([source](https://www.linkedin.com/company/travertine-tech/#post-917e551bd6ec))

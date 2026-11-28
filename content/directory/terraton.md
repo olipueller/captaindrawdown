@@ -16,14 +16,15 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://terraton.ai/" target="_blank" rel="noopener">https://terraton.ai/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/terraton/" target="_blank" rel="noopener">terraton</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
   <tr><th>Registry-verified</th><td>Isometric</td></tr>
 </table>
 
@@ -45,6 +46,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.linkedin.com/company/terraton/#post-7f7eb454f249))
 - **2026-11-28** — Method set to Services and field building ([source](https://terraton.ai/))
 - **2026-11-27** — News: Offstream: Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal... ([source](https://www.linkedin.com/company/useoffstream/#post-b19f0a7b7d90))
 - **2026-11-03** — News: Terraton: Big news: Isometric has issued Terraton’s first carbon removal credits, from our facility ([source](https://www.linkedin.com/company/terraton/#post-7f7eb454f249))
@@ -74,7 +76,6 @@ Independently verified by carbon-credit registries:
 - **2026-04-19** — Merged a duplicate entry: Terraton Industrial Inc
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/terraton-industrial))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/terraton-industrial))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://terraton.ai/))
 
 ---
 

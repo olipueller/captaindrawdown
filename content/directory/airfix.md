@@ -16,13 +16,14 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
+  <tr><th>Method</th><td>Project developer<br><small>Develops BECCS projects at plants it does not own or that are not built yet, and plans to sell the removals.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.airfixcarbon.com/" target="_blank" rel="noopener">https://www.airfixcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/airfixcarbon/" target="_blank" rel="noopener">airfixcarbon</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>division</td></tr>
+  <tr><th>Carbon removal is</th><td>division of a larger company</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Airfix is a Swiss subsidiary of climate consultancy South Pole, backed by the Mi
 
 ## History
 
+- **2026-11-28** — Method set to Project developer ([source](https://www.airfixcarbon.com/))
 - **2026-11-28** — Method set to Capture technology and project development ([source](https://www.airfixcarbon.com/))
 - **2026-09-05** — News: Regionalwerke AG Baden: Switzerland’s BECCS industry has officially gone commercial. Airfix… ([source](https://www.linkedin.com/company/regionalwerke-ag-baden/#post-74f636e824fe))
 - **2026-09-05** — News: Airfix: Switzerland's first commercial BECCS chain hits operation! Switzerland’s Climate and… ([source](https://www.linkedin.com/company/airfixcarbon/#post-0bf4c9b0cd1d))

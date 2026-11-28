@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Enterprise carbon accounting/reporting SaaS combined with a curated marketplace that brokers vetted carbon removal credits to corporate buyers."
 url: "/directory/watershed/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Watershed: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "Watershed: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://watershed.com/"
 company_linkedin: "https://www.linkedin.com/company/watershedclimate/"
@@ -15,7 +15,8 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://watershed.com/" target="_blank" rel="noopener">https://watershed.com/</a></td></tr>
@@ -23,7 +24,7 @@ company_country: "United States"
   <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
   <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -39,6 +40,7 @@ Watershed is an enterprise sustainability software platform that helps companies
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://watershed.com/))
 - **2026-11-23** — News: Field testing of floating mat systems for grass cultivation and biochar generation under variable... ([source](https://doi.org/10.1186/s12302-026-01577-4))
 - **2026-10-29** — News: Scaling carbon removal starts long before a single ton goes underground. Scott Litzelman from Fro ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7521372109206626304/))
@@ -68,7 +70,6 @@ Watershed is an enterprise sustainability software platform that helps companies
 - **2026-05-25** — News: Jim Mann, founder of UNDO, is becoming the geographic conscience of enhanced rock weathering. His… ([source](https://x.com/CaptainDrawdown/status/2058776587550568848))
 - **2026-05-25** — News: Trees work, but they cap out fast. Limited land, fire risk, and carbon that returns to the air in… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mmndtpxfi62y))
 - **2026-04-25** — News: @remineralize Watershed-scale MRV with seasonal predictability finally gives us the empirical… ([source](https://x.com/makinggovq/status/2048007575560404995))
-- **2026-04-24** — News: A Watershed Reveals Carbon Removal, Soil Buffering, and Metal Stabilization ([source](https://remineralize.org/2026/04/a-watershed-reveals-carbon-removal-soil-buffering-and-metal-stabilization/))
 
 ---
 

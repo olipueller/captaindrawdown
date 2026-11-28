@@ -6,7 +6,7 @@ description: "Designs and manufactures small-scale biochar pyrolysis equipment (
 url: "/directory/high-plains-biochar/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "High Plains Biochar: biochar company, United States | Captain Drawdown"
+seo_title: "High Plains Biochar: biochar equipment and inputs, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.hpbiochar.com/"
 company_linkedin: "https://www.linkedin.com/company/high-plains-biochar-llc/"
@@ -16,14 +16,15 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.hpbiochar.com/" target="_blank" rel="noopener">https://www.hpbiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/high-plains-biochar-llc/" target="_blank" rel="noopener">high-plains-biochar-llc</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ High Plains Biochar designs and manufactures small scale biochar equipment and h
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.hpbiochar.com/))
 - **2026-08-30** — News: Climate Coffee brews up world’s first carbon-negative roasting process ([source](https://www.climatecoffee.shop/post/regenerative-coffee-brewing-for-a-sustainable-future))
 - **2026-07-15** — Status Moderate → Active

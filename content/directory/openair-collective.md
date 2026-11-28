@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Volunteer nonprofit network running CDR policy advocacy, student innovation competitions, educational webinars, and the CDR.ai LLM knowledge platform — not a physical CO2 remover."
 url: "/directory/openair-collective/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "OpenAir Collective: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "OpenAir Collective: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://openaircollective.cc/"
 company_linkedin: "https://www.linkedin.com/company/openair-collective/"
@@ -15,14 +15,15 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://openaircollective.cc/" target="_blank" rel="noopener">https://openaircollective.cc/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/openair-collective/" target="_blank" rel="noopener">openair-collective</a></td></tr>
   <tr><th>Status</th><td>Active (score: 65/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ OpenAir Collective is a distributed global volunteer network advancing carbon di
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Research and field building ([source](https://openaircollective.cc/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate

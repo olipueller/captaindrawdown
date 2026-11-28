@@ -15,12 +15,13 @@ company_country: "Finland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
   <tr><th>Method</th><td>Biomass processing and storage<br><small>Dries, compacts or otherwise stabilises biomass for long-term storage, or stores its carbon in another durable form.</small></td></tr>
   <tr><th>Country</th><td>Finland</td></tr>
   <tr><th>Website</th><td><a href="https://www.soilfood.fi" target="_blank" rel="noopener">https://www.soilfood.fi</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
   <tr><th>Registry-verified</th><td>Puro.earth <small>(last issuance: 2021-12-31)</small></td></tr>
 </table>
 

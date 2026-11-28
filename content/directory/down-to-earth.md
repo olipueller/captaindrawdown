@@ -6,7 +6,7 @@ description: "Sources biochar from partner producers (Nordic farms and Global So
 url: "/directory/down-to-earth/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "Down to Earth: biochar company, Norway | Captain Drawdown"
+seo_title: "Down to Earth: biochar services, Norway | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.downcarbon.earth/"
 company_linkedin: "https://www.linkedin.com/company/dte-carbonremoval/"
@@ -16,13 +16,14 @@ company_country: "Norway"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Website</th><td><a href="https://www.downcarbon.earth/" target="_blank" rel="noopener">https://www.downcarbon.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/dte-carbonremoval/" target="_blank" rel="noopener">dte-carbonremoval</a></td></tr>
   <tr><th>Status</th><td>Active (score: 65/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Down to Earth (formerly Norsk Karbonlagring AS) was founded in spring 2021 by Bj
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Services and field building)
 - **2026-11-28** — Method set to Services and field building ([source](https://www.downcarbon.earth/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate

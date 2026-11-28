@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Climate-tech venture studio that co-founds and pre-seed-funds deeptech CDR and decarbonization startups through a Founders-in-Residence programme."
 url: "/directory/marble/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Marble: CDR enabling technology, France | Captain Drawdown"
+seo_title: "Marble: carbon removal services across pathways, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://marble.studio/"
 company_linkedin: "https://www.linkedin.com/company/marble-climate/"
@@ -15,7 +15,8 @@ company_country: "France"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>DAC, Ocean CDR, Enhanced Weathering, Mineralization</td></tr>
   <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
@@ -23,7 +24,7 @@ company_country: "France"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/marble-climate/" target="_blank" rel="noopener">marble-climate</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Marble is a Paris-based climate-tech venture studio founded in 2021 by Benjamin 
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Finance and investment ([source](https://marble.studio/))
 - **2026-11-24** — News: Niloufar (Nilou) Sarvian has joined our team as a Science Expert. Nilou will develop and maintain... ([source](https://www.linkedin.com/feed/update/urn:li:share:7530918159558647810/))
 - **2026-11-06** — News: Marble: We've signed a project with SPRIND - Bundesagentur für Sprunginnovationen… ([source](https://www.linkedin.com/company/marble-climate/#post-82ec0ca76990))

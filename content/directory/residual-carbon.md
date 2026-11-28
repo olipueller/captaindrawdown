@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Carbon project developer that designs, structures, and documents biochar and BECCS carbon removal projects for industrial biomass asset owners, handling methodology, MRV, ratings readiness, and buyer…"
 url: "/directory/residual-carbon/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Residual Carbon: CDR enabling technology, United Kingdom | Captain Drawdown"
+seo_title: "Residual Carbon: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.residualcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/residualcarbon/"
@@ -15,7 +15,8 @@ company_country: "United Kingdom"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>BECCS, Biochar</td></tr>
   <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
@@ -23,7 +24,7 @@ company_country: "United Kingdom"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/residualcarbon/" target="_blank" rel="noopener">residualcarbon</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Residual is a UK-based carbon project developer that partners with industrials t
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Pathway changed from Biochar to Enabling Tech; Method set to Advisory and project development ([source](https://www.residualcarbon.com/))
 - **2026-11-18** — News: Residual Carbon: The UK government just told companies which carbon credits to buy....but not that... ([source](https://www.linkedin.com/company/residualcarbon/#post-b7ede5950bb2))
 - **2026-10-06** — News: Residual Opens Carbon Removal Buyer Portal With 25 Major Buyers Signed Up ([source](https://carbonherald.com/residual-opens-carbon-removal-buyer-portal-with-25-major-buyers-signed-up/?utm_source=rss&utm_medium=rss&utm_campaign=residual-opens-carbon-removal-buyer-portal-with-25-major-buyers-signed-up))

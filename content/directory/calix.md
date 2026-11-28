@@ -6,7 +6,7 @@ description: "Calix sells its electrically heated flash-calcination kiln. Its Le
 url: "/directory/calix/"
 pathway: "DAC"
 liveliness: "🟡 Moderate"
-seo_title: "Calix: direct air capture as a side business, Australia | Captain Drawdown"
+seo_title: "Calix: direct air capture equipment and inputs, Australia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://calix.global"
 company_country: "Australia"
@@ -15,12 +15,13 @@ company_country: "Australia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
   <tr><th>Method</th><td>Sorbents and components<br><small>Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://calix.global" target="_blank" rel="noopener">https://calix.global</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About

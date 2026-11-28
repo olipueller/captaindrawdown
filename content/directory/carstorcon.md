@@ -6,7 +6,7 @@ description: "Produces a biochar-based concrete/asphalt additive (Clim@Add) that
 url: "/directory/carstorcon/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "CarStorCon: biochar company, Germany | Captain Drawdown"
+seo_title: "CarStorCon: biochar services, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carstorcon.technology/en/"
 company_linkedin: "https://www.linkedin.com/company/carstorcon-technologies/"
@@ -16,14 +16,15 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar made by others into products (soil blends, feed, building materials, filters) or trades them; makes no char itself.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://carstorcon.technology/en/" target="_blank" rel="noopener">https://carstorcon.technology/en/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carstorcon-technologies/" target="_blank" rel="noopener">carstorcon-technologies</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ CarStorCon Technologies is a company founded in 2022 in Marienhafe, Germany. Car
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Biochar products)
 - **2026-11-28** — Method set to Biochar products ([source](https://carstorcon.technology/en/))
 - **2026-10-05** — News: CarStorCon: Neugründung der „Allianz für CO2-Entnahme im Bau“ Am 23.9. haben wir gemeinsam mit… ([source](https://www.linkedin.com/company/carstorcon-technologies/#post-169d556114da))
 - **2026-08-30** — News: CarStorCon: „Decarbonizing the Built Environment with Biochar: A Blueprint“ - das Whitepaper von ([source](https://www.linkedin.com/company/carstorcon-technologies/#post-3c105b05636a))

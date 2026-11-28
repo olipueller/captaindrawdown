@@ -6,21 +6,24 @@ description: "Builds biomass gasification plants (15 kW to 2 MW) that turn bioma
 url: "/directory/g2e/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "G2E: biochar as a side business, Mexico | Captain Drawdown"
+seo_title: "G2E: biochar equipment and inputs, Mexico | Captain Drawdown"
 lastmod: "2026-11-28"
 company_linkedin: "https://www.linkedin.com/company/g2eargentina/"
 company_country: "Mexico"
 ---
 
 
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar that G2E's gasification plants produce can count toward carbon removal, when it is stored in soil or materials; the syngas burned for heat and power does not count.</p></div>
+
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Mexico</td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/g2eargentina/" target="_blank" rel="noopener">g2eargentina</a></td></tr>
   <tr><th>Status</th><td>Active (score: 70/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About

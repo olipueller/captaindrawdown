@@ -16,6 +16,7 @@ company_country: "Iceland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Method</th><td>In-situ mineralization<br><small>Injects CO2 into reactive rock (basalt, peridotite) where it turns to carbonate.</small></td></tr>
   <tr><th>Country</th><td>Iceland</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbfix.com/" target="_blank" rel="noopener">https://www.carbfix.com/</a></td></tr>
@@ -23,7 +24,7 @@ company_country: "Iceland"
   <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
-  <tr><th>CDR Focus</th><td>division</td></tr>
+  <tr><th>Carbon removal is</th><td>division of a larger company</td></tr>
 </table>
 
 ## About

@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "A tech-neutral CDR industry trade association providing policy advocacy, coalition building, and responsible-deployment training across all major carbon removal pathways."
 url: "/directory/carbon-business-council/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Carbon Business Council: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "Carbon Business Council: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonbusinesscouncil.org/"
 company_linkedin: "https://www.linkedin.com/company/carbonbusinesscouncil/"
@@ -15,14 +15,15 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonbusinesscouncil.org/" target="_blank" rel="noopener">https://www.carbonbusinesscouncil.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonbusinesscouncil/" target="_blank" rel="noopener">carbonbusinesscouncil</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ The Carbon Business Council (CO2BC) is a nonprofit, tech-neutral trade associati
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Research and field building ([source](https://www.carbonbusinesscouncil.org/))
 - **2026-11-20** — News: Carbon Business Council Applauds Canadian Government for Advancing Carbon Removal Procurement &... ([source](https://www.carbonbusinesscouncil.org/news/canada-advancing-cdr-procurement))
 - **2026-11-09** — News: As world leaders gather in Antalya, Türkiye, this week for COP31, the summit presents an important... ([source](https://www.linkedin.com/feed/update/urn:li:share:7525526150597623808/))
@@ -64,7 +66,6 @@ The Carbon Business Council (CO2BC) is a nonprofit, tech-neutral trade associati
 - **2026-07-29** — News: CDR.fyi: ð° This week saw some key developments in durable CDR, as Inherit Carbon Solutions… ([source](https://www.linkedin.com/company/cdr-fyi/#post-e608dbc98de9))
 - **2026-07-27** — News: New Survey Finds Majority Of Adults In Japan Support Carbon Removals ([source](https://carbonherald.com/new-survey-finds-majority-of-adults-in-japan-support-carbon-removals/?utm_source=rss&utm_medium=rss&utm_campaign=new-survey-finds-majority-of-adults-in-japan-support-carbon-removals))
 - **2026-07-27** — News: Tierra Prieta: Latin America Gets A New Carbon Removal Investment Roadmap Carbon Business… ([source](https://www.linkedin.com/company/tierra-prieta/#post-c00fd4911a62))
-- **2026-07-27** — News: Silica: The Carbon Business Council LATAM Working Group has published the Latin America Carbon… ([source](https://www.linkedin.com/company/silicaearth/#post-719470418833))
 
 ---
 

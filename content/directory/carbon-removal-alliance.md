@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Policy advocacy and trade-association coalition for permanent carbon removal companies, focused on US federal policy, procurement, and MRV standards."
 url: "/directory/carbon-removal-alliance/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Carbon Removal Alliance: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "Carbon Removal Alliance: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonremovalalliance.org/"
 company_linkedin: "https://www.linkedin.com/company/carbon-removal-alliance/"
@@ -15,14 +15,15 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonremovalalliance.org/" target="_blank" rel="noopener">https://www.carbonremovalalliance.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-removal-alliance/" target="_blank" rel="noopener">carbon-removal-alliance</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Carbon Removal Alliance (CRA) is a US-based policy advocacy coalition founded in
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Research and field building ([source](https://www.carbonremovalalliance.org/))
 - **2026-11-10** — News: Carbon Removal Alliance: We’re thrilled that the Carbon Removal Institute, the 501(c)(3) arm of… ([source](https://www.linkedin.com/company/carbon-removal-alliance/#post-2971fb9d4aea))
 - **2026-11-05** — News: Carbon Removal Alliance: US CDR Industry Ready To Deliver Jobs And Innovation After Midterm... ([source](https://carbonherald.com/carbon-removal-alliance-us-cdr-industry-ready-to-deliver-jobs-and-innovation-after-midterm-elections/?utm_source=rss&utm_medium=rss&utm_campaign=carbon-removal-alliance-us-cdr-industry-ready-to-deliver-jobs-and-innovation-after-midterm-elections))

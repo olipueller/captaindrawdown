@@ -4,9 +4,8 @@ layout: "single"
 type: "directory"
 description: "Digital platform offering equipment selection software, project finance matching, and carbon accounting workflows for biochar project developers; not a physical CDR producer."
 url: "/directory/grain-ecosystem/"
-pathway: "Biochar"
-liveliness: "🟢 Active"
-seo_title: "Grain Ecosystem: biochar ecosystem company, United States | Captain Drawdown"
+closed: "true"
+seo_title: "Grain Ecosystem: biochar services, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://grainecosystem.com/"
 company_linkedin: "https://www.linkedin.com/company/grain-ecosystem/"
@@ -14,28 +13,28 @@ company_country: "United States"
 ---
 
 
+<div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> In April 2026 Mangrove Systems acquired select operating assets of Grain Ecosystem and migrated its customer base of biochar operators onto Mangrove's MRV platform, according to Carbon Herald and the directory record. (<a href="https://carbonherald.com/in-a-strategic-biochar-move-mangrove-systems-acquires-grain-ecosystem/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
+
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://grainecosystem.com/" target="_blank" rel="noopener">https://grainecosystem.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/grain-ecosystem/" target="_blank" rel="noopener">grain-ecosystem</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Status</th><td>Closed (April 2026)</td></tr>
 </table>
 
 ## About
 
 Grain Ecosystem was a Boston-based digital platform (founded 2022) that provided software, workflows, and financing tools for biochar project developers, connecting operators with investors and equipment manufacturers. It did not physically produce biochar itself. In April 2026, Mangrove Systems acquired select operating assets and migrated Grain's customer base of biochar operators onto Mangrove's MRV platform, effectively winding down Grain as a standalone entity.
 
-![Grain Ecosystem website](/screenshots/grain-ecosystem.png)
-
 
 
 ## History
 
+- **2026-11-28** — Marked as closed: In April 2026 Mangrove Systems acquired select operating assets of Grain Ecosystem and migrated its customer base of… ([source](https://carbonherald.com/in-a-strategic-biochar-move-mangrove-systems-acquires-grain-ecosystem/))
 - **2026-11-28** — Method set to Services and field building ([source](https://grainecosystem.com/))
 - **2026-10-02** — News: Grain Ecosystem: Today, weâre proud to share an important update in the Grain journey. Mangrove ([source](https://www.linkedin.com/company/grain-ecosystem/#post-0f744574a362))
 - **2026-08-15** — Status Moderate → Active

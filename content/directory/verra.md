@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Nonprofit carbon-crediting standards body operating the VCS Program registry and methodologies that certify emissions reductions and removals projects, issuing Verified Carbon Units."
 url: "/directory/verra/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Verra: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "Verra: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://verra.org"
 company_linkedin: "https://www.linkedin.com/company/verrastandards/"
@@ -15,14 +15,15 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://verra.org" target="_blank" rel="noopener">https://verra.org</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/verrastandards/" target="_blank" rel="noopener">verrastandards</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Verra is a Washington, DC-based nonprofit that operates the Verified Carbon Stan
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Registry and standard ([source](https://verra.org))
 - **2026-11-26** — News: Belgian cleantech company ARK Capture Solutions has closed a seed funding round of more than €5.4... ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3n37x3bjlos2n))
 - **2026-11-26** — News: eAgronom Celebrates Its Second Soil Carbon Credit Issuance Under Verra ([source](https://carbonherald.com/eagronom-celebrates-its-second-soil-carbon-credit-issuance-under-verra/?utm_source=rss&utm_medium=rss&utm_campaign=eagronom-celebrates-its-second-soil-carbon-credit-issuance-under-verra))
@@ -64,7 +66,6 @@ Verra is a Washington, DC-based nonprofit that operates the Verified Carbon Stan
 - **2026-10-12** — News: Carbon Farming Market Size, Trends & Forecast, 2026-2033 ([source](https://www.coherentmarketinsights.com/industry-reports/carbon-farming-market))
 - **2026-10-10** — News: #soilcarbon #carbonmarkets #vm0042 #brazil #mrv | Happy Ground ([source](https://www.linkedin.com/feed/update/urn:li:share:7514595804515368960/))
 - **2026-10-09** — News: Seqana: Verra has launched its new Scope 3 Standard (S3S), and VM0042 is one of the first two… ([source](https://www.linkedin.com/company/cquest-ai/#post-8815aa43f62a))
-- **2026-10-09** — News: Social Carbon: SOCIALCARBON ranks highest in independent assessment of environmental and social… ([source](https://www.linkedin.com/company/social-carbon/#post-8af271b899cc))
 
 ---
 

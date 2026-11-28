@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Blockchain-based carbon credit marketplace and API for buying, selling, tokenizing, and retiring verified carbon credits from multiple registries."
 url: "/directory/thallo/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟡 Moderate"
-seo_title: "Thallo: CDR enabling technology, United Kingdom | Captain Drawdown"
+seo_title: "Thallo: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.thallo.io/"
 company_linkedin: "https://www.linkedin.com/company/thallo-io/"
@@ -15,14 +15,15 @@ company_country: "United Kingdom"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.thallo.io/" target="_blank" rel="noopener">https://www.thallo.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/thallo-io/" target="_blank" rel="noopener">thallo-io</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Thallo is a London-based climate-tech startup founded in 2021 that provides a bl
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.thallo.io/))
 - **2026-04-19** — Status Suspect → Moderate
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟠 Suspect ([source](https://www.thallo.io/))

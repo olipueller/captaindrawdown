@@ -6,7 +6,7 @@ description: "Harvests naturally ultra-fine glacial rock flour from Greenlandic 
 url: "/directory/rock-flour-company/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
-seo_title: "Rock Flour Company: enhanced weathering company, Denmark | Captain Drawdown"
+seo_title: "Rock Flour Company: enhanced weathering equipment and inputs, Denmark | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.rockflour.co/"
 company_linkedin: "https://www.linkedin.com/company/rockflourcompany/"
@@ -16,6 +16,7 @@ company_country: "Denmark"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Rock and input supply<br><small>Quarries, mills, treats or supplies the rock, or products that speed its weathering, and spreads none itself.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Website</th><td><a href="https://www.rockflour.co/" target="_blank" rel="noopener">https://www.rockflour.co/</a></td></tr>
@@ -23,7 +24,7 @@ company_country: "Denmark"
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>CDI Portfolio</th><td>yes</td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -39,6 +40,7 @@ Founded in 2023 by Greenland native and noted geologist Minik Rosing and climate
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Rock and input supply)
 - **2026-11-28** — Method set to Rock and input supply ([source](https://www.rockflour.co/))
 - **2026-11-26** — News: Rock Flour Company | 13 likes · 1 comment | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:share:7531636918963318784/))
 - **2026-11-19** — News: Rock Flour Company: Europe has taken a concrete step towards certifying enhanced rock weathering... ([source](https://www.linkedin.com/company/rockflourcompany/#post-5eeea27f9697))
@@ -68,7 +70,6 @@ Founded in 2023 by Greenland native and noted geologist Minik Rosing and climate
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/the-rock-flour-company))
 - **2026-04-19** — Status Active → Suspect ([source](https://www.cleancluster.dk/en/case/rock-flour-company-receives-6-1-million/))
 - **2026-04-18** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://www.rockflour.co/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

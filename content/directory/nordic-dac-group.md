@@ -6,7 +6,7 @@ description: "Sells DAC-based carbon removal certificates sourced from partner c
 url: "/directory/nordic-dac-group/"
 pathway: "DAC"
 liveliness: "🟡 Moderate"
-seo_title: "Nordic DAC Group: direct air capture ecosystem company, Sweden | Captain Drawdown"
+seo_title: "Nordic DAC Group: direct air capture company, Sweden | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.nordicdacgroup.com/"
 company_linkedin: "https://www.linkedin.com/company/nordicdacgroup/"
@@ -16,14 +16,15 @@ company_country: "Sweden"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
   <tr><th>Method</th><td>Project developer<br><small>Builds or operates DAC plants and hubs with capture technology licensed from others.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.nordicdacgroup.com/" target="_blank" rel="noopener">https://www.nordicdacgroup.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nordicdacgroup/" target="_blank" rel="noopener">nordicdacgroup</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Nordic DAC Group AB is a Swedish company (est. 2021) that markets and sells Dire
 
 ## History
 
+- **2026-11-28** — Focus changed from ecosystem to supplier: the company is a supplier by its method (Project developer)
 - **2026-11-28** — Method set to Project developer ([source](https://www.nordicdacgroup.com/))
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as DAC, ecosystem, 🟢 Active ([source](https://www.directaircapture.com/))

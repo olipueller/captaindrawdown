@@ -14,8 +14,11 @@ company_country: "Japan"
 ---
 
 
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Capture of CO2 from the air with the Wave-DAC device counts as removal where the CO2 is stored durably, which the website does not yet describe; the hydrogen it produces, and any CO2 made into e-fuel, do not count.</p></div>
+
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
   <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>Japan</td></tr>
@@ -23,7 +26,7 @@ company_country: "Japan"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/big-yellow-duck/" target="_blank" rel="noopener">big-yellow-duck</a></td></tr>
   <tr><th>Status</th><td>Active (score: 65/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About

@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Broker/marketplace platform selling CO2 removal certificates from Dutch and Belgian nature-based and soil carbon removal projects, certified via ONCRA registry."
 url: "/directory/greencarbon/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Greencarbon: CDR enabling technology, Netherlands | Captain Drawdown"
+seo_title: "Greencarbon: carbon removal services across pathways, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.greencarbon.nl"
 company_linkedin: "https://www.linkedin.com/company/greencarbon-bv/"
@@ -15,7 +15,8 @@ company_country: "Netherlands"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation, Biochar</td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
@@ -23,7 +24,7 @@ company_country: "Netherlands"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/greencarbon-bv/" target="_blank" rel="noopener">greencarbon-bv</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Greencarbon is a Dutch broker/marketplace for CO2 removal certificates based in 
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.greencarbon.nl))
 - **2026-09-15** — Status Moderate → Active
 - **2026-09-08** — News: #industrie #landwirtschaft #regionale #kreislaufwirtschaft #syncraft #tirol #innovation… ([source](https://www.linkedin.com/feed/update/urn:li:share:7502632448141189120/))

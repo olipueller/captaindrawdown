@@ -5,7 +5,7 @@ type: "directory"
 description: "Planned post-combustion capture of biogenic CO2 from the Igelsta biomass CHP plant with shipping to geological storage — project paused Feb 2026."
 url: "/directory/söderenergi/"
 pathway: "BECCS"
-liveliness: "🟢 Active"
+liveliness: "🟠 Suspect"
 seo_title: "Söderenergi: BECCS as a side business, Sweden | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.soderenergi.se/"
@@ -16,13 +16,14 @@ company_country: "Sweden"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.soderenergi.se/" target="_blank" rel="noopener">https://www.soderenergi.se/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/s%C3%B6derenergi-ab/" target="_blank" rel="noopener">s%C3%B6derenergi-ab</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 70/100)</td></tr>
+  <tr><th>Status</th><td>Suspect (score: 70/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Söderenergi is a Swedish municipal energy utility jointly owned by the municipa
 
 ## History
 
+- **2026-11-28** — Status set to Suspect: In February 2026 Söderenergi's Board paused its BECCS project at the Igelsta CHP plant, which had targeted 500,000… ([source](https://storageterminalsmag.com/soderenergi-pauses-carbon-capture-project/))
 - **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://www.soderenergi.se/))
 - **2026-05-01** — Status Suspect → Active ([source](https://storageterminalsmag.com/soderenergi-pauses-carbon-capture-project/))
 - **2026-04-19** — Classified as BECCS, side business, 🟠 Suspect ([source](https://bioenergyinternational.com/soderenergi-pauses-beccs-project/))

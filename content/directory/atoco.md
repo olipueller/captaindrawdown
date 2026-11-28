@@ -6,7 +6,7 @@ description: "Develops solid-state MOF and COF sorbent modules (reticular chemis
 url: "/directory/atoco/"
 pathway: "DAC"
 liveliness: "🟢 Active"
-seo_title: "Atoco: direct air capture company, United States | Captain Drawdown"
+seo_title: "Atoco: direct air capture equipment and inputs, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://atoco.com/"
 company_linkedin: "https://www.linkedin.com/company/atoco/"
@@ -16,7 +16,8 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
   <tr><th>Method</th><td>Sorbents and components<br><small>Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://atoco.com/" target="_blank" rel="noopener">https://atoco.com/</a></td></tr>
@@ -24,7 +25,7 @@ company_country: "United States"
   <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>4 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -40,6 +41,7 @@ Atoco is a California-based deep-tech company founded in 2020 by Professor Omar 
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Sorbents and components)
 - **2026-11-28** — Method set to Sorbents and components ([source](https://atoco.com/))
 - **2026-07-22** — News: Built-In Direct Air Capture: The Data Center Opportunity | Atoco ([source](https://atoco.com/white-papers/built-in-direct-air-capture-the-data-center-opportunity/))
 - **2026-07-22** — News: In terms of earth science the discovery of the beneficial impact of manufacturing biochar for use… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mraj37fqps2p))

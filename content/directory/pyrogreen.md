@@ -6,7 +6,7 @@ description: "Manufactures slow-pyrolysis biomass carbonization equipment (screw
 url: "/directory/pyrogreen/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "Pyrogreen: biochar company, China | Captain Drawdown"
+seo_title: "Pyrogreen: biochar equipment and inputs, China | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.pyrogreen-energy.com/"
 company_linkedin: "https://www.linkedin.com/company/wuxi-pyrogreen-energy-technology-co-ltd/"
@@ -16,14 +16,15 @@ company_country: "China"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Website</th><td><a href="https://www.pyrogreen-energy.com/" target="_blank" rel="noopener">https://www.pyrogreen-energy.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/wuxi-pyrogreen-energy-technology-co-ltd/" target="_blank" rel="noopener">wuxi-pyrogreen-energy-technology-co-ltd</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Pyrogreen Energy is the biochar brand of Wuxi Powermax Renewable Energy Technolo
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.pyrogreen-energy.com/))
 - **2026-09-15** — Status Moderate → Active
 - **2026-08-27** — News: Pyrogreen Energy: Identity Upgrade! Pyrogreenâs First Self-Developed Carbon Credit Project… ([source](https://www.linkedin.com/company/wuxi-pyrogreen-energy-technology-co-ltd/#post-f7a7b7fae063))

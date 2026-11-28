@@ -6,7 +6,7 @@ description: "Produces BioAsphalt™, a cold-mix asphalt made from 100% reclaime
 url: "/directory/verde-resources/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "Verde Resources: biochar company, United States | Captain Drawdown"
+seo_title: "Verde Resources: biochar services, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.verderesources.com/"
 company_linkedin: "https://www.linkedin.com/company/verde-resources-inc-vrdr-/"
@@ -16,13 +16,14 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar made by others into products (soil blends, feed, building materials, filters) or trades them; makes no char itself.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.verderesources.com/" target="_blank" rel="noopener">https://www.verderesources.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/verde-resources-inc-vrdr-/" target="_blank" rel="noopener">verde-resources-inc-vrdr-</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Verde Resources Inc. (OTCQB: VRDR) is a St. Louis-based sustainable infrastructu
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Biochar products)
 - **2026-11-28** — Method set to Biochar products ([source](https://www.verderesources.com/))
 - **2026-11-27** — News: Verde Resources Partners to Scale Engineered Biochar Production ([source](https://biochartoday.com/news/verde-resources-and-lignetics-group-establish-supply-agreement-to-scale-engineered-biochar-manufacturing-for-u-s-road-infrastructure/?utm_source=bluesky&utm_medium=jetpack_social))
 - **2026-10-20** — News: Verde Resources: From innovation to validation. From validation to commercialization. Turning roads ([source](https://www.linkedin.com/company/verde-resources-inc-vrdr-/#post-fe8ed50bec53))

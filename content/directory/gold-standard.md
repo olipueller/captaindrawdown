@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Carbon credit standard-setter and registry that certifies emission reduction and removal projects (including afforestation/reforestation and soil carbon) and operates a public Impact Registry and…"
 url: "/directory/gold-standard/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Gold Standard: CDR enabling technology, Switzerland | Captain Drawdown"
+seo_title: "Gold Standard: carbon removal services across pathways, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.goldstandard.org/"
 company_linkedin: "https://www.linkedin.com/company/gold-standard/"
@@ -15,14 +15,15 @@ company_country: "Switzerland"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.goldstandard.org/" target="_blank" rel="noopener">https://www.goldstandard.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/gold-standard/" target="_blank" rel="noopener">gold-standard</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Gold Standard is a non-profit carbon credit certification standard and registry 
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Registry and standard ([source](https://www.goldstandard.org/))
 - **2026-11-22** — News: Removall Carbon: A new partnership to advance agroforestry in Rwanda! We’re pleased to… ([source](https://www.linkedin.com/company/removall-carbon/#post-f0765e80a291))
 - **2026-11-20** — News: Gold Standard: Chile has recognised Gold Standard as an eligible programme under its Article 6... ([source](https://www.linkedin.com/company/gold-standard/#post-ec54238503ec))
@@ -64,7 +66,6 @@ Gold Standard is a non-profit carbon credit certification standard and registry 
 - **2026-09-08** — News: South Pole: ð Carbon Check (India) Private Limited is proud to announce the successful… ([source](https://www.linkedin.com/company/south-pole-/#post-1f1164ba99f7))
 - **2026-09-04** — News: CarbonMeld: Green hydrogen just got its first dedicated carbon credit pathway from a major… ([source](https://www.linkedin.com/company/carbonmeld/#post-8b41be930acd))
 - **2026-09-03** — News: Removall Carbon: ð§ A new milestone for the Pungue Clean Water Project, the project has… ([source](https://www.linkedin.com/company/removall-carbon/#post-de6632070f34))
-- **2026-09-02** — News: Gold Standard: Hard-to-abate sectors need real action today, not just 2050 targets We are seeing… ([source](https://www.linkedin.com/company/gold-standard/#post-981c9cca2bfb))
 
 ---
 

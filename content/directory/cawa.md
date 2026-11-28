@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "API-based carbon credit marketplace/broker connecting corporate buyers to a curated portfolio of third-party CDR projects with traceability and reporting features."
 url: "/directory/cawa/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "CAWA: CDR enabling technology, Netherlands | Captain Drawdown"
+seo_title: "CAWA: carbon removal services across pathways, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.cawa.tech/"
 company_linkedin: "https://www.linkedin.com/company/cawa-tech/"
@@ -15,7 +15,8 @@ company_country: "Netherlands"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Afforestation, DAC, Enhanced Weathering</td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
@@ -23,7 +24,7 @@ company_country: "Netherlands"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cawa-tech/" target="_blank" rel="noopener">cawa-tech</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Cawa is an Amsterdam-based software startup (founded 2022) that provides API inf
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.cawa.tech/))
 - **2026-08-30** — News: CAWA: Cawa has been endorsed as a C-Sink Trader. ð Cawa is a carbon removal platform built on… ([source](https://www.linkedin.com/company/cawa-tech/#post-446b2cca8591))
 - **2026-07-25** — News: CAWA: New offtake announcement: IMC x Cawa IMC Trading has just secured 4,000 tonnes of Carboneers… ([source](https://www.linkedin.com/company/cawa-tech/#post-3407f9d64c77))

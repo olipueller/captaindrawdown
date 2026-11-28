@@ -9,6 +9,8 @@
   const tbody = table.tBodies[0];
   const rows = Array.from(tbody.rows);
   const q = document.getElementById('dir-q');
+  const selRole = document.getElementById('dir-role');
+  const roleDefault = selRole ? (selRole.dataset.default || '') : '';
   const selPathway = document.getElementById('dir-pathway');
   const selMethod = document.getElementById('dir-method');
   const selCountry = document.getElementById('dir-country');
@@ -26,18 +28,32 @@
     const co = selCountry && selCountry.value || '';
     const st = selStatus && selStatus.value || '';
     const sz = selSize && selSize.value || '';
-    let shown = 0;
+    const ro = selRole ? selRole.value : '';
+    // the table opens with the suppliers; `other` counts what the role filter alone holds back
+    let shown = 0, other = 0;
     for (const r of rows) {
       const d = r.dataset;
-      const ok = (!term || d.text.indexOf(term) !== -1) && (!pw || d.pathway === pw) && (!me || d.method === me) && (!co || d.country === co)
+      const rest = (!term || d.text.indexOf(term) !== -1) && (!pw || d.pathway === pw) && (!me || d.method === me) && (!co || d.country === co)
         && (!st || d.status === st) && (!sz || d.size === sz);
+      const ok = rest && (!ro || d.role === ro);
+      if (rest && !ok) other++;
       r.hidden = !ok;
       if (ok) shown++;
     }
-    if (count) count.textContent = shown === rows.length ? rows.length.toLocaleString('en') + ' companies'
-      : shown.toLocaleString('en') + ' of ' + rows.length.toLocaleString('en') + ' companies';
+    if (count) {
+      const noun = ro === 'supplier' ? (shown === 1 ? ' supplier' : ' suppliers') : ro === 'enabling' ? (shown === 1 ? ' enabling company' : ' enabling companies') : (shown === 1 ? ' company' : ' companies');
+      count.textContent = shown.toLocaleString('en') + noun;
+      if (other) {
+        const a = document.createElement('a');
+        a.href = '?role=all#dir-filters';
+        a.textContent = 'show ' + other.toLocaleString('en') + (ro === 'supplier' ? ' enabling' : ' more') + ' too';
+        a.addEventListener('click', e => { e.preventDefault(); selRole.value = ''; apply(); });
+        count.append(' · ', a);
+      }
+    }
     if (empty) empty.hidden = shown > 0;
     const params = new URLSearchParams();
+    if (selRole && ro !== roleDefault) params.set('role', ro || 'all');
     if (term) params.set('q', term);
     if (pw) params.set('pathway', pw);
     if (me) params.set('method', me);
@@ -52,6 +68,7 @@
     const d = r.dataset;
     if (sortKey === 'size') return parseInt(d.size, 10) || 9;
     if (sortKey === 'status') return STATUS_ORDER[d.status] ?? 9;
+    if (sortKey === 'role') return d.role === 'supplier' ? 0 : 1;
     return (d[sortKey] || '').toLowerCase();
   }
 
@@ -89,7 +106,15 @@
     }
   }
   if (selPathway) selPathway.addEventListener('input', methodGroups);
-  for (const el of [q, selPathway, selMethod, selCountry, selStatus, selSize]) {
+  // A method belongs to one role: choosing an enabling method while the table shows suppliers switches the role along.
+  function roleOfMethod() {
+    if (!selRole || !selMethod) return;
+    const opt = selMethod.selectedOptions[0];
+    const r = opt && opt.dataset.role;
+    if (r && selRole.value && selRole.value !== r) selRole.value = r;
+  }
+  if (selMethod) selMethod.addEventListener('input', roleOfMethod);
+  for (const el of [q, selRole, selPathway, selMethod, selCountry, selStatus, selSize]) {
     if (el) el.addEventListener('input', apply);
   }
   // The method list above the table filters it in place.
@@ -98,6 +123,7 @@
       if (!selMethod) return;
       e.preventDefault();
       selMethod.value = selMethod.value === a.dataset.method ? '' : a.dataset.method;
+      roleOfMethod();
       apply();
       document.getElementById('dir-filters').scrollIntoView({ block: 'start' });
     });
@@ -105,10 +131,11 @@
 
   // Deep links: /directory/?country=Germany&status=active
   const init = new URLSearchParams(location.search);
+  if (selRole && init.get('role')) selRole.value = init.get('role') === 'all' ? '' : init.get('role');
   if (q && init.get('q')) q.value = init.get('q');
   if (selPathway && init.get('pathway')) selPathway.value = init.get('pathway');
   methodGroups();
-  if (selMethod && init.get('method')) selMethod.value = init.get('method');
+  if (selMethod && init.get('method')) { selMethod.value = init.get('method'); if (!init.get('role')) roleOfMethod(); }
   if (selCountry && init.get('country')) selCountry.value = init.get('country');
   if (selStatus && init.get('status')) selStatus.value = init.get('status');
   if (selSize && init.get('size')) selSize.value = init.get('size');

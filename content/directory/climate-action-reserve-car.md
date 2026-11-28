@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Nonprofit carbon offset registry that develops crediting protocols, oversees third-party verification, and issues/tracks carbon credits (Climate Reserve Tonnes) for voluntary and California…"
 url: "/directory/climate-action-reserve-car/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Climate Action Reserve (CAR): CDR enabling technology, United States | Captain Drawdown"
+seo_title: "Climate Action Reserve (CAR): carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.climateactionreserve.org/"
 company_linkedin: "https://www.linkedin.com/company/climate-action-reserve/"
@@ -15,7 +15,8 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Afforestation</td></tr>
   <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
@@ -23,7 +24,7 @@ company_country: "United States"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/climate-action-reserve/" target="_blank" rel="noopener">climate-action-reserve</a></td></tr>
   <tr><th>Status</th><td>Active (score: 70/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Climate Action Reserve (CAR) is a Los Angeles-based environmental nonprofit carb
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Registry and standard ([source](https://www.climateactionreserve.org/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate

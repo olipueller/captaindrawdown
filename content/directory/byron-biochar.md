@@ -6,7 +6,7 @@ description: "Small Australian biochar reseller and consultancy that distributes
 url: "/directory/byron-biochar/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "Byron Biochar: biochar company, Australia | Captain Drawdown"
+seo_title: "Byron Biochar: biochar services, Australia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://byronbiochar.com.au/"
 company_linkedin: "https://www.linkedin.com/company/byron-biochar/"
@@ -16,12 +16,13 @@ company_country: "Australia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar made by others into products (soil blends, feed, building materials, filters) or trades them; makes no char itself.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://byronbiochar.com.au/" target="_blank" rel="noopener">https://byronbiochar.com.au/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/byron-biochar/" target="_blank" rel="noopener">byron-biochar</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -34,6 +35,8 @@ Byron Biochar is a small Australian social enterprise founded and operated by ho
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Biochar products)
+- **2026-11-28** — Method set to Biochar products ([source](https://byronbiochar.com.au/))
 - **2026-11-28** — Method set to Services and field building ([source](https://byronbiochar.com.au/))
 - **2026-11-15** — Status Moderate → Active
 - **2026-11-01** — News: Byron Biochar: Pleased to see pecan-shell biochar supplied through Byron Biochar used in new… ([source](https://www.linkedin.com/company/byron-biochar/#post-04fb7b6499d1))

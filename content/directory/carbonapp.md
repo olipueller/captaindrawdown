@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Carbonapp operates as a mandataire (recognized agent) that develops, certifies and aggregates multi-sector carbon contribution projects (forestry, agriculture, biochar, construction) under Label…"
 url: "/directory/carbonapp/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Carbonapp: CDR enabling technology, France | Captain Drawdown"
+seo_title: "Carbonapp: carbon removal services across pathways, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonapp.fr/"
 company_linkedin: "https://www.linkedin.com/company/carbonapp-fr/"
@@ -15,7 +15,8 @@ company_country: "France"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Afforestation</td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
@@ -23,7 +24,7 @@ company_country: "France"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonapp-fr/" target="_blank" rel="noopener">carbonapp-fr</a></td></tr>
   <tr><th>Status</th><td>Active (score: 80/100) <small>— in active puro crediting window through 2027-09-30</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
   <tr><th>Registry-verified</th><td>Puro.earth <small>(active crediting window through 2027-09-30)</small></td></tr>
 </table>
 
@@ -46,6 +47,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.carbonapp.fr/))
 - **2026-09-06** — News: CarbonConnect: ð¬ Dans le cadre de la dÃ©marche de contribution carbone volontaire du Festival de ([source](https://www.linkedin.com/company/hempconnecthamburg/#post-f4b86980a60b))
 - **2026-08-27** — News: Carbonapp: We issued our 500,000th carbon credit in July. It's been three and a half years since we ([source](https://www.linkedin.com/company/carbonapp-fr/#post-48f56ecd54ab))

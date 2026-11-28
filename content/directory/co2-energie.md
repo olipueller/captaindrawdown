@@ -14,8 +14,11 @@ company_country: "Switzerland"
 ---
 
 
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biogenic CO2 from biogas upgrading that is sent to permanent geological storage counts as removal; the liquid CO2 sold to Messer Schweiz as an industrial gas does not.</p></div>
+
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
   <tr><th>Method</th><td>Biogas and biomethane with CCS<br><small>Captures the biogenic CO2 separated in biogas upgrading and stores it.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
@@ -23,7 +26,7 @@ company_country: "Switzerland"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/verduurzaming/" target="_blank" rel="noopener">verduurzaming</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>division</td></tr>
+  <tr><th>Carbon removal is</th><td>division of a larger company</td></tr>
 </table>
 
 ## About

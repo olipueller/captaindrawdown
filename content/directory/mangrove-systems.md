@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Provides a digital measurement, reporting & verification (dMRV) SaaS platform (Mangrove Nexus) that ingests operational data across CDR/CCS project value chains and produces audit-ready carbon…"
 url: "/directory/mangrove-systems/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Mangrove Systems: CDR enabling technology, Canada | Captain Drawdown"
+seo_title: "Mangrove Systems: carbon removal services across pathways, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.mangrovesystems.com/"
 company_linkedin: "https://www.linkedin.com/company/mangrovesystems/"
@@ -15,7 +15,8 @@ company_country: "Canada"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.mangrovesystems.com/" target="_blank" rel="noopener">https://www.mangrovesystems.com/</a></td></tr>
@@ -23,7 +24,7 @@ company_country: "Canada"
   <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>5 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -39,6 +40,7 @@ Mangrove Systems is a Toronto-based digital MRV software company whose Mangrove 
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Measurement and verification ([source](https://www.mangrovesystems.com/))
 - **2026-11-22** — News: Mangrove Systems: Big news for two of our Canadian carbon removers! Svante and Remova Carbon... ([source](https://www.linkedin.com/company/mangrovesystems/#post-33a2ebaafaba))
 - **2026-10-30** — News: #carbonunbound #carbonremoval #cdr #corcs #london #mrv #vcm | Puro.earth ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7521935501537398784/))

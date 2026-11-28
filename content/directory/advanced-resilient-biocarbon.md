@@ -6,7 +6,7 @@ description: "Uses thermal conversion (pyrolysis/carbonization) to turn organic 
 url: "/directory/advanced-resilient-biocarbon/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
-seo_title: "Advanced Resilient Biocarbon: biochar company, United States | Captain Drawdown"
+seo_title: "Advanced Resilient Biocarbon: biochar equipment and inputs, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.advancedresilientbiocarbon.com"
 company_country: "United States"
@@ -15,11 +15,12 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.advancedresilientbiocarbon.com" target="_blank" rel="noopener">https://www.advancedresilientbiocarbon.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -32,6 +33,7 @@ Advanced Resilient Biocarbon (ARB) is a small company in Cold Spring, New York. 
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.advancedresilientbiocarbon.com))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://biotech-careers.org/company/advanced-resilient-biocarbon))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.datanyze.com/companies/advanced-resilient-biocarbon/538027318))

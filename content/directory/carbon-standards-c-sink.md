@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Swiss standards body operating the EBC/WBC biochar certificates and the Global C-Sink Registry for biochar, ERW, biomass-in-construction, and tree-based carbon sinks."
 url: "/directory/carbon-standards-c-sink/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Carbon Standards (C-Sink): CDR enabling technology, Switzerland | Captain Drawdown"
+seo_title: "Carbon Standards (C-Sink): carbon removal services across pathways, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbon-standards.com/en/home"
 company_linkedin: "https://www.linkedin.com/company/carbon-standards/"
@@ -15,7 +15,8 @@ company_country: "Switzerland"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
   <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
@@ -23,7 +24,7 @@ company_country: "Switzerland"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-standards/" target="_blank" rel="noopener">carbon-standards</a></td></tr>
   <tr><th>Status</th><td>Active (score: 70/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Carbon Standards International develops reliable solutions for the production of
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Registry and standard ([source](https://www.carbon-standards.com/en/home))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.carbon-standards.com/en/home))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/carbon-standards))

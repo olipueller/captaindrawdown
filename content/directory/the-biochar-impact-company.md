@@ -6,7 +6,7 @@ description: "Biochar advisory/consulting firm guiding clients on biochar qualit
 url: "/directory/the-biochar-impact-company/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
-seo_title: "The Biochar Impact Company: biochar ecosystem company, United States | Captain Drawdown"
+seo_title: "The Biochar Impact Company: biochar services, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://biocharimpact.com/"
 company_linkedin: "https://www.linkedin.com/company/the-biochar-impact-company/"
@@ -16,13 +16,14 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://biocharimpact.com/" target="_blank" rel="noopener">https://biocharimpact.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/the-biochar-impact-company/" target="_blank" rel="noopener">the-biochar-impact-company</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About

@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Perenco-owned investment firm running a €200M Carbon Ventures VC fund backing CCUS hardware startups and an NBS arm developing forest conservation/afforestation carbon projects."
 url: "/directory/taranis/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Taranis: CDR enabling technology, France | Captain Drawdown"
+seo_title: "Taranis: carbon removal services across pathways, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://taranis.eu"
 company_linkedin: "https://www.linkedin.com/company/taranis-investment/"
@@ -15,7 +15,8 @@ company_country: "France"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation, DAC</td></tr>
   <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
@@ -23,7 +24,7 @@ company_country: "France"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/taranis-investment/" target="_blank" rel="noopener">taranis-investment</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Taranis is a France-based investment and asset management company owned by the P
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Finance and investment ([source](https://taranis.eu))
 - **2026-11-09** — News: Taranis: Project announcement: Taranis launches Carraco ARR+, a landscape-scale nature-based... ([source](https://www.linkedin.com/company/taranis-investment/#post-14bc99d8a632))
 - **2026-09-15** — News: Climate Tech Market Analysis Highlights Growth To $97.99 Billion By 2030 At 24.9% CAGR ([source](https://www.openpr.com/news/4631745/climate-tech-market-analysis-highlights-growth-to-97-99))

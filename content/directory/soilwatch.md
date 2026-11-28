@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "SoilWatch provides satellite remote sensing and machine-learning-based MRV (measurement, reporting, verification) and project design services for nature-based carbon removal projects (soil carbon…"
 url: "/directory/soilwatch/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Soilwatch: CDR enabling technology, Finland | Captain Drawdown"
+seo_title: "Soilwatch: carbon removal services across pathways, Finland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://soilwatch.eu/"
 company_linkedin: "https://www.linkedin.com/company/soilwatch/"
@@ -15,7 +15,8 @@ company_country: "Finland"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
   <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>Finland</td></tr>
@@ -23,7 +24,7 @@ company_country: "Finland"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/soilwatch/" target="_blank" rel="noopener">soilwatch</a></td></tr>
   <tr><th>Status</th><td>Active (score: 65/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ SoilWatch is a climate tech company that helps nature-based carbon removal proje
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Advisory and project development ([source](https://soilwatch.eu/))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://soilwatch.eu/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/soilwatch))

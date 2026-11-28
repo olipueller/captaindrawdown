@@ -6,7 +6,7 @@ description: "Designs and makes flame-curtain and two-stage biomass pyrolysis pl
 url: "/directory/woodtek/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
-seo_title: "Woodtek: biochar as a side business, United Kingdom | Captain Drawdown"
+seo_title: "Woodtek: biochar equipment and inputs, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "http://www.woodtekengineering.co.uk"
 company_country: "United Kingdom"
@@ -15,12 +15,13 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="http://www.woodtekengineering.co.uk" target="_blank" rel="noopener">http://www.woodtekengineering.co.uk</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About

@@ -6,7 +6,7 @@ description: "Develops a solid-sorbent DAC material using a proprietary nano-eng
 url: "/directory/freshean/"
 pathway: "DAC"
 liveliness: "🟠 Suspect"
-seo_title: "Freshean: direct air capture company, United States | Captain Drawdown"
+seo_title: "Freshean: direct air capture equipment and inputs, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.freshean.com/"
 company_linkedin: "https://www.linkedin.com/company/freshean-corp/"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
   <tr><th>Method</th><td>Sorbents and components<br><small>Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
@@ -23,7 +24,7 @@ company_country: "United States"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/freshean-corp/" target="_blank" rel="noopener">freshean-corp</a></td></tr>
   <tr><th>Status</th><td>Suspect (score: 40/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Freshean Corp. is a Scottsdale, Arizona nanotechnology startup founded in 2017 b
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Sorbents and components)
 - **2026-11-28** — Method set to Sorbents and components ([source](https://www.freshean.com/))
 - **2026-09-15** — Status Moderate → Suspect ([source](https://fundraiseinsider.com/blog/pre-seed-startups/))
 - **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://forclimatetech.org/freshean-corp/))

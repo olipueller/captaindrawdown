@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Retail e-commerce reseller that bundles individual consumer purchases into Puro.earth-certified CORC retirements sourced from third-party removal suppliers."
 url: "/directory/remove-carbon-today/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Remove Carbon Today: CDR enabling technology | Captain Drawdown"
+seo_title: "Remove Carbon Today: carbon removal services across pathways | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.removecarbontoday.com/"
 company_linkedin: "https://www.linkedin.com/company/remove-carbon-today/"
@@ -14,14 +14,15 @@ company_linkedin: "https://www.linkedin.com/company/remove-carbon-today/"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Unknown</td></tr>
   <tr><th>Website</th><td><a href="https://www.removecarbontoday.com/" target="_blank" rel="noopener">https://www.removecarbontoday.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/remove-carbon-today/" target="_blank" rel="noopener">remove-carbon-today</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -34,6 +35,7 @@ Remove Carbon Today is an online retail storefront that enables individuals to p
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.removecarbontoday.com/))
 - **2026-11-19** — News: Remove Carbon Today: Remove Carbon Today celebrates its first year with 344 tonnes of CDR retired.... ([source](https://www.linkedin.com/company/remove-carbon-today/#post-05889156d5af))
 - **2026-11-11** — News: Remove Carbon Today Celebrates First Year With 344 Tonnes Of Retired CDR Purchased By Individuals ([source](https://carbonherald.com/remove-carbon-today-celebrates-first-year-with-344-tonnes-of-retired-cdr-purchased-by-individuals/?utm_source=rss&utm_medium=rss&utm_campaign=remove-carbon-today-celebrates-first-year-with-344-tonnes-of-retired-cdr-purchased-by-individuals))

@@ -15,8 +15,8 @@
 <div class="cd-mx-wrap">
 <table class="cd-mx" aria-label="Carbon removal by pathway: research, researchers, companies and shops">
   <thead>
-    <tr class="grp"><td></td><th class="g" colspan="3" scope="colgroup">Research</th><th class="g" scope="colgroup">People</th><th class="g" colspan="2" scope="colgroup">Industry</th></tr>
-    <tr><th scope="col">Pathway</th><th scope="col">Works per year<small>{{ .year_from }} to {{ .year_to }}</small></th><th scope="col">{{ with index $how "growth-factor" }}<a href="{{ . }}" title="How the growth factor is calculated">Growth</a>{{ else }}Growth{{ end }}<small>{{ .base_year }} to {{ .year_to }}</small></th><th scope="col">{{ with $how.work }}<a href="{{ . }}" title="How a work is counted">Papers</a>{{ else }}Papers{{ end }}<small>since {{ .year_from }}</small></th><th scope="col">{{ with $how.researcher }}<a href="{{ . }}" title="How a researcher is counted">Researchers</a>{{ else }}Researchers{{ end }}<small>with a work since 2021</small></th><th scope="col">{{ with $how.company }}<a href="{{ . }}" title="Which companies are listed">Companies</a>{{ else }}Companies{{ end }}<small>listed</small></th><th scope="col">{{ with $how.shop }}<a href="{{ . }}" title="Which shops are listed">Shops</a>{{ else }}Shops{{ end }}<small>live checkout</small></th></tr>
+    <tr class="grp"><td></td><th class="g" colspan="3" scope="colgroup">Research</th><th class="g" scope="colgroup">People</th><th class="g" colspan="3" scope="colgroup">Industry</th></tr>
+    <tr><th scope="col">Pathway</th><th scope="col">Works per year<small>{{ .year_from }} to {{ .year_to }}</small></th><th scope="col">{{ with index $how "growth-factor" }}<a href="{{ . }}" title="How the growth factor is calculated">Growth</a>{{ else }}Growth{{ end }}<small>{{ .base_year }} to {{ .year_to }}</small></th><th scope="col">{{ with $how.work }}<a href="{{ . }}" title="How a work is counted">Papers</a>{{ else }}Papers{{ end }}<small>since {{ .year_from }}</small></th><th scope="col">{{ with $how.researcher }}<a href="{{ . }}" title="How a researcher is counted">Researchers</a>{{ else }}Researchers{{ end }}<small>with a work since 2021</small></th><th scope="col">{{ with $how.company }}<a href="{{ . }}" title="Which companies are listed">Suppliers</a>{{ else }}Suppliers{{ end }}<small>remove carbon</small></th><th scope="col">Enabling<small>equipment, services</small></th><th scope="col">{{ with $how.shop }}<a href="{{ . }}" title="Which shops are listed">Shops</a>{{ else }}Shops{{ end }}<small>live checkout</small></th></tr>
   </thead>
   <tbody>
   {{- range .rows }}
@@ -26,11 +26,12 @@
       <td><b>{{ .growth }}</b></td>
       <td class="bar" style="--w: {{ .bar_works }}%"><a href="{{ .url_papers }}">{{ lang.FormatNumber 0 .works }}</a></td>
       <td class="gl bar" style="--w: {{ .bar_researchers }}%"><a href="{{ .url_researchers }}">{{ lang.FormatNumber 0 .researchers }}</a></td>
-      <td class="gl bar" style="--w: {{ .bar_companies }}%"><a href="{{ .url_companies }}">{{ lang.FormatNumber 0 .companies }}</a></td>
+      <td class="gl bar" style="--w: {{ .bar_companies }}%">{{ if .companies }}<a href="{{ .url_companies }}">{{ lang.FormatNumber 0 .companies }}</a>{{ else }}<span class="zero">0</span>{{ end }}</td>
+      <td class="en">{{ if .enabling }}<a href="{{ .url_enabling }}">{{ lang.FormatNumber 0 .enabling }}</a>{{ else }}<span class="zero">0</span>{{ end }}</td>
       <td>{{ if .shops }}<a href="{{ .url_shops }}">{{ .shops }}</a>{{ else }}<span class="zero">0</span>{{ end }}</td>
     </tr>
   {{- end }}
-    <tr class="tot"><td class="pw">All pathways</td><td class="gl"></td><td></td><td><a href="{{ $t.url_papers }}">{{ lang.FormatNumber 0 $t.works }}</a></td><td class="gl"><a href="{{ $t.url_researchers }}">{{ lang.FormatNumber 0 $t.researchers }}</a></td><td class="gl"><a href="{{ $t.url_companies }}">{{ lang.FormatNumber 0 $t.companies }}</a></td><td><a href="{{ $t.url_shops }}">{{ $t.shops }}</a></td></tr>
+    <tr class="tot"><td class="pw">All pathways</td><td class="gl"></td><td></td><td><a href="{{ $t.url_papers }}">{{ lang.FormatNumber 0 $t.works }}</a></td><td class="gl"><a href="{{ $t.url_researchers }}">{{ lang.FormatNumber 0 $t.researchers }}</a></td><td class="gl"><a href="{{ $t.url_companies }}">{{ lang.FormatNumber 0 $t.companies }}</a></td><td class="en"><a href="{{ $t.url_enabling }}">{{ lang.FormatNumber 0 $t.enabling }}</a></td><td><a href="{{ $t.url_shops }}">{{ $t.shops }}</a></td></tr>
   </tbody>
 </table>
 <div class="cd-mx-cards">
@@ -40,7 +41,7 @@
     <div class="grid">
       <a href="{{ .url_papers }}"><b>{{ lang.FormatNumber 0 .works }}</b><span>Papers</span></a>
       <a href="{{ .url_researchers }}"><b>{{ lang.FormatNumber 0 .researchers }}</b><span>Researchers</span></a>
-      <a href="{{ .url_companies }}"><b>{{ lang.FormatNumber 0 .companies }}</b><span>Companies</span></a>
+      {{ if .companies }}<a href="{{ .url_companies }}"><b>{{ lang.FormatNumber 0 .companies }}</b><span>Suppliers</span>{{ if .enabling }}<span class="more">+ {{ lang.FormatNumber 0 .enabling }} enabling</span>{{ end }}</a>{{ else }}<a href="{{ .url_enabling }}"><b>{{ lang.FormatNumber 0 .enabling }}</b><span>Enabling</span></a>{{ end }}
       {{ if .shops }}<a href="{{ .url_shops }}"><b>{{ .shops }}</b><span>Shops</span></a>{{ else }}<span class="none"><b>0</b><span>Shops</span></span>{{ end }}
     </div>
   </div>
@@ -50,12 +51,12 @@
     <div class="grid">
       <a href="{{ $t.url_papers }}"><b>{{ lang.FormatNumber 0 $t.works }}</b><span>Papers</span></a>
       <a href="{{ $t.url_researchers }}"><b>{{ lang.FormatNumber 0 $t.researchers }}</b><span>Researchers</span></a>
-      <a href="{{ $t.url_companies }}"><b>{{ lang.FormatNumber 0 $t.companies }}</b><span>Companies</span></a>
+      <a href="{{ $t.url_companies }}"><b>{{ lang.FormatNumber 0 $t.companies }}</b><span>Suppliers</span><span class="more">+ {{ lang.FormatNumber 0 $t.enabling }} enabling</span></a>
       <a href="{{ $t.url_shops }}"><b>{{ $t.shops }}</b><span>Shops</span></a>
     </div>
   </div>
 </div>
 {{ if $delta }}{{ partial "release-delta.html" . }}{{ end }}
-<p class="cd-mx-note"><span>Each curve is scaled to its own maximum<span class="tbl">; bars compare within a column</span>.</span> <span>A work or a researcher on two pathways counts in both rows; the last row counts each once.</span> <span>CDR in general lists enabling-technology companies and portfolio shops.</span>{{ with $how }} <span class="how">How these are counted: <a href="{{ .work }}">papers</a>, <a href="{{ .researcher }}">researchers</a>, <a href="{{ .company }}">companies</a>, <a href="{{ .shop }}">shops</a>, <a href="{{ index . "growth-factor" }}">growth</a>.</span>{{ end }}</p>
+<p class="cd-mx-note"><span>Each curve is scaled to its own maximum<span class="tbl">; bars compare within a column</span>.</span> <span>A work or a researcher on two pathways counts in both rows; the last row counts each once.</span> <span>Suppliers remove carbon and sell the certificates; enabling companies supply them with equipment, inputs or services and stand with their pathway.</span> <span>CDR in general lists the enabling companies that serve several pathways, and portfolio shops.</span>{{ with $how }} <span class="how">How these are counted: <a href="{{ .work }}">papers</a>, <a href="{{ .researcher }}">researchers</a>, <a href="{{ .company }}">companies</a>, <a href="{{ .shop }}">shops</a>, <a href="{{ index . "growth-factor" }}">growth</a>.</span>{{ end }}</p>
 </div>
 {{- end }}

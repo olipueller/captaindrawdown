@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Online carbon credit marketplace and climate-action subscription platform that resells a curated portfolio of avoidance and removal credits (reforestation, biochar, enhanced weathering, blue carbon)…"
 url: "/directory/ecologi-action-ltd/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Ecologi Action Ltd: CDR enabling technology, United Kingdom | Captain Drawdown"
+seo_title: "Ecologi Action Ltd: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://ecologi.com/"
 company_linkedin: "https://www.linkedin.com/company/ecologihq/"
@@ -15,7 +15,8 @@ company_country: "United Kingdom"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation, Biochar, Enhanced Weathering</td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
@@ -23,7 +24,7 @@ company_country: "United Kingdom"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ecologihq/" target="_blank" rel="noopener">ecologihq</a></td></tr>
   <tr><th>Status</th><td>Active (score: 65/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Ecologi Action Ltd (trading as Ecologi) is a UK-based all-in-one climate action 
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://ecologi.com/))
 - **2026-08-11** — News: Ecologi Action Ltd: ISO 14060 is the new draft ISO standard for organisational net-zero. It sets… ([source](https://www.linkedin.com/company/offset-earth/#post-461f4ea6be4a))
 - **2026-08-11** — News: Ecologi Action Ltd: New Greenprint Alert! Another busy fortnight with a new rulebook, new market ([source](https://www.linkedin.com/company/offset-earth/#post-938231a83929))

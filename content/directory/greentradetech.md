@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Blockchain-based marketplace and forward-financing platform that converts multi-year offtake agreements with carbon project developers into tradable digital assets for corporate buyers."
 url: "/directory/greentradetech/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "greentrade.tech: CDR enabling technology, Germany | Captain Drawdown"
+seo_title: "greentrade.tech: carbon removal services across pathways, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://greentrade.tech/"
 company_linkedin: "https://www.linkedin.com/company/greentradetech/"
@@ -15,7 +15,8 @@ company_country: "Germany"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
@@ -23,7 +24,7 @@ company_country: "Germany"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/greentradetech/" target="_blank" rel="noopener">greentradetech</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ GreenTrade (GreenTrade Impact GmbH) is a Berlin-based marketplace founded in 202
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://greentrade.tech/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-10-12** — News: greentrade.tech: Special Edition: Science Based Targets initiative releases… ([source](https://www.linkedin.com/company/greentradetech/#post-4719ae54e14c))

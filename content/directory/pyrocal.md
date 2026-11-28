@@ -6,7 +6,7 @@ description: "Designs and manufactures proprietary Continuous Carbonisation Tech
 url: "/directory/pyrocal/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "Pyrocal: biochar company, Australia | Captain Drawdown"
+seo_title: "Pyrocal: biochar equipment and inputs, Australia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.pyrocal.com.au"
 company_linkedin: "https://www.linkedin.com/company/pyrocal/"
@@ -16,13 +16,14 @@ company_country: "Australia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://www.pyrocal.com.au" target="_blank" rel="noopener">https://www.pyrocal.com.au</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/pyrocal/" target="_blank" rel="noopener">pyrocal</a></td></tr>
   <tr><th>Status</th><td>Active (score: 80/100) <small>— in active puro crediting window through 2026-12-31</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
   <tr><th>Registry-verified</th><td>Puro.earth <small>(active crediting window through 2026-12-31)</small></td></tr>
 </table>
 
@@ -47,6 +48,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.pyrocal.com.au))
 - **2026-10-01** — News: Pyrocal - Wellcamp - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/pyrocal-wellcamp/))
 - **2026-09-05** — News: Pyrocal: Canada just put federal money behind biochar infrastructure â and it's coming from… ([source](https://www.linkedin.com/company/pyrocal/#post-ccec5b0d8103))

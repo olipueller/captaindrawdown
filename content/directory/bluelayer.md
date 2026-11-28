@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "SaaS platform for carbon project developers providing inventory, dMRV, credit lifecycle, and sales workflow tooling—not a physical CO2 remover."
 url: "/directory/bluelayer/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "BlueLayer: CDR enabling technology, Germany | Captain Drawdown"
+seo_title: "BlueLayer: carbon removal services across pathways, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://bluelayer.io/"
 company_linkedin: "https://www.linkedin.com/company/getbluelayer/"
@@ -15,14 +15,15 @@ company_country: "Germany"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Software and data<br><small>Software, data or analytics for the removal market that is not MRV.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://bluelayer.io/" target="_blank" rel="noopener">https://bluelayer.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/getbluelayer/" target="_blank" rel="noopener">getbluelayer</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ BlueLayer is a Berlin-based software platform providing an end-to-end operating 
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Software and data ([source](https://bluelayer.io/))
 - **2026-11-26** — News: ABII, Ministry of Environment, Offset8 Capital, Puro.earth, and BlueLayer Advance Carbon… ([source](https://biochartoday.com/news/abii-ministry-of-environment-offset8-capital-puro-earth-and-bluelayer-advance-carbon-governance-and-pilot-projects-in-indonesia/?utm_source=bluesky&utm_medium=jetpack_social))
 - **2026-10-10** — News: BlueLayer: The International Biochar Initiative 's recent “Guide to Digital MRV for Biochar” covers ([source](https://www.linkedin.com/company/getbluelayer/#post-a8ca5316fa9a))

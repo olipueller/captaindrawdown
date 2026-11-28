@@ -6,7 +6,7 @@ description: "Develops microbial inoculants that accelerate silicate rock dissol
 url: "/directory/syntopa/"
 pathway: "Enhanced Weathering"
 liveliness: "🔴 Likely Dead"
-seo_title: "Syntopa: enhanced weathering company, United States | Captain Drawdown"
+seo_title: "Syntopa: enhanced weathering equipment and inputs, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://syntopa.com/"
 company_linkedin: "https://www.linkedin.com/company/syntopa/"
@@ -16,7 +16,8 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
   <tr><th>Method</th><td>Rock and input supply<br><small>Quarries, mills, treats or supplies the rock, or products that speed its weathering, and spreads none itself.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://syntopa.com/" target="_blank" rel="noopener">https://syntopa.com/</a></td></tr>
@@ -24,7 +25,7 @@ company_country: "United States"
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>CDI Portfolio</th><td>yes</td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -37,6 +38,7 @@ Founded in 2023 by Hans Holtan, Syntopa develops microbial products addressing t
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Rock and input supply)
 - **2026-11-28** — Method set to Rock and input supply ([source](https://syntopa.com/))
 - **2026-08-15** — Status Suspect → Likely Dead ([source](https://www.carbon-drawdown.de/blog/2025-4-22-portfolio-spotlight-syntopa))
 - **2026-05-01** — Status Active → Suspect ([source](https://www.carbon-drawdown.de/blog/2025-4-22-portfolio-spotlight-syntopa))

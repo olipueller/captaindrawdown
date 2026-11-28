@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Open-source MRV, certification standard, and registry framework for nature-based carbon removal credits, with associated Onsets.org marketplace."
 url: "/directory/oncra/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Oncra: CDR enabling technology, Netherlands | Captain Drawdown"
+seo_title: "Oncra: carbon removal services across pathways, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://oncra.org"
 company_linkedin: "https://www.linkedin.com/company/oncra/"
@@ -15,7 +15,8 @@ company_country: "Netherlands"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation, Enhanced Weathering, Ocean CDR</td></tr>
   <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
@@ -23,7 +24,7 @@ company_country: "Netherlands"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/oncra/" target="_blank" rel="noopener">oncra</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Oncra (Open Natural Carbon Removal Accounting) is a carbon-removal certification
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Registry and standard ([source](https://oncra.org))
 - **2026-11-07** — News: Oncra: New Horizon Europe calls for proposals are now final and public, with strong synergies to... ([source](https://www.linkedin.com/company/oncra/#post-c59cc32b57a7))
 - **2026-08-30** — News: Scature: Q2 2026 just became the biggest quarter carbon removal has ever seen. 2.1 million tonnes… ([source](https://www.linkedin.com/company/scature/#post-9b16d4fa6d95))

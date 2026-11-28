@@ -14,8 +14,11 @@ company_country: "Netherlands"
 ---
 
 
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> SCW Systems' CO₂ CleanUp direct air capture technology, which the company says permanently removes CO₂ from the atmosphere, counts as removal; its renewable gas and hydrogen production from waste (SuperCritical CleanUp) and its metal recovery for steel producers (Steel CleanUp) do not.</p></div>
+
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Secondary pathways</th><td>DAC</td></tr>
   <tr><th>Method</th><td>Biomass to hydrogen or fuels with CCS<br><small>Gasifies or converts biomass into hydrogen or fuels and stores the CO2 of the process.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
@@ -23,7 +26,7 @@ company_country: "Netherlands"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/scw-systems/" target="_blank" rel="noopener">scw-systems</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About

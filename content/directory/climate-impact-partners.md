@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Voluntary carbon market retailer and project developer that sources, structures, and sells portfolios of carbon credits (avoidance and nature-based removals) and provides MRV/carbon asset development…"
 url: "/directory/climate-impact-partners/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Climate Impact Partners: CDR enabling technology, United Kingdom | Captain Drawdown"
+seo_title: "Climate Impact Partners: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.climateimpact.com"
 company_linkedin: "https://www.linkedin.com/company/climate-impact-partners/"
@@ -15,7 +15,8 @@ company_country: "United Kingdom"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
@@ -23,7 +24,7 @@ company_country: "United Kingdom"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/climate-impact-partners/" target="_blank" rel="noopener">climate-impact-partners</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Climate Impact Partners is a UK/US-based voluntary carbon market specialist form
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.climateimpact.com))
 - **2026-11-03** — News: Terraton: Big news: Isometric has issued Terraton’s first carbon removal credits, from our facility ([source](https://www.linkedin.com/company/terraton/#post-7f7eb454f249))
 - **2026-10-22** — News: Climate Impact Partners: Big news: Isometric has issued Terraton’s first carbon removal credits… ([source](https://www.linkedin.com/company/climate-impact-partners/#post-1aafc5e850aa))

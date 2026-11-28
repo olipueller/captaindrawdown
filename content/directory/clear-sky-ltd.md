@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Environmental merchant bank/broker structuring offtake, prepay, and options deals for carbon removal and compliance credits across multiple pathways (TSB/biomass burial, DAC, BECCS, REDD+/ARR)."
 url: "/directory/clear-sky-ltd/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟡 Moderate"
-seo_title: "Clear Sky Ltd: CDR enabling technology, Switzerland | Captain Drawdown"
+seo_title: "Clear Sky Ltd: carbon removal services across pathways, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://clearskyltd.com/"
 company_linkedin: "https://www.linkedin.com/company/clear-sky-limited/"
@@ -15,7 +15,8 @@ company_country: "Switzerland"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Biomass Burial, BECCS, DAC, Afforestation</td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
@@ -23,7 +24,7 @@ company_country: "Switzerland"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/clear-sky-limited/" target="_blank" rel="noopener">clear-sky-limited</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ ClearSky Limited is an environmental markets platform and carbon project broker/
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://clearskyltd.com/))
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://clearskyltd.com/))

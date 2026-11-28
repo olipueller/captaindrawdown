@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Aggregates corporate climate funding and runs annual open calls to pre-purchase durable CDR credits from early-stage suppliers across multiple pathways (DAC, biochar, ERW, BECCS, ocean) via the…"
 url: "/directory/milkywire/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Milkywire: CDR enabling technology, Sweden | Captain Drawdown"
+seo_title: "Milkywire: carbon removal services across pathways, Sweden | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.milkywire.com"
 company_linkedin: "https://www.linkedin.com/company/milkywire/"
@@ -15,14 +15,15 @@ company_country: "Sweden"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.milkywire.com" target="_blank" rel="noopener">https://www.milkywire.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/milkywire/" target="_blank" rel="noopener">milkywire</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Stockholm-based Milkywire is an impact platform that channels corporate funding 
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Advisory and project development ([source](https://www.milkywire.com))
 - **2026-11-27** — News: Yama: A photo in front of Salesforce Tower for a carbon removal deal backed by Salesforce! YAMA… ([source](https://www.linkedin.com/company/yamacarbon/#post-bb216bc645fe))
 - **2026-11-10** — News: Carba: Great news to share for the Carba team! Carba earned the largest allocation in Milkywire's... ([source](https://www.linkedin.com/company/carbainc/#post-e128652c81e3))
@@ -64,7 +66,6 @@ Stockholm-based Milkywire is an impact platform that channels corporate funding 
 - **2026-08-22** — News: Releaf Earth: We are excited to share a major milestone: Our CEO, Ikenna Nzewi , has officially… ([source](https://www.linkedin.com/company/releaf-earth/#post-d148300c7e0a))
 - **2026-08-20** — News: Milkywire: Our campaign #report , over 100 pages, is out now: 31 million litres of ice stored… ([source](https://www.linkedin.com/company/milkywire/#post-f6eb4fcf3dc1))
 - **2026-08-15** — News: Releaf Earth: Congratulations to Releaf Earth (YC W19) , who has delivered their first carbon… ([source](https://www.linkedin.com/company/releaf-earth/#post-f73971fbce9b))
-- **2026-08-13** — News: Planboo: It’s here! Ithaka Institute 's peer-reviewed paper on Kon-Tiki kiln emissions is now… ([source](https://www.linkedin.com/company/planboo/#post-b0bc7a72e5b6))
 
 ---
 

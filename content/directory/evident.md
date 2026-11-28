@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Operates the C-Capsule registry and standard that issues tradable Carbon Removal Units (CRUs) for independently-verified durable CDR activity, under the I-TRACK Foundation's International Attribute…"
 url: "/directory/evident/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Evident: CDR enabling technology, United Kingdom | Captain Drawdown"
+seo_title: "Evident: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://evident.global"
 company_linkedin: "https://www.linkedin.com/company/evidentstaffingmn/"
@@ -15,14 +15,15 @@ company_country: "United Kingdom"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://evident.global" target="_blank" rel="noopener">https://evident.global</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/evidentstaffingmn/" target="_blank" rel="noopener">evidentstaffingmn</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Evident is a Sheffield, UK-based certification and registry provider, best known
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Registry and standard ([source](https://evident.global))
 - **2026-11-23** — News: Sustainable biochar production from pine needle waste by retort heating for value-added functional... ([source](https://doi.org/10.55713/jmmm.v37i1.2639))
 - **2026-10-30** — News: A soil–feedstock greenhouse mesocosm matrix for screening carbon dioxide removal via enhanced rock… ([source](https://cdrxiv.org/preprint/564))

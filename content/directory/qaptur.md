@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "SaaS platform with a project database, technology checks and a capacity-building academy to help investors source, screen and fund early-stage nature-based carbon projects, plus carbon credit…"
 url: "/directory/qaptur/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟡 Moderate"
-seo_title: "Qaptur: CDR enabling technology, France | Captain Drawdown"
+seo_title: "Qaptur: carbon removal services across pathways, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.qaptur.earth/"
 company_linkedin: "https://www.linkedin.com/company/qaptur-earth/"
@@ -15,7 +15,8 @@ company_country: "France"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation, Biochar</td></tr>
   <tr><th>Method</th><td>Software and data<br><small>Software, data or analytics for the removal market that is not MRV.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
@@ -23,7 +24,7 @@ company_country: "France"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/qaptur-earth/" target="_blank" rel="noopener">qaptur-earth</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -34,6 +35,7 @@ Qaptur is a Paris-based startup founded in 2024 that helps nature and impact inv
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Software and data ([source](https://www.qaptur.earth/))
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://www.qaptur.earth/))
 - **2026-11-16** — Reactivated: website reachable again

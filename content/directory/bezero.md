@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Independent ratings agency that assesses quality and risk of carbon credit projects (both avoidance and removal) using an 8-point letter-rating scale, backed by geospatial data, proprietary models…"
 url: "/directory/bezero/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "BeZero: CDR enabling technology, United Kingdom | Captain Drawdown"
+seo_title: "BeZero: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://bezerocarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/bezero-carbon/"
@@ -15,14 +15,15 @@ company_country: "United Kingdom"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Rating and insurance<br><small>Rates removal projects or insures their delivery.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://bezerocarbon.com/" target="_blank" rel="noopener">https://bezerocarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bezero-carbon/" target="_blank" rel="noopener">bezero-carbon</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ BeZero Carbon is a global ratings agency for the Voluntary Carbon Market whose c
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Rating and insurance ([source](https://bezerocarbon.com/))
 - **2026-11-24** — News: InPlanet and Idemitsu Americas Holdings Close Non-Recourse Debt Facility, Setting a New Standard... ([source](https://www.financialcontent.com/article/newsfile-2026-11-24-inplanet-and-idemitsu-americas-holdings-close-non-recourse-debt-facility-setting-a-new-standard-for-financing-erw-carbon-removal))
 - **2026-11-19** — News: InPlanet and Idemitsu Americas Holdings Close Non-Recourse Debt Facility, Setting a New Standard... ([source](https://markets.businessinsider.com/news/stocks/inplanet-and-idemitsu-americas-holdings-close-non-recourse-debt-facility-setting-a-new-standard-for-financing-erw-carbon-removal-1036783152))
@@ -64,7 +66,6 @@ BeZero Carbon is a global ratings agency for the Voluntary Carbon Market whose c
 - **2026-09-01** — News: Desired Future Conditions: BeZero Carbon just published ex ante risk ratings on 14 carbon removal… ([source](https://www.linkedin.com/company/desired-future-conditions/#post-34f936a86852))
 - **2026-08-28** — News: BlueLayer: Congratulations to Permian Global on a milestone issuance from their Katingan Mentaya… ([source](https://www.linkedin.com/company/getbluelayer/#post-19d3993700e4))
 - **2026-08-28** — News: Ruuts: Our Carbon Program SARA, developed together with Anthesis Group , has been assigned a BeZero ([source](https://www.linkedin.com/company/ruutsnetwork/#post-7a53b4ab1a7c))
-- **2026-08-22** — News: Anew Climate: Project Quality Spotlight | Gray Wolf Forestry Project The Gray Wolf Forestry Projec ([source](https://www.linkedin.com/company/anewclimate/#post-f2e4a4653c8d))
 
 ---
 

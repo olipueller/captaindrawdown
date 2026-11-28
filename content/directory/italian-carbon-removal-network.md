@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "National industry network/association coordinating Italian CDR stakeholders (startups, researchers, policymakers, investors) — not a technology developer or removal supplier itself."
 url: "/directory/italian-carbon-removal-network/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Italian Carbon Removal Network: CDR enabling technology, Italy | Captain Drawdown"
+seo_title: "Italian Carbon Removal Network: carbon removal services across pathways, Italy | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.rirc.it"
 company_linkedin: "https://www.linkedin.com/company/rirc/"
@@ -15,14 +15,15 @@ company_country: "Italy"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>Italy</td></tr>
   <tr><th>Website</th><td><a href="https://www.rirc.it" target="_blank" rel="noopener">https://www.rirc.it</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/rirc/" target="_blank" rel="noopener">rirc</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ The Italian Carbon Removal Network (Rete Italiana Rimozione Carbonio, RIRC) is I
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Research and field building ([source](https://www.rirc.it))
 - **2026-11-07** — News: Italian Carbon Removal Network: E se, per l’aviazione, stoccare la CO2 catturata dall’aria... ([source](https://www.linkedin.com/company/rirc/#post-40dfe0cc18e4))
 - **2026-10-06** — News: Italian Carbon Removal Network: E se la rimozione di CO2 non fosse un'attività a sé, ma un… ([source](https://www.linkedin.com/company/rirc/#post-6229d7595317))

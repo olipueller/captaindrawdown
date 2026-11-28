@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Provides specialty insurance products (delivery, counterparty, political, buffer depletion, non-payment) that underwrite the risk of forward-purchased carbon and CDR credits failing to deliver."
 url: "/directory/kita/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Kita: CDR enabling technology, United Kingdom | Captain Drawdown"
+seo_title: "Kita: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.kita.earth/"
 company_linkedin: "https://www.linkedin.com/company/kitaearth/"
@@ -15,7 +15,8 @@ company_country: "United Kingdom"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Rating and insurance<br><small>Rates removal projects or insures their delivery.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.kita.earth/" target="_blank" rel="noopener">https://www.kita.earth/</a></td></tr>
@@ -23,7 +24,7 @@ company_country: "United Kingdom"
   <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -39,6 +40,7 @@ Kita is a UK-based Lloyd's of London coverholder and carbon insurance specialist
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Rating and insurance ([source](https://www.kita.earth/))
 - **2026-11-15** — News: Kita: Pioneering new paper out in Nature Climate Change! Carbon markets need a common language... ([source](https://www.linkedin.com/company/kitaearth/#post-a5e27177a414))
 - **2026-10-16** — News: Kita.Earth: New paper announcement: Reframing Permanence for Natural Climate Solutions in Article… ([source](https://www.linkedin.com/company/kitaearth/#post-fcac7f5391aa))

@@ -16,13 +16,14 @@ company_country: "Sweden"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
+  <tr><th>Method</th><td>Project developer<br><small>Develops BECCS projects at plants it does not own or that are not built yet, and plans to sell the removals.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.biorecro.com/" target="_blank" rel="noopener">https://www.biorecro.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biorecro/" target="_blank" rel="noopener">biorecro</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Biorecro is a Stockholm-based BECCS project developer that integrates carbon cap
 
 ## History
 
+- **2026-11-28** — Method set to Project developer ([source](https://www.biorecro.com/))
 - **2026-11-28** — Method set to Capture technology and project development ([source](https://www.biorecro.com/))
 - **2026-09-18** — News: CO2 Mineralization Market Expected to Grow at 10.1% CAGR During 2026-2032 Amid Rising Net-Zero… ([source](https://www.openpr.com/news/4635752/co2-mineralization-market-expected-to-grow-at-10-1-cagr-during))
 - **2026-09-06** — News: Biorecro AB: ð ̈Richardton BECCS: Operational. Permanent. Proven. ð¿Since 2022, the Richardton… ([source](https://www.linkedin.com/company/biorecro-ab/#post-ff03a4cb488d))

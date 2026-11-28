@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Carbon credit retailer/broker that vets and bundles third-party offset and removal projects (mostly nature-based, ~20% engineered including biochar) into its branded \"Compensate Credit\" with built-in…"
 url: "/directory/compensate/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Compensate: CDR enabling technology, Finland | Captain Drawdown"
+seo_title: "Compensate: carbon removal services across pathways, Finland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.compensate.com/"
 company_linkedin: "https://www.linkedin.com/company/compensate-foundation/"
@@ -15,7 +15,8 @@ company_country: "Finland"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation, Biochar</td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Finland</td></tr>
@@ -23,7 +24,7 @@ company_country: "Finland"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/compensate-foundation/" target="_blank" rel="noopener">compensate-foundation</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Compensate is a Helsinki-based carbon offset broker/retailer that curates a port
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.compensate.com/))
 - **2026-11-26** — News: How carbon dioxide removal lost its way: tracing the origin and transformation of the 10-Gt… ([source](https://cdrxiv.org/preprint/330))
 - **2026-11-17** — News: Ocean liming in climate overshoot: coupling with international shipping and peak temperature… ([source](https://doi.org/10.5281/zenodo.24156666))

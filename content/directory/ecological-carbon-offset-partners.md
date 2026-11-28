@@ -6,7 +6,7 @@ description: "Carbon Yards stores woodchips from certified forests in engineered
 url: "/directory/ecological-carbon-offset-partners/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
-seo_title: "Ecological Carbon Offset Partners: biomass burial company, United States | Captain Drawdown"
+seo_title: "Ecological Carbon Offset Partners: biomass burial as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.epcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/ep-carbon/"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
   <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
@@ -23,7 +24,7 @@ company_country: "United States"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ep-carbon/" target="_blank" rel="noopener">ep-carbon</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ EP Carbon (Ecological Carbon Offset Partners LLC) is a US-based carbon project d
 
 ## History
 
+- **2026-11-28** — Focus set to side business: Carbon Yards HCO2 Mississippi, granted Future Facility status on the Puro.earth Supplier Listing (July 2026) ([source](https://www.epcarbon.com/blogs-and-articles/))
 - **2026-11-28** — Method set to Biomass burial on land ([source](https://www.epcarbon.com/))
 - **2026-10-29** — News: Ecological Carbon Offset Partners: The carbon removal market showed up in force at the Puro.earth… ([source](https://www.linkedin.com/company/ep-carbon/#post-108532950bcf))
 - **2026-09-29** — News: Ecological Carbon Offset Partners: The carbon removal market showed up in force at the Puro.earth… ([source](https://www.linkedin.com/company/ep-carbon/#post-7d70ebb6bd3c))

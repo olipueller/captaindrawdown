@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Runs a membership network with working groups, webinars and policy work on CDR in Switzerland; it does not remove any carbon itself."
 url: "/directory/the-swiss-carbon-removal-platform/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟡 Moderate"
-seo_title: "The Swiss Carbon Removal Platform: CDR enabling technology, Switzerland | Captain Drawdown"
+seo_title: "The Swiss Carbon Removal Platform: carbon removal services across pathways, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbon-removal.ch"
 company_linkedin: "https://www.linkedin.com/company/swiss-carbon-removal-platform/"
@@ -15,13 +15,14 @@ company_country: "Switzerland"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbon-removal.ch" target="_blank" rel="noopener">https://www.carbon-removal.ch</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/swiss-carbon-removal-platform/" target="_blank" rel="noopener">swiss-carbon-removal-platform</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -32,6 +33,7 @@ The Swiss Carbon Removal Platform (CDR Swiss) is a Swiss multi-stakeholder assoc
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Research and field building ([source](https://www.carbon-removal.ch))
 - **2026-11-20** — News: The Swiss Carbon Removal Platform: Eine weitere CO2-Speicheranlage in Betrieb und dazu ein Novum... ([source](https://www.linkedin.com/company/swiss-carbon-removal-platform/#post-9b15e0c911a0))
 - **2026-11-16** — Status Active → Moderate

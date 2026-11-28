@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Runs an online, data-driven marketplace for buying and selling carbon removal credits from engineered projects, plus renewable energy credits; it does not remove CO2 itself."
 url: "/directory/carbonsmith/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟡 Moderate"
-seo_title: "Carbonsmith: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "Carbonsmith: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carbonsmith.io/"
 company_linkedin: "https://www.linkedin.com/company/carbonsmith/"
@@ -15,14 +15,15 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://carbonsmith.io/" target="_blank" rel="noopener">https://carbonsmith.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonsmith/" target="_blank" rel="noopener">carbonsmith</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -33,6 +34,7 @@ Carbonsmith is a very small startup in Los Angeles, founded around September 202
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://carbonsmith.io/))
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://carbonsmith.io/))
 - **2026-11-16** — Reactivated: website reachable again

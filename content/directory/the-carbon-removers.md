@@ -16,14 +16,15 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
+  <tr><th>Method</th><td>Biogas and biomethane with CCS<br><small>Captures the biogenic CO2 separated in biogas upgrading and stores it.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://thecarbonremovers.com/" target="_blank" rel="noopener">https://thecarbonremovers.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/thecarbonremovers/" target="_blank" rel="noopener">thecarbonremovers</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ The Carbon Removers (formerly Carbon Capture Scotland) is a Scottish CDR company
 
 ## History
 
+- **2026-11-28** — Method set to Biogas and biomethane with CCS ([source](https://thecarbonremovers.com/))
 - **2026-11-28** — Method set to Capture technology and project development ([source](https://thecarbonremovers.com/))
 - **2026-09-07** — News: Sunstones: Hos Sunstones er vi glade og stolte over at vÃ¦re en del af LOCASH-projektet som er en… ([source](https://www.linkedin.com/company/sunstones-aps/#post-30168dd4f8eb))
 - **2026-08-15** — News: Sunstones: Hos Sunstones er vi glade og stolte over at være en del af LOCASH-projektet som er en… ([source](https://www.linkedin.com/company/sunstones-aps/#post-d142c2d1bf5f))

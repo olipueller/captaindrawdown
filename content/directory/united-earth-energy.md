@@ -6,7 +6,7 @@ description: "Sells and deploys the UNI-Box, a mobile pyrolysis reactor that fit
 url: "/directory/united-earth-energy/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
-seo_title: "United Earth Energy: biochar as a side business, United States | Captain Drawdown"
+seo_title: "United Earth Energy: biochar equipment and inputs, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://unitedearth.energy/"
 company_linkedin: "https://www.linkedin.com/company/ueellc/"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
@@ -23,7 +24,7 @@ company_country: "United States"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ueellc/" target="_blank" rel="noopener">ueellc</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About

@@ -6,7 +6,7 @@ description: "Rhinoflux's \"hydro/wet chemical looping\" technology uses redox r
 url: "/directory/rhinoflux/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
-seo_title: "Rhinoflux: BECCS company, Japan | Captain Drawdown"
+seo_title: "Rhinoflux: BECCS equipment and inputs, Japan | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://rhinoflux.com"
 company_linkedin: "https://www.linkedin.com/company/rhinoflux/"
@@ -16,13 +16,14 @@ company_country: "Japan"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Method</th><td>Capture technology<br><small>Supplies capture equipment for biogenic CO2 sources and runs no storage project of its own.</small></td></tr>
   <tr><th>Country</th><td>Japan</td></tr>
   <tr><th>Website</th><td><a href="https://rhinoflux.com" target="_blank" rel="noopener">https://rhinoflux.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/rhinoflux/" target="_blank" rel="noopener">rhinoflux</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,8 @@ Rhinoflux is a seed-stage company based in Kyoto, Japan, founded in 2024, that o
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Capture technology)
+- **2026-11-28** — Method set to Capture technology ([source](https://rhinoflux.com))
 - **2026-11-28** — Method set to Capture technology and project development ([source](https://rhinoflux.com))
 - **2026-10-03** — News: Rhinoflux: Sludge was always the target. Today we’re running a PoC on it. Too wet to burn well… ([source](https://www.linkedin.com/company/rhinoflux/#post-deea2735a089))
 - **2026-09-01** — News: Rhinoflux: We just proved it runs. With Sumitomo Forestry â Japanâs largest forestry company… ([source](https://www.linkedin.com/company/rhinoflux/#post-17bc9782b7ce))

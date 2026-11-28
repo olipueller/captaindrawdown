@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Academic research hub at Oxford's Smith School coordinating the UKRI GGR Demonstrators Programme, publishing evaluation frameworks, policy briefings and cost analyses across biochar, ERW, BECCS…"
 url: "/directory/co2re/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "CO2Re: CDR enabling technology, United Kingdom | Captain Drawdown"
+seo_title: "CO2Re: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://co2re.org/"
 company_linkedin: "https://www.linkedin.com/company/co2re/"
@@ -15,14 +15,15 @@ company_country: "United Kingdom"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://co2re.org/" target="_blank" rel="noopener">https://co2re.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/co2re/" target="_blank" rel="noopener">co2re</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ CO₂RE is the UK's national research hub on Greenhouse Gas Removal, led by the 
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Research and field building ([source](https://co2re.org/))
 - **2026-11-17** — News: CO2Re: It's our penultimate post and our final policy briefing! Today we've published "Technology... ([source](https://www.linkedin.com/company/co2re/#post-ac951293c7c6))
 - **2026-10-30** — News: Five and a half years of CO2RE: what has changed for greenhouse gas removal? - CO2RE - The… ([source](https://co2re.org/five-and-a-half-years-of-co2re-what-has-changed-for-greenhouse-gas-removal/))

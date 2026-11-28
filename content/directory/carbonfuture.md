@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Digital MRV platform plus marketplace that tracks durable CDR credits end-to-end and brokers offtake agreements between buyers and suppliers across multiple pathways."
 url: "/directory/carbonfuture/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Carbonfuture: CDR enabling technology, Switzerland | Captain Drawdown"
+seo_title: "Carbonfuture: carbon removal services across pathways, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonfuture.earth/"
 company_linkedin: "https://www.linkedin.com/company/carbonfuture/"
@@ -15,7 +15,8 @@ company_country: "Switzerland"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, BECCS, DAC, Biomass Burial</td></tr>
   <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
@@ -25,7 +26,7 @@ company_country: "Switzerland"
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>2 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
   <tr><th>CDI Portfolio</th><td>yes</td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -41,6 +42,7 @@ Carbonfuture operates a digital Trust Infrastructure for durable carbon removal,
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Measurement and verification ([source](https://www.carbonfuture.earth/))
 - **2026-11-27** — News: #carbonremoval #cdr #climatefinance #london | Carbonfuture ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7532078769231007744/))
 - **2026-11-25** — News: Welcome to the Carbonfuture team, Gianni! | Carbonfuture ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7531288546809171968/))
@@ -70,7 +72,6 @@ Carbonfuture operates a digital Trust Infrastructure for durable carbon removal,
 - **2026-09-22** — News: Exomad Green and Carbonfuture Boost Biochar Carbon Removal Supply ([source](https://biochartoday.com/news/exomad-green-and-carbonfuture-lock-in-1-1-million-tonnes-of-biochar-carbon-removal-supply-through-2035/?utm_source=bluesky&utm_medium=jetpack_social))
 - **2026-09-21** — News: Columbia University: Carbon Markets Are Entering a New Regulatory Era ([source](https://carbonherald.com/columbia-university-carbon-markets-are-entering-a-new-regulatory-era/))
 - **2026-09-20** — News: Frontier Infrastructure Holdings: Frontier Infrastructure Holdings has entered into a multi-year… ([source](https://www.linkedin.com/company/frontier-infra-holdings/#post-7621c69dbe6c))
-- **2026-09-19** — News: Exomad Green: Agreement secured with Carbonfuture . When we partnered in mid-2023, Carbonfuture… ([source](https://www.linkedin.com/company/exomadgreen/#post-37e0b8c705a7))
 
 ---
 

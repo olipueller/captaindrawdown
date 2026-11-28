@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Voluntary carbon certification standard/registry that validates methodologies and issues carbon credits for climate change mitigation projects, paired with the EcoRegistry blockchain platform."
 url: "/directory/cercarbono/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Cercarbono: CDR enabling technology, Colombia | Captain Drawdown"
+seo_title: "Cercarbono: carbon removal services across pathways, Colombia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.cercarbono.com/"
 company_linkedin: "https://www.linkedin.com/company/cercarbono/"
@@ -15,7 +15,8 @@ company_country: "Colombia"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
   <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>Colombia</td></tr>
@@ -23,7 +24,7 @@ company_country: "Colombia"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cercarbono/" target="_blank" rel="noopener">cercarbono</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Cercarbono is a voluntary carbon certification standard established in Colombia 
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Registry and standard ([source](https://www.cercarbono.com/))
 - **2026-11-16** — News: Blusink: Environmental standard Cercarbono launched the final version of its biodiversity credit... ([source](https://www.linkedin.com/company/blusink/#post-2445ac90ca78))
 - **2026-11-09** — News: Taranis: Project announcement: Taranis launches Carraco ARR+, a landscape-scale nature-based... ([source](https://www.linkedin.com/company/taranis-investment/#post-14bc99d8a632))

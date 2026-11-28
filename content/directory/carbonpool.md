@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Carbon credit insurance underwriter that pays claims in-kind (replacement carbon credits) to cover reversal, shortfall, and natural-catastrophe risk for buyers and developers of carbon removals."
 url: "/directory/carbonpool/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "CarbonPool: CDR enabling technology, Switzerland | Captain Drawdown"
+seo_title: "CarbonPool: carbon removal services across pathways, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonpool.earth/"
 company_linkedin: "https://www.linkedin.com/company/carbonpool/"
@@ -15,14 +15,15 @@ company_country: "Switzerland"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Rating and insurance<br><small>Rates removal projects or insures their delivery.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonpool.earth/" target="_blank" rel="noopener">https://www.carbonpool.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonpool/" target="_blank" rel="noopener">carbonpool</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ CarbonPool is a Zurich-based carbon credit insurance company founded in 2023 by 
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Rating and insurance ([source](https://www.carbonpool.earth/))
 - **2026-11-17** — News: CarbonPool: CarbonPool is delighted to announce that we are now backed with underwriting capacity... ([source](https://www.linkedin.com/company/carbonpool/#post-465a751da10c))
 - **2026-10-18** — News: CarbonPool: Big News! CarbonPool and Oka, The Carbon Insurance Company® are announcing today the… ([source](https://www.linkedin.com/company/carbonpool/#post-1d43230a3a81))

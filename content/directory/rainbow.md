@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Carbon credit standard-setter and public registry certifying engineered CDR and avoidance projects with ISO 14064-2-aligned methodologies, ICROA endorsement and ICVCM CCP-Eligible status."
 url: "/directory/rainbow/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Rainbow: CDR enabling technology, France | Captain Drawdown"
+seo_title: "Rainbow: carbon removal services across pathways, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://rainbowstandard.io/"
 company_linkedin: "https://www.linkedin.com/company/rainbowstandard/"
@@ -15,14 +15,15 @@ company_country: "France"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://rainbowstandard.io/" target="_blank" rel="noopener">https://rainbowstandard.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/rainbowstandard/" target="_blank" rel="noopener">rainbowstandard</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Rainbow (formerly Riverse) is a France-based carbon credit standard and registry
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Registry and standard ([source](https://rainbowstandard.io/))
 - **2026-11-26** — News: What does it actually take to get a biochar project from production to issued carbon credits? Our... ([source](https://www.linkedin.com/feed/update/urn:li:share:7531637007408656384/))
 - **2026-11-24** — News: Niloufar (Nilou) Sarvian has joined our team as a Science Expert. Nilou will develop and maintain... ([source](https://www.linkedin.com/feed/update/urn:li:share:7530918159558647810/))
@@ -64,7 +66,6 @@ Rainbow (formerly Riverse) is a France-based carbon credit standard and registry
 - **2026-10-20** — News: Timber Carbon Launches AI-Powered Infrastructure for Carbon Removals in Buildings - The Columbus… ([source](https://www.dispatch.com/press-release/story/256197/timber-carbon-launches-ai-powered-infrastructure-for-carbon-removals-in-buildings/))
 - **2026-10-20** — News: Timber Carbon Launches AI-Powered Infrastructure for Carbon Removals in Buildings ([source](https://www.einpresswire.com/article/950925458/timber-carbon-launches-ai-powered-infrastructure-for-carbon-removals-in-buildings))
 - **2026-10-20** — News: Internationaler Launch der weltweit ersten KI-gestützten Infrastruktur für Carbon Removals im… ([source](https://immofokus.at/a/internationaler-launch-der-weltweit-ersten-ki-gestuetzten-infrastruktur-fuer-carbon-removals-im-gebaeudesektor))
-- **2026-10-17** — News: Takachar: We are excited to share that Takachar's Takavator technology has officially earned… ([source](https://www.linkedin.com/company/takachar/#post-4b537b8f394b))
 
 ---
 

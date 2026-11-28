@@ -6,7 +6,7 @@ description: "Runs BlockCO2, a scheme that audits biochar projects made from pyr
 url: "/directory/aichi-obiettivo-20-srl/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "Aichi Obiettivo 20 srl: biochar ecosystem company, Italy | Captain Drawdown"
+seo_title: "Aichi Obiettivo 20 srl: biochar services, Italy | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.aichio20.it/"
 company_linkedin: "https://www.linkedin.com/company/aichi-obiettivo-20/"
@@ -16,14 +16,15 @@ company_country: "Italy"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>Italy</td></tr>
   <tr><th>Website</th><td><a href="https://www.aichio20.it/" target="_blank" rel="noopener">https://www.aichio20.it/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aichi-obiettivo-20/" target="_blank" rel="noopener">aichi-obiettivo-20</a></td></tr>
   <tr><th>Status</th><td>Active (score: 70/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About

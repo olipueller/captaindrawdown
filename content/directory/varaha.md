@@ -16,6 +16,7 @@ company_country: "India"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Enhanced Weathering, Afforestation</td></tr>
   <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
@@ -23,7 +24,7 @@ company_country: "India"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/varaha-carbontech/" target="_blank" rel="noopener">varaha-carbontech</a></td></tr>
   <tr><th>Status</th><td>Active (score: 80/100) <small>— in active puro · verra crediting window through 2030-02-07</small></td></tr>
   <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
   <tr><th>Registry-verified</th><td>Puro.earth · Verra (VCS) <small>(active crediting window through 2030-02-07)</small></td></tr>
 </table>
 

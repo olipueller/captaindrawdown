@@ -245,12 +245,30 @@ hr { border-color: var(--line); }
 .cd-table tbody tr:hover td { background: var(--surface-2); }
 .cd-table td a { color: var(--petrol); }
 .cd-table--companies { table-layout: fixed; }
-.cd-table--companies .cd-col-company { width: 36%; }
-.cd-table--companies .cd-col-pathway { width: 13%; }
-.cd-table--companies .cd-col-method { width: 19%; }
-.cd-table--companies .cd-col-country { width: 12%; }
-.cd-table--companies .cd-col-status { width: 11%; }
-.cd-table--companies .cd-col-size { width: 9%; }
+.cd-table--companies .cd-col-company { width: 30%; }
+.cd-table--companies .cd-col-pathway { width: 12%; }
+.cd-table--companies .cd-col-role { width: 9%; }
+.cd-table--companies .cd-col-method { width: 18%; }
+.cd-table--companies .cd-col-country { width: 11%; }
+.cd-table--companies .cd-col-status { width: 10%; }
+.cd-table--companies .cd-col-size { width: 10%; }
+/* role: who removes carbon and who supplies those who do */
+.cd-role { font-size: 13px; line-height: 18px; color: var(--ink); }
+.cd-role--enabling { color: var(--ink-muted); }
+.cd-pwcard .s { display: block; font-size: 12px; line-height: 16px; color: var(--ink-muted); }
+.post-content ul.cd-methodlist li.cd-methodlist-h { display: block; padding-top: var(--space-4); font-size: 12px; line-height: 16px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; color: var(--ink-muted); }
+.cd-count a { color: var(--petrol); }
+/* closed companies: the list and the note on a profile page */
+.cd-table--closed { table-layout: fixed; }
+.cd-table--closed .cd-col-company { width: 30%; }
+.cd-table--closed .cd-col-pathway { width: 13%; }
+.cd-table--closed .cd-col-country { width: 12%; }
+.cd-table--closed .cd-col-years { width: 11%; white-space: nowrap; }
+.cd-table--closed .cd-col-end { width: 34%; }
+.cd-table--closed .cd-note { white-space: normal; }
+.cd-notice--closed, .cd-notice--scope { border-left: 4px solid var(--line); }
+.cd-notice--closed { border-left-color: var(--ink-muted); }
+@media (max-width: 760px) { .cd-table--closed .cd-col-pathway, .cd-table--closed .cd-col-country { display: none; } .cd-table--closed .cd-col-company { width: 38%; } .cd-table--closed .cd-col-years { width: 22%; white-space: normal; } .cd-table--closed .cd-col-end { width: 40%; } }
 .cd-table td.cd-col-company a { font-weight: 500; }
 .cd-note { display: block; color: var(--ink-muted); font-size: 13px; line-height: 18px; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .cd-empty { padding: var(--space-5); text-align: center; color: var(--ink-muted); font-family: var(--font-sans); }
@@ -265,7 +283,7 @@ hr { border-color: var(--line); }
 .cd-methodlist-def { color: var(--ink-muted); font-size: 14px; }
 @media (max-width: 900px) { .cd-method-m { display: block; } }
 @media (max-width: 640px) { .post-content ul.cd-methodlist li { grid-template-columns: 1fr 40px; } .cd-methodlist-def { grid-column: 1 / -1; } }
-@media (max-width: 900px) { .cd-table--companies .cd-col-method { display: none; } .cd-table--companies .cd-col-company { width: 45%; } }
+@media (max-width: 900px) { .cd-table--companies .cd-col-method, .cd-table--companies .cd-col-role { display: none; } .cd-table--companies .cd-col-company { width: 45%; } }
 @media (max-width: 640px) { .cd-table--companies .cd-col-size, .cd-table--companies .cd-col-pathway, .cd-table--companies .cd-col-country { display: none; } .cd-table--companies .cd-col-company { width: 66%; } .cd-table--companies .cd-col-status { width: 34%; } .cd-filters select { max-width: 100%; flex: 1 1 45%; } .cd-tier { white-space: normal; } }
 
 /* — badges — */
@@ -496,6 +514,8 @@ body.cd-lightbox-open { overflow: hidden; }
 .cd-mx tbody tr:hover td { background-color: var(--surface-2); }
 .cd-mx tr.tot td { background-color: var(--surface-2); font-weight: 600; border-top: 1px solid var(--line); }
 .cd-mx .zero { color: var(--ink-muted); }
+.cd-mx td.en { color: var(--ink-muted); }
+.cd-pcard .grid .more { margin-top: 1px; }
 .cd-mx-note { font-family: var(--font-sans); font-size: 12.5px; line-height: 19px; color: var(--ink-muted); margin: var(--space-3) 0 0; max-width: none; display: flex; flex-wrap: wrap; gap: 2px var(--space-4); }
 .cd-mx-cards { display: none; }
 .cd-pcard { background: var(--surface-1); border: 1px solid var(--line); border-top: 4px solid var(--c); border-radius: var(--radius-md); margin: 0 0 var(--space-3); overflow: hidden; font-family: var(--font-sans); }

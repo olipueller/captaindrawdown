@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Independent carbon credit ratings agency combining satellite remote sensing, machine learning and field measurement to score project quality and deliver MRV, pricing and market intelligence data."
 url: "/directory/sylvera/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Sylvera: CDR enabling technology, United Kingdom | Captain Drawdown"
+seo_title: "Sylvera: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.sylvera.com/"
 company_linkedin: "https://www.linkedin.com/company/sylveracarbon/"
@@ -15,7 +15,8 @@ company_country: "United Kingdom"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Rating and insurance<br><small>Rates removal projects or insures their delivery.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.sylvera.com/" target="_blank" rel="noopener">https://www.sylvera.com/</a></td></tr>
@@ -23,7 +24,7 @@ company_country: "United Kingdom"
   <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>7 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -39,6 +40,7 @@ Sylvera is a UK-based carbon credit ratings and data platform that independently
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Rating and insurance ([source](https://www.sylvera.com/))
 - **2026-11-16** — News: Truecoco Ghana: We are pleased to announce that Truecoco Ghana, Tikobo One has been assigned a... ([source](https://www.linkedin.com/company/truecoco-ghana-ltd/#post-7443e0f8705d))
 - **2026-10-22** — News: Cool Effect Inc: Mitti Labs has received an 'A' rating from BeZero Carbon , placing the project in… ([source](https://www.linkedin.com/company/cool-effect-carbon-offset/#post-18ccff9e558e))
@@ -68,7 +70,6 @@ Sylvera is a UK-based carbon credit ratings and data platform that independently
 - **2026-08-04** — News: Sylvera: Alternate Wetting and Drying (AWD) reduces methane emissions and water consumption through ([source](https://www.linkedin.com/company/sylveracarbon/#post-d06eb1d1a2d7))
 - **2026-07-31** — News: Sylvera Launches First-Of-Its-Kind Open Carbon Data Project Backed By The Rockefeller Foundation… ([source](https://carbonherald.com/sylvera-launches-first-of-its-kind-open-carbon-data-project-backed-by-the-rockefeller-foundation-and-meta/?utm_source=rss&utm_medium=rss&utm_campaign=sylvera-launches-first-of-its-kind-open-carbon-data-project-backed-by-the-rockefeller-foundation-and-meta))
 - **2026-07-31** — News: Tera Carbon Pte Ltd: An exciting update as we focus on transparency and quality as an impact… ([source](https://www.linkedin.com/company/teracarbon/#post-9db35c156663))
-- **2026-07-30** — News: Ruuts: We are pleased to announce that ReMonte has been assigned a Sylvera Pre-Issuance Rating of… ([source](https://www.linkedin.com/company/ruutsnetwork/#post-9feb6a0bf41b))
 
 ---
 

@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Nonprofit policy advocacy, field-building, and regranting organization supporting carbon removal across all pathways; does not physically remove CO2."
 url: "/directory/carbon180/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Carbon180: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "Carbon180: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carbon180.org"
 company_linkedin: "https://www.linkedin.com/company/the-center-for-carbon-removal/"
@@ -15,7 +15,8 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>DAC, Afforestation, Enhanced Weathering</td></tr>
   <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
@@ -23,7 +24,7 @@ company_country: "United States"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/the-center-for-carbon-removal/" target="_blank" rel="noopener">the-center-for-carbon-removal</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Carbon180 is a Washington, D.C.-based nonprofit, nonpartisan climate NGO founded
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Research and field building ([source](https://carbon180.org))
 - **2026-11-22** — News: What Is Carbon Removal? | Carbon180 ([source](https://carbon180.org/what-is-carbon-removal/))
 - **2026-11-19** — News: Bipartisan Resilience: Carbon180 Secures $200M for Carbon Removal - BriefGlance.com ([source](https://briefglance.com/articles/bipartisan-resilience-carbon180-secures-200m-for-carbon-removal))

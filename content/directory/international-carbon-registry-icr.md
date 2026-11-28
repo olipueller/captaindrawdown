@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "ISO 14064-2-aligned carbon crediting program and digital registry platform for issuing, tracking, and retiring carbon credits (ICCs), with blockchain-based serialization."
 url: "/directory/international-carbon-registry-icr/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "International Carbon Registry (ICR): CDR enabling technology, Iceland | Captain Drawdown"
+seo_title: "International Carbon Registry (ICR): carbon removal services across pathways, Iceland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonregistry.com/"
 company_linkedin: "https://www.linkedin.com/company/international-carbon-registry/"
@@ -15,14 +15,15 @@ company_country: "Iceland"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>Iceland</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonregistry.com/" target="_blank" rel="noopener">https://www.carbonregistry.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/international-carbon-registry/" target="_blank" rel="noopener">international-carbon-registry</a></td></tr>
   <tr><th>Status</th><td>Active (score: 65/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ International Carbon Registry (ICR) is an Iceland-based ISO-aligned GHG program 
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Registry and standard ([source](https://www.carbonregistry.com/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate

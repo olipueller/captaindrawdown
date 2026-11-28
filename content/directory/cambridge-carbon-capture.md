@@ -4,8 +4,7 @@ layout: "single"
 type: "directory"
 description: "Two-stage ex-situ mineralisation process reacting magnesium hydroxide with CO2 from flue gas or DAC to form stable magnesium carbonate plus saleable mineral/metal co-products."
 url: "/directory/cambridge-carbon-capture/"
-pathway: "Mineralization"
-liveliness: "🟡 Moderate"
+closed: "true"
 seo_title: "Cambridge Carbon Capture: mineralization company, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.co2loc.com/"
@@ -13,26 +12,27 @@ company_country: "United Kingdom"
 ---
 
 
+<div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> According to a notice in The Gazette, the company entered creditors' voluntary liquidation on 3 June 2025, and KRE Corporate Recovery Limited was appointed as liquidators. (<a href="https://www.thegazette.co.uk/notice/4900649/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
+
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Secondary pathways</th><td>DAC</td></tr>
   <tr><th>Method</th><td>Mineral carbonation process<br><small>Runs a reactor process that turns CO2 and minerals into solid carbonate, not tied to one waste stream.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.co2loc.com/" target="_blank" rel="noopener">https://www.co2loc.com/</a></td></tr>
-  <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Status</th><td>Closed (3 June 2025)</td></tr>
 </table>
 
 ## About
 
 Cambridge Carbon Capture Ltd was a UK startup developing the CO2LOC process, a two-stage ex-situ mineralisation technology reacting magnesium hydroxide with CO2 to produce magnesium carbonate for industrial and construction uses. The company entered creditors' voluntary liquidation on 3 June 2025, with KRE Corporate Recovery Limited appointed as liquidators.
 
-![Cambridge Carbon Capture website](/screenshots/cambridge-carbon-capture.png)
-
 
 
 ## History
 
+- **2026-11-28** — Marked as closed: According to a notice in The Gazette, the company entered creditors' voluntary liquidation on 3 June 2025, and KRE… ([source](https://www.thegazette.co.uk/notice/4900649/))
 - **2026-11-28** — Method set to Mineral carbonation process ([source](https://www.co2loc.com/))
 - **2026-05-01** — Status Likely Dead → Moderate
 - **2026-04-19** — Classified as Mineralization, supplier, 🔴 Likely Dead ([source](https://www.thegazette.co.uk/notice/4900649/))

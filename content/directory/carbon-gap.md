@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Non-profit advocacy and research NGO that shapes EU and national CDR policy, produces policy trackers, funding databases, and country readiness assessments — it does not physically remove CO2."
 url: "/directory/carbon-gap/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Carbon Gap: CDR enabling technology, United Kingdom | Captain Drawdown"
+seo_title: "Carbon Gap: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carbongap.org/"
 company_linkedin: "https://www.linkedin.com/company/carbongap/"
@@ -15,7 +15,8 @@ company_country: "United Kingdom"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://carbongap.org/" target="_blank" rel="noopener">https://carbongap.org/</a></td></tr>
@@ -23,7 +24,7 @@ company_country: "United Kingdom"
   <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>2 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -39,6 +40,7 @@ Carbon Gap is Europe's leading carbon dioxide removal (CDR) advocacy and researc
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Research and field building ([source](https://carbongap.org/))
 - **2026-11-26** — News: Carbon Gap | 1 like | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:share:7531715900069302273/))
 - **2026-11-24** — News: NEW social media visual (93).pdf | Carbon Gap ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7530930473812918273/))
@@ -68,7 +70,6 @@ Carbon Gap is Europe's leading carbon dioxide removal (CDR) advocacy and researc
 - **2026-10-07** — News: At the recent Carbon Removal Policy Summit, Carbon Gap presented their new Policy Levers Library. T ([source](https://www.linkedin.com/feed/update/urn:li:share:7513517834539528193/))
 - **2026-10-07** — News: Policy Summit takeaways: Carbon dioxide infrastructure and project deployment | Carbon Gap ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7513522101421772801/))
 - **2026-10-06** — News: Let that sink in: the Carbon Gap CDR recap | Carbon Gap ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7512870406601457664/))
-- **2026-10-06** — News: ETS_1 | Carbon Gap ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7513153587837812737/))
 
 ---
 

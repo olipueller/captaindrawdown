@@ -14,12 +14,13 @@ company_linkedin: "https://www.linkedin.com/company/salient-doc/"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Method</th><td>Direct ocean removal<br><small>Strips CO2 from seawater, mostly by electrochemistry, so the water takes up CO2 from the air again.</small></td></tr>
   <tr><th>Country</th><td>Unknown</td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/salient-doc/" target="_blank" rel="noopener">salient-doc</a></td></tr>
   <tr><th>Status</th><td>Active (score: 70/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About

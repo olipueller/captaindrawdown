@@ -6,7 +6,7 @@ description: "Designs and manufactures containerized pyrolysis reactors (Biochar
 url: "/directory/arti/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "ARTi: biochar company, United States | Captain Drawdown"
+seo_title: "ARTi: biochar equipment and inputs, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.arti.com/"
 company_linkedin: "https://www.linkedin.com/company/arti-advanced-renewable-technology-international/"
@@ -16,13 +16,14 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.arti.com/" target="_blank" rel="noopener">https://www.arti.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/arti-advanced-renewable-technology-international/" target="_blank" rel="noopener">arti-advanced-renewable-technology-international</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ ARTi (Advanced Renewable Technology International) is a U.S.-based biochar compa
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.arti.com/))
 - **2026-11-15** — News: ARTi: Pyronexus Licenses ARTi Pyrolysis Technology Pyronexus Announces Licensing of ARTi's... ([source](https://www.linkedin.com/company/arti-advanced-renewable-technology-international/#post-1fdef19de7b6))
 - **2026-07-24** — News: ARTi: Pyronexus Licenses ARTi Pyrolysis Technology Pyronexus Announces Licensing of ARTi's… ([source](https://www.linkedin.com/company/advanced-renewable-technology-international-inc-artichar-/#post-1fdef19de7b6))

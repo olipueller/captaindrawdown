@@ -6,7 +6,7 @@ description: "Indirectly heated electric calciner that separates pure CO2 from l
 url: "/directory/leilaccalix/"
 pathway: "DAC"
 liveliness: "🟢 Active"
-seo_title: "Leilac/Calix: direct air capture as a side business, Australia | Captain Drawdown"
+seo_title: "Leilac/Calix: direct air capture equipment and inputs, Australia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.leilac.com/"
 company_linkedin: "https://www.linkedin.com/company/leilac/"
@@ -16,14 +16,15 @@ company_country: "Australia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
   <tr><th>Method</th><td>Sorbents and components<br><small>Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://www.leilac.com/" target="_blank" rel="noopener">https://www.leilac.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/leilac/" target="_blank" rel="noopener">leilac</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About

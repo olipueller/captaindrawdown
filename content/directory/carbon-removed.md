@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Web/API marketplace that resells CDR credits from a curated set of supplier partners to retail and developer customers."
 url: "/directory/carbon-removed/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Carbon Removed: CDR enabling technology, Switzerland | Captain Drawdown"
+seo_title: "Carbon Removed: carbon removal services across pathways, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carbonremoved.com"
 company_linkedin: "https://www.linkedin.com/company/carbon-removed/"
@@ -15,14 +15,15 @@ company_country: "Switzerland"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://carbonremoved.com" target="_blank" rel="noopener">https://carbonremoved.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-removed/" target="_blank" rel="noopener">carbon-removed</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Carbon Removed is a B2C/B2B carbon removal marketplace operated by Climacrux Gmb
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://carbonremoved.com))
 - **2026-11-16** — News: UN climate talks hear calls for efforts to remove carbon directly from the atmosphere ([source](https://www.irishexaminer.com/world/arid-41938098.html))
 - **2026-11-16** — News: Efforts to suck carbon directly from atmosphere championed at UN climate talks | Cop31 | The... ([source](https://www.theguardian.com/environment/2026/nov/16/cop31-carbon-un-climate-talks))

@@ -5,7 +5,7 @@ url: "/directory/history/"
 data_as_of: "2026-11-28"
 ---
 
-_Last refreshed 2026-11-28; updated monthly. Every chart on this page is computed from my [CDR Company Directory](/directory/), the 1,062 published companies across 8 pathways, and carries a 'Created' stamp in its bottom-right corner with the sampling date._
+_Last refreshed 2026-11-28; updated monthly. Every chart on this page is computed from my [CDR Company Directory](/directory/), the 1,062 published companies across 9 pathways, and carries a 'Created' stamp in its bottom-right corner with the sampling date._
 
 > I maintain this database from public signals (LinkedIn, WHOIS, news, registries, the CDR Researcher Census). Numbers are estimates and the classification is automated; the [Directory](/directory/) has the per-company evidence. Corrections: [info@carbon-drawdown.de](mailto:info@carbon-drawdown.de).
 
@@ -33,7 +33,7 @@ Scientific works per year that have the pathway as their subject, from my [CDR R
 
 ![Works per year by pathway since 2010](/charts/pathways/all-works-per-year.png)
 
-_The census and the company directory share seven pathways: DAC, BECCS, enhanced weathering, ocean CDR, biochar, mineralization and biomass burial. Only the census has CDR in general (work on removal across methods). Only the directory has enabling tech (companies that serve the others)._
+_The census and the company directory share eight pathways: DAC, BECCS, enhanced weathering, ocean CDR, biochar, mineralization, biomass burial and CDR in general. In the census, CDR in general is work on removal across methods; in the directory it is the enabling companies that serve several pathways._
 
 ## Companies and staff per country
 

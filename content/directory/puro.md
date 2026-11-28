@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Operates the Puro Standard methodology framework and Puro Registry that certify and track engineered CDR projects, issuing tradable CORC credits purchased and retired by corporate buyers."
 url: "/directory/puro/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Puro: CDR enabling technology, Finland | Captain Drawdown"
+seo_title: "Puro: carbon removal services across pathways, Finland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://puro.earth/"
 company_linkedin: "https://www.linkedin.com/company/puro-earth/"
@@ -15,7 +15,8 @@ company_country: "Finland"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>Finland</td></tr>
   <tr><th>Website</th><td><a href="https://puro.earth/" target="_blank" rel="noopener">https://puro.earth/</a></td></tr>
@@ -23,7 +24,7 @@ company_country: "Finland"
   <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>4 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -39,6 +40,7 @@ Puro.earth is a Finland-based carbon removal standard and registry, majority-own
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Registry and standard ([source](https://puro.earth/))
 - **2026-11-28** — News: https://Puro.earth has certified and issued 280,449 CO2 Removal Certificates (CORCs) for a carbon... ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3n3exo3igy22n))
 - **2026-11-28** — News: This carbon marketplace says that common emissions from economy air travel are 115 CO2 per hour.... ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3n3dfvnzbu22n))
@@ -68,7 +70,6 @@ Puro.earth is a Finland-based carbon removal standard and registry, majority-own
 - **2026-11-17** — News: Dark Earth - ARS facility - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/dark-earth-ars-facility/))
 - **2026-11-17** — News: CDRexperts: How close is mineral carbonation (MC) to commercial-scale carbon removal? We checked... ([source](https://www.linkedin.com/company/cdrexperts/#post-b6a69920a794))
 - **2026-11-17** — News: CO2-Sync: https://lnkd.in/grH_sxNf A major milestone for CO2-Sync, Carbo-FORCE—and what we believe... ([source](https://www.linkedin.com/company/co2-sync/#post-7cdf002df5be))
-- **2026-11-16** — News: Crystaltrade: 10,575 CORCs Issued: Another Milestone for Truecoco Ghana Ltd The seventh monitoring... ([source](https://www.linkedin.com/company/crystalchain/#post-89c2b62f7611))
 
 ---
 

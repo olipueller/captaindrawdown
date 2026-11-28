@@ -6,7 +6,7 @@ description: "Designs and sells biomass gasification/pyrolysis equipment that pr
 url: "/directory/viktor-gbv/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
-seo_title: "Viktor G.BV: biochar as a side business, Belgium | Captain Drawdown"
+seo_title: "Viktor G.BV: biochar equipment and inputs, Belgium | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.viktorgoesgreen.be/"
 company_linkedin: "https://www.linkedin.com/company/viktor-goes-green.be/"
@@ -16,6 +16,7 @@ company_country: "Belgium"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
@@ -23,7 +24,7 @@ company_country: "Belgium"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/viktor-goes-green.be/" target="_blank" rel="noopener">viktor-goes-green.be</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About

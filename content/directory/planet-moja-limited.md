@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Carbon credit broker/curator offering portfolios of verified avoidance and removal credits, with a focus on projects in Kenya and East Africa."
 url: "/directory/planet-moja-limited/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟡 Moderate"
-seo_title: "Planet Moja Limited: CDR enabling technology, United Kingdom | Captain Drawdown"
+seo_title: "Planet Moja Limited: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://planetmoja.com/"
 company_linkedin: "https://www.linkedin.com/company/planet-moja/"
@@ -15,14 +15,15 @@ company_country: "United Kingdom"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://planetmoja.com/" target="_blank" rel="noopener">https://planetmoja.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/planet-moja/" target="_blank" rel="noopener">planet-moja</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Planet Moja is a UK-based carbon credit portfolio curator and broker with a rese
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://planetmoja.com/))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://planetmoja.com/))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/marketplace/planet-moja-limited))

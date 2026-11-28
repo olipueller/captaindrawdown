@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Operates a carbon credit exchange, auction house, and project marketplace for voluntary carbon credits (including carbon removals contracts) and environmental commodities."
 url: "/directory/climate-impact-x/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Climate Impact X: CDR enabling technology, Singapore | Captain Drawdown"
+seo_title: "Climate Impact X: carbon removal services across pathways, Singapore | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.climateimpactx.com/"
 company_country: "Singapore"
@@ -14,12 +14,13 @@ company_country: "Singapore"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
   <tr><th>Website</th><td><a href="https://www.climateimpactx.com/" target="_blank" rel="noopener">https://www.climateimpactx.com/</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -32,6 +33,7 @@ Climate Impact X (CIX) is a Singapore-headquartered global carbon exchange and m
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.climateimpactx.com/))
 - **2026-09-15** — Status Moderate → Active
 - **2026-08-27** — News: Climate Impact X, Carbonplace To Merge As Carbon Markets Seek Greater Scale - Carbon Herald ([source](https://carbonherald.com/climate-impact-x-and-carbonplace-to-merge-as-carbon-markets-seek-greater-scale/))

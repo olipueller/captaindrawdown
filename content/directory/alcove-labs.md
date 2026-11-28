@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "SaaS platform for carbon credit inventory management, dMRV data pipelines, and registry/marketplace integrations serving CDR project developers."
 url: "/directory/alcove-labs/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Alcove Labs: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "Alcove Labs: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.alcove.io/"
 company_linkedin: "https://www.linkedin.com/company/alcove-io/"
@@ -15,14 +15,15 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Software and data<br><small>Software, data or analytics for the removal market that is not MRV.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.alcove.io/" target="_blank" rel="noopener">https://www.alcove.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/alcove-io/" target="_blank" rel="noopener">alcove-io</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Alcove (alcove.io) is a New York-based software company building inventory manag
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Software and data ([source](https://www.alcove.io/))
 - **2026-08-30** — News: Alcove Labs: We’re proud to support the next generation of carbon crediting. Today Puro.earth launc ([source](https://www.linkedin.com/company/alcove-io/#post-0ac1dfdea5ab))
 - **2026-08-23** — News: Alcove Labs: Huge milestone for mCDR: Puro.earth just approved the MCFS methodology! Alcove is… ([source](https://www.linkedin.com/company/alcove-io/#post-c1366e1c486f))

@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Curated CDR marketplace and brokerage with proprietary 100+ point project vetting, live pricing/availability data, and offtake structuring — not itself a removal operator."
 url: "/directory/supercritical/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Supercritical: CDR enabling technology, United Kingdom | Captain Drawdown"
+seo_title: "Supercritical: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.gosupercritical.com/"
 company_linkedin: "https://www.linkedin.com/company/gosupercritical/"
@@ -15,7 +15,8 @@ company_country: "United Kingdom"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
@@ -24,7 +25,7 @@ company_country: "United Kingdom"
   <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>5 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -40,6 +41,7 @@ Supercritical is a London-based carbon removal marketplace that sources, vets, a
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.gosupercritical.com/))
 - **2026-11-25** — News: Einer der IPCC-Hauptautoren für CO2-Entnahme vergleicht #CDR Methoden mit Kernfusion und rät von... ([source](https://bsky.app/profile/twixscherer.bsky.social/post/3n34nfodnrs26))
 - **2026-11-22** — News: Arbor: Last month, the turbine inside ATLAS, our 1 MW pilot system, ran at supercritical... ([source](https://www.linkedin.com/company/arborenergy/#post-651bad31fd94))
@@ -69,7 +71,6 @@ Supercritical is a London-based carbon removal marketplace that sources, vets, a
 - **2026-09-18** — News: Exomad Green and Carbonfuture Expand Long-Term Supply as Buyers Prioritize Proven Delivery ([source](https://www.exomadgreen.com/post/exomad-green-and-carbonfuture-expand-long-term-supply-as-buyers-prioritize-proven-delivery))
 - **2026-09-15** — News: Supercritical and Indian Developers Expand Offtake Agreements Amid Tightening High-Quality Biochar… ([source](https://biochartoday.com/news/supercritical-and-indian-developers-expand-offtake-agreements-amid-tightening-high-quality-biochar-supply/?utm_source=bluesky&utm_medium=jetpack_social))
 - **2026-09-14** — News: Biochar Demand Hits 2.99 Million Tonnes: Can Corporate Buyers Trigger a Supply Crunch? • Carbon… ([source](https://carboncredits.com/biochar-demand-hits-2-99-million-tonnes-can-corporate-buyers-trigger-a-supply-crunch/))
-- **2026-09-11** — News: Bad news for the anti-CDR activists as direct air capture (DAC) trailblazer Climeworks has unlocked ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mvapxmnl3c2n))
 
 ---
 

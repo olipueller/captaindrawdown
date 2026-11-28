@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Independent nonprofit R&D lab that researches, pilots, and supports scaling of novel/neglected CDR and super-pollutant mitigation approaches (BiCRS, ex-situ mineralization, HFC recovery, methane…"
 url: "/directory/carbon-containment-lab/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Carbon Containment Lab: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "Carbon Containment Lab: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carboncontainmentlab.org/"
 company_linkedin: "https://www.linkedin.com/company/carbon-containment-lab/"
@@ -15,7 +15,8 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Biomass Burial, Mineralization, BECCS</td></tr>
   <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
@@ -24,7 +25,7 @@ company_country: "United States"
   <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>2 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -40,6 +41,7 @@ Carbon Containment Lab is a 501(c)(3) climate nonprofit supporting the design, t
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Research and field building ([source](https://carboncontainmentlab.org/))
 - **2026-11-02** — News: Carbon Containment Lab: Ready for development and destruction! After a multi-year process, we are… ([source](https://www.linkedin.com/company/carbon-containment-lab/#post-7212b2be185d))
 - **2026-08-29** — News: Carbon Containment Lab: The cheapest carbon removal in the West may already be sitting in slash… ([source](https://www.linkedin.com/company/carbon-containment-lab/#post-cab788ab529b))

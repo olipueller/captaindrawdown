@@ -16,14 +16,15 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Secondary pathways</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
+  <tr><th>Method</th><td>Project developer<br><small>Develops BECCS projects at plants it does not own or that are not built yet, and plans to sell the removals.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.svanteinc.com/" target="_blank" rel="noopener">https://www.svanteinc.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/svantesolutions/" target="_blank" rel="noopener">svantesolutions</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -39,6 +40,7 @@ Svante is a Vancouver, BC-based carbon capture and removal technology company. I
 
 ## History
 
+- **2026-11-28** — Method set to Project developer ([source](https://www.svanteinc.com/press-releases/svante-acquires-carbon-dioxide-removal-project-developer-carbon-alpha-corp/))
 - **2026-11-28** — Method set to Capture technology and project development ([source](https://www.svanteinc.com/))
 - **2026-10-07** — News: Svante/Carbon Alpha: Canada is helping to grow the global carbon removal market. The country just… ([source](https://www.linkedin.com/company/svantesolutions/#post-b4099899cd0c))
 - **2026-09-15** — Status Moderate → Active ([source](https://carboncredits.com/svante-buys-carbon-alpha-to-scale-canadas-cdr-hub/))
@@ -68,7 +70,6 @@ Svante is a Vancouver, BC-based carbon capture and removal technology company. I
 - **2026-04-18** — Added to the directory ([source](https://www.gasworld.com/story/microsoft-signs-15-year-beccs-credit-deal-in-canada/2244832.article/))
 - **2026-04-19** — Status Active → Moderate ([source](https://carboncredits.com/svante-buys-carbon-alpha-to-scale-canadas-cdr-hub/))
 - **2026-04-18** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.businesswire.com/news/home/20260304605629/en/Svante-Acquires-Carbon-Dioxide-Removal-Project-Developer-Carbon-Alpha-Corp.))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

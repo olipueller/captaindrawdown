@@ -6,7 +6,7 @@ description: "Manufactures pyrolysis equipment and operates a Puro.earth-certifi
 url: "/directory/jiaxing-tongao-technologyclimate-future/"
 pathway: "Biochar"
 liveliness: "🟠 Suspect"
-seo_title: "Jiaxing Tongao Technology/Climate Future: biochar company, China | Captain Drawdown"
+seo_title: "Jiaxing Tongao Technology/Climate Future: biochar equipment and inputs, China | Captain Drawdown"
 lastmod: "2026-11-28"
 company_country: "China"
 ---
@@ -14,11 +14,12 @@ company_country: "China"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Status</th><td>Suspect (score: 40/100)</td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -29,6 +30,7 @@ Jiaxing Tongao Environmental Technology Co. Ltd. (part of Zhejiang Tongao Group)
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment
 - **2026-07-15** — Status Moderate → Suspect ([source](https://carbonherald.com/stack-carbon-to-develop-the-first-large-scale-biochar-facility-in-uganda/))
 - **2026-05-01** — Status Active → Moderate ([source](https://carbonherald.com/stack-carbon-to-develop-the-first-large-scale-biochar-facility-in-uganda/))

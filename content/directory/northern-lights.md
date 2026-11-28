@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Offshore geological CO2 storage service (transport by ship + pipeline + injection 2,600 m under North Sea seabed into the Aurora reservoir), used by BECCS and industrial CCS customers across Europe."
 url: "/directory/northern-lights/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Northern Lights: CDR enabling technology, Norway | Captain Drawdown"
+seo_title: "Northern Lights: carbon removal services across pathways, Norway | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://norlights.com"
 company_linkedin: "https://www.linkedin.com/company/northern-lights-jv/"
@@ -15,7 +15,8 @@ company_country: "Norway"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
   <tr><th>Method</th><td>CO2 transport and storage<br><small>Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</small></td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
@@ -23,7 +24,7 @@ company_country: "Norway"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/northern-lights-jv/" target="_blank" rel="noopener">northern-lights-jv</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>division</td></tr>
+  <tr><th>Carbon removal is</th><td>division of a larger company</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Northern Lights is a joint venture equally owned by Equinor, Shell, and TotalEne
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Pathway changed from BECCS to Enabling Tech; Method set to CO2 transport and storage ([source](https://norlights.com))
 - **2026-11-21** — News: Climate pathways lean on carbon storage the record disputes ([source](https://streamlinefeed.co.ke/news/climate-pathways-lean-on-carbon-storage-the-record-disputes))
 - **2026-10-29** — News: Northern Lights: The European CCS market continues to progress Last week, Sweden announced SEK ([source](https://www.linkedin.com/company/northern-lights-jv/#post-f1f230625716))
@@ -65,7 +67,6 @@ Northern Lights is a joint venture equally owned by Equinor, Shell, and TotalEne
 - **2026-06-04** — News: MISC And K LINE Secure Second Northern Lights Charter For CO2 Carrier ([source](https://carbonherald.com/misc-and-k-line-secure-second-northern-lights-charter-for-co2-carrier/?utm_source=rss&utm_medium=rss&utm_campaign=misc-and-k-line-secure-second-northern-lights-charter-for-co2-carrier))
 - **2026-04-24** — News: #carbonremoval #cdr #northernlights #ccs #beccs #corcs | Puro.earth ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7453428210014425088/))
 - **2026-04-24** — News: Northern Lights Expands CO2 Shipping Fleet With Third Carrier https://carbonherald.com/northern-lig ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mk7yeghxky2u))
-- **2026-04-24** — News: The pivot: buyers needing hard-to-abate residual tonnes are routing around the cracked layer.… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mk7qslll7d2u))
 
 ---
 

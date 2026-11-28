@@ -6,7 +6,7 @@ description: "Integrated superheated-steam drying plus pyrolysis at 650°C that 
 url: "/directory/aquagreen/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "AquaGreen: biochar company, Denmark | Captain Drawdown"
+seo_title: "AquaGreen: biochar equipment and inputs, Denmark | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://aquagreen.dk/"
 company_linkedin: "https://www.linkedin.com/company/aquagreenaps/"
@@ -16,13 +16,14 @@ company_country: "Denmark"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Website</th><td><a href="https://aquagreen.dk/" target="_blank" rel="noopener">https://aquagreen.dk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aquagreenaps/" target="_blank" rel="noopener">aquagreenaps</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ AquaGreen is a Danish cleantech company that develops and sells HECLA® integrat
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://aquagreen.dk/))
 - **2026-11-25** — News: AquaGreen: One plant. Three test settings. Data the whole sector can use. Yesterday at the… ([source](https://www.linkedin.com/company/aquagreenaps/#post-91a491a9115f))
 - **2026-10-18** — News: AquaGreen: The disc in these slides is concrete. The black plaque next to it is a composite. Both… ([source](https://www.linkedin.com/company/aquagreenaps/#post-e89b0b70d9fa))

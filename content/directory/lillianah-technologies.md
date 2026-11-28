@@ -6,7 +6,7 @@ description: "Cultivates native diatoms in photobioreactors and releases them in
 url: "/directory/lillianah-technologies/"
 pathway: "Ocean CDR"
 liveliness: "🟠 Suspect"
-seo_title: "Lillianah Technologies: ocean CDR company, United States | Captain Drawdown"
+seo_title: "Lillianah Technologies: ocean CDR as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.lillianah.com/"
 company_linkedin: "https://www.linkedin.com/company/lillianah-technologies/"
@@ -16,13 +16,14 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Method</th><td>Ocean fertilisation<br><small>Adds nutrients such as iron so that plankton growth carries carbon to depth.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.lillianah.com/" target="_blank" rel="noopener">https://www.lillianah.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/lillianah-technologies/" target="_blank" rel="noopener">lillianah-technologies</a></td></tr>
   <tr><th>Status</th><td>Suspect (score: 40/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Lillianah Technologies is a Houston-based ocean CDR startup that cultivates nati
 
 ## History
 
+- **2026-11-28** — Focus set to side business: No named project or registry entry in the text read; the website describes self-manufactured photobioreactors… ([source](https://www.lillianah.com/buy-carbon-contact))
 - **2026-11-28** — Method set to Ocean fertilisation ([source](https://www.lillianah.com/))
 - **2026-11-15** — Status Active → Suspect ([source](registry_activity))
 - **2026-05-01** — Status Moderate → Active ([source](registry_activity))

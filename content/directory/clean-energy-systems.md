@@ -16,14 +16,15 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
+  <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.cleanenergysystems.com/" target="_blank" rel="noopener">https://www.cleanenergysystems.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/parimal-clean-energy-systems/" target="_blank" rel="noopener">parimal-clean-energy-systems</a></td></tr>
   <tr><th>Status</th><td>Active (score: 70/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Clean Energy Systems develops patented oxy-fuel combustion systems derived from 
 
 ## History
 
+- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://globalenergynetwork.net/news-item/schlumberger-new-energy-chevron-and-microsoft-develop-bioenergy-project/))
 - **2026-11-28** — Method set to Capture technology and project development ([source](https://www.cleanenergysystems.com/))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://globalenergynetwork.net/news-item/schlumberger-new-energy-chevron-and-microsoft-develop-bioenergy-project/))
 - **2026-07-24** — News: Clean Energy Systems: ZEUS Agreement Signed at Energy Asia 2025, Accelerating Pathway to… ([source](https://www.linkedin.com/company/clean-energy-systems-inc./#post-ff04be7e8dda))

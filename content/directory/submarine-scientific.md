@@ -6,7 +6,7 @@ description: "Marine science consultancy providing MRV, modeling, and environmen
 url: "/directory/submarine-scientific/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
-seo_title: "Submarine Scientific: ocean CDR ecosystem company, Canada | Captain Drawdown"
+seo_title: "Submarine Scientific: ocean CDR services, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.submarine.earth"
 company_linkedin: "https://www.linkedin.com/company/submarinescientific/"
@@ -16,15 +16,16 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.submarine.earth" target="_blank" rel="noopener">https://www.submarine.earth</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/submarinescientific/" target="_blank" rel="noopener">submarinescientific</a></td></tr>
   <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About

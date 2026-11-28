@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Carbon credit reseller and climate strategy consultancy selling nature-based offsets (Plan Vivo tree planting, biochar) to Swedish corporates."
 url: "/directory/zeromission-ab/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "ZeroMission AB: CDR enabling technology, Sweden | Captain Drawdown"
+seo_title: "ZeroMission AB: carbon removal services across pathways, Sweden | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://zeromission.se/"
 company_linkedin: "https://www.linkedin.com/company/zeromission-ab/"
@@ -15,7 +15,8 @@ company_country: "Sweden"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation, Biochar</td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
@@ -23,7 +24,7 @@ company_country: "Sweden"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/zeromission-ab/" target="_blank" rel="noopener">zeromission-ab</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ ZeroMission AB is a Stockholm-based climate strategy consultancy and carbon cred
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://zeromission.se/))
 - **2026-08-21** — News: ZeroMission AB: New quality milestone for Plan Vivo on the voluntary carbon market Plan Vivo , a… ([source](https://www.linkedin.com/company/zeromission-ab/#post-9de7ac65cb33))
 - **2026-08-14** — News: ZeroMission AB: Historiskt genombrott för klimatfinansiering då ZeroMission var på plats i Zürich ([source](https://www.linkedin.com/company/zeromission-ab/#post-22104a233d8f))

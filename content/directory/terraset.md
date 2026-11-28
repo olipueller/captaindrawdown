@@ -4,20 +4,21 @@ layout: "single"
 type: "directory"
 description: "Nonprofit that pools tax-deductible donations into pre-purchases of durable carbon removal from early-stage suppliers, and runs a revolving fund that recycles the money."
 url: "/directory/terraset/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟡 Moderate"
-seo_title: "Terraset: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "Terraset: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_country: "United States"
 ---
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -28,6 +29,7 @@ Terraset is a US 501(c)(3) nonprofit founded in October 2022 by Alex Roetter and
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Finance and investment
 - **2026-11-28** — News: PlantVillage+: Big news: We're partnering with PlantVillage+ to scale community-owned biochar... ([source](https://www.linkedin.com/company/carbon4good.net/#post-7a6a8c263423))
 - **2026-11-26** — News: US non-profit, agri-tech company partner to scale African biochar ([source](https://www.qcintel.com/carbon/article/us-non-profit-agri-tech-company-partner-to-scale-african-biochar-78205.html))

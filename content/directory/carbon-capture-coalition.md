@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "A US policy advocacy coalition of companies, unions, and NGOs that lobbies for federal policy and tax-credit support (notably 45Q) for carbon capture, removal, transport, and storage — it does not…"
 url: "/directory/carbon-capture-coalition/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Carbon Capture Coalition: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "Carbon Capture Coalition: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carboncapturecoalition.org/"
 company_linkedin: "https://www.linkedin.com/company/carbon-capture-coalition/"
@@ -14,8 +14,11 @@ company_country: "United States"
 ---
 
 
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The coalition's policy advocacy for direct air capture and permanent geologic storage supports carbon removal; its advocacy for capture at fossil power and industrial facilities and for CO2 use in enhanced oil recovery does not count as removal.</p></div>
+
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>DAC</td></tr>
   <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
@@ -23,7 +26,7 @@ company_country: "United States"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-capture-coalition/" target="_blank" rel="noopener">carbon-capture-coalition</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +39,7 @@ The Carbon Capture Coalition is a US nonpartisan policy advocacy coalition conve
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Research and field building ([source](https://carboncapturecoalition.org/))
 - **2026-11-24** — News: Carbon Capture Coalition Submits Class VI Permitting Reform Proposals To EPA ([source](https://carbonherald.com/carbon-capture-coalition-submits-class-vi-permitting-reform-proposals-to-epa/?utm_source=rss&utm_medium=rss&utm_campaign=carbon-capture-coalition-submits-class-vi-permitting-reform-proposals-to-epa))
 - **2026-11-10** — News: Carbon Capture Coalition: Class VI Primacy Updates The U.S. EPA's proposed approval of Class VI... ([source](https://www.linkedin.com/company/carbon-capture-coalition/#post-61161a97ab21))

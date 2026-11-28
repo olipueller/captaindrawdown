@@ -6,7 +6,7 @@ description: "Manufactures continuous-process pyrolysis machines (B3/B5) that co
 url: "/directory/applied-gaia/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "Applied Gaia: biochar company, United States | Captain Drawdown"
+seo_title: "Applied Gaia: biochar equipment and inputs, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://appliedgaia.com/"
 company_linkedin: "https://www.linkedin.com/company/appliedgaia-corporation/"
@@ -16,13 +16,14 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://appliedgaia.com/" target="_blank" rel="noopener">https://appliedgaia.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/appliedgaia-corporation/" target="_blank" rel="noopener">appliedgaia-corporation</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Applied Gaia Corporation is a Houston, Texas-based pyrolysis technology manufact
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://appliedgaia.com/))
 - **2026-11-15** — Status Likely Dead → Active ([source](https://greentownlabs.com/members/applied-gaia/))
 - **2026-11-02** — News: Applied Gaia: Biochar is a shovel-ready climate solution, but regulatory frameworks were built for… ([source](https://www.linkedin.com/company/appliedgaia-corporation/#post-b467342fc1b5))

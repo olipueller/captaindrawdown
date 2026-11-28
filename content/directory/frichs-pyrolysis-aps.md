@@ -6,7 +6,7 @@ description: "Designs and supplies patented flash pyrolysis reactors that conver
 url: "/directory/frichs-pyrolysis-aps/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "Frichs Pyrolysis Aps: biochar company, Denmark | Captain Drawdown"
+seo_title: "Frichs Pyrolysis Aps: biochar equipment and inputs, Denmark | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://frichs-pyrolysis.com/"
 company_linkedin: "https://www.linkedin.com/company/frichs-pyrolysis/"
@@ -16,6 +16,7 @@ company_country: "Denmark"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
@@ -23,7 +24,7 @@ company_country: "Denmark"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/frichs-pyrolysis/" target="_blank" rel="noopener">frichs-pyrolysis</a></td></tr>
   <tr><th>Status</th><td>Active (score: 65/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Frichs Pyrolysis ApS is a Danish development company based in Horsens that build
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://frichs-pyrolysis.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://energywatch.com/EnergyNews/Utilities/article18369276.ece))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://frichs-pyrolysis.com/))

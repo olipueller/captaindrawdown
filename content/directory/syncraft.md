@@ -6,7 +6,7 @@ description: "Syncraft designs and builds wood-gasification \"reverse power plan
 url: "/directory/syncraft/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "Syncraft: biochar company, Austria | Captain Drawdown"
+seo_title: "Syncraft: biochar equipment and inputs, Austria | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.syncraft.at/en/"
 company_linkedin: "https://www.linkedin.com/company/syncraft/"
@@ -16,6 +16,7 @@ company_country: "Austria"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
@@ -25,7 +26,7 @@ company_country: "Austria"
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>8 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
   <tr><th>CDI Portfolio</th><td>yes</td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -41,6 +42,7 @@ Syncraft is an Austrian high-tech company based in Schwaz, Tyrol that builds pat
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.syncraft.at/en/))
 - **2026-11-26** — News: SYNCRAFT | 13 likes | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7531658164530913280/))
 - **2026-11-20** — News: SYNCRAFT | 15 likes · 1 comment | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:share:7529516538740224000/))
@@ -70,7 +72,6 @@ Syncraft is an Austrian high-tech company based in Schwaz, Tyrol that builds pat
 - **2026-07-08** — News: #teamsyncraft #gemeinsamen #syncraft #teamsyncraft #dienstjubiläum #10jahre | SYNCRAFT ([source](https://www.linkedin.com/feed/update/urn:li:share:7480280849477799936/))
 - **2026-06-24** — News: #biocharsummit2026 #biochar #carbonremoval #syncraft #reversepowerplant #gänserndorf #networking… ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7473362437627453440/))
 - **2026-06-24** — News: #syncraft #biochar #ebc #carbonremoval #kreislaufwirtschaft #energiewende #biokohle | SYNCRAFT ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7475467721971974144/))
-- **2026-06-04** — News: #teamsyncraft #teamsyncraft #teamsyncraft #teamsyncraft | SYNCRAFT ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7467960335140950016/))
 
 ---
 

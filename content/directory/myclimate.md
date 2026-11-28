@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Non-profit carbon offset project developer and retailer; CDR portfolio consists of biochar (coffee cultivation in Colombia), reforestation and peatland rewetting projects certified under Gold…"
 url: "/directory/myclimate/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "myclimate: CDR enabling technology, Switzerland | Captain Drawdown"
+seo_title: "myclimate: carbon removal services across pathways, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.myclimate.org/"
 company_linkedin: "https://www.linkedin.com/company/myclimate/"
@@ -15,7 +15,8 @@ company_country: "Switzerland"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation, Biochar</td></tr>
   <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
@@ -23,7 +24,7 @@ company_country: "Switzerland"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/myclimate/" target="_blank" rel="noopener">myclimate</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ myclimate is a Swiss non-profit climate protection foundation, spun out of ETH Z
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Pathway changed from Biochar to Enabling Tech; Method set to Advisory and project development ([source](https://www.myclimate.org/))
 - **2026-09-02** — News: myclimate: Ab dem 1. Januar 2027 müssen Anbieter von Flugreisen die CO2e-Emissionen für alle Flüge… ([source](https://www.linkedin.com/company/myclimate---the-climate-protection-partnership/#post-6277207a263e))
 - **2026-08-28** — News: Terra Preta (Cotierra): Big milestone for the team! We’ve officially delivered our first 1,200… ([source](https://www.linkedin.com/company/terra-preta-carbon/#post-9a60c45d1c2c))

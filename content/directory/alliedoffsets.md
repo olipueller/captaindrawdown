@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Runs a carbon market data platform that tracks voluntary carbon market projects, prices and buyers (including CDR), and publishes market reports and an AO500 price index."
 url: "/directory/alliedoffsets/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟡 Moderate"
-seo_title: "AlliedOffsets: CDR enabling technology, United Kingdom | Captain Drawdown"
+seo_title: "AlliedOffsets: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.alliedoffsets.com"
 company_country: "United Kingdom"
@@ -14,12 +14,13 @@ company_country: "United Kingdom"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Software and data<br><small>Software, data or analytics for the removal market that is not MRV.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.alliedoffsets.com" target="_blank" rel="noopener">https://www.alliedoffsets.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -32,6 +33,7 @@ AlliedOffsets is a London-based carbon market intelligence company. It runs a da
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Software and data ([source](https://www.alliedoffsets.com))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://blog.alliedoffsets.com/))

@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "API-based carbon accounting and credit procurement platform for travel/logistics that calculates emissions and routes customers to reduction and removal projects including DAC and reforestation."
 url: "/directory/squake/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "SQUAKE: CDR enabling technology, Germany | Captain Drawdown"
+seo_title: "SQUAKE: carbon removal services across pathways, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.squake.earth"
 company_linkedin: "https://www.linkedin.com/company/squake/"
@@ -15,14 +15,15 @@ company_country: "Germany"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.squake.earth" target="_blank" rel="noopener">https://www.squake.earth</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/squake/" target="_blank" rel="noopener">squake</a></td></tr>
   <tr><th>Status</th><td>Active (score: 65/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ SQUAKE is a Berlin-based climate tech company providing an API-based platform fo
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.squake.earth))
 - **2026-08-15** — Status Moderate → Active
 - **2026-07-24** — News: Rewind: World's first Deep Mine Storage CDR credits are here! 6 months ago we announced our… ([source](https://www.linkedin.com/company/rewindearth/#post-2323d0d6e9e9))

@@ -6,7 +6,7 @@ description: "Designs and licenses the Ring of Fire flame-cap biochar kiln, whic
 url: "/directory/wilson-biochar/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
-seo_title: "Wilson Biochar: biochar ecosystem company, United States | Captain Drawdown"
+seo_title: "Wilson Biochar: biochar services, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://wilsonbiochar.com"
 company_country: "United States"
@@ -15,12 +15,13 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://wilsonbiochar.com" target="_blank" rel="noopener">https://wilsonbiochar.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About

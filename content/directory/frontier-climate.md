@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Buyer-coalition AMC that pools committed CDR demand from corporate members and facilitates prepurchase and offtake contracts with vetted permanent-removal suppliers across DAC, BECCS, ERW…"
 url: "/directory/frontier-climate/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Frontier Climate: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "Frontier Climate: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://frontierclimate.com/"
 company_linkedin: "https://www.linkedin.com/company/frontierclimate/"
@@ -15,14 +15,15 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://frontierclimate.com/" target="_blank" rel="noopener">https://frontierclimate.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/frontierclimate/" target="_blank" rel="noopener">frontierclimate</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Frontier Climate is an advance market commitment (AMC) that aggregates buyer dem
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Finance and investment ([source](https://frontierclimate.com/))
 - **2026-11-18** — News: Frontier Climate: Frontier buyers signed $11.7M in offtake agreements with 44.01 to remove 20,932... ([source](https://www.linkedin.com/company/frontierclimate/#post-911cbddddbf3))
 - **2026-10-29** — News: Scaling carbon removal starts long before a single ton goes underground. Scott Litzelman from Fro ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7521372109206626304/))
@@ -64,7 +66,6 @@ Frontier Climate is an advance market commitment (AMC) that aggregates buyer dem
 - **2026-05-01** — News: Deep Sky Announces Partnership to Advance Direct Air Capture with ENGIE ([source](https://www.prnewswire.com/news-releases/deep-sky-announces-partnership-to-advance-direct-air-capture-with-engie-302757436.html))
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://frontierclimate.com/))
-- **2026-04-19** — Added to the directory ([source](https://en.wikipedia.org/wiki/Frontier_Climate))
 
 ---
 

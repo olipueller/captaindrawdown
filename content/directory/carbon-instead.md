@@ -6,7 +6,7 @@ description: "Biochar-based carbon storage solutions (pyrolysis of biomass into 
 url: "/directory/carbon-instead/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "Carbon Instead: biochar company, Germany | Captain Drawdown"
+seo_title: "Carbon Instead: biochar services, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carboninstead.de/"
 company_linkedin: "https://www.linkedin.com/company/carbon-instead/"
@@ -16,14 +16,15 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar made by others into products (soil blends, feed, building materials, filters) or trades them; makes no char itself.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://carboninstead.de/" target="_blank" rel="noopener">https://carboninstead.de/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-instead/" target="_blank" rel="noopener">carbon-instead</a></td></tr>
   <tr><th>Status</th><td>Active (score: 70/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Carbon Instead (Carbon Instead Solutions GmbH) is a Germany-based small company 
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Biochar products)
 - **2026-11-28** — Method set to Biochar products ([source](https://carboninstead.de/))
 - **2026-07-31** — News: Wastewater treatment plants produce CO2 continuously — inside enclosed, monitored reactors — as a… ([source](https://www.linkedin.com/feed/update/urn:li:share:7488578005435314177/))
 - **2026-05-13** — News: ScienceDaily: Your source for the latest research news ([source](https://www.sciencedaily.com/))

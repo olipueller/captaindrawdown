@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "SaaS/blockchain-based online exchange platform that lists and brokers third-party carbon offset and removal credits (Verra, Gold Standard, ACR), rather than producing CDR itself."
 url: "/directory/carbonera-inc/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟡 Moderate"
-seo_title: "Carbonera, Inc.: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "Carbonera, Inc.: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carboneraexchange.com/"
 company_linkedin: "https://www.linkedin.com/company/carboneraexchange2023/"
@@ -15,14 +15,15 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://carboneraexchange.com/" target="_blank" rel="noopener">https://carboneraexchange.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carboneraexchange2023/" target="_blank" rel="noopener">carboneraexchange2023</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Carbonera eXchange is a small US-based online marketplace platform for buying an
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://carboneraexchange.com/))
 - **2026-10-15** — Status Active → Moderate
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://carboneraexchange.com/))

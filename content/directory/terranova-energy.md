@@ -6,7 +6,7 @@ description: "Licenses HTC \"wet pyrolysis\" technology that carbonizes dewatere
 url: "/directory/terranova-energy/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "TerraNova Energy: biochar company, Germany | Captain Drawdown"
+seo_title: "TerraNova Energy: biochar equipment and inputs, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.terranova-energy.com/"
 company_linkedin: "https://www.linkedin.com/company/terranova-energy/"
@@ -14,8 +14,11 @@ company_country: "Germany"
 ---
 
 
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Hydrochar from TerraNova®ultra plants that goes into soil or permanent carbon storage counts as removal; hydrochar burned as fuel in power plants, cement kilns or incinerators does not.</p></div>
+
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
@@ -23,7 +26,7 @@ company_country: "Germany"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/terranova-energy/" target="_blank" rel="noopener">terranova-energy</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +39,7 @@ TerraNova Energy is a Düsseldorf-based technology provider and licensor that bu
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.terranova-energy.com/))
 - **2026-08-31** — News: TerraNova Energy: TerraNovaÂ®ultra HTC plant receives Japanese JS certification ð for sewage… ([source](https://www.linkedin.com/company/terranova-energy/#post-bdce17702e6c))
 - **2026-08-31** — News: TerraNova Energy: Sewage sludge reaches End-of-Waste status in Poland after TerraNovaÂ®ultra… ([source](https://www.linkedin.com/company/terranova-energy/#post-1ef75b2fa217))

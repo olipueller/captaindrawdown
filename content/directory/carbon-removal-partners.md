@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Specialist venture capital firm investing in durable carbon removal technology startups and CDR value-chain companies across Europe and North America."
 url: "/directory/carbon-removal-partners/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Carbon Removal Partners: CDR enabling technology, Switzerland | Captain Drawdown"
+seo_title: "Carbon Removal Partners: carbon removal services across pathways, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonremoval.partners"
 company_linkedin: "https://www.linkedin.com/company/carbon-removal-partners/"
@@ -15,14 +15,15 @@ company_country: "Switzerland"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonremoval.partners" target="_blank" rel="noopener">https://www.carbonremoval.partners</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-removal-partners/" target="_blank" rel="noopener">carbon-removal-partners</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Carbon Removal Partners (CRP) is a Zurich-based venture capital firm exclusively
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Finance and investment ([source](https://www.carbonremoval.partners))
 - **2026-11-09** — News: Carbon Removal Partners AG → Cotierra ([source](https://carbonherald.com/cotierra-secures-new-3m-to-advance-biochar-towards-commercial-scale))
 - **2026-11-09** — News: Cotierra: Big news from Cotierra: we’ve raised USD 3 million to make tropical agriculture more... ([source](https://www.linkedin.com/company/cotierra-ag/#post-93394e764835))

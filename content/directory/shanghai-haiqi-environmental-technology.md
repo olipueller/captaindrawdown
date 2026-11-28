@@ -6,7 +6,7 @@ description: "Manufactures biomass gasification and low-temperature pyrolysis/ca
 url: "/directory/shanghai-haiqi-environmental-technology/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "Shanghai HaiQi Environmental Technology: biochar as a side business, China | Captain Drawdown"
+seo_title: "Shanghai HaiQi Environmental Technology: biochar equipment and inputs, China | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.haiqienvtech.com/"
 company_linkedin: "https://www.linkedin.com/company/haiqigroup/"
@@ -16,6 +16,7 @@ company_country: "China"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>China</td></tr>
@@ -23,7 +24,7 @@ company_country: "China"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/haiqigroup/" target="_blank" rel="noopener">haiqigroup</a></td></tr>
   <tr><th>Status</th><td>Active (score: 70/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About

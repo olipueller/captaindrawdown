@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "ISO 14064-2 methodology developer and MRV platform operator that generates carbon removal credits from industrial hemp farming across regenerative soil carbon, biochar, and hemp biomass burial…"
 url: "/directory/hemp-carbon-standard/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟡 Moderate"
-seo_title: "Hemp Carbon Standard: CDR enabling technology, Canada | Captain Drawdown"
+seo_title: "Hemp Carbon Standard: carbon removal services across pathways, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://hempcarbonstandard.org"
 company_linkedin: "https://www.linkedin.com/company/hemp-carbon-standard/"
@@ -15,7 +15,8 @@ company_country: "Canada"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation, Biomass Burial, Biochar</td></tr>
   <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
@@ -23,7 +24,7 @@ company_country: "Canada"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/hemp-carbon-standard/" target="_blank" rel="noopener">hemp-carbon-standard</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Hemp Carbon Standard (HCS) is a Calgary-based wholly-owned subsidiary of Hempalt
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own; Focus…
 - **2026-11-28** — Pathway changed from Biochar to Enabling Tech; Method set to Measurement and verification ([source](https://hempcarbonstandard.org))
 - **2026-05-01** — Status Active → Moderate
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://hempcarbonstandard.org/about-hcs/))

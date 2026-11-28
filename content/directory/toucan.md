@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Tokenizes carbon credits on-chain (Polygon/Base) via bridges to registries like Verra and Puro.earth, and operates liquidity pools such as CHAR for biochar CDR credits."
 url: "/directory/toucan/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Toucan: CDR enabling technology, Germany | Captain Drawdown"
+seo_title: "Toucan: carbon removal services across pathways, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://toucan.earth"
 company_linkedin: "https://www.linkedin.com/company/toucan-protocol/"
@@ -15,7 +15,8 @@ company_country: "Germany"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
@@ -23,7 +24,7 @@ company_country: "Germany"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/toucan-protocol/" target="_blank" rel="noopener">toucan-protocol</a></td></tr>
   <tr><th>Status</th><td>Active (score: 65/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Toucan is a blockchain-based carbon market infrastructure provider that tokenize
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://toucan.earth))
 - **2026-11-18** — News: #carbonremoval #cdr #environmentalattributes #newhires #teampuro #soilcarbon | Puro.earth ([source](https://www.linkedin.com/feed/update/urn:li:share:7528823357031665664/))
 - **2026-10-15** — Status Moderate → Active

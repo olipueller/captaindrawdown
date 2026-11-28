@@ -6,7 +6,7 @@ description: "Develops and supplies nano-porous carbon and polymer-based (p-AMP)
 url: "/directory/dotz-nano/"
 pathway: "DAC"
 liveliness: "🟢 Active"
-seo_title: "Dotz Nano: direct air capture as a side business, Israel | Captain Drawdown"
+seo_title: "Dotz Nano: direct air capture equipment and inputs, Israel | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://dotz.tech/"
 company_linkedin: "https://www.linkedin.com/company/dotznano/"
@@ -16,14 +16,15 @@ company_country: "Israel"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
   <tr><th>Method</th><td>Sorbents and components<br><small>Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</small></td></tr>
   <tr><th>Country</th><td>Israel</td></tr>
   <tr><th>Website</th><td><a href="https://dotz.tech/" target="_blank" rel="noopener">https://dotz.tech/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/dotznano/" target="_blank" rel="noopener">dotznano</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About

@@ -6,7 +6,7 @@ description: "Nonprofit convener, funder, and knowledge-producer for marine CDR 
 url: "/directory/ocean/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
-seo_title: "Ocean: ocean CDR ecosystem company, United States | Captain Drawdown"
+seo_title: "Ocean: ocean CDR services, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://oceanvisions.org/"
 company_linkedin: "https://www.linkedin.com/company/ocean-visions/"
@@ -16,13 +16,14 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://oceanvisions.org/" target="_blank" rel="noopener">https://oceanvisions.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ocean-visions/" target="_blank" rel="noopener">ocean-visions</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About

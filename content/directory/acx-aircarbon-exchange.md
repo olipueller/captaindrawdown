@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Operates a digital, blockchain-based exchange and clearing house for trading voluntary carbon credits and environmental instruments, regulated in ADGM with a Singapore trading platform."
 url: "/directory/acx-aircarbon-exchange/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "ACX (AirCarbon Exchange): CDR enabling technology, Singapore | Captain Drawdown"
+seo_title: "ACX (AirCarbon Exchange): carbon removal services across pathways, Singapore | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://acx.net/"
 company_linkedin: "https://www.linkedin.com/company/aircarbon-exchange-acx/"
@@ -15,14 +15,15 @@ company_country: "Singapore"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
   <tr><th>Website</th><td><a href="https://acx.net/" target="_blank" rel="noopener">https://acx.net/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aircarbon-exchange-acx/" target="_blank" rel="noopener">aircarbon-exchange-acx</a></td></tr>
   <tr><th>Status</th><td>Active (score: 65/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ ACX (AirCarbon Exchange) is a global digital exchange for environmental instrume
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://acx.net/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate

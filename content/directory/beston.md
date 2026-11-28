@@ -6,7 +6,7 @@ description: "Manufactures rotary-drum biomass pyrolysis reactors (BST-06, BST-5
 url: "/directory/beston/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "Beston: biochar as a side business, China | Captain Drawdown"
+seo_title: "Beston: biochar equipment and inputs, China | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.bestongroup.com/"
 company_linkedin: "https://www.linkedin.com/company/bestongroup/"
@@ -16,13 +16,14 @@ company_country: "China"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Website</th><td><a href="https://www.bestongroup.com/" target="_blank" rel="noopener">https://www.bestongroup.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bestongroup/" target="_blank" rel="noopener">bestongroup</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About

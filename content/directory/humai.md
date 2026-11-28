@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Builds multimodal AI foundation models from satellite remote sensing and ground-truth data to monitor ecosystems and support carbon removal MRV and credit verification."
 url: "/directory/humai/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟡 Moderate"
-seo_title: "hum.ai: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "hum.ai: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://hum.ai"
 company_country: "United States"
@@ -14,13 +14,14 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation, Ocean CDR</td></tr>
   <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://hum.ai" target="_blank" rel="noopener">https://hum.ai</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -33,6 +34,7 @@ Hum.ai, legally Coastal Carbon dba Hum.ai and formerly called Coastal Carbon, is
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Measurement and verification ([source](https://hum.ai))
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://naturetechobservatory.org/show/353525-humai/))
 - **2026-11-16** — Added to the directory ([source](https://www.cdrjobs.earth/job-board))

@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Converted the 392-mile Trailblazer natural gas pipeline to carry biogenic CO2 captured at Midwest ethanol plants (including ADM Columbus) to its Eastern Wyoming Sequestration Hub for permanent…"
 url: "/directory/tallgrass-energy/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟡 Moderate"
-seo_title: "Tallgrass Energy: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "Tallgrass Energy: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://tallgrass.com"
 company_country: "United States"
@@ -14,13 +14,14 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
   <tr><th>Method</th><td>CO2 transport and storage<br><small>Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://tallgrass.com" target="_blank" rel="noopener">https://tallgrass.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About
@@ -31,6 +32,7 @@ Tallgrass Energy is a Blackstone-backed midstream energy company based in Leawoo
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Pathway changed from BECCS to Enabling Tech; Method set to CO2 transport and storage ([source](https://tallgrass.com))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://pgjonline.com/news/2025/september/tallgrass-392-mile-trailblazer-pipeline-to-begin-co2-transport-from-nebraska-to-wyoming))

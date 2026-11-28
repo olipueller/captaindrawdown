@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Subscription-based retail marketplace that aggregates consumer/business funding to procure and retire carbon removal credits from vetted suppliers across multiple pathways."
 url: "/directory/wren-climate-pbc/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Wren Climate, PBC: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "Wren Climate, PBC: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.wren.co/"
 company_linkedin: "https://www.linkedin.com/company/project-wren/"
@@ -15,7 +15,8 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Enhanced Weathering</td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
@@ -23,7 +24,7 @@ company_country: "United States"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/project-wren/" target="_blank" rel="noopener">project-wren</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Wren Climate, PBC is a US-based public benefit corporation operating a consumer-
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.wren.co/))
 - **2026-09-15** — Status Moderate → Active
 - **2026-09-11** — News: Wren Climate, PBC: ð°ð Wren Launches 2026 Climate Funding Call Wren has opened its 2026 Call… ([source](https://www.linkedin.com/company/project-wren/#post-5cbf0ba654ce))

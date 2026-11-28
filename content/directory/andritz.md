@@ -6,7 +6,7 @@ description: "Supplies carbon capture plants for biogenic CO2 from pulp mill and
 url: "/directory/andritz/"
 pathway: "BECCS"
 liveliness: "🟡 Moderate"
-seo_title: "ANDRITZ: BECCS as a side business, Austria | Captain Drawdown"
+seo_title: "ANDRITZ: BECCS equipment and inputs, Austria | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.andritz.com"
 company_country: "Austria"
@@ -15,12 +15,13 @@ company_country: "Austria"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
+  <tr><th>Method</th><td>Capture technology<br><small>Supplies capture equipment for biogenic CO2 sources and runs no storage project of its own.</small></td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Website</th><td><a href="https://www.andritz.com" target="_blank" rel="noopener">https://www.andritz.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About
@@ -33,6 +34,7 @@ ANDRITZ is a listed industrial technology group based in Graz, Austria. It suppl
 
 ## History
 
+- **2026-11-28** — Method set to Capture technology ([source](https://www.metsagroup.com/news-and-publications/news/2025/metsa-groups-carbon-capture-pilot-underway--investigation-of-a-demo-plant-beginning/))
 - **2026-11-28** — Method set to Capture technology and project development ([source](https://www.andritz.com))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://www.metsagroup.com/news-and-publications/news/2025/metsa-groups-carbon-capture-pilot-underway--investigation-of-a-demo-plant-beginning/))

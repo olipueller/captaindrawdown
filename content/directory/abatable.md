@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Procurement and market intelligence platform for the voluntary carbon market — RFP/RFQ tooling, pricing benchmarks across 10,000+ projects, portfolio monitoring, and advisory for corporate buyers."
 url: "/directory/abatable/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Abatable: CDR enabling technology, United Kingdom | Captain Drawdown"
+seo_title: "Abatable: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.abatable.com/"
 company_linkedin: "https://www.linkedin.com/company/abatable/"
@@ -15,7 +15,8 @@ company_country: "United Kingdom"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.abatable.com/" target="_blank" rel="noopener">https://www.abatable.com/</a></td></tr>
@@ -23,7 +24,7 @@ company_country: "United Kingdom"
   <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -39,6 +40,7 @@ Abatable is a London-based carbon intelligence and procurement platform for the 
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.abatable.com/))
 - **2026-11-07** — News: Abatable: Total retirements in the voluntary carbon market have held at around 180mn tonnes a year... ([source](https://www.linkedin.com/company/abatable/#post-fec846b3fe5e))
 - **2026-10-01** — News: Abatable: The EU's Empowering Consumers for the Green Transition Directive came into force over… ([source](https://www.linkedin.com/company/abatable/#post-7381730c31e5))

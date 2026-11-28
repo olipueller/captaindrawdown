@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "FSA-registered carbon credit exchange that tokenizes carbon contracts as NFTs and offers forward and securitised products to connect buyers with carbon projects."
 url: "/directory/carbon-plant/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Carbon Plant: CDR enabling technology, Isle of Man | Captain Drawdown"
+seo_title: "Carbon Plant: carbon removal services across pathways, Isle of Man | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carbon-plant.com/"
 company_linkedin: "https://www.linkedin.com/company/carbon-plant/"
@@ -15,14 +15,15 @@ company_country: "Isle of Man"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Isle of Man</td></tr>
   <tr><th>Website</th><td><a href="https://carbon-plant.com/" target="_blank" rel="noopener">https://carbon-plant.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-plant/" target="_blank" rel="noopener">carbon-plant</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Carbon Plant is an Isle of Man-based, FSA-registered carbon credit exchange that
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://carbon-plant.com/))
 - **2026-10-13** — News: South Africa Biochar Market Size to Reach USD 37.51 Million by 2034, Growing at a CAGR of 9.31% ([source](https://www.openpr.com/news/4659916/south-africa-biochar-market-size-to-reach-usd-37-51-million))
 - **2026-09-23** — News: Carbon Plant: CNC Recycling runs a nationwide uPVC recovery network, with processing at its… ([source](https://www.linkedin.com/company/carbon-plant/#post-d3570bb921be))

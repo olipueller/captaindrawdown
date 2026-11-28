@@ -6,7 +6,7 @@ description: "Manufactures continuous biomass pyrolysis equipment and operates a
 url: "/directory/jiaxing-tongao-environmental-technology/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
-seo_title: "Jiaxing Tongao Environmental Technology: biochar company, China | Captain Drawdown"
+seo_title: "Jiaxing Tongao Environmental Technology: biochar equipment and inputs, China | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "http://www.zjtongao.com/"
 company_country: "China"
@@ -15,11 +15,12 @@ company_country: "China"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Website</th><td><a href="http://www.zjtongao.com/" target="_blank" rel="noopener">http://www.zjtongao.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -32,6 +33,7 @@ Jiaxing Tongao Environmental Technology is a Chinese biochar producer and contin
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](http://www.zjtongao.com/))
 - **2026-05-01** — Status Active → Moderate
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbonherald.com/stack-carbon-to-develop-the-first-large-scale-biochar-facility-in-uganda/))

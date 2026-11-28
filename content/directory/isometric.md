@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Carbon removal registry and verification platform (Certify) issuing scientifically rigorous CDR credits across 17+ pathway protocols, with approvals from ICVCM, CORSIA, and ICROA."
 url: "/directory/isometric/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Isometric: CDR enabling technology, United Kingdom | Captain Drawdown"
+seo_title: "Isometric: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://isometric.com/"
 company_linkedin: "https://www.linkedin.com/company/exponential-hq/"
@@ -15,7 +15,8 @@ company_country: "United Kingdom"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://isometric.com/" target="_blank" rel="noopener">https://isometric.com/</a></td></tr>
@@ -23,7 +24,7 @@ company_country: "United Kingdom"
   <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -39,6 +40,7 @@ Isometric is a carbon removal registry headquartered in London (with offices in 
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Registry and standard ([source](https://isometric.com/))
 - **2026-11-27** — News: Offstream: Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal... ([source](https://www.linkedin.com/company/useoffstream/#post-b19f0a7b7d90))
 - **2026-11-26** — News: South Pole: The list of programmes that can supply CORSIA units for 2027–2029 has doubled, but it... ([source](https://www.linkedin.com/company/south-pole-/#post-f43e0d4570f5))
@@ -68,7 +70,6 @@ Isometric is a carbon removal registry headquartered in London (with offices in 
 - **2026-11-01** — News: Isometric says it has launched a refreshed Isometric Carbon Registry. According to Isometric, it… ([source](https://isometric.com/writing-articles/introducing-the-new-isometric-carbon-registry))
 - **2026-10-31** — News: News Oct 27, 2026 Autumn Update 2026 One new module and four targeted updates Stacy Kauk, P.Eng.… ([source](https://isometric.com/writing-articles/autumn-update-2026))
 - **2026-10-31** — News: Biodiversal: 2026 Q1: 6 clusters. 560 families. 72 production sites. From Pitalito (Huila) to… ([source](https://www.linkedin.com/company/biodiversal/#post-a2497b8e5fe9))
-- **2026-10-29** — News: Ocean pHix: The Autumn Update 2026 is now live. Isometric releases protocol updates twice a year… ([source](https://www.linkedin.com/company/isometric-hq/#post-4e84ac787efc))
 
 ---
 

@@ -6,7 +6,7 @@ description: "Develops biochar CDR projects (pyrolysis of agricultural residues)
 url: "/directory/green-carbon/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "Green Carbon: biochar company, Japan | Captain Drawdown"
+seo_title: "Green Carbon: biochar as a side business, Japan | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://green-carbon.co.jp/"
 company_linkedin: "https://www.linkedin.com/company/green-carbon-inc/"
@@ -16,6 +16,7 @@ company_country: "Japan"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
   <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Japan</td></tr>
@@ -24,7 +25,7 @@ company_country: "Japan"
   <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>2 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
   <tr><th>Registry-verified</th><td>Isometric</td></tr>
 </table>
 
@@ -49,6 +50,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Focus set to side business: Most of Green Carbon's credit business is nature-based or avoidance, but its website lists biochar among the… ([source](https://green-carbon.co.jp/))
 - **2026-11-28** — Method set to Biochar production ([source](https://green-carbon.co.jp/))
 - **2026-10-17** — News: Green Carbon: Selected for the Tokyo Bay eSG Project | Advancing Direct Ocean Capture in Tokyo… ([source](https://www.linkedin.com/company/green-carbon-inc/#post-187fe1f50c14))
 - **2026-09-03** — News: Green Carbon: 【 Green Carbon Signs MOU with New Forests in Vietnam】 We are pleased to announce… ([source](https://www.linkedin.com/company/green-carbon-inc/#post-9c317eb4e2c2))

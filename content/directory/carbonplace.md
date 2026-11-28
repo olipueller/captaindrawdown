@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Bank-backed transaction network/marketplace that provides settlement, custody and multi-registry management for voluntary carbon credits, including CDR removal credits."
 url: "/directory/carbonplace/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Carbonplace: CDR enabling technology, United Kingdom | Captain Drawdown"
+seo_title: "Carbonplace: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carbonplace.com/"
 company_linkedin: "https://www.linkedin.com/company/carbonplace/"
@@ -15,14 +15,15 @@ company_country: "United Kingdom"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://carbonplace.com/" target="_blank" rel="noopener">https://carbonplace.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonplace/" target="_blank" rel="noopener">carbonplace</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Carbonplace is a London-based carbon credit transaction and management platform 
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://carbonplace.com/))
 - **2026-11-08** — News: Carbonplace: We just issued 3,249 Rainbow carbon removal credits for CO2 stored in 19 wooden pile... ([source](https://www.linkedin.com/company/carbonplace/#post-2f4b89f4097a))
 - **2026-09-06** — News: Global Woods International: Welcoming Global Woods to the Carbonplace platform ð Weâre pleased ([source](https://www.linkedin.com/company/global-woods-international-ag/#post-49c94da1b037))

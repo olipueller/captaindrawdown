@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Carbon credit streaming/royalty finance firm that provides upfront capital to project developers in exchange for rights to future credits, then sells those credits to corporate buyers."
 url: "/directory/carbon-streaming/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Carbon Streaming: CDR enabling technology, Canada | Captain Drawdown"
+seo_title: "Carbon Streaming: carbon removal services across pathways, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonstreaming.com/"
 company_linkedin: "https://www.linkedin.com/company/carbonstreaming/"
@@ -15,7 +15,8 @@ company_country: "Canada"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Afforestation</td></tr>
   <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
@@ -23,7 +24,7 @@ company_country: "Canada"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonstreaming/" target="_blank" rel="noopener">carbonstreaming</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Carbon Streaming Corporation is a publicly traded (NETZ/OFSTF) carbon credit str
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Finance and investment ([source](https://www.carbonstreaming.com/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-10-05** — News: For example, Alphabet, Meta, Amazon and Microsoft went from 14,200 permanent-removal carbon credits ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mx532gf3mc2a))

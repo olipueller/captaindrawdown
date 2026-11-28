@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Carbon asset management firm that invests in and structures finance vehicles for high-integrity carbon removal projects such as biochar."
 url: "/directory/carbonaires/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Carbonaires: CDR enabling technology, United Kingdom | Captain Drawdown"
+seo_title: "Carbonaires: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carbonaires.com/"
 company_linkedin: "https://www.linkedin.com/company/carbonaires/"
@@ -15,7 +15,8 @@ company_country: "United Kingdom"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
   <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
@@ -23,7 +24,7 @@ company_country: "United Kingdom"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonaires/" target="_blank" rel="noopener">carbonaires</a></td></tr>
   <tr><th>Status</th><td>Active (score: 70/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Carbonaires is a London-based carbon asset management and finance firm that stru
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Finance and investment ([source](https://carbonaires.com/))
 - **2026-11-25** — News: Carbonaires Maps Investment Barriers for Carbon Removal | Wisevoter ([source](https://wisevoter.com/world/2026/11/25/carbonaires-carbon-removal-debt-financing-barriers))
 - **2026-11-25** — News: Took four rows today but still didn't have a nasty yellow letter on #Wordle 1,985 4/6* ⬜⬜⬜⬜ ⬜⬜⬜... ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3n357bh2nms2n))

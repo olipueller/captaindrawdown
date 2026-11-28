@@ -19,7 +19,7 @@
    "growth": "×6.4",
    "growth_factor": 6.4,
    "researchers": 7466,
-   "companies": 132,
+   "companies": 112,
    "shops": 4,
    "subline": "",
    "note": "",
@@ -36,7 +36,9 @@
    },
    "bar_works": 85,
    "bar_researchers": 86,
-   "bar_companies": 29
+   "bar_companies": 31,
+   "enabling": 12,
+   "url_enabling": "/directory/dac/?role=enabling"
   },
   {
    "label": "Biochar",
@@ -51,7 +53,7 @@
    "growth": "×3.8",
    "growth_factor": 3.8,
    "researchers": 8679,
-   "companies": 453,
+   "companies": 363,
    "shops": 3,
    "subline": "",
    "note": "",
@@ -68,7 +70,9 @@
    },
    "bar_works": 100,
    "bar_researchers": 100,
-   "bar_companies": 100
+   "bar_companies": 100,
+   "enabling": 80,
+   "url_enabling": "/directory/biochar/?role=enabling"
   },
   {
    "label": "Ocean CDR",
@@ -83,7 +87,7 @@
    "growth": "×13.1",
    "growth_factor": 13.1,
    "researchers": 3034,
-   "companies": 49,
+   "companies": 32,
    "shops": 0,
    "subline": "",
    "note": "",
@@ -100,7 +104,9 @@
    },
    "bar_works": 31,
    "bar_researchers": 35,
-   "bar_companies": 11
+   "bar_companies": 9,
+   "enabling": 11,
+   "url_enabling": "/directory/ocean-cdr/?role=enabling"
   },
   {
    "label": "BECCS",
@@ -115,7 +121,7 @@
    "growth": "×1.5",
    "growth_factor": 1.5,
    "researchers": 2593,
-   "companies": 96,
+   "companies": 87,
    "shops": 0,
    "subline": "",
    "note": "",
@@ -132,7 +138,9 @@
    },
    "bar_works": 42,
    "bar_researchers": 30,
-   "bar_companies": 21
+   "bar_companies": 24,
+   "enabling": 8,
+   "url_enabling": "/directory/beccs/?role=enabling"
   },
   {
    "label": "Enhanced weathering",
@@ -147,7 +155,7 @@
    "growth": "×9.2",
    "growth_factor": 9.2,
    "researchers": 2064,
-   "companies": 43,
+   "companies": 35,
    "shops": 2,
    "subline": "",
    "note": "",
@@ -164,7 +172,9 @@
    },
    "bar_works": 23,
    "bar_researchers": 24,
-   "bar_companies": 9
+   "bar_companies": 10,
+   "enabling": 8,
+   "url_enabling": "/directory/enhanced-weathering/?role=enabling"
   },
   {
    "label": "Mineralization",
@@ -179,7 +189,7 @@
    "growth": "×6.2",
    "growth_factor": 6.2,
    "researchers": 2035,
-   "companies": 43,
+   "companies": 38,
    "shops": 0,
    "subline": "",
    "note": "",
@@ -196,7 +206,9 @@
    },
    "bar_works": 21,
    "bar_researchers": 23,
-   "bar_companies": 9
+   "bar_companies": 10,
+   "enabling": 0,
+   "url_enabling": "/directory/mineralization/?role=enabling"
   },
   {
    "label": "Biomass burial",
@@ -211,7 +223,7 @@
    "growth": "0 → 24",
    "growth_factor": 0,
    "researchers": 381,
-   "companies": 37,
+   "companies": 33,
    "shops": 3,
    "subline": "",
    "note": "",
@@ -228,29 +240,31 @@
    },
    "bar_works": 3,
    "bar_researchers": 4,
-   "bar_companies": 8
+   "bar_companies": 9,
+   "enabling": 1,
+   "url_enabling": "/directory/biomass-burial/?role=enabling"
   },
   {
    "label": "CDR in general",
    "token": "cross-cutting",
    "slug": "cross-cutting-cdr",
    "census_name": "CDR in general",
-   "directory_name": "Enabling Tech",
-   "directory_slug": "enabling-tech",
-   "directory_label": "Enabling tech",
+   "directory_name": "CDR in general",
+   "directory_slug": "cdr-in-general",
+   "directory_label": "CDR in general",
    "works": 1228,
    "works_last_year": 214,
    "growth": "×3.2",
    "growth_factor": 3.2,
    "researchers": 2379,
-   "companies": 209,
+   "companies": 0,
    "shops": 2,
    "subline": "comparisons, policy, markets, verification",
-   "note": "companies: enabling technology",
+   "note": "",
    "url_pathway": "/cdr-researcher-census/pathways/cross-cutting-cdr/",
    "url_papers": "/cdr-researcher-census/pathways/cross-cutting-cdr/#works-per-year",
    "url_researchers": "/data/researchers/cross-cutting-cdr/",
-   "url_companies": "/directory/enabling-tech/",
+   "url_companies": "/directory/cdr-in-general/",
    "url_shops": "/data/shops/",
    "spark": {
     "line": "M4.0 23.4 L12.3 23.6 L20.5 23.0 L28.8 22.7 L37.1 22.9 L45.3 22.9 L53.6 22.7 L61.9 21.5 L70.1 19.2 L78.4 19.5 L86.7 17.8 L94.9 15.8 L103.2 13.3 L111.5 13.8 L119.7 7.9 L128.0 4.0",
@@ -260,17 +274,22 @@
    },
    "bar_works": 39,
    "bar_researchers": 27,
-   "bar_companies": 46
+   "bar_companies": 0,
+   "enabling": 174,
+   "url_enabling": "/directory/cdr-in-general/"
   }
  ],
  "totals": {
   "works": 10294,
   "researchers": 25050,
-  "companies": 1062,
+  "companies": 700,
   "shops": 14,
   "url_papers": "/cdr-researcher-census/pathways/",
   "url_researchers": "/cdr-researcher-census/",
   "url_companies": "/directory/",
-  "url_shops": "/data/shops/"
+  "url_shops": "/data/shops/",
+  "enabling": 294,
+  "url_enabling": "/directory/?role=enabling",
+  "company_countries": 70
  }
 }

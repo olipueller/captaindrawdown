@@ -4,8 +4,7 @@ layout: "single"
 type: "directory"
 description: "Pyrolyzes forestry and agricultural biomass residuals (sawdust, wood chips) into biochar, BioCoal, and Carbon Black for concrete, steel and agricultural applications."
 url: "/directory/red-mountain-biochar/"
-pathway: "Biochar"
-liveliness: "🔴 Likely Dead"
+closed: "true"
 seo_title: "Red Mountain Biochar: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://redmountainbiochar.com/"
@@ -14,27 +13,27 @@ company_country: "United States"
 ---
 
 
+<div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> The company website at redmountainbiochar.com now shows an unrelated Indonesian gambling and retail page, which indicates the domain was given up or resold; no activity is recorded after August 2025. (<a href="https://redmountainbiochar.com/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
+
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://redmountainbiochar.com/" target="_blank" rel="noopener">https://redmountainbiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/red-mountain-biochar/" target="_blank" rel="noopener">red-mountain-biochar</a></td></tr>
-  <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Status</th><td>Closed</td></tr>
 </table>
 
 ## About
 
 Red Mountain Biochar is a Texas-based (Atlanta, TX) biochar producer that converts lumber and forestry waste into biochar, BioCoal, and Carbon Black via pyrolysis. In October 2024 it formed BluMountain Carbon, a 50/50 joint venture with publicly-listed BluSky Carbon Inc. (CSE:BSKY), which subsequently signed binding LOIs for biochar projects in Orlando and Tanzania. The small team (est.
 
-![Red Mountain Biochar website](/screenshots/red-mountain-biochar.png)
-
 
 
 ## History
 
+- **2026-11-28** — Marked as closed: The company website at redmountainbiochar.com now shows an unrelated Indonesian gambling and retail page, which indicates… ([source](https://redmountainbiochar.com/))
 - **2026-11-28** — Method set to Biochar production ([source](https://redmountainbiochar.com/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://bluskycarbon.com/blusky-carbon-enters-joint-venture-with-red-mountain-biochar/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://bluskycarbon.com/blusky-carbon-enters-joint-venture-with-red-mountain-biochar/))

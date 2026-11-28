@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Consumer-facing non-profit that pools monthly contributions from individuals and organisations to buy durable CO2 removal (initially biochar via the Dutch startup Carboneers) rather than removing…"
 url: "/directory/stichting-co2llectief/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟡 Moderate"
-seo_title: "Stichting CO2llectief: CDR enabling technology, Netherlands | Captain Drawdown"
+seo_title: "Stichting CO2llectief: carbon removal services across pathways, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://co2llectief.nl/"
 company_country: "Netherlands"
@@ -14,13 +14,14 @@ company_country: "Netherlands"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://co2llectief.nl/" target="_blank" rel="noopener">https://co2llectief.nl/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -33,6 +34,7 @@ Stichting CO2llectief is a Dutch non-profit foundation with ANBI status. The Dut
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://co2llectief.nl/))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://co2llectief.nl/))

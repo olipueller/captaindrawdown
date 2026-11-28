@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Carbon crediting program, standards body, and registry that issues and tracks serialized carbon credits (including removals) across voluntary and compliance markets."
 url: "/directory/acr-carbon-acr/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟡 Moderate"
-seo_title: "ACR Carbon (ACR): CDR enabling technology, United States | Captain Drawdown"
+seo_title: "ACR Carbon (ACR): carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://acrcarbon.org/"
 company_linkedin: "https://www.linkedin.com/company/acratwinrockinternational/"
@@ -15,14 +15,15 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://acrcarbon.org/" target="_blank" rel="noopener">https://acrcarbon.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/acratwinrockinternational/" target="_blank" rel="noopener">acratwinrockinternational</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ ACR (formerly American Carbon Registry) is a nonprofit carbon crediting program 
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Registry and standard ([source](https://acrcarbon.org/))
 - **2026-11-15** — Status Active → Moderate
 - **2026-09-15** — Status Moderate → Active

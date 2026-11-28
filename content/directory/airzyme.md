@@ -6,7 +6,7 @@ description: "Develops enzymatic biocatalysts using Carbonic Anhydrase to accele
 url: "/directory/airzyme/"
 pathway: "DAC"
 liveliness: "🟢 Active"
-seo_title: "AirZyme: direct air capture company, Sweden | Captain Drawdown"
+seo_title: "AirZyme: direct air capture equipment and inputs, Sweden | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://airzy.me/"
 company_linkedin: "https://www.linkedin.com/company/airzyme/"
@@ -16,6 +16,7 @@ company_country: "Sweden"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
   <tr><th>Method</th><td>Sorbents and components<br><small>Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
@@ -24,7 +25,7 @@ company_country: "Sweden"
   <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -40,6 +41,7 @@ AirZyme is a Stockholm-based climate tech startup (founded 2022) developing a bi
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Sorbents and components)
 - **2026-11-28** — Method set to Sorbents and components ([source](https://airzy.me/))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.f6s.com/company/airzyme))
 - **2026-04-19** — Merged a duplicate entry: AirZyme Sweden AB

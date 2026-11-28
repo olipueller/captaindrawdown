@@ -6,7 +6,7 @@ description: "Sells and runs ClinX wood-fired micro gas turbine combined heat-an
 url: "/directory/swiss-clinx/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
-seo_title: "Swiss ClinX: biochar as a side business, Switzerland | Captain Drawdown"
+seo_title: "Swiss ClinX: biochar equipment and inputs, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_country: "Switzerland"
 ---
@@ -14,10 +14,11 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About

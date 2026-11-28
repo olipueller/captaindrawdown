@@ -14,8 +14,11 @@ company_country: "Brazil"
 ---
 
 
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the direct air capture work of the DAC.SI pilot program with PUCRS counts toward carbon removal; the company's oil and gas production does not count, and neither does the studied conversion of captured CO2 into maritime and aviation fuels with Port of Açu.</p></div>
+
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
   <tr><th>Method</th><td>Project developer<br><small>Builds or operates DAC plants and hubs with capture technology licensed from others.</small></td></tr>
   <tr><th>Country</th><td>Brazil</td></tr>
@@ -23,7 +26,7 @@ company_country: "Brazil"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/repsol-sinopec-brasil/" target="_blank" rel="noopener">repsol-sinopec-brasil</a></td></tr>
   <tr><th>Status</th><td>Active (score: 70/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About

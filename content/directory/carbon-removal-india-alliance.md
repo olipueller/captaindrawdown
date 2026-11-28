@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Industry alliance/coalition convening CDR developers, researchers, and policymakers to build a durable CDR sector in India; it does not itself remove CO2."
 url: "/directory/carbon-removal-india-alliance/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Carbon Removal India Alliance: CDR enabling technology, India | Captain Drawdown"
+seo_title: "Carbon Removal India Alliance: carbon removal services across pathways, India | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.cria.earth/"
 company_linkedin: "https://www.linkedin.com/company/cria-earth/"
@@ -15,7 +15,8 @@ company_country: "India"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Enhanced Weathering</td></tr>
   <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
@@ -23,7 +24,7 @@ company_country: "India"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cria-earth/" target="_blank" rel="noopener">cria-earth</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ The Carbon Removal India Alliance (CRIA) is a non-partisan membership organisati
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Research and field building ([source](https://www.cria.earth/))
 - **2026-11-24** — News: Carbon Removal India Alliance: India’s Fertiliser Control Order now formally recognises biochar… ([source](https://www.linkedin.com/company/cria-earth/#post-4c7ea74e9a5e))
 - **2026-09-25** — News: Carbon Removal India Alliance: ð®ð3 Indiaâs Top Carbon Removal Suppliers ð®ð3 As durable… ([source](https://www.linkedin.com/company/cria-earth/#post-503ebe639179))

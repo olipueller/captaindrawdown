@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Climate consultancy and carbon credit broker that originates, manages, and sells CDR credits across multiple pathways on behalf of project developers and corporate buyers."
 url: "/directory/3degrees/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "3Degrees: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "3Degrees: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://3degreesinc.com/"
 company_linkedin: "https://www.linkedin.com/company/3degrees/"
@@ -15,7 +15,8 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Afforestation, Enhanced Weathering, Mineralization</td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
@@ -23,7 +24,7 @@ company_country: "United States"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/3degrees/" target="_blank" rel="noopener">3degrees</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
   <tr><th>Registry-verified</th><td>Climate Action Reserve</td></tr>
 </table>
 
@@ -45,6 +46,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://3degreesinc.com/))
 - **2026-10-24** — News: CarbiCrete: CarbiCrete is proud to share that our carbon removals are some of the earliest verified ([source](https://www.linkedin.com/company/carbicrete/#post-4559c307dc65))
 - **2026-09-13** — News: Onnu: Another household name is backing biochar PayPal is continuing to build a diversified carbo ([source](https://www.linkedin.com/company/onnuhq/#post-cfca6d15d35a))

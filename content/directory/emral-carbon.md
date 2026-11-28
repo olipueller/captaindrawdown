@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Carbon market brokerage and project finance advisory firm intermediating between carbon project developers and buyers across compliance and voluntary markets including CDR-relevant frameworks (EU…"
 url: "/directory/emral-carbon/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟡 Moderate"
-seo_title: "Emral Carbon: CDR enabling technology, United Kingdom | Captain Drawdown"
+seo_title: "Emral Carbon: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://emralcarbon.com"
 company_linkedin: "https://www.linkedin.com/company/emral-carbon/"
@@ -15,14 +15,15 @@ company_country: "United Kingdom"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://emralcarbon.com" target="_blank" rel="noopener">https://emralcarbon.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/emral-carbon/" target="_blank" rel="noopener">emral-carbon</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,8 @@ Emral Carbon is a UK-based carbon market brokerage, project finance, and advisor
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
+- **2026-11-28** — Focus set to side business: The record names carbon removal under the EU CRCF as one segment of its brokerage; in doubt it stays. ([source](https://emralcarbon.com))
 - **2026-11-28** — Method set to Finance and investment ([source](https://emralcarbon.com))
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://emralcarbon.com/))

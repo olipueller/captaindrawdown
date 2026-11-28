@@ -6,7 +6,7 @@ description: "Manufactures modular pyrolysis reactors (PX500/PX1500 series) that
 url: "/directory/pyreg/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "Pyreg: biochar company, Germany | Captain Drawdown"
+seo_title: "Pyreg: biochar equipment and inputs, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://pyreg.com/"
 company_linkedin: "https://www.linkedin.com/company/pyreg-gmbh/"
@@ -16,14 +16,15 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://pyreg.com/" target="_blank" rel="noopener">https://pyreg.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/pyreg-gmbh/" target="_blank" rel="noopener">pyreg-gmbh</a></td></tr>
   <tr><th>Status</th><td>Active (score: 65/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ PYREG GmbH is a German cleantech company founded in 2009 as a TH Bingen Universi
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://pyreg.com/))
 - **2026-11-24** — News: Pyreg: Industrial-scale data is essential when evaluating how PFAS treatment performs under real... ([source](https://www.linkedin.com/company/pyreg-gmbh/#post-f925f4595ba5))
 - **2026-08-06** — News: GECA Environnement: Canada just put federal money behind biochar infrastructure â and it's coming ([source](https://www.linkedin.com/company/geca-environnement/#post-ccec5b0d8103))

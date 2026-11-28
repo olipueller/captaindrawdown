@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Operates a voluntary carbon market registry platform where new crediting methodologies and projects are developed and approved via independent expert peer-review panels."
 url: "/directory/open-carbon-protocol/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Open Carbon Protocol: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "Open Carbon Protocol: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.ocp.earth/"
 company_linkedin: "https://www.linkedin.com/company/open-carbon-protocol/"
@@ -15,14 +15,15 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.ocp.earth/" target="_blank" rel="noopener">https://www.ocp.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/open-carbon-protocol/" target="_blank" rel="noopener">open-carbon-protocol</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Open Carbon Protocol (OCP) is a collaborative carbon crediting registry and meth
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Registry and standard ([source](https://www.ocp.earth/))
 - **2026-11-15** — Status Moderate → Active
 - **2026-11-02** — News: Carbon Containment Lab: Ready for development and destruction! After a multi-year process, we are… ([source](https://www.linkedin.com/company/carbon-containment-lab/#post-7212b2be185d))

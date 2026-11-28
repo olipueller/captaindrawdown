@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Environmental commodities brokerage and carbon project development firm that sources, trades, and facilitates sales of carbon credits (including biochar CDR) alongside EACs, biofuels, and compliance…"
 url: "/directory/act-group/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "ACT Group: CDR enabling technology, Netherlands | Captain Drawdown"
+seo_title: "ACT Group: carbon removal services across pathways, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.actgroup.com/"
 company_linkedin: "https://www.linkedin.com/company/actgroup/"
@@ -15,7 +15,8 @@ company_country: "Netherlands"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
@@ -23,7 +24,7 @@ company_country: "Netherlands"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/actgroup/" target="_blank" rel="noopener">actgroup</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -39,6 +40,7 @@ ACT Group (founded 2009, headquartered in Amsterdam) is a global environmental c
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.actgroup.com/))
 - **2026-11-14** — News: ACT Group: New ITMO transfer from Ghana! #Ghana and #Switzerland have taken another important step... ([source](https://www.linkedin.com/company/actgroup/#post-0f516d008325))
 - **2026-09-12** — News: ACT Group: Brimex Energy® emite el primer certificado de biometano de México para Norteamérica Br ([source](https://www.linkedin.com/company/actgroup/#post-b7ef658e7aa9))

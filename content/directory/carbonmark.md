@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Blockchain-based open marketplace and API for issuing, buying, selling, and retiring carbon credits, including a Carbonmark Direct on-chain issuance pathway for novel CDR methodologies (DAC, BECCS…"
 url: "/directory/carbonmark/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Carbonmark: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "Carbonmark: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonmark.com/"
 company_linkedin: "https://www.linkedin.com/company/carbonmarkcom/"
@@ -15,14 +15,15 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonmark.com/" target="_blank" rel="noopener">https://www.carbonmark.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonmarkcom/" target="_blank" rel="noopener">carbonmarkcom</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Carbonmark is a global carbon credits marketplace that connects project develope
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.carbonmark.com/))
 - **2026-10-19** — News: Carbonmark: Carbonmark and EcoRegistry are now connected. Credits certified under the Cercarbono… ([source](https://www.linkedin.com/company/carbonmarkcom/#post-82e025ba879d))
 - **2026-08-22** — News: Carbonmark: Software tools, and their friendly AI agent counterparts, can now retire carbon credits ([source](https://www.linkedin.com/company/carbonmarkcom/#post-d6b1b7c1c6e8))

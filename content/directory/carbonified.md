@@ -6,7 +6,7 @@ description: "Small Canadian carbon project developer working across biochar, re
 url: "/directory/carbonified/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
-seo_title: "Carbonified: biochar company, Canada | Captain Drawdown"
+seo_title: "Carbonified: biochar services, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonified.ca/"
 company_linkedin: "https://www.linkedin.com/company/carbonified/"
@@ -16,14 +16,15 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonified.ca/" target="_blank" rel="noopener">https://www.carbonified.ca/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonified/" target="_blank" rel="noopener">carbonified</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ Carbonified is a Canadian company providing "high-integrity carbon solutions" as
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Services and field building)
 - **2026-11-28** — Method set to Services and field building ([source](https://www.carbonified.ca/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.carbonified.ca/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.carbonified.ca/))

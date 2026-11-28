@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Non-profit accelerator program offering coaching, purchase agreements, recoverable grants, and network access to early-stage CDR startups across multiple pathways and geographies."
 url: "/directory/remove/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "remove: CDR enabling technology, Netherlands | Captain Drawdown"
+seo_title: "remove: carbon removal services across pathways, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://remove.global/"
 company_linkedin: "https://www.linkedin.com/company/remove-accelerator/"
@@ -15,14 +15,15 @@ company_country: "Netherlands"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://remove.global/" target="_blank" rel="noopener">https://remove.global/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/remove-accelerator/" target="_blank" rel="noopener">remove-accelerator</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ remove is a non-profit accelerator program focused solely on carbon dioxide remo
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Research and field building ([source](https://remove.global/))
 - **2026-11-28** — News: https://Puro.earth has certified and issued 280,449 CO2 Removal Certificates (CORCs) for a carbon... ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3n3exo3igy22n))
 - **2026-11-27** — News: Climeworks | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7532064541539749888/))
@@ -64,7 +66,6 @@ remove is a non-profit accelerator program focused solely on carbon dioxide remo
 - **2026-11-16** — News: "renewed push for carbon dioxide removal to be included in final text of COP31" #FFS they can't... ([source](https://bsky.app/profile/ranboydell.bsky.social/post/3n2fypgt7jk2x))
 - **2026-11-16** — News: Frontend Developer (Angular and React) at Mati Carbon in Bengaluru, Karnataka | Dreamwork ([source](https://www.dreamworkhq.com/job/bde8a720-8bce-4f9e-9d19-e2b82ce5757a))
 - **2026-11-15** — News: Metal–organic framework - Wikipedia ([source](https://en.wikipedia.org/wiki/Metal%E2%80%93organic_framework))
-- **2026-11-15** — News: Capture6: Venn Foundation 's October newsletter (link below) spotlights an exciting new PRI... ([source](https://www.linkedin.com/company/capture6/#post-08f48a6a0006))
 
 ---
 

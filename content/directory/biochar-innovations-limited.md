@@ -6,7 +6,7 @@ description: "Turns agricultural residues into biochar and blends it into a carb
 url: "/directory/biochar-innovations-limited/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
-seo_title: "Biochar Innovations Limited: biochar company, United Kingdom | Captain Drawdown"
+seo_title: "Biochar Innovations Limited: biochar services, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.biocharinnovations.co.uk"
 company_country: "United Kingdom"
@@ -15,11 +15,12 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar made by others into products (soil blends, feed, building materials, filters) or trades them; makes no char itself.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.biocharinnovations.co.uk" target="_blank" rel="noopener">https://www.biocharinnovations.co.uk</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -32,6 +33,7 @@ Biochar Innovations Limited is a small UK startup founded in 2022 (Companies Hou
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Biochar products)
 - **2026-11-28** — Method set to Biochar products ([source](https://www.biocharinnovations.co.uk))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.biocharinnovations.co.uk/))
 - **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/biochar-innovations-limited))

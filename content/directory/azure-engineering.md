@@ -6,7 +6,7 @@ description: "Engineering consultancy that designs biomass power plants using co
 url: "/directory/azure-engineering/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
-seo_title: "Azure Engineering: biochar as a side business, United States | Captain Drawdown"
+seo_title: "Azure Engineering: biochar equipment and inputs, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://azure-eng.com/"
 company_country: "United States"
@@ -15,12 +15,13 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://azure-eng.com/" target="_blank" rel="noopener">https://azure-eng.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About

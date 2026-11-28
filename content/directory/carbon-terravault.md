@@ -4,23 +4,26 @@ layout: "single"
 type: "directory"
 description: "Develops and operates Class VI geologic CO2 storage sites in California's San Joaquin basin (Elk Hills)."
 url: "/directory/carbon-terravault/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟡 Moderate"
-seo_title: "Carbon TerraVault: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "Carbon TerraVault: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.crc.com/carbon-terravault"
 company_country: "United States"
 ---
 
 
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Storage of CO2 from direct air capture projects, such as the planned California DAC Hub, counts as carbon removal; storage of fossil CO2 from CRC's gas plant and other industrial sources does not.</p></div>
+
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>DAC, Mineralization</td></tr>
   <tr><th>Method</th><td>CO2 transport and storage<br><small>Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.crc.com/carbon-terravault" target="_blank" rel="noopener">https://www.crc.com/carbon-terravault</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
-  <tr><th>CDR Focus</th><td>division</td></tr>
+  <tr><th>Carbon removal is</th><td>division of a larger company</td></tr>
 </table>
 
 ## About
@@ -31,6 +34,7 @@ Carbon TerraVault Holdings (CTV) is the carbon management subsidiary of oil and 
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Pathway changed from Mineralization to Enabling Tech; Method set to CO2 transport and storage ([source](https://www.crc.com/carbon-terravault))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Mineralization, division, 🟢 Active ([source](https://www.crc.com/news-releases/news-release-details/carbon-terravault-provides-2025-update))

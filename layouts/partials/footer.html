@@ -34,6 +34,9 @@
         {{- end }}
         <li><a href="/data/shops/">Shops</a></li>
         <li><a href="/directory/history/">Industry history</a></li>
+        {{- with site.GetPage "/directory/closed" }}
+        <li><a href="{{ .RelPermalink }}">Closed companies</a></li>
+        {{- end }}
         <li><a href="/cdr-researcher-census/collaboration/">Collaboration atlas</a></li>
       </ul>
     </div>

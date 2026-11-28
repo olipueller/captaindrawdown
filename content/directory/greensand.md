@@ -6,7 +6,7 @@ description: "greenSand mines, grinds and distributes olivine rock as a replacem
 url: "/directory/greensand/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
-seo_title: "greenSand: enhanced weathering company, Netherlands | Captain Drawdown"
+seo_title: "greenSand: enhanced weathering equipment and inputs, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://greensand.com/en"
 company_linkedin: "https://www.linkedin.com/company/greensand/"
@@ -16,13 +16,14 @@ company_country: "Netherlands"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Rock and input supply<br><small>Quarries, mills, treats or supplies the rock, or products that speed its weathering, and spreads none itself.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://greensand.com/en" target="_blank" rel="noopener">https://greensand.com/en</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/greensand/" target="_blank" rel="noopener">greensand</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ greenSand is a Netherlands-based enhanced rock weathering supplier in Enkhuizen,
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Rock and input supply)
 - **2026-11-28** — Method set to Rock and input supply ([source](https://greensand.com/en))
 - **2026-11-20** — News: greenSand: Carbon dioxide removal made it into the draft COP31 deal Huge news coming from... ([source](https://www.linkedin.com/company/greensand/#post-2648dc31656f))
 - **2026-11-08** — News: BioCirc: En festdag for CCS i Esbjerg BioCirc er største leverandør af biogen CO2 til EU’s første... ([source](https://www.linkedin.com/company/biocirc/#post-554bbe27b3e1))
@@ -64,7 +66,6 @@ greenSand is a Netherlands-based enhanced rock weathering supplier in Enkhuizen,
 - **2026-07-10** — News: Nuada deploys capture facility to advance Europe’s biogenic CO2 market | Carbon Capture | gasworld ([source](https://www.gasworld.com/story/nuada-deploys-capture-facility-to-advance-europes-biogenic-co2-market/2254113.article/))
 - **2026-06-23** — News: First biogenic CO2 rolls out of Denmark biogas CCS facility | Carbon Capture | gasworld ([source](https://www.gasworld.com/story/first-biogenic-co2-rolls-out-of-denmark-biogas-ccs-facility/2252852.article/))
 - **2026-06-15** — Status Active → Suspect ([source](https://greensand.com/en/blogs/news/greensand-japan))
-- **2026-05-01** — Status Moderate → Active ([source](https://greensand.com/en/blogs/news/greensand-japan))
 
 ---
 

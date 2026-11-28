@@ -16,13 +16,14 @@ company_country: "France"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
+  <tr><th>Method</th><td>Project developer<br><small>Develops BECCS projects at plants it does not own or that are not built yet, and plans to sell the removals.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbon-impact.net/" target="_blank" rel="noopener">https://www.carbon-impact.net/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-impact-france/" target="_blank" rel="noopener">carbon-impact-france</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Carbon Impact is a French carbon removal project developer, co-founded by energy
 
 ## History
 
+- **2026-11-28** — Method set to Project developer ([source](https://www.carbon-impact.net/credits-carbone/))
 - **2026-11-28** — Method set to Capture technology and project development ([source](https://www.carbon-impact.net/))
 - **2026-11-16** — News: Truecoco Ghana: We are pleased to announce that Truecoco Ghana, Tikobo One has been assigned a... ([source](https://www.linkedin.com/company/truecoco-ghana-ltd/#post-7443e0f8705d))
 - **2026-10-15** — News: Truecoco Ghana: We are pleased to announce that Truecoco Ghana, Tikobo One has been assigned a… ([source](https://www.linkedin.com/company/truecoco-ghana-ltd/#post-2eba577641a0))
@@ -64,7 +66,6 @@ Carbon Impact is a French carbon removal project developer, co-founded by energy
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/carbon-impact-sas))
 - **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.carbon-impact.net/monetise-co2/))
 - **2026-04-19** — Status Moderate → Likely Dead ([source](https://www.carbon-impact.net/))
-- **2026-04-19** — Classified as BECCS, supplier, 🟡 Moderate ([source](https://www.carbon-impact.net/monetise-co2/))
 
 ---
 

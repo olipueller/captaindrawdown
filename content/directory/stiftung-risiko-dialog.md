@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Does not remove CO2 itself; it runs the Swiss Carbon Removal Platform, a multi-stakeholder network that holds working groups, policy consultations and public-dialogue events on CDR."
 url: "/directory/stiftung-risiko-dialog/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Stiftung Risiko-Dialog: CDR enabling technology, Switzerland | Captain Drawdown"
+seo_title: "Stiftung Risiko-Dialog: carbon removal services across pathways, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.risiko-dialog.ch"
 company_linkedin: "https://www.linkedin.com/company/risk-dialogue-foundation/"
@@ -15,14 +15,15 @@ company_country: "Switzerland"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.risiko-dialog.ch" target="_blank" rel="noopener">https://www.risiko-dialog.ch</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/risk-dialogue-foundation/" target="_blank" rel="noopener">risk-dialogue-foundation</a></td></tr>
   <tr><th>Status</th><td>Active (score: 70/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -33,6 +34,7 @@ Stiftung Risiko-Dialog (Risk Dialogue Foundation) is a Swiss non-profit foundati
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Research and field building ([source](https://www.risiko-dialog.ch))
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.risiko-dialog.ch/en/gruppe/experts/))
 - **2026-11-16** — Reactivated: website reachable again

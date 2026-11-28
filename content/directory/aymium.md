@@ -6,7 +6,7 @@ description: "Aymium uses a proprietary non-combustion pyrolysis process to conv
 url: "/directory/aymium/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "Aymium: biochar company, United States | Captain Drawdown"
+seo_title: "Aymium: biochar as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://aymium.com/"
 company_linkedin: "https://www.linkedin.com/company/aymium/"
@@ -14,8 +14,11 @@ company_country: "United States"
 ---
 
 
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only Aymium's biocarbon applied to soil as an agricultural product counts as carbon removal; its metallurgical and bioenergy carbon, which replaces coal and coke and is burned or consumed in metals and energy production, does not.</p></div>
+
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
   <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
@@ -23,7 +26,7 @@ company_country: "United States"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aymium/" target="_blank" rel="noopener">aymium</a></td></tr>
   <tr><th>Status</th><td>Active (score: 70/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About
@@ -36,6 +39,7 @@ Aymium is a U.S. biocarbon producer headquartered in Minnesota with 600+ patents
 
 ## History
 
+- **2026-11-28** — Focus set to side business: Most of Aymium's biocarbon replaces coal and coke in metals and energy production, where the carbon is released… ([source](https://aymium.com/))
 - **2026-11-28** — Method set to Biochar production ([source](https://aymium.com/))
 - **2026-05-17** — News: CREW Carbon Secures $25M To Scale Its Wastewater Treatment Optimization Technology CREW Carbon has ([source](https://x.com/CaptainDrawdown/status/2055903220996714671))
 - **2026-05-17** — News: Canada has the geology to lead global CDR. Surficial mineralization in BC, Quebec, and the Prairies ([source](https://x.com/CaptainDrawdown/status/2055877885995446668))

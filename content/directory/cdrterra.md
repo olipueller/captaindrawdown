@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Government-funded multi-consortium research program investigating land-based CDR pathways (afforestation, BECCS, biochar, enhanced weathering, DACCS, soil carbon) and their policy implications for…"
 url: "/directory/cdrterra/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "CDRterra: CDR enabling technology, Germany | Captain Drawdown"
+seo_title: "CDRterra: carbon removal services across pathways, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://cdrterra.de/en/"
 company_linkedin: "https://www.linkedin.com/company/cdrterra/"
@@ -15,7 +15,8 @@ company_country: "Germany"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation, BECCS, Biochar, Enhanced Weathering, DAC</td></tr>
   <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
@@ -23,7 +24,7 @@ company_country: "Germany"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cdrterra/" target="_blank" rel="noopener">cdrterra</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -36,6 +37,7 @@ CDRterra is a German federal research funding program (BMFTR, formerly BMBF) lau
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Research and field building ([source](https://cdrterra.de/en/))
 - **2026-11-25** — News: SAFE-CO2 - CDRterra ([source](https://cdrterra.de/consortia/safe-co2/))
 - **2026-11-20** — News: Carbon Cascadia – The Carbon Dioxide Removal Game | Think Negative Pavilion | Blue Zone Pavilion... ([source](https://www.linkedin.com/feed/update/urn:li:share:7529461047737565184/))
@@ -65,7 +67,6 @@ CDRterra is a German federal research funding program (BMFTR, formerly BMBF) lau
 - **2026-08-11** — News: Great work by Mohammad Sadr, Danial Esmaeili, Matthias Jordan, Ronja Wollnik, Daniela Thrän. Their… ([source](https://www.linkedin.com/feed/update/urn:li:share:7492889244089200641/))
 - **2026-08-07** — News: CDRterra: New paper out: “Combining biochar and basanite rock powder enhances carbon dioxide… ([source](https://www.linkedin.com/company/cdrterra/#post-e4f2b8d926b2))
 - **2026-08-07** — News: CDRterra: How can different CDR approaches be combined effectively? A study from our Phase 1… ([source](https://www.linkedin.com/company/cdrterra/#post-ca3322893d5a))
-- **2026-08-06** — News: Frontiers | Combining biochar and basanite rock powder enhances carbon dioxide removal by carbonate ([source](https://www.linkedin.com/feed/update/urn:li:share:7490701047317815296/))
 
 ---
 

@@ -4,8 +4,7 @@ layout: "single"
 type: "directory"
 description: "Operates SynCraft wood-gasification CHP plants for electricity and heat, collecting the solid carbon residue as EBC-certified biochar for soil amendment and construction materials."
 url: "/directory/forest-energy-inc/"
-pathway: "Biochar"
-liveliness: "🟢 Active"
+closed: "true"
 seo_title: "Forest Energy Inc: biochar as a side business, Japan | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://forestenergy.jp/"
@@ -14,28 +13,28 @@ company_country: "Japan"
 ---
 
 
+<div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> According to the company website, its consolidated subsidiary Shingu Forest Energy LLC was placed into bankruptcy proceedings by the Wakayama District Court on 23 January 2025; the parent company continues in biomass power and equipment sales without any carbon removal activity on its website. (<a href="https://forestenergy.jp/news/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
+
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
   <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>Japan</td></tr>
   <tr><th>Website</th><td><a href="https://forestenergy.jp/" target="_blank" rel="noopener">https://forestenergy.jp/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/forest-energy/" target="_blank" rel="noopener">forest-energy</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Status</th><td>Closed (23 January 2025)</td></tr>
 </table>
 
 ## About
 
 Forest Energy Inc. is a Tokyo-based company that develops and operates small-scale woody biomass cogeneration plants in rural Japan, partnering with Austria's SynCraft and INNIO's Jenbacher engines. At its Shingu, Wakayama plant it produces biochar as a byproduct of wood-gas power generation, and in 2023 became the first in Japan to receive the European Biochar Certificate (EBC Basic Materials), monetizing CO2 removal via J-Credits and Carbonfuture.
 
-![Forest Energy Inc website](/screenshots/forest-energy-inc.png)
-
 
 
 ## History
 
+- **2026-11-28** — Marked as closed: According to the company website, its consolidated subsidiary Shingu Forest Energy LLC was placed into bankruptcy… ([source](https://forestenergy.jp/news/))
 - **2026-11-28** — Method set to Biochar as a co-product ([source](https://forestenergy.jp/))
 - **2026-09-09** — News: Forest Energy Inc: ãVolterå°å ¥å ã®ãç ́1ä»ï1⁄2äoä ̧å·¥ååoæ§ã äoä ̧å·¥ååoã§ã… ([source](https://www.linkedin.com/company/forest-energy/#post-ec9f1a77bd6f))
 - **2026-08-15** — Status Moderate → Active

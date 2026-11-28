@@ -6,7 +6,7 @@ description: "Designs and manufactures two-stage flame-curtain C1000 pyrolysis u
 url: "/directory/woodtek-biochar/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
-seo_title: "Woodtek Biochar: biochar company, United Kingdom | Captain Drawdown"
+seo_title: "Woodtek Biochar: biochar equipment and inputs, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.woodtekbiochar.com/"
 company_linkedin: "https://www.linkedin.com/company/carbonhillbiochar/"
@@ -16,13 +16,14 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.woodtekbiochar.com/" target="_blank" rel="noopener">https://www.woodtekbiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonhillbiochar/" target="_blank" rel="noopener">carbonhillbiochar</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ Woodtek is a family-run Mid-Wales engineering firm that designs and manufactures
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.woodtekbiochar.com/))
 - **2026-09-15** — Status Suspect → Likely Dead ([source](https://biochartoday.com/news/ibi-study-tour-day-2-woodtek-biochar/))
 - **2026-05-01** — Status Active → Suspect ([source](https://biochartoday.com/news/ibi-study-tour-day-2-woodtek-biochar/))

@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Industry association / policy advocacy body representing CDR developers, investors, and buyers before the EU and UNFCCC."
 url: "/directory/negative-emissions-platform/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Negative Emissions Platform: CDR enabling technology, Belgium | Captain Drawdown"
+seo_title: "Negative Emissions Platform: carbon removal services across pathways, Belgium | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.negative-emissions.org"
 company_linkedin: "https://www.linkedin.com/company/negative-emissions-platform/"
@@ -15,14 +15,15 @@ company_country: "Belgium"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Website</th><td><a href="https://www.negative-emissions.org" target="_blank" rel="noopener">https://www.negative-emissions.org</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/negative-emissions-platform/" target="_blank" rel="noopener">negative-emissions-platform</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,7 @@ The Negative Emissions Platform (NEP) is a Brussels-based non-profit membership 
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Research and field building ([source](https://www.negative-emissions.org))
 - **2026-11-25** — News: For hard-to-abate sectors like aviation, permanent carbon removal is part of the route to net… ([source](https://www.linkedin.com/feed/update/urn:li:share:7531330266636632067/))
 - **2026-11-24** — News: Negative Emissions Platform | 7 likes · 2 comments | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:share:7530983294897885186/))
@@ -64,7 +66,6 @@ The Negative Emissions Platform (NEP) is a Brussels-based non-profit membership 
 - **2026-09-16** — News: “Europe can, must and will stay the course on our climate targets.”- a welcome message from… ([source](https://www.linkedin.com/feed/update/urn:li:share:7505927075082690560/))
 - **2026-09-16** — News: Exomad Green joins the Negative Emissions Platform | Negative Emissions Platform ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7505949087230218241/))
 - **2026-09-16** — News: Exomad Green joins the Negative Emissions Platform ([source](https://www.negative-emissions.org/updates/exomad-green-joins-the-negative-emissions-platform))
-- **2026-09-16** — News: Not even lunchtime in Strasbourg, and we’ve already had two useful conversations about permanent… ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7505556891750670336/))
 
 ---
 

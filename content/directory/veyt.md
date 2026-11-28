@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Subscription analytics platform providing price data, forecasts, and policy intelligence for compliance and voluntary carbon markets (including removals) plus renewable energy certificates."
 url: "/directory/veyt/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Veyt: CDR enabling technology, Norway | Captain Drawdown"
+seo_title: "Veyt: carbon removal services across pathways, Norway | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://veyt.com"
 company_linkedin: "https://www.linkedin.com/company/veyt-no/"
@@ -15,14 +15,15 @@ company_country: "Norway"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Software and data<br><small>Software, data or analytics for the removal market that is not MRV.</small></td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Website</th><td><a href="https://veyt.com" target="_blank" rel="noopener">https://veyt.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/veyt-no/" target="_blank" rel="noopener">veyt-no</a></td></tr>
   <tr><th>Status</th><td>Active (score: 65/100)</td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About
@@ -35,6 +36,8 @@ Veyt is an Oslo-based independent market intelligence provider for carbon market
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
+- **2026-11-28** — Focus set to side business: The record says its analytics cover carbon removal credits; whoever serves one durable pathway stays. ([source](https://veyt.com/solutions/))
 - **2026-11-28** — Method set to Software and data ([source](https://veyt.com))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate

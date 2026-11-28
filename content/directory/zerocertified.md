@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "VCM consultancy and methodology-development firm that supported carbon-removal project developers with certification, financing and credit trading."
 url: "/directory/zerocertified/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟡 Moderate"
-seo_title: "ZEROCertified: CDR enabling technology, Netherlands | Captain Drawdown"
+seo_title: "ZEROCertified: carbon removal services across pathways, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://zerocertified.com/"
 company_country: "Netherlands"
@@ -14,12 +14,13 @@ company_country: "Netherlands"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://zerocertified.com/" target="_blank" rel="noopener">https://zerocertified.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -32,6 +33,7 @@ ZEROCertified was a Netherlands-based voluntary carbon market consultancy and me
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Advisory and project development ([source](https://zerocertified.com/))
 - **2026-04-19** — Status Likely Dead → Moderate
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🔴 Likely Dead ([source](https://zerocertified.com/))

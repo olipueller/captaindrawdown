@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Software platform and expert services aggregating carbon credit project data across registries to streamline buyer sourcing, diligence, procurement, and portfolio management."
 url: "/directory/patch/"
-pathway: "Enabling Tech"
+pathway: "CDR in general"
 liveliness: "🟢 Active"
-seo_title: "Patch: CDR enabling technology, United States | Captain Drawdown"
+seo_title: "Patch: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.patch.io/"
 company_linkedin: "https://www.linkedin.com/company/usepatch/"
@@ -15,7 +15,8 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
   <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.patch.io/" target="_blank" rel="noopener">https://www.patch.io/</a></td></tr>
@@ -23,7 +24,7 @@ company_country: "United States"
   <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>12 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
-  <tr><th>CDR Focus</th><td>ecosystem</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -39,6 +40,7 @@ Patch is a San Francisco-based carbon credit platform that combines software, da
 
 ## History
 
+- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.patch.io/))
 - **2026-11-06** — News: Patch: Supply says 6%. Buyers say 92%. That's the gap I keep coming back to in our 2026 data... ([source](https://www.linkedin.com/company/usepatch/#post-0b7ef5b4594b))
 - **2026-10-29** — News: A patch of the Gulf of Maine turned hot pink: scientists poured 16,500 gallons of lye into the sea… ([source](https://www.futura-sciences.com/en/a-patch-of-the-gulf-of-maine-turned-hot-pink-scientists-poured-16500-gallons-of-lye-into-the-sea-to-help-it-absorb-co2_901932/))

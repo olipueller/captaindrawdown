@@ -6,7 +6,7 @@ description: "Sells high-grade biochar and biochar/poultry-litter pellets as agr
 url: "/directory/regen-agri-source/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
-seo_title: "Regen Agri-Source: biochar as a side business, United States | Captain Drawdown"
+seo_title: "Regen Agri-Source: biochar services, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.ragris.com/"
 company_country: "United States"
@@ -15,11 +15,12 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar made by others into products (soil blends, feed, building materials, filters) or trades them; makes no char itself.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.ragris.com/" target="_blank" rel="noopener">https://www.ragris.com/</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
-  <tr><th>CDR Focus</th><td>side_business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About

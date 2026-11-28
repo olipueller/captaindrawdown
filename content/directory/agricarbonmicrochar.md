@@ -6,7 +6,7 @@ description: "Pyrolysis of biomass into microgranular biochar enriched with orga
 url: "/directory/agricarbonmicrochar/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
-seo_title: "agriCARBON/MicroCHAR: biochar company, Czech Republic | Captain Drawdown"
+seo_title: "agriCARBON/MicroCHAR: biochar services, Czech Republic | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.microchar.eu/"
 company_linkedin: "https://www.linkedin.com/company/microchar/"
@@ -16,12 +16,13 @@ company_country: "Czech Republic"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar made by others into products (soil blends, feed, building materials, filters) or trades them; makes no char itself.</small></td></tr>
   <tr><th>Country</th><td>Czech Republic</td></tr>
   <tr><th>Website</th><td><a href="https://www.microchar.eu/" target="_blank" rel="noopener">https://www.microchar.eu/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/microchar/" target="_blank" rel="noopener">microchar</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
-  <tr><th>CDR Focus</th><td>supplier</td></tr>
+  <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
@@ -34,6 +35,7 @@ MicroCHAR is a microgranular biochar-based soil conditioner/fertilizer developed
 
 ## History
 
+- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Biochar products)
 - **2026-11-28** — Method set to Biochar products ([source](https://www.microchar.eu/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.microchar.eu/en/microchar-en/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.microchar.eu/en/microchar-en/))
