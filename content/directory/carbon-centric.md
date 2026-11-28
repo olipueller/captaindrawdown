@@ -7,7 +7,7 @@ url: "/directory/carbon-centric/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Carbon Centric: BECCS company, Norway | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carboncentric.no/en"
 company_linkedin: "https://www.linkedin.com/company/carboncentric/"
 company_country: "Norway"
@@ -17,6 +17,7 @@ company_country: "Norway"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Website</th><td><a href="https://www.carboncentric.no/en" target="_blank" rel="noopener">https://www.carboncentric.no/en</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carboncentric/" target="_blank" rel="noopener">carboncentric</a></td></tr>
@@ -35,6 +36,7 @@ Carbon Centric is a Norwegian carbon-capture developer founded in 2021 that buil
 
 ## History
 
+- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://www.carboncentric.no/en))
 - **2026-11-13** — News: BECCS Kirkenær — Other emerging ([source](https://puro.earth/cdr-credit-suppliers/facilities/beccs-kirkenaer))
 - **2026-11-02** — News: Carbon Centric: A year of operational success in carbon capture at Rakkestad. The first Canopy by ([source](https://www.linkedin.com/company/carboncentric/#post-c33dabafb4c3))
 - **2026-10-03** — News: Carbon Centric: The EU proposes to buy up to 250 million permanent carbon removal units. Overall… ([source](https://www.linkedin.com/company/carboncentric/#post-22534bb1dd0d))

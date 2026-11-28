@@ -7,7 +7,7 @@ url: "/directory/kohlehelden/"
 pathway: "Biochar"
 liveliness: "🟠 Suspect"
 seo_title: "KohleHelden: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://kohlehelden.de/"
 company_country: "Germany"
 ---
@@ -15,6 +15,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://kohlehelden.de/" target="_blank" rel="noopener">https://kohlehelden.de/</a></td></tr>
   <tr><th>Status</th><td>Suspect (score: 40/100)</td></tr>
@@ -31,6 +32,7 @@ KohleHelden is a family-run biochar producer in Zierenberg (North Hesse, Germany
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://kohlehelden.de/))
 - **2026-08-15** — Status Moderate → Suspect ([source](https://www.moebel.de/garten/pflanzen?data-sheet=4b59640ca1afc9d6bd6b8af3adec86ed))
 - **2026-05-01** — Status Active → Moderate ([source](https://www.moebel.de/garten/pflanzen?data-sheet=4b59640ca1afc9d6bd6b8af3adec86ed))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://kohlehelden.de/))

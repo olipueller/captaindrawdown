@@ -7,7 +7,7 @@ url: "/directory/inherit/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Inherit: BECCS company, Norway | Captain Drawdown"
-lastmod: "2026-11-18"
+lastmod: "2026-11-28"
 company_url: "https://www.inheritcarbonsolutions.com/"
 company_linkedin: "https://www.linkedin.com/company/agero-carbon-solutions/"
 company_country: "Norway"
@@ -17,6 +17,7 @@ company_country: "Norway"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biogas and biomethane with CCS<br><small>Captures the biogenic CO2 separated in biogas upgrading and stores it.</small></td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Website</th><td><a href="https://www.inheritcarbonsolutions.com/" target="_blank" rel="noopener">https://www.inheritcarbonsolutions.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/agero-carbon-solutions/" target="_blank" rel="noopener">agero-carbon-solutions</a></td></tr>
@@ -35,6 +36,7 @@ Inherit Carbon Solutions is a Norwegian carbon removal company founded in 2021 a
 
 ## History
 
+- **2026-11-28** — Method set to Biogas and biomethane with CCS ([source](https://www.inheritcarbonsolutions.com/))
 - **2026-11-18** — News: VEAS wastewater treatment plant BECCS value chain — BECCS ([source](https://www.inheritcs.com/insight/what-is-a-carbon-removal-credit))
 - **2026-11-06** — News: Inherit: Two projects in operation in two countries! Last week, we started capturing CO2 from a... ([source](https://www.linkedin.com/company/agero-carbon-solutions/#post-62b6ad417f5b))
 - **2026-10-05** — News: Inherit: Two projects in operation in two countries! Last week, we started capturing CO2 from a… ([source](https://www.linkedin.com/company/agero-carbon-solutions/#post-e6ad4b0968a4))

@@ -7,7 +7,7 @@ url: "/directory/co2rail/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "CO2Rail: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.co2rail.com/"
 company_linkedin: "https://www.linkedin.com/company/co2rail/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Other/Undisclosed)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.co2rail.com/" target="_blank" rel="noopener">https://www.co2rail.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/co2rail/" target="_blank" rel="noopener">co2rail</a></td></tr>
@@ -35,6 +35,7 @@ CO2Rail Company is a US-based start-up founded in 2020 developing rail-based, se
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.co2rail.com/))
 - **2026-09-13** — News: This heat pump hot water heater (HPHW) that hangs on a wall seems like it could be nice in many… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mvgjla3yg22n))
 - **2026-09-06** — News: CO2Rail: ð CO2Rail Company is officially launching our $9.65 million Seed+ raise to build, test, ([source](https://www.linkedin.com/company/co2rail/#post-6d833591592a))
 - **2026-08-29** — News: CO2Rail: CO2Rail Company is officially launching our $9.65 million Seed+ raise to build, test… ([source](https://www.linkedin.com/company/co2rail/#post-5201b85d7281))

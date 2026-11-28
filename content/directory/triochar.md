@@ -7,7 +7,7 @@ url: "/directory/triochar/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Triochar: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://triochar.io/"
 company_country: "Germany"
 ---
@@ -15,7 +15,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://triochar.io/" target="_blank" rel="noopener">https://triochar.io/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -30,6 +30,7 @@ Triochar is a biochar carbon removal developer. It works with smallholder farmer
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://triochar.io/))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://triochar.io/))
 - **2026-11-16** — Added to the directory ([source](https://www.cdr.fyi/marketplace/triochar))
 

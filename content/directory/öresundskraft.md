@@ -7,7 +7,7 @@ url: "/directory/öresundskraft/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Öresundskraft: BECCS as a side business, Sweden | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.oresundskraft.se/"
 company_linkedin: "https://www.linkedin.com/company/oresundskraft/"
 company_country: "Sweden"
@@ -16,6 +16,7 @@ company_country: "Sweden"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Waste-to-energy with CCS<br><small>Captures CO2 at waste incinerators; the biogenic share counts as removal.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.oresundskraft.se/" target="_blank" rel="noopener">https://www.oresundskraft.se/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/oresundskraft/" target="_blank" rel="noopener">oresundskraft</a></td></tr>
@@ -37,6 +38,7 @@ company_country: "Sweden"
 
 ## History
 
+- **2026-11-28** — Method set to Waste-to-energy with CCS ([source](https://www.oresundskraft.se/))
 - **2026-11-16** — News: Öresundskraft Reaches FID To Scale Bioenergy Carbon Capture ([source](https://carbonherald.com/oresundskraft-reaches-fid-to-scale-bioenergy-carbon-capture/?utm_source=rss&utm_medium=rss&utm_campaign=oresundskraft-reaches-fid-to-scale-bioenergy-carbon-capture))
 - **2026-10-29** — News: Northern Lights: The European CCS market continues to progress Last week, Sweden announced SEK ([source](https://www.linkedin.com/company/northern-lights-jv/#post-f1f230625716))
 - **2026-10-28** — News: Nordbex: Historisk dag och historiskt beslut! 30/9 fattade Öresundskrafts styrelse Final Investment ([source](https://www.linkedin.com/company/nordbex/#post-ece4373e4f14))

@@ -4,10 +4,10 @@ layout: "single"
 type: "directory"
 description: "CORMETECH extrudes ceramic honeycomb substrates loaded with amine sorbents to produce custom CO2 adsorber \"contactors\" that are supplied to DAC and point-source-capture developers."
 url: "/directory/cormetech/"
-pathway: "Enabling Tech"
+pathway: "DAC"
 liveliness: "🟢 Active"
-seo_title: "CORMETECH: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+seo_title: "CORMETECH: direct air capture as a side business, United States | Captain Drawdown"
+lastmod: "2026-11-28"
 company_url: "https://www.cormetech.com/"
 company_linkedin: "https://www.linkedin.com/company/cormetech/"
 company_country: "United States"
@@ -15,9 +15,9 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Secondary pathways</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>Direct Air Capture</td></tr>
+  <tr><th>Pathway</th><td>DAC</td></tr>
+  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Sorbents and components<br><small>Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.cormetech.com/" target="_blank" rel="noopener">https://www.cormetech.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cormetech/" target="_blank" rel="noopener">cormetech</a></td></tr>
@@ -40,6 +40,7 @@ CORMETECH is a North Carolina-based manufacturer of Selective Catalytic Reductio
 
 ## History
 
+- **2026-11-28** — Pathway changed from Enabling Tech to DAC; Method set to Sorbents and components ([source](https://www.cormetech.com/))
 - **2026-04-19** — Classified as Enabling Tech, side business, 🟢 Active ([source](https://www.cormetech.com/))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.cormetech.com/carbon-capture/))
 - **2026-04-18** — Classified as DAC, supplier, 🟢 Active ([source](https://www.cormetech.com/direct-air-capture/))

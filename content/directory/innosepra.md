@@ -7,7 +7,7 @@ url: "/directory/innosepra/"
 pathway: "DAC"
 liveliness: "🔴 Likely Dead"
 seo_title: "InnoSepra: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.innosepra.com/"
 company_linkedin: "https://www.linkedin.com/company/innosepra/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.innosepra.com/" target="_blank" rel="noopener">https://www.innosepra.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/innosepra/" target="_blank" rel="noopener">innosepra</a></td></tr>
@@ -36,6 +36,7 @@ InnoSepra LLC is a New Jersey-based R&D company founded by Dr. Ravi Jain that de
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.innosepra.com/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://nationalcarboncapturecenter.com/developers-direct-air-capture-technologies/))
 - **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.innosepra.com/))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.innosepra.com/))

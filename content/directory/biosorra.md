@@ -7,7 +7,7 @@ url: "/directory/biosorra/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Biosorra: biochar company, Kenya | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.biosorra.com/"
 company_linkedin: "https://www.linkedin.com/company/biosorra/"
 company_country: "Kenya"
@@ -16,6 +16,7 @@ company_country: "Kenya"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Kenya</td></tr>
   <tr><th>Website</th><td><a href="https://www.biosorra.com/" target="_blank" rel="noopener">https://www.biosorra.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biosorra/" target="_blank" rel="noopener">biosorra</a></td></tr>
@@ -34,6 +35,7 @@ Biosorra is a female-led Kenyan biochar pure-play operating what it describes as
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.biosorra.com/))
 - **2026-05-28** — News: Les principaux fabricants de biochar transforment la santé des sols et l’élimination du carbone ([source](https://www.fortunebusinessinsights.com/blog/top-biochar-companies-11204))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbonherald.com/biosorra-to-scale-biochar-production-in-kenya-with-new-3-5m-in-seed-funding/))
 - **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbonherald.com/biosorra-to-scale-biochar-production-in-kenya-with-new-3-5m-in-seed-funding/))

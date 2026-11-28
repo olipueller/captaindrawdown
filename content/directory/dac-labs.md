@@ -7,7 +7,7 @@ url: "/directory/dac-labs/"
 pathway: "DAC"
 liveliness: "🔴 Likely Dead"
 seo_title: "DAC Labs: direct air capture company, Australia | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.daclaboratories.com/"
 company_linkedin: "https://www.linkedin.com/company/dac-laboratories/"
 company_country: "Australia"
@@ -17,7 +17,7 @@ company_country: "Australia"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Other/Undisclosed)</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://www.daclaboratories.com/" target="_blank" rel="noopener">https://www.daclaboratories.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/dac-laboratories/" target="_blank" rel="noopener">dac-laboratories</a></td></tr>
@@ -36,6 +36,7 @@ Dac Labs (Dac Laboratories) is a University of Sydney spinout developing a low-c
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical ([source](https://www.daclaboratories.com/))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://www.daclaboratories.com/media))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://www.daclaboratories.com/media))
 - **2026-06-15** — Status Active → Likely Dead ([source](https://www.daclaboratories.com/media))

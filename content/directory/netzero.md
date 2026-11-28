@@ -7,7 +7,7 @@ url: "/directory/netzero/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "NetZero: biochar company, France | Captain Drawdown"
-lastmod: "2026-11-18"
+lastmod: "2026-11-28"
 company_url: "https://netzero.green/en/"
 company_linkedin: "https://www.linkedin.com/company/netzero/"
 company_country: "France"
@@ -16,6 +16,7 @@ company_country: "France"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://netzero.green/en/" target="_blank" rel="noopener">https://netzero.green/en/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/netzero/" target="_blank" rel="noopener">netzero</a></td></tr>
@@ -47,6 +48,8 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://netzero.green/en/))
+- **2026-11-25** — News: Einer der IPCC-Hauptautoren für CO2-Entnahme vergleicht #CDR Methoden mit Kernfusion und rät von... ([source](https://bsky.app/profile/twixscherer.bsky.social/post/3n34nfodnrs26))
 - **2026-11-18** — News: Circle Carbon: Aperam BioEnergia and Circle Carbon partnering to advance circular innovation and... ([source](https://www.linkedin.com/company/circlecarbon/#post-dea2f83e47a1))
 - **2026-10-27** — News: Onnu: We’re pleased to announce that, following a rigorous validation of our CarboFlow technology… ([source](https://www.linkedin.com/company/onnuhq/#post-21cbe8dd2c30))
 - **2026-10-22** — News: Southern Green Gas: Capturing CO2 directly from the atmosphere is a vital step for decarbonising… ([source](https://www.linkedin.com/company/southern-green-gas/#post-dc61a5d1dd94))
@@ -75,8 +78,6 @@ Independently verified by carbon-credit registries:
 - **2026-07-24** — News: Onnu: Another positive move for the biochar market. Following an initial collaboration that began ([source](https://www.linkedin.com/company/onnuhq/#post-195fcc91a427))
 - **2026-07-23** — News: Bigadan A/S: THIS IS MORE THAN A TRANSACTION The Economist has chosen our BECCS project â… ([source](https://www.linkedin.com/company/bigadan-a-s/#post-3b6c8dd59f0c))
 - **2026-07-22** — News: NetZero: We are thrilled to announce the expansion of our operations to sugarcane – a major… ([source](https://www.linkedin.com/company/netzerogreen/#post-414f7da1e205))
-- **2026-07-22** — News: NetZero: We are proud to announce the signature of a MOU with Atvos , one of the largest biofuel… ([source](https://www.linkedin.com/company/netzerogreen/#post-1f61473e373c))
-- **2026-07-22** — News: NetZero: Last Friday, NetZero inaugurated its fourth biochar factory. Located in Brazil's largest… ([source](https://www.linkedin.com/company/netzerogreen/#post-d24bc5388ed6))
 
 ---
 

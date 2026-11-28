@@ -7,7 +7,7 @@ url: "/directory/carbon-removal-standards-initiative/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Carbon Removal Standards Initiative: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://carbonremovalstandards.org"
 company_country: "United States"
 ---
@@ -15,6 +15,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://carbonremovalstandards.org" target="_blank" rel="noopener">https://carbonremovalstandards.org</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -31,6 +32,8 @@ The Carbon Removal Standards Initiative (CRSI) is an independent US nonprofit. A
 
 ## History
 
+- **2026-11-28** — Method set to Research and field building ([source](https://carbonremovalstandards.org))
+- **2026-11-26** — News: Aggregated monitoring of enhanced weathering on agricultural lands ([source](https://cdrxiv.org/preprint/394))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://carbonremovalstandards.org/crsi-at-agu25/))
 - **2026-11-16** — Added to the directory ([source](https://carbonremovalstandards.org/carbon-gap-summit-2026/))

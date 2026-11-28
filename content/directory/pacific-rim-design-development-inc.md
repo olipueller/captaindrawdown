@@ -7,7 +7,7 @@ url: "/directory/pacific-rim-design-development-inc/"
 pathway: "Ocean CDR"
 liveliness: "🟡 Moderate"
 seo_title: "Pacific Rim Design & Development Inc.: ocean CDR as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "http://www.prdd.net"
 company_country: "United States"
 ---
@@ -16,7 +16,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Ocean alkalinity enhancement<br><small>Adds alkaline minerals or solutions directly to seawater or the coast.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="http://www.prdd.net" target="_blank" rel="noopener">http://www.prdd.net</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -33,6 +33,7 @@ Pacific Rim Design & Development (PRDD) is an environmental engineering firm in 
 
 ## History
 
+- **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](http://www.prdd.net))
 - **2026-11-16** — Classified as Ocean CDR, side business, 🟡 Moderate ([source](https://oceanacidification.noaa.gov/partners/pacific-rim-design-development/))
 - **2026-11-16** — Added to the directory ([source](https://www.cdr.fyi/supplier/pacific-rim-design-development))
 

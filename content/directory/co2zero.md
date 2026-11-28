@@ -7,7 +7,7 @@ url: "/directory/co2zero/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "CO2Zero: direct air capture company, Netherlands | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://co2zero.online/"
 company_linkedin: "https://www.linkedin.com/company/co%E2%82%82zero/"
 company_country: "Netherlands"
@@ -16,7 +16,7 @@ company_country: "Netherlands"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://co2zero.online/" target="_blank" rel="noopener">https://co2zero.online/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/co%E2%82%82zero/" target="_blank" rel="noopener">co%E2%82%82zero</a></td></tr>
@@ -35,6 +35,7 @@ CO₂Zero positions itself as the first open-innovation DAC integrator, offering
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://co2zero.online/))
 - **2026-11-15** — Status Likely Dead → Active ([source](https://yesdelft.com/startups/co%E2%82%82zero/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://yesdelft.com/startups/co%E2%82%82zero/))
 - **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://co2zero.online/))

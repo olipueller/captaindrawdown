@@ -7,7 +7,7 @@ url: "/directory/wastex/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "WasteX: biochar company, Singapore | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.wastex.io/"
 company_linkedin: "https://www.linkedin.com/company/wastex/"
 company_country: "Singapore"
@@ -16,6 +16,7 @@ company_country: "Singapore"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
   <tr><th>Website</th><td><a href="https://www.wastex.io/" target="_blank" rel="noopener">https://www.wastex.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/wastex/" target="_blank" rel="noopener">wastex</a></td></tr>
@@ -38,6 +39,7 @@ WasteX is a Singapore-based climate-tech startup founded in 2022 by Pawel Kuznic
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.wastex.io/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.wastex.io/post/biochar-in-concrete))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.wastex.io/about-us))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.wastex.io))

@@ -7,7 +7,7 @@ url: "/directory/liferaft/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Liferaft: biochar company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.liferaft.cc/"
 company_linkedin: "https://www.linkedin.com/company/liferaftcc/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.liferaft.cc/" target="_blank" rel="noopener">https://www.liferaft.cc/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/liferaftcc/" target="_blank" rel="noopener">liferaftcc</a></td></tr>
@@ -35,6 +35,7 @@ Liferaft is a U.S.-headquartered biochar company focused on durable carbon captu
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.liferaft.cc/))
 - **2026-07-31** — News: Microsoft Carbon Capture 2026, 1M Tonne Liferaft Deal - EnkiAI ([source](https://enkiai.com/carbon-capture/microsoft-beccs-data-centers/))
 - **2026-07-29** — News: Liferaft, Microsoft, and Supercritical Finalize 10-Year Offtake Agreement for One Million Carbon… ([source](https://biochartoday.com/news/liferaft-microsoft-and-supercritical-finalize-10-year-offtake-agreement-for-one-million-carbon-removal-units/))
 - **2026-07-27** — News: Liferaft: Liferaft is thrilled to announce our partnership with Microsoft on a one million carbon… ([source](https://www.linkedin.com/company/liferaftcc/#post-8eff225af141))

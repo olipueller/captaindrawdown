@@ -7,7 +7,7 @@ url: "/directory/better-carbon-bv/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Better Carbon BV: biochar company, Netherlands | Captain Drawdown"
-lastmod: "2026-10-23"
+lastmod: "2026-11-28"
 company_url: "https://bettercarbon.eu/"
 company_linkedin: "https://www.linkedin.com/company/better-carbon/"
 company_country: "Netherlands"
@@ -16,7 +16,7 @@ company_country: "Netherlands"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://bettercarbon.eu/" target="_blank" rel="noopener">https://bettercarbon.eu/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/better-carbon/" target="_blank" rel="noopener">better-carbon</a></td></tr>
@@ -35,6 +35,8 @@ Better Carbon B.V. is a Netherlands-based small biochar producer that creates bi
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://bettercarbon.eu/))
+- **2026-11-24** — News: Better Carbon BV: A new review in Nature Reviews Earth &amp; Environment pulled together field... ([source](https://www.linkedin.com/company/better-carbon/#post-d1551bf9c31a))
 - **2026-10-23** — News: Better Carbon BV: One tonne of #biomass residue, two avenues: biochar or sustainable aviation… ([source](https://www.linkedin.com/company/better-carbon/#post-9cc760cb7905))
 - **2026-08-15** — Status Moderate → Active
 - **2026-08-04** — News: Better Carbon BV: Isometric has issued Biochar Solutions LTD ' first 2,821 carbon removal… ([source](https://www.linkedin.com/company/better-carbon/#post-d4b64d392b90))

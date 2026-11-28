@@ -7,7 +7,7 @@ url: "/directory/greenboost/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "GreenBoost: CDR enabling technology, Italy | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.greenboost.it/"
 company_linkedin: "https://www.linkedin.com/company/greenboost/"
 company_country: "Italy"
@@ -16,7 +16,7 @@ company_country: "Italy"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>Italy</td></tr>
   <tr><th>Website</th><td><a href="https://www.greenboost.it/" target="_blank" rel="noopener">https://www.greenboost.it/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/greenboost/" target="_blank" rel="noopener">greenboost</a></td></tr>
@@ -35,6 +35,7 @@ GreenBoost is an Italian consultancy offering carbon removal project due diligen
 
 ## History
 
+- **2026-11-28** — Method set to Advisory and project development ([source](https://www.greenboost.it/))
 - **2026-09-15** — Status Moderate → Active
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://www.greenboost.it/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/greenboost))

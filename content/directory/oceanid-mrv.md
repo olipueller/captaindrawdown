@@ -4,19 +4,19 @@ layout: "single"
 type: "directory"
 description: "MRV methodology, verification, and carbon accounting services for marine CDR suppliers (ocean alkalinity enhancement, kelp sink, coastal enhanced weathering)."
 url: "/directory/oceanid-mrv/"
-pathway: "Enabling Tech"
+pathway: "Ocean CDR"
 liveliness: "🟡 Moderate"
-seo_title: "Oceanid MRV: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-04-19"
+seo_title: "Oceanid MRV: ocean CDR ecosystem company, United States | Captain Drawdown"
+lastmod: "2026-11-28"
 company_url: "https://www.oceanidmrv.com/"
 company_country: "United States"
 ---
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Pathway</th><td>Ocean CDR</td></tr>
+  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.oceanidmrv.com/" target="_blank" rel="noopener">https://www.oceanidmrv.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -33,6 +33,7 @@ Oceanid MRV (Oceanid Climate and Carbon Solutions) is a US-based public benefit 
 
 ## History
 
+- **2026-11-28** — Pathway changed from Enabling Tech to Ocean CDR; Method set to Services and field building ([source](https://www.oceanidmrv.com/))
 - **2026-04-19** — Status Suspect → Moderate
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟠 Suspect ([source](https://www.oceanidmrv.com/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/oceanid-mrv))

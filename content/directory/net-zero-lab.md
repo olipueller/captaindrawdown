@@ -7,7 +7,7 @@ url: "/directory/net-zero-lab/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Net Zero Lab: CDR enabling technology, Germany | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.netzerolab.science/"
 company_linkedin: "https://www.linkedin.com/company/net-zero-lab-%e2%80%93-max-planck-institute-for-innovation-and-competition/"
 company_country: "Germany"
@@ -16,7 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.netzerolab.science/" target="_blank" rel="noopener">https://www.netzerolab.science/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/net-zero-lab-%e2%80%93-max-planck-institute-for-innovation-and-competition/" target="_blank" rel="noopener">net-zero-lab-%e2%80%93-max-planck-institute-for-innovation-and-competition</a></td></tr>
@@ -39,6 +39,7 @@ Net Zero Lab is an independent Max Planck Research Group at the Max Planck Insti
 
 ## History
 
+- **2026-11-28** — Method set to Research and field building ([source](https://www.netzerolab.science/))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.ip.mpg.de/en/the-institute/institute-news/the-institute-welcomes-new-max-planck-research-group-leader-benedict-probst-net-zero-lab.html))
 - **2026-04-18** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://netzerolab.science/))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))

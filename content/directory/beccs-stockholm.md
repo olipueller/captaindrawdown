@@ -7,7 +7,7 @@ url: "/directory/beccs-stockholm/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Beccs Stockholm: BECCS as a side business, Sweden | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_url: "https://beccs.se/"
 company_linkedin: "https://www.linkedin.com/company/beccs-stockholm/"
 company_country: "Sweden"
@@ -17,6 +17,7 @@ company_country: "Sweden"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://beccs.se/" target="_blank" rel="noopener">https://beccs.se/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/beccs-stockholm/" target="_blank" rel="noopener">beccs-stockholm</a></td></tr>
@@ -35,6 +36,8 @@ Beccs Stockholm is the large-scale Bio-Energy Carbon Capture and Storage project
 
 ## History
 
+- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://beccs.se/))
+- **2026-11-21** — News: Stockholm Exergi: The first process equipment is now in place at Beccs Stockholm Another important... ([source](https://www.linkedin.com/company/stockholm-exergi/#post-f4b27d4cd1b0))
 - **2026-11-17** — News: Beccs Stockholm: The first process equipment is now in place at Beccs Stockholm Another important... ([source](https://www.linkedin.com/company/beccs-stockholm/#post-8ae3a68c7817))
 - **2026-11-13** — News: Desafios e lições do primeiro projeto mundial de captura e armazenamento de carbono - Portal... ([source](https://energialimpa.live/desafios-e-licoes-do-primeiro-projeto-mundial-de-captura-e-armazenamento-de-carbono/))
 - **2026-11-05** — News: BECCS Stockholm — beccs ([source](https://newenergy-today.com/news/inside-stockholm-exergis-harborfront-project-aiming-to-remove-more-co2-than-the-citys-entire-road-network))

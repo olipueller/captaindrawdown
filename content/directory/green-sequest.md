@@ -7,7 +7,7 @@ url: "/directory/green-sequest/"
 pathway: "Enhanced Weathering"
 liveliness: "🔴 Likely Dead"
 seo_title: "Green Sequest: enhanced weathering company, Poland | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://greensequest.earth/"
 company_linkedin: "https://www.linkedin.com/company/green-sequest/"
 company_country: "Poland"
@@ -17,7 +17,7 @@ company_country: "Poland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>Poland</td></tr>
   <tr><th>Website</th><td><a href="https://greensequest.earth/" target="_blank" rel="noopener">https://greensequest.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/green-sequest/" target="_blank" rel="noopener">green-sequest</a></td></tr>
@@ -36,6 +36,7 @@ Green Sequest is a Polish startup founded in 2022 and based in Nasławice that f
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://greensequest.earth/))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://tracxn.com/d/companies/green-sequest/__j85wWBPUkutZ7oIZFBXnL4ocO8YTwmnBSBG5q9iYZPY))
 - **2026-08-08** — News: Green Sequest: Na placu budowy instalacji do produkcji grysików do chemii budowlanej Fill Green… ([source](https://www.linkedin.com/company/green-sequest/#post-d2f5ceccb502))
 - **2026-07-15** — Status Likely Dead → Active ([source](https://tracxn.com/d/companies/green-sequest/__j85wWBPUkutZ7oIZFBXnL4ocO8YTwmnBSBG5q9iYZPY))

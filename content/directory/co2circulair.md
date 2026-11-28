@@ -7,7 +7,7 @@ url: "/directory/co2circulair/"
 pathway: "DAC"
 liveliness: "🔴 Likely Dead"
 seo_title: "CO2CirculAir: direct air capture company, Netherlands | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.co2circulair.com/"
 company_linkedin: "https://www.linkedin.com/company/co2circulair/"
 company_country: "Netherlands"
@@ -16,7 +16,7 @@ company_country: "Netherlands"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Membrane)</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://www.co2circulair.com/" target="_blank" rel="noopener">https://www.co2circulair.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/co2circulair/" target="_blank" rel="noopener">co2circulair</a></td></tr>
@@ -35,6 +35,7 @@ CO2CirculAir is a Dutch DAC start-up based in Arnhem developing SMART-DAC, a pas
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical ([source](https://www.co2circulair.com/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://www.youtube.com/watch?v=6b-PhP6LXEE))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.co2circulair.com/how-smart-dac-works.html))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.co2circulair.com/))

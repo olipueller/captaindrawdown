@@ -7,7 +7,7 @@ url: "/directory/svantecarbon-alpha/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Svante/Carbon Alpha: BECCS company, Canada | Captain Drawdown"
-lastmod: "2026-10-07"
+lastmod: "2026-11-28"
 company_url: "https://www.svanteinc.com/"
 company_linkedin: "https://www.linkedin.com/company/svantesolutions/"
 company_country: "Canada"
@@ -17,6 +17,7 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>DAC</td></tr>
+  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.svanteinc.com/" target="_blank" rel="noopener">https://www.svanteinc.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/svantesolutions/" target="_blank" rel="noopener">svantesolutions</a></td></tr>
@@ -38,6 +39,7 @@ Svante is a Vancouver, BC-based carbon capture and removal technology company. I
 
 ## History
 
+- **2026-11-28** — Method set to Capture technology and project development ([source](https://www.svanteinc.com/))
 - **2026-10-07** — News: Svante/Carbon Alpha: Canada is helping to grow the global carbon removal market. The country just… ([source](https://www.linkedin.com/company/svantesolutions/#post-b4099899cd0c))
 - **2026-09-15** — Status Moderate → Active ([source](https://carboncredits.com/svante-buys-carbon-alpha-to-scale-canadas-cdr-hub/))
 - **2026-09-02** — News: Svante/Carbon Alpha: Mercer Peace River is receiving C$20 million in support from the Government of ([source](https://www.linkedin.com/company/svantesolutions/#post-05804bdf12b1))

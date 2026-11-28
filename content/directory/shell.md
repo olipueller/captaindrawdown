@@ -7,7 +7,7 @@ url: "/directory/shell/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Shell: direct air capture as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://www.shell.com/what-we-do/carbon-capture-and-storage/direct-air-capture-projects.html"
 company_linkedin: "https://www.linkedin.com/company/shell/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.shell.com/what-we-do/carbon-capture-and-storage/direct-air-capture-projects.html" target="_blank" rel="noopener">https://www.shell.com/what-we-do/carbon-capture-and-storage/direct-air-capture-projects.html</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/shell/" target="_blank" rel="noopener">shell</a></td></tr>
@@ -36,6 +36,7 @@ Shell is a global oil, gas and energy major headquartered in London that is deve
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.shell.com/what-we-do/carbon-capture-and-storage/direct-air-capture-projects.html))
 - **2026-11-19** — News: Sitos Group: A major milestone for the Sitos–Treehouse biochar project! The Sitos–Treehouse... ([source](https://www.linkedin.com/company/sitos-group/#post-05d668f9f921))
 - **2026-11-07** — News: Carbon Business Council: New initiative to support CDR deployment in Louisiana. Newlab , in... ([source](https://www.linkedin.com/company/carbonbusinesscouncil/#post-1e5e6e2d13ce))
 - **2026-11-03** — News: Newlab, in collaboration with Shell GameChanger and LA.IO (Louisiana Innovation), is launching the… ([source](https://decarbonfuse.com/posts/louisiana-carbon-dioxide-removal-cdr-initiative))
@@ -65,7 +66,6 @@ Shell is a global oil, gas and energy major headquartered in London that is deve
 - **2026-08-20** — News: Adding Fifteen Tons of Cacao Shell Biochar per Hectare Boosts Maize Yields Over Several Growing… ([source](https://biochartoday.com/news/adding-fifteen-tons-of-cacao-shell-biochar-per-hectare-boosts-maize-yields-over-several-growing-seasons-in-degraded-indonesian-tropical-soil/))
 - **2026-08-14** — News: Pyrocal: PROJECT VIDEO // Inside Stahmann Webster’s new carbonisation facility in Leeton, NSW.… ([source](https://www.linkedin.com/company/pyrocal/#post-79849c5e84fa))
 - **2026-08-13** — News: Development and evaluation of biochar formulated fertilizers for climate-smart sustainable crop… ([source](https://doi.org/10.3389/fsoil.2026.1880824))
-- **2026-08-07** — News: The world is cooling on carbon capture. Why is Canada still barreling ahead in the oil sands? - The ([source](https://www.theglobeandmail.com/business/article-norways-northern-lights-carbon-capture-holds-valuable-lessons-for/))
 
 ---
 

@@ -7,7 +7,7 @@ url: "/directory/co-reactive/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Co-reactive: mineralization company, Germany | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_url: "https://www.co-reactive.com/"
 company_linkedin: "https://www.linkedin.com/company/co-reactive/"
 company_country: "Germany"
@@ -16,7 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>CO2 in concrete and building materials<br><small>Binds CO2 as carbonate in concrete, aggregates or other building products.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.co-reactive.com/" target="_blank" rel="noopener">https://www.co-reactive.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/co-reactive/" target="_blank" rel="noopener">co-reactive</a></td></tr>
@@ -36,6 +36,10 @@ Co-reactive GmbH is a climate-tech startup founded in 2024 as an RWTH Aachen spi
 
 ## History
 
+- **2026-11-28** — Method set to CO2 in concrete and building materials ([source](https://www.co-reactive.com/))
+- **2026-11-26** — News: #team #businessdevelopment #sustainableconstruction #climatetech #industrialdecarbonisation |... ([source](https://www.linkedin.com/feed/update/urn:li:share:7531395829127876609/))
+- **2026-11-24** — News: Co-reactive | 52 likes | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:share:7530902110176153601/))
+- **2026-11-20** — News: Green Economy Paper NRW | Co-reactive ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7529553318327513088/))
 - **2026-11-17** — News: #team #processengineering #plantoperations #climatetech #industrialdecarbonisation | Co-reactive ([source](https://www.linkedin.com/feed/update/urn:li:share:7528350366476783616/))
 - **2026-11-16** — News: It’s a busy week for Co-reactive. On November 18–19, Andreas and Willi are heading to Slush 2026… ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528009871770742784/))
 - **2026-11-12** — News: #team #researchanddevelopment #talent #climatetech #industrialdecarbonization | Co-reactive ([source](https://www.linkedin.com/feed/update/urn:li:share:7526316162956079104/))
@@ -62,10 +66,6 @@ Co-reactive GmbH is a climate-tech startup founded in 2024 as an RWTH Aachen spi
 - **2026-05-05** — News: #oliverkrischer #coreactive #climatetech #ifat #zurichclimateweek #carbonremoval #decarbonization… ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7457155775157727232/))
 - **2026-04-29** — News: Co-reactive ([source](https://www.captaindrawdown.com/posts/coreactive-demoplant-milestone-carbonnegative-sustainablecon/))
 - **2026-04-29** — News: NEP Taps DNV For CO2 Transport Certification DNV has been named Independent Certifier for the North ([source](https://x.com/CaptainDrawdown/status/2049460338421043312))
-- **2026-04-29** — News: NEP Taps DNV For CO2 Transport Certification DNV has been named Independent Certifier for the North ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mkn2qpj5ur2u))
-- **2026-04-29** — News: The price for liquid fossil methane has increased by over a third and the fossil fools in the USA… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mkmzhdkt622t))
-- **2026-04-28** — News: #coreactive #demoplant #milestone #carbonnegative #sustainableconstruction #co2utilization… ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7454785479666933760/))
-- **2026-04-23** — News: #hellotomorrow2026 | Co-reactive ([source](https://www.linkedin.com/feed/update/urn:li:share:7453018415709097984/))
 
 ---
 

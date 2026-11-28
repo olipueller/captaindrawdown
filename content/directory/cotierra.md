@@ -7,7 +7,7 @@ url: "/directory/cotierra/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Cotierra: biochar company, Switzerland | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.cotierra.com/"
 company_linkedin: "https://www.linkedin.com/company/cotierra-ag/"
 company_country: "Switzerland"
@@ -16,6 +16,7 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.cotierra.com/" target="_blank" rel="noopener">https://www.cotierra.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cotierra-ag/" target="_blank" rel="noopener">cotierra-ag</a></td></tr>
@@ -39,6 +40,8 @@ Cotierra is a Swiss-Colombian, Zurich-headquartered startup (formerly Terra Pret
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://www.cotierra.com/))
+- **2026-11-23** — News: Cotierra (funding) — $3M ([source](https://algeriatech.news/cotierra-3m-biochar-commercial-scale-2026))
 - **2026-11-09** — News: Carbon Removal Partners AG → Cotierra ([source](https://carbonherald.com/cotierra-secures-new-3m-to-advance-biochar-towards-commercial-scale))
 - **2026-11-09** — News: Cotierra: Big news from Cotierra: we’ve raised USD 3 million to make tropical agriculture more... ([source](https://www.linkedin.com/company/cotierra-ag/#post-93394e764835))
 - **2026-11-01** — News: Carbon Removal Partners: Congrats to the team at Cotierra , especially Thomas Käslin and Lorenz… ([source](https://www.linkedin.com/company/carbon-removal-partners/#post-7c89ca09dee2))
@@ -67,8 +70,6 @@ Cotierra is a Swiss-Colombian, Zurich-headquartered startup (formerly Terra Pret
 - **2026-08-03** — News: Korean Researchers Turn Wet Coffee Grounds Into Biochar in 90 Seconds ([source](https://dailycoffeenews.com/2026/08/03/korean-researchers-turn-wet-coffee-grounds-into-biochar-in-90-seconds/))
 - **2026-07-23** — News: Terra Preta (Cotierra): Trust is built on delivery. We’re excited to share a major milestone with m ([source](https://www.linkedin.com/company/terra-preta-carbon/#post-93bda950f4de))
 - **2026-07-23** — News: Terra Preta (Cotierra): Big milestone for the team! We’ve officially delivered our first 1,200… ([source](https://www.linkedin.com/company/terra-preta-carbon/#post-85065fb5ae7e))
-- **2026-05-11** — Reactivated: website reachable again
-- **2026-05-11** — Merged a duplicate entry: Terra Preta (Cotierra)
 
 ---
 

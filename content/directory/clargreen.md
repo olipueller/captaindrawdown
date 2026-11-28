@@ -7,7 +7,7 @@ url: "/directory/clargreen/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Clargreen: biochar company, Nigeria | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://clargreen.earth/"
 company_linkedin: "https://www.linkedin.com/company/clargreen-technologies/"
 company_country: "Nigeria"
@@ -16,6 +16,7 @@ company_country: "Nigeria"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Nigeria</td></tr>
   <tr><th>Website</th><td><a href="https://clargreen.earth/" target="_blank" rel="noopener">https://clargreen.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/clargreen-technologies/" target="_blank" rel="noopener">clargreen-technologies</a></td></tr>
@@ -34,6 +35,7 @@ Clargreen converts agricultural waste, specifically palm kernel shells, into hig
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://clargreen.earth/))
 - **2026-11-15** — Status Suspect → Likely Dead ([source](https://www.linkedin.com/in/tobechukwu-obi-1ab751263/))
 - **2026-05-01** — Status Active → Suspect ([source](https://www.linkedin.com/in/tobechukwu-obi-1ab751263/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://clargreen.earth/))

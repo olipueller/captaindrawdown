@@ -7,7 +7,7 @@ url: "/directory/anglo-american/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
 seo_title: "Anglo American: enhanced weathering as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-18"
+lastmod: "2026-11-28"
 company_url: "https://www.angloamerican.com"
 company_linkedin: "https://www.linkedin.com/company/anglo-american/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.angloamerican.com" target="_blank" rel="noopener">https://www.angloamerican.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/anglo-american/" target="_blank" rel="noopener">anglo-american</a></td></tr>
@@ -44,6 +44,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://www.angloamerican.com))
 - **2026-11-18** — News: European Commission Presents Draft Rules for Certifying Enhanced Rock Weathering - EIN Presswire ([source](https://www.einnews.com/pr_news/957361293/european-commission-presents-draft-rules-for-certifying-enhanced-rock-weathering))
 - **2026-08-19** — News: Ocean pHix: Isometric has signed its 200th project developer, SDI Biocarbon Solutions, a subsidiary ([source](https://www.linkedin.com/company/exponential-hq/#post-c4c4f281fdfa))
 - **2026-08-12** — News: Isometric: Isometric has signed its 200th project developer, SDI Biocarbon Solutions, a subsidiary… ([source](https://www.linkedin.com/company/exponential-hq/#post-b8cba20ea10b))

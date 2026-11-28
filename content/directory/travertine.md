@@ -7,7 +7,7 @@ url: "/directory/travertine/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Travertine: mineralization company, United States | Captain Drawdown"
-lastmod: "2026-10-06"
+lastmod: "2026-11-28"
 company_url: "https://travertinetech.com/"
 company_linkedin: "https://www.linkedin.com/company/travertine/"
 company_country: "United States"
@@ -18,7 +18,7 @@ aliases: ["/directory/travertine-technologies/"]
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
   <tr><th>Secondary pathways</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Carbonation of waste and tailings<br><small>Reacts CO2 with industrial residues, slags, ashes or mine tailings in a plant or heap.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://travertinetech.com/" target="_blank" rel="noopener">https://travertinetech.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/travertine/" target="_blank" rel="noopener">travertine</a></td></tr>
@@ -41,6 +41,7 @@ Travertine Technologies is a Boulder, Colorado-based CDR company that spun out o
 
 ## History
 
+- **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://travertinetech.com/))
 - **2026-10-06** — News: Travertine: NEWS RELEASE: Arianne Phosphate has completed the production of purified phosphoric… ([source](https://www.linkedin.com/company/travertine/#post-917e551bd6ec))
 - **2026-07-30** — News: Travertine: NEWS RELEASE: Arianne Phosphate has completed the production of purified phosphoric… ([source](https://www.linkedin.com/company/travertine-tech/#post-917e551bd6ec))
 - **2026-07-05** — News: Explainer: Mineralization is the CDR family that turns CO2 into solid carbonate rock. Once bonded… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mpusg7voq42k))

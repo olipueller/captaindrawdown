@@ -7,7 +7,7 @@ url: "/directory/carbonloop/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Carbonloop: biochar company, France | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonloop.energy"
 company_linkedin: "https://www.linkedin.com/company/haffner-energy/"
 company_country: "France"
@@ -17,6 +17,7 @@ company_country: "France"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonloop.energy" target="_blank" rel="noopener">https://www.carbonloop.energy</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/haffner-energy/" target="_blank" rel="noopener">haffner-energy</a></td></tr>
@@ -33,6 +34,7 @@ Carbonloop is a Paris-based startup launched in 2021 by the investment firm Kour
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.carbonloop.energy))
 - **2026-11-16** — Status Suspect → Likely Dead ([source](https://www.bio360expo.com/sheet/559/3850?carbonloop=))
 - **2026-11-16** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://www.haffner-energy.com/wp-content/uploads/20230404-pr-carbonloop-haffner-energy-hynoca.pdf))
 - **2026-11-16** — Reactivated: website reachable again

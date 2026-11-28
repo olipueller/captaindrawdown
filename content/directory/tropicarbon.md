@@ -7,7 +7,7 @@ url: "/directory/tropicarbon/"
 pathway: "Enhanced Weathering"
 liveliness: "🟠 Suspect"
 seo_title: "Tropicarbon: enhanced weathering company, Colombia | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.tropicarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/tropicarbon/"
 company_country: "Colombia"
@@ -16,7 +16,7 @@ company_country: "Colombia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>Colombia</td></tr>
   <tr><th>Website</th><td><a href="https://www.tropicarbon.com/" target="_blank" rel="noopener">https://www.tropicarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/tropicarbon/" target="_blank" rel="noopener">tropicarbon</a></td></tr>
@@ -36,6 +36,7 @@ Tropicarbon is a Colombia-based pure-play CDR startup founded in 2023 that deplo
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://www.tropicarbon.com/))
 - **2026-10-15** — Status Active → Suspect ([source](https://tracxn.com/d/companies/tropicarbon/__ZLzI5ELQl8S_k5eRBYurltZGTGfqGat_UGNb2_R4JXM))
 - **2026-07-15** — Status Moderate → Active ([source](https://tracxn.com/d/companies/tropicarbon/__ZLzI5ELQl8S_k5eRBYurltZGTGfqGat_UGNb2_R4JXM))
 - **2026-06-26** — News: A Tour of Our CDR Greenhouse Experiment ([source](https://carbondrawdown.substack.com/p/a-tour-of-our-cdr-greenhouse-experiment))

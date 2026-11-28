@@ -7,7 +7,7 @@ url: "/directory/robinson-carbon/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Robinson Carbon: biochar division, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_linkedin: "https://www.linkedin.com/company/robinsoncarbon/"
 company_country: "United States"
 ---
@@ -15,6 +15,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/robinsoncarbon/" target="_blank" rel="noopener">robinsoncarbon</a></td></tr>
   <tr><th>Status</th><td>Active (score: 65/100)</td></tr>
@@ -30,6 +31,7 @@ Robinson Carbon is an industrial biochar maker based in New Orleans. It is the c
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production
 - **2026-11-16** — Classified as Biochar, division, 🟢 Active ([source](https://www.opportunitylouisiana.gov/news/robinson-carbon-takes-biochar-production-to-industrial-scale-in-central-louisiana))
 - **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/roblumco/#post-90d95d476026))
 

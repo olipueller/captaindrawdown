@@ -7,7 +7,7 @@ url: "/directory/cler-verts/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Cler-Verts: biochar as a side business, France | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.cler-verts.fr"
 company_linkedin: "https://www.linkedin.com/company/cler-verts/"
 company_country: "France"
@@ -17,6 +17,7 @@ company_country: "France"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.cler-verts.fr" target="_blank" rel="noopener">https://www.cler-verts.fr</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cler-verts/" target="_blank" rel="noopener">cler-verts</a></td></tr>
@@ -35,6 +36,7 @@ CLER VERTS is an organic waste valorization group established in Occitanie, Fran
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.cler-verts.fr))
 - **2026-08-15** — Status Suspect → Active ([source](https://lesjourneesterritoriales.fr/portfolio/cler-verts-terre-dantan/))
 - **2026-08-14** — News: Cler-Verts: Une nouvelle avancée pour notre filière biochar ! Notre unité de production de… ([source](https://www.linkedin.com/company/cler-verts/#post-78924112fe52))
 - **2026-08-07** — News: Cler-Verts: ð£ðð§ð ð§ð ̈ð®ð ̄ðð¥ð¥ð ðð ̄ðð§ððÌð… ([source](https://www.linkedin.com/company/cler-verts/#post-59cdd4500e4f))

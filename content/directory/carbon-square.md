@@ -7,7 +7,7 @@ url: "/directory/carbon-square/"
 pathway: "DAC"
 liveliness: "🔴 Likely Dead"
 seo_title: "Carbon Square: direct air capture company, India | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://carbonsqr.com/"
 company_linkedin: "https://www.linkedin.com/company/carbonsqr/"
 company_country: "India"
@@ -16,7 +16,7 @@ company_country: "India"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Liquid Solvent)</td></tr>
+  <tr><th>Method</th><td>Liquid solvent<br><small>Air contacts a liquid (hydroxide or amino-acid solution) that binds CO2; heat regenerates the liquid.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://carbonsqr.com/" target="_blank" rel="noopener">https://carbonsqr.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonsqr/" target="_blank" rel="noopener">carbonsqr</a></td></tr>
@@ -35,6 +35,7 @@ CarbonSQR is planning India's first pilot DAC facility near Hyderabad, expected 
 
 ## History
 
+- **2026-11-28** — Method set to Liquid solvent ([source](https://carbonsqr.com/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://carbonsqr.com/careers))
 - **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://carbonsqr.com/))
 - **2026-04-19** — Status Moderate → Likely Dead ([source](https://carbonsqr.com/careers))

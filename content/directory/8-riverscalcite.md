@@ -7,7 +7,7 @@ url: "/directory/8-riverscalcite/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "8 Rivers/Calcite: direct air capture as a side business, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://8rivers.com/"
 company_linkedin: "https://www.linkedin.com/company/8-rivers-capital/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Mineral looping<br><small>Lime or another mineral binds CO2 from open air and is regenerated in a kiln, again and again.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://8rivers.com/" target="_blank" rel="noopener">https://8rivers.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/8-rivers-capital/" target="_blank" rel="noopener">8-rivers-capital</a></td></tr>
@@ -38,6 +38,7 @@ company_country: "United States"
 
 ## History
 
+- **2026-11-28** — Method set to Mineral looping ([source](https://8rivers.com/))
 - **2026-09-15** — Status Suspect → Active ([source](https://8rivers.com/))
 - **2026-08-20** — News: 8 Rivers/Calcite: Today, 8 Rivers is proud to announce Rolling Cedar. In joint development… ([source](https://www.linkedin.com/company/8-rivers-capital/#post-53dc8138f308))
 - **2026-06-15** — Status Active → Suspect ([source](https://8rivers.com/))

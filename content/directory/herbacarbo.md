@@ -7,7 +7,7 @@ url: "/directory/herbacarbo/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "HerbaCarbo: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.herbacarbo.com/"
 company_country: "Germany"
 ---
@@ -15,6 +15,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.herbacarbo.com/" target="_blank" rel="noopener">https://www.herbacarbo.com/</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
@@ -31,6 +32,7 @@ HerbaCarbo GbR is a small biochar business in Andernach, Rhineland-Palatinate, G
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.herbacarbo.com/))
 - **2026-11-16** — Status Moderate → Likely Dead ([source](https://www.herbacarbo.com/))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.herbacarbo.com/%C3%BCber-uns/standort/))
 - **2026-11-16** — Reactivated: website reachable again

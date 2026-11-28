@@ -7,7 +7,7 @@ url: "/directory/next-wave-carbon-removals/"
 pathway: "Biochar"
 liveliness: "🟠 Suspect"
 seo_title: "Next Wave Carbon Removals: biochar company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://nextwavecr.com/"
 company_linkedin: "https://www.linkedin.com/company/next-wave-cr/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://nextwavecr.com/" target="_blank" rel="noopener">https://nextwavecr.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/next-wave-cr/" target="_blank" rel="noopener">next-wave-cr</a></td></tr>
@@ -34,6 +35,7 @@ Next Wave Carbon Removal is a US-based (Des Moines, Iowa) joint venture combinin
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://nextwavecr.com/))
 - **2026-07-15** — Status Moderate → Suspect ([source](https://nextwavecr.com/shop/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://nextwavecr.com/))
 - **2026-04-19** — Status Active → Moderate ([source](https://nextwavecr.com/shop/))

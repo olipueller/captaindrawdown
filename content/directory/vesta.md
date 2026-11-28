@@ -7,7 +7,7 @@ url: "/directory/vesta/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
 seo_title: "Vesta: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-10-26"
+lastmod: "2026-11-28"
 company_url: "https://www.vesta.earth/"
 company_linkedin: "https://www.linkedin.com/company/vestaearth/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Ocean Alkalinity Enhancement</td></tr>
+  <tr><th>Method</th><td>Ocean alkalinity enhancement<br><small>Adds alkaline minerals or solutions directly to seawater or the coast.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.vesta.earth/" target="_blank" rel="noopener">https://www.vesta.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/vestaearth/" target="_blank" rel="noopener">vestaearth</a></td></tr>
@@ -43,6 +43,8 @@ Vesta (formerly Project Vesta) is a San Francisco-based Public Benefit Corporati
 
 ## History
 
+- **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://www.vesta.earth/))
+- **2026-11-25** — News: Project Vesta: This brand new preprint publication from Hourglass Climate on our field trial in... ([source](https://www.linkedin.com/company/projectvesta/#post-d96226a91b37))
 - **2026-10-26** — News: The effects of silicate mineral dissolution on seagrass functioning: Assessing olivine-based… ([source](https://cdrxiv.org/preprint/568))
 - **2026-09-29** — News: Vesta: Preprint alert! And this is a big one! "Olivine-based marine carbon dioxide removal… ([source](https://www.linkedin.com/company/vestaearth/#post-f7f6e614771f))
 - **2026-09-04** — News: Vesta: We have an important leadership announcement: After 5 1⁄2 years at the company, Tom Green has… ([source](https://www.linkedin.com/company/projectvesta/#post-f22e98fb5250))

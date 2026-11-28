@@ -7,7 +7,7 @@ url: "/directory/aeon-blue/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Aeon Blue: direct air capture company, Canada | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.aeonbluetechnologies.com/"
 company_linkedin: "https://www.linkedin.com/company/aeon-blue-software-%26-development/"
 company_country: "Canada"
@@ -17,7 +17,7 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>DAC (Liquid Solvent)</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.aeonbluetechnologies.com/" target="_blank" rel="noopener">https://www.aeonbluetechnologies.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aeon-blue-software-%26-development/" target="_blank" rel="noopener">aeon-blue-software-%26-development</a></td></tr>
@@ -38,6 +38,7 @@ Aeon Blue is an early-stage startup in Sydney, Nova Scotia, founded in 2018 by s
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical ([source](https://www.aeonbluetechnologies.com/))
 - **2026-11-16** — Status Moderate → Active ([source](https://green.simpliflying.com/p/aeon-blue-canadian-sibling-duo-saf-efuels))
 - **2026-11-16** — Classified as DAC, supplier, 🟡 Moderate ([source](https://puro.earth/cdr-credit-suppliers/facilities/aeon-blue-cape-breton-project/))
 - **2026-11-16** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.aeonbluetechnologies.com/))

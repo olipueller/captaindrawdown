@@ -7,7 +7,7 @@ url: "/directory/verdox/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Verdox: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-09-29"
+lastmod: "2026-11-28"
 company_url: "https://verdox.com/"
 company_linkedin: "https://www.linkedin.com/company/verdox/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>DAC (Membrane)</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://verdox.com/" target="_blank" rel="noopener">https://verdox.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/verdox/" target="_blank" rel="noopener">verdox</a></td></tr>
@@ -36,6 +36,7 @@ Founded in 2019 out of MIT, Verdox delivers electrochemical carbon capture techn
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical ([source](https://verdox.com/))
 - **2026-09-29** — News: Batería atrapa CO2: el avance electroquímico de Delaware – El Ecosistema Startup ([source](https://ecosistemastartup.com/bateria-atrapa-co2-el-avance-electroquimico-de-delaware/))
 - **2026-08-28** — News: Verdox: Verdox Commissions Its First Electrochemical Carbon Capture Pilot We are excited to share ([source](https://www.linkedin.com/company/verdox/#post-b7c1c00ba053))
 - **2026-07-23** — News: Verdox: Verdox Commissions Its First Electrochemical Carbon Capture Pilot We are excited to share ([source](https://www.linkedin.com/company/verdox/#post-79cb2cfeae23))

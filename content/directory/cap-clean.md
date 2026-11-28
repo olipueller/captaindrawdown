@@ -7,7 +7,7 @@ url: "/directory/cap-clean/"
 pathway: "BECCS"
 liveliness: "🔴 Likely Dead"
 seo_title: "Cap Clean: BECCS as a side business, Canada | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://capclean.com/"
 company_linkedin: "https://www.linkedin.com/company/cap-clean/"
 company_country: "Canada"
@@ -17,6 +17,7 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
+  <tr><th>Method</th><td>Biomass to hydrogen or fuels with CCS<br><small>Gasifies or converts biomass into hydrogen or fuels and stores the CO2 of the process.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://capclean.com/" target="_blank" rel="noopener">https://capclean.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cap-clean/" target="_blank" rel="noopener">cap-clean</a></td></tr>
@@ -35,6 +36,7 @@ Cap Clean Energy Corp. is a Calgary, Alberta-based clean energy development star
 
 ## History
 
+- **2026-11-28** — Method set to Biomass to hydrogen or fuels with CCS ([source](https://capclean.com/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://advancedbiofuelsusa.info/raven-sr-and-cap-clean-energy-to-collaborate-on-canadian-saf-and-renewable-diesel-projects/))
 - **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://capclean.com/))
 - **2026-04-19** — Status Moderate → Active ([source](https://advancedbiofuelsusa.info/raven-sr-and-cap-clean-energy-to-collaborate-on-canadian-saf-and-renewable-diesel-projects/))

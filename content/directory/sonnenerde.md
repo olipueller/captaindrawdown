@@ -7,7 +7,7 @@ url: "/directory/sonnenerde/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Sonnenerde: biochar as a side business, Austria | Captain Drawdown"
-lastmod: "2026-10-05"
+lastmod: "2026-11-28"
 company_url: "https://www.sonnenerde.at"
 company_linkedin: "https://www.linkedin.com/company/sonnenerde/"
 company_country: "Austria"
@@ -16,6 +16,7 @@ company_country: "Austria"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Website</th><td><a href="https://www.sonnenerde.at" target="_blank" rel="noopener">https://www.sonnenerde.at</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sonnenerde/" target="_blank" rel="noopener">sonnenerde</a></td></tr>
@@ -46,6 +47,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.sonnenerde.at))
 - **2026-10-05** — News: Sonnenerde: 85% efficiency That is what our EU LIFE demonstration plant delivered — day after… ([source](https://www.linkedin.com/company/sonnenerde/#post-b940fee2f909))
 - **2026-05-11** — Status Suspect → Active ([source](https://jumbo-group.de/en/eroffnungsfeier-bei-sonnenerde-biochar/))
 - **2026-05-01** — Status Active → Suspect ([source](https://jumbo-group.de/en/eroffnungsfeier-bei-sonnenerde-biochar/))

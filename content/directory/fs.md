@@ -7,7 +7,7 @@ url: "/directory/fs/"
 pathway: "BECCS"
 liveliness: "🔴 Likely Dead"
 seo_title: "FS: BECCS as a side business, Brazil | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.fs.agr.br/en/"
 company_country: "Brazil"
 ---
@@ -15,6 +15,7 @@ company_country: "Brazil"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Fermentation CO2 with storage<br><small>Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</small></td></tr>
   <tr><th>Country</th><td>Brazil</td></tr>
   <tr><th>Website</th><td><a href="https://www.fs.agr.br/en/" target="_blank" rel="noopener">https://www.fs.agr.br/en/</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
@@ -32,6 +33,7 @@ FS (FS Agrisolutions / FS Bioenergia) is Brazil's fourth-largest ethanol produce
 
 ## History
 
+- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://www.fs.agr.br/en/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://carbonherald.com/fs-paves-the-way-for-beccs-and-carbon-negative-ethanol-production/))
 - **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://www.fs.agr.br/en/))
 - **2026-04-19** — Merged a duplicate entry: FS Fueling Sustainability

@@ -7,7 +7,7 @@ url: "/directory/atmoz-restore-ab/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Atmoz Restore AB: CDR enabling technology, Sweden | Captain Drawdown"
-lastmod: "2026-05-01"
+lastmod: "2026-11-28"
 company_url: "https://www.atmozrestore.earth/"
 company_country: "Sweden"
 ---
@@ -16,7 +16,7 @@ company_country: "Sweden"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.atmozrestore.earth/" target="_blank" rel="noopener">https://www.atmozrestore.earth/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -33,6 +33,7 @@ Atmoz Restore AB is the carbon-credit/offset arm of the Swedish Atmoz group (par
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.atmozrestore.earth/))
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.atmozrestore.earth/))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/marketplace/atmoz-restore-ab))

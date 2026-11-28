@@ -7,7 +7,7 @@ url: "/directory/ample-carbon/"
 pathway: "BECCS"
 liveliness: "🟡 Moderate"
 seo_title: "Ample Carbon: BECCS company, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://amplecarbon.com/"
 company_country: "United States"
 ---
@@ -15,7 +15,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://amplecarbon.com/" target="_blank" rel="noopener">https://amplecarbon.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -30,6 +30,7 @@ Ample Carbon is a California-based startup founded in 2023 to turn retiring U.S.
 
 ## History
 
+- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://amplecarbon.com/))
 - **2026-11-16** — Classified as BECCS, supplier, 🟡 Moderate ([source](https://www.theadhocgroup.com/ample-carbon-lessons-learned-from-the-shifting-u-s-beccs-landscape-from-2023-2026/))
 - **2026-11-16** — Reactivated: website reachable again
 - **2026-04-19** — Deactivated: website unreachable

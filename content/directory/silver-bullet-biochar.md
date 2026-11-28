@@ -7,7 +7,7 @@ url: "/directory/silver-bullet-biochar/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Silver Bullet Biochar: biochar company, Singapore | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://silverbulletbiochar.com/"
 company_linkedin: "https://www.linkedin.com/company/silver-bullet-biochar/"
 company_country: "Singapore"
@@ -16,7 +16,7 @@ company_country: "Singapore"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
   <tr><th>Website</th><td><a href="https://silverbulletbiochar.com/" target="_blank" rel="noopener">https://silverbulletbiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/silver-bullet-biochar/" target="_blank" rel="noopener">silver-bullet-biochar</a></td></tr>
@@ -35,6 +35,7 @@ No press coverage, registry listings, partnerships, or evidence of biochar deliv
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://silverbulletbiochar.com/))
 - **2026-09-15** — Status Active → Likely Dead ([source](https://www.linkedin.com/company/silver-bullet-biochar))
 - **2026-05-01** — Status Moderate → Active ([source](https://www.linkedin.com/company/silver-bullet-biochar))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://silverbulletbiochar.com/))

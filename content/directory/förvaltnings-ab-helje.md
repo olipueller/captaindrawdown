@@ -7,7 +7,7 @@ url: "/directory/förvaltnings-ab-helje/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Förvaltnings AB Helje: biochar as a side business, Sweden | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://essungaplantskola.se/"
 company_linkedin: "https://www.linkedin.com/company/essunga-plantskola/"
 company_country: "Sweden"
@@ -16,6 +16,7 @@ company_country: "Sweden"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://essungaplantskola.se/" target="_blank" rel="noopener">https://essungaplantskola.se/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/essunga-plantskola/" target="_blank" rel="noopener">essunga-plantskola</a></td></tr>
@@ -34,6 +35,7 @@ Essunga Plantskola (operated by Förvaltnings AB Helje) is a Swedish family-owne
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://essungaplantskola.se/))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://global-c-registry.org/project-view/1111))
 - **2026-06-15** — Status Active → Likely Dead ([source](https://global-c-registry.org/project-view/1111))
 - **2026-05-01** — Status Likely Dead → Active ([source](https://global-c-registry.org/project-view/1111))

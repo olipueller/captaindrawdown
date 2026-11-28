@@ -7,7 +7,7 @@ url: "/directory/sea-up/"
 pathway: "Ocean CDR"
 liveliness: "🔴 Likely Dead"
 seo_title: "Sea-Up: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.sea-up.life/"
 company_linkedin: "https://www.linkedin.com/company/the-sea-upwelling-company/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Ocean Fertilization</td></tr>
+  <tr><th>Method</th><td>Artificial upwelling and downwelling<br><small>Pumps water between depths to raise productivity or carry carbon down.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.sea-up.life/" target="_blank" rel="noopener">https://www.sea-up.life/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/the-sea-upwelling-company/" target="_blank" rel="noopener">the-sea-upwelling-company</a></td></tr>
@@ -35,6 +35,7 @@ Sea-Up (The Sea Upwelling Company Inc, formerly Ocean-Based Climate Solutions) i
 
 ## History
 
+- **2026-11-28** — Method set to Artificial upwelling and downwelling ([source](https://www.sea-up.life/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.climate.gov/news-features/understanding-climate/carbon-dioxide-removal-noaa-state-science-factsheet))
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://www.londonclimateactionweek.org/event/real-time-measurements-of-marine-carbon-dioxide-removal-mcdr-triggered-by-wave-driven-artificial-upwelling-pumps/))
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://www.sea-up.life/))

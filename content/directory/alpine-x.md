@@ -7,7 +7,7 @@ url: "/directory/alpine-x/"
 pathway: "DAC"
 liveliness: "🔴 Likely Dead"
 seo_title: "Alpine X: direct air capture company, France | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://alpinex.tech/"
 company_linkedin: "https://www.linkedin.com/company/alpinex/"
 company_country: "France"
@@ -17,7 +17,7 @@ company_country: "France"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Other/Undisclosed)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://alpinex.tech/" target="_blank" rel="noopener">https://alpinex.tech/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/alpinex/" target="_blank" rel="noopener">alpinex</a></td></tr>
@@ -36,6 +36,7 @@ Alpine X is a French deeptech startup based in Val d'Isère developing high-alti
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://alpinex.tech/))
 - **2026-11-15** — Status Suspect → Likely Dead ([source](https://carbonherald.com/remove-announces-the-new-cdr-startups-to-join-its-european-accelerator-program/))
 - **2026-05-11** — Status Moderate → Suspect ([source](https://carbonherald.com/remove-announces-the-new-cdr-startups-to-join-its-european-accelerator-program/))
 - **2026-05-01** — Status Active → Moderate ([source](https://carbonherald.com/remove-announces-the-new-cdr-startups-to-join-its-european-accelerator-program/))

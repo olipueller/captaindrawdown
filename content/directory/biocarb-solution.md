@@ -7,7 +7,7 @@ url: "/directory/biocarb-solution/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "BioCarb Solution: BECCS company, Denmark | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://biocarb.dk/"
 company_linkedin: "https://www.linkedin.com/company/biocarb-solution/"
 company_country: "Denmark"
@@ -17,6 +17,7 @@ company_country: "Denmark"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biogas and biomethane with CCS<br><small>Captures the biogenic CO2 separated in biogas upgrading and stores it.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Website</th><td><a href="https://biocarb.dk/" target="_blank" rel="noopener">https://biocarb.dk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biocarb-solution/" target="_blank" rel="noopener">biocarb-solution</a></td></tr>
@@ -35,6 +36,8 @@ BioCarb Solution is a Danish BECCS aggregator that collects biogenic CO2 from Da
 
 ## History
 
+- **2026-11-28** — Method set to Biogas and biomethane with CCS ([source](https://biocarb.dk/))
+- **2026-11-24** — News: BioCarb Solution: New ownership – more possibilities and more capital to scale! We are excited to... ([source](https://www.linkedin.com/company/biocarb-solution/#post-1839a22f5746))
 - **2026-10-23** — News: BioCarb Solution: New ownership – more possibilities and more capital to scale! We are excited to… ([source](https://www.linkedin.com/company/biocarb-solution/#post-b57ee030651d))
 - **2026-09-07** — News: BioCarb Solution: New ownership â more possibilities and more capital to scale! We are excited to ([source](https://www.linkedin.com/company/biocarb-solution/#post-a93b8361167e))
 - **2026-08-31** — News: BioCarb Solution: New ownership – more possibilities and more capital to scale! We are excited to… ([source](https://www.linkedin.com/company/biocarb-solution/#post-0b780af0763d))

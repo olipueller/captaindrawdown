@@ -7,7 +7,7 @@ url: "/directory/carbon-removal-asnordic-dac-group/"
 pathway: "DAC"
 liveliness: "🟠 Suspect"
 seo_title: "Carbon Removal AS/Nordic DAC Group: direct air capture company, Norway | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonremoval.no/"
 company_linkedin: "https://www.linkedin.com/company/carbon-removal/"
 company_country: "Norway"
@@ -16,7 +16,7 @@ company_country: "Norway"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Other/Undisclosed)</td></tr>
+  <tr><th>Method</th><td>Project developer<br><small>Builds or operates DAC plants and hubs with capture technology licensed from others.</small></td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonremoval.no/" target="_blank" rel="noopener">https://www.carbonremoval.no/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-removal/" target="_blank" rel="noopener">carbon-removal</a></td></tr>
@@ -35,6 +35,7 @@ Carbon Removal AS is a Norwegian project development company focused exclusively
 
 ## History
 
+- **2026-11-28** — Method set to Project developer ([source](https://www.carbonremoval.no/))
 - **2026-11-15** — Status Active → Suspect ([source](https://tracxn.com/d/companies/nordicdacgroup/__4NEeIqgD8MXqGEZUbUydVHP8cMcaU9lIKhR0q2P8DD8))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://phlair.com/news/carbon-removal-nordac))
 - **2026-04-19** — Merged a duplicate entry: Carbon Removal

@@ -7,7 +7,7 @@ url: "/directory/flux/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
 seo_title: "Flux: enhanced weathering company, Kenya | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_url: "https://www.fluxcarbon.earth/"
 company_linkedin: "https://www.linkedin.com/company/flux-carbon/"
 company_country: "Kenya"
@@ -16,7 +16,7 @@ company_country: "Kenya"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>Kenya</td></tr>
   <tr><th>Website</th><td><a href="https://www.fluxcarbon.earth/" target="_blank" rel="noopener">https://www.fluxcarbon.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/flux-carbon/" target="_blank" rel="noopener">flux-carbon</a></td></tr>
@@ -36,6 +36,9 @@ Flux is a Nairobi-based enhanced rock weathering startup spreading crushed basal
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://www.fluxcarbon.earth/))
+- **2026-11-23** — News: Integrated assessment models overestimate carbon removal from enhanced weathering – CDRXIV ([source](https://doi.org/10.70212/cdrxiv.2026501.v1))
+- **2026-11-23** — News: Integrated assessment models overestimate carbon removal from enhanced weathering ([source](https://cdrxiv.org/preprint/501))
 - **2026-11-17** — News: On the Efficiency and Durability of Ocean Iron Fertilization as a Carbon Dioxide Removal Solution ([source](https://doi.org/10.31223/x51v6m))
 - **2026-11-17** — News: Assessing Early-Stage Net CO 2 Fluxes From Soils and Maize Plants During a Short-Term Enhanced... ([source](https://doi.org/10.2475/001c.167596))
 - **2026-11-07** — News: Cultivo: Good grazing isn't just good for the herd. New research shows it's good for the land… ([source](https://www.linkedin.com/company/cultivo/#post-43aa3a8d0b33))
@@ -63,9 +66,6 @@ Flux is a Nairobi-based enhanced rock weathering startup spreading crushed basal
 - **2026-08-26** — News: Flux Carbon: Excited to announce that Flux has signed as a carbon removal supplier with… ([source](https://www.linkedin.com/company/flux-earth/#post-6a1ed2446405))
 - **2026-08-25** — News: Supplementary material to "A comparison of metrics for CO 2 uptake efficiency of regional ocean… ([source](https://doi.org/10.5194/egusphere-2026-4781-supplement))
 - **2026-08-25** — News: A comparison of metrics for CO 2 uptake efficiency of regional ocean alkalinity enhancement in an… ([source](https://doi.org/10.5194/egusphere-2026-4781))
-- **2026-08-22** — News: Emilia Jankowska just published the first field trial dosing live oysters with olivine for marine… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mtnivj7tey2z))
-- **2026-08-22** — News: The Swiss Carbon Removal Platform: Big news for ocean alkalinity enhancement (OAE): the Carbon to ([source](https://www.linkedin.com/company/swiss-carbon-removal-platform/#post-b3d591bbc5ef))
-- **2026-08-19** — News: Part 2 of our XXL Lysimeter Experiment left the leachate data flat. Part 3 turns to the buried… ([source](https://bsky.app/profile/dpaessler.bsky.social/post/3mtgruuzq4s2a))
 
 ---
 

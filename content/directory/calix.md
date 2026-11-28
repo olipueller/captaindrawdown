@@ -7,7 +7,7 @@ url: "/directory/calix/"
 pathway: "DAC"
 liveliness: "🟡 Moderate"
 seo_title: "Calix: direct air capture as a side business, Australia | Captain Drawdown"
-lastmod: "2026-11-18"
+lastmod: "2026-11-28"
 company_url: "https://calix.global"
 company_country: "Australia"
 ---
@@ -16,7 +16,7 @@ company_country: "Australia"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Mineralization</td></tr>
+  <tr><th>Method</th><td>Sorbents and components<br><small>Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://calix.global" target="_blank" rel="noopener">https://calix.global</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -33,6 +33,7 @@ Calix Limited is an Australian industrial technology company listed on the ASX a
 
 ## History
 
+- **2026-11-28** — Method set to Sorbents and components ([source](https://calix.global))
 - **2026-11-18** — News: Leilac/Calix: A major step forward for low-carbon cement production. Leilac and Adani Cement 's... ([source](https://www.linkedin.com/company/leilac/#post-a20ba15e3da1))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as DAC, side business, 🟢 Active ([source](https://calix.global/direct-air-capture/))

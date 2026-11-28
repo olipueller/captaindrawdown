@@ -7,7 +7,7 @@ url: "/directory/net-zero-richardton-llc/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Net-Zero Richardton LLC: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://gevocarbon.com/"
 company_country: "United States"
 ---
@@ -15,6 +15,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Fermentation CO2 with storage<br><small>Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://gevocarbon.com/" target="_blank" rel="noopener">https://gevocarbon.com/</a></td></tr>
   <tr><th>Status</th><td>Active (score: 80/100) <small>— in active puro crediting window through 2027-06-29</small></td></tr>
@@ -38,6 +39,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://gevocarbon.com/))
 - **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://registry.puro.earth/projects/353054))
 - **2026-11-16** — Added to the directory ([source](https://retired.puro.earth/CORC-co2-removal-certificate/supplier-listing/gevo-north-dakota-173))
 

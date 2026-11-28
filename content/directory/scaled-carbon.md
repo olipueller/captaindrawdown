@@ -7,7 +7,7 @@ url: "/directory/scaled-carbon/"
 pathway: "Ocean CDR"
 liveliness: "🔴 Likely Dead"
 seo_title: "Scaled Carbon: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://scaledcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/scaled-carbon/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Ocean Alkalinity Enhancement</td></tr>
+  <tr><th>Method</th><td>Ocean alkalinity enhancement<br><small>Adds alkaline minerals or solutions directly to seawater or the coast.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://scaledcarbon.com/" target="_blank" rel="noopener">https://scaledcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/scaled-carbon/" target="_blank" rel="noopener">scaled-carbon</a></td></tr>
@@ -36,6 +36,7 @@ Scaled Carbon is an early-stage US-based marine CDR developer focused on oceanic
 
 ## History
 
+- **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://scaledcarbon.com/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://scaledcarbon.com/))
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://scaledcarbon.com/))
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟠 Suspect ([source](https://scaledcarbon.com/))

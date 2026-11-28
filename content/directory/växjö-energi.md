@@ -7,7 +7,7 @@ url: "/directory/växjö-energi/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Växjö Energi: BECCS as a side business, Sweden | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.veab.se/"
 company_linkedin: "https://www.linkedin.com/company/vaxjo-energi-ab/"
 company_country: "Sweden"
@@ -16,6 +16,7 @@ company_country: "Sweden"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.veab.se/" target="_blank" rel="noopener">https://www.veab.se/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/vaxjo-energi-ab/" target="_blank" rel="noopener">vaxjo-energi-ab</a></td></tr>
@@ -34,6 +35,7 @@ Växjö Energi AB (VEAB) is a Swedish municipal energy utility owned by Växjö 
 
 ## History
 
+- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://www.veab.se/))
 - **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://www.veab.se/en/about/investments-and-projects/beccs/))
 - **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.veab.se/en/about/investments-and-projects/beccs/))
 - **2026-04-18** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.veab.se/en/about/investments-and-projects/beccs/))

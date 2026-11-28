@@ -7,7 +7,7 @@ url: "/directory/timberturn/"
 pathway: "Biomass Burial"
 liveliness: "🔴 Likely Dead"
 seo_title: "TimberTurn: biomass burial company, Canada | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://timberturn.ca/"
 company_linkedin: "https://www.linkedin.com/company/wood-safe/"
 company_country: "Canada"
@@ -16,7 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://timberturn.ca/" target="_blank" rel="noopener">https://timberturn.ca/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/wood-safe/" target="_blank" rel="noopener">wood-safe</a></td></tr>
@@ -34,6 +34,7 @@ TimberTurn is a Calgary, Alberta-based carbon removal startup that buries non-me
 
 ## History
 
+- **2026-11-28** — Method set to Biomass burial on land ([source](https://timberturn.ca/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.instagram.com/timber.turn/))
 - **2026-04-19** — Classified as Biomass Burial, supplier, 🟡 Moderate ([source](https://timberturn.ca/))
 - **2026-04-19** — Merged a duplicate entry: Timber Turn Storage Inc

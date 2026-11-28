@@ -7,7 +7,7 @@ url: "/directory/provocative-science-holdings/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Provocative Science Holdings: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.provocative.earth/"
 company_linkedin: "https://www.linkedin.com/company/provocative-science/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.provocative.earth/" target="_blank" rel="noopener">https://www.provocative.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/provocative-science/" target="_blank" rel="noopener">provocative-science</a></td></tr>
@@ -35,6 +35,7 @@ Provocative (Provocative Science Holdings) is a Boston-based startup founded in 
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.provocative.earth/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active

@@ -7,13 +7,14 @@ url: "/directory/wongphai/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Wongphai: biochar company, Thailand | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_country: "Thailand"
 ---
 
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Thailand</td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>CDR Focus</th><td>supplier</td></tr>
@@ -27,6 +28,7 @@ Wongphai Co., Ltd. is a community-based bamboo-to-biochar operation in Prachin B
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.carbon-standards.com/en/news/from-waste-to-wealth-how-bamboo-residues-are-bringing-degraded-land-back-to-life/))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://biochar-international.org/news/this-is-biochar-transforming-bamboo-waste-into-community-wealth/))

@@ -7,7 +7,7 @@ url: "/directory/capturenow-limited/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "CAPTURENOW LIMITED: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.capturenow.ai/"
 company_linkedin: "https://www.linkedin.com/company/capture-now-ai/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.capturenow.ai/" target="_blank" rel="noopener">https://www.capturenow.ai/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/capture-now-ai/" target="_blank" rel="noopener">capture-now-ai</a></td></tr>
@@ -35,6 +35,7 @@ CaptureNow (legal name CAPTURENOW LIMITED) is a London-based pre-seed startup th
 
 ## History
 
+- **2026-11-28** — Method set to Finance and investment ([source](https://www.capturenow.ai/))
 - **2026-07-28** — News: CAPTURENOW LIMITED: Exciting news out of Innovate4Climate at Ecosperity Week: On a panel with Marc… ([source](https://www.linkedin.com/company/capture-now-ai/#post-57ead58d314f))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.capturenow.ai/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/capturenow-limited))

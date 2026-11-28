@@ -7,7 +7,7 @@ url: "/directory/green-carbon-products/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Green Carbon Products: biochar company, Canada | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.greencarbonproducts.com/"
 company_linkedin: "https://www.linkedin.com/company/green-carbon-products/"
 company_country: "Canada"
@@ -16,6 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.greencarbonproducts.com/" target="_blank" rel="noopener">https://www.greencarbonproducts.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/green-carbon-products/" target="_blank" rel="noopener">green-carbon-products</a></td></tr>
@@ -34,6 +35,7 @@ Green Carbon Products is a small Ontario company that makes biochar from 100% su
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.greencarbonproducts.com/))
 - **2026-09-15** — Status Suspect → Likely Dead ([source](https://www.cdr.fyi/blog/cdr-monthly-recap-september-2025))
 - **2026-05-01** — Status Moderate → Suspect ([source](https://www.cdr.fyi/blog/cdr-monthly-recap-september-2025))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.greencarbonproducts.com/))

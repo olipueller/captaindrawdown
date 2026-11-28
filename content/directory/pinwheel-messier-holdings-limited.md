@@ -7,7 +7,7 @@ url: "/directory/pinwheel-messier-holdings-limited/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Pinwheel (Messier Holdings Limited): CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.pinwheel.earth/"
 company_linkedin: "https://www.linkedin.com/company/pinwheelworld/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Mineralization, Biomass Burial, Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.pinwheel.earth/" target="_blank" rel="noopener">https://www.pinwheel.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/pinwheelworld/" target="_blank" rel="noopener">pinwheelworld</a></td></tr>
@@ -36,6 +36,7 @@ Pinwheel (trading name of Messier Holdings Limited) is a UK-based climate engage
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.pinwheel.earth/))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.pinwheel.earth/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/pinwheel))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/marketplace/pinwheel))

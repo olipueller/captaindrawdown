@@ -7,14 +7,14 @@ url: "/directory/nirvana-carbon-solutions-llc/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Nirvana Carbon Solutions LLC: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_country: "United States"
 ---
 
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>CDR Focus</th><td>supplier</td></tr>
@@ -28,6 +28,7 @@ Nirvana Carbon Solutions is an early-stage US company based in New Jersey and fo
 
 ## History
 
+- **2026-11-28** — Method set to Biochar products
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://pitchbook.com/profiles/company/1168435-36))
 - **2026-11-16** — Added to the directory ([source](https://www.cdr.fyi/supplier/nirvana-carbon-solutions-llc))
 

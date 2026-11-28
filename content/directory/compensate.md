@@ -7,7 +7,7 @@ url: "/directory/compensate/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Compensate: CDR enabling technology, Finland | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_url: "https://www.compensate.com/"
 company_linkedin: "https://www.linkedin.com/company/compensate-foundation/"
 company_country: "Finland"
@@ -17,7 +17,7 @@ company_country: "Finland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation, Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Finland</td></tr>
   <tr><th>Website</th><td><a href="https://www.compensate.com/" target="_blank" rel="noopener">https://www.compensate.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/compensate-foundation/" target="_blank" rel="noopener">compensate-foundation</a></td></tr>
@@ -36,6 +36,8 @@ Compensate is a Helsinki-based carbon offset broker/retailer that curates a port
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.compensate.com/))
+- **2026-11-26** — News: How carbon dioxide removal lost its way: tracing the origin and transformation of the 10-Gt… ([source](https://cdrxiv.org/preprint/330))
 - **2026-11-17** — News: Ocean liming in climate overshoot: coupling with international shipping and peak temperature… ([source](https://doi.org/10.5281/zenodo.24156666))
 - **2026-10-24** — News: Marine Carbon Dioxide Removal under Overshoot Conditions: A Multi-Model Assessment of Efficiency… ([source](https://doi.org/10.5194/egusphere-2026-5784))
 - **2026-10-14** — News: Can Seaweed Farming Compensate for Kelp Forest Losses? ([source](https://biochartoday.com/news/university-of-western-australia-and-bedford-institute-of-oceanography-researchers-evaluate-seaweed-carbon-removal-limits-against-climate-driven-kelp-loss/))

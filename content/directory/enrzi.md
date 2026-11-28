@@ -7,7 +7,7 @@ url: "/directory/enrzi/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Enrzi: biochar company, India | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.enrzi.com/"
 company_linkedin: "https://www.linkedin.com/company/enrzibio/"
 company_country: "India"
@@ -16,6 +16,7 @@ company_country: "India"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://www.enrzi.com/" target="_blank" rel="noopener">https://www.enrzi.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/enrzibio/" target="_blank" rel="noopener">enrzibio</a></td></tr>
@@ -34,6 +35,7 @@ Enrzi is an India-based biochar venture that converts biomass into carbon-rich c
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.enrzi.com/))
 - **2026-05-01** — Status Suspect → Likely Dead ([source](https://www.enrzi.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://www.enrzi.com/))
 - **2026-04-19** — Status Suspect → Likely Dead ([source](https://www.enrzi.com/))

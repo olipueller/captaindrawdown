@@ -7,7 +7,7 @@ url: "/directory/lignocarbon/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "LignoCarbon: biochar division, Switzerland | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://lignocarbon.ch/"
 company_linkedin: "https://www.linkedin.com/company/lignocarbon-schweiz-ag/"
 company_country: "Switzerland"
@@ -16,6 +16,7 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://lignocarbon.ch/" target="_blank" rel="noopener">https://lignocarbon.ch/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/lignocarbon-schweiz-ag/" target="_blank" rel="noopener">lignocarbon-schweiz-ag</a></td></tr>
@@ -34,6 +35,7 @@ LignoCarbon Schweiz AG is a Swiss biochar producer in Illnau-Effretikon, founded
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://lignocarbon.ch/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://lignocarbon.ch/))
 - **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://lignocarbon.ch/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://lignocarbon.ch/))

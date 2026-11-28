@@ -7,7 +7,7 @@ url: "/directory/rwe/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "RWE: BECCS as a side business, Germany | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.rwe.com/"
 company_linkedin: "https://www.linkedin.com/company/rwe-/"
 company_country: "Germany"
@@ -16,6 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.rwe.com/" target="_blank" rel="noopener">https://www.rwe.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/rwe-/" target="_blank" rel="noopener">rwe-</a></td></tr>
@@ -34,6 +35,7 @@ The company plans to deliver 11–14 Mt/yr of negative emissions from 2030, with
 
 ## History
 
+- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://www.rwe.com/))
 - **2026-05-01** — Status Moderate → Active ([source](https://www.ziprecruiter.com/Jobs/Rwe))
 - **2026-05-01** — Status Active → Moderate ([source](https://www.ziprecruiter.com/Jobs/Rwe))
 - **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://benelux.rwe.com/en/our-energy/biomass/beccus/))

@@ -7,7 +7,7 @@ url: "/directory/ocean-nourishment-corporation/"
 pathway: "Ocean CDR"
 liveliness: "🔴 Likely Dead"
 seo_title: "Ocean Nourishment Corporation: ocean CDR company, Australia | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.oceannourishment.com/"
 company_linkedin: "https://www.linkedin.com/company/ocean-nourishment-corporation/"
 company_country: "Australia"
@@ -16,7 +16,7 @@ company_country: "Australia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Ocean Fertilization</td></tr>
+  <tr><th>Method</th><td>Ocean fertilisation<br><small>Adds nutrients such as iron so that plankton growth carries carbon to depth.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://www.oceannourishment.com/" target="_blank" rel="noopener">https://www.oceannourishment.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ocean-nourishment-corporation/" target="_blank" rel="noopener">ocean-nourishment-corporation</a></td></tr>
@@ -35,6 +35,7 @@ Ocean Nourishment Corporation (ONC) is an Australian company incorporated in 200
 
 ## History
 
+- **2026-11-28** — Method set to Ocean fertilisation ([source](https://www.oceannourishment.com/))
 - **2026-11-16** — Status Active → Likely Dead ([source](https://hakaimagazine.com/news/iron-fertilization-isnt-going-to-save-us/))
 - **2026-08-17** — News: Ocean Nourishment Corporation: Marine-Carbon Dioxide Removal (Sydney) Important marine research is… ([source](https://www.linkedin.com/company/ocean-nourishment-corporation/#post-a441f069ed3a))
 - **2026-05-01** — Status Moderate → Active ([source](https://hakaimagazine.com/news/iron-fertilization-isnt-going-to-save-us/))

@@ -7,7 +7,7 @@ url: "/directory/carbon-gold/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Carbon Gold: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbongold.com/"
 company_linkedin: "https://www.linkedin.com/company/carbon-gold-ltd/"
 company_country: "United Kingdom"
@@ -16,6 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbongold.com/" target="_blank" rel="noopener">https://www.carbongold.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-gold-ltd/" target="_blank" rel="noopener">carbon-gold-ltd</a></td></tr>
@@ -34,6 +35,7 @@ Carbon Gold is a UK-based biochar supplier founded in 2007 and headquartered in 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar products ([source](https://www.carbongold.com/))
 - **2026-11-15** — Status Suspect → Active ([source](https://www.carbongold.com/))
 - **2026-10-15** — Status Active → Suspect ([source](https://www.carbongold.com/))
 - **2026-08-15** — Status Suspect → Active ([source](https://www.carbongold.com/))

@@ -7,7 +7,7 @@ url: "/directory/aerial/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Aerial: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://aerial.is/"
 company_linkedin: "https://www.linkedin.com/company/withaerial/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://aerial.is/" target="_blank" rel="noopener">https://aerial.is/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/withaerial/" target="_blank" rel="noopener">withaerial</a></td></tr>
@@ -34,6 +34,8 @@ Aerial is a San Francisco-based consumer carbon-footprint tracking and offset ap
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://aerial.is/))
+- **2026-11-19** — News: Cop31: the world is heading for climate ‘overshoot’ – the UN summit must start planning for what... ([source](https://www.europesays.com/us/1199601/))
 - **2026-11-19** — News: Cop31: the world is heading for climate ‘overshoot’ – the UN summit must start planning for what... ([source](https://theconversation.com/cop31-the-world-is-heading-for-climate-overshoot-the-un-summit-must-start-planning-for-what-comes-next-296769))
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://coolhunting.com/tech/aerial-app-provides-resources-to-offset-your-carbon-footprint/))
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://aerial.is/))

@@ -7,7 +7,7 @@ url: "/directory/eleryc/"
 pathway: "DAC"
 liveliness: "🔴 Likely Dead"
 seo_title: "Eleryc: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_url: "https://github.com/frontierclimate/carbon-removal-source-materials/blob/main/Project%20Applications/2025%20Summer/%5BEleryc%5D%20Prepurchase%20Application%202025.pdf"
 company_country: "United States"
 ---
@@ -16,7 +16,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>DAC (Liquid Solvent)</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://github.com/frontierclimate/carbon-removal-source-materials/blob/main/Project%20Applications/2025%20Summer/%5BEleryc%5D%20Prepurchase%20Application%202025.pdf" target="_blank" rel="noopener">https://github.com/frontierclimate/carbon-removal-source-materials/blob/main/Project%20Applications/2025%20Summer/%5BEleryc%5D%20Prepurchase%20Application%202025.pdf</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
@@ -33,6 +33,7 @@ Eleryc, Inc. is a venture-backed, stealth-mode climate-tech startup based in San
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical ([source](https://github.com/frontierclimate/carbon-removal-source-materials/blob/main/Project%20Applications/2025%20Summer/%5BEleryc%5D%20Prepurchase%20Application%202025.pdf))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://github.com/frontierclimate/carbon-removal-source-materials/blob/main/Project%20Applications/2025%20Summer/%5BEleryc%5D%20Prepurchase%20Application%202025.pdf))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://patents.justia.com/assignee/eleryc-inc))
 - **2026-04-19** — Merged a duplicate entry: Geolocked

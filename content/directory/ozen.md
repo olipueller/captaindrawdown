@@ -7,7 +7,7 @@ url: "/directory/ozen/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Ozen: biochar as a side business, Poland | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://ozen.pl/en/homepage/"
 company_linkedin: "https://www.linkedin.com/company/ozen-overseas/"
 company_country: "Poland"
@@ -17,6 +17,7 @@ company_country: "Poland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Poland</td></tr>
   <tr><th>Website</th><td><a href="https://ozen.pl/en/homepage/" target="_blank" rel="noopener">https://ozen.pl/en/homepage/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ozen-overseas/" target="_blank" rel="noopener">ozen-overseas</a></td></tr>
@@ -35,6 +36,7 @@ OZEN Sp. z o.o. (OZEN Plus) is a Polish charcoal manufacturer in Wałcz operatin
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://ozen.pl/en/homepage/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://nowa.ozen.pl/wp-content/uploads/2022/11/EBC-C-Sink_2021_OZEN.pdf))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://ozen.pl/en/homepage/))
 - **2026-04-19** — Merged a duplicate entry: OZEN Sp. z o.o

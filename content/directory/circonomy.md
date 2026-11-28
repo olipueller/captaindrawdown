@@ -7,7 +7,7 @@ url: "/directory/circonomy/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Circonomy: biochar company, Singapore | Captain Drawdown"
-lastmod: "2026-10-26"
+lastmod: "2026-11-28"
 company_url: "https://www.circonomy.co/"
 company_linkedin: "https://www.linkedin.com/company/circonomy/"
 company_country: "Singapore"
@@ -17,7 +17,7 @@ company_country: "Singapore"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Biomass Carbon Removal</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
   <tr><th>Website</th><td><a href="https://www.circonomy.co/" target="_blank" rel="noopener">https://www.circonomy.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/circonomy/" target="_blank" rel="noopener">circonomy</a></td></tr>
@@ -40,6 +40,8 @@ Circonomy is a Singapore-based climate tech startup specialized in carbon remova
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://www.circonomy.co/))
+- **2026-11-26** — News: Circonomy: Introducing the first biochar standard with real-time digital monitoring. Today, Carbon... ([source](https://www.linkedin.com/company/circonomy/#post-dad7580b9d9b))
 - **2026-10-26** — News: Circonomy: Introducing the first biochar standard with real-time digital monitoring. Today, Carbon… ([source](https://www.linkedin.com/company/circonomy/#post-59df8384859d))
 - **2026-08-21** — News: Circonomy Pte. Ltd.: The Kongolo Biochar Project in Kenya is officially certified. We built this… ([source](https://www.linkedin.com/company/circonomy/#post-6ee9d68c358b))
 - **2026-08-14** — News: Circonomy: The Kongolo Biochar Project in Kenya is officially certified. We built this with our… ([source](https://www.linkedin.com/company/circonomy/#post-d87258ea63c4))

@@ -7,7 +7,7 @@ url: "/directory/wongphai-coltd/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Wongphai Co.,Ltd: biochar company, Thailand | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.wongphai.com/"
 company_linkedin: "https://www.linkedin.com/company/wongphai/"
 company_country: "Thailand"
@@ -16,7 +16,7 @@ company_country: "Thailand"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Thailand</td></tr>
   <tr><th>Website</th><td><a href="https://www.wongphai.com/" target="_blank" rel="noopener">https://www.wongphai.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/wongphai/" target="_blank" rel="noopener">wongphai</a></td></tr>
@@ -35,6 +35,7 @@ Wongphai Co., Ltd. is a community-driven initiative in rural Thailand that promo
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.wongphai.com/))
 - **2026-10-07** — News: Wongphai Co.,Ltd: Third-party carbon ratings help credit buyers decide which projects to fund or… ([source](https://www.linkedin.com/company/wongphai/#post-2b42461a2a19))
 - **2026-09-15** — Status Moderate → Active
 - **2026-08-31** — News: Wongphai Co.,Ltd: Third-party carbon ratings help credit buyers decide which projects to fund or… ([source](https://www.linkedin.com/company/wongphai/#post-48623b1a7665))

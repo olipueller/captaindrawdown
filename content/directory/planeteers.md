@@ -7,7 +7,7 @@ url: "/directory/planeteers/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
 seo_title: "Planeteers: ocean CDR company, Germany | Captain Drawdown"
-lastmod: "2026-11-18"
+lastmod: "2026-11-28"
 company_url: "https://planeteers.de/"
 company_linkedin: "https://www.linkedin.com/company/planeteersgmbh/"
 company_country: "Germany"
@@ -17,7 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Ocean Alkalinity Enhancement</td></tr>
+  <tr><th>Method</th><td>Ocean alkalinity enhancement<br><small>Adds alkaline minerals or solutions directly to seawater or the coast.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://planeteers.de/" target="_blank" rel="noopener">https://planeteers.de/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/planeteersgmbh/" target="_blank" rel="noopener">planeteersgmbh</a></td></tr>
@@ -50,6 +50,8 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://planeteers.de/))
+- **2026-11-25** — News: Planeteers | 35 likes · 2 comments | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:share:7524060327618084864/))
 - **2026-11-18** — News: Please join us in welcoming Eugene Collins, our newest Planeteer! Eugene brings over eight... ([source](https://www.linkedin.com/feed/update/urn:li:share:7526653731229253632/))
 - **2026-11-17** — News: #cop31 | Planeteers ([source](https://www.linkedin.com/feed/update/urn:li:share:7528463043161137153/))
 - **2026-11-12** — News: #climatetech #carbonremoval #decarbonisation #techtour #planeteers | Planeteers ([source](https://www.linkedin.com/feed/update/urn:li:share:7526642813774708736/))
@@ -78,8 +80,6 @@ Independently verified by carbon-credit registries:
 - **2026-07-31** — News: #carbonremoval #carboncaptureandstorage #ccs #mrv #climatetech | Planeteers ([source](https://www.linkedin.com/feed/update/urn:li:share:7487770657439739904/))
 - **2026-07-27** — News: Please join us in welcoming Léo Tambourgi, our newest Planeteer! Having recently completed his ([source](https://www.linkedin.com/feed/update/urn:li:share:7487468124733259776/))
 - **2026-07-23** — News: #carbonremoval #cdr #carbonmanagement #climatetech | Planeteers ([source](https://www.linkedin.com/feed/update/urn:li:share:7485967332159406082/))
-- **2026-07-16** — News: #carbonremoval #ccs #cdr #carbonmanagement #climatetech #mrv | Planeteers ([source](https://www.linkedin.com/feed/update/urn:li:share:7483430581750407168/))
-- **2026-07-13** — News: #fallingwalls #sciencestartups #innovation #climatetech #sustainability #planeteers | Planeteers ([source](https://www.linkedin.com/feed/update/urn:li:share:7482323324782444544/))
 
 ---
 

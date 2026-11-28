@@ -7,7 +7,7 @@ url: "/directory/terradot/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
 seo_title: "Terradot: enhanced weathering company, United States | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://terradot.earth/"
 company_linkedin: "https://www.linkedin.com/company/terradot/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://terradot.earth/" target="_blank" rel="noopener">https://terradot.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/terradot/" target="_blank" rel="noopener">terradot</a></td></tr>
@@ -48,6 +48,8 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://terradot.earth/))
+- **2026-11-26** — News: Mega CDR Deal Alert! Terradot &lt;&gt; Google ([source](https://www.cdr.fyi/blog/cdr-deal-alert-2026-09-16))
 - **2026-11-19** — News: Rock Flour Company: Europe has taken a concrete step towards certifying enhanced rock weathering... ([source](https://www.linkedin.com/company/rockflourcompany/#post-5eeea27f9697))
 - **2026-11-18** — News: The Digest: October 21 – November 17, 2026 ([source](https://riverstoneearth.substack.com/p/the-digest-october-21-november-17))
 - **2026-11-18** — News: Terradot Spain enhanced rock weathering project — Other emerging ([source](https://circularwire.com/articles/terradot-deploys-enhanced-rock-weathering-in-spain))
@@ -76,8 +78,6 @@ Independently verified by carbon-credit registries:
 - **2026-10-27** — News: Terradot and HASI Close $34M Investment for Carbon Removal Projects - Offshore Source ([source](https://offshoresource.com/business-wire/terradot-and-hasi-close-34m-investment-for-carbon-removal-projects))
 - **2026-10-27** — News: Terradot Secures $34 Million Financing From HASI for Carbon Removal Projects | citybiz ([source](https://www.citybiz.co/article/925095/terradot-secures-34-million-financing-from-hasi-for-carbon-removal-projects/))
 - **2026-10-27** — News: 2026-10-27 | Terradot and HASI Close $34M Investment for Carbon Removal Projects | NYSE:HASI |… ([source](https://stockhouse.com/news/press-releases/2026/10/27/terradot-and-hasi-close-34m-investment-for-carbon-removal-projects))
-- **2026-10-27** — News: Terradot secures $34m debt financing for carbon removal projects By Investing.com ([source](https://www.investing.com/news/company-news/terradot-secures-34m-debt-financing-for-carbon-removal-projects-93CH-4976016))
-- **2026-10-27** — News: A million tonnes of rock are set to be spread on farms in the US and Brazil to remove carbon. ([source](https://www.stocktitan.net/news/HASI/terradot-and-hasi-close-34m-investment-for-carbon-removal-pk8dld3l3lx5.html))
 
 ---
 

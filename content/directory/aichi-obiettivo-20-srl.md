@@ -7,7 +7,7 @@ url: "/directory/aichi-obiettivo-20-srl/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Aichi Obiettivo 20 srl: biochar ecosystem company, Italy | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.aichio20.it/"
 company_linkedin: "https://www.linkedin.com/company/aichi-obiettivo-20/"
 company_country: "Italy"
@@ -17,7 +17,7 @@ company_country: "Italy"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>Italy</td></tr>
   <tr><th>Website</th><td><a href="https://www.aichio20.it/" target="_blank" rel="noopener">https://www.aichio20.it/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aichi-obiettivo-20/" target="_blank" rel="noopener">aichi-obiettivo-20</a></td></tr>
@@ -34,6 +34,7 @@ Aichi Obiettivo 20 srl is an Italian innovative startup with a social purpose (S
 
 ## History
 
+- **2026-11-28** — Method set to Services and field building ([source](https://www.aichio20.it/))
 - **2026-11-16** — Status Moderate → Active
 - **2026-11-16** — Classified as Biochar, ecosystem, 🟡 Moderate ([source](https://www.f6s.com/company/aichi-obiettivo-20-srl-siavs))
 - **2026-11-16** — Reactivated: website reachable again

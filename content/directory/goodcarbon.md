@@ -7,7 +7,7 @@ url: "/directory/goodcarbon/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "goodcarbon: CDR enabling technology, Germany | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.goodcarbon.earth/"
 company_linkedin: "https://www.linkedin.com/company/goodcarbon/"
 company_country: "Germany"
@@ -17,7 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.goodcarbon.earth/" target="_blank" rel="noopener">https://www.goodcarbon.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/goodcarbon/" target="_blank" rel="noopener">goodcarbon</a></td></tr>
@@ -40,6 +40,7 @@ goodcarbon is a Berlin-based platform founded in 2021 by Jérôme Cochet and Dav
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.goodcarbon.earth/))
 - **2026-04-19** — Merged a duplicate entry: Good Carbon
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as Afforestation, ecosystem, 🟢 Active ([source](https://www.goodcarbon.earth/about-us))

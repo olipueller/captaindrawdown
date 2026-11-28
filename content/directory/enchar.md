@@ -7,7 +7,7 @@ url: "/directory/enchar/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Enchar: biochar ecosystem company, Switzerland | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://enchar.co/"
 company_linkedin: "https://www.linkedin.com/company/enchar/"
 company_country: "Switzerland"
@@ -17,7 +17,7 @@ company_country: "Switzerland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://enchar.co/" target="_blank" rel="noopener">https://enchar.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/enchar/" target="_blank" rel="noopener">enchar</a></td></tr>
@@ -36,6 +36,7 @@ Enchar is a B2B biochar market-maker with a biochar supply database and expertis
 
 ## History
 
+- **2026-11-28** — Method set to Services and field building ([source](https://enchar.co/))
 - **2026-04-19** — Classified as Biochar, ecosystem, 🟡 Moderate ([source](https://enchar.co/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/enchar))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/marketplace/enchar))

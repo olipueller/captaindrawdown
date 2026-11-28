@@ -7,7 +7,7 @@ url: "/directory/telge-återvinning/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Telge Återvinning: biochar as a side business, Sweden | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.telge.se/om-telge/vara-bolag/telge-atervinning/"
 company_linkedin: "https://www.linkedin.com/company/telge/"
 company_country: "Sweden"
@@ -16,6 +16,7 @@ company_country: "Sweden"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.telge.se/om-telge/vara-bolag/telge-atervinning/" target="_blank" rel="noopener">https://www.telge.se/om-telge/vara-bolag/telge-atervinning/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/telge/" target="_blank" rel="noopener">telge</a></td></tr>
@@ -34,6 +35,7 @@ Telge Återvinning is a municipal waste management and recycling subsidiary of T
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.telge.se/om-telge/vara-bolag/telge-atervinning/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.telge.se/om-telge/vara-bolag/telge-atervinning/))
 - **2026-04-19** — Status Moderate → Active ([source](https://thecharmaker.com/project/telge-atervinning-ab-biochar-facility/))
 - **2026-04-19** — Classified as Biochar, division, 🟡 Moderate ([source](https://www.telge.se/om-telge/vara-bolag/telge-atervinning/))

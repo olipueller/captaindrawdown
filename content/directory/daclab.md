@@ -7,7 +7,7 @@ url: "/directory/daclab/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "DACLAB: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.daclab.us"
 company_linkedin: "https://www.linkedin.com/company/daclab-us/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.daclab.us" target="_blank" rel="noopener">https://www.daclab.us</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/daclab-us/" target="_blank" rel="noopener">daclab-us</a></td></tr>
@@ -35,6 +35,7 @@ DACLab is a Palo Alto-based climate-tech startup developing a modular solid-sorb
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.daclab.us))
 - **2026-11-16** — News: DACworx: Exciting milestone for DACLAB . Our first carbon sequestration project is on the horizon.... ([source](https://www.linkedin.com/company/dacworx/#post-0c4824587573))
 - **2026-11-13** — News: DACworx Engineering: Exciting milestone for DACLAB . Our first carbon sequestration project is on... ([source](https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-3298dc86737b))
 - **2026-11-02** — News: DACLAB: Ctrl+Alt+DAC 2026 — scaling from a modular product to an industrial plant. Last week, we… ([source](https://www.linkedin.com/company/daclab-us/#post-ee0772bdb3b2))

@@ -7,7 +7,7 @@ url: "/directory/stack-carbon/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Stack Carbon: biochar company, Uganda | Captain Drawdown"
-lastmod: "2026-11-13"
+lastmod: "2026-11-28"
 company_url: "https://www.stackcarbon.earth/"
 company_linkedin: "https://www.linkedin.com/company/stackcarbon/"
 company_country: "Uganda"
@@ -17,7 +17,7 @@ company_country: "Uganda"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Uganda</td></tr>
   <tr><th>Website</th><td><a href="https://www.stackcarbon.earth/" target="_blank" rel="noopener">https://www.stackcarbon.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/stackcarbon/" target="_blank" rel="noopener">stackcarbon</a></td></tr>
@@ -36,6 +36,7 @@ Stack Carbon Investments UG Ltd is a Ugandan climate-tech company developing the
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.stackcarbon.earth/))
 - **2026-11-13** — News: Stack Carbon: What looks like a mountain of waste is actually an industrial foundation for climate... ([source](https://www.linkedin.com/company/stackcarbon/#post-485dd98f4ac5))
 - **2026-09-28** — News: Stack Carbon: ðð ̈ððð2 ð¦ðð«ð¤ð¬ ð ðððð¢ð§ð¢ð§ð… ([source](https://www.linkedin.com/company/stackcarbon/#post-1e69f4d73a4d))
 - **2026-08-24** — News: Super Biochar: Weekly Carbon Removal Bulletin Here’s your roundup of top #CarbonDioxideRemoval… ([source](https://www.linkedin.com/company/superbiochar/#post-357b843f1897))

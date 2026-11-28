@@ -7,7 +7,7 @@ url: "/directory/cool-effect-inc/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Cool Effect Inc: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-22"
+lastmod: "2026-11-28"
 company_url: "https://www.cooleffect.org/"
 company_linkedin: "https://www.linkedin.com/company/cool-effect-carbon-offset/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation, Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.cooleffect.org/" target="_blank" rel="noopener">https://www.cooleffect.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cool-effect-carbon-offset/" target="_blank" rel="noopener">cool-effect-carbon-offset</a></td></tr>
@@ -36,6 +36,7 @@ Cool Effect is a US-based 501(c)(3) nonprofit carbon credit marketplace headquar
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.cooleffect.org/))
 - **2026-10-22** — News: Cool Effect Inc: Mitti Labs has received an 'A' rating from BeZero Carbon , placing the project in… ([source](https://www.linkedin.com/company/cool-effect-carbon-offset/#post-18ccff9e558e))
 - **2026-09-12** — News: Cool Effect Inc: Iâm thrilled to share that Google has signed its largest superpollutant deal to… ([source](https://www.linkedin.com/company/cool-effect/#post-421f9093e2fc))
 - **2026-08-15** — Status Moderate → Active

@@ -7,7 +7,7 @@ url: "/directory/carbonaught/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
 seo_title: "Carbonaught: enhanced weathering company, Australia | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonaught.io/"
 company_linkedin: "https://www.linkedin.com/company/carbonaught-pty-ltd/"
 company_country: "Australia"
@@ -16,7 +16,7 @@ company_country: "Australia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonaught.io/" target="_blank" rel="noopener">https://www.carbonaught.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonaught-pty-ltd/" target="_blank" rel="noopener">carbonaught-pty-ltd</a></td></tr>
@@ -35,6 +35,7 @@ Carbonaught is a Brisbane, Australia-based agtech startup founded in 2021 that a
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://www.carbonaught.io/))
 - **2026-10-15** — Status Likely Dead → Active ([source](https://beda.brisbane.qld.au/news-and-events/how-brisbanes-carbonaught-is-changing-the-forecast-for-sustainable-farming))
 - **2026-10-11** — News: Airhive: Read all about it! We're working with Australian Carbon Vault to develop a multi-purpose… ([source](https://www.linkedin.com/company/carbonnet-limited/#post-0ce409cee57f))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://beda.brisbane.qld.au/news-and-events/how-brisbanes-carbonaught-is-changing-the-forecast-for-sustainable-farming))

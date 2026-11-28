@@ -7,7 +7,7 @@ url: "/directory/haliburton-forest-biochar/"
 pathway: "Biochar"
 liveliness: "🟠 Suspect"
 seo_title: "Haliburton Forest Biochar: biochar division, Canada | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.haliburtonforestbiochar.com/"
 company_country: "Canada"
 ---
@@ -15,6 +15,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.haliburtonforestbiochar.com/" target="_blank" rel="noopener">https://www.haliburtonforestbiochar.com/</a></td></tr>
   <tr><th>Status</th><td>Suspect (score: 40/100)</td></tr>
@@ -31,6 +32,7 @@ Haliburton Forest Biochar (HFB) is a subsidiary of Haliburton Forest & Wild Life
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.haliburtonforestbiochar.com/))
 - **2026-06-15** — Status Moderate → Suspect ([source](https://www.ontario.ca/page/2025-interim-report-forest-biomass-action-plan))
 - **2026-05-01** — Status Active → Moderate ([source](https://www.ontario.ca/page/2025-interim-report-forest-biomass-action-plan))
 - **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://www.haliburtonforestbiochar.com/))

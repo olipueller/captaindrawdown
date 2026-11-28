@@ -7,7 +7,7 @@ url: "/directory/german-biochar-association/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "German Biochar Association: biochar ecosystem company, Germany | Captain Drawdown"
-lastmod: "2026-11-18"
+lastmod: "2026-11-28"
 company_url: "https://german-biochar.org/"
 company_linkedin: "https://www.linkedin.com/company/fachverband-pflanzenkohle-e-v/"
 company_country: "Germany"
@@ -16,7 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://german-biochar.org/" target="_blank" rel="noopener">https://german-biochar.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/fachverband-pflanzenkohle-e-v/" target="_blank" rel="noopener">fachverband-pflanzenkohle-e-v</a></td></tr>
@@ -35,6 +35,8 @@ German Biochar e.V. was founded in 2017, originally as the Fachverband Pflanzenk
 
 ## History
 
+- **2026-11-28** — Method set to Services and field building ([source](https://german-biochar.org/))
+- **2026-11-27** — News: Wir sagen Danke! – Abschied aus dem Vorstand Nach rund viereinhalb Jahren engagierter... ([source](https://www.linkedin.com/feed/update/urn:li:share:7532016463008944128/))
 - **2026-11-18** — News: #pyrolyse #germanbiochar #klimaschutz #kommunen #wärmeplanung | German Biochar e.V. (German… ([source](https://www.linkedin.com/feed/update/urn:li:share:7528771162730946560/))
 - **2026-11-12** — News: Herzlichen Glückwunsch an autarkize zum SZ Gipfelstürmer-Award 2026! Wir gratulieren unserem... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7526648030737993738/))
 - **2026-11-10** — News: German Biochar Association: !!Carbon removal has a new route to EU funding!! For the first time... ([source](https://www.linkedin.com/company/fachverband-pflanzenkohle-e-v/#post-bd86d6bc136f))

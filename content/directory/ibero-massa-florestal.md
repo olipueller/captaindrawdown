@@ -7,7 +7,7 @@ url: "/directory/ibero-massa-florestal/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Ibero Massa Florestal: biochar company, Portugal | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_url: "https://en.imflorestal.com/"
 company_linkedin: "https://www.linkedin.com/company/imflorestal/"
 company_country: "Portugal"
@@ -16,6 +16,7 @@ company_country: "Portugal"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Portugal</td></tr>
   <tr><th>Website</th><td><a href="https://en.imflorestal.com/" target="_blank" rel="noopener">https://en.imflorestal.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/imflorestal/" target="_blank" rel="noopener">imflorestal</a></td></tr>
@@ -34,6 +35,7 @@ Ibero Massa Florestal (IMF) is a Portuguese biochar producer based in Oliveira d
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://en.imflorestal.com/))
 - **2026-11-17** — News: Enhanced rock weathering increases crop yield: a global meta-analysis ([source](https://doi.org/10.21203/rs.3.rs-11680921/v1))
 - **2026-11-12** — News: Ibero Massa Florestal, S.A.: New publication Are Europe's land carbon sinks keeping pace with... ([source](https://www.linkedin.com/company/imflorestal/#post-617f47d05eb3))
 - **2026-10-12** — News: Ibero Massa Florestal: New scientific evidence highlights biochar's potential beyond carbon… ([source](https://www.linkedin.com/company/imflorestal/#post-a9e63675e5ab))

@@ -7,7 +7,7 @@ url: "/directory/high-plains-biochar/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "High Plains Biochar: biochar company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.hpbiochar.com/"
 company_linkedin: "https://www.linkedin.com/company/high-plains-biochar-llc/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.hpbiochar.com/" target="_blank" rel="noopener">https://www.hpbiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/high-plains-biochar-llc/" target="_blank" rel="noopener">high-plains-biochar-llc</a></td></tr>
@@ -36,6 +36,7 @@ High Plains Biochar designs and manufactures small scale biochar equipment and h
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.hpbiochar.com/))
 - **2026-08-30** — News: Climate Coffee brews up world’s first carbon-negative roasting process ([source](https://www.climatecoffee.shop/post/regenerative-coffee-brewing-for-a-sustainable-future))
 - **2026-07-15** — Status Moderate → Active
 - **2026-07-11** — News: High Plains Biochar | Biochar Stoves ([source](https://www.hpbiochar.com/stoves))

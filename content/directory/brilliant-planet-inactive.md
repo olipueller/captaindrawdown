@@ -7,7 +7,7 @@ url: "/directory/brilliant-planet-inactive/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "Brilliant Planet | Inactive: biomass burial company, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.brilliantplanet.com"
 company_linkedin: "https://www.linkedin.com/company/brilliantplanet/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
   <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.brilliantplanet.com" target="_blank" rel="noopener">https://www.brilliantplanet.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/brilliantplanet/" target="_blank" rel="noopener">brilliantplanet</a></td></tr>
@@ -36,6 +36,7 @@ Brilliant Planet was a London-headquartered startup (founded 2013) that grew mar
 
 ## History
 
+- **2026-11-28** — Method set to Biomass burial on land ([source](https://www.brilliantplanet.com))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active

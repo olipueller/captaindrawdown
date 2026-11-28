@@ -7,7 +7,7 @@ url: "/directory/obio/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "OBIO: biochar company, Norway | Captain Drawdown"
-lastmod: "2026-10-05"
+lastmod: "2026-11-28"
 company_url: "https://www.obio.no/"
 company_linkedin: "https://www.linkedin.com/company/obio-norge/"
 company_country: "Norway"
@@ -16,6 +16,7 @@ company_country: "Norway"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Website</th><td><a href="https://www.obio.no/" target="_blank" rel="noopener">https://www.obio.no/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/obio-norge/" target="_blank" rel="noopener">obio-norge</a></td></tr>
@@ -37,6 +38,7 @@ OBIO AS is a Norwegian biochar company that built and operates the first industr
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.obio.no/))
 - **2026-10-05** — News: OBIO: Det er svært positivt å se at både Bondeorganisasjonene og Statsforvaltere i 5 fylker velger… ([source](https://www.linkedin.com/company/obio-norge/#post-e6d176589867))
 - **2026-09-15** — Status Likely Dead → Active ([source](https://biochartoday.com/news/norwegian-startup-obiochar-uses-biochar-for-healthier-livestock-richer-soil-and-carbon-removal/))
 - **2026-09-03** — News: Oplandske Bioenergi (OBIO): Det er svÃ¦rt positivt Ã¥ se at bÃ¥de Bondeorganisasjonene og… ([source](https://www.linkedin.com/company/obio-norge/#post-79e1921bbc30))

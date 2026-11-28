@@ -7,7 +7,7 @@ url: "/directory/bakz4ever/"
 pathway: "DAC"
 liveliness: "🔴 Likely Dead"
 seo_title: "Bakz4ever: direct air capture company, India | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://bakz4ever.in/"
 company_linkedin: "https://www.linkedin.com/company/blue-rats-energy/"
 company_country: "India"
@@ -17,7 +17,7 @@ company_country: "India"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>DAC (Cryogenic)</td></tr>
+  <tr><th>Method</th><td>Cryogenic<br><small>CO2 is frozen out of cold air.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://bakz4ever.in/" target="_blank" rel="noopener">https://bakz4ever.in/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/blue-rats-energy/" target="_blank" rel="noopener">blue-rats-energy</a></td></tr>
@@ -34,6 +34,7 @@ Bakz4ever (OPC) Pvt. Ltd. is a very small, unfunded startup in Noida, India. Par
 
 ## History
 
+- **2026-11-28** — Method set to Cryogenic ([source](https://bakz4ever.in/))
 - **2026-11-16** — Status Moderate → Likely Dead ([source](https://tracxn.com/d/companies/bakz4ever/__Df-5NcSAYAvDvuE2fMTmo1zGMw-uqg4GaKj85cfp17Q))
 - **2026-11-16** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.startinup.up.gov.in/crm/Welcome/startup_user_details/NDYz))
 - **2026-11-16** — Classified as DAC, supplier, 🟡 Moderate ([source](https://bakz4ever.in/))

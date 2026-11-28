@@ -7,7 +7,7 @@ url: "/directory/emral-carbon/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Emral Carbon: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://emralcarbon.com"
 company_linkedin: "https://www.linkedin.com/company/emral-carbon/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://emralcarbon.com" target="_blank" rel="noopener">https://emralcarbon.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/emral-carbon/" target="_blank" rel="noopener">emral-carbon</a></td></tr>
@@ -35,6 +35,7 @@ Emral Carbon is a UK-based carbon market brokerage, project finance, and advisor
 
 ## History
 
+- **2026-11-28** — Method set to Finance and investment ([source](https://emralcarbon.com))
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://emralcarbon.com/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/emral-carbon))

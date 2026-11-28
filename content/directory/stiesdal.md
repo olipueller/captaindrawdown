@@ -7,7 +7,7 @@ url: "/directory/stiesdal/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Stiesdal: biochar division, Denmark | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.stiesdal.com/skyclean/"
 company_linkedin: "https://www.linkedin.com/company/stiesdal/"
 company_country: "Denmark"
@@ -16,6 +16,7 @@ company_country: "Denmark"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Website</th><td><a href="https://www.stiesdal.com/skyclean/" target="_blank" rel="noopener">https://www.stiesdal.com/skyclean/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/stiesdal/" target="_blank" rel="noopener">stiesdal</a></td></tr>
@@ -34,6 +35,7 @@ Stiesdal SkyClean A/S is the biochar/pyrolysis subsidiary of Danish climate-tech
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.stiesdal.com/skyclean/))
 - **2026-08-26** — News: Stiesdal: The Stiesdal Offshore team is officially kicking off a great H2 2026 for floating… ([source](https://www.linkedin.com/company/stiesdal/#post-6eebdcc028b0))
 - **2026-08-15** — Status Suspect → Active ([source](https://tracxn.com/d/companies/stiesdal/__h79S2VOWg66WGirOIAPhibfIMmPE3iLgz6ll_MtiuFU))
 - **2026-08-05** — News: Stiesdal: We are pleased to introduce our new 6.5 MW HydroGen Electrolyser. The new unit nearly… ([source](https://www.linkedin.com/company/stiesdal/#post-9c494754d652))

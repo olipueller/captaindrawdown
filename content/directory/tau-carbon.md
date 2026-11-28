@@ -7,7 +7,7 @@ url: "/directory/tau-carbon/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "Tau Carbon: biomass burial company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.taucarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/tau-carbon/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biomass processing and storage<br><small>Dries, compacts or otherwise stabilises biomass for long-term storage, or stores its carbon in another durable form.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.taucarbon.com/" target="_blank" rel="noopener">https://www.taucarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/tau-carbon/" target="_blank" rel="noopener">tau-carbon</a></td></tr>
@@ -35,6 +35,7 @@ Tau Carbon was founded by John Lin and Dr. Amber Janda, who developed the idea o
 
 ## History
 
+- **2026-11-28** — Method set to Biomass processing and storage ([source](https://www.taucarbon.com/))
 - **2026-10-15** — News: Tau Carbon: The cheapest carbon removal in the West may already be sitting in slash piles.… ([source](https://www.linkedin.com/company/tau-carbon/#post-b28c0c183dac))
 - **2026-09-07** — News: Tau Carbon: Carbon Yards is featured in a recent Quantum Commodity Intelligence interview, where… ([source](https://www.linkedin.com/company/tau-carbon/#post-ca129e94854f))
 - **2026-08-31** — News: Tau Carbon: The cheapest carbon removal in the West may already be sitting in slash piles.… ([source](https://www.linkedin.com/company/tau-carbon/#post-48133ed780b5))

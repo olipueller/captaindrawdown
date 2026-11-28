@@ -7,7 +7,7 @@ url: "/directory/airsmat/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "AIRSMAT: biochar company, Nigeria | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://airsmat.com"
 company_linkedin: "https://www.linkedin.com/company/airsmat/"
 company_country: "Nigeria"
@@ -17,7 +17,7 @@ company_country: "Nigeria"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Nigeria</td></tr>
   <tr><th>Website</th><td><a href="https://airsmat.com" target="_blank" rel="noopener">https://airsmat.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/airsmat/" target="_blank" rel="noopener">airsmat</a></td></tr>
@@ -36,6 +36,12 @@ AirSmat is a Lagos-based climate-tech company that produces biochar from agricul
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://airsmat.com))
+- **2026-11-26** — News: AIRSMAT: Agriculture can be part of the climate solution. Through BROWNTM, we're connecting... ([source](https://www.linkedin.com/company/airsmat/#post-7816354c0add))
+- **2026-11-23** — News: AirSmat Secures Carbon Removal Purchase Agreement from VP Capital to Scale Biochar Fertilizer... ([source](https://biochartoday.com/news/airsmat-secures-carbon-removal-purchase-agreement-from-vp-capital-to-scale-biochar-fertilizer-production-in-nigeria/?utm_source=bluesky&utm_medium=jetpack_social))
+- **2026-11-23** — News: How Nigerian Biochar Startup AirSmat Turns Farm Waste Into Carbon Removal | Impactful Ninja ([source](https://impactful.ninja/how-nigerian-biochar-startup-airsmat-turns-farm-waste-carbon-removal/))
+- **2026-11-23** — News: VP Capital Invests In Nigeria-Based Biochar Carbon Removal By AirSmat ([source](https://carbonherald.com/vp-capital-invests-in-nigeria-based-biochar-carbon-removal-by-airsmat/?utm_source=rss&utm_medium=rss&utm_campaign=vp-capital-invests-in-nigeria-based-biochar-carbon-removal-by-airsmat))
+- **2026-11-21** — News: VP Capital ↔ AirSmat Limited — Biochar ([source](https://brandmirrorng.com/2026/11/20/airsmat-secures-landmark-international-biochar-carbon-removal-credit-purchase-from-vp-capital))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.thisdaylive.com/2026/03/30/airsmat-dantata-foods-partner-on-biochar-carbon-removal-project-in-kano/))
 - **2026-04-19** — Status Moderate → Active
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://airsmat.com/))

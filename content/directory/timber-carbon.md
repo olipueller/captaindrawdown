@@ -7,7 +7,7 @@ url: "/directory/timber-carbon/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "Timber Carbon: biomass burial ecosystem company, Switzerland | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_url: "https://timbercarbon.ch/"
 company_linkedin: "https://www.linkedin.com/company/timbercarbon/"
 company_country: "Switzerland"
@@ -17,7 +17,7 @@ company_country: "Switzerland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech, Afforestation</td></tr>
-  <tr><th>Method</th><td>BiCRS</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://timbercarbon.ch/" target="_blank" rel="noopener">https://timbercarbon.ch/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/timbercarbon/" target="_blank" rel="noopener">timbercarbon</a></td></tr>
@@ -34,6 +34,7 @@ Timber Carbon (Timber Carbon Solutions AG) is a Zurich-based Swiss firm that dev
 
 ## History
 
+- **2026-11-28** — Method set to Services and field building ([source](https://timbercarbon.ch/))
 - **2026-11-17** — News: Timber Carbon: A building made of concrete and steel still contains wood. A credible baseline has... ([source](https://www.linkedin.com/company/timbercarbon/#post-77c4c8a63049))
 - **2026-11-16** — company correction: Timber Carbon is the carbon entity (timbercarbon.ch, linkedin timbercarbon); reactivated, Timber Finance record merged…
 - **2026-04-19** — Classified as Biomass Burial, ecosystem, 🟢 Active ([source](https://timberfinance.ch/en/carbon/))

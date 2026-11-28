@@ -7,7 +7,7 @@ url: "/directory/carbonaide/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Carbonaide: mineralization company, Finland | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_url: "https://carbonaide.com/"
 company_linkedin: "https://www.linkedin.com/company/carbonaide/"
 company_country: "Finland"
@@ -16,7 +16,7 @@ company_country: "Finland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Mineralization (Other)</td></tr>
+  <tr><th>Method</th><td>CO2 in concrete and building materials<br><small>Binds CO2 as carbonate in concrete, aggregates or other building products.</small></td></tr>
   <tr><th>Country</th><td>Finland</td></tr>
   <tr><th>Website</th><td><a href="https://carbonaide.com/" target="_blank" rel="noopener">https://carbonaide.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonaide/" target="_blank" rel="noopener">carbonaide</a></td></tr>
@@ -39,6 +39,8 @@ Carbonaide is a Finnish VTT spin-out (founded 2022) that has developed an ex-sit
 
 ## History
 
+- **2026-11-28** — Method set to CO2 in concrete and building materials ([source](https://carbonaide.com/))
+- **2026-11-23** — News: Vantaan Energia: Carbonaide bags significant funding from EIC Accelerator EIC just announced… ([source](https://www.linkedin.com/company/vantaan-energia-oy/#post-18c8ace2dfd6))
 - **2026-11-17** — News: Carbonaide: What better time to get selected for EIC Accelerator funding than the day before... ([source](https://www.linkedin.com/company/carbonaide/#post-bcbdf8eb8349))
 - **2026-10-17** — News: Carbonaide: Vuonna 2027 kaikki Rakennusbetonin pihakivet ja harkot valmistetaan hyödyntäen… ([source](https://www.linkedin.com/company/carbonaide/#post-3dac8ced84dd))
 - **2026-07-26** — News: Carbonway: [Communiqué de presse FR] - Carbonaide et Carbonway ont conclu un partenariat pour… ([source](https://www.linkedin.com/company/carbonwayorg/#post-588f6dc5efd3))

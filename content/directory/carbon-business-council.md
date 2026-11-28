@@ -7,7 +7,7 @@ url: "/directory/carbon-business-council/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Carbon Business Council: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-09"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonbusinesscouncil.org/"
 company_linkedin: "https://www.linkedin.com/company/carbonbusinesscouncil/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonbusinesscouncil.org/" target="_blank" rel="noopener">https://www.carbonbusinesscouncil.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonbusinesscouncil/" target="_blank" rel="noopener">carbonbusinesscouncil</a></td></tr>
@@ -35,6 +35,8 @@ The Carbon Business Council (CO2BC) is a nonprofit, tech-neutral trade associati
 
 ## History
 
+- **2026-11-28** — Method set to Research and field building ([source](https://www.carbonbusinesscouncil.org/))
+- **2026-11-20** — News: Carbon Business Council Applauds Canadian Government for Advancing Carbon Removal Procurement &... ([source](https://www.carbonbusinesscouncil.org/news/canada-advancing-cdr-procurement))
 - **2026-11-09** — News: As world leaders gather in Antalya, Türkiye, this week for COP31, the summit presents an important... ([source](https://www.linkedin.com/feed/update/urn:li:share:7525526150597623808/))
 - **2026-11-07** — News: Carbon Business Council: New initiative to support CDR deployment in Louisiana. Newlab , in... ([source](https://www.linkedin.com/company/carbonbusinesscouncil/#post-1e5e6e2d13ce))
 - **2026-11-06** — News: Carbon Business Council Statement on Canada’s Budget 2026 — Carbon Business Council ([source](https://www.carbonbusinesscouncil.org/news/canada-budge-2026))
@@ -63,8 +65,6 @@ The Carbon Business Council (CO2BC) is a nonprofit, tech-neutral trade associati
 - **2026-07-27** — News: New Survey Finds Majority Of Adults In Japan Support Carbon Removals ([source](https://carbonherald.com/new-survey-finds-majority-of-adults-in-japan-support-carbon-removals/?utm_source=rss&utm_medium=rss&utm_campaign=new-survey-finds-majority-of-adults-in-japan-support-carbon-removals))
 - **2026-07-27** — News: Tierra Prieta: Latin America Gets A New Carbon Removal Investment Roadmap Carbon Business… ([source](https://www.linkedin.com/company/tierra-prieta/#post-c00fd4911a62))
 - **2026-07-27** — News: Silica: The Carbon Business Council LATAM Working Group has published the Latin America Carbon… ([source](https://www.linkedin.com/company/silicaearth/#post-719470418833))
-- **2026-07-27** — News: Carbonsate: Carbonsate is part of the Carbon Business Councilâs Direct Biomass Storage Coalition, ([source](https://www.linkedin.com/company/carbonsate/#post-c15606779150))
-- **2026-07-25** — News: Planet Savers: New National Public Polling: Only 12% of Japanese adults say they fully or mostly… ([source](https://www.linkedin.com/company/planetsavers/#post-d4ce27da684b))
 
 ---
 

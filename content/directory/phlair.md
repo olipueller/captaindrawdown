@@ -7,7 +7,7 @@ url: "/directory/phlair/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Phlair: direct air capture company, Germany | Captain Drawdown"
-lastmod: "2026-09-17"
+lastmod: "2026-11-28"
 company_url: "https://phlair.com/"
 company_linkedin: "https://www.linkedin.com/company/phlair/"
 company_country: "Germany"
@@ -16,7 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Liquid Solvent)</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://phlair.com/" target="_blank" rel="noopener">https://phlair.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/phlair/" target="_blank" rel="noopener">phlair</a></td></tr>
@@ -39,6 +39,7 @@ Phlair (formerly Carbon Atlantis) is a Munich-based Direct Air Capture startup f
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical ([source](https://phlair.com/))
 - **2026-09-17** — News: Phlair: At Phlair, we’re building Direct Air Capture technology using an energy-efficient… ([source](https://www.linkedin.com/company/phlair/#post-f8a5c6297f92))
 - **2026-08-06** — News: Phlair: Congrats to Alex Petre and our partner and customer Deep Sky . This is an important… ([source](https://www.linkedin.com/company/phlair/#post-ab9934934138))
 - **2026-08-06** — News: Phlair: Interview: EU should reform #ETS to include direct air capture, the “gold standard” for… ([source](https://www.linkedin.com/company/phlair/#post-9e960680a651))

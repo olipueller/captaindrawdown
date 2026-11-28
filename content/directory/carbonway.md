@@ -7,7 +7,7 @@ url: "/directory/carbonway/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Carbonway: mineralization company, France | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonway.org/"
 company_linkedin: "https://www.linkedin.com/company/carbonwayorg/"
 company_country: "France"
@@ -17,7 +17,7 @@ company_country: "France"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Mineralization (Other)</td></tr>
+  <tr><th>Method</th><td>CO2 in concrete and building materials<br><small>Binds CO2 as carbonate in concrete, aggregates or other building products.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonway.org/" target="_blank" rel="noopener">https://www.carbonway.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonwayorg/" target="_blank" rel="noopener">carbonwayorg</a></td></tr>
@@ -36,6 +36,7 @@ Carbonway is a France-based CDR project developer focused on mineralizing biogen
 
 ## History
 
+- **2026-11-28** — Method set to CO2 in concrete and building materials ([source](https://www.carbonway.org/))
 - **2026-08-23** — News: Stack Carbon: This week saw some huge developments in durable CDR, as Microsoft bought 23,602… ([source](https://www.linkedin.com/company/stackcarbon/#post-17acd5342eb4))
 - **2026-08-16** — News: Stack Carbon: ð° This week saw some huge developments in durable CDR, as Microsoft bought 23,602… ([source](https://www.linkedin.com/company/stackcarbon/#post-c541c578511b))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://www.carbonway.org/news))

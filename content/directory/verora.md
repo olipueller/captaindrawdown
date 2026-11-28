@@ -7,7 +7,7 @@ url: "/directory/verora/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Verora: biochar as a side business, Switzerland | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.verora.ch/"
 company_linkedin: "https://www.linkedin.com/company/veroraai/"
 company_country: "Switzerland"
@@ -16,6 +16,7 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.verora.ch/" target="_blank" rel="noopener">https://www.verora.ch/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/veroraai/" target="_blank" rel="noopener">veroraai</a></td></tr>
@@ -34,6 +35,7 @@ Verora GmbH/AG is a Swiss farmers' cooperative in the Zug canton that processes 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.verora.ch/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://pyreg.com/tag/verora-2/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.verora.ch/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.verora.ch/))

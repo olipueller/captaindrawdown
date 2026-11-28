@@ -7,7 +7,7 @@ url: "/directory/nuxsen/"
 pathway: "DAC"
 liveliness: "🔴 Likely Dead"
 seo_title: "Nuxsen: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://nuxsen.com/"
 company_linkedin: "https://www.linkedin.com/company/nuxsen/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://nuxsen.com/" target="_blank" rel="noopener">https://nuxsen.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nuxsen/" target="_blank" rel="noopener">nuxsen</a></td></tr>
@@ -35,6 +35,7 @@ Nūxsen is a New York-based direct air capture startup founded in 2022 developin
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical ([source](https://nuxsen.com/))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://nuxsen.com/news/))
 - **2026-09-15** — Status Likely Dead → Active ([source](https://nuxsen.com/news/))
 - **2026-06-15** — Status Active → Likely Dead ([source](https://nuxsen.com/news/))

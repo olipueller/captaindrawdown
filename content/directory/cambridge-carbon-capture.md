@@ -7,7 +7,7 @@ url: "/directory/cambridge-carbon-capture/"
 pathway: "Mineralization"
 liveliness: "🟡 Moderate"
 seo_title: "Cambridge Carbon Capture: mineralization company, United Kingdom | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.co2loc.com/"
 company_country: "United Kingdom"
 ---
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
   <tr><th>Secondary pathways</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Mineral carbonation process<br><small>Runs a reactor process that turns CO2 and minerals into solid carbonate, not tied to one waste stream.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.co2loc.com/" target="_blank" rel="noopener">https://www.co2loc.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -33,6 +33,7 @@ Cambridge Carbon Capture Ltd was a UK startup developing the CO2LOC process, a t
 
 ## History
 
+- **2026-11-28** — Method set to Mineral carbonation process ([source](https://www.co2loc.com/))
 - **2026-05-01** — Status Likely Dead → Moderate
 - **2026-04-19** — Classified as Mineralization, supplier, 🔴 Likely Dead ([source](https://www.thegazette.co.uk/notice/4900649/))
 - **2026-04-19** — Status Likely Dead → Moderate

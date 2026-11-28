@@ -7,7 +7,7 @@ url: "/directory/three-mountains-cocoa/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Three Mountains Cocoa: biochar as a side business, Ghana | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://threemountainscocoa.com"
 company_linkedin: "https://www.linkedin.com/company/threemountainscocoa/"
 company_country: "Ghana"
@@ -16,6 +16,7 @@ company_country: "Ghana"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Ghana</td></tr>
   <tr><th>Website</th><td><a href="https://threemountainscocoa.com" target="_blank" rel="noopener">https://threemountainscocoa.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/threemountainscocoa/" target="_blank" rel="noopener">threemountainscocoa</a></td></tr>
@@ -34,6 +35,7 @@ Three Mountains Cocoa is a Ghanaian organic cocoa cooperative producing beans fr
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://threemountainscocoa.com))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://threemountainscocoa.com/))
 - **2026-09-15** — Status Likely Dead → Active ([source](https://threemountainscocoa.com/))
 - **2026-06-15** — Status Active → Likely Dead ([source](https://threemountainscocoa.com/))

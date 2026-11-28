@@ -4,10 +4,10 @@ layout: "single"
 type: "directory"
 description: "Develops GPU-based multi-scale ocean and biogeochemical modeling combined with in-situ monitoring to deliver MRV for marine carbon dioxide removal projects."
 url: "/directory/atdepth-mrv/"
-pathway: "Enabling Tech"
+pathway: "Ocean CDR"
 liveliness: "🟢 Active"
-seo_title: "atdepth MRV: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+seo_title: "atdepth MRV: ocean CDR ecosystem company, United States | Captain Drawdown"
+lastmod: "2026-11-28"
 company_url: "https://www.atdepth.org"
 company_linkedin: "https://www.linkedin.com/company/atdepth-mrv/"
 company_country: "United States"
@@ -15,9 +15,9 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Pathway</th><td>Ocean CDR</td></tr>
+  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.atdepth.org" target="_blank" rel="noopener">https://www.atdepth.org</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/atdepth-mrv/" target="_blank" rel="noopener">atdepth-mrv</a></td></tr>
@@ -36,6 +36,7 @@ atdepth MRV is an MIT spin-off based in Cambridge, Massachusetts that provides M
 
 ## History
 
+- **2026-11-28** — Pathway changed from Enabling Tech to Ocean CDR; Method set to Services and field building ([source](https://www.atdepth.org))
 - **2026-05-01** — Status Moderate → Active
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://www.atdepth.org/deepsky-pressrelease))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/atdepth-mrv))

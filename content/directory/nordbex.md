@@ -7,7 +7,7 @@ url: "/directory/nordbex/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Nordbex: BECCS company, Sweden | Captain Drawdown"
-lastmod: "2026-10-28"
+lastmod: "2026-11-28"
 company_url: "https://nordbex.com/"
 company_linkedin: "https://www.linkedin.com/company/nordbex/"
 company_country: "Sweden"
@@ -16,6 +16,7 @@ company_country: "Sweden"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://nordbex.com/" target="_blank" rel="noopener">https://nordbex.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nordbex/" target="_blank" rel="noopener">nordbex</a></td></tr>
@@ -34,6 +35,7 @@ Nordbex AB is a Swedish climate-tech company developing BECCUS plants; its flags
 
 ## History
 
+- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://nordbex.com/))
 - **2026-10-28** — News: Nordbex: Historisk dag och historiskt beslut! 30/9 fattade Öresundskrafts styrelse Final Investment ([source](https://www.linkedin.com/company/nordbex/#post-ece4373e4f14))
 - **2026-09-21** — News: Nordbex: I was genuinely moved when we arrived in Esbjerg and saw the CO2 storage vessel Carbon… ([source](https://www.linkedin.com/company/nordbex/#post-1a908af128f3))
 - **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://nordbex.com/about-us/))

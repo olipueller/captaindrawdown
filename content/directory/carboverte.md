@@ -7,7 +7,7 @@ url: "/directory/carboverte/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "CarboVerte: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://carboverte.de/"
 company_linkedin: "https://www.linkedin.com/company/carboverte-gmbh/"
 company_country: "Germany"
@@ -16,6 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://carboverte.de/" target="_blank" rel="noopener">https://carboverte.de/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carboverte-gmbh/" target="_blank" rel="noopener">carboverte-gmbh</a></td></tr>
@@ -34,6 +35,7 @@ CarboVerte GmbH is a trading company of biochar-based products located in Eibens
 
 ## History
 
+- **2026-11-28** — Method set to Biochar products ([source](https://carboverte.de/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://carboverte.de/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://carboverte.de/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://carboverte.de/))

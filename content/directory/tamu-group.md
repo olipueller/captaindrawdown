@@ -7,7 +7,7 @@ url: "/directory/tamu-group/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Tamu group: biochar company, Kenya | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.tamu-group.com"
 company_linkedin: "https://www.linkedin.com/company/tamugroup/"
 company_country: "Kenya"
@@ -17,7 +17,7 @@ company_country: "Kenya"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Kenya</td></tr>
   <tr><th>Website</th><td><a href="https://www.tamu-group.com" target="_blank" rel="noopener">https://www.tamu-group.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/tamugroup/" target="_blank" rel="noopener">tamugroup</a></td></tr>
@@ -36,6 +36,8 @@ Tamu Group is a Kenya-based (Singapore-incorporated) holding company that builds
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.tamu-group.com))
+- **2026-11-28** — News: Tamu group: One application of rock powder, and three harvests later, maize yields are still... ([source](https://www.linkedin.com/company/tamugroup/#post-f35d6e8a49f3))
 - **2026-08-15** — News: Tamu group: Happy news from our alumni community! During London Climate Action Week, four remove… ([source](https://www.linkedin.com/company/tamugroup/#post-a0bd3a473e47))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.tamu-group.com))
 - **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://www.tamu-group.com/about-us))

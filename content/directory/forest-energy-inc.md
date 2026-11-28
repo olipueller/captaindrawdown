@@ -7,7 +7,7 @@ url: "/directory/forest-energy-inc/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Forest Energy Inc: biochar as a side business, Japan | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://forestenergy.jp/"
 company_linkedin: "https://www.linkedin.com/company/forest-energy/"
 company_country: "Japan"
@@ -17,7 +17,7 @@ company_country: "Japan"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>Japan</td></tr>
   <tr><th>Website</th><td><a href="https://forestenergy.jp/" target="_blank" rel="noopener">https://forestenergy.jp/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/forest-energy/" target="_blank" rel="noopener">forest-energy</a></td></tr>
@@ -36,6 +36,7 @@ Forest Energy Inc. is a Tokyo-based company that develops and operates small-sca
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://forestenergy.jp/))
 - **2026-09-09** — News: Forest Energy Inc: ãVolterå°å ¥å ã®ãç ́1ä»ï1⁄2äoä ̧å·¥ååoæ§ã äoä ̧å·¥ååoã§ã… ([source](https://www.linkedin.com/company/forest-energy/#post-ec9f1a77bd6f))
 - **2026-08-15** — Status Moderate → Active
 - **2026-08-02** — News: Forest Energy Inc: 【Volter | 泉佐野市】 大阪府泉佐野市にて、CHP「Volter」の設置が無事完了しました。… ([source](https://www.linkedin.com/company/forest-energy/#post-6602928461a0))

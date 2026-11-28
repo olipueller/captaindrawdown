@@ -7,7 +7,7 @@ url: "/directory/accend/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Accend: biochar ecosystem company, Norway | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.accend.earth/"
 company_linkedin: "https://www.linkedin.com/company/accend-conusulting/"
 company_country: "Norway"
@@ -17,6 +17,7 @@ company_country: "Norway"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Website</th><td><a href="https://www.accend.earth/" target="_blank" rel="noopener">https://www.accend.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/accend-conusulting/" target="_blank" rel="noopener">accend-conusulting</a></td></tr>
@@ -45,6 +46,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Services and field building ([source](https://www.accend.earth/))
 - **2026-08-30** — News: Accend AS: Proud to have supported Brodie Biomass along this journey, from early feasibility… ([source](https://www.linkedin.com/company/accend-conusulting/#post-2b823706ecf9))
 - **2026-08-29** — News: Brodie Biomass: Like many others, we are sure, it has been an incredibly busy few months and there… ([source](https://www.linkedin.com/company/brodiebiomass/#post-fbb821afd66f))
 - **2026-08-13** — News: Sylva Fertilis, Argentan, FR - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/sylva-fertilis-argentan-fr/))

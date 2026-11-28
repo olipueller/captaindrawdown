@@ -7,7 +7,7 @@ url: "/directory/truecoco-ghana/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Truecoco Ghana: biochar as a side business, Ghana | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.truecococarbon.green/"
 company_linkedin: "https://www.linkedin.com/company/truecoco-ghana-ltd/"
 company_country: "Ghana"
@@ -16,6 +16,7 @@ company_country: "Ghana"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Ghana</td></tr>
   <tr><th>Website</th><td><a href="https://www.truecococarbon.green/" target="_blank" rel="noopener">https://www.truecococarbon.green/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/truecoco-ghana-ltd/" target="_blank" rel="noopener">truecoco-ghana-ltd</a></td></tr>
@@ -46,6 +47,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.truecococarbon.green/))
 - **2026-11-16** — News: Crystaltrade: 10,575 CORCs Issued: Another Milestone for Truecoco Ghana Ltd The seventh monitoring... ([source](https://www.linkedin.com/company/crystalchain/#post-89c2b62f7611))
 - **2026-11-16** — News: Truecoco Ghana: We are pleased to announce that Truecoco Ghana, Tikobo One has been assigned a... ([source](https://www.linkedin.com/company/truecoco-ghana-ltd/#post-7443e0f8705d))
 - **2026-10-15** — News: Truecoco Ghana: We are pleased to announce that Truecoco Ghana, Tikobo One has been assigned a… ([source](https://www.linkedin.com/company/truecoco-ghana-ltd/#post-2eba577641a0))

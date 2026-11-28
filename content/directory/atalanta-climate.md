@@ -7,7 +7,7 @@ url: "/directory/atalanta-climate/"
 pathway: "DAC"
 liveliness: "🟠 Suspect"
 seo_title: "Atalanta Climate: direct air capture company, Canada | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.atalantaclimate.co/"
 company_linkedin: "https://www.linkedin.com/company/atalanta-climate/"
 company_country: "Canada"
@@ -17,7 +17,7 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.atalantaclimate.co/" target="_blank" rel="noopener">https://www.atalantaclimate.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/atalanta-climate/" target="_blank" rel="noopener">atalanta-climate</a></td></tr>
@@ -36,6 +36,7 @@ Atalanta Climate is a Vancouver-based startup co-founded by Sally Chen and Lucas
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.atalantaclimate.co/))
 - **2026-08-15** — Status Active → Suspect ([source](https://atalantaclimate.co/))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.atalantaclimate.co/))
 - **2026-04-18** — Classified as DAC, supplier, 🟢 Active ([source](https://www.atalantaclimate.co/))

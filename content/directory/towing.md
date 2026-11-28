@@ -7,7 +7,7 @@ url: "/directory/towing/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Towing: biochar company, Japan | Captain Drawdown"
-lastmod: "2026-10-08"
+lastmod: "2026-11-28"
 company_url: "https://towing.co.jp/"
 company_linkedin: "https://www.linkedin.com/company/towing-co-ltd/"
 company_country: "Japan"
@@ -16,6 +16,7 @@ company_country: "Japan"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
   <tr><th>Country</th><td>Japan</td></tr>
   <tr><th>Website</th><td><a href="https://towing.co.jp/" target="_blank" rel="noopener">https://towing.co.jp/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/towing-co-ltd/" target="_blank" rel="noopener">towing-co-ltd</a></td></tr>
@@ -38,6 +39,7 @@ TOWING is a Nagoya University spinout founded in February 2020 that develops and
 
 ## History
 
+- **2026-11-28** — Method set to Biochar products ([source](https://towing.co.jp/))
 - **2026-10-08** — News: Zayed Sustainability Prize Unveils 2027 Finalists Following Record-Breaking Global Entry | ESG Mena ([source](https://esgmena.com/zayed-sustainability-prize-unveils-2027-finalists-following-record-breaking-global-entry/))
 - **2026-09-30** — News: Investors back Cotierra’s bid to scale biochar across tropical agriculture ([source](https://www.agnavigator.com/Article/2026/09/30/investors-back-cotierras-bid-to-scale-biochar-across-tropical-agriculture/))
 - **2026-08-16** — News: Towing: TOWING Co., Ltd. and SCG Cement have partnered to produce microbially enriched biochar in… ([source](https://www.linkedin.com/company/towing-co-ltd/#post-d08c11d37a8b))

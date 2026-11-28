@@ -7,7 +7,7 @@ url: "/directory/biochar-now/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Biochar Now: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://biocharnow.com/"
 company_linkedin: "https://www.linkedin.com/company/biochar-now-llc/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://biocharnow.com/" target="_blank" rel="noopener">https://biocharnow.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biochar-now-llc/" target="_blank" rel="noopener">biochar-now-llc</a></td></tr>
@@ -34,6 +35,8 @@ Biochar Now is a Berthoud, Colorado biochar producer founded in 2011 that conver
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://biocharnow.com/))
+- **2026-11-24** — News: Datavault AI and Biochar Now connect insured carbon dioxide removal certificates with patented... ([source](https://www.news.de/pressemeldungen/860174590/pressemeldung-datavault-ai-und-biochar-now-verbinden-versicherte-co-entnahmezertifikate-mit-patentierter-tokenisierungstechnologie/1))
 - **2026-11-11** — News: Datavault AI Will Tokenize Biochar Now's Insured Carbon Credits ([source](https://circularwire.com/articles/datavault-ai-will-tokenize-biochar-now-s-insured-carbon-credits))
 - **2026-11-11** — News: Web3mediabreaks Datavault AI Inc. (NASDAQ: DVLT) Announces Global Collaboration With Biochar Now… ([source](https://menafn.com/1111938751/Web3mediabreaks-Datavault-AI-Inc-NASDAQ-DVLT-Announces-Global-Collaboration-With-Biochar-Now-To-Expand-Carbon-Credit-Distribution))
 - **2026-11-10** — News: Biochar Now and Datavault AI Partner on Insured Carbon Credits ([source](https://biochartoday.com/news/biochar-now-and-datavault-ai-partner-to-distribute-insured-tokenized-carbon-removal-credits/?utm_source=bluesky&utm_medium=jetpack_social))

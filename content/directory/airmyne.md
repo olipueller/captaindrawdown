@@ -7,7 +7,7 @@ url: "/directory/airmyne/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "AirMyne: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.airmyne.com/"
 company_linkedin: "https://www.linkedin.com/company/airmyne/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Liquid Solvent)</td></tr>
+  <tr><th>Method</th><td>Liquid solvent<br><small>Air contacts a liquid (hydroxide or amino-acid solution) that binds CO2; heat regenerates the liquid.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.airmyne.com/" target="_blank" rel="noopener">https://www.airmyne.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/airmyne/" target="_blank" rel="noopener">airmyne</a></td></tr>
@@ -39,6 +39,7 @@ AirMyne is a Berkeley, California-based Direct Air Capture startup founded in 20
 
 ## History
 
+- **2026-11-28** — Method set to Liquid solvent ([source](https://www.airmyne.com/))
 - **2026-08-14** — News: 61 Mt is a big bet on supply that mostly doesn't exist yet. Most city plans lean on tree planting… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mszwhmpqwf2i))
 - **2026-07-24** — News: AirMyne: Team Japan keeps showing up in carbon removal. This time: ENEOS Group , through its… ([source](https://www.linkedin.com/company/airmyne/#post-2ac059f0b458))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://decarbonfuse.com/posts/announcing-an-eneos-strategic-investment-in-airmyne-to-advance-dac-technology))

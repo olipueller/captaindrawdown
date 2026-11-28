@@ -7,7 +7,7 @@ url: "/directory/super-biochar/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Super Biochar: biochar company, United States | Captain Drawdown"
-lastmod: "2026-10-22"
+lastmod: "2026-11-28"
 company_url: "https://www.superbiochar.com/"
 company_linkedin: "https://www.linkedin.com/company/superbiochar/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.superbiochar.com/" target="_blank" rel="noopener">https://www.superbiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/superbiochar/" target="_blank" rel="noopener">superbiochar</a></td></tr>
@@ -35,6 +36,7 @@ Super Biochar is a South Norwalk, Connecticut-based climate-tech startup founded
 
 ## History
 
+- **2026-11-28** — Method set to Biochar products ([source](https://www.superbiochar.com/))
 - **2026-10-22** — News: Super Biochar: Biochar’s next rulebook runs on proof. The U.S. Department of Agriculture pays… ([source](https://www.linkedin.com/company/superbiochar/#post-e839c6b14c8a))
 - **2026-08-24** — News: Super Biochar: Weekly Carbon Removal Bulletin Here’s your roundup of top #CarbonDioxideRemoval… ([source](https://www.linkedin.com/company/superbiochar/#post-357b843f1897))
 - **2026-08-17** — News: Super Biochar: The 2025 biochar market reports landed this month, and the numbers are worth… ([source](https://www.linkedin.com/company/superbiochar/#post-7bfe626f877e))

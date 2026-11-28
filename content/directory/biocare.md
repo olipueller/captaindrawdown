@@ -7,7 +7,7 @@ url: "/directory/biocare/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Biocare: biochar company, Australia | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.biocareprojects.com/"
 company_linkedin: "https://www.linkedin.com/company/biocare-projects/"
 company_country: "Australia"
@@ -16,6 +16,7 @@ company_country: "Australia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://www.biocareprojects.com/" target="_blank" rel="noopener">https://www.biocareprojects.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biocare-projects/" target="_blank" rel="noopener">biocare-projects</a></td></tr>
@@ -47,6 +48,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.biocareprojects.com/))
 - **2026-09-06** — News: Biocare: Iâm proud to share our new publication, Quantifying Inertinite Carbon in Biochar… ([source](https://www.linkedin.com/company/biocare-projects/#post-50041fc3192d))
 - **2026-08-30** — News: Biocare: At Biocare , we are proud to be working on Project Carbonchip: a pioneering initiative in… ([source](https://www.linkedin.com/company/biocare-projects/#post-1f5c7fc08580))
 - **2026-07-25** — News: Biocare: At Biocare , we are proud to be working on Project Carbonchip: a pioneering initiative in… ([source](https://www.linkedin.com/company/biocare-projects/#post-234842437edf))

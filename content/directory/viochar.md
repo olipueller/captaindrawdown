@@ -7,7 +7,7 @@ url: "/directory/viochar/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Viochar: biochar company, Denmark | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://viochar.com/"
 company_linkedin: "https://www.linkedin.com/company/viochar/"
 company_country: "Denmark"
@@ -16,6 +16,7 @@ company_country: "Denmark"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Website</th><td><a href="https://viochar.com/" target="_blank" rel="noopener">https://viochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/viochar/" target="_blank" rel="noopener">viochar</a></td></tr>
@@ -34,6 +35,7 @@ Viochar is a Danish biochar startup producing biochar via pyrolysis for carbon r
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://viochar.com/))
 - **2026-09-07** — News: Viochar: We are launching a new pyrolysis reactor. Say hi to the PBR-1400! We're currently putting… ([source](https://www.linkedin.com/company/viochar/#post-60ecba5e17e6))
 - **2026-07-25** — News: Viochar: How long does biochar actually store carbon? For years, the standard answer was "100+… ([source](https://www.linkedin.com/company/viochar/#post-e7720d9c43f9))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://viochar.com/))

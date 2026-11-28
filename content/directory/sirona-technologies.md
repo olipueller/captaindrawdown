@@ -7,7 +7,7 @@ url: "/directory/sirona-technologies/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Sirona Technologies: direct air capture company, Belgium | Captain Drawdown"
-lastmod: "2026-10-30"
+lastmod: "2026-11-28"
 company_url: "https://www.sirona.tech/"
 company_linkedin: "https://www.linkedin.com/company/sirona-technologies/"
 company_country: "Belgium"
@@ -17,7 +17,7 @@ company_country: "Belgium"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Website</th><td><a href="https://www.sirona.tech/" target="_blank" rel="noopener">https://www.sirona.tech/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sirona-technologies/" target="_blank" rel="noopener">sirona-technologies</a></td></tr>
@@ -39,6 +39,8 @@ Sirona Technologies is a Belgium-based Direct Air Capture startup founded in 202
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.sirona.tech/))
+- **2026-11-23** — News: Sirona Technologies: Huge news Project Furu has been selected by the EU Innovation Fund! ... ([source](https://www.linkedin.com/company/sirona-technologies/#post-544cc875e7de))
 - **2026-10-30** — News: CDR Momentum, Edition IV NEP members are at the heart of this month’s carbon removal highlights. ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7521873958280011776/))
 - **2026-10-24** — News: Sirona Technologies: Huge news Project Furu has been selected by the EU Innovation Fund!… ([source](https://www.linkedin.com/company/sirona-technologies/#post-b06fac30bde7))
 - **2026-10-20** — News: Sirona’s Furu Is Now The First DACCS Project Backed By The EU Innovation Fund ([source](https://carbonherald.com/sironas-furu-is-now-the-first-daccs-project-backed-by-the-eu-innovation-fund/?utm_source=rss&utm_medium=rss&utm_campaign=sironas-furu-is-now-the-first-daccs-project-backed-by-the-eu-innovation-fund))

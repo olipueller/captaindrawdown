@@ -7,7 +7,7 @@ url: "/directory/carbon-limit/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Carbon Limit: mineralization company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonlimit.com/"
 company_linkedin: "https://www.linkedin.com/company/carbonlimit/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>CO2 in concrete and building materials<br><small>Binds CO2 as carbonate in concrete, aggregates or other building products.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonlimit.com/" target="_blank" rel="noopener">https://www.carbonlimit.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonlimit/" target="_blank" rel="noopener">carbonlimit</a></td></tr>
@@ -35,6 +35,7 @@ Carbon Limit is a Boca Raton, Florida climate tech company founded in 2020/2021 
 
 ## History
 
+- **2026-11-28** — Method set to CO2 in concrete and building materials ([source](https://www.carbonlimit.com/))
 - **2026-10-11** — News: Carbon Limit: CaptureCrete® goes commercial! At the conclusion of last month, Carbon Limit, in… ([source](https://www.linkedin.com/company/carbonlimit/#post-b30d5ed57d98))
 - **2026-08-29** — News: Carbon Limit: Carbon Limit team members, alongside of our partners at Maschmeyer Concrete Company… ([source](https://www.linkedin.com/company/carbonlimit/#post-e0d4f6499394))
 - **2026-08-15** — Status Moderate → Active

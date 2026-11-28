@@ -7,7 +7,7 @@ url: "/directory/carbon-plus/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Carbon Plus: biochar company, Malaysia | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://carbon-plus.org/"
 company_linkedin: "https://www.linkedin.com/company/carbonplus-na/"
 company_country: "Malaysia"
@@ -16,6 +16,7 @@ company_country: "Malaysia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Malaysia</td></tr>
   <tr><th>Website</th><td><a href="https://carbon-plus.org/" target="_blank" rel="noopener">https://carbon-plus.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonplus-na/" target="_blank" rel="noopener">carbonplus-na</a></td></tr>
@@ -34,6 +35,7 @@ Carbon Plus is a Malaysia-based biochar project developer operating Malaysia's f
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://carbon-plus.org/))
 - **2026-09-23** — News: Carbon Plus: From residual biomass to carbon removal. In this Supplier Spotlight, three suppliers… ([source](https://www.linkedin.com/company/carbonplus-na/#post-3e7cd1cf463a))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbon-plus.org/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://carbon-plus.org/))

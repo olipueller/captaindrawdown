@@ -7,7 +7,7 @@ url: "/directory/blusky-carbon/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "BluSky Carbon: biochar company, Canada | Captain Drawdown"
-lastmod: "2026-10-23"
+lastmod: "2026-11-28"
 company_url: "https://bluskycarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/blu-sky-creative/"
 company_country: "Canada"
@@ -17,7 +17,7 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization, DAC</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://bluskycarbon.com/" target="_blank" rel="noopener">https://bluskycarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/blu-sky-creative/" target="_blank" rel="noopener">blu-sky-creative</a></td></tr>
@@ -36,6 +36,7 @@ BluSky Carbon Inc. (CSE: BSKY / OTCQB: BSKCF) is a Vancouver, BC–based publicl
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://bluskycarbon.com/))
 - **2026-10-23** — News: United States Biochar Market Size to Reach USD 1,514.5 Million by 2034 | CAGR 10.50% Growth Outlook ([source](https://www.openpr.com/news/4670394/united-states-biochar-market-size-to-reach-usd-1-514-5-million))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://bluskycarbon.com/category/corporate-news/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://bluskycarbon.com/))

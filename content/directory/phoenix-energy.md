@@ -4,10 +4,10 @@ layout: "single"
 type: "directory"
 description: "Develops and operates community-scale biomass gasification plants that convert forestry and agricultural waste into renewable electricity, heat, and biochar, with the solid carbon sequestered as a…"
 url: "/directory/phoenix-energy/"
-pathway: "BECCS"
+pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "Phoenix Energy: BECCS company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+seo_title: "Phoenix Energy: biochar company, United States | Captain Drawdown"
+lastmod: "2026-11-28"
 company_url: "https://www.phoenixenergy.net/"
 company_linkedin: "https://www.linkedin.com/company/phoenix-energy-1/"
 company_country: "United States"
@@ -15,8 +15,9 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Secondary pathways</th><td>Biochar</td></tr>
+  <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.phoenixenergy.net/" target="_blank" rel="noopener">https://www.phoenixenergy.net/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/phoenix-energy-1/" target="_blank" rel="noopener">phoenix-energy-1</a></td></tr>
@@ -35,6 +36,7 @@ Phoenix Energy develops, owns, and operates community-scale Bioenergy with Carbo
 
 ## History
 
+- **2026-11-28** — Pathway changed from BECCS to Biochar; Method set to Biochar as a co-product ([source](https://www.phoenixenergy.net/))
 - **2026-09-06** — News: Phoenix Energy: Hey look at that! Three cheers to CA Wildfire &amp; Forest Resilience Task Force… ([source](https://www.linkedin.com/company/phoenix-energy-1/#post-3a7f17556ac7))
 - **2026-07-24** — News: Phoenix Energy: ICYMI: USDA allocated $61.24 million to three California companies through its… ([source](https://www.linkedin.com/company/phoenix-energy-1/#post-a4d56a97551f))
 - **2026-04-24** — News: Biochar so strongly adsorbs heavy metals that it would most likely be safe in reality to use it if… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mkaprju2x226))

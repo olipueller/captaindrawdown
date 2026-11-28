@@ -7,7 +7,7 @@ url: "/directory/soilfood-oy/"
 pathway: "Biomass Burial"
 liveliness: "🟡 Moderate"
 seo_title: "Soilfood Oy: biomass burial as a side business, Finland | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.soilfood.fi"
 company_country: "Finland"
 ---
@@ -16,7 +16,7 @@ company_country: "Finland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biomass processing and storage<br><small>Dries, compacts or otherwise stabilises biomass for long-term storage, or stores its carbon in another durable form.</small></td></tr>
   <tr><th>Country</th><td>Finland</td></tr>
   <tr><th>Website</th><td><a href="https://www.soilfood.fi" target="_blank" rel="noopener">https://www.soilfood.fi</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -40,6 +40,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biomass processing and storage ([source](https://www.soilfood.fi))
 - **2026-11-16** — Classified as Biomass Burial, side business, 🟡 Moderate ([source](https://registry.puro.earth/projects/785725))
 - **2026-11-16** — Added to the directory ([source](https://registry.puro.earth/projects))
 

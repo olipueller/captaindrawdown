@@ -7,7 +7,7 @@ url: "/directory/soler-group/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "SOLER Group: biochar as a side business, France | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://soler-group.com/"
 company_linkedin: "https://www.linkedin.com/company/solergroup/"
 company_country: "France"
@@ -17,6 +17,7 @@ company_country: "France"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://soler-group.com/" target="_blank" rel="noopener">https://soler-group.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/solergroup/" target="_blank" rel="noopener">solergroup</a></td></tr>
@@ -35,6 +36,7 @@ SOLER Group is a French family-owned renewable carbon producer (founded 1993, pa
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://soler-group.com/))
 - **2026-11-19** — News: SOLER Group has been producing charcoal in France since 1993. Two generations later, they’re still... ([source](https://www.linkedin.com/feed/update/urn:li:share:7529107331398209536/))
 - **2026-11-10** — News: Carbonex | Soler Group: 10 000 TONNES DE CO2 STOCKÉES DURABLEMENT ! SOLER Group entreprise... ([source](https://www.linkedin.com/company/carbonex/#post-a3d032e00d10))
 - **2026-11-06** — News: SOLER Group: 10 000 TONNES DE CO2 STOCKÉES DURABLEMENT ! SOLER Group entreprise familiale… ([source](https://www.linkedin.com/company/solergroup/#post-a3d032e00d10))

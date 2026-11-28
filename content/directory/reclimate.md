@@ -7,7 +7,7 @@ url: "/directory/reclimate/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Reclimate: biochar company, Malaysia | Captain Drawdown"
-lastmod: "2026-10-26"
+lastmod: "2026-11-28"
 company_url: "https://www.reclimate.earth/"
 company_linkedin: "https://www.linkedin.com/company/reclimateglobal/"
 company_country: "Malaysia"
@@ -16,6 +16,7 @@ company_country: "Malaysia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Malaysia</td></tr>
   <tr><th>Website</th><td><a href="https://www.reclimate.earth/" target="_blank" rel="noopener">https://www.reclimate.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/reclimateglobal/" target="_blank" rel="noopener">reclimateglobal</a></td></tr>
@@ -34,6 +35,7 @@ Reclimate has several biochar projects in its portfolio, working with farmers an
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.reclimate.earth/))
 - **2026-10-26** — News: Reclimate: A milestone for Reclimate in Indonesia We’re pleased to announce that the Nusantara… ([source](https://www.linkedin.com/company/reclimateglobal/#post-b340abbc5fa6))
 - **2026-09-20** — News: Reclimate: Reclimate and iPAGE Global Inc., through its Bangladesh-based agricultural intelligence… ([source](https://www.linkedin.com/company/reclimateglobal/#post-0b46db830d5f))
 - **2026-08-15** — News: Reclimate: What was once left behind now has a new purpose. We’re excited to introduce the Blora ([source](https://www.linkedin.com/company/reclimateglobal/#post-2d8f92d498ce))

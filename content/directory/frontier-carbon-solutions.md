@@ -7,7 +7,7 @@ url: "/directory/frontier-carbon-solutions/"
 pathway: "BECCS"
 liveliness: "🟡 Moderate"
 seo_title: "Frontier Carbon Solutions: BECCS company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://frontierccus.com/"
 company_country: "United States"
 ---
@@ -16,7 +16,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Fermentation CO2 with storage<br><small>Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://frontierccus.com/" target="_blank" rel="noopener">https://frontierccus.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -33,6 +33,7 @@ Frontier Carbon Solutions (now operating as Frontier Infrastructure Holdings), a
 
 ## History
 
+- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://frontierccus.com/))
 - **2026-05-01** — Status Active → Moderate
 - **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://frontierccus.com/))
 - **2026-04-19** — Status Active → Moderate

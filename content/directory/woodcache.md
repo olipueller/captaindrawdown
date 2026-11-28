@@ -7,7 +7,7 @@ url: "/directory/woodcache/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "Woodcache: biomass burial company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.woodcache.org/"
 company_linkedin: "https://www.linkedin.com/company/wood-cache-pbc/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.woodcache.org/" target="_blank" rel="noopener">https://www.woodcache.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/wood-cache-pbc/" target="_blank" rel="noopener">wood-cache-pbc</a></td></tr>
@@ -44,6 +44,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biomass burial on land ([source](https://www.woodcache.org/))
 - **2026-05-11** — Status Suspect → Active ([source](https://www.woodcache.org/blog))
 - **2026-05-01** — Status Active → Suspect ([source](https://www.woodcache.org/blog))
 - **2026-04-19** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://www.woodcache.org/))

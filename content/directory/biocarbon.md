@@ -7,7 +7,7 @@ url: "/directory/biocarbon/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "BioCarbon: biochar company, Australia | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_url: "https://www.biocarbon.com.au/"
 company_linkedin: "https://www.linkedin.com/company/biocarbon-au/"
 company_country: "Australia"
@@ -16,6 +16,7 @@ company_country: "Australia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://www.biocarbon.com.au/" target="_blank" rel="noopener">https://www.biocarbon.com.au/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biocarbon-au/" target="_blank" rel="noopener">biocarbon-au</a></td></tr>
@@ -34,6 +35,10 @@ BioCarbon is an Australian climate-tech firm that uses proprietary pyrolysis and
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.biocarbon.com.au/))
+- **2026-11-26** — News: South Pole: The list of programmes that can supply CORSIA units for 2027–2029 has doubled, but it... ([source](https://www.linkedin.com/company/south-pole-/#post-f43e0d4570f5))
+- **2026-11-25** — News: Oil palm and biochar - Planboo ([source](https://planboo.eco/oil-palm-and-biochar/))
+- **2026-11-20** — News: Charm in NABC. This week, Brian Jamieson and Colleene Thomas represented Charm at the North... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7529565910198767616/))
 - **2026-11-17** — News: Biochar Classification and Markets - Forisk ([source](https://forisk.com/biochar-classification-and-markets/))
 - **2026-11-13** — News: Envisgas: We are happy to share that we are taking the next step in our collaboration with... ([source](https://www.linkedin.com/company/envigas-ab/#post-1117a5047ffa))
 - **2026-11-12** — News: WAI Environmental Solutions: WAI Environmental Solutions AS has entered a four-year supply… ([source](https://www.linkedin.com/company/wai-environmental-solutions-as/#post-41b29c6d80f8))
@@ -60,10 +65,6 @@ BioCarbon is an Australian climate-tech firm that uses proprietary pyrolysis and
 - **2026-08-22** — News: Standard Biocarbon: Standard Biocarbon and Black Earth Compost are excited to announce our… ([source](https://www.linkedin.com/company/carbonx-llc/#post-5df00497230d))
 - **2026-08-21** — News: CHAR Technologies: CHAR Tech has received a USPTO Notice of Allowance for a patent covering our… ([source](https://www.linkedin.com/company/char-technologies/#post-373fc6f43cac))
 - **2026-08-19** — News: Ocean pHix: Isometric has signed its 200th project developer, SDI Biocarbon Solutions, a subsidiary ([source](https://www.linkedin.com/company/exponential-hq/#post-c4c4f281fdfa))
-- **2026-08-19** — News: OPAL Fuels welcomes Vindman to Prince William County RNG facility | Biomass Magazine ([source](https://biomassmagazine.com/articles/opal-fuels-welcomes-vindman-to-prince-william-county-rng-facility))
-- **2026-08-15** — News: Brazil publishes regulations for ProBioQAV, the country’s SAF mandate program | Biomass Magazine ([source](https://biomassmagazine.com/articles/brazil-publishes-regulations-for-probioqav-the-countrys-saf-mandate-program))
-- **2026-08-14** — News: RevaTerra closes oversubscribed $1.265 million seed financing led by BlueLake.vc | Biomass Magazine ([source](https://biomassmagazine.com/articles/revaterra-closes-oversubscribed-1265-million-seed-financing-led-by-bluelakevc))
-- **2026-08-13** — News: SUSTAREO partners with Nextchem for Canada’s first large-scale wood waste-to-SAF project | Biomass… ([source](https://biomassmagazine.com/articles/sustareo-partners-with-nextchem-for-canadas-first-large-scale-wood-waste-to-saf-project))
 
 ---
 

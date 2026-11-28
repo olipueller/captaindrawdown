@@ -7,7 +7,7 @@ url: "/directory/greenchar-climate-solutions/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "GreenChar Climate Solutions: biochar company, Singapore | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.greenchar.co/"
 company_linkedin: "https://www.linkedin.com/company/greenchar-climate-solutions/"
 company_country: "Singapore"
@@ -17,6 +17,7 @@ company_country: "Singapore"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
   <tr><th>Website</th><td><a href="https://www.greenchar.co/" target="_blank" rel="noopener">https://www.greenchar.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/greenchar-climate-solutions/" target="_blank" rel="noopener">greenchar-climate-solutions</a></td></tr>
@@ -35,6 +36,8 @@ GreenChar Climate Solutions is a Singapore-based startup that serves as a link b
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.greenchar.co/))
+- **2026-11-20** — News: GreenChar Climate Solutions: Isometric has signed its first project developers in China, providing... ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-304decc0732f))
 - **2026-09-17** — News: GreenChar Climate Solutions: Isometric has signed its first project developers in China, providing… ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-f29efe144e74))
 - **2026-08-25** — News: DeCarbon Technology: Isometric has signed its first project developers in China, providing the… ([source](https://www.linkedin.com/company/decarbon-tech/#post-fb194392fed1))
 - **2026-08-15** — Status Moderate → Active ([source](https://tracxn.com/d/legal-entities/singapore/greenchar-climate-solutions-pte.ltd./__GK5flpzvhSJIfr0oru3OW-MTGMyW3sAXY4w8XaDmvNc))

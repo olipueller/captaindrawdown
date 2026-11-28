@@ -7,7 +7,7 @@ url: "/directory/planboo/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Planboo: biochar company, Sweden | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://planboo.eco/"
 company_linkedin: "https://www.linkedin.com/company/planboo/"
 company_country: "Sweden"
@@ -17,7 +17,7 @@ company_country: "Sweden"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://planboo.eco/" target="_blank" rel="noopener">https://planboo.eco/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/planboo/" target="_blank" rel="noopener">planboo</a></td></tr>
@@ -45,6 +45,8 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://planboo.eco/))
+- **2026-11-25** — News: Oil palm and biochar - Planboo ([source](https://planboo.eco/oil-palm-and-biochar/))
 - **2026-10-07** — News: Wongphai Co.,Ltd: Third-party carbon ratings help credit buyers decide which projects to fund or… ([source](https://www.linkedin.com/company/wongphai/#post-2b42461a2a19))
 - **2026-10-02** — News: Planboo: Nara Climate’s Community Biochar Project has been assigned a Sylvera A Rating, as of… ([source](https://www.linkedin.com/company/planboo/#post-1ce2eb482d98))
 - **2026-08-31** — News: Carbon Capital: Credit where credit’s due (literally). Farm Gai Kaisa 159 is now A-rated by… ([source](https://www.linkedin.com/company/carboncapitalnamibia/#post-5bd751b5f8bf))

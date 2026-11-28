@@ -7,7 +7,7 @@ url: "/directory/c-crete/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "C-Crete: mineralization company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://ccretetech.com/"
 company_linkedin: "https://www.linkedin.com/company/c_crete-technologies-llc/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Mineralization (Other)</td></tr>
+  <tr><th>Method</th><td>CO2 in concrete and building materials<br><small>Binds CO2 as carbonate in concrete, aggregates or other building products.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://ccretetech.com/" target="_blank" rel="noopener">https://ccretetech.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/c_crete-technologies-llc/" target="_blank" rel="noopener">c_crete-technologies-llc</a></td></tr>
@@ -35,6 +35,7 @@ C-Crete Technologies is a California-based materials science company that produc
 
 ## History
 
+- **2026-11-28** — Method set to CO2 in concrete and building materials ([source](https://ccretetech.com/))
 - **2026-08-15** — Status Suspect → Active ([source](https://tracxn.com/d/companies/c-crete/__EBntrHY2EYPXsW3JwB9tBVTRUlaCLBXEnLB5SpN-aEk))
 - **2026-08-14** — News: C-Crete: ð-ðð«ðð­ð ððð¦ðð§ð­ ð£ð®ð¬ð­ ð ð ̈ð­… ([source](https://www.linkedin.com/company/c_crete-technologies-llc/#post-e9e4556a5096))
 - **2026-08-07** — News: C-Crete: Exciting news: C-Crete lays the foundation for the world’s first ground-up residential… ([source](https://www.linkedin.com/company/c_crete-technologies-llc/#post-7d48a2c03b7d))

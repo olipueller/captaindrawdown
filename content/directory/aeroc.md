@@ -7,7 +7,7 @@ url: "/directory/aeroc/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
 seo_title: "AEROC: enhanced weathering company, Germany | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.aeroc.earth/"
 company_linkedin: "https://www.linkedin.com/company/aerocremotesensing/"
 company_country: "Germany"
@@ -17,7 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.aeroc.earth/" target="_blank" rel="noopener">https://www.aeroc.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aerocremotesensing/" target="_blank" rel="noopener">aerocremotesensing</a></td></tr>
@@ -41,6 +41,7 @@ AEROC (Aeroc GmbH) is a Cologne, Germany-based startup founded in 2024 by Felix 
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://www.aeroc.earth/))
 - **2026-08-07** — News: Portfolio Spotlight: AEROC — Giving Enhanced Rock Weathering Its Eyes ([source](https://carbondrawdown.substack.com/p/portfolio-spotlight-aeroc-giving))
 - **2026-06-26** — News: A Tour of Our CDR Greenhouse Experiment ([source](https://carbondrawdown.substack.com/p/a-tour-of-our-cdr-greenhouse-experiment))
 - **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://www.aeroc.earth/en))

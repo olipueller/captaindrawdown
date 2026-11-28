@@ -7,7 +7,7 @@ url: "/directory/cula/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Cula: CDR enabling technology, Germany | Captain Drawdown"
-lastmod: "2026-11-18"
+lastmod: "2026-11-28"
 company_url: "https://www.cula.tech/"
 company_linkedin: "https://www.linkedin.com/company/cula-technologies/"
 company_country: "Germany"
@@ -17,7 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.cula.tech/" target="_blank" rel="noopener">https://www.cula.tech/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cula-technologies/" target="_blank" rel="noopener">cula-technologies</a></td></tr>
@@ -40,6 +40,7 @@ Cula Technologies is a digital MRV (Monitoring, Reporting and Verification) soft
 
 ## History
 
+- **2026-11-28** — Method set to Measurement and verification ([source](https://www.cula.tech/))
 - **2026-11-18** — News: Cula: 7,142 credits issued for Graphyte Isometric has certified 7,142 carbon removal certificates... ([source](https://www.linkedin.com/company/cula-technologies/#post-874a534d341b))
 - **2026-10-13** — News: Inkoh: Fifth site, different equipment manufacturers, same software stack Inkoh opened Landquart… ([source](https://www.linkedin.com/company/inkoh-biochar-and-beyond/#post-04a6f1b63e4e))
 - **2026-10-12** — News: Carbo-FORCE: That's a wrap on our CF-1000 Open House &amp; Ribbon Cutting in Price, Utah! On August ([source](https://www.linkedin.com/company/carbo-force/#post-e80ad368858d))

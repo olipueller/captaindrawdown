@@ -7,7 +7,7 @@ url: "/directory/carbonaires/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Carbonaires: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://carbonaires.com/"
 company_linkedin: "https://www.linkedin.com/company/carbonaires/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://carbonaires.com/" target="_blank" rel="noopener">https://carbonaires.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonaires/" target="_blank" rel="noopener">carbonaires</a></td></tr>
@@ -36,6 +36,10 @@ Carbonaires is a London-based carbon asset management and finance firm that stru
 
 ## History
 
+- **2026-11-28** — Method set to Finance and investment ([source](https://carbonaires.com/))
+- **2026-11-25** — News: Carbonaires Maps Investment Barriers for Carbon Removal | Wisevoter ([source](https://wisevoter.com/world/2026/11/25/carbonaires-carbon-removal-debt-financing-barriers))
+- **2026-11-25** — News: Took four rows today but still didn't have a nasty yellow letter on #Wordle 1,985 4/6* ⬜⬜⬜⬜ ⬜⬜⬜... ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3n357bh2nms2n))
+- **2026-11-25** — News: New Carbonaires Paper Identifies Ways To Overcome CDR Investment Barriers ([source](https://carbonherald.com/new-carbonaires-paper-identifies-ways-to-overcome-cdr-investment-barriers/?utm_source=rss&utm_medium=rss&utm_campaign=new-carbonaires-paper-identifies-ways-to-overcome-cdr-investment-barriers))
 - **2026-07-29** — News: Carbonaires: Carbon Pulse covered a deal we're proud to have helped structure. Shoosmiths has… ([source](https://www.linkedin.com/company/carbonaires/#post-12ae2dbd5497))
 - **2026-07-29** — News: Carbonaires: An Important Step on the Net Zero Journey: Shoosmiths commits to long term carbon… ([source](https://www.linkedin.com/company/carbonaires/#post-3edd310c1265))
 - **2026-07-22** — News: Carbonaires: Carbonaires has signed a five-year forward offtake agreement with Shoosmiths and HUSK… ([source](https://www.linkedin.com/company/carbonaires/#post-c8d95b52ff28))

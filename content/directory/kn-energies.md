@@ -7,7 +7,7 @@ url: "/directory/kn-energies/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "KN Energies: CDR enabling technology, Lithuania | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.kn.lt/en"
 company_linkedin: "https://www.linkedin.com/company/kn-energies/"
 company_country: "Lithuania"
@@ -17,6 +17,7 @@ company_country: "Lithuania"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
+  <tr><th>Method</th><td>CO2 transport and storage<br><small>Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</small></td></tr>
   <tr><th>Country</th><td>Lithuania</td></tr>
   <tr><th>Website</th><td><a href="https://www.kn.lt/en" target="_blank" rel="noopener">https://www.kn.lt/en</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/kn-energies/" target="_blank" rel="noopener">kn-energies</a></td></tr>
@@ -33,6 +34,8 @@ KN Energies (formerly Klaipėdos Nafta) is a state-controlled Lithuanian company
 
 ## History
 
+- **2026-11-28** — Method set to CO2 transport and storage ([source](https://www.kn.lt/en))
+- **2026-11-24** — News: KN Energies: Lithuania has taken an important step towards enabling CO2 infrastructure... ([source](https://www.linkedin.com/company/kn-energies/#post-1ac2ac17c3b2))
 - **2026-11-16** — Classified as Enabling Tech, side business, 🟢 Active ([source](https://www.globenewswire.com/news-release/2026/05/27/3302130/0/en/kn-energies-co-transshipment-terminal-recognised-as-a-project-of-national-importance.html))
 - **2026-11-16** — Added to the directory ([source](https://balticfocus.org/kn-energies-completes-engineering-studies-for-klaipeda-co%e2%82%82-terminal))
 

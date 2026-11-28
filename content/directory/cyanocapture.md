@@ -7,7 +7,7 @@ url: "/directory/cyanocapture/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "CyanoCapture: BECCS company, United Kingdom | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://cyanocapture.com/"
 company_linkedin: "https://www.linkedin.com/company/cyanocapture/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization, Biochar</td></tr>
-  <tr><th>Method</th><td>Biomass Carbon Removal</td></tr>
+  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://cyanocapture.com/" target="_blank" rel="noopener">https://cyanocapture.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cyanocapture/" target="_blank" rel="noopener">cyanocapture</a></td></tr>
@@ -40,6 +40,7 @@ CyanoCapture is a UK biotech founded in January 2021 by David Kim and Samir Chit
 
 ## History
 
+- **2026-11-28** — Method set to Capture technology and project development ([source](https://cyanocapture.com/))
 - **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://cyanocapture.com/))
 - **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.cyanocapture.com/))
 - **2026-04-18** — Classified as Biomass Burial, review needed, 🟢 Active ([source](https://www.cipa.org.uk/earthshot/capturing-co2-with-supercharged-bacteria/))

@@ -7,7 +7,7 @@ url: "/directory/supercritical/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Supercritical: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-04"
+lastmod: "2026-11-28"
 company_url: "https://www.gosupercritical.com/"
 company_linkedin: "https://www.linkedin.com/company/gosupercritical/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.gosupercritical.com/" target="_blank" rel="noopener">https://www.gosupercritical.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/gosupercritical/" target="_blank" rel="noopener">gosupercritical</a></td></tr>
@@ -40,6 +40,10 @@ Supercritical is a London-based carbon removal marketplace that sources, vets, a
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.gosupercritical.com/))
+- **2026-11-25** — News: Einer der IPCC-Hauptautoren für CO2-Entnahme vergleicht #CDR Methoden mit Kernfusion und rät von... ([source](https://bsky.app/profile/twixscherer.bsky.social/post/3n34nfodnrs26))
+- **2026-11-22** — News: Arbor: Last month, the turbine inside ATLAS, our 1 MW pilot system, ran at supercritical... ([source](https://www.linkedin.com/company/arborenergy/#post-651bad31fd94))
+- **2026-11-21** — News: Supercritical: Big news: India just recognized biochar under its fertilizer regulations. The... ([source](https://www.linkedin.com/company/gosupercritical/#post-43d1a07e0415))
 - **2026-11-04** — News: Supercritical Report: Rising Demand for High-Quality Biochar ([source](https://german-biochar.org/en/supercritical-report-rising-demand-for-high-quality-biochar))
 - **2026-11-04** — News: Jain Irrigation Partners with Supercritical for Biochar Credits ([source](https://biochartoday.com/news/jain-irrigation-systems-and-supercritical-finalize-agreement-for-up-to-19000-tonnes-of-biochar-carbon-removal-credits/))
 - **2026-11-02** — News: Jain Irrigation to Supply 19,000 Tonnes of Biochar Credits - Equitypandit ([source](https://www.equitypandit.com/jain-irrigation-to-supply-19000-tonnes-of-biochar-credits/))
@@ -66,10 +70,6 @@ Supercritical is a London-based carbon removal marketplace that sources, vets, a
 - **2026-09-15** — News: Supercritical and Indian Developers Expand Offtake Agreements Amid Tightening High-Quality Biochar… ([source](https://biochartoday.com/news/supercritical-and-indian-developers-expand-offtake-agreements-amid-tightening-high-quality-biochar-supply/?utm_source=bluesky&utm_medium=jetpack_social))
 - **2026-09-14** — News: Biochar Demand Hits 2.99 Million Tonnes: Can Corporate Buyers Trigger a Supply Crunch? • Carbon… ([source](https://carboncredits.com/biochar-demand-hits-2-99-million-tonnes-can-corporate-buyers-trigger-a-supply-crunch/))
 - **2026-09-11** — News: Bad news for the anti-CDR activists as direct air capture (DAC) trailblazer Climeworks has unlocked ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mvapxmnl3c2n))
-- **2026-09-09** — News: Supercritical: Most companies buying removal this year will find in December that the tonnes they… ([source](https://www.linkedin.com/company/gosupercritical/#post-3d46bc919598))
-- **2026-09-08** — News: Buyers Are Moving Faster On Biochar This Year, With 81% Of High-Quality Supply Already Locked In ([source](https://carbonherald.com/buyers-are-moving-faster-on-biochar-this-year-with-81-of-high-quality-supply-already-locked-in/?utm_source=rss&utm_medium=rss&utm_campaign=buyers-are-moving-faster-on-biochar-this-year-with-81-of-high-quality-supply-already-locked-in))
-- **2026-09-04** — News: Supercritical Partners With Ground Up To Expand India Biochar Network ([source](https://carbonherald.com/supercritical-partners-with-ground-up-to-expand-india-biochar-network/?utm_source=rss&utm_medium=rss&utm_campaign=supercritical-partners-with-ground-up-to-expand-india-biochar-network))
-- **2026-09-04** — News: SCW Systems: For the past years, SCW Systems has been building quietly. Now, we are ready to share… ([source](https://www.linkedin.com/company/scw-systems/#post-3347ef9aa658))
 
 ---
 

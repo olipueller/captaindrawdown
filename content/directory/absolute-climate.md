@@ -7,7 +7,7 @@ url: "/directory/absolute-climate/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Absolute Climate: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-12"
+lastmod: "2026-11-28"
 company_url: "https://www.absoluteclimate.com"
 company_linkedin: "https://www.linkedin.com/company/we-are-absolute-climate/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.absoluteclimate.com" target="_blank" rel="noopener">https://www.absoluteclimate.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/we-are-absolute-climate/" target="_blank" rel="noopener">we-are-absolute-climate</a></td></tr>
@@ -34,6 +35,7 @@ Absolute Climate is an independent quality-assurance and standards developer for
 
 ## History
 
+- **2026-11-28** — Method set to Registry and standard ([source](https://www.absoluteclimate.com))
 - **2026-11-12** — News: Absolute Climate: Version 2.3 of the Absolute Carbon Standard (ACS) has been published for… ([source](https://www.linkedin.com/company/we-are-absolute-climate/#post-d28c79478e9b))
 - **2026-10-12** — News: Absolute Climate: Today, Absolute Climate is releasing our first environmental attribute… ([source](https://www.linkedin.com/company/we-are-absolute-climate/#post-2f54b4d57425))
 - **2026-09-07** — News: C-Capsule: Weâre excited to support Cowboy Clean Fuels and Absolute Climate raising the bar for… ([source](https://www.linkedin.com/company/c-capsule/#post-97784a80b61f))

@@ -7,7 +7,7 @@ url: "/directory/bigadan-as/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Bigadan A/S: BECCS as a side business, Denmark | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://bigadan.com/"
 company_linkedin: "https://www.linkedin.com/company/bigadan/"
 company_country: "Denmark"
@@ -16,7 +16,7 @@ company_country: "Denmark"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biogas and biomethane with CCS<br><small>Captures the biogenic CO2 separated in biogas upgrading and stores it.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Website</th><td><a href="https://bigadan.com/" target="_blank" rel="noopener">https://bigadan.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bigadan/" target="_blank" rel="noopener">bigadan</a></td></tr>
@@ -44,6 +44,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biogas and biomethane with CCS ([source](https://bigadan.com/))
 - **2026-11-15** — News: Bigadan A/S: BIOGAS OG E-METAN RYKKER TÆTTERE PÅ HINANDEN Vores projekt i Nysted er udvalgt til at... ([source](https://www.linkedin.com/company/bigadan/#post-471e8254627f))
 - **2026-10-15** — News: Bigadan A/S: Europe’s first full-scale carbon storage value chain is now live, with our portfolio… ([source](https://www.linkedin.com/company/bigadan/#post-3f96235a29e9))
 - **2026-09-04** — News: Bigadan A/S: THREE CO2 PLANTS IN THREE YEARS – AND WE’RE JUST GETTING STARTED That was the message… ([source](https://www.linkedin.com/company/bigadan-a-s/#post-848d5c39b765))
@@ -73,7 +74,6 @@ Independently verified by carbon-credit registries:
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://bigadan.com/services/biogenic-co2))
-- **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/bigadan-a/s))
 
 ---
 

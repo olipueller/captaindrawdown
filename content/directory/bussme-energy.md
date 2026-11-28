@@ -7,7 +7,7 @@ url: "/directory/bussme-energy/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Bussme Energy: biochar as a side business, Sweden | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.bussmeenergy.se/"
 company_linkedin: "https://www.linkedin.com/company/bussme-energy/"
 company_country: "Sweden"
@@ -17,7 +17,7 @@ company_country: "Sweden"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.bussmeenergy.se/" target="_blank" rel="noopener">https://www.bussmeenergy.se/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bussme-energy/" target="_blank" rel="noopener">bussme-energy</a></td></tr>
@@ -36,6 +36,7 @@ Bussme Energy AB is a Swedish family-owned company founded in 2010 operating dis
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.bussmeenergy.se/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-09-16** — News: Carbon Dioxide Removal Market - A Global and Regional Analysis: Focus on Technology Type, Carbon… ([source](https://bisresearch.com/industry-report/carbon-dioxide-removal-market.html))
 - **2026-04-19** — Classified as Biochar, side business, 🟡 Moderate ([source](https://www.bussmeenergy.se/biokol/))

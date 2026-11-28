@@ -7,7 +7,7 @@ url: "/directory/bussme-biochar/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Bussme Biochar: biochar as a side business, Sweden | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.bussmeenergy.se/biokol/"
 company_linkedin: "https://www.linkedin.com/company/bussme-energy/"
 company_country: "Sweden"
@@ -16,6 +16,7 @@ company_country: "Sweden"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.bussmeenergy.se/biokol/" target="_blank" rel="noopener">https://www.bussmeenergy.se/biokol/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bussme-energy/" target="_blank" rel="noopener">bussme-energy</a></td></tr>
@@ -46,6 +47,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.bussmeenergy.se/biokol/))
 - **2026-05-11** — Status Likely Dead → Active ([source](https://www.mynewsdesk.com/se/sysav/news/sysav-och-bussme-biochar-testar-biokol-fraan-traedgaardsavfall-477855))
 - **2026-05-01** — Status Suspect → Likely Dead ([source](https://www.mynewsdesk.com/se/sysav/news/sysav-och-bussme-biochar-testar-biokol-fraan-traedgaardsavfall-477855))
 - **2026-04-19** — Classified as Biochar, side business, 🟠 Suspect ([source](https://www.bussmeenergy.se/biokol/))

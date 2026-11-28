@@ -7,7 +7,7 @@ url: "/directory/jeffries-group/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Jeffries Group: biochar as a side business, Australia | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://jeffries.com.au/"
 company_linkedin: "https://www.linkedin.com/company/jeffries/"
 company_country: "Australia"
@@ -17,6 +17,7 @@ company_country: "Australia"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://jeffries.com.au/" target="_blank" rel="noopener">https://jeffries.com.au/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/jeffries/" target="_blank" rel="noopener">jeffries</a></td></tr>
@@ -47,6 +48,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://jeffries.com.au/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://jeffries.com.au/home-gardening/jeffries-culchar/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://registry.puro.earth/projects/114352))
 - **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://jeffries.com.au/about-us/corc/))

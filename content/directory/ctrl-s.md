@@ -4,10 +4,10 @@ layout: "single"
 type: "directory"
 description: "Buys intellectual property, experimental data and engineering know-how from DAC startups that are in trouble or shutting down, then licenses that knowledge to organizations that can develop and…"
 url: "/directory/ctrl-s/"
-pathway: "Enabling Tech"
+pathway: "DAC"
 liveliness: "🟢 Active"
-seo_title: "Ctrl-S: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+seo_title: "Ctrl-S: direct air capture ecosystem company, United States | Captain Drawdown"
+lastmod: "2026-11-28"
 company_url: "https://heatmap.news/carbon-removal/ctrl-s-direct-air-capture"
 company_linkedin: "https://www.linkedin.com/company/heatmap-news/"
 company_country: "United States"
@@ -15,9 +15,9 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Secondary pathways</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC IP Preservation</td></tr>
+  <tr><th>Pathway</th><td>DAC</td></tr>
+  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://heatmap.news/carbon-removal/ctrl-s-direct-air-capture" target="_blank" rel="noopener">https://heatmap.news/carbon-removal/ctrl-s-direct-air-capture</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/heatmap-news/" target="_blank" rel="noopener">heatmap-news</a></td></tr>
@@ -34,6 +34,7 @@ CTRL-S (Climate Tech Rescue, License, & Scale) is an early-stage US platform fou
 
 ## History
 
+- **2026-11-28** — Pathway changed from Enabling Tech to DAC; Method set to Services and field building ([source](https://heatmap.news/carbon-removal/ctrl-s-direct-air-capture))
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://heatmap.news/carbon-removal/ctrl-s-direct-air-capture))
 - **2026-11-16** — Reactivated: website reachable again
 - **2026-04-19** — Deactivated: website unreachable

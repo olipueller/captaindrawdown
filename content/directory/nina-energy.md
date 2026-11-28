@@ -7,7 +7,7 @@ url: "/directory/nina-energy/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Nina Energy: biochar company, Ecuador | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://nina.energy/en/"
 company_linkedin: "https://www.linkedin.com/company/nina-energy/"
 company_country: "Ecuador"
@@ -16,6 +16,7 @@ company_country: "Ecuador"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Ecuador</td></tr>
   <tr><th>Website</th><td><a href="https://nina.energy/en/" target="_blank" rel="noopener">https://nina.energy/en/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nina-energy/" target="_blank" rel="noopener">nina-energy</a></td></tr>
@@ -34,6 +35,7 @@ Nina Energy Limited is an Ecuadorian startup (founded 2021, formerly Andes Bioen
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://nina.energy/en/))
 - **2026-09-14** — News: Nina Energy: On 3 February 2026, the EU did something no regulator had done before: define by law… ([source](https://www.linkedin.com/company/nina-energy/#post-da39de2c64ec))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://nina.energy/en/))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))

@@ -7,7 +7,7 @@ url: "/directory/carbon-sequestration-inc/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "Carbon Sequestration Inc: biomass burial company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonsequestration-inc.com/"
 company_linkedin: "https://www.linkedin.com/company/carbon-sequestration-inc/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonsequestration-inc.com/" target="_blank" rel="noopener">https://www.carbonsequestration-inc.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-sequestration-inc/" target="_blank" rel="noopener">carbon-sequestration-inc</a></td></tr>
@@ -45,6 +45,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biomass burial on land ([source](https://www.carbonsequestration-inc.com/))
 - **2026-05-11** — Status Likely Dead → Active ([source](registry_activity))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](registry_activity))
 - **2026-04-19** — Classified as Biomass Burial, supplier, 🟡 Moderate ([source](https://www.carbonsequestration-inc.com/))

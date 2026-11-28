@@ -4,10 +4,10 @@ layout: "single"
 type: "directory"
 description: "Developing coastal ocean alkalinity enhancement by adding ground silicate minerals (\"sand\") to seawater, speeding up rock weathering so that CO2 is converted into dissolved carbonates."
 url: "/directory/ephemeral/"
-pathway: "Enhanced Weathering"
+pathway: "Ocean CDR"
 liveliness: "🔴 Likely Dead"
-seo_title: "Ephemeral: enhanced weathering company, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+seo_title: "Ephemeral: ocean CDR company, United States | Captain Drawdown"
+lastmod: "2026-11-28"
 company_url: "https://ephemeralcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/ephemeral-carbon/"
 company_country: "United States"
@@ -15,9 +15,9 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Ocean Alkalinity Enhancement</td></tr>
+  <tr><th>Pathway</th><td>Ocean CDR</td></tr>
+  <tr><th>Secondary pathways</th><td>Enhanced Weathering</td></tr>
+  <tr><th>Method</th><td>Ocean alkalinity enhancement<br><small>Adds alkaline minerals or solutions directly to seawater or the coast.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://ephemeralcarbon.com/" target="_blank" rel="noopener">https://ephemeralcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ephemeral-carbon/" target="_blank" rel="noopener">ephemeral-carbon</a></td></tr>
@@ -34,6 +34,7 @@ Ephemeral Carbon Inc. is an early-stage marine CDR startup in Santa Clara, Calif
 
 ## History
 
+- **2026-11-28** — Pathway changed from Enhanced Weathering to Ocean CDR; Method set to Ocean alkalinity enhancement ([source](https://ephemeralcarbon.com/))
 - **2026-11-16** — Status Suspect → Likely Dead ([source](https://www.career.com/job/ephemeral-carbon/marine-biogeochemist/j202403292107340478052))
 - **2026-11-16** — Classified as Enhanced Weathering, supplier, 🟠 Suspect ([source](https://ephemeralcarbon.com/))
 - **2026-11-16** — Classified as Ocean CDR, supplier, 🟠 Suspect ([source](https://ephemeralcarbon.com/))

@@ -7,7 +7,7 @@ url: "/directory/frontier-infrastructure-holdings/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Frontier Infrastructure Holdings: BECCS company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://frontierholdings.com/"
 company_linkedin: "https://www.linkedin.com/company/frontier-infra-holdings/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Fermentation CO2 with storage<br><small>Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://frontierholdings.com/" target="_blank" rel="noopener">https://frontierholdings.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/frontier-infra-holdings/" target="_blank" rel="noopener">frontier-infra-holdings</a></td></tr>
@@ -35,6 +36,7 @@ Frontier Infrastructure Holdings (formerly Frontier Carbon Solutions) is a Tailw
 
 ## History
 
+- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://frontierholdings.com/))
 - **2026-09-20** — News: Frontier Infrastructure Holdings: Frontier Infrastructure Holdings has entered into a multi-year… ([source](https://www.linkedin.com/company/frontier-infra-holdings/#post-7621c69dbe6c))
 - **2026-08-15** — News: Skyrenu: Demand was never the hard part of carbon removal. Supply is. Last week, Frontier… ([source](https://www.linkedin.com/company/skyrenu-technologies/#post-bc59f25c1e41))
 - **2026-08-15** — News: Frontier Infrastructure Holdings: Frontier's CO2-by-rail BECCS project has cleared Puro.earth 's… ([source](https://www.linkedin.com/company/frontier-infra-holdings/#post-8d74b222a6e1))

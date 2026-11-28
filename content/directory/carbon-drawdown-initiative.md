@@ -7,7 +7,7 @@ url: "/directory/carbon-drawdown-initiative/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
 seo_title: "Carbon Drawdown Initiative: enhanced weathering ecosystem company, Germany | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://www.carbon-drawdown.de"
 company_linkedin: "https://www.linkedin.com/company/carbon-drawdown-initiative/"
 company_country: "Germany"
@@ -17,6 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbon-drawdown.de" target="_blank" rel="noopener">https://www.carbon-drawdown.de</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-drawdown-initiative/" target="_blank" rel="noopener">carbon-drawdown-initiative</a></td></tr>
@@ -35,6 +36,7 @@ Carbon Drawdown Initiative GmbH is a philanthropically-funded German organizatio
 
 ## History
 
+- **2026-11-28** — Method set to Services and field building ([source](https://www.carbon-drawdown.de))
 - **2026-11-19** — News: Laboratoire de Météorologie Dynamique: Great things come in waves. For months, we've been building... ([source](https://www.linkedin.com/company/laboratoire-des-sciences-du-climat-et-de-l-environnement/#post-ffe2840483dc))
 - **2026-11-19** — News: Carbon Drawdown Initiative: Carbon dioxide removal made it into the draft COP31 deal Huge news... ([source](https://www.linkedin.com/company/carbon-drawdown-initiative/#post-ee9dc01caf9f))
 - **2026-11-09** — News: Cotierra: Big news from Cotierra: we’ve raised USD 3 million to make tropical agriculture more... ([source](https://www.linkedin.com/company/cotierra-ag/#post-93394e764835))
@@ -64,7 +66,6 @@ Carbon Drawdown Initiative GmbH is a philanthropically-funded German organizatio
 - **2026-08-21** — News: Alkalinity is the number we actually care about, and it&amp;#39;s slow and expensive: pump the… ([source](https://www.linkedin.com/feed/update/urn:li:share:7496189729466572801/))
 - **2026-08-19** — News: Part 2 of our XXL Lysimeter Experiment left the leachate data flat. Part 3 turns to the buried… ([source](https://www.linkedin.com/feed/update/urn:li:share:7495826821377200130/))
 - **2026-08-19** — News: The soil breathes: how temperature and CO2 drive the weathering signal &mdash; Carbon Drawdown… ([source](https://www.carbon-drawdown.de/blog/2026-7-19-the-soil-breathes-how-temperature-and-co-drive-the-weathering-signal))
-- **2026-08-16** — News: The Carbon Drawdown Initiative's German basalt trial hit day 1,400 with no CO2 removal signal above ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mt6gah6tif2p))
 
 ---
 

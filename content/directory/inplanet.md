@@ -7,7 +7,7 @@ url: "/directory/inplanet/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
 seo_title: "InPlanet: enhanced weathering company, Brazil | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://inplanet.earth/"
 company_linkedin: "https://www.linkedin.com/company/inplanet/"
 company_country: "Brazil"
@@ -16,7 +16,7 @@ company_country: "Brazil"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>Brazil</td></tr>
   <tr><th>Website</th><td><a href="https://inplanet.earth/" target="_blank" rel="noopener">https://inplanet.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/inplanet/" target="_blank" rel="noopener">inplanet</a></td></tr>
@@ -50,6 +50,9 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://inplanet.earth/))
+- **2026-11-26** — News: InPlanet | 12 likes | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7531713231648780288/))
+- **2026-11-24** — News: InPlanet and Idemitsu Americas Holdings Close Non-Recourse Debt Facility, Setting a New Standard... ([source](https://www.financialcontent.com/article/newsfile-2026-11-24-inplanet-and-idemitsu-americas-holdings-close-non-recourse-debt-facility-setting-a-new-standard-for-financing-erw-carbon-removal))
 - **2026-11-19** — News: InPlanet and Idemitsu Americas Holdings Close Non-Recourse Debt Facility, Setting a New Standard... ([source](https://markets.businessinsider.com/news/stocks/inplanet-and-idemitsu-americas-holdings-close-non-recourse-debt-facility-setting-a-new-standard-for-financing-erw-carbon-removal-1036783152))
 - **2026-11-19** — News: Rock Flour Company: Europe has taken a concrete step towards certifying enhanced rock weathering... ([source](https://www.linkedin.com/company/rockflourcompany/#post-5eeea27f9697))
 - **2026-11-13** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has... ([source](https://www.linkedin.com/company/nulife-greentech/#post-e66e2e377376))
@@ -77,9 +80,6 @@ Independently verified by carbon-credit registries:
 - **2026-08-22** — News: COP31 | InPlanet ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7496541259021357056/))
 - **2026-08-15** — News: Ground Up: Boeing has procured 20,000 tonnes of permanent carbon removal through Supercritical. Six ([source](https://www.linkedin.com/company/ground-up-in/#post-24799c8b585b))
 - **2026-08-14** — News: Pol Knops (@polknops.bsky.social) at the Carbon Drawdown Initiative ran basalt-amended plots for… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mszeyqycjk2n))
-- **2026-08-13** — News: Graphyte: Midway through the year and happy to report that the Frontier portfolio has removed… ([source](https://www.linkedin.com/company/graphytecarbon/#post-98b280ac61ac))
-- **2026-08-06** — News: Cascade Climate: A year ago, we placed a bet: that shared ERW deployment data â not data locked… ([source](https://www.linkedin.com/company/cascade-climate/#post-dfd7eca1a9dd))
-- **2026-08-03** — News: Tierra Prieta: ðð Latin America Gets A New Carbon Removal Investment Roadmap Carbon Business… ([source](https://www.linkedin.com/company/tierra-prieta/#post-49a6e25d0f32))
 
 ---
 

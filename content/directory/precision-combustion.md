@@ -7,7 +7,7 @@ url: "/directory/precision-combustion/"
 pathway: "DAC"
 liveliness: "🔴 Likely Dead"
 seo_title: "Precision Combustion: direct air capture as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://pci.energy/"
 company_linkedin: "https://www.linkedin.com/company/precision-combustion-inc./"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://pci.energy/" target="_blank" rel="noopener">https://pci.energy/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/precision-combustion-inc./" target="_blank" rel="noopener">precision-combustion-inc.</a></td></tr>
@@ -36,6 +36,7 @@ Precision Combustion, Inc. (PCI) is a North Haven, CT clean-energy R&D firm whos
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://pci.energy/))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://pci.energy/about-pci/pci-in-the-news/))
 - **2026-09-15** — Status Likely Dead → Active ([source](https://pci.energy/about-pci/pci-in-the-news/))
 - **2026-06-15** — Status Active → Likely Dead ([source](https://pci.energy/about-pci/pci-in-the-news/))

@@ -7,7 +7,7 @@ url: "/directory/carboneers/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Carboneers: biochar company, Netherlands | Captain Drawdown"
-lastmod: "2026-11-18"
+lastmod: "2026-11-28"
 company_url: "https://www.carboneers.earth/"
 company_linkedin: "https://www.linkedin.com/company/carboneersunitedbv/"
 company_country: "Netherlands"
@@ -16,6 +16,7 @@ company_country: "Netherlands"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://www.carboneers.earth/" target="_blank" rel="noopener">https://www.carboneers.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carboneersunitedbv/" target="_blank" rel="noopener">carboneersunitedbv</a></td></tr>
@@ -46,6 +47,8 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://www.carboneers.earth/))
+- **2026-11-20** — News: COP 31: Time for Attendee Carbon Credits? - Watts Up With That? ([source](https://wattsupwiththat.com/2026/11/19/cop-31-time-for-attendee-carbon-credits/))
 - **2026-11-18** — News: Climate Change Blob, of Course, Says “Unlimited Carbon Footprints for Me, But None for Thee” ([source](https://energysecurityfreedom.substack.com/p/climate-change-blob-of-course-says))
 - **2026-11-17** — News: COP 31: Time for Attendee Carbon Credits? - Master Resource ([source](https://www.masterresource.org/carbon-offsets/cop-31-co2-fest/))
 - **2026-09-26** — News: Carboneers: We celebrate the start of a new coalition: Biochar4All. Together with Ndugu Coffee and… ([source](https://www.linkedin.com/company/carboneersunitedbv/#post-0536d1dafa0f))

@@ -7,7 +7,7 @@ url: "/directory/scape/"
 pathway: "Ocean CDR"
 liveliness: "🟡 Moderate"
 seo_title: "Scape: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.scapecarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/scapecarbon/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Enhanced Weathering, Mineralization</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Ocean alkalinity enhancement<br><small>Adds alkaline minerals or solutions directly to seawater or the coast.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.scapecarbon.com/" target="_blank" rel="noopener">https://www.scapecarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/scapecarbon/" target="_blank" rel="noopener">scapecarbon</a></td></tr>
@@ -36,6 +36,7 @@ Scape Carbon is a Los Angeles startup founded in 2022 developing modular coastal
 
 ## History
 
+- **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://www.scapecarbon.com/))
 - **2026-05-01** — Status Suspect → Moderate
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟠 Suspect ([source](https://www.scapecarbon.com/))
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://www.scapecarbon.com/))

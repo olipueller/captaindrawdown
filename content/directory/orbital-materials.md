@@ -7,7 +7,7 @@ url: "/directory/orbital-materials/"
 pathway: "DAC"
 liveliness: "🟠 Suspect"
 seo_title: "Orbital Materials: direct air capture company, United Kingdom | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.orbitalmaterials.com"
 company_country: "United Kingdom"
 ---
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.orbitalmaterials.com" target="_blank" rel="noopener">https://www.orbitalmaterials.com</a></td></tr>
   <tr><th>Status</th><td>Suspect (score: 40/100)</td></tr>
@@ -33,6 +33,7 @@ Orbital Materials is an AI-for-materials company founded in late 2022, headquart
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.orbitalmaterials.com))
 - **2026-06-15** — Status Moderate → Suspect ([source](https://tracxn.com/d/companies/orbital-materials/__BnXe7XTnvbT8EtTO5E13os14IjecGZGmscLm-cFWR3Q))
 - **2026-05-01** — Status Active → Moderate ([source](https://tracxn.com/d/companies/orbital-materials/__BnXe7XTnvbT8EtTO5E13os14IjecGZGmscLm-cFWR3Q))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://press.aboutamazon.com/2024/12/orbital-materials-and-aws-enter-strategic-partnership-to-develop-and-pilot-technologies-for-data-center-decarbonization-and-efficiency))

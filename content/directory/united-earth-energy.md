@@ -7,7 +7,7 @@ url: "/directory/united-earth-energy/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "United Earth Energy: biochar as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://unitedearth.energy/"
 company_linkedin: "https://www.linkedin.com/company/ueellc/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://unitedearth.energy/" target="_blank" rel="noopener">https://unitedearth.energy/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ueellc/" target="_blank" rel="noopener">ueellc</a></td></tr>
@@ -35,6 +36,7 @@ United Earth Energy LLC is a US waste-to-energy technology company that markets 
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://unitedearth.energy/))
 - **2026-11-16** — Status Moderate → Likely Dead ([source](https://unitedearth.energy/%E2%99%BB%EF%B8%8F-from-trash-to-treasure-the-hidden-power-of-pyrolysis-technology/))
 - **2026-11-16** — Classified as Biochar, side business, 🟡 Moderate ([source](https://unitedearth.energy/united-earth-energy-turning-tires-into-terawatts-for-ai-data-centers/))
 - **2026-11-16** — Reactivated: website reachable again

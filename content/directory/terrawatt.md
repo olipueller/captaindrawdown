@@ -7,7 +7,7 @@ url: "/directory/terrawatt/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "TerraWatt: biochar company, France | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://terrawatt.earth/"
 company_linkedin: "https://www.linkedin.com/company/terrawatt-sas/"
 company_country: "France"
@@ -17,6 +17,7 @@ company_country: "France"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://terrawatt.earth/" target="_blank" rel="noopener">https://terrawatt.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/terrawatt-sas/" target="_blank" rel="noopener">terrawatt-sas</a></td></tr>
@@ -35,6 +36,7 @@ TerraWatt SAS is a French technology startup (founded 2014, based in Meslay-du-M
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://terrawatt.earth/))
 - **2026-09-01** — News: Carbon Fields on Earth SL: After years of hard work, we are so proud to announce the launch of… ([source](https://www.linkedin.com/company/carbon-fields/#post-21015f8bedb3))
 - **2026-07-27** — News: TerraWatt: After years of hard work, we are so proud to announce the launch of CARBON-4-LIFE… ([source](https://www.linkedin.com/company/terrawatt-sas/#post-b6a8f9aef9ca))
 - **2026-07-26** — News: CarbonFields: After years of hard work, we are so proud to announce the launch of CARBON-4-LIFE… ([source](https://www.linkedin.com/company/carbon-fields/#post-b6a8f9aef9ca))

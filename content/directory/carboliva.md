@@ -7,7 +7,7 @@ url: "/directory/carboliva/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Carboliva: biochar company, Spain | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carboliva.es/"
 company_linkedin: "https://www.linkedin.com/company/carboliva-biocarb%C3%B3n-sostenible/"
 company_country: "Spain"
@@ -16,6 +16,7 @@ company_country: "Spain"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Website</th><td><a href="https://www.carboliva.es/" target="_blank" rel="noopener">https://www.carboliva.es/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carboliva-biocarb%C3%B3n-sostenible/" target="_blank" rel="noopener">carboliva-biocarb%C3%B3n-sostenible</a></td></tr>
@@ -34,6 +35,7 @@ Carboliva is a Spanish company based in Osuna (Seville), led by Álvaro Espuny, 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.carboliva.es/))
 - **2026-11-04** — News: Carboliva: −76 %. Esa es la meta: reducir hasta un 76 % las emisiones de CO2 de aceras y calzadas… ([source](https://www.linkedin.com/company/carboliva-biocarb%C3%B3n-sostenible/#post-b4b90ee17de3))
 - **2026-09-27** — News: Carboliva: Â¡Ahora tambiÃ©n somos abono! La normativa europea es implacable con los abonos: no… ([source](https://www.linkedin.com/company/carboliva-biocarb%C3%B3n-sostenible/#post-464c79c6add2))
 - **2026-08-22** — News: CARBOLIVA SLU: ¡Que suene la fanfarria! Hoy podemos decirlo en alto: - Primer biochar español… ([source](https://www.linkedin.com/company/carboliva-biocarb%c3%b3n-sostenible/#post-a3ca5c7fe524))

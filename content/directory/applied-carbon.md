@@ -7,7 +7,7 @@ url: "/directory/applied-carbon/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Applied Carbon: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.appliedcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/applied-carbon/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.appliedcarbon.com/" target="_blank" rel="noopener">https://www.appliedcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/applied-carbon/" target="_blank" rel="noopener">applied-carbon</a></td></tr>
@@ -46,6 +47,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.appliedcarbon.com/))
 - **2026-11-13** — News: MATI and IITA Partner, Biomatter Raises $18 Million | GrowinAgri Daily ([source](https://growinagri.substack.com/p/mati-and-iita-partner-biomatter-raises))
 - **2026-11-12** — News: Enriched Biochar Market to Reach USD 379.1 Million by 2036 as Top Players Expand Carbon Removal... ([source](https://www.openpr.com/news/4688451/enriched-biochar-market-to-reach-usd-379-1-million-by-2036-as-top))
 - **2026-11-04** — News: Citi outcome bond for Applied Carbon Texas biochar project ([source](https://www.esgdive.com/news/citi-closes-first-of-its-kind-72m-bond-for-biochar-project/833859))

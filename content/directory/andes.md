@@ -7,7 +7,7 @@ url: "/directory/andes/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Andes: mineralization company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.andes.bio/"
 company_linkedin: "https://www.linkedin.com/company/andesbio/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
   <tr><th>Secondary pathways</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Mineralization (Other)</td></tr>
+  <tr><th>Method</th><td>Biological mineralization<br><small>Microbes or plants turn CO2 into carbonate in the soil.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.andes.bio/" target="_blank" rel="noopener">https://www.andes.bio/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/andesbio/" target="_blank" rel="noopener">andesbio</a></td></tr>
@@ -36,6 +36,7 @@ Andes is a climate tech startup headquartered in Alameda, California that uses b
 
 ## History
 
+- **2026-11-28** — Method set to Biological mineralization ([source](https://www.andes.bio/))
 - **2026-11-07** — News: Andes: New carbon dioxide removal methodology published! Gold Standard has released a Microbial... ([source](https://www.linkedin.com/company/andesbio/#post-84deb749fb05))
 - **2026-10-03** — News: Andes: We are proud to share that Andes has been selected as a winner of CarbonX Program 2.0… ([source](https://www.linkedin.com/company/andesbio/#post-e08aaae53a65))
 - **2026-09-05** — News: Flux: From Lab to Scale.....CarbonX 2.0 Winners of $30M are in. We at CDR.fyi are thrilled to… ([source](https://www.linkedin.com/company/flux-carbon/#post-04a10797fc3a))

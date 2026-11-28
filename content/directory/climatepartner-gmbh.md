@@ -7,7 +7,7 @@ url: "/directory/climatepartner-gmbh/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "ClimatePartner GmbH: CDR enabling technology, Germany | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.climatepartner.com"
 company_linkedin: "https://www.linkedin.com/company/climate-partner-inc-/"
 company_country: "Germany"
@@ -17,7 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.climatepartner.com" target="_blank" rel="noopener">https://www.climatepartner.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/climate-partner-inc-/" target="_blank" rel="noopener">climate-partner-inc-</a></td></tr>
@@ -36,6 +36,7 @@ ClimatePartner GmbH is a Munich-based climate action consultancy and carbon proj
 
 ## History
 
+- **2026-11-28** — Method set to Advisory and project development ([source](https://www.climatepartner.com))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active

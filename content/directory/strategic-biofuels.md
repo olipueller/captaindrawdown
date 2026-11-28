@@ -7,7 +7,7 @@ url: "/directory/strategic-biofuels/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Strategic Biofuels: BECCS company, United States | Captain Drawdown"
-lastmod: "2026-11-01"
+lastmod: "2026-11-28"
 company_url: "https://strategicbiofuels.com/"
 company_linkedin: "https://www.linkedin.com/company/strategic-biofuels/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://strategicbiofuels.com/" target="_blank" rel="noopener">https://strategicbiofuels.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/strategic-biofuels/" target="_blank" rel="noopener">strategic-biofuels</a></td></tr>
@@ -35,6 +36,7 @@ Strategic Biofuels is a US project development company building a flagship BECCS
 
 ## History
 
+- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://strategicbiofuels.com/))
 - **2026-11-01** — News: Louisiana Green Fuels — other-emerging ([source](https://strategicbiofuels.com/news/new-carbon-cycle-from-louisiana-forests-to-reliable-power))
 - **2026-10-04** — News: Strategic Biofuels: Valmet has been selected to provide biomass power generation and flue gas… ([source](https://www.linkedin.com/company/strategic-biofuels/#post-41c9d00dbfb4))
 - **2026-09-22** — News: Relatedly, Infinium today introduced its mSAF product offering, a new methane-derived sustainable… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mw4n5whbq226))

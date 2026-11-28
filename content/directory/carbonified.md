@@ -7,7 +7,7 @@ url: "/directory/carbonified/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Carbonified: biochar company, Canada | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonified.ca/"
 company_linkedin: "https://www.linkedin.com/company/carbonified/"
 company_country: "Canada"
@@ -17,6 +17,7 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonified.ca/" target="_blank" rel="noopener">https://www.carbonified.ca/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonified/" target="_blank" rel="noopener">carbonified</a></td></tr>
@@ -35,6 +36,7 @@ Carbonified is a Canadian company providing "high-integrity carbon solutions" as
 
 ## History
 
+- **2026-11-28** — Method set to Services and field building ([source](https://www.carbonified.ca/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.carbonified.ca/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.carbonified.ca/))
 - **2026-04-19** — Status Suspect → Likely Dead ([source](https://www.carbonified.ca/))

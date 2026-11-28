@@ -7,7 +7,7 @@ url: "/directory/regional-voluntary-carbon-market-company/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Regional Voluntary Carbon Market Company: CDR enabling technology, Saudi Arabia | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://vcm.sa"
 company_linkedin: "https://www.linkedin.com/company/voluntarycarbonmarket/"
 company_country: "Saudi Arabia"
@@ -16,7 +16,7 @@ company_country: "Saudi Arabia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Saudi Arabia</td></tr>
   <tr><th>Website</th><td><a href="https://vcm.sa" target="_blank" rel="noopener">https://vcm.sa</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/voluntarycarbonmarket/" target="_blank" rel="noopener">voluntarycarbonmarket</a></td></tr>
@@ -35,6 +35,7 @@ The Regional Voluntary Carbon Market Company (RVCMC/VCM) is a Riyadh-based carbo
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://vcm.sa))
 - **2026-08-19** — News: Regional Voluntary Carbon Market Company: Saudi Arabia’s voluntary carbon market ranks among the… ([source](https://www.linkedin.com/company/voluntarycarbonmarket/#post-5fcff15ca2c4))
 - **2026-08-19** — News: Regional Voluntary Carbon Market Company: يأتي #سوق_الكربون_الطوعي في السعودية ضمن أكبر ثلاثة أسواق ([source](https://www.linkedin.com/company/voluntarycarbonmarket/#post-4470f4cc54e0))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://vcm.sa/en/))

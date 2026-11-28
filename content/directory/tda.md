@@ -7,7 +7,7 @@ url: "/directory/tda/"
 pathway: "DAC"
 liveliness: "🔴 Likely Dead"
 seo_title: "TDA: direct air capture as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.tda.com"
 company_linkedin: "https://www.linkedin.com/company/tda-research/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Sorbents and components<br><small>Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.tda.com" target="_blank" rel="noopener">https://www.tda.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/tda-research/" target="_blank" rel="noopener">tda-research</a></td></tr>
@@ -36,6 +36,7 @@ TDA Research, Inc. is a Wheat Ridge, Colorado-based contract R&D company founded
 
 ## History
 
+- **2026-11-28** — Method set to Sorbents and components ([source](https://www.tda.com))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://tdainc.com/careers/))
 - **2026-09-15** — Status Likely Dead → Active ([source](https://tdainc.com/careers/))
 - **2026-06-15** — Status Active → Likely Dead ([source](https://tdainc.com/careers/))

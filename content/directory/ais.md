@@ -7,7 +7,7 @@ url: "/directory/ais/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "AiS: biochar as a side business, Germany | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://arbeit-in-selbsthilfe.de/"
 company_linkedin: "https://www.linkedin.com/company/arbeit-in-selbsthilfe-ais-ggmbh/"
 company_country: "Germany"
@@ -16,6 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://arbeit-in-selbsthilfe.de/" target="_blank" rel="noopener">https://arbeit-in-selbsthilfe.de/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/arbeit-in-selbsthilfe-ais-ggmbh/" target="_blank" rel="noopener">arbeit-in-selbsthilfe-ais-ggmbh</a></td></tr>
@@ -34,6 +35,7 @@ AiS (Arbeit in Selbsthilfe gGmbH) is a German non-profit inclusion enterprise in
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://arbeit-in-selbsthilfe.de/))
 - **2026-11-15** — Status Likely Dead → Active ([source](https://arbeit-in-selbsthilfe.de/))
 - **2026-10-15** — Status Active → Likely Dead ([source](https://arbeit-in-selbsthilfe.de/))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://arbeit-in-selbsthilfe.de/))

@@ -7,7 +7,7 @@ url: "/directory/carboneyes/"
 pathway: "Biochar"
 liveliness: "🟠 Suspect"
 seo_title: "Carboneyes: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carboneyes.co/"
 company_linkedin: "https://www.linkedin.com/company/carboneyesltd/"
 company_country: "United Kingdom"
@@ -16,6 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.carboneyes.co/" target="_blank" rel="noopener">https://www.carboneyes.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carboneyesltd/" target="_blank" rel="noopener">carboneyesltd</a></td></tr>
@@ -43,6 +44,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.carboneyes.co/))
 - **2026-11-15** — Status Active → Suspect ([source](https://linkedin.com/posts/isometric-hq_meet-carboneyesa-new-isometric-supplier-activity-7428007228860772352-DNca))
 - **2026-08-15** — Status Moderate → Active ([source](https://linkedin.com/posts/isometric-hq_meet-carboneyesa-new-isometric-supplier-activity-7428007228860772352-DNca))
 - **2026-07-27** — News: Carboneyes: Meet Carboneyes —a new Isometric supplier working to remove over 500,000 tonnes of… ([source](https://www.linkedin.com/company/carboneyesltd/#post-bc54706b80ec))

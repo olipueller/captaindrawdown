@@ -7,7 +7,7 @@ url: "/directory/sitos-group/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Sitos Group: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://www.sitos.earth/"
 company_linkedin: "https://www.linkedin.com/company/sitos-group/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.sitos.earth/" target="_blank" rel="noopener">https://www.sitos.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sitos-group/" target="_blank" rel="noopener">sitos-group</a></td></tr>
@@ -43,6 +44,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.sitos.earth/))
 - **2026-11-19** — News: Sitos Group: A major milestone for the Sitos–Treehouse biochar project! The Sitos–Treehouse... ([source](https://www.linkedin.com/company/sitos-group/#post-05d668f9f921))
 - **2026-11-02** — News: Applied Gaia: Biochar is a shovel-ready climate solution, but regulatory frameworks were built for… ([source](https://www.linkedin.com/company/appliedgaia-corporation/#post-b467342fc1b5))
 - **2026-10-20** — News: Treehouse California Almonds Partners with Sitos Group to Launch State-of-the-Art Slow Pyrolysis… ([source](https://perishablenews.com/produce/treehouse-california-almonds-partners-with-sitos-group-to-launch-state-of-the-art-slow-pyrolysis-biochar-facility/))

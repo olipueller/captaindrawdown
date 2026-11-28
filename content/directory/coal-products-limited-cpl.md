@@ -7,7 +7,7 @@ url: "/directory/coal-products-limited-cpl/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Coal Products Limited (CPL): biochar as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://cplindustries.co.uk/"
 company_linkedin: "https://www.linkedin.com/company/cpl-industries/"
 company_country: "United Kingdom"
@@ -17,6 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Hydrothermal carbonisation<br><small>Converts wet biomass into hydrochar under pressure and heat.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://cplindustries.co.uk/" target="_blank" rel="noopener">https://cplindustries.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cpl-industries/" target="_blank" rel="noopener">cpl-industries</a></td></tr>
@@ -33,6 +34,7 @@ CPL Industries (Coal Products Limited), now part of the Invica Industries group,
 
 ## History
 
+- **2026-11-28** — Method set to Hydrothermal carbonisation ([source](https://cplindustries.co.uk/))
 - **2026-11-16** — Status Moderate → Likely Dead ([source](https://cplrefractories.co.uk/about/))
 - **2026-11-16** — Classified as Biochar, side business, 🟡 Moderate ([source](https://uk.linkedin.com/company/cpl-products))
 - **2026-11-16** — Reactivated: website reachable again

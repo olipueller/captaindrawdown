@@ -7,7 +7,7 @@ url: "/directory/enfinium/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "enfinium: BECCS as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://enfinium.co.uk/"
 company_linkedin: "https://www.linkedin.com/company/enfiniumuk/"
 company_country: "United Kingdom"
@@ -16,6 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Waste-to-energy with CCS<br><small>Captures CO2 at waste incinerators; the biogenic share counts as removal.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://enfinium.co.uk/" target="_blank" rel="noopener">https://enfinium.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/enfiniumuk/" target="_blank" rel="noopener">enfiniumuk</a></td></tr>
@@ -34,6 +35,7 @@ enfinium is one of the UK's largest energy-from-waste operators, running six fac
 
 ## History
 
+- **2026-11-28** — Method set to Waste-to-energy with CCS ([source](https://enfinium.co.uk/))
 - **2026-11-09** — News: £200m carbon capture facility approved at Parc Adfer energy plant ([source](https://britbrief.co.uk/environment/emissions/200m-carbon-capture-facility-approved-at-parc-adfer.html))
 - **2026-11-09** — News: Go-ahead for major carbon capture facility in North Wales - AOL ([source](https://www.aol.co.uk/articles/ahead-major-carbon-capture-facility-083652000.html))
 - **2026-11-09** — News: Go-ahead for major carbon capture facility in North Wales | Business Live ([source](https://www.business-live.co.uk/enterprise/go-ahead-major-carbon-capture-34882861))

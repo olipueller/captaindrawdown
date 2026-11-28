@@ -7,7 +7,7 @@ url: "/directory/verra/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Verra: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://verra.org"
 company_linkedin: "https://www.linkedin.com/company/verrastandards/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://verra.org" target="_blank" rel="noopener">https://verra.org</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/verrastandards/" target="_blank" rel="noopener">verrastandards</a></td></tr>
@@ -34,6 +35,12 @@ Verra is a Washington, DC-based nonprofit that operates the Verified Carbon Stan
 
 ## History
 
+- **2026-11-28** — Method set to Registry and standard ([source](https://verra.org))
+- **2026-11-26** — News: Belgian cleantech company ARK Capture Solutions has closed a seed funding round of more than €5.4... ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3n37x3bjlos2n))
+- **2026-11-26** — News: eAgronom Celebrates Its Second Soil Carbon Credit Issuance Under Verra ([source](https://carbonherald.com/eagronom-celebrates-its-second-soil-carbon-credit-issuance-under-verra/?utm_source=rss&utm_medium=rss&utm_campaign=eagronom-celebrates-its-second-soil-carbon-credit-issuance-under-verra))
+- **2026-11-26** — News: Longstraw Carbon: Our 16th newsletter is live- We have news from the fields. In July and August... ([source](https://www.linkedin.com/company/longstraw-carbon/#post-aa05373e1669))
+- **2026-11-26** — News: AIRSMAT: Agriculture can be part of the climate solution. Through BROWNTM, we're connecting... ([source](https://www.linkedin.com/company/airsmat/#post-7816354c0add))
+- **2026-11-22** — News: Removall Carbon: A new partnership to advance agroforestry in Rwanda! We’re pleased to… ([source](https://www.linkedin.com/company/removall-carbon/#post-f0765e80a291))
 - **2026-11-16** — News: CarbonConnect: 5,000+ tonnes of CO2. Back in the soil, not the air. That’s what CarbonConnect’s... ([source](https://www.linkedin.com/company/carbonconnectearth/#post-ff50139f4b74))
 - **2026-11-15** — News: Native, A public benefit corporation: Native’s Northern Great Plains Regenerative Grazing Project... ([source](https://www.linkedin.com/company/native-apublicbenefitcorporation-inc/#post-044a4a773656))
 - **2026-11-14** — News: Boomitra: 2.6 million soil carbon credits. Sold and delivered. Boomitra has completed the sale and... ([source](https://www.linkedin.com/company/boomitra/#post-a41b0eec0d8a))
@@ -58,12 +65,6 @@ Verra is a Washington, DC-based nonprofit that operates the Verified Carbon Stan
 - **2026-10-10** — News: #soilcarbon #carbonmarkets #vm0042 #brazil #mrv | Happy Ground ([source](https://www.linkedin.com/feed/update/urn:li:share:7514595804515368960/))
 - **2026-10-09** — News: Seqana: Verra has launched its new Scope 3 Standard (S3S), and VM0042 is one of the first two… ([source](https://www.linkedin.com/company/cquest-ai/#post-8815aa43f62a))
 - **2026-10-09** — News: Social Carbon: SOCIALCARBON ranks highest in independent assessment of environmental and social… ([source](https://www.linkedin.com/company/social-carbon/#post-8af271b899cc))
-- **2026-10-07** — News: Sylvera: Our Q3 2026 carbon market data Retirements fell 9% YoY to 30.6M, but market value rose ([source](https://www.linkedin.com/company/sylveracarbon/#post-5c381b2ea635))
-- **2026-10-06** — News: Verra Launches Scope 3 Standard Program: What Companies Can Do Now—and What Comes Next - Climate… ([source](https://www.mondaq.com/unitedstates/climate-change/1851252/verra-launches-scope-3-standard-program-what-companies-can-do-nowand-what-comes-next))
-- **2026-10-01** — News: Groundwork BioAg: Climate Week NYC, wrapped. The goal was simple: sell Rootella Carbon credits.… ([source](https://www.linkedin.com/company/groundwork-bioagriculture/#post-8c8a694a8787))
-- **2026-09-30** — News: Verra CCS Methodology Gets ICVCM Approval as Carbon Removal Market Grows • Carbon Credits ([source](https://carboncredits.com/verra-ccs-methodology-gets-icvcm-approval-as-carbon-removal-market-grows/))
-- **2026-09-30** — News: Agoro Carbon Delivers Initial Soil Carbon Credits Under Microsoft Agreement ([source](https://globalaginvesting.com/agoro-carbon-delivers-initial-soil-carbon-credits-under-microsoft-agreement/))
-- **2026-09-25** — News: Arbonics: 183 corporate carbon removal deals between 2021 and 2025. US companies took 76% of the… ([source](https://www.linkedin.com/company/arbonics/#post-e2a40376c53d))
 
 ---
 

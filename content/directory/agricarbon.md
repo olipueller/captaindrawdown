@@ -7,7 +7,7 @@ url: "/directory/agricarbon/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "agriCARBON: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.agricarbon.co.uk/"
 company_linkedin: "https://www.linkedin.com/company/agricarbon-earth/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.agricarbon.co.uk/" target="_blank" rel="noopener">https://www.agricarbon.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/agricarbon-earth/" target="_blank" rel="noopener">agricarbon-earth</a></td></tr>
@@ -43,6 +43,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Measurement and verification ([source](https://www.agricarbon.co.uk/))
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://home.barclays/insights/2025/11/In-the-Field-Agricarbon/))
 - **2026-11-16** — Reactivated: website reachable again
 - **2026-04-19** — Deactivated: website unreachable

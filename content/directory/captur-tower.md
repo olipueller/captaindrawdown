@@ -7,7 +7,7 @@ url: "/directory/captur-tower/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Captur Tower: direct air capture company, Spain | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.capturtower.com/"
 company_linkedin: "https://www.linkedin.com/company/captur-tower/"
 company_country: "Spain"
@@ -16,7 +16,7 @@ company_country: "Spain"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Other/Undisclosed)</td></tr>
+  <tr><th>Method</th><td>Not disclosed<br><small>A DAC developer that has not published how it captures.</small></td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Website</th><td><a href="https://www.capturtower.com/" target="_blank" rel="noopener">https://www.capturtower.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/captur-tower/" target="_blank" rel="noopener">captur-tower</a></td></tr>
@@ -35,6 +35,7 @@ Captur Tower is an early-stage Spanish direct air capture startup founded in 202
 
 ## History
 
+- **2026-11-28** — Method set to Not disclosed ([source](https://www.capturtower.com/))
 - **2026-05-01** — Status Moderate → Active ([source](https://www.linkedin.com/posts/thomas-louagie-7773a44_capturlaunch-dac-directaircapture-activity-7114532240641994752-vmdF?trk=public_profile_like_view))
 - **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.capturtower.com/))
 - **2026-04-19** — Status Moderate → Active ([source](https://www.linkedin.com/posts/thomas-louagie-7773a44_capturlaunch-dac-directaircapture-activity-7114532240641994752-vmdF?trk=public_profile_like_view))

@@ -7,7 +7,7 @@ url: "/directory/zopeful-climate/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Zopeful Climate: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://zopeful.com/"
 company_linkedin: "https://www.linkedin.com/company/zopeful/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://zopeful.com/" target="_blank" rel="noopener">https://zopeful.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/zopeful/" target="_blank" rel="noopener">zopeful</a></td></tr>
@@ -35,6 +35,7 @@ Zopeful Climate is a London-based company that curates ready-made portfolios of 
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://zopeful.com/))
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://zopeful.com/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/zopeful-climate))

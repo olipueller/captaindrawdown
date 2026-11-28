@@ -7,7 +7,7 @@ url: "/directory/skytree/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Skytree: direct air capture company, Netherlands | Captain Drawdown"
-lastmod: "2026-11-14"
+lastmod: "2026-11-28"
 company_url: "https://skytree.tech/"
 company_linkedin: "https://www.linkedin.com/company/skytree/"
 company_country: "Netherlands"
@@ -16,7 +16,7 @@ company_country: "Netherlands"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://skytree.tech/" target="_blank" rel="noopener">https://skytree.tech/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/skytree/" target="_blank" rel="noopener">skytree</a></td></tr>
@@ -39,6 +39,7 @@ Skytree is a Dutch direct air capture technology company founded in 2014 in Amst
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://skytree.tech/))
 - **2026-11-14** — News: Skytree: Our crowdfunding campaign on Republic Europe is now officially closed, and the response... ([source](https://www.linkedin.com/company/skytree/#post-81eed6bd98e3))
 - **2026-10-23** — News: Skytree, Galetech, And Mwahera Partner On Direct Air Capture For E-Fuel Production In Kenya ([source](https://carbonherald.com/skytree-galetech-and-mwahera-partner-on-direct-air-capture-for-e-fuel-production-in-kenya/?utm_source=rss&utm_medium=rss&utm_campaign=skytree-galetech-and-mwahera-partner-on-direct-air-capture-for-e-fuel-production-in-kenya))
 - **2026-10-07** — News: Skytree To Develop Its First Skypark In Iceland With New $1.1M Loan From Invest International ([source](https://carbonherald.com/skytree-to-develop-its-first-skypark-in-iceland-with-new-1-1m-loan-from-invest-international/?utm_source=rss&utm_medium=rss&utm_campaign=skytree-to-develop-its-first-skypark-in-iceland-with-new-1-1m-loan-from-invest-international))

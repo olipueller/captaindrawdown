@@ -7,7 +7,7 @@ url: "/directory/aquarry/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
 seo_title: "Aquarry: enhanced weathering company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.aquarry.earth/"
 company_linkedin: "https://www.linkedin.com/company/aquarry-inc/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
   <tr><th>Secondary pathways</th><td>Ocean CDR, Mineralization</td></tr>
-  <tr><th>Method</th><td>Ocean Alkalinity Enhancement</td></tr>
+  <tr><th>Method</th><td>Pit-lake alkalinity enhancement<br><small>Dissolves alkaline minerals in flooded mine pits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.aquarry.earth/" target="_blank" rel="noopener">https://www.aquarry.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aquarry-inc/" target="_blank" rel="noopener">aquarry-inc</a></td></tr>
@@ -40,6 +40,7 @@ Aquarry is a California-based (also listed in Denver) CDR startup founded in 202
 
 ## History
 
+- **2026-11-28** — Method set to Pit-lake alkalinity enhancement ([source](https://www.aquarry.earth/))
 - **2026-11-02** — News: Aquarry Launches Its First Mine Remediation Pilot Site In Wyoming ([source](https://carbonherald.com/aquarry-launches-its-first-mine-remediation-pilot-site-in-wyoming/?utm_source=rss&utm_medium=rss&utm_campaign=aquarry-launches-its-first-mine-remediation-pilot-site-in-wyoming))
 - **2026-10-24** — News: CDRjobs: Mineralization had a pretty good week last week Frontier buyers signed an $11.7 million… ([source](https://www.linkedin.com/company/cdrjobs/#post-fa41c9f39f1d))
 - **2026-09-20** — News: Aquarry: Mining wastes and infrastructure could help permanently remove more than 1 billion tons of ([source](https://www.linkedin.com/company/aquarry-inc/#post-e58488609e9a))

@@ -7,7 +7,7 @@ url: "/directory/bloomineral/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Bloomineral: mineralization company, France | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.bloomineral.com/"
 company_linkedin: "https://www.linkedin.com/company/bloomineral/"
 company_country: "France"
@@ -17,7 +17,7 @@ company_country: "France"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
   <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Ocean Alkalinity Enhancement</td></tr>
+  <tr><th>Method</th><td>Carbonation of waste and tailings<br><small>Reacts CO2 with industrial residues, slags, ashes or mine tailings in a plant or heap.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.bloomineral.com/" target="_blank" rel="noopener">https://www.bloomineral.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bloomineral/" target="_blank" rel="noopener">bloomineral</a></td></tr>
@@ -41,6 +41,7 @@ Bloomineral is a French climate deeptech startup spun out of Marble studio and h
 
 ## History
 
+- **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://www.bloomineral.com/))
 - **2026-10-27** — News: Bloomineral: Great things come in waves. For months, we've been building: growing our algae… ([source](https://www.linkedin.com/company/bloomineral/#post-761d5b3df9d4))
 - **2026-09-21** — News: Bloomineral: Great things come in waves. For months, we've been building: growing our algae… ([source](https://www.linkedin.com/company/bloomineral/#post-caf7cd3105a5))
 - **2026-09-16** — News: One of our recent CDR portfolio investments, Bloomineral, combines CO2 from the atmosphere or from… ([source](https://www.linkedin.com/feed/update/urn:li:share:7505886170460045312/))

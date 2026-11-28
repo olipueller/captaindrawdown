@@ -7,7 +7,7 @@ url: "/directory/blueshift/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
 seo_title: "BlueShift: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.buildblueshift.com/"
 company_linkedin: "https://www.linkedin.com/company/buildblueshift/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Direct Ocean Removal</td></tr>
+  <tr><th>Method</th><td>Direct ocean removal<br><small>Strips CO2 from seawater, mostly by electrochemistry, so the water takes up CO2 from the air again.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.buildblueshift.com/" target="_blank" rel="noopener">https://www.buildblueshift.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/buildblueshift/" target="_blank" rel="noopener">buildblueshift</a></td></tr>
@@ -40,6 +40,7 @@ BlueShift is a Cambridge, Massachusetts startup founded in 2024 developing a mem
 
 ## History
 
+- **2026-11-28** — Method set to Direct ocean removal ([source](https://www.buildblueshift.com/))
 - **2026-09-06** — News: BlueShift: We’re deploying. It’s been a high-velocity few months at BlueShift hitting milestones… ([source](https://www.linkedin.com/company/buildblueshift/#post-40d1f186752f))
 - **2026-08-23** — News: BlueShift: Weâre deploying. Itâs been a high-velocity few months at BlueShift hitting… ([source](https://www.linkedin.com/company/buildblueshift/#post-a43ce0a2ce49))
 - **2026-07-25** — News: BlueShift: We’re deploying. It’s been a high-velocity few months at BlueShift hitting milestones… ([source](https://www.linkedin.com/company/buildblueshift/#post-41eda444489f))

@@ -7,7 +7,7 @@ url: "/directory/klimadao/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "KlimaDAO: CDR enabling technology, Singapore | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.klimadao.finance/"
 company_linkedin: "https://www.linkedin.com/company/babe-ke-group-of-institutes/"
 company_country: "Singapore"
@@ -16,7 +16,7 @@ company_country: "Singapore"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
   <tr><th>Website</th><td><a href="https://www.klimadao.finance/" target="_blank" rel="noopener">https://www.klimadao.finance/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/babe-ke-group-of-institutes/" target="_blank" rel="noopener">babe-ke-group-of-institutes</a></td></tr>
@@ -35,6 +35,7 @@ KlimaDAO is a decentralized autonomous organization building blockchain-based in
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.klimadao.finance/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.klimadao.finance/))

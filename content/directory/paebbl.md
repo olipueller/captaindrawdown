@@ -7,7 +7,7 @@ url: "/directory/paebbl/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Paebbl: mineralization company, Netherlands | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://paebbl.com/"
 company_linkedin: "https://www.linkedin.com/company/paebbl/"
 company_country: "Netherlands"
@@ -16,7 +16,7 @@ company_country: "Netherlands"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Mineralization (Other)</td></tr>
+  <tr><th>Method</th><td>CO2 in concrete and building materials<br><small>Binds CO2 as carbonate in concrete, aggregates or other building products.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://paebbl.com/" target="_blank" rel="noopener">https://paebbl.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/paebbl/" target="_blank" rel="noopener">paebbl</a></td></tr>
@@ -39,6 +39,8 @@ Paebbl is a Dutch-Nordic climate-tech startup that permanently stores CO2 by min
 
 ## History
 
+- **2026-11-28** — Method set to CO2 in concrete and building materials ([source](https://paebbl.com/))
+- **2026-11-24** — News: BAM, Albeton, Paebbl Deploy CO2-Storing Concrete At Port Of Rotterdam ([source](https://carbonherald.com/bam-albeton-paebbl-deploy-co2-storing-concrete-at-port-of-rotterdam/?utm_source=rss&utm_medium=rss&utm_campaign=bam-albeton-paebbl-deploy-co2-storing-concrete-at-port-of-rotterdam))
 - **2026-11-16** — News: Global CO2 Initiative (University of Michigan): Following the incredible feature shared on our... ([source](https://www.linkedin.com/company/global-co2-initiative/#post-bee69e68c94f))
 - **2026-10-31** — News: Paebbl: Carbon-storing concrete needs an entire value chain to come together for market adoption.… ([source](https://www.linkedin.com/company/paebbl/#post-342ccb305efc))
 - **2026-10-24** — News: CDRjobs: Mineralization had a pretty good week last week Frontier buyers signed an $11.7 million… ([source](https://www.linkedin.com/company/cdrjobs/#post-fa41c9f39f1d))
@@ -67,8 +69,6 @@ Paebbl is a Dutch-Nordic climate-tech startup that permanently stores CO2 by min
 - **2026-07-01** — News: Negative Emissions Platform: CDR Momentum, Edition 1 NEP Members are at the heart of this month's ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7477687816446128129/))
 - **2026-06-29** — News: Paebbl Launches The World’s First Carbon-Negative Construction Material ([source](https://carbonherald.com/paebbl-launches-the-worlds-first-carbon-negative-construction-material/?utm_source=rss&utm_medium=rss&utm_campaign=paebbl-launches-the-worlds-first-carbon-negative-construction-material))
 - **2026-05-11** — News: Holcim Deploys Carbon-Storing Concrete Technology In Commercial Project ([source](https://carbonherald.com/holcim-deploys-carbon-storing-concrete-technology-in-commercial-project/?utm_source=rss&utm_medium=rss&utm_campaign=holcim-deploys-carbon-storing-concrete-technology-in-commercial-project))
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://paebbl.com/technology))
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://paebbl.com/news-feed/paebbl-starts-operating-its-continuous-demo-plant-a-world-first-for-co2-mineralisation))
 
 ---
 

@@ -10,6 +10,7 @@
   const rows = Array.from(tbody.rows);
   const q = document.getElementById('dir-q');
   const selPathway = document.getElementById('dir-pathway');
+  const selMethod = document.getElementById('dir-method');
   const selCountry = document.getElementById('dir-country');
   const selStatus = document.getElementById('dir-status');
   const selSize = document.getElementById('dir-size');
@@ -21,13 +22,14 @@
   function apply() {
     const term = (q && q.value || '').trim().toLowerCase();
     const pw = selPathway && selPathway.value || '';
+    const me = selMethod && selMethod.value || '';
     const co = selCountry && selCountry.value || '';
     const st = selStatus && selStatus.value || '';
     const sz = selSize && selSize.value || '';
     let shown = 0;
     for (const r of rows) {
       const d = r.dataset;
-      const ok = (!term || d.text.indexOf(term) !== -1) && (!pw || d.pathway === pw) && (!co || d.country === co)
+      const ok = (!term || d.text.indexOf(term) !== -1) && (!pw || d.pathway === pw) && (!me || d.method === me) && (!co || d.country === co)
         && (!st || d.status === st) && (!sz || d.size === sz);
       r.hidden = !ok;
       if (ok) shown++;
@@ -38,6 +40,7 @@
     const params = new URLSearchParams();
     if (term) params.set('q', term);
     if (pw) params.set('pathway', pw);
+    if (me) params.set('method', me);
     if (co) params.set('country', co);
     if (st) params.set('status', st);
     if (sz) params.set('size', sz);
@@ -49,7 +52,6 @@
     const d = r.dataset;
     if (sortKey === 'size') return parseInt(d.size, 10) || 9;
     if (sortKey === 'status') return STATUS_ORDER[d.status] ?? 9;
-    if (sortKey === 'method') return (r.cells[2].textContent || '').toLowerCase();
     return (d[sortKey] || '').toLowerCase();
   }
 
@@ -76,14 +78,37 @@
     });
     th.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); th.click(); } });
   }
-  for (const el of [q, selPathway, selCountry, selStatus, selSize]) {
+  // Full directory: a chosen pathway greys out the methods of the others.
+  function methodGroups() {
+    if (!selMethod || !selPathway) return;
+    const pw = selPathway.value;
+    for (const g of selMethod.querySelectorAll('optgroup')) {
+      const off = !!pw && g.label !== pw;
+      g.disabled = off; g.hidden = off;
+      if (off && g.contains(selMethod.selectedOptions[0])) selMethod.value = '';
+    }
+  }
+  if (selPathway) selPathway.addEventListener('input', methodGroups);
+  for (const el of [q, selPathway, selMethod, selCountry, selStatus, selSize]) {
     if (el) el.addEventListener('input', apply);
+  }
+  // The method list above the table filters it in place.
+  for (const a of document.querySelectorAll('.cd-methodlist-name')) {
+    a.addEventListener('click', e => {
+      if (!selMethod) return;
+      e.preventDefault();
+      selMethod.value = selMethod.value === a.dataset.method ? '' : a.dataset.method;
+      apply();
+      document.getElementById('dir-filters').scrollIntoView({ block: 'start' });
+    });
   }
 
   // Deep links: /directory/?country=Germany&status=active
   const init = new URLSearchParams(location.search);
   if (q && init.get('q')) q.value = init.get('q');
   if (selPathway && init.get('pathway')) selPathway.value = init.get('pathway');
+  methodGroups();
+  if (selMethod && init.get('method')) selMethod.value = init.get('method');
   if (selCountry && init.get('country')) selCountry.value = init.get('country');
   if (selStatus && init.get('status')) selStatus.value = init.get('status');
   if (selSize && init.get('size')) selSize.value = init.get('size');

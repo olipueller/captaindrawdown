@@ -7,14 +7,14 @@ url: "/directory/earthrevive/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Earthrevive: biochar company, India | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_country: "India"
 ---
 
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>CDR Focus</th><td>supplier</td></tr>
@@ -28,6 +28,7 @@ Earthrevive Technologies is the biochar unit of Varaha, an India-based carbon re
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbonremovalupdates.substack.com/p/carbon-removal-weekly-summary-13-d29))
 - **2026-11-16** — Classified as Enabling Tech, review needed, 🟡 Moderate

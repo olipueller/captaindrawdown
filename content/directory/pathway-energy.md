@@ -7,7 +7,7 @@ url: "/directory/pathway-energy/"
 pathway: "BECCS"
 liveliness: "🟡 Moderate"
 seo_title: "Pathway Energy: BECCS company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://pathwayenergy.com/"
 company_linkedin: "https://www.linkedin.com/company/pathway-energy/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biomass to hydrogen or fuels with CCS<br><small>Gasifies or converts biomass into hydrogen or fuels and stores the CO2 of the process.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://pathwayenergy.com/" target="_blank" rel="noopener">https://pathwayenergy.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/pathway-energy/" target="_blank" rel="noopener">pathway-energy</a></td></tr>
@@ -35,6 +35,7 @@ Pathway Energy is a Houston-based developer of carbon-negative sustainable aviat
 
 ## History
 
+- **2026-11-28** — Method set to Biomass to hydrogen or fuels with CCS ([source](https://pathwayenergy.com/))
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active
 - **2026-05-01** — Status Active → Moderate

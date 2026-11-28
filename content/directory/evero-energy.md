@@ -7,7 +7,7 @@ url: "/directory/evero-energy/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Evero Energy: BECCS as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://evero.energy/"
 company_linkedin: "https://www.linkedin.com/company/everoenergy/"
 company_country: "United Kingdom"
@@ -16,6 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://evero.energy/" target="_blank" rel="noopener">https://evero.energy/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/everoenergy/" target="_blank" rel="noopener">everoenergy</a></td></tr>
@@ -34,6 +35,9 @@ Evero Energy (formerly Bioenergy Infrastructure Group) is a UK waste-wood-to-ene
 
 ## History
 
+- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://evero.energy/))
+- **2026-11-23** — News: Evero Energy Group Limited: An important update for the UK’s emerging greenhouse gas removal... ([source](https://www.linkedin.com/company/bioenergy-infrastructure-limited/#post-ca8e94a07f5f))
+- **2026-11-23** — News: Evero Energy: An important update for the UK’s emerging greenhouse gas removal industry. InBECCS... ([source](https://www.linkedin.com/company/everoenergy/#post-ca8e94a07f5f))
 - **2026-08-15** — Status Suspect → Active ([source](https://www.bioenergy-news.com/news/everos-inbeccs-project-becomes-uks-first-listed-carbon-removal-facility/))
 - **2026-07-29** — News: Evero Energy: Today weâre announcing that Frontier has raised an additional $915M for carbon… ([source](https://www.linkedin.com/company/bioenergy-infrastructure-limited/#post-e06a045ec830))
 - **2026-07-24** — News: Evero Files Planning Proposal For UK’s First BECCS Plant ([source](https://carbonherald.com/evero-files-planning-proposal-for-uks-first-beccs-plant/?utm_source=rss&utm_medium=rss&utm_campaign=evero-files-planning-proposal-for-uks-first-beccs-plant))

@@ -7,7 +7,7 @@ url: "/directory/milkywire/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Milkywire: CDR enabling technology, Sweden | Captain Drawdown"
-lastmod: "2026-11-10"
+lastmod: "2026-11-28"
 company_url: "https://www.milkywire.com"
 company_linkedin: "https://www.linkedin.com/company/milkywire/"
 company_country: "Sweden"
@@ -16,6 +16,7 @@ company_country: "Sweden"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.milkywire.com" target="_blank" rel="noopener">https://www.milkywire.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/milkywire/" target="_blank" rel="noopener">milkywire</a></td></tr>
@@ -34,6 +35,8 @@ Stockholm-based Milkywire is an impact platform that channels corporate funding 
 
 ## History
 
+- **2026-11-28** — Method set to Advisory and project development ([source](https://www.milkywire.com))
+- **2026-11-27** — News: Yama: A photo in front of Salesforce Tower for a carbon removal deal backed by Salesforce! YAMA… ([source](https://www.linkedin.com/company/yamacarbon/#post-bb216bc645fe))
 - **2026-11-10** — News: Carba: Great news to share for the Carba team! Carba earned the largest allocation in Milkywire's... ([source](https://www.linkedin.com/company/carbainc/#post-e128652c81e3))
 - **2026-11-05** — News: Cowboy Clean Fuels: Milkywire has completed a new round of Salesforce-backed pre-purchases of… ([source](https://www.linkedin.com/company/cowboy-clean-fuels/#post-1c801c54db7d))
 - **2026-11-02** — News: Pronoe: ### BREAKING NEWS ### PRONOE is thrilled to announce the signing of a catalytic, Salesforce ([source](https://www.linkedin.com/company/pronoe-earth/#post-83ad5055f2a2))
@@ -62,8 +65,6 @@ Stockholm-based Milkywire is an impact platform that channels corporate funding 
 - **2026-08-20** — News: Milkywire: Our campaign #report , over 100 pages, is out now: 31 million litres of ice stored… ([source](https://www.linkedin.com/company/milkywire/#post-f6eb4fcf3dc1))
 - **2026-08-15** — News: Releaf Earth: Congratulations to Releaf Earth (YC W19) , who has delivered their first carbon… ([source](https://www.linkedin.com/company/releaf-earth/#post-f73971fbce9b))
 - **2026-08-13** — News: Planboo: It’s here! Ithaka Institute 's peer-reviewed paper on Kon-Tiki kiln emissions is now… ([source](https://www.linkedin.com/company/planboo/#post-b0bc7a72e5b6))
-- **2026-08-12** — News: Milkywire: Water scarcity is quietly emptying mountain villages. As glaciers retreat, the meltwater ([source](https://www.linkedin.com/company/milkywire/#post-49b44c895e49))
-- **2026-07-26** — News: Karbonetiq: At Karbonetiq, we accelerate natural mineralization to deliver carbon removal that… ([source](https://www.linkedin.com/company/karbonetiq-inc/#post-fafc740674fd))
 
 ---
 

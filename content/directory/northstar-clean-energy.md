@@ -7,7 +7,7 @@ url: "/directory/northstar-clean-energy/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "NorthStar Clean Energy: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://northstarcleanenergy.com/"
 company_linkedin: "https://www.linkedin.com/company/northstarcleanenergy/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://northstarcleanenergy.com/" target="_blank" rel="noopener">https://northstarcleanenergy.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/northstarcleanenergy/" target="_blank" rel="noopener">northstarcleanenergy</a></td></tr>
@@ -34,6 +35,7 @@ NorthStar Clean Energy is a wholly owned unregulated subsidiary of CMS Energy (N
 
 ## History
 
+- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://northstarcleanenergy.com/))
 - **2026-09-15** — Status Moderate → Active ([source](https://tracxn.com/d/companies/northstarcleanenergy/__21wCHSYa3jZVH7X4S9fEwqmCdanhA4k1DbMbmjF2qQE))
 - **2026-06-15** — Status Active → Moderate ([source](https://tracxn.com/d/companies/northstarcleanenergy/__21wCHSYa3jZVH7X4S9fEwqmCdanhA4k1DbMbmjF2qQE))
 - **2026-05-01** — Status Moderate → Active ([source](https://tracxn.com/d/companies/northstarcleanenergy/__21wCHSYa3jZVH7X4S9fEwqmCdanhA4k1DbMbmjF2qQE))

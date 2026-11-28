@@ -7,7 +7,7 @@ url: "/directory/abatable/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Abatable: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-07"
+lastmod: "2026-11-28"
 company_url: "https://www.abatable.com/"
 company_linkedin: "https://www.linkedin.com/company/abatable/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.abatable.com/" target="_blank" rel="noopener">https://www.abatable.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/abatable/" target="_blank" rel="noopener">abatable</a></td></tr>
@@ -39,6 +39,7 @@ Abatable is a London-based carbon intelligence and procurement platform for the 
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.abatable.com/))
 - **2026-11-07** — News: Abatable: Total retirements in the voluntary carbon market have held at around 180mn tonnes a year... ([source](https://www.linkedin.com/company/abatable/#post-fec846b3fe5e))
 - **2026-10-01** — News: Abatable: The EU's Empowering Consumers for the Green Transition Directive came into force over… ([source](https://www.linkedin.com/company/abatable/#post-7381730c31e5))
 - **2026-09-21** — News: The carbon credits debate is finally shifting from 'whether' to invest to 'how' | BusinessGreen… ([source](https://www.businessgreen.com/opinion/4535998/carbon-credits-debate-finally-shifting-invest))

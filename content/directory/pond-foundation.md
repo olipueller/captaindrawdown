@@ -7,7 +7,7 @@ url: "/directory/pond-foundation/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Pond Foundation: CDR enabling technology, Switzerland | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.pond.foundation/"
 company_linkedin: "https://www.linkedin.com/company/my-carbon-zero/"
 company_country: "Switzerland"
@@ -17,7 +17,7 @@ company_country: "Switzerland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.pond.foundation/" target="_blank" rel="noopener">https://www.pond.foundation/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/my-carbon-zero/" target="_blank" rel="noopener">my-carbon-zero</a></td></tr>
@@ -36,6 +36,7 @@ The Pond Foundation is a Swiss-registered non-profit (founded 2021 by Scott Poyn
 
 ## History
 
+- **2026-11-28** — Method set to Advisory and project development ([source](https://www.pond.foundation/))
 - **2026-07-24** — News: Pond Foundation: We're proud to share a meaningful milestone in our climate work. Guardian Capital… ([source](https://www.linkedin.com/company/my-carbon-zero/#post-181fb3795854))
 - **2026-04-19** — Status Moderate → Active
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://www.pond.foundation/initiatives/my-carbon-zero))

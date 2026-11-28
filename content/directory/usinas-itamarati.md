@@ -7,7 +7,7 @@ url: "/directory/usinas-itamarati/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Usinas Itamarati: biochar as a side business, Brazil | Captain Drawdown"
-lastmod: "2026-11-05"
+lastmod: "2026-11-28"
 company_url: "https://www.uisa.com.br/"
 company_linkedin: "https://www.linkedin.com/company/uisa/"
 company_country: "Brazil"
@@ -17,7 +17,7 @@ company_country: "Brazil"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Brazil</td></tr>
   <tr><th>Website</th><td><a href="https://www.uisa.com.br/" target="_blank" rel="noopener">https://www.uisa.com.br/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/uisa/" target="_blank" rel="noopener">uisa</a></td></tr>
@@ -36,6 +36,7 @@ Usinas Itamarati S.A. (UISA) is a large Brazilian biorefinery in Nova Olímpia, 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.uisa.com.br/))
 - **2026-11-05** — News: Uisa BECCS project — 260k t/yr · beccs ([source](https://puro.earth/cdr-credit-suppliers/facilities/usinas-itamarati-s-a))
 - **2026-09-13** — News: Usinas Itamarati S.A. - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/usinas-itamarati-s-a/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/usinas-itamarati-s-a-196))

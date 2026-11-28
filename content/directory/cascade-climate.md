@@ -7,7 +7,7 @@ url: "/directory/cascade-climate/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
 seo_title: "Cascade Climate: enhanced weathering ecosystem company, United States | Captain Drawdown"
-lastmod: "2026-11-07"
+lastmod: "2026-11-28"
 company_url: "https://cascadeclimate.org/"
 company_linkedin: "https://www.linkedin.com/company/cascade-climate/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://cascadeclimate.org/" target="_blank" rel="noopener">https://cascadeclimate.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cascade-climate/" target="_blank" rel="noopener">cascade-climate</a></td></tr>
@@ -40,6 +40,7 @@ Cascade Climate is a philanthropically-backed US nonprofit (launched June 2023) 
 
 ## History
 
+- **2026-11-28** — Method set to Services and field building ([source](https://cascadeclimate.org/))
 - **2026-11-07** — News: ABREFEN ITMOS | Terradot ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7524529012992397312/))
 - **2026-11-01** — News: Cascade Climate: We’re launching an open call for research funding for carbon removals and… ([source](https://www.linkedin.com/company/cascade-climate/#post-8207a4d791d9))
 - **2026-10-26** — News: The effects of silicate mineral dissolution on seagrass functioning: Assessing olivine-based… ([source](https://cdrxiv.org/preprint/568))

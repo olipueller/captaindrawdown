@@ -7,7 +7,7 @@ url: "/directory/neustark/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Neustark: mineralization company, Switzerland | Captain Drawdown"
-lastmod: "2026-11-06"
+lastmod: "2026-11-28"
 company_url: "https://www.neustark.com"
 company_linkedin: "https://www.linkedin.com/company/neustark/"
 company_country: "Switzerland"
@@ -16,7 +16,7 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Mineralization (Other)</td></tr>
+  <tr><th>Method</th><td>Carbonation of waste and tailings<br><small>Reacts CO2 with industrial residues, slags, ashes or mine tailings in a plant or heap.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.neustark.com" target="_blank" rel="noopener">https://www.neustark.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/neustark/" target="_blank" rel="noopener">neustark</a></td></tr>
@@ -48,6 +48,9 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://www.neustark.com))
+- **2026-11-23** — News: Global CCU-Derived Carbon Materials Market 2026-2036 | Triple-Revenue Models Unlock Policy-Backed... ([source](https://www.globenewswire.com/news-release/2026/11/23/3408534/28124/en/global-ccu-derived-carbon-materials-market-2026-2036-triple-revenue-models-unlock-policy-backed-growth-in-batteries-construction-and-carbon-markets.html))
+- **2026-11-20** — News: The Swiss Carbon Removal Platform: Eine weitere CO2-Speicheranlage in Betrieb und dazu ein Novum... ([source](https://www.linkedin.com/company/swiss-carbon-removal-platform/#post-9b15e0c911a0))
 - **2026-11-06** — News: Bordet: Congratulations to Puro.earth supplier Neustark on its first CORC issuance. neustark has... ([source](https://www.linkedin.com/company/puro-co2-removal-marketplace/#post-4fe8899f13fd))
 - **2026-11-06** — News: Neustark: What does it take for a tonne of carbon removal ( #CDR ) to become a credit a buyer can... ([source](https://www.linkedin.com/company/neustark/#post-bdb9a2bc3f58))
 - **2026-11-05** — News: #carbonremoval #cdr #corcs #mineralization #builtenvironment #purostandard #neustark | Puro.earth ([source](https://www.linkedin.com/feed/update/urn:li:share:7524108474306269185/))

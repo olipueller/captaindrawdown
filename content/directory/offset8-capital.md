@@ -7,7 +7,7 @@ url: "/directory/offset8-capital/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Offset8 Capital: CDR enabling technology, United Arab Emirates | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://offset8capital.com/"
 company_linkedin: "https://www.linkedin.com/company/offset8-capital/"
 company_country: "United Arab Emirates"
@@ -17,7 +17,7 @@ company_country: "United Arab Emirates"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>United Arab Emirates</td></tr>
   <tr><th>Website</th><td><a href="https://offset8capital.com/" target="_blank" rel="noopener">https://offset8capital.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/offset8-capital/" target="_blank" rel="noopener">offset8-capital</a></td></tr>
@@ -36,6 +36,8 @@ Offset8 Capital is an Abu Dhabi-based proprietary asset management and emissions
 
 ## History
 
+- **2026-11-28** — Method set to Finance and investment ([source](https://offset8capital.com/))
+- **2026-11-26** — News: ABII, Ministry of Environment, Offset8 Capital, Puro.earth, and BlueLayer Advance Carbon… ([source](https://biochartoday.com/news/abii-ministry-of-environment-offset8-capital-puro-earth-and-bluelayer-advance-carbon-governance-and-pilot-projects-in-indonesia/?utm_source=bluesky&utm_medium=jetpack_social))
 - **2026-09-15** — Status Moderate → Active
 - **2026-08-20** — News: Offset8 Capital: Japan's Carbon Market In April 2026, the GX-ETS entered its mandatory compliance ([source](https://www.linkedin.com/company/offset8-capital/#post-b65aaa853b9b))
 - **2026-06-15** — Status Active → Moderate

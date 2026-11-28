@@ -7,7 +7,7 @@ url: "/directory/rubisco2/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "RubisCO2: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-09-23"
+lastmod: "2026-11-28"
 company_url: "https://rubisco2.com/"
 company_linkedin: "https://www.linkedin.com/company/rubisco2/"
 company_country: "Germany"
@@ -17,6 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://rubisco2.com/" target="_blank" rel="noopener">https://rubisco2.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/rubisco2/" target="_blank" rel="noopener">rubisco2</a></td></tr>
@@ -35,6 +36,7 @@ RubisCO2 is an early-stage startup founded by Pablo Navarro Maldonado that trans
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://rubisco2.com/))
 - **2026-09-23** — News: RubisCO2: ð2ð1⁄2 Today, president Claudia Sheinbaum Pardo , presented Mexico's strategy to turn… ([source](https://www.linkedin.com/company/rubisco2/#post-19fb9e4a2020))
 - **2026-08-16** — News: RubisCO2: ð2ð1⁄2 Today, president Claudia Sheinbaum Pardo , presented Mexico's strategy to turn… ([source](https://www.linkedin.com/company/rubisco2/#post-81e66e6c902e))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://climaccelerator.climate-kic.org/news/carbon-removal-climaccelerator-start-up-spotlight-rubisco2/))

@@ -7,7 +7,7 @@ url: "/directory/positive-biocarbon/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Positive Biocarbon: biochar as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://positivebiocarbon.com/gb/"
 company_linkedin: "https://www.linkedin.com/company/rectella-international-ltd-positive-biocarbon/"
 company_country: "United Kingdom"
@@ -16,6 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://positivebiocarbon.com/gb/" target="_blank" rel="noopener">https://positivebiocarbon.com/gb/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/rectella-international-ltd-positive-biocarbon/" target="_blank" rel="noopener">rectella-international-ltd-positive-biocarbon</a></td></tr>
@@ -34,6 +35,7 @@ Positive BioCarbon is a biochar brand launched in 2021 by Rectella International
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://positivebiocarbon.com/gb/))
 - **2026-09-15** — Status Active → Likely Dead ([source](https://positivebiocarbon.com/gb/))
 - **2026-05-01** — Status Moderate → Active ([source](https://positivebiocarbon.com/gb/))
 - **2026-04-19** — Classified as Biochar, side business, 🟡 Moderate ([source](https://positivebiocarbon.com/gb/))

@@ -7,7 +7,7 @@ url: "/directory/inspiratus-technologies-sa/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Inspiratus Technologies SA: biochar division, Belgium | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://inspiratus.tech/"
 company_linkedin: "https://www.linkedin.com/company/inspiratus-tech/"
 company_country: "Belgium"
@@ -16,7 +16,7 @@ company_country: "Belgium"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Website</th><td><a href="https://inspiratus.tech/" target="_blank" rel="noopener">https://inspiratus.tech/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/inspiratus-tech/" target="_blank" rel="noopener">inspiratus-tech</a></td></tr>
@@ -35,6 +35,7 @@ Inspiratus Technologies is a biochar-focused CDR subsidiary of the Belgian agrib
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://inspiratus.tech/))
 - **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://inspiratus.tech/))
 - **2026-04-19** — Merged a duplicate entry: Inspiratus Technology
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://inspiratus.tech/))

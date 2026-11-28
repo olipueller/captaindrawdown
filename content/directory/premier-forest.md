@@ -7,7 +7,7 @@ url: "/directory/premier-forest/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Premier Forest: biochar as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://premierforest.co.uk/"
 company_linkedin: "https://www.linkedin.com/company/premier-forest-products-ltd/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Biomass Carbon Removal</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://premierforest.co.uk/" target="_blank" rel="noopener">https://premierforest.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/premier-forest-products-ltd/" target="_blank" rel="noopener">premier-forest-products-ltd</a></td></tr>
@@ -39,6 +39,7 @@ Premier Forest Products is a Newport (South Wales) based timber importer, sawmil
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://premierforest.co.uk/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://premierforest.co.uk/))
 - **2026-04-19** — Status Moderate → Active ([source](https://www.regreener.earth/blog/the-5-best-biochar-carbon-credit-and-offset-projects-of-2026))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://puro.earth/CORC-co2-removal-certificate/biochar-corcs-from-premier-forest-wales-100136))

@@ -7,7 +7,7 @@ url: "/directory/radial-timber-australia/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Radial Timber Australia: biochar as a side business, Australia | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://radialtimbers.com.au/"
 company_country: "Australia"
 ---
@@ -16,7 +16,7 @@ company_country: "Australia"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://radialtimbers.com.au/" target="_blank" rel="noopener">https://radialtimbers.com.au/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -33,6 +33,7 @@ Radial Timber is a Victorian (Australia) hardwood timber company founded in 2001
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://radialtimbers.com.au/))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://radialtimbers.com.au/))
 - **2026-11-16** — Added to the directory ([source](https://www.cdr.fyi/supplier/radial-timber-australia))

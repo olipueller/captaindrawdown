@@ -7,7 +7,7 @@ url: "/directory/glanris/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Glanris: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.glanris.com/"
 company_linkedin: "https://www.linkedin.com/company/glanris/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.glanris.com/" target="_blank" rel="noopener">https://www.glanris.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/glanris/" target="_blank" rel="noopener">glanris</a></td></tr>
@@ -38,6 +39,7 @@ Glanris is a US clean-tech company based in Olive Branch, Mississippi that manuf
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.glanris.com/))
 - **2026-09-22** — News: Carbon Char Store: We are excited to share that Brian Reynolds , has joined subcommittee at the… ([source](https://www.linkedin.com/company/carbon-char-store/#post-e62accc79aad))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://www.glanris.com/blog/press-release-april2022))
 - **2026-06-15** — Status Active → Likely Dead ([source](https://www.glanris.com/blog/press-release-april2022))

@@ -7,7 +7,7 @@ url: "/directory/below2-inc/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "BELOW2 Inc.: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://below2.earth/"
 company_linkedin: "https://www.linkedin.com/company/below2/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://below2.earth/" target="_blank" rel="noopener">https://below2.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/below2/" target="_blank" rel="noopener">below2</a></td></tr>
@@ -35,6 +35,7 @@ BELOW2 Inc. is a San Francisco-based startup (with German founders) that operate
 
 ## History
 
+- **2026-11-28** — Method set to Registry and standard ([source](https://below2.earth/))
 - **2026-04-19** — Status Suspect → Active
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟠 Suspect ([source](https://below2.earth/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/below2-inc))

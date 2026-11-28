@@ -7,7 +7,7 @@ url: "/directory/onnu/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Onnu: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-27"
+lastmod: "2026-11-28"
 company_url: "https://www.onnu.com/"
 company_linkedin: "https://www.linkedin.com/company/onnuhq/"
 company_country: "United Kingdom"
@@ -16,6 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.onnu.com/" target="_blank" rel="noopener">https://www.onnu.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/onnuhq/" target="_blank" rel="noopener">onnuhq</a></td></tr>
@@ -34,6 +35,8 @@ Onnu is a UK-headquartered project developer and technology provider that builds
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.onnu.com/))
+- **2026-11-28** — News: Onnu: Canada has become the first national government to run a procurement process for permanent... ([source](https://www.linkedin.com/company/onnuhq/#post-698b18413ac4))
 - **2026-10-27** — News: Onnu: We’re pleased to announce that, following a rigorous validation of our CarboFlow technology… ([source](https://www.linkedin.com/company/onnuhq/#post-21cbe8dd2c30))
 - **2026-09-13** — News: Onnu: Another household name is backing biochar PayPal is continuing to build a diversified carbo ([source](https://www.linkedin.com/company/onnuhq/#post-cfca6d15d35a))
 - **2026-07-24** — News: Onnu: The US biochar market has tripled in value. The American Biochar Institute recently… ([source](https://www.linkedin.com/company/onnuhq/#post-d17820e631f4))

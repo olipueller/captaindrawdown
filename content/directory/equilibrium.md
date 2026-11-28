@@ -7,7 +7,7 @@ url: "/directory/equilibrium/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Equilibrium: biochar company, India | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://equilibriumearth.com/"
 company_linkedin: "https://www.linkedin.com/company/equilibrium-earth/"
 company_country: "India"
@@ -17,6 +17,7 @@ company_country: "India"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://equilibriumearth.com/" target="_blank" rel="noopener">https://equilibriumearth.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/equilibrium-earth/" target="_blank" rel="noopener">equilibrium-earth</a></td></tr>
@@ -49,6 +50,9 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://equilibriumearth.com/))
+- **2026-11-23** — News: Integrated assessment models overestimate carbon removal from enhanced weathering ([source](https://cdrxiv.org/preprint/501))
+- **2026-11-20** — News: Equilibrium Earth project — Biochar ([source](https://frontiertech.niti.gov.in/story/farms-being-restored-a-frontier-technology-for-carbon-removal-cleaner-agriculture-farmer-empowerment))
 - **2026-11-08** — News: Equilibrium: #1 globally in Biochar Carbon Removal deliveries A defining milestone for our... ([source](https://www.linkedin.com/company/equilibrium-earth/#post-ff623d3b2e28))
 - **2026-11-05** — News: Certified enclosures of the CO2 uptake per unit alkalinity in seawater equilibrium chemistry (a… ([source](https://doi.org/10.5281/zenodo.23848688))
 - **2026-11-05** — News: Research Progress in Channel-Selective Dealumination of Mordenite for Humid Direct Air Capture of… ([source](https://doi.org/10.54254/2755-2721/2026.38490))
@@ -76,9 +80,6 @@ Independently verified by carbon-credit registries:
 - **2026-08-01** — News: Altitude Carbon: India has the potential to become one of the world's most important biochar… ([source](https://www.linkedin.com/company/altitude-sustainable/#post-f4a3374c27af))
 - **2026-08-01** — News: Altitude Carbon Capture 2026, 965k Tonne Equilibrium Deal ([source](https://enkiai.com/carbon-capture/altitude-equilibrium-biochar-india/))
 - **2026-07-26** — News: A framework for understanding efficiency losses of Ocean Alkalinity Enhancement ([source](https://cdrxiv.org/preprint/517))
-- **2026-07-25** — News: Altitude Carbon: We're partnering with Equilibrium in India for 180.000t CDRs. Thanks to all our… ([source](https://www.linkedin.com/company/altitude-sustainable/#post-7f572fa1583f))
-- **2026-07-25** — News: Kairos Carbon: Happy to announce that I've published more research from my PhD which is available… ([source](https://www.linkedin.com/company/kairos-carbon/#post-f4f5824ddc1f))
-- **2026-07-19** — News: River alkalinity enhancement for scalable and energy-efficient geochemical carbon dioxide removal… ([source](https://doi.org/10.70212/cdrxiv.2026539.v1))
 
 ---
 

@@ -7,7 +7,7 @@ url: "/directory/mati/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
 seo_title: "Mati: enhanced weathering company, United States | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://www.mati.earth/"
 company_linkedin: "https://www.linkedin.com/company/maticarbonremovals/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.mati.earth/" target="_blank" rel="noopener">https://www.mati.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/maticarbonremovals/" target="_blank" rel="noopener">maticarbonremovals</a></td></tr>
@@ -43,6 +43,9 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://www.mati.earth/))
+- **2026-11-26** — News: Enhanced rock weathering for improved smallholder farmer welfare: An at-scale case study for rice... ([source](https://cdrxiv.org/preprint/483))
+- **2026-11-26** — News: Increased yields for smallholder farmers from enhanced rock weathering ([source](https://cdrxiv.org/preprint/502))
 - **2026-11-19** — News: MATI-Associate – HR Compliance &amp; Payroll | Mati Carbon ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7529116776316551168/))
 - **2026-11-19** — News: MATI-Senior Accountant – Accounts &amp; Finance | Mati Carbon ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7529120241797488640/))
 - **2026-11-19** — News: Rock Flour Company: Europe has taken a concrete step towards certifying enhanced rock weathering... ([source](https://www.linkedin.com/company/rockflourcompany/#post-5eeea27f9697))

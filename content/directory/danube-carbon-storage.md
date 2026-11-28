@@ -7,7 +7,7 @@ url: "/directory/danube-carbon-storage/"
 pathway: "BECCS"
 liveliness: "🟡 Moderate"
 seo_title: "Danube Carbon Storage: BECCS company, Hungary | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://danubecarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/danube-carbon/"
 company_country: "Hungary"
@@ -16,7 +16,7 @@ company_country: "Hungary"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Fermentation CO2 with storage<br><small>Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</small></td></tr>
   <tr><th>Country</th><td>Hungary</td></tr>
   <tr><th>Website</th><td><a href="https://danubecarbon.com/" target="_blank" rel="noopener">https://danubecarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/danube-carbon/" target="_blank" rel="noopener">danube-carbon</a></td></tr>
@@ -35,6 +35,7 @@ Danube Carbon Storage is a Budapest-based project developer formed to create lar
 
 ## History
 
+- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://danubecarbon.com/))
 - **2026-08-15** — Status Active → Moderate
 - **2026-05-11** — Status Moderate → Active
 - **2026-05-10** — News: Danube Carbon Storage joins the Negative Emissions Platform Danube Carbon Storage has joined the Ne ([source](https://x.com/CaptainDrawdown/status/2053398220026380327))

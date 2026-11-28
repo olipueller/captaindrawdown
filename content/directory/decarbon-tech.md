@@ -7,7 +7,7 @@ url: "/directory/decarbon-tech/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "DeCarbon Tech: direct air capture company, China | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.de-carbon.com.cn/en"
 company_linkedin: "https://www.linkedin.com/company/decarbon-tech/"
 company_country: "China"
@@ -17,7 +17,7 @@ company_country: "China"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Website</th><td><a href="https://www.de-carbon.com.cn/en" target="_blank" rel="noopener">https://www.de-carbon.com.cn/en</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/decarbon-tech/" target="_blank" rel="noopener">decarbon-tech</a></td></tr>
@@ -36,6 +36,8 @@ DeCarbon Tech is a climate governance company focused on new-generation CO2 capt
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.de-carbon.com.cn/en))
+- **2026-11-20** — News: GreenChar Climate Solutions: Isometric has signed its first project developers in China, providing... ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-304decc0732f))
 - **2026-09-17** — News: GreenChar Climate Solutions: Isometric has signed its first project developers in China, providing… ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-f29efe144e74))
 - **2026-09-02** — News: DeCarbon Tech: PROJECT LICHUN | FROM AIR TO VALUE Capturing COâ from the air is only the starting ([source](https://www.linkedin.com/company/decarbon-tech/#post-c2c8058641e0))
 - **2026-08-25** — News: DeCarbon Technology: Isometric has signed its first project developers in China, providing the… ([source](https://www.linkedin.com/company/decarbon-tech/#post-fb194392fed1))

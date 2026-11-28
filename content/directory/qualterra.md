@@ -7,7 +7,7 @@ url: "/directory/qualterra/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Qualterra: biochar company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.qualterraag.com/"
 company_linkedin: "https://www.linkedin.com/company/qualterra/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.qualterraag.com/" target="_blank" rel="noopener">https://www.qualterraag.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/qualterra/" target="_blank" rel="noopener">qualterra</a></td></tr>
@@ -35,6 +36,7 @@ Qualterra is a Washington State-based agricultural technology company that produ
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.qualterraag.com/))
 - **2026-09-15** — News: Qualterra: ð± Weâre thrilled to share that Qualterra and Plantd have joined forces to advance a ([source](https://www.linkedin.com/company/qualterra/#post-55a5ba9b385c))
 - **2026-09-15** — Status Suspect → Active ([source](https://www.qualterraag.com/what-we-do/biomass-processing-and-biochar-production/))
 - **2026-08-16** — News: Qualterra: We’re thrilled to share that Qualterra and Plantd have joined forces to advance a true ([source](https://www.linkedin.com/company/nuphyplants/#post-aa67391de600))

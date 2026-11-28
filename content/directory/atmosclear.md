@@ -7,7 +7,7 @@ url: "/directory/atmosclear/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "AtmosClear: BECCS division, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://atmosclear.earth/"
 company_linkedin: "https://www.linkedin.com/company/atmosclearearth/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://atmosclear.earth/" target="_blank" rel="noopener">https://atmosclear.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/atmosclearearth/" target="_blank" rel="noopener">atmosclearearth</a></td></tr>
@@ -34,6 +35,7 @@ AtmosClear BR, LLC is a portfolio company of Houston-based Fidelis New Energy de
 
 ## History
 
+- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://atmosclear.earth/))
 - **2026-11-10** — News: Buy carbon removal like a hyperscaler buys power ([source](https://thecarbonlowdown.substack.com/p/buy-carbon-removal-like-a-hyperscaler))
 - **2026-09-19** — News: Fidelis: Weâre thrilled to announce that AtmosClear BR, LLC has partnered with ExxonMobil for CO2 ([source](https://www.linkedin.com/company/fidelisenergy/#post-ffcff4aa994b))
 - **2026-08-15** — News: Fidelis: We’re thrilled to announce that AtmosClear BR, LLC has partnered with ExxonMobil for CO2… ([source](https://www.linkedin.com/company/fidelisenergy/#post-2a044b74c6f7))

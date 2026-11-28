@@ -7,7 +7,7 @@ url: "/directory/pca/"
 pathway: "BECCS"
 liveliness: "🟡 Moderate"
 seo_title: "PCA: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.packagingcorp.com"
 company_country: "United States"
 ---
@@ -15,7 +15,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Pulp and paper with CCS<br><small>Captures biogenic CO2 at pulp or paper mills and stores it.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.packagingcorp.com" target="_blank" rel="noopener">https://www.packagingcorp.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -32,6 +32,7 @@ Packaging Corporation of America is a large NYSE-listed U.S. maker of containerb
 
 ## History
 
+- **2026-11-28** — Method set to Pulp and paper with CCS ([source](https://www.packagingcorp.com))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://www.packagingdive.com/news/packaging-corporation-america-sustainability-carbon-capture-technology/758576/))
 - **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://www.packagingcorp.com/filebin/pdf/ResponsibilityReports/PCA_2022_Responsibility_Report.pdf))

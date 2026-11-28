@@ -7,7 +7,7 @@ url: "/directory/climeco/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "ClimeCo: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.climeco.com/"
 company_linkedin: "https://www.linkedin.com/company/climeco/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.climeco.com/" target="_blank" rel="noopener">https://www.climeco.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/climeco/" target="_blank" rel="noopener">climeco</a></td></tr>
@@ -36,6 +36,7 @@ ClimeCo is a US-based global sustainability and decarbonization solutions firm p
 
 ## History
 
+- **2026-11-28** — Method set to Advisory and project development ([source](https://www.climeco.com/))
 - **2026-09-15** — Status Moderate → Active
 - **2026-09-02** — News: Gold Standard: Hard-to-abate sectors need real action today, not just 2050 targets We are seeing… ([source](https://www.linkedin.com/company/gold-standard/#post-981c9cca2bfb))
 - **2026-08-27** — News: ClimeCo: ClimeCo and Marsoft Global Carbon Solutions are excited to announce the first issuance of… ([source](https://www.linkedin.com/company/climeco/#post-c31d924ad087))

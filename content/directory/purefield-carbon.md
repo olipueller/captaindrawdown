@@ -7,7 +7,7 @@ url: "/directory/purefield-carbon/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "PureField Carbon: BECCS division, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.purefield.com/"
 company_linkedin: "https://www.linkedin.com/company/purefield-ingredients/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Fermentation CO2 with storage<br><small>Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.purefield.com/" target="_blank" rel="noopener">https://www.purefield.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/purefield-ingredients/" target="_blank" rel="noopener">purefield-ingredients</a></td></tr>
@@ -35,6 +35,7 @@ PureField Carbon Capture, LLC is a subsidiary of PureField Ingredients authorize
 
 ## History
 
+- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://www.purefield.com/))
 - **2026-08-01** — News: PureField Carbon: The results are in: injection is successful, and carbon is now being safely… ([source](https://www.linkedin.com/company/purefield-ingredients/#post-88e1ca766755))
 - **2026-08-01** — News: PureField Carbon: Yesterday, PureField Ingredients celebrated the launch of our carbon capture and… ([source](https://www.linkedin.com/company/purefield-ingredients/#post-d19f18d9cc8e))
 - **2026-07-15** — Status Moderate → Active

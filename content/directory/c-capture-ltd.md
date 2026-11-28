@@ -7,7 +7,7 @@ url: "/directory/c-capture-ltd/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "C-Capture Ltd: BECCS company, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://c-capture.co.uk/"
 company_linkedin: "https://www.linkedin.com/company/c-capture-ltd-university-of-leeds/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://c-capture.co.uk/" target="_blank" rel="noopener">https://c-capture.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/c-capture-ltd-university-of-leeds/" target="_blank" rel="noopener">c-capture-ltd-university-of-leeds</a></td></tr>
@@ -36,6 +36,7 @@ C-Capture is a 2009 University of Leeds spinout based in Leeds, UK, developing a
 
 ## History
 
+- **2026-11-28** — Method set to Capture technology and project development ([source](https://c-capture.co.uk/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active

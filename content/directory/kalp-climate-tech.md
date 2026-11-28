@@ -7,7 +7,7 @@ url: "/directory/kalp-climate-tech/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Kalp Climate Tech: biochar company, India | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.krishecarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/krishe-carbon/"
 company_country: "India"
@@ -16,7 +16,7 @@ company_country: "India"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://www.krishecarbon.com/" target="_blank" rel="noopener">https://www.krishecarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/krishe-carbon/" target="_blank" rel="noopener">krishe-carbon</a></td></tr>
@@ -35,6 +35,7 @@ Kalp Climate Tech (operating as KriSHE Carbon) is an India-based biochar CDR sup
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://www.krishecarbon.com/))
 - **2026-09-20** — News: Kalp Climate Tech: In June we showed up on a global list. AlliedOffsets named us among the top… ([source](https://www.linkedin.com/company/krishe-carbon/#post-a848c547ba0c))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.krishecarbon.com/))
 - **2026-04-19** — Status Moderate → Active

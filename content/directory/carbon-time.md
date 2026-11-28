@@ -7,7 +7,7 @@ url: "/directory/carbon-time/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
 seo_title: "Carbon Time: ocean CDR company, France | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbon-time.com/"
 company_linkedin: "https://www.linkedin.com/company/carbon-time/"
 company_country: "France"
@@ -17,7 +17,7 @@ company_country: "France"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Ocean Alkalinity Enhancement</td></tr>
+  <tr><th>Method</th><td>Ocean alkalinity enhancement<br><small>Adds alkaline minerals or solutions directly to seawater or the coast.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbon-time.com/" target="_blank" rel="noopener">https://www.carbon-time.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-time/" target="_blank" rel="noopener">carbon-time</a></td></tr>
@@ -40,6 +40,7 @@ Carbon Time is a Paris-based startup founded in 2021 and led by Ivan Communod th
 
 ## History
 
+- **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://www.carbon-time.com/))
 - **2026-05-01** — Status Moderate → Active ([source](https://tracxn.com/d/companies/carbon-time/__17zs-noFXGmUi1E9rKCypx2b_9Mo8-kdJdKqSYefPb8))
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://www.carbon-time.com/))
 - **2026-04-19** — Status Moderate → Active ([source](https://tracxn.com/d/companies/carbon-time/__17zs-noFXGmUi1E9rKCypx2b_9Mo8-kdJdKqSYefPb8))

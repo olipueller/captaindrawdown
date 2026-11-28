@@ -7,7 +7,7 @@ url: "/directory/soletair-power/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Soletair Power: direct air capture company, Finland | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.soletairpower.fi/"
 company_linkedin: "https://www.linkedin.com/company/soletair/"
 company_country: "Finland"
@@ -17,7 +17,7 @@ company_country: "Finland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Finland</td></tr>
   <tr><th>Website</th><td><a href="https://www.soletairpower.fi/" target="_blank" rel="noopener">https://www.soletairpower.fi/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/soletair/" target="_blank" rel="noopener">soletair</a></td></tr>
@@ -36,6 +36,8 @@ Soletair Power is a Finnish direct air capture company (founded 2016, HQ Lappeen
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.soletairpower.fi/))
+- **2026-11-26** — News: Soletair Power: We won't get to net zero by reductions alone. We also need industry players… ([source](https://www.linkedin.com/company/soletair/#post-f7cfc2db5de0))
 - **2026-10-18** — News: Soletair Power: EN FANTASTISK GRAND OPENING I går indviede vi verdens første CO2-fangstanlæg i en ([source](https://www.linkedin.com/company/soletair/#post-05e8258d3cbe))
 - **2026-10-11** — News: Dotz Nano: From lab to commercial reality. We just signed a 2-year supply agreement with Soletair ([source](https://www.linkedin.com/company/dotznano/#post-e54861e20334))
 - **2026-09-25** — News: 「ネガティブエミッション技術市場規模、成長と動向分析レポート 2026-2033年」の市場調査レポート出版・販売開始のご案内 | 株式会社SEMABIZのプレスリリース ([source](https://www.dreamnews.jp/press/0000363578))

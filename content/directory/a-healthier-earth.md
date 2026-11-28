@@ -7,7 +7,7 @@ url: "/directory/a-healthier-earth/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "A Healthier Earth: biochar division, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-04"
+lastmod: "2026-11-28"
 company_url: "https://ahealthierearth.com"
 company_linkedin: "https://www.linkedin.com/company/ahealthierearth/"
 company_country: "United Kingdom"
@@ -17,6 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://ahealthierearth.com" target="_blank" rel="noopener">https://ahealthierearth.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ahealthierearth/" target="_blank" rel="noopener">ahealthierearth</a></td></tr>
@@ -39,6 +40,7 @@ A Healthier Earth (AHE) is the UK climate-tech R&D subsidiary of Pure Data Centr
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://ahealthierearth.com))
 - **2026-11-04** — News: Pure DC Unveils ~$2Billion Financing Framework to Scale Its Differentiated Pan-European & Middle… ([source](https://www.globenewswire.com/news-release/2026/11/04/3395084/0/en/pure-dc-unveils-2billion-financing-framework-to-scale-its-differentiated-pan-european-middle-east-cloud-ai-infrastructure-platform.html))
 - **2026-08-29** — News: A Healthier Earth: Most climate solutions don't need a breakthrough... they need a market. That's… ([source](https://www.linkedin.com/company/ahealthierearth/#post-87736ce11ddb))
 - **2026-08-02** — News: NoviqTech Subsidiary Coralia and A Healthier Earth Partner on Offtake Agreement and Research Pact… ([source](https://biochartoday.com/news/noviqtech-subsidiary-coralia-and-a-healthier-earth-partner-on-offtake-agreement-and-research-pact-for-great-barrier-reef-project/))

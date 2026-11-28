@@ -7,7 +7,7 @@ url: "/directory/toshiba-ess/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Toshiba ESS: BECCS as a side business, Japan | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.global.toshiba/ww/products-solutions/energy.html"
 company_linkedin: "https://www.linkedin.com/company/toshiba-corporation/"
 company_country: "Japan"
@@ -16,6 +16,7 @@ company_country: "Japan"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
   <tr><th>Country</th><td>Japan</td></tr>
   <tr><th>Website</th><td><a href="https://www.global.toshiba/ww/products-solutions/energy.html" target="_blank" rel="noopener">https://www.global.toshiba/ww/products-solutions/energy.html</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/toshiba-corporation/" target="_blank" rel="noopener">toshiba-corporation</a></td></tr>
@@ -34,6 +35,7 @@ Toshiba Energy Systems & Solutions (Toshiba ESS) is the energy-systems arm of To
 
 ## History
 
+- **2026-11-28** — Method set to Capture technology and project development ([source](https://www.global.toshiba/ww/products-solutions/energy.html))
 - **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://www.global.toshiba/ww/news/energy/2020/10/news-20201031-01.html))
 - **2026-04-19** — Classified as BECCS, division, 🟢 Active ([source](https://www.global.toshiba/ww/news/energy/2020/10/news-20201031-01.html))
 - **2026-04-18** — Classified as BECCS, division, 🟡 Moderate ([source](https://www.global.toshiba/ww/news/energy/2020/10/news-20201031-01.html))

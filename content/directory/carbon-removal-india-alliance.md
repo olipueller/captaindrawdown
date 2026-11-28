@@ -7,7 +7,7 @@ url: "/directory/carbon-removal-india-alliance/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Carbon Removal India Alliance: CDR enabling technology, India | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.cria.earth/"
 company_linkedin: "https://www.linkedin.com/company/cria-earth/"
 company_country: "India"
@@ -17,7 +17,7 @@ company_country: "India"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://www.cria.earth/" target="_blank" rel="noopener">https://www.cria.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cria-earth/" target="_blank" rel="noopener">cria-earth</a></td></tr>
@@ -36,6 +36,8 @@ The Carbon Removal India Alliance (CRIA) is a non-partisan membership organisati
 
 ## History
 
+- **2026-11-28** — Method set to Research and field building ([source](https://www.cria.earth/))
+- **2026-11-24** — News: Carbon Removal India Alliance: India’s Fertiliser Control Order now formally recognises biochar… ([source](https://www.linkedin.com/company/cria-earth/#post-4c7ea74e9a5e))
 - **2026-09-25** — News: Carbon Removal India Alliance: ð®ð3 Indiaâs Top Carbon Removal Suppliers ð®ð3 As durable… ([source](https://www.linkedin.com/company/cria-earth/#post-503ebe639179))
 - **2026-08-21** — News: Carbon Removal India Alliance: We welcome the Union Cabinet’s approval of the ₹23,731 crore… ([source](https://www.linkedin.com/company/cria-earth/#post-07964e42db42))
 - **2026-08-15** — Status Moderate → Active

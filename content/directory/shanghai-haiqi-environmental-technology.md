@@ -7,7 +7,7 @@ url: "/directory/shanghai-haiqi-environmental-technology/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Shanghai HaiQi Environmental Technology: biochar as a side business, China | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.haiqienvtech.com/"
 company_linkedin: "https://www.linkedin.com/company/haiqigroup/"
 company_country: "China"
@@ -17,7 +17,7 @@ company_country: "China"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Website</th><td><a href="https://www.haiqienvtech.com/" target="_blank" rel="noopener">https://www.haiqienvtech.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/haiqigroup/" target="_blank" rel="noopener">haiqigroup</a></td></tr>
@@ -36,6 +36,7 @@ Shanghai Haiqi Environmental Protection Technology is a Chinese biomass gasifica
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.haiqienvtech.com/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.haiqienvtech.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.haiqienvtech.com/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/shanghai-haiqi))

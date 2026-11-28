@@ -7,7 +7,7 @@ url: "/directory/alto/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Alto: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.altoingredients.com/"
 company_linkedin: "https://www.linkedin.com/company/alto-ingredients/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Fermentation CO2 with storage<br><small>Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.altoingredients.com/" target="_blank" rel="noopener">https://www.altoingredients.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/alto-ingredients/" target="_blank" rel="noopener">alto-ingredients</a></td></tr>
@@ -34,6 +35,7 @@ Alto Ingredients (NASDAQ: ALTO), formerly Pacific Ethanol, is a U.S. producer of
 
 ## History
 
+- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://www.altoingredients.com/))
 - **2026-11-07** — News: California’s first carbon capture project shot down in court in setback for climate policy - Palo... ([source](https://www.paloaltoonline.com/calmatters/2026/11/05/californias-first-carbon-capture-project-shot-down-in-court-in-setback-for-climate-policy/))
 - **2026-08-22** — News: CARBOLIVA SLU: ¡Que suene la fanfarria! Hoy podemos decirlo en alto: - Primer biochar español… ([source](https://www.linkedin.com/company/carboliva-biocarb%c3%b3n-sostenible/#post-a3ca5c7fe524))
 - **2026-08-08** — News: CARBOLIVA SLU: ð Â¡Que suene la fanfarria! Hoy podemos decirlo en alto: - Primer biochar… ([source](https://www.linkedin.com/company/carboliva-biocarb%c3%b3n-sostenible/#post-c8ee202c91ca))

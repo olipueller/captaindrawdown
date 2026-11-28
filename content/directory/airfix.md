@@ -7,7 +7,7 @@ url: "/directory/airfix/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Airfix: BECCS division, Switzerland | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.airfixcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/airfixcarbon/"
 company_country: "Switzerland"
@@ -16,6 +16,7 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.airfixcarbon.com/" target="_blank" rel="noopener">https://www.airfixcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/airfixcarbon/" target="_blank" rel="noopener">airfixcarbon</a></td></tr>
@@ -34,6 +35,7 @@ Airfix is a Swiss subsidiary of climate consultancy South Pole, backed by the Mi
 
 ## History
 
+- **2026-11-28** — Method set to Capture technology and project development ([source](https://www.airfixcarbon.com/))
 - **2026-09-05** — News: Regionalwerke AG Baden: Switzerland’s BECCS industry has officially gone commercial. Airfix… ([source](https://www.linkedin.com/company/regionalwerke-ag-baden/#post-74f636e824fe))
 - **2026-09-05** — News: Airfix: Switzerland's first commercial BECCS chain hits operation! Switzerland’s Climate and… ([source](https://www.linkedin.com/company/airfixcarbon/#post-0bf4c9b0cd1d))
 - **2026-09-02** — News: Switzerland Marks Commercial BECCS Debut With First CO2 Shipment To Denmark ([source](https://carbonherald.com/switzerland-marks-commercial-beccs-debut-with-first-co2-shipment-to-denmark/?utm_source=rss&utm_medium=rss&utm_campaign=switzerland-marks-commercial-beccs-debut-with-first-co2-shipment-to-denmark))

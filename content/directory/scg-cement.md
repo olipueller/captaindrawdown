@@ -7,7 +7,7 @@ url: "/directory/scg-cement/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "SCG Cement: biochar as a side business, Thailand | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://scginternational.com/products/scg-construction-technology/scg-low-carbon-cement/"
 company_linkedin: "https://www.linkedin.com/company/scg-international/"
 company_country: "Thailand"
@@ -17,7 +17,7 @@ company_country: "Thailand"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Thailand</td></tr>
   <tr><th>Website</th><td><a href="https://scginternational.com/products/scg-construction-technology/scg-low-carbon-cement/" target="_blank" rel="noopener">https://scginternational.com/products/scg-construction-technology/scg-low-carbon-cement/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/scg-international/" target="_blank" rel="noopener">scg-international</a></td></tr>
@@ -45,6 +45,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://scginternational.com/products/scg-construction-technology/scg-low-carbon-cement/))
 - **2026-08-16** — News: Towing: TOWING Co., Ltd. and SCG Cement have partnered to produce microbially enriched biochar in… ([source](https://www.linkedin.com/company/towing-co-ltd/#post-d08c11d37a8b))
 - **2026-05-01** — Status Moderate → Active
 - **2026-05-01** — Status Active → Moderate

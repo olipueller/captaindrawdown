@@ -4,10 +4,10 @@ layout: "single"
 type: "directory"
 description: "Develops the ZEUS liquid-solvent carbon capture process for DAC, flue gas, and biogas upgrading, with room-temperature CO2 release that avoids the steam/heat penalty of conventional amine systems."
 url: "/directory/hovyu/"
-pathway: "DAC"
+pathway: "BECCS"
 liveliness: "🟢 Active"
-seo_title: "Hovyu: direct air capture company, Netherlands | Captain Drawdown"
-lastmod: "2026-11-15"
+seo_title: "Hovyu: BECCS company, Netherlands | Captain Drawdown"
+lastmod: "2026-11-28"
 company_url: "https://hovyu.com/"
 company_linkedin: "https://www.linkedin.com/company/hovyu-bv/"
 company_country: "Netherlands"
@@ -15,9 +15,9 @@ company_country: "Netherlands"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>DAC (Liquid Solvent)</td></tr>
+  <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Secondary pathways</th><td>Enabling Tech, DAC</td></tr>
+  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://hovyu.com/" target="_blank" rel="noopener">https://hovyu.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/hovyu-bv/" target="_blank" rel="noopener">hovyu-bv</a></td></tr>
@@ -36,6 +36,7 @@ Hovyu is a small Netherlands-based carbon capture engineering firm developing th
 
 ## History
 
+- **2026-11-28** — Pathway changed from DAC to BECCS; Method set to Capture technology and project development ([source](https://hovyu.com/))
 - **2026-08-30** — News: Hovyu: Looking forward to a nice collaboration in this interesting project where we will… ([source](https://www.linkedin.com/company/hovyu-bv/#post-656b5276f998))
 - **2026-07-25** — News: Hovyu: Looking forward to a nice collaboration in this interesting project where we will… ([source](https://www.linkedin.com/company/hovyu-bv/#post-2dc12836f156))
 - **2026-05-01** — Status Moderate → Active ([source](https://pitchbook.com/profiles/company/501256-54))

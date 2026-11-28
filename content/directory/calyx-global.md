@@ -7,7 +7,7 @@ url: "/directory/calyx-global/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Calyx Global: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-06"
+lastmod: "2026-11-28"
 company_url: "https://calyxglobal.com/"
 company_linkedin: "https://www.linkedin.com/company/calyx-global/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Rating and insurance<br><small>Rates removal projects or insures their delivery.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://calyxglobal.com/" target="_blank" rel="noopener">https://calyxglobal.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/calyx-global/" target="_blank" rel="noopener">calyx-global</a></td></tr>
@@ -35,6 +35,7 @@ Calyx Global is an independent carbon credit ratings agency for the voluntary ca
 
 ## History
 
+- **2026-11-28** — Method set to Rating and insurance ([source](https://calyxglobal.com/))
 - **2026-11-06** — News: Calyx Global: As of today, Calyx Global officially applied for recognition under the EU’s ESG... ([source](https://www.linkedin.com/company/calyx-global/#post-68bedf7c6bd8))
 - **2026-10-07** — News: Wongphai Co.,Ltd: Third-party carbon ratings help credit buyers decide which projects to fund or… ([source](https://www.linkedin.com/company/wongphai/#post-2b42461a2a19))
 - **2026-09-24** — News: Calyx Global: We said we would reconsider our approach if the market changed. And it has. With the… ([source](https://www.linkedin.com/company/calyx-global/#post-8b0acff8bb2d))

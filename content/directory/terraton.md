@@ -7,7 +7,7 @@ url: "/directory/terraton/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Terraton: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-03"
+lastmod: "2026-11-28"
 company_url: "https://terraton.ai/"
 company_linkedin: "https://www.linkedin.com/company/terraton/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://terraton.ai/" target="_blank" rel="noopener">https://terraton.ai/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/terraton/" target="_blank" rel="noopener">terraton</a></td></tr>
@@ -45,6 +45,8 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Services and field building ([source](https://terraton.ai/))
+- **2026-11-27** — News: Offstream: Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal... ([source](https://www.linkedin.com/company/useoffstream/#post-b19f0a7b7d90))
 - **2026-11-03** — News: Terraton: Big news: Isometric has issued Terraton’s first carbon removal credits, from our facility ([source](https://www.linkedin.com/company/terraton/#post-7f7eb454f249))
 - **2026-10-26** — News: Offstream: Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal… ([source](https://www.linkedin.com/company/useoffstream/#post-208cf8b9f2c3))
 - **2026-10-23** — News: Terraton Issues First Verified Biochar Carbon Removal Credits And Signs Agreements Covering Up To… ([source](https://www.ccarbon.info/news/terraton-issues-first-verified-biochar-carbon-removal-credits-and-signs-agreements-covering-up-to-97240-tonnes/))
@@ -73,7 +75,6 @@ Independently verified by carbon-credit registries:
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/terraton-industrial))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/terraton-industrial))
 - **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://terraton.ai/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

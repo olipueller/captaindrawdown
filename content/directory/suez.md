@@ -7,7 +7,7 @@ url: "/directory/suez/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "SUEZ: BECCS as a side business, France | Captain Drawdown"
-lastmod: "2026-10-12"
+lastmod: "2026-11-28"
 company_url: "https://www.suez.com/en"
 company_linkedin: "https://www.linkedin.com/company/suez/"
 company_country: "France"
@@ -17,6 +17,7 @@ company_country: "France"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Waste-to-energy with CCS<br><small>Captures CO2 at waste incinerators; the biogenic share counts as removal.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.suez.com/en" target="_blank" rel="noopener">https://www.suez.com/en</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/suez/" target="_blank" rel="noopener">suez</a></td></tr>
@@ -35,6 +36,7 @@ Its UK arm is pursuing BECCS retrofits at Teesside energy-from-waste plants (Hav
 
 ## History
 
+- **2026-11-28** — Method set to Waste-to-energy with CCS ([source](https://www.suez.com/en))
 - **2026-10-12** — News: Biochar Market Size, Share, Trends, Competitive Landscape, Regional Analysis and Forecast 2026–2035 ([source](https://www.marketbusinessinsights.com/biochar-market))
 - **2026-07-30** — News: Mini Green Power: https://lnkd.in/e67HQM-k Mini Green Power en liquidation après la rupture d'un… ([source](https://www.linkedin.com/company/mini-green-power/#post-15c069245261))
 - **2026-07-23** — News: Mini Green Power: https://lnkd.in/e67HQM-k Mini Green Power en liquidation aprÃ ̈s la rupture d'un… ([source](https://www.linkedin.com/company/mini-green-power/#post-4d43ec8bd315))

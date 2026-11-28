@@ -7,7 +7,7 @@ url: "/directory/recap/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Recap: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-10"
+lastmod: "2026-11-28"
 company_url: "https://www.recapcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/recap-carbon/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.recapcarbon.com/" target="_blank" rel="noopener">https://www.recapcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/recap-carbon/" target="_blank" rel="noopener">recap-carbon</a></td></tr>
@@ -35,6 +35,9 @@ reCap Carbon Inc. is a US-based climate-tech company that converts municipal yar
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.recapcarbon.com/))
+- **2026-11-26** — News: EU Energy & Climate Policy Update | No. 77 - Publyon ([source](https://publyon.com/eu-energy-climate-policy-update-no-77/))
+- **2026-11-20** — News: Recap: Today was the final decommission of our 2nd Generation yardwaste-to-biochar pyrolysis pilot... ([source](https://www.linkedin.com/company/recap-carbon/#post-d41e080a66f3))
 - **2026-11-10** — News: Durable CDR Market Recap: October 2026 — Key Deals &amp; Trends ([source](https://www.cdr.fyi/blog/cdr-monthly-recap-october-2026))
 - **2026-10-19** — News: Recap: Today was the final decommission of our 2nd Generation yardwaste-to-biochar pyrolysis pilot… ([source](https://www.linkedin.com/company/recap-carbon/#post-73cc17c3afa3))
 - **2026-10-06** — News: Durable CDR Market Recap: September 2026 — Key Deals &amp; Trends ([source](https://www.cdr.fyi/blog/cdr-monthly-recap-september-2026))

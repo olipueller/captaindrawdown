@@ -7,7 +7,7 @@ url: "/directory/regeniam/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Regeniam: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://regeniamco.com/"
 company_linkedin: "https://www.linkedin.com/company/regeniamcompanies/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://regeniamco.com/" target="_blank" rel="noopener">https://regeniamco.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/regeniamcompanies/" target="_blank" rel="noopener">regeniamcompanies</a></td></tr>
@@ -36,6 +36,7 @@ Regeniam is a US-based private advisory and asset management firm focused on nat
 
 ## History
 
+- **2026-11-28** — Method set to Finance and investment ([source](https://regeniamco.com/))
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://regeniamco.com/))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/marketplace/regeniam))

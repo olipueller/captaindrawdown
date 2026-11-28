@@ -7,7 +7,7 @@ url: "/directory/arukah/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Arukah: biochar company, Singapore | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.arukahcapital.com/"
 company_linkedin: "https://www.linkedin.com/company/arukah-capital/"
 company_country: "Singapore"
@@ -17,6 +17,7 @@ company_country: "Singapore"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
   <tr><th>Website</th><td><a href="https://www.arukahcapital.com/" target="_blank" rel="noopener">https://www.arukahcapital.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/arukah-capital/" target="_blank" rel="noopener">arukah-capital</a></td></tr>
@@ -44,6 +45,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.arukahcapital.com/))
 - **2026-10-07** — News: Foundation 1 - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/foundation-1/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.arukahcapital.com/))
 - **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.arukahcapital.com/))

@@ -7,7 +7,7 @@ url: "/directory/korall/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "KORALL: direct air capture company, Sweden | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.korall.cc/"
 company_linkedin: "https://www.linkedin.com/company/korallcc/"
 company_country: "Sweden"
@@ -17,7 +17,7 @@ company_country: "Sweden"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Liquid Solvent)</td></tr>
+  <tr><th>Method</th><td>Liquid solvent<br><small>Air contacts a liquid (hydroxide or amino-acid solution) that binds CO2; heat regenerates the liquid.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.korall.cc/" target="_blank" rel="noopener">https://www.korall.cc/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/korallcc/" target="_blank" rel="noopener">korallcc</a></td></tr>
@@ -36,6 +36,7 @@ KORALL is a Swedish DAC startup whose liquid Direct Air Carbon Capture plant dyn
 
 ## History
 
+- **2026-11-28** — Method set to Liquid solvent ([source](https://www.korall.cc/))
 - **2026-11-07** — News: KORALL: Korall is one of only seven companies that receive funding from the Swedish Energy Agency... ([source](https://www.linkedin.com/company/korallcc/#post-132c8f374b9f))
 - **2026-08-30** — News: KORALL: Major Milestone for European Carbon Markets: What the EU ETS Revision Proposal Means for… ([source](https://www.linkedin.com/company/korallcc/#post-5be83d9a00dd))
 - **2026-07-25** — News: KORALL: Major Milestone for European Carbon Markets: What the EU ETS Revision Proposal Means for… ([source](https://www.linkedin.com/company/korallcc/#post-da53dca82c21))

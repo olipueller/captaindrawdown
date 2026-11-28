@@ -7,7 +7,7 @@ url: "/directory/biocirc/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "BioCirc: BECCS as a side business, Denmark | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://biocirc.com/"
 company_linkedin: "https://www.linkedin.com/company/biocirc/"
 company_country: "Denmark"
@@ -16,6 +16,7 @@ company_country: "Denmark"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biogas and biomethane with CCS<br><small>Captures the biogenic CO2 separated in biogas upgrading and stores it.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Website</th><td><a href="https://biocirc.com/" target="_blank" rel="noopener">https://biocirc.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biocirc/" target="_blank" rel="noopener">biocirc</a></td></tr>
@@ -38,6 +39,7 @@ BioCirc is a Danish circular bioeconomy company founded in 2021 that owns and op
 
 ## History
 
+- **2026-11-28** — Method set to Biogas and biomethane with CCS ([source](https://biocirc.com/))
 - **2026-11-08** — News: BioCirc: En festdag for CCS i Esbjerg BioCirc er største leverandør af biogen CO2 til EU’s første... ([source](https://www.linkedin.com/company/biocirc/#post-554bbe27b3e1))
 - **2026-11-05** — News: BioCirc Haderslev CCS K/S — beccs ([source](https://puro.earth/cdr-credit-suppliers/facilities/biocirc-haderslev-ccs-k-s))
 - **2026-10-09** — News: BioCirc: En festdag for CCS i Esbjerg BioCirc er største leverandør af biogen CO2 til EU’s første… ([source](https://www.linkedin.com/company/biocirc/#post-6bdbc48b01fb))
@@ -67,7 +69,6 @@ BioCirc is a Danish circular bioeconomy company founded in 2021 that owns and op
 - **2026-05-21** — News: Microsoft & BioCirc’s 590,000 tonne Carbon Capture & Storage | Sustainability Magazine ([source](https://sustainabilitymag.com/news/microsoft-biocircs-590-000-tonne-carbon-capture-storage))
 - **2026-05-21** — News: Microsoft Secures 650,000 Carbon Removal Credits From BioCirc’s Danish Carbon Capture Platform… ([source](https://esgnews.com/microsoft-secures-650000-carbon-removal-credits-from-biocircs-danish-carbon-capture-platform/))
 - **2026-05-21** — News: Microsoft signs seven-year CO2 storage deal with BioCirc | Carbon Capture | gasworld ([source](https://www.gasworld.com/story/microsoft-signs-seven-year-co2-storage-deal-with-biocirc/2250060.article/))
-- **2026-05-21** — News: Microsoft signs 650,000 ton carbon removal deal with BioCirc in Denmark - DCD ([source](https://www.datacenterdynamics.com/en/news/microsoft-signs-650000-ton-carbon-removal-deal-with-biocirc-in-denmark/))
 
 ---
 

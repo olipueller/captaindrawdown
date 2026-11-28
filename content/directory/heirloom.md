@@ -7,7 +7,7 @@ url: "/directory/heirloom/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Heirloom: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.heirloomcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/heirloom-carbon/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Mineral looping<br><small>Lime or another mineral binds CO2 from open air and is regenerated in a kiln, again and again.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.heirloomcarbon.com/" target="_blank" rel="noopener">https://www.heirloomcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/heirloom-carbon/" target="_blank" rel="noopener">heirloom-carbon</a></td></tr>
@@ -40,6 +40,8 @@ Heirloom is a U.S. Direct Air Capture pure-play that uses limestone-based solid 
 
 ## History
 
+- **2026-11-28** — Method set to Mineral looping ([source](https://www.heirloomcarbon.com/))
+- **2026-11-26** — News: US non-profit, agri-tech company partner to scale African biochar ([source](https://www.qcintel.com/carbon/article/us-non-profit-agri-tech-company-partner-to-scale-african-biochar-78205.html))
 - **2026-11-06** — News: Heirloom: ETH: How cement plants can remove CO2 from the atmosphere ETH Zürich researchers show... ([source](https://www.linkedin.com/company/heirloom-carbon/#post-9be40016ce85))
 - **2026-10-31** — News: Buy and Sell Heirloom Carbon Technologies Stock, $695.67M Valuation - Forge ([source](https://forgeglobal.com/heirloom-carbon-technologies_stock/))
 - **2026-10-27** — News: Carbon Capture Market Trends And Forecast Analysis Reveal Strong Long-Term Potential ([source](https://www.einpresswire.com/article/951776681/carbon-capture-market-trends-and-forecast-analysis-reveal-strong-long-term-potential))
@@ -68,8 +70,6 @@ Heirloom is a U.S. Direct Air Capture pure-play that uses limestone-based solid 
 - **2026-06-09** — News: Climeworks Carbon Capture 2026, 31,000 Ton Schneider Deal - EnkiAI ([source](https://enkiai.com/carbon-capture/climeworks-dac-aviation-offtake/))
 - **2026-05-28** — News: Explainer: Direct Air Capture pulls CO2 out of ambient air at ~425 ppm, which is why it's… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mmvh6b44x32b))
 - **2026-05-13** — News: What 900 carbon-removal social-media posts told me about engagement ([source](https://captaindrawdown.com/posts/what-900-cdr-posts-told-me-about-engagement/))
-- **2026-05-13** — News: Bedrock Initiative | Cascade Climate https://t.co/vIT8uJlR4E https://t.co/ga1jN7LQEo ([source](https://x.com/CaptainDrawdown/status/2054428928710697108))
-- **2026-05-13** — News: Durable CDR Market Recap: April 2026 - Key Deals &amp; Trends CDR.fyi's April 2026 recap logs rough ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mlpqfxxx2c2m))
 
 ---
 

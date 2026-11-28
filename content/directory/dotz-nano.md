@@ -7,7 +7,7 @@ url: "/directory/dotz-nano/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Dotz Nano: direct air capture as a side business, Israel | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://dotz.tech/"
 company_linkedin: "https://www.linkedin.com/company/dotznano/"
 company_country: "Israel"
@@ -17,7 +17,7 @@ company_country: "Israel"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Sorbents and components<br><small>Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</small></td></tr>
   <tr><th>Country</th><td>Israel</td></tr>
   <tr><th>Website</th><td><a href="https://dotz.tech/" target="_blank" rel="noopener">https://dotz.tech/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/dotznano/" target="_blank" rel="noopener">dotznano</a></td></tr>
@@ -36,6 +36,7 @@ Dotz Nano (ASX: DTZ) is an Israeli-Australian nanomaterials and specialty chemis
 
 ## History
 
+- **2026-11-28** — Method set to Sorbents and components ([source](https://dotz.tech/))
 - **2026-10-11** — News: Dotz Nano: From lab to commercial reality. We just signed a 2-year supply agreement with Soletair ([source](https://www.linkedin.com/company/dotznano/#post-e54861e20334))
 - **2026-09-15** — News: Scheduled to begin operations in 2028, this BECCS facility will capture, liquefy, and permanently… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mvktgho3wc2n))
 - **2026-09-15** — News: In A New DAC Partnership, Dotz Nano To Provide Sorbent Tech To Soletair Power ([source](https://carbonherald.com/in-a-new-dac-partnership-dotz-nano-to-provide-sorbent-tech-to-soletair-power/?utm_source=rss&utm_medium=rss&utm_campaign=in-a-new-dac-partnership-dotz-nano-to-provide-sorbent-tech-to-soletair-power))

@@ -7,7 +7,7 @@ url: "/directory/rubiscoblack/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
 seo_title: "RubiscoBlack: enhanced weathering company, India | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://rubiscoblack.com/"
 company_linkedin: "https://www.linkedin.com/company/rubiscoblack/"
 company_country: "India"
@@ -16,7 +16,7 @@ company_country: "India"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://rubiscoblack.com/" target="_blank" rel="noopener">https://rubiscoblack.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/rubiscoblack/" target="_blank" rel="noopener">rubiscoblack</a></td></tr>
@@ -35,6 +35,7 @@ RubiscoBlack Environmental Technologies and Services Private Limited was incorpo
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://rubiscoblack.com/))
 - **2026-09-15** — Status Likely Dead → Active ([source](https://rubiscoblack.com/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://rubiscoblack.com/))
 - **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟡 Moderate ([source](https://rubiscoblack.com/))

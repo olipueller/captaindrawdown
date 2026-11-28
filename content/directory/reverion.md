@@ -7,7 +7,7 @@ url: "/directory/reverion/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Reverion: BECCS company, Germany | Captain Drawdown"
-lastmod: "2026-10-01"
+lastmod: "2026-11-28"
 company_url: "https://reverion.com/en/"
 company_linkedin: "https://www.linkedin.com/company/reverion/"
 company_country: "Germany"
@@ -16,6 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biogas and biomethane with CCS<br><small>Captures the biogenic CO2 separated in biogas upgrading and stores it.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://reverion.com/en/" target="_blank" rel="noopener">https://reverion.com/en/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/reverion/" target="_blank" rel="noopener">reverion</a></td></tr>
@@ -38,6 +39,7 @@ Reverion is a 2022 spin-off from the Technical University of Munich that has cre
 
 ## History
 
+- **2026-11-28** — Method set to Biogas and biomethane with CCS ([source](https://reverion.com/en/))
 - **2026-10-01** — News: Sorry, but you can't trust what Americans tells pollsters. We'll find out next month what percentag ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mwt2okeass2a))
 - **2026-10-01** — News: Reverion Raises $175M To Scale Carbon-Negative Energy ([source](https://carbonherald.com/reverion-raises-175m-to-scale-carbon-negative-energy/?utm_source=rss&utm_medium=rss&utm_campaign=reverion-raises-175m-to-scale-carbon-negative-energy))
 - **2026-09-17** — News: Reverion: When great partners scale together, exciting things happen! Great to see the partnership… ([source](https://www.linkedin.com/company/reverion/#post-f2028d3cda61))

@@ -7,7 +7,7 @@ url: "/directory/torrcoal/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "TorrCoal: biochar division, Belgium | Captain Drawdown"
-lastmod: "2026-07-15"
+lastmod: "2026-11-28"
 company_url: "https://www.torrcoal.com/"
 company_linkedin: "https://www.linkedin.com/company/torr-coal-international-bv/"
 company_country: "Belgium"
@@ -17,6 +17,7 @@ company_country: "Belgium"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Website</th><td><a href="https://www.torrcoal.com/" target="_blank" rel="noopener">https://www.torrcoal.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/torr-coal-international-bv/" target="_blank" rel="noopener">torr-coal-international-bv</a></td></tr>
@@ -35,6 +36,7 @@ TorrCoal was a Belgian torrefaction-technology specialist founded in 2005 in Dil
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.torrcoal.com/))
 - **2026-07-15** — Status Suspect → Likely Dead ([source](https://tracxn.com/d/companies/torrcoal/__U_kCQfLncycFZXT1I27gV_53W07nOfpN91YLPeAiRK8/funding-and-investors))
 - **2026-06-15** — Status Active → Suspect ([source](https://tracxn.com/d/companies/torrcoal/__U_kCQfLncycFZXT1I27gV_53W07nOfpN91YLPeAiRK8/funding-and-investors))
 - **2026-05-01** — Status Suspect → Active ([source](https://tracxn.com/d/companies/torrcoal/__U_kCQfLncycFZXT1I27gV_53W07nOfpN91YLPeAiRK8/funding-and-investors))

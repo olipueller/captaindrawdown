@@ -7,7 +7,7 @@ url: "/directory/southwest-biochar-products/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Southwest Biochar Products: biochar company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://sowbiochar.com/"
 company_linkedin: "https://www.linkedin.com/company/southwest-biochar-products/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://sowbiochar.com/" target="_blank" rel="noopener">https://sowbiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/southwest-biochar-products/" target="_blank" rel="noopener">southwest-biochar-products</a></td></tr>
@@ -34,6 +35,7 @@ Southwest Biochar Products (SOWBiochar) is an Arizona-based biochar producer in 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://sowbiochar.com/))
 - **2026-10-15** — Status Suspect → Likely Dead ([source](https://3degreesinc.com/news/3degrees-lists-first-biochar-project-on-the-climate-action-reserve/))
 - **2026-05-01** — Status Active → Suspect ([source](https://3degreesinc.com/news/3degrees-lists-first-biochar-project-on-the-climate-action-reserve/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://sowbiochar.com/about/))

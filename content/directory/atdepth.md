@@ -4,10 +4,10 @@ layout: "single"
 type: "directory"
 description: "GPU-accelerated multi-scale ocean and biogeochemical modeling integrated with in-situ monitoring to deliver MRV (Measurement, Reporting, Verification) for marine CDR projects."
 url: "/directory/atdepth/"
-pathway: "Enabling Tech"
+pathway: "Ocean CDR"
 liveliness: "🟢 Active"
-seo_title: "atdepth: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+seo_title: "atdepth: ocean CDR ecosystem company, United States | Captain Drawdown"
+lastmod: "2026-11-28"
 company_url: "https://atdepthmrv.com/"
 company_linkedin: "https://www.linkedin.com/company/atdepth-mrv/"
 company_country: "United States"
@@ -15,9 +15,9 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Pathway</th><td>Ocean CDR</td></tr>
+  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://atdepthmrv.com/" target="_blank" rel="noopener">https://atdepthmrv.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/atdepth-mrv/" target="_blank" rel="noopener">atdepth-mrv</a></td></tr>
@@ -36,6 +36,7 @@ atdepth MRV is a Cambridge, Massachusetts-based MIT spin-off providing Monitorin
 
 ## History
 
+- **2026-11-28** — Pathway changed from Enabling Tech to Ocean CDR; Method set to Services and field building ([source](https://atdepthmrv.com/))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.atdepth.org/deepsky-pressrelease))
 - **2026-04-18** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://atdepthmrv.com/))
 - **2026-04-18** — Added to the directory ([source](https://atdepthmrv.com/))

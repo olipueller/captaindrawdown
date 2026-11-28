@@ -7,7 +7,7 @@ url: "/directory/varaha/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Varaha: biochar company, India | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.varaha.earth/"
 company_linkedin: "https://www.linkedin.com/company/varaha-carbontech/"
 company_country: "India"
@@ -17,6 +17,7 @@ company_country: "India"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enhanced Weathering, Afforestation</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://www.varaha.earth/" target="_blank" rel="noopener">https://www.varaha.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/varaha-carbontech/" target="_blank" rel="noopener">varaha-carbontech</a></td></tr>
@@ -52,6 +53,9 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.varaha.earth/))
+- **2026-11-21** — News: District Manager, Andhra Pradesh at Varaha in Andhra Pradesh, India | Dreamwork ([source](https://www.dreamworkhq.com/job/9200371c-b806-4c1e-9e94-26b5bd702475))
+- **2026-11-21** — News: Territory Manager, Andhra Pradesh and Telangana at Varaha in Andhra Pradesh, India | Dreamwork ([source](https://www.dreamworkhq.com/job/70a3578f-23cb-40f4-bbe6-46391c19da65))
 - **2026-11-16** — News: Varaha’s Community Biochar Project Gets BeZero A.pre Rating Ahead of 2027 Credit Issuance • Carbon... ([source](https://carboncredits.com/varahas-community-biochar-project-gets-bezero-a-pre-rating-ahead-of-2027-credit-issuance/))
 - **2026-11-15** — News: Varaha Biochar Project Earns BeZero Carbon A.pre Rating ([source](https://biochartoday.com/news/varaha-and-rainbow-secure-a-pre-bezero-carbon-rating-for-community-led-biochar-project-in-india/?utm_source=bluesky&utm_medium=jetpack_social))
 - **2026-11-15** — News: Rainbow: Varaha ’s distributed open-kiln biochar project, Agnisparsh, registered with Rainbow has... ([source](https://www.linkedin.com/company/rainbowstandard/#post-6a4bc7c34af8))
@@ -79,9 +83,6 @@ Independently verified by carbon-credit registries:
 - **2026-08-10** — News: Flux: Isometric has reached a major milestone—signing our 100th carbon removal supplier, Flux .… ([source](https://www.linkedin.com/company/flux-earth/#post-a3091f3c0857))
 - **2026-08-04** — News: Varaha Climate AG: Google . PayPal . Airbnb . And now, Varaha has been named a 2026 Technology… ([source](https://www.linkedin.com/company/meta-carbontech/#post-ab2dc39d21c7))
 - **2026-08-03** — News: Equilibrium Carbon Capture 2026, $25.2M Altitude Deal - EnkiAI ([source](https://enkiai.com/carbon-capture/equilibrium-biochar-project-india/))
-- **2026-07-29** — News: The Startup Turning Healthy Soil Into Extra Income for 2 Lakh Farmers ([source](https://thebetterindia.com/farming/varaha-carbon-credits-farmers-regenerative-agriculture-india-12208537))
-- **2026-07-25** — News: 350solutions: March was a crazy month for Enhanced Rock Weathering ( #ERW )! The 350 team was busy… ([source](https://www.linkedin.com/company/350solutions/#post-4a43938f1559))
-- **2026-06-27** — News: Varaha - 2026 Company Profile, Team, Funding, Competitors & Financials - Tracxn ([source](https://tracxn.com/d/companies/varaha/__pYFx2Y2zYxhtWNdCQOl7mG7XezdedBAk4yh8CL6v_3g))
 
 ---
 

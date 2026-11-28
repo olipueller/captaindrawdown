@@ -7,7 +7,7 @@ url: "/directory/biourja/"
 pathway: "BECCS"
 liveliness: "🟡 Moderate"
 seo_title: "BioUrja: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.biourja.com"
 company_country: "United States"
 ---
@@ -15,6 +15,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Fermentation CO2 with storage<br><small>Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.biourja.com" target="_blank" rel="noopener">https://www.biourja.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -31,6 +32,7 @@ BioUrja Group is a Houston-based company that trades energy and agricultural com
 
 ## History
 
+- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://www.biourja.com))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://www.25newsnow.com/2026/10/31/peoria-county-residents-raise-concerns-over-proposed-carbon-storage-project/))
 - **2026-11-16** — Added to the directory ([source](https://www.25newsnow.com/2026/11/02/hundreds-gather-learn-about-proposed-co2-storage-project-peoria-county/))

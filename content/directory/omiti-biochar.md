@@ -7,7 +7,7 @@ url: "/directory/omiti-biochar/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Omiti Biochar: biochar company, Namibia | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://omitibiochar.com/"
 company_linkedin: "https://www.linkedin.com/company/omiti-biochar/"
 company_country: "Namibia"
@@ -17,7 +17,7 @@ company_country: "Namibia"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Namibia</td></tr>
   <tr><th>Website</th><td><a href="https://omitibiochar.com/" target="_blank" rel="noopener">https://omitibiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/omiti-biochar/" target="_blank" rel="noopener">omiti-biochar</a></td></tr>
@@ -36,6 +36,7 @@ Omiti Biochar is a Namibian company developing community-based biochar carbon re
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://omitibiochar.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://omitibiochar.com/))
 - **2026-04-19** — Status Moderate → Active
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://omitibiochar.com/))

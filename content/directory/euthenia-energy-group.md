@@ -7,7 +7,7 @@ url: "/directory/euthenia-energy-group/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Euthenia Energy Group: biochar company, Spain | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.euthenia-energy.com"
 company_linkedin: "https://www.linkedin.com/company/euthenia-energy/"
 company_country: "Spain"
@@ -16,6 +16,7 @@ company_country: "Spain"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Website</th><td><a href="https://www.euthenia-energy.com" target="_blank" rel="noopener">https://www.euthenia-energy.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/euthenia-energy/" target="_blank" rel="noopener">euthenia-energy</a></td></tr>
@@ -46,6 +47,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.euthenia-energy.com))
 - **2026-08-30** — News: Euthenia Energy Group: Big milestone for Euthenia! We’re proud to announce the successful launch… ([source](https://www.linkedin.com/company/euthenia-energy/#post-316fa6916097))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://registry.puro.earth/projects/272454))
 - **2026-04-19** — Merged a duplicate entry: Euthenia Energy

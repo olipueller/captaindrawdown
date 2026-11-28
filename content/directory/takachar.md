@@ -7,7 +7,7 @@ url: "/directory/takachar/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Takachar: biochar company, United States | Captain Drawdown"
-lastmod: "2026-10-17"
+lastmod: "2026-11-28"
 company_url: "https://takachar.com/"
 company_linkedin: "https://www.linkedin.com/company/takachar/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://takachar.com/" target="_blank" rel="noopener">https://takachar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/takachar/" target="_blank" rel="noopener">takachar</a></td></tr>
@@ -47,6 +48,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://takachar.com/))
 - **2026-10-17** — News: Takachar: We are excited to share that Takachar's Takavator technology has officially earned… ([source](https://www.linkedin.com/company/takachar/#post-4b537b8f394b))
 - **2026-09-11** — News: Takachar: We are excited to share that Takachar's Takavator technology has officially earned… ([source](https://www.linkedin.com/company/takachar/#post-78a33acf2b0f))
 - **2026-07-23** — News: Takachar: Excited to introduce the Rainbow Partner Program, the largest ecosystem of dMRV providers ([source](https://www.linkedin.com/company/takachar/#post-b8359905ff33))

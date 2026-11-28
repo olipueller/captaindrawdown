@@ -7,7 +7,7 @@ url: "/directory/hago-energetics/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Hago Energetics: biochar company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://hagoenergetics.com/"
 company_linkedin: "https://www.linkedin.com/company/hago-energetics/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://hagoenergetics.com/" target="_blank" rel="noopener">https://hagoenergetics.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/hago-energetics/" target="_blank" rel="noopener">hago-energetics</a></td></tr>
@@ -35,6 +36,7 @@ Hago Energetics is a California-based benefit corporation (HQ Camarillo) that us
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://hagoenergetics.com/))
 - **2026-10-15** — Status Likely Dead → Active ([source](https://hagoenergetics.com/about/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://hagoenergetics.com/about/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://hagoenergetics.com/))

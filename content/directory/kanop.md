@@ -7,7 +7,7 @@ url: "/directory/kanop/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Kanop: CDR enabling technology, France | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.kanop.io/"
 company_linkedin: "https://www.linkedin.com/company/kanop/"
 company_country: "France"
@@ -17,7 +17,7 @@ company_country: "France"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.kanop.io/" target="_blank" rel="noopener">https://www.kanop.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/kanop/" target="_blank" rel="noopener">kanop</a></td></tr>
@@ -40,6 +40,7 @@ Kanop is a Paris-based MRV software company founded in 2021 that uses AI and sat
 
 ## History
 
+- **2026-11-28** — Method set to Measurement and verification ([source](https://www.kanop.io/))
 - **2026-08-27** — News: Kanop: The EU just gave carbon farming its rulebook. This week the European Commission adopted… ([source](https://www.linkedin.com/company/kanop/#post-7c1f07b2eb80))
 - **2026-08-20** — News: Kanop: ð± The EU just gave carbon farming its rulebook. This week the European Commission adopted ([source](https://www.linkedin.com/company/kanop/#post-41f6d294ab9c))
 - **2026-07-22** — News: Kanop: Verra has officially vetted Kanop as a Data Service Provider for VM0047. That makes us the… ([source](https://www.linkedin.com/company/kanop/#post-18b7df4fc3b2))

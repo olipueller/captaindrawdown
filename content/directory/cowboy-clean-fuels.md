@@ -7,7 +7,7 @@ url: "/directory/cowboy-clean-fuels/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "Cowboy Clean Fuels: biomass burial company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://cowboycleanfuels.com/"
 company_linkedin: "https://www.linkedin.com/company/cowboy-clean-fuels/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biomass processing and storage<br><small>Dries, compacts or otherwise stabilises biomass for long-term storage, or stores its carbon in another durable form.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://cowboycleanfuels.com/" target="_blank" rel="noopener">https://cowboycleanfuels.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cowboy-clean-fuels/" target="_blank" rel="noopener">cowboy-clean-fuels</a></td></tr>
@@ -36,6 +36,7 @@ Cowboy Clean Fuels is a Denver-headquartered climate-tech company spun out of th
 
 ## History
 
+- **2026-11-28** — Method set to Biomass processing and storage ([source](https://cowboycleanfuels.com/))
 - **2026-11-05** — News: Cowboy Clean Fuels: Milkywire has completed a new round of Salesforce-backed pre-purchases of… ([source](https://www.linkedin.com/company/cowboy-clean-fuels/#post-1c801c54db7d))
 - **2026-10-09** — News: Cowboy Clean Fuels Sells First CDR Credits | iGrowNews ([source](https://igrownews.com/cowboy-clean-fuels-latest-news/))
 - **2026-10-05** — News: Cowboy Clean Fuels: Milkywire has completed a new round of Salesforce-backed pre-purchases of… ([source](https://www.linkedin.com/company/cowboy-clean-fuels/#post-05a730c5a28a))

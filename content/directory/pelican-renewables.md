@@ -7,7 +7,7 @@ url: "/directory/pelican-renewables/"
 pathway: "BECCS"
 liveliness: "🔴 Likely Dead"
 seo_title: "Pelican Renewables: BECCS company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://pelicanrenewables.com/"
 company_linkedin: "https://www.linkedin.com/company/pelican-renewables-2-llc/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>DAC</td></tr>
+  <tr><th>Method</th><td>Fermentation CO2 with storage<br><small>Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://pelicanrenewables.com/" target="_blank" rel="noopener">https://pelicanrenewables.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/pelican-renewables-2-llc/" target="_blank" rel="noopener">pelican-renewables-2-llc</a></td></tr>
@@ -35,6 +36,7 @@ Pelican Renewables LLC is a Stockton, California venture developing the Pelican 
 
 ## History
 
+- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://pelicanrenewables.com/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://ghgdata.epa.gov/ghgp/service/facilityDetail/2022?id=1007262&ds=E&et=&popup=true))
 - **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.llnl.gov/article/52346/llnl-supports-co2-storage-californias-delta))
 - **2026-04-19** — Status Active → Likely Dead ([source](https://ghgdata.epa.gov/ghgp/service/facilityDetail/2022?id=1007262&ds=E&et=&popup=true))

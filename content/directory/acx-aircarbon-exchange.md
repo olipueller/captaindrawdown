@@ -7,7 +7,7 @@ url: "/directory/acx-aircarbon-exchange/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "ACX (AirCarbon Exchange): CDR enabling technology, Singapore | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://acx.net/"
 company_linkedin: "https://www.linkedin.com/company/aircarbon-exchange-acx/"
 company_country: "Singapore"
@@ -16,7 +16,7 @@ company_country: "Singapore"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
   <tr><th>Website</th><td><a href="https://acx.net/" target="_blank" rel="noopener">https://acx.net/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aircarbon-exchange-acx/" target="_blank" rel="noopener">aircarbon-exchange-acx</a></td></tr>
@@ -35,6 +35,7 @@ ACX (AirCarbon Exchange) is a global digital exchange for environmental instrume
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://acx.net/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active

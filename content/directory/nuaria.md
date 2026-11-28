@@ -7,7 +7,7 @@ url: "/directory/nuaria/"
 pathway: "DAC"
 liveliness: "🟠 Suspect"
 seo_title: "NuAria: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.nuaria.com/"
 company_linkedin: "https://www.linkedin.com/company/nuaria/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.nuaria.com/" target="_blank" rel="noopener">https://www.nuaria.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nuaria/" target="_blank" rel="noopener">nuaria</a></td></tr>
@@ -35,6 +35,7 @@ NuAria is a US-based early-stage direct air capture startup developing a solid s
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.nuaria.com/))
 - **2026-08-15** — Status Moderate → Suspect ([source](https://nuaria.com/))
 - **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.nuaria.com/))
 - **2026-04-18** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.nuaria.com/))

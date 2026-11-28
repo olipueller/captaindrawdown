@@ -7,7 +7,7 @@ url: "/directory/the-biochar-impact-company/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "The Biochar Impact Company: biochar ecosystem company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://biocharimpact.com/"
 company_linkedin: "https://www.linkedin.com/company/the-biochar-impact-company/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://biocharimpact.com/" target="_blank" rel="noopener">https://biocharimpact.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/the-biochar-impact-company/" target="_blank" rel="noopener">the-biochar-impact-company</a></td></tr>
@@ -34,6 +35,7 @@ The Biochar Impact Company is a biochar-focused advisory/consulting firm that he
 
 ## History
 
+- **2026-11-28** — Method set to Services and field building ([source](https://biocharimpact.com/))
 - **2026-04-19** — Status Suspect → Moderate
 - **2026-04-19** — Classified as Biochar, ecosystem, 🟠 Suspect ([source](https://biocharimpact.com/))
 - **2026-04-19** — Added to the directory ([source](https://biocharimpact.com/))

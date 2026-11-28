@@ -7,7 +7,7 @@ url: "/directory/c-fix/"
 pathway: "DAC"
 liveliness: "🔴 Likely Dead"
 seo_title: "C-Fix: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.remove-carbon.org/"
 company_linkedin: "https://www.linkedin.com/company/p-c-fix/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.remove-carbon.org/" target="_blank" rel="noopener">https://www.remove-carbon.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/p-c-fix/" target="_blank" rel="noopener">p-c-fix</a></td></tr>
@@ -35,6 +35,7 @@ C-Fix is a pre-seed concept for a solar-powered direct air capture system. The C
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical ([source](https://www.remove-carbon.org/))
 - **2026-05-01** — Status Suspect → Likely Dead ([source](https://www.remove-carbon.org/))
 - **2026-04-19** — Classified as DAC, supplier, 🟠 Suspect ([source](https://www.remove-carbon.org/))
 - **2026-04-19** — Status Suspect → Likely Dead ([source](https://www.remove-carbon.org/))

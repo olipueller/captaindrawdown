@@ -7,7 +7,7 @@ url: "/directory/seqana/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Seqana: CDR enabling technology, Germany | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.seqana.com/"
 company_linkedin: "https://www.linkedin.com/company/seqana/"
 company_country: "Germany"
@@ -17,7 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.seqana.com/" target="_blank" rel="noopener">https://www.seqana.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/seqana/" target="_blank" rel="noopener">seqana</a></td></tr>
@@ -40,6 +40,7 @@ Seqana is a Berlin-based B2B startup providing satellite and machine-learning-ba
 
 ## History
 
+- **2026-11-28** — Method set to Measurement and verification ([source](https://www.seqana.com/))
 - **2026-10-09** — News: Seqana: Verra has launched its new Scope 3 Standard (S3S), and VM0042 is one of the first two… ([source](https://www.linkedin.com/company/cquest-ai/#post-8815aa43f62a))
 - **2026-08-06** — News: Seqana: Soil health is the next frontier in agricultural risk management — and Seqana is building… ([source](https://www.linkedin.com/company/cquest-ai/#post-a421fc7d76df))
 - **2026-08-06** — News: Seqana: Pymwymic invests in Seqana And just like that, our 15th company to join Fund II! We're… ([source](https://www.linkedin.com/company/cquest-ai/#post-4a0013222747))

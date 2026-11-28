@@ -7,7 +7,7 @@ url: "/directory/advanced-resilient-biocarbon/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Advanced Resilient Biocarbon: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.advancedresilientbiocarbon.com"
 company_country: "United States"
 ---
@@ -15,7 +15,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.advancedresilientbiocarbon.com" target="_blank" rel="noopener">https://www.advancedresilientbiocarbon.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -32,6 +32,7 @@ Advanced Resilient Biocarbon (ARB) is a small company in Cold Spring, New York. 
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.advancedresilientbiocarbon.com))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://biotech-careers.org/company/advanced-resilient-biocarbon))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.datanyze.com/companies/advanced-resilient-biocarbon/538027318))
 - **2026-11-16** — Added to the directory ([source](https://www.cdr.fyi/supplier/advanced-resilient-biocarbon))

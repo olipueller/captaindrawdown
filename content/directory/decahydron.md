@@ -7,7 +7,7 @@ url: "/directory/decahydron/"
 pathway: "Mineralization"
 liveliness: "🟡 Moderate"
 seo_title: "Decahydron: mineralization as a side business, Ireland | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.decahydron.com/"
 company_linkedin: "https://www.linkedin.com/company/decahydron/"
 company_country: "Ireland"
@@ -17,7 +17,7 @@ company_country: "Ireland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>In-situ mineralization<br><small>Injects CO2 into reactive rock (basalt, peridotite) where it turns to carbonate.</small></td></tr>
   <tr><th>Country</th><td>Ireland</td></tr>
   <tr><th>Website</th><td><a href="https://www.decahydron.com/" target="_blank" rel="noopener">https://www.decahydron.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/decahydron/" target="_blank" rel="noopener">decahydron</a></td></tr>
@@ -36,6 +36,7 @@ Decahydron is an Irish startup developing an integrated natural hydrogen extract
 
 ## History
 
+- **2026-11-28** — Method set to In-situ mineralization ([source](https://www.decahydron.com/))
 - **2026-11-15** — Status Active → Moderate
 - **2026-08-15** — Status Moderate → Active
 - **2026-08-08** — News: Decahydron: Natural Hydrogen in Ophiolitic Settings Four publications this week converge on a… ([source](https://www.linkedin.com/company/decahydron/#post-c3ecbafa9c5b))

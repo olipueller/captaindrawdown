@@ -7,7 +7,7 @@ url: "/directory/actanol-energie/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Actanol Energie: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://actanol-energie.de/"
 company_linkedin: "https://www.linkedin.com/company/actanol-energie-gmbh/"
 company_country: "Germany"
@@ -17,6 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://actanol-energie.de/" target="_blank" rel="noopener">https://actanol-energie.de/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/actanol-energie-gmbh/" target="_blank" rel="noopener">actanol-energie-gmbh</a></td></tr>
@@ -35,6 +36,7 @@ ACTANOL Energie GmbH (Kempten, Germany) was founded in 2024 as a dedicated renew
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://actanol-energie.de/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://actanol-energie.de/energiegewinnung/))
 - **2026-04-19** — Status Moderate → Active ([source](https://actanol.de/actanol-energie/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://actanol-energie.de/output/))

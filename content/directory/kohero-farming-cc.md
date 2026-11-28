@@ -7,7 +7,7 @@ url: "/directory/kohero-farming-cc/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Kohero Farming CC: biochar as a side business, Namibia | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "http://kohero-carbon.store/"
 company_country: "Namibia"
 ---
@@ -15,7 +15,7 @@ company_country: "Namibia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Namibia</td></tr>
   <tr><th>Website</th><td><a href="http://kohero-carbon.store/" target="_blank" rel="noopener">http://kohero-carbon.store/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -30,6 +30,7 @@ Kohero Farming CC is a Namibian farming close corporation operating between Omar
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](http://kohero-carbon.store/))
 - **2026-11-16** — Classified as Biochar, side business, 🟡 Moderate ([source](https://global-c-registry.org/project-view/1076))
 - **2026-11-16** — Classified as Biochar, review needed, 🟡 Moderate
 - **2026-11-16** — Classified as Biochar, side business, 🟡 Moderate

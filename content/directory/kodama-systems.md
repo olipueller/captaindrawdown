@@ -7,7 +7,7 @@ url: "/directory/kodama-systems/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "Kodama Systems: biomass burial company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://kodama.ai/"
 company_linkedin: "https://www.linkedin.com/company/kodama-systems/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Biomass Carbon Removal</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://kodama.ai/" target="_blank" rel="noopener">https://kodama.ai/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/kodama-systems/" target="_blank" rel="noopener">kodama-systems</a></td></tr>
@@ -40,6 +40,8 @@ Kodama Systems is a Sonora, California-based forest management startup, operatin
 
 ## History
 
+- **2026-11-28** — Method set to Biomass burial on land ([source](https://kodama.ai/))
+- **2026-11-27** — News: Kodama Systems: Kodama is proud to announce our oversubscribed $7M round! This funding expands our... ([source](https://www.linkedin.com/company/kodama-systems/#post-fabc6a721a76))
 - **2026-08-07** — News: Kodama Systems: Last week at Weyerhaeuser 's Investor Day, SVP of Timberlands Travis Keatley spoke… ([source](https://www.linkedin.com/company/kodama-systems/#post-67732b839070))
 - **2026-04-19** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://kodama.ai/))
 - **2026-04-19** — Merged a duplicate entry: Kodama

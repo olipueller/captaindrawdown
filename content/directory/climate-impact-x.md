@@ -7,7 +7,7 @@ url: "/directory/climate-impact-x/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Climate Impact X: CDR enabling technology, Singapore | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_url: "https://www.climateimpactx.com/"
 company_country: "Singapore"
 ---
@@ -15,7 +15,7 @@ company_country: "Singapore"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
   <tr><th>Website</th><td><a href="https://www.climateimpactx.com/" target="_blank" rel="noopener">https://www.climateimpactx.com/</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
@@ -32,6 +32,7 @@ Climate Impact X (CIX) is a Singapore-headquartered global carbon exchange and m
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.climateimpactx.com/))
 - **2026-09-15** — Status Moderate → Active
 - **2026-08-27** — News: Climate Impact X, Carbonplace To Merge As Carbon Markets Seek Greater Scale - Carbon Herald ([source](https://carbonherald.com/climate-impact-x-and-carbonplace-to-merge-as-carbon-markets-seek-greater-scale/))
 - **2026-08-27** — News: Climate Impact X, Carbonplace To Merge As Carbon Markets Seek Greater Scale ([source](https://carbonherald.com/climate-impact-x-and-carbonplace-to-merge-as-carbon-markets-seek-greater-scale/?utm_source=rss&utm_medium=rss&utm_campaign=climate-impact-x-and-carbonplace-to-merge-as-carbon-markets-seek-greater-scale))

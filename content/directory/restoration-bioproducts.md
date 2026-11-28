@@ -7,7 +7,7 @@ url: "/directory/restoration-bioproducts/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Restoration Bioproducts: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.restorationbio.com/"
 company_linkedin: "https://www.linkedin.com/company/restoration-bioproducts-llc/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.restorationbio.com/" target="_blank" rel="noopener">https://www.restorationbio.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/restoration-bioproducts-llc/" target="_blank" rel="noopener">restoration-bioproducts-llc</a></td></tr>
@@ -34,6 +35,7 @@ Restoration Bioproducts is a Virginia-based pyrolysis company that converts low-
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.restorationbio.com/))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://www.carbonstreaming.com/project/waverly-biochar/))
 - **2026-07-31** — News: $10M Biochar plant opens in Waverly - Virginia Business ([source](https://virginiabusiness.com/10m-biochar-plant-opens-in-waverly/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://virginiabusiness.com/10m-biochar-plant-opens-in-waverly/))

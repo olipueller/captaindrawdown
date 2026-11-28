@@ -7,7 +7,7 @@ url: "/directory/yama/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Yama: direct air capture company, France | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://yamacarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/yamacarbon/"
 company_country: "France"
@@ -16,7 +16,7 @@ company_country: "France"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Liquid Solvent)</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://yamacarbon.com/" target="_blank" rel="noopener">https://yamacarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/yamacarbon/" target="_blank" rel="noopener">yamacarbon</a></td></tr>
@@ -39,6 +39,8 @@ Paris-based Yama Carbon is developing a DAC system using an electrochemical appr
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical ([source](https://yamacarbon.com/))
+- **2026-11-27** — News: Yama: A photo in front of Salesforce Tower for a carbon removal deal backed by Salesforce! YAMA… ([source](https://www.linkedin.com/company/yamacarbon/#post-bb216bc645fe))
 - **2026-10-26** — News: Yama: A photo in front of Salesforce Tower for a carbon removal deal backed by Salesforce! YAMA has ([source](https://www.linkedin.com/company/yamacarbon/#post-1fcdfac4c30b))
 - **2026-10-01** — News: Milkywire: Milkywire has completed eight Salesforce-backed pre-purchases, securing 3,661 tonnes… ([source](https://www.linkedin.com/company/milkywire/#post-08426181283f))
 - **2026-09-20** — News: Yama: Yesterday, we won The Liveability Challenge 2026 Grand Prize of $1m + $100k CarbonFix grant ([source](https://www.linkedin.com/company/yamacarbon/#post-1126c23caf3f))

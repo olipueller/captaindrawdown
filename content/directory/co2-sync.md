@@ -7,7 +7,7 @@ url: "/directory/co2-sync/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "CO2-Sync: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_linkedin: "https://www.linkedin.com/company/co2-sync/"
 company_country: "United States"
 ---
@@ -15,6 +15,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/co2-sync/" target="_blank" rel="noopener">co2-sync</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -30,6 +31,7 @@ CO2-Sync is a biochar producer based in Utah's Wasatch Back and led by CEO Darre
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production
 - **2026-11-17** — News: CO2-Sync: https://lnkd.in/grH_sxNf A major milestone for CO2-Sync, Carbo-FORCE—and what we believe... ([source](https://www.linkedin.com/company/co2-sync/#post-7cdf002df5be))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbonherald.com/co2-sync-officially-launches-new-biochar-clean-energy-plant-in-utah/))

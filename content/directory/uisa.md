@@ -7,7 +7,7 @@ url: "/directory/uisa/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Uisa: BECCS as a side business, Brazil | Captain Drawdown"
-lastmod: "2026-11-05"
+lastmod: "2026-11-28"
 company_url: "https://wp.uisa.com.br/en/"
 company_linkedin: "https://www.linkedin.com/company/uisa/"
 company_country: "Brazil"
@@ -16,6 +16,7 @@ company_country: "Brazil"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Fermentation CO2 with storage<br><small>Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</small></td></tr>
   <tr><th>Country</th><td>Brazil</td></tr>
   <tr><th>Website</th><td><a href="https://wp.uisa.com.br/en/" target="_blank" rel="noopener">https://wp.uisa.com.br/en/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/uisa/" target="_blank" rel="noopener">uisa</a></td></tr>
@@ -34,6 +35,7 @@ Uisa is a large Brazilian integrated sugarcane and corn biorefinery based in Nov
 
 ## History
 
+- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://wp.uisa.com.br/en/))
 - **2026-11-05** — News: Uisa BECCS project — 260k t/yr · beccs ([source](https://puro.earth/cdr-credit-suppliers/facilities/usinas-itamarati-s-a))
 - **2026-05-01** — Status Moderate → Active ([source](https://www.linkedin.com/in/drcaetanogrossi/))
 - **2026-04-19** — Classified as BECCS, side business, 🟡 Moderate ([source](https://www.geoengineeringmonitor.org/geo-map-beccs-nov24))

@@ -7,7 +7,7 @@ url: "/directory/great-carbon-valley/"
 pathway: "DAC"
 liveliness: "🔴 Likely Dead"
 seo_title: "Great Carbon Valley: direct air capture company, Kenya | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.greatcarbonvalley.com/"
 company_linkedin: "https://www.linkedin.com/company/great-carbon-valley/"
 company_country: "Kenya"
@@ -17,7 +17,7 @@ company_country: "Kenya"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Other/Undisclosed)</td></tr>
+  <tr><th>Method</th><td>Project developer<br><small>Builds or operates DAC plants and hubs with capture technology licensed from others.</small></td></tr>
   <tr><th>Country</th><td>Kenya</td></tr>
   <tr><th>Website</th><td><a href="https://www.greatcarbonvalley.com/" target="_blank" rel="noopener">https://www.greatcarbonvalley.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/great-carbon-valley/" target="_blank" rel="noopener">great-carbon-valley</a></td></tr>
@@ -36,6 +36,7 @@ Great Carbon Valley (GCV) is a Kenyan project development venture and systems in
 
 ## History
 
+- **2026-11-28** — Method set to Project developer ([source](https://www.greatcarbonvalley.com/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://www.third-derivative.org/portfolio/great-carbon-valley))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.greatcarbonvalley.com/news-and-insights))
 - **2026-04-19** — Status Active → Likely Dead ([source](https://www.third-derivative.org/portfolio/great-carbon-valley))

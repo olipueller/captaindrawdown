@@ -7,7 +7,7 @@ url: "/directory/spsc/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "SPSC: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.sp-sc.de/"
 company_linkedin: "https://www.linkedin.com/company/spsc-gmbh/"
 company_country: "Germany"
@@ -16,6 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.sp-sc.de/" target="_blank" rel="noopener">https://www.sp-sc.de/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/spsc-gmbh/" target="_blank" rel="noopener">spsc-gmbh</a></td></tr>
@@ -32,6 +33,7 @@ SPSC GmbH is a small German engineering company in Ottobrunn near Munich. It bui
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.sp-sc.de/))
 - **2026-11-16** — Status Moderate → Likely Dead ([source](https://preterra.ca/faq/))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.sp-sc.de/en/startseitehome/))
 - **2026-11-16** — Reactivated: website reachable again

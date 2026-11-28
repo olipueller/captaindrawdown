@@ -7,7 +7,7 @@ url: "/directory/carbon-cell/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Carbon Cell: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carboncell.co/"
 company_linkedin: "https://www.linkedin.com/company/carbon-cell/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.carboncell.co/" target="_blank" rel="noopener">https://www.carboncell.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-cell/" target="_blank" rel="noopener">carbon-cell</a></td></tr>
@@ -36,6 +36,7 @@ Carbon Cell is a London-based materials startup founded in 2023 by Imperial Coll
 
 ## History
 
+- **2026-11-28** — Method set to Biochar products ([source](https://www.carboncell.co/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.imperial.ac.uk/news/263993/carbon-cell-raises-12m-scale-carbon/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.carboncell.co/technology))
 - **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.imperial.ac.uk/news/263993/carbon-cell-raises-12m-scale-carbon/))

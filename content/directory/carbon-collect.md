@@ -7,7 +7,7 @@ url: "/directory/carbon-collect/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Carbon Collect: direct air capture company, Ireland | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://carboncollect.com/"
 company_linkedin: "https://www.linkedin.com/company/mechanical-tree/"
 company_country: "Ireland"
@@ -16,7 +16,7 @@ company_country: "Ireland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Ireland</td></tr>
   <tr><th>Website</th><td><a href="https://carboncollect.com/" target="_blank" rel="noopener">https://carboncollect.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/mechanical-tree/" target="_blank" rel="noopener">mechanical-tree</a></td></tr>
@@ -35,6 +35,7 @@ Carbon Collect is headquartered in Dublin, Ireland with a wholly owned subsidiar
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://carboncollect.com/))
 - **2026-10-03** — News: Carbon Collect: Scaling Direct Air Capture Requires Capture Technology, Infrastructure, and an… ([source](https://www.linkedin.com/company/mechanical-tree/#post-15cad5cce81d))
 - **2026-08-29** — News: Carbon Collect: Scaling Direct Air Capture Requires Capture Technology, Infrastructure, and an… ([source](https://www.linkedin.com/company/mechanical-tree/#post-9db0496778b2))
 - **2026-08-22** — News: Carbon Collect: June 2026: Carbon Collect launches capital raise to advance next-generation… ([source](https://www.linkedin.com/company/mechanical-tree/#post-fc27c0b25f71))

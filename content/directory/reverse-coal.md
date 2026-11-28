@@ -7,7 +7,7 @@ url: "/directory/reverse-coal/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Reverse Coal: biochar division, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-22"
+lastmod: "2026-11-28"
 company_url: "https://www.reversecoal.co.uk/"
 company_linkedin: "https://www.linkedin.com/company/lapwing-energy/"
 company_country: "United Kingdom"
@@ -17,6 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Biomass Burial</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.reversecoal.co.uk/" target="_blank" rel="noopener">https://www.reversecoal.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/lapwing-energy/" target="_blank" rel="noopener">lapwing-energy</a></td></tr>
@@ -35,6 +36,7 @@ Reverse Coal is a UK biochar CDR pilot operated by Lapwing Energy, the renewable
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.reversecoal.co.uk/))
 - **2026-10-22** — News: Reverse Coal - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/reverse-coal/))
 - **2026-09-15** — News: Reverse Coal: Great to speak to Farming Today about our Department for Environment, Food and Rural… ([source](https://www.linkedin.com/company/lapwing-energy/#post-262da0d55ffa))
 - **2026-09-08** — News: Reverse Coal: Turning agricultural biochar into battery anodes! ð I am thrilled to announce that ([source](https://www.linkedin.com/company/lapwing-energy-ltd/#post-16b380f56c4f))

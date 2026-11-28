@@ -7,7 +7,7 @@ url: "/directory/ceezer/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Ceezer: CDR enabling technology, Germany | Captain Drawdown"
-lastmod: "2026-10-20"
+lastmod: "2026-11-28"
 company_url: "https://www.ceezer.earth/"
 company_linkedin: "https://www.linkedin.com/company/ceezer/"
 company_country: "Germany"
@@ -16,7 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.ceezer.earth/" target="_blank" rel="noopener">https://www.ceezer.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ceezer/" target="_blank" rel="noopener">ceezer</a></td></tr>
@@ -39,6 +39,7 @@ CEEZER is a Berlin-based B2B enterprise platform and marketplace connecting corp
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.ceezer.earth/))
 - **2026-10-20** — News: GEVO Stock Slips Despite Signing 3-Year Carbon Credit Supply Agreement With CEEZER • Carbon Credits ([source](https://carboncredits.com/gevo-stock-slips-despite-signing-3-year-carbon-credit-supply-agreement-with-ceezer/))
 - **2026-10-20** — News: Munich Climate Week is underway, and Carbon Dioxide Remov ([source](https://www.linkedin.com/feed/update/urn:li:share:7518225992646250496/))
 - **2026-10-16** — News: Ceezer: CEEZER is supporting Gevo, Inc. in its first multi-year supply agreement for its BECCS… ([source](https://www.linkedin.com/company/ceezer/#post-f95293c64f99))

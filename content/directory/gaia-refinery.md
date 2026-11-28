@@ -7,7 +7,7 @@ url: "/directory/gaia-refinery/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Gaia Refinery: direct air capture company, Canada | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.gaiarefinery.com/"
 company_linkedin: "https://www.linkedin.com/company/gaia-refinery/"
 company_country: "Canada"
@@ -17,7 +17,7 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>DAC (Liquid Solvent)</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.gaiarefinery.com/" target="_blank" rel="noopener">https://www.gaiarefinery.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/gaia-refinery/" target="_blank" rel="noopener">gaia-refinery</a></td></tr>
@@ -36,6 +36,7 @@ Gaia Refinery is a Halifax-based carbon removal startup founded in 2020 by Dr. T
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical ([source](https://www.gaiarefinery.com/))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://northx.ca/project/gaia-refinery))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.gaiarefinery.com/))
 - **2026-04-18** — Classified as DAC, supplier, 🟢 Active ([source](https://gaiarefinery.com/))

@@ -7,7 +7,7 @@ url: "/directory/soillogia-llc/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "SoilLogia LLC: biochar company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://soillogia.com/"
 company_linkedin: "https://www.linkedin.com/company/soillogia-llc/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://soillogia.com/" target="_blank" rel="noopener">https://soillogia.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/soillogia-llc/" target="_blank" rel="noopener">soillogia-llc</a></td></tr>
@@ -35,6 +35,7 @@ SoilLogia LLC is a Delaware-based climate-tech startup that converts organic was
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://soillogia.com/))
 - **2026-10-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://soillogia.com/))

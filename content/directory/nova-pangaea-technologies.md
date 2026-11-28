@@ -7,7 +7,7 @@ url: "/directory/nova-pangaea-technologies/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Nova Pangaea Technologies: biochar as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.novapangaea.com/"
 company_linkedin: "https://www.linkedin.com/company/nova-pangaea-technologies-uk-limited/"
 company_country: "United Kingdom"
@@ -17,6 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.novapangaea.com/" target="_blank" rel="noopener">https://www.novapangaea.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nova-pangaea-technologies-uk-limited/" target="_blank" rel="noopener">nova-pangaea-technologies-uk-limited</a></td></tr>
@@ -35,6 +36,7 @@ Nova Pangaea Technologies is a UK cleantech company headquartered in Wilton Inte
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.novapangaea.com/))
 - **2026-09-15** — Status Suspect → Active ([source](https://www.novapangaea.com/about/))
 - **2026-08-28** — News: Nova Pangaea Technologies: Nova Pangaea Technologies continues to make significant progress towards ([source](https://www.linkedin.com/company/nova-pangaea-technologies-uk-limited/#post-55ea1f06a392))
 - **2026-08-25** — News: Waste-to-SAF technology completes 72-hour endurance trials | Envirotec ([source](https://envirotecmagazine.com/2026/08/24/waste-to-saf-technology-completes-72-hour-endurance-trials/))

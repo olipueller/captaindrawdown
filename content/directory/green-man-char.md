@@ -7,7 +7,7 @@ url: "/directory/green-man-char/"
 pathway: "Biochar"
 liveliness: "🟠 Suspect"
 seo_title: "Green Man Char: biochar company, Australia | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://greenmanchar.com.au/"
 company_linkedin: "https://www.linkedin.com/company/green-man-char/"
 company_country: "Australia"
@@ -16,6 +16,7 @@ company_country: "Australia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://greenmanchar.com.au/" target="_blank" rel="noopener">https://greenmanchar.com.au/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/green-man-char/" target="_blank" rel="noopener">green-man-char</a></td></tr>
@@ -34,6 +35,7 @@ Green Man Char is the product brand of Cyclic Carbon Pty Ltd, an Australian bioc
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://greenmanchar.com.au/))
 - **2026-08-15** — Status Moderate → Suspect ([source](https://tracxn.com/d/companies/green-man-char/__ZdJg_3A0SJptNkOg5XdOPUnp86GpP0A5oS7MXMOQ2Ws))
 - **2026-05-01** — Status Active → Moderate ([source](https://tracxn.com/d/companies/green-man-char/__ZdJg_3A0SJptNkOg5XdOPUnp86GpP0A5oS7MXMOQ2Ws))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://greenmanchar.com.au/))

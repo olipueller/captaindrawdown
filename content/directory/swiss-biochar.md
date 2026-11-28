@@ -7,7 +7,7 @@ url: "/directory/swiss-biochar/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Swiss Biochar: biochar company, Switzerland | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.swiss-biochar.com/"
 company_linkedin: "https://www.linkedin.com/company/swissbiochar/"
 company_country: "Switzerland"
@@ -16,6 +16,7 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.swiss-biochar.com/" target="_blank" rel="noopener">https://www.swiss-biochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/swissbiochar/" target="_blank" rel="noopener">swissbiochar</a></td></tr>
@@ -34,6 +35,8 @@ Swiss Biochar is a Swiss producer of EBC-certified biochar and soil substrates b
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.swiss-biochar.com/))
+- **2026-11-23** — News: Swiss Biochar Study Finds Variable Carbon Gains, Less Nitrogen ([source](https://biochartoday.com/news/agroscope-and-university-of-peradeniya-five-year-swiss-trial-finds-biochar-reduces-nitrogen-demand-per-unit-of-soil-carbon-gained/?utm_source=bluesky&utm_medium=jetpack_social))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://www.swiss-biochar.com/?lang=en))
 - **2026-08-15** — Status Suspect → Active ([source](https://www.swiss-biochar.com/?lang=en))
 - **2026-08-06** — News: Isometric Issues First Swiss Biochar Certificates to Bioenergie Frauenfeld AG – Biochar Today ([source](https://biochartoday.com/news/isometric-issues-first-swiss-biochar-certificates-to-bioenergie-frauenfeld-ag/))

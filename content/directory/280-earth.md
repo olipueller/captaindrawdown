@@ -7,7 +7,7 @@ url: "/directory/280-earth/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "280 Earth: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://280.earth"
 company_linkedin: "https://www.linkedin.com/company/280-earth/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://280.earth" target="_blank" rel="noopener">https://280.earth</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/280-earth/" target="_blank" rel="noopener">280-earth</a></td></tr>
@@ -39,6 +39,7 @@ company_country: "United States"
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://280.earth))
 - **2026-08-20** — News: Nice detail on the water byproduct: 280 Earth's sorbent process releases H2O as it captures CO2… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mtit7azrnw23))
 - **2026-05-28** — News: 280 Earth Operates Direct Air Capture Facility, Closes $50M Project Funding | Turbomachinery… ([source](https://www.turbomachinerymag.com/view/280-earth-operates-direct-air-capture-facility-closes-50m-project-funding))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://280.earth/stories/))

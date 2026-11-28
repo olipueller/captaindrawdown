@@ -7,7 +7,7 @@ url: "/directory/airhive/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Airhive: direct air capture company, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.airhive.earth/"
 company_linkedin: "https://www.linkedin.com/company/carbonnet-limited/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Mineral looping<br><small>Lime or another mineral binds CO2 from open air and is regenerated in a kiln, again and again.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.airhive.earth/" target="_blank" rel="noopener">https://www.airhive.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonnet-limited/" target="_blank" rel="noopener">carbonnet-limited</a></td></tr>
@@ -35,6 +35,7 @@ Airhive, founded in 2022, is a UK-based DAC company developing a low-cost, energ
 
 ## History
 
+- **2026-11-28** — Method set to Mineral looping ([source](https://www.airhive.earth/))
 - **2026-10-11** — News: Airhive: Read all about it! We're working with Australian Carbon Vault to develop a multi-purpose… ([source](https://www.linkedin.com/company/carbonnet-limited/#post-0ce409cee57f))
 - **2026-10-01** — News: Carbyon: Today marks a significant step for Carbyon: Airhive has acquired Carbyon. Two European… ([source](https://www.linkedin.com/company/carbyon/#post-2c042cfc38ac))
 - **2026-09-15** — News: Mission Zero: Huge congratulations to our PhD alumni, Shiladitya Ghosh and Jasper Wong , on the… ([source](https://www.linkedin.com/company/missionzerotech/#post-c98522899895))
@@ -64,7 +65,6 @@ Airhive, founded in 2022, is a UK-based DAC company developing a low-cost, energ
 - **2026-05-01** — Status Active → Moderate ([source](https://tracxn.com/d/companies/airhive/__58otEpxQIKuZ3IUk3wwzVyXRekF9iOrUoIuzs9evcG0))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.airhive.earth/publications/airhive-opens-one-of-the-worlds-largest-and-lowest-cost-direct-air-capture-systems))
 - **2026-04-19** — Status Active → Moderate ([source](https://tracxn.com/d/companies/airhive/__58otEpxQIKuZ3IUk3wwzVyXRekF9iOrUoIuzs9evcG0))
-- **2026-04-18** — Classified as DAC, supplier, 🟢 Active ([source](https://www.airhive.earth/publications/airhive-opens-one-of-the-worlds-largest-and-lowest-cost-direct-air-capture-systems))
 
 ---
 

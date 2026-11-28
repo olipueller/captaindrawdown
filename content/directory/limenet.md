@@ -7,7 +7,7 @@ url: "/directory/limenet/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
 seo_title: "Limenet: ocean CDR company, Italy | Captain Drawdown"
-lastmod: "2026-11-09"
+lastmod: "2026-11-28"
 company_url: "https://limenet.tech/en/"
 company_linkedin: "https://www.linkedin.com/company/limenet-tech/"
 company_country: "Italy"
@@ -17,7 +17,7 @@ company_country: "Italy"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Ocean Alkalinity Enhancement</td></tr>
+  <tr><th>Method</th><td>Ocean alkalinity enhancement<br><small>Adds alkaline minerals or solutions directly to seawater or the coast.</small></td></tr>
   <tr><th>Country</th><td>Italy</td></tr>
   <tr><th>Website</th><td><a href="https://limenet.tech/en/" target="_blank" rel="noopener">https://limenet.tech/en/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/limenet-tech/" target="_blank" rel="noopener">limenet-tech</a></td></tr>
@@ -40,6 +40,7 @@ Limenet is an Italian climate tech company operating an ocean alkalinity enhance
 
 ## History
 
+- **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://limenet.tech/en/))
 - **2026-11-09** — News: Limenet: On October 6, the OAE Data Commons officially went live, and Limenet is part of it.... ([source](https://www.linkedin.com/company/limenet-tech/#post-9aab59545724))
 - **2026-10-09** — News: Limenet: Limenet takes another step towards full technology validation. We have started the cons ([source](https://www.linkedin.com/company/limenet-tech/#post-d9543ef1e5a9))
 - **2026-09-04** — News: Limenet: How #sustainable are CO2 removal solutions when evaluated across their entire life cycle?… ([source](https://www.linkedin.com/company/limenet-tech/#post-02a4a9269a5e))

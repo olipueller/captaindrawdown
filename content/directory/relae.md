@@ -7,7 +7,7 @@ url: "/directory/relae/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Relae: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://relae.co"
 company_country: "United States"
 ---
@@ -15,7 +15,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://relae.co" target="_blank" rel="noopener">https://relae.co</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -32,6 +32,8 @@ Relae is the new name of Carbon Direct, which rebranded in September 2026. It is
 
 ## History
 
+- **2026-11-28** — Method set to Advisory and project development ([source](https://relae.co))
+- **2026-11-27** — News: The New Nasdaq Issuance Calendar Advances Transparency in the Carbon Removal Market | Relae Blog ([source](https://relae.co/blog/the-new-nasdaq-issuance-calendar-advances-transparency-in-the-carbon-removal-market))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://finance.yahoo.com/energy/articles/carbon-direct-becomes-relae-reflecting-121500087.html))
 - **2026-11-16** — Added to the directory ([source](https://circularwire.com/articles/nasdaq-launches-carbon-issuance-calendar-with-relae-for-cdr-buyers))

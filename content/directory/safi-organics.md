@@ -7,7 +7,7 @@ url: "/directory/safi-organics/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Safi Organics: biochar company, Kenya | Captain Drawdown"
-lastmod: "2026-10-04"
+lastmod: "2026-11-28"
 company_url: "https://safiorganics.co.ke/"
 company_linkedin: "https://www.linkedin.com/company/safi-organics-ltd/"
 company_country: "Kenya"
@@ -16,6 +16,7 @@ company_country: "Kenya"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Kenya</td></tr>
   <tr><th>Website</th><td><a href="https://safiorganics.co.ke/" target="_blank" rel="noopener">https://safiorganics.co.ke/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/safi-organics-ltd/" target="_blank" rel="noopener">safi-organics-ltd</a></td></tr>
@@ -34,6 +35,7 @@ Safi Organics is a Kenyan MIT-spinout (founded 2015) that converts rice husks an
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://safiorganics.co.ke/))
 - **2026-10-04** — News: Safi Organics: We’re pleased to share that Safi Organics Ltd has registered with Isometric . Our… ([source](https://www.linkedin.com/company/safi-organics-ltd/#post-ef5e57b17308))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://techmoran.com/2025/01/17/ilara-health-safi-organics-get-1m-237500-respectfully-to-promote-health-food-security/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://safiorganics.co.ke/))

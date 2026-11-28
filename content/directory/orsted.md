@@ -7,7 +7,7 @@ url: "/directory/orsted/"
 pathway: "BECCS"
 liveliness: "🔴 Likely Dead"
 seo_title: "Orsted: BECCS as a side business, Denmark | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://orsted.com/"
 company_linkedin: "https://www.linkedin.com/company/orsted/"
 company_country: "Denmark"
@@ -16,6 +16,7 @@ company_country: "Denmark"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Website</th><td><a href="https://orsted.com/" target="_blank" rel="noopener">https://orsted.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/orsted/" target="_blank" rel="noopener">orsted</a></td></tr>
@@ -37,6 +38,7 @@ company_country: "Denmark"
 
 ## History
 
+- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://orsted.com/))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://www.reuters.com/sustainability/climate-energy/orsted-cut-2000-jobs-by-end-2027-2025-10-09/))
 - **2026-09-15** — Status Suspect → Active ([source](https://www.reuters.com/sustainability/climate-energy/orsted-cut-2000-jobs-by-end-2027-2025-10-09/))
 - **2026-06-15** — Status Active → Suspect ([source](https://www.reuters.com/sustainability/climate-energy/orsted-cut-2000-jobs-by-end-2027-2025-10-09/))

@@ -7,7 +7,7 @@ url: "/directory/biochar-earth/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Biochar Earth: biochar company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://biochar.earth"
 company_linkedin: "https://www.linkedin.com/company/biochar-earth/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://biochar.earth" target="_blank" rel="noopener">https://biochar.earth</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biochar-earth/" target="_blank" rel="noopener">biochar-earth</a></td></tr>
@@ -34,6 +35,7 @@ Biochar Earth is a biochar carbon removal (BCR) supplier focused on converting c
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://biochar.earth))
 - **2026-08-24** — News: Biochar Earth: ðð¶ð1⁄4ð°ðμð®ð¿ ðμð®ð ðμðð ́ð2… ([source](https://www.linkedin.com/company/biochar-earth/#post-5820bb92b1a5))
 - **2026-08-15** — Status Moderate → Active ([source](https://www.linkedin.com/company/biochar-earth/))
 - **2026-08-09** — News: Biochar Earth: The EU just did something historic for carbon removal. And it matters more than most ([source](https://www.linkedin.com/company/biochar-earth/#post-6b60e60877ae))

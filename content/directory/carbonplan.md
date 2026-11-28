@@ -7,7 +7,7 @@ url: "/directory/carbonplan/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "CarbonPlan: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-25"
+lastmod: "2026-11-28"
 company_url: "https://carbonplan.org/"
 company_linkedin: "https://www.linkedin.com/company/carbonplan/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://carbonplan.org/" target="_blank" rel="noopener">https://carbonplan.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonplan/" target="_blank" rel="noopener">carbonplan</a></td></tr>
@@ -35,6 +35,8 @@ CarbonPlan is a U.S. nonprofit (California public benefit corporation) that prod
 
 ## History
 
+- **2026-11-28** — Method set to Research and field building ([source](https://carbonplan.org/))
+- **2026-11-23** — News: Integrated assessment models overestimate carbon removal from enhanced weathering ([source](https://cdrxiv.org/preprint/501))
 - **2026-10-25** — News: @tykukla.bsky.social is a geochemist who’s a Research Scientist at @carbonplan.org. His work… ([source](https://bsky.app/profile/davidho.bsky.social/post/3myqbmawm4s2r))
 - **2026-10-09** — News: CarbonPlan: Our Modeling Bytes series examines in-the-weeds decisions that matter when applying… ([source](https://www.linkedin.com/company/carbonplan/#post-1bf6592fcaf0))
 - **2026-09-25** — News: How averaging out the weather affects enhanced weathering estimates – CarbonPlan ([source](https://carbonplan.org/research/modeling-bytes-03-meteorology))
@@ -63,8 +65,6 @@ CarbonPlan is a U.S. nonprofit (California public benefit corporation) that prod
 - **2026-05-07** — News: Welcoming Isometric and Cercarbono to OffsetsDB – CarbonPlan ([source](https://carbonplan.org/blog/offsetsdb-cercarbono-isometric))
 - **2026-05-01** — Status Moderate → Active
 - **2026-04-28** — News: Job: Executive Director at CarbonPlan - Jobs - Pangeo ([source](https://discourse.pangeo.io/t/job-executive-director-at-carbonplan/5572))
-- **2026-04-23** — News: Captain's CDR Log #112: CarbonPlan's Lithos review puts enhanced weathering's MRV on trial |… ([source](https://captaindrawdown.com/posts/captains-cdr-log-112/))
-- **2026-04-23** — News: Designing a data pipeline for our highest-resolution dataset yet – CarbonPlan ([source](https://carbonplan.org/blog/producing-ocr-data))
 
 ---
 

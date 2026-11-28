@@ -7,7 +7,7 @@ url: "/directory/carbono-capital/"
 pathway: "Biochar"
 liveliness: "🟠 Suspect"
 seo_title: "Carbono Capital: biochar company, Chile | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbono.capital/"
 company_country: "Chile"
 ---
@@ -15,6 +15,7 @@ company_country: "Chile"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Chile</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbono.capital/" target="_blank" rel="noopener">https://www.carbono.capital/</a></td></tr>
   <tr><th>Status</th><td>Suspect (score: 40/100)</td></tr>
@@ -40,6 +41,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.carbono.capital/))
 - **2026-08-15** — Status Moderate → Suspect ([source](https://www.carbono.capital/))
 - **2026-05-01** — Status Active → Moderate ([source](https://www.carbono.capital/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://registry.isometric.com/supplier/spl_1K1T6MQR51S0VENF))

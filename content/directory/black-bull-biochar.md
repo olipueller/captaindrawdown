@@ -7,7 +7,7 @@ url: "/directory/black-bull-biochar/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Black Bull Biochar: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.blackbullbiochar.com/"
 company_linkedin: "https://www.linkedin.com/company/black-bull-biochar-ltd/"
 company_country: "United Kingdom"
@@ -16,6 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.blackbullbiochar.com/" target="_blank" rel="noopener">https://www.blackbullbiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/black-bull-biochar-ltd/" target="_blank" rel="noopener">black-bull-biochar-ltd</a></td></tr>
@@ -47,6 +48,8 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.blackbullbiochar.com/))
+- **2026-11-26** — News: What does it actually take to get a biochar project from production to issued carbon credits? Our... ([source](https://www.linkedin.com/feed/update/urn:li:share:7531637007408656384/))
 - **2026-08-21** — News: Black Bull Biochar: Black Bull Biochar is back at #Groundswell ! Come find us at Stand E9. Daniel ([source](https://www.linkedin.com/company/black-bull-biochar-ltd/#post-962d8f05940e))
 - **2026-08-21** — News: Black Bull Biochar: I'm really thrilled to show you some great validation regarding biochar and its ([source](https://www.linkedin.com/company/black-bull-biochar-ltd/#post-338803ee8a1c))
 - **2026-08-01** — News: Bluefield Renewable Energy: https://lnkd.in/gcAZQQRT We can surely use feed grade biochar for all… ([source](https://www.linkedin.com/company/bluefieldrenewable/#post-d20b1de985da))

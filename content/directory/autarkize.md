@@ -7,7 +7,7 @@ url: "/directory/autarkize/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "autarkize: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-12"
+lastmod: "2026-11-28"
 company_url: "https://www.autarkize.com"
 company_linkedin: "https://www.linkedin.com/company/autarkize/"
 company_country: "Germany"
@@ -16,7 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.autarkize.com" target="_blank" rel="noopener">https://www.autarkize.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/autarkize/" target="_blank" rel="noopener">autarkize</a></td></tr>
@@ -35,6 +35,7 @@ Autarkize is a German climate-tech startup based in Pfronten/Allgäu that develo
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.autarkize.com))
 - **2026-11-12** — News: Herzlichen Glückwunsch an autarkize zum SZ Gipfelstürmer-Award 2026! Wir gratulieren unserem... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7526648030737993738/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.autarkize.com/en))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/autarkize))

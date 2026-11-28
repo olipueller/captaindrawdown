@@ -7,7 +7,7 @@ url: "/directory/eoc-energy-ocean/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "eoc energy ocean: biochar company, Switzerland | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://energyocean.ch/"
 company_linkedin: "https://www.linkedin.com/company/eoc-energy-ocean-gmbh/"
 company_country: "Switzerland"
@@ -16,6 +16,7 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://energyocean.ch/" target="_blank" rel="noopener">https://energyocean.ch/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/eoc-energy-ocean-gmbh/" target="_blank" rel="noopener">eoc-energy-ocean-gmbh</a></td></tr>
@@ -34,6 +35,7 @@ eoc energy ocean GmbH is a Lucerne-based Swiss biochar producer that operates a 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://energyocean.ch/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://www.linkedin.com/in/benjamin-schmei%C3%9Fer-3a0b657b/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://energyocean.ch/))
 - **2026-04-19** — Merged a duplicate entry: Energy Ocean

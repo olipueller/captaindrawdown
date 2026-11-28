@@ -7,7 +7,7 @@ url: "/directory/climitra/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Climitra: biochar company, India | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://climitra.com/"
 company_linkedin: "https://www.linkedin.com/company/climitra/"
 company_country: "India"
@@ -16,6 +16,7 @@ company_country: "India"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://climitra.com/" target="_blank" rel="noopener">https://climitra.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/climitra/" target="_blank" rel="noopener">climitra</a></td></tr>
@@ -34,6 +35,7 @@ Climitra Carbon Private Limited is a Delhi-based biochar startup incorporated in
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://climitra.com/))
 - **2026-11-03** — News: Climitra: India’s draft National Steel Policy names biochar as one way to reduce coal use in… ([source](https://www.linkedin.com/company/climitra/#post-da6d855041d0))
 - **2026-10-05** — News: 30 Startups To Watch: Startups That Caught Our Eye In September 2026 - EUROPE SAYS ([source](https://www.europesays.com/3291411/))
 - **2026-10-01** — News: 30 Startups To Watch: Startups That Caught Our Eye In September 2026 ([source](https://inc42.com/startups/30-startups-to-watch-startups-that-caught-our-eye-in-september-2026/))

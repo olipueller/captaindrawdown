@@ -7,7 +7,7 @@ url: "/directory/scs/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "SCS: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.scs.earth/"
 company_linkedin: "https://www.linkedin.com/company/scs-gmbh-stuttgart/"
 company_country: "Germany"
@@ -16,6 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.scs.earth/" target="_blank" rel="noopener">https://www.scs.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/scs-gmbh-stuttgart/" target="_blank" rel="noopener">scs-gmbh-stuttgart</a></td></tr>
@@ -34,6 +35,7 @@ SCS GmbH is a Stuttgart-area German startup producing biochar from regional biom
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.scs.earth/))
 - **2026-09-15** — Status Active → Likely Dead ([source](https://www.scs.earth/scs/en/home))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.scs.earth/scs/en/home))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))

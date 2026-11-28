@@ -7,7 +7,7 @@ url: "/directory/hempalta/"
 pathway: "Biochar"
 liveliness: "🟠 Suspect"
 seo_title: "HEMPALTA: biochar company, Canada | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.hempalta.com/"
 company_linkedin: "https://www.linkedin.com/company/hemp-alta/"
 company_country: "Canada"
@@ -17,6 +17,7 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.hempalta.com/" target="_blank" rel="noopener">https://www.hempalta.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/hemp-alta/" target="_blank" rel="noopener">hemp-alta</a></td></tr>
@@ -35,6 +36,7 @@ Hempalta Corp. (TSXV: HEMP) is a Calgary-based AgTech and climate-technology com
 
 ## History
 
+- **2026-11-28** — Method set to Services and field building ([source](https://www.hempalta.com/))
 - **2026-06-15** — Status Active → Suspect ([source](https://investingnews.com/stocks/tsxv-hemp/hempalta/))
 - **2026-05-01** — Status Moderate → Active ([source](https://investingnews.com/stocks/tsxv-hemp/hempalta/))
 - **2026-05-01** — Status Active → Moderate ([source](https://investingnews.com/stocks/tsxv-hemp/hempalta/))

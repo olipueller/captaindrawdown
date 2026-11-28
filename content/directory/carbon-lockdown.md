@@ -7,7 +7,7 @@ url: "/directory/carbon-lockdown/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "Carbon Lockdown: biomass burial company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://carbonlockdown.net/"
 company_linkedin: "https://www.linkedin.com/company/carbon-lockdown/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://carbonlockdown.net/" target="_blank" rel="noopener">https://carbonlockdown.net/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-lockdown/" target="_blank" rel="noopener">carbon-lockdown</a></td></tr>
@@ -48,6 +48,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biomass burial on land ([source](https://carbonlockdown.net/))
 - **2026-09-21** — News: Carbon Lockdown: Tour of Europe, July 2, near Rotterdam, the Netherlands 26% of the Netherlands… ([source](https://www.linkedin.com/company/carbon-lockdown/#post-4f2376789ae5))
 - **2026-04-19** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://carbonlockdown.net/))
 - **2026-04-18** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://carbonlockdown.net/))

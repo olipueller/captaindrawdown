@@ -7,7 +7,7 @@ url: "/directory/geca-environment/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "GECA Environment: biochar ecosystem company, Canada | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://gecaenviro.com/"
 company_linkedin: "https://www.linkedin.com/company/geca-environnement/"
 company_country: "Canada"
@@ -17,7 +17,7 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://gecaenviro.com/" target="_blank" rel="noopener">https://gecaenviro.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/geca-environnement/" target="_blank" rel="noopener">geca-environnement</a></td></tr>
@@ -36,6 +36,7 @@ GECA Environnement is a Quebec City-based consulting firm specializing in biocha
 
 ## History
 
+- **2026-11-28** — Method set to Services and field building ([source](https://gecaenviro.com/))
 - **2026-08-15** — Status Moderate → Active
 - **2026-08-13** — News: GECA Environment: Stop venting the surplus pyrolysis syngas from your biochar facility — turn it… ([source](https://www.linkedin.com/company/geca-environnement/#post-84e4aab4a7c5))
 - **2026-08-06** — News: GECA Environment: Canada just put federal money behind biochar infrastructure — and it's coming… ([source](https://www.linkedin.com/company/geca-environnement/#post-c824f2c12283))

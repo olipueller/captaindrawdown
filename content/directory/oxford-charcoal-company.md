@@ -7,7 +7,7 @@ url: "/directory/oxford-charcoal-company/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Oxford Charcoal Company: biochar as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.oxfordcharcoal.co.uk/"
 company_linkedin: "https://www.linkedin.com/company/the-oxford-charcoal-company-ltd/"
 company_country: "United Kingdom"
@@ -16,6 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.oxfordcharcoal.co.uk/" target="_blank" rel="noopener">https://www.oxfordcharcoal.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/the-oxford-charcoal-company-ltd/" target="_blank" rel="noopener">the-oxford-charcoal-company-ltd</a></td></tr>
@@ -34,6 +35,7 @@ Oxford Charcoal Company is a UK producer of ethically-sourced lumpwood gourmet c
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.oxfordcharcoal.co.uk/))
 - **2026-09-15** — Status Suspect → Likely Dead ([source](https://www.oxfordcharcoal.co.uk/))
 - **2026-05-01** — Status Active → Suspect ([source](https://www.oxfordcharcoal.co.uk/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.oxfordcharcoal.co.uk/gardening-biochar-grow-lush-vegetables))

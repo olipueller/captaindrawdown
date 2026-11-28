@@ -7,7 +7,7 @@ url: "/directory/isometric/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Isometric: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-18"
+lastmod: "2026-11-28"
 company_url: "https://isometric.com/"
 company_linkedin: "https://www.linkedin.com/company/exponential-hq/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://isometric.com/" target="_blank" rel="noopener">https://isometric.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/exponential-hq/" target="_blank" rel="noopener">exponential-hq</a></td></tr>
@@ -39,6 +39,13 @@ Isometric is a carbon removal registry headquartered in London (with offices in 
 
 ## History
 
+- **2026-11-28** — Method set to Registry and standard ([source](https://isometric.com/))
+- **2026-11-27** — News: Offstream: Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal... ([source](https://www.linkedin.com/company/useoffstream/#post-b19f0a7b7d90))
+- **2026-11-26** — News: South Pole: The list of programmes that can supply CORSIA units for 2027–2029 has doubled, but it... ([source](https://www.linkedin.com/company/south-pole-/#post-f43e0d4570f5))
+- **2026-11-26** — News: AIRSMAT: Agriculture can be part of the climate solution. Through BROWNTM, we're connecting... ([source](https://www.linkedin.com/company/airsmat/#post-7816354c0add))
+- **2026-11-21** — News: Isometric: 14 projects from developers certified by Isometric have been selected to supply carbon... ([source](https://www.linkedin.com/company/exponential-hq/#post-6e07c8396890))
+- **2026-11-20** — News: Carbonera, Inc.: This will help several of our well-plugging clients monetize their investments... ([source](https://www.linkedin.com/company/carboneraexchange2023/#post-88276c991f38))
+- **2026-11-20** — News: GreenChar Climate Solutions: Isometric has signed its first project developers in China, providing... ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-304decc0732f))
 - **2026-11-18** — News: Cula: 7,142 credits issued for Graphyte Isometric has certified 7,142 carbon removal certificates... ([source](https://www.linkedin.com/company/cula-technologies/#post-874a534d341b))
 - **2026-11-17** — News: CDRexperts: How close is mineral carbonation (MC) to commercial-scale carbon removal? We checked... ([source](https://www.linkedin.com/company/cdrexperts/#post-b6a69920a794))
 - **2026-11-17** — News: CO2-Sync: https://lnkd.in/grH_sxNf A major milestone for CO2-Sync, Carbo-FORCE—and what we believe... ([source](https://www.linkedin.com/company/co2-sync/#post-7cdf002df5be))
@@ -62,13 +69,6 @@ Isometric is a carbon removal registry headquartered in London (with offices in 
 - **2026-10-31** — News: News Oct 27, 2026 Autumn Update 2026 One new module and four targeted updates Stacy Kauk, P.Eng.… ([source](https://isometric.com/writing-articles/autumn-update-2026))
 - **2026-10-31** — News: Biodiversal: 2026 Q1: 6 clusters. 560 families. 72 production sites. From Pitalito (Huila) to… ([source](https://www.linkedin.com/company/biodiversal/#post-a2497b8e5fe9))
 - **2026-10-29** — News: Ocean pHix: The Autumn Update 2026 is now live. Isometric releases protocol updates twice a year… ([source](https://www.linkedin.com/company/isometric-hq/#post-4e84ac787efc))
-- **2026-10-27** — News: Terradot and HASI Close $34M Investment for Carbon Removal Projects ([source](https://finance.yahoo.com/energy/articles/terradot-hasi-close-34m-investment-140000988.html))
-- **2026-10-27** — News: Terradot and HASI Close $34M Investment for Carbon Removal Projects | FinancialContent ([source](https://www.financialcontent.com/article/bizwire-2026-10-27-terradot-and-hasi-close-34m-investment-for-carbon-removal-projects))
-- **2026-10-27** — News: Nuffield Scholar Reports Back On Biochar’s Potential ([source](https://www.global-agriculture.com/global-agriculture/nuffield-scholar-reports-back-on-biochars-potential/))
-- **2026-10-27** — News: ADM: ADM is making investments in its Columbus, Nebraska, ethanol plant that are expected to add 20 ([source](https://www.linkedin.com/company/adm/#post-2e622a55e5c9))
-- **2026-10-27** — News: Onnu: We’re pleased to announce that, following a rigorous validation of our CarboFlow technology… ([source](https://www.linkedin.com/company/onnuhq/#post-21cbe8dd2c30))
-- **2026-10-26** — News: Offstream: Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal… ([source](https://www.linkedin.com/company/useoffstream/#post-208cf8b9f2c3))
-- **2026-10-26** — News: Substrate Biochar: BIG NEWS - Charworks 01, our first site in South Africa, is now operational. Our ([source](https://www.linkedin.com/company/substrate-biochar/#post-d0966624a72c))
 
 ---
 

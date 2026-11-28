@@ -7,7 +7,7 @@ url: "/directory/windcapture-technology/"
 pathway: "DAC"
 liveliness: "🟡 Moderate"
 seo_title: "WindCapture Technology: direct air capture company, Ireland | Captain Drawdown"
-lastmod: "2026-05-01"
+lastmod: "2026-11-28"
 company_url: "https://www.windcapturetech.com"
 company_country: "Ireland"
 ---
@@ -16,7 +16,7 @@ company_country: "Ireland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Ireland</td></tr>
   <tr><th>Website</th><td><a href="https://www.windcapturetech.com" target="_blank" rel="noopener">https://www.windcapturetech.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -33,6 +33,7 @@ WindCapture Technologies is a Dublin, Ireland-based startup founded in 2022 by A
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.windcapturetech.com))
 - **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.businesspost.ie/making-it-work/making-it-work-start-up-wind-capture-technologies-plans-funding-round-to-drive-growth/))
 - **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.crunchbase.com/organization/windcapture-technologies))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/windcapture-technology))

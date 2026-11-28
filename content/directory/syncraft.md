@@ -7,7 +7,7 @@ url: "/directory/syncraft/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Syncraft: biochar company, Austria | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.syncraft.at/en/"
 company_linkedin: "https://www.linkedin.com/company/syncraft/"
 company_country: "Austria"
@@ -17,6 +17,7 @@ company_country: "Austria"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Website</th><td><a href="https://www.syncraft.at/en/" target="_blank" rel="noopener">https://www.syncraft.at/en/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/syncraft/" target="_blank" rel="noopener">syncraft</a></td></tr>
@@ -40,6 +41,9 @@ Syncraft is an Austrian high-tech company based in Schwaz, Tyrol that builds pat
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.syncraft.at/en/))
+- **2026-11-26** — News: SYNCRAFT | 13 likes | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7531658164530913280/))
+- **2026-11-20** — News: SYNCRAFT | 15 likes · 1 comment | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:share:7529516538740224000/))
 - **2026-11-12** — News: #syncraft #rückwärtskraftwerk #carbonremoval | SYNCRAFT ([source](https://www.linkedin.com/feed/update/urn:li:share:7526555043769225216/))
 - **2026-11-07** — News: #teamsyncraft #syncraft #hermes2026 | SYNCRAFT ([source](https://www.linkedin.com/feed/update/urn:li:share:7524554400250638336/))
 - **2026-11-06** — News: #gemeinsam #syncraft #rückwärtskraftwerk #bioenergie | SYNCRAFT ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7524391316571619328/))
@@ -67,9 +71,6 @@ Syncraft is an Austrian high-tech company based in Schwaz, Tyrol that builds pat
 - **2026-06-24** — News: #biocharsummit2026 #biochar #carbonremoval #syncraft #reversepowerplant #gänserndorf #networking… ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7473362437627453440/))
 - **2026-06-24** — News: #syncraft #biochar #ebc #carbonremoval #kreislaufwirtschaft #energiewende #biokohle | SYNCRAFT ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7475467721971974144/))
 - **2026-06-04** — News: #teamsyncraft #teamsyncraft #teamsyncraft #teamsyncraft | SYNCRAFT ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7467960335140950016/))
-- **2026-05-06** — News: #climateweekzurich #bioenergie #carbonremoval #cdr #klimapositiveenergie… ([source](https://www.linkedin.com/feed/update/urn:li:share:7457433884553576448/))
-- **2026-04-23** — News: #syncraft #rückwärtskraftwerk #teamsyncraft #biochar #erneuerbareenergie #kreislaufwirtschaft… ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7453049783495061504/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://cleantechnica.com/2025/11/10/austrian-resort-inaugurates-its-climate-positive-syncraft-powerplant/))
 
 ---
 

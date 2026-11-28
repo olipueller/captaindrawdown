@@ -7,7 +7,7 @@ url: "/directory/tierra-prieta/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Tierra Prieta: biochar company, Mexico | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.tierraprieta.org/en"
 company_linkedin: "https://www.linkedin.com/company/tierra-prieta/"
 company_country: "Mexico"
@@ -16,6 +16,7 @@ company_country: "Mexico"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Mexico</td></tr>
   <tr><th>Website</th><td><a href="https://www.tierraprieta.org/en" target="_blank" rel="noopener">https://www.tierraprieta.org/en</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/tierra-prieta/" target="_blank" rel="noopener">tierra-prieta</a></td></tr>
@@ -46,6 +47,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.tierraprieta.org/en))
 - **2026-09-04** — News: Tierra Prieta: The Latin America Carbon Removal Investment Roadmap is live.… ([source](https://www.linkedin.com/company/tierra-prieta/#post-d7a836388d82))
 - **2026-09-04** — News: Tierra Prieta: Proud to share that Tierra Prieta is featured in the 2026 cCarbon CDR Compass Report ([source](https://www.linkedin.com/company/tierra-prieta/#post-b4a4991d26ff))
 - **2026-08-03** — News: Tierra Prieta: ðð Latin America Gets A New Carbon Removal Investment Roadmap Carbon Business… ([source](https://www.linkedin.com/company/tierra-prieta/#post-49a6e25d0f32))

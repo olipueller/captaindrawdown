@@ -7,7 +7,7 @@ url: "/directory/clairity-technology/"
 pathway: "DAC"
 liveliness: "🔴 Likely Dead"
 seo_title: "Clairity Technology: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.clairitytech.com/"
 company_linkedin: "https://www.linkedin.com/company/clairity-tech/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.clairitytech.com/" target="_blank" rel="noopener">https://www.clairitytech.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/clairity-tech/" target="_blank" rel="noopener">clairity-tech</a></td></tr>
@@ -45,6 +45,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.clairitytech.com/))
 - **2026-05-22** — Status Suspect → Likely Dead ([source](https://www.businesswire.com/news/home/20250520800629/en/Cool-Effect-Adds-First-Direct-Air-Capture-Project-to-Portfolio-Following-Rigorous-Review))
 - **2026-05-01** — Status Active → Suspect ([source](https://www.businesswire.com/news/home/20250520800629/en/Cool-Effect-Adds-First-Direct-Air-Capture-Project-to-Portfolio-Following-Rigorous-Review))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.fastcompany.com/91299835/in-las-vegas-a-former-spacex-engineer-is-pulling-co2-from-the-air-and-turning-it-into-concrete))

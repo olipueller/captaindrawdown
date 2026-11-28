@@ -7,7 +7,7 @@ url: "/directory/oraquel/"
 pathway: "DAC"
 liveliness: "🟠 Suspect"
 seo_title: "Oraquel: direct air capture company, Poland | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.oraquel.com/"
 company_country: "Poland"
 ---
@@ -15,7 +15,7 @@ company_country: "Poland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Poland</td></tr>
   <tr><th>Website</th><td><a href="https://www.oraquel.com/" target="_blank" rel="noopener">https://www.oraquel.com/</a></td></tr>
   <tr><th>Status</th><td>Suspect (score: 40/100)</td></tr>
@@ -32,6 +32,7 @@ Oraquel S.A. is a Warsaw-based direct air capture developer that designs modular
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.oraquel.com/))
 - **2026-09-15** — Status Moderate → Suspect ([source](https://www.oraquel.com/de/how-many-liters-of-water-are-there-in-the-world-de))
 - **2026-05-01** — Status Active → Moderate ([source](https://www.oraquel.com/de/how-many-liters-of-water-are-there-in-the-world-de))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://esgnews.com/poland-to-launch-first-direct-air-capture-facility-in-kielce/))

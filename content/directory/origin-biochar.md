@@ -7,7 +7,7 @@ url: "/directory/origin-biochar/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Origin Biochar: biochar as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://originbiochar.com/"
 company_linkedin: "https://www.linkedin.com/company/originbiochar/"
 company_country: "United Kingdom"
@@ -16,6 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://originbiochar.com/" target="_blank" rel="noopener">https://originbiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/originbiochar/" target="_blank" rel="noopener">originbiochar</a></td></tr>
@@ -34,6 +35,7 @@ Origin Biochar is a biochar product brand of R&S Biomass Equipment Ltd, a Northe
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://originbiochar.com/))
 - **2026-09-15** — Status Likely Dead → Active ([source](https://originbiochar.com/))
 - **2026-08-28** — News: Planboo: Third-party carbon ratings help credit buyers decide which projects to fund or not. So… ([source](https://www.linkedin.com/company/planboo/#post-704fe9638007))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://originbiochar.com/))

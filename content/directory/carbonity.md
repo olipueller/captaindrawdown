@@ -7,7 +7,7 @@ url: "/directory/carbonity/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Carbonity: biochar company, Canada | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://carbonity.ca/"
 company_linkedin: "https://www.linkedin.com/company/carbonity/"
 company_country: "Canada"
@@ -16,6 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://carbonity.ca/" target="_blank" rel="noopener">https://carbonity.ca/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonity/" target="_blank" rel="noopener">carbonity</a></td></tr>
@@ -34,6 +35,7 @@ Carbonity is a joint venture equally owned by Airex Energy, Groupe Rémabec, and
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://carbonity.ca/))
 - **2026-10-15** — Status Suspect → Active ([source](https://airex-energy.com/carbonity-plant/))
 - **2026-10-12** — News: Biochar Market Size, Share, Trends, Competitive Landscape, Regional Analysis and Forecast 2026–2035 ([source](https://www.marketbusinessinsights.com/biochar-market))
 - **2026-10-08** — News: Biochar Fertilizer Market to Reach USD 8.9 Billion by 2036, Australia - CAGR 17.0%, UK - CAGR… ([source](https://www.openpr.com/news/4655430/biochar-fertilizer-market-to-reach-usd-8-9-billion-by-2036))

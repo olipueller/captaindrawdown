@@ -7,7 +7,7 @@ url: "/directory/cdrjobs/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "CDRjobs: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-24"
+lastmod: "2026-11-28"
 company_url: "https://www.cdrjobs.earth"
 company_linkedin: "https://www.linkedin.com/company/cdrjobs/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Software and data<br><small>Software, data or analytics for the removal market that is not MRV.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.cdrjobs.earth" target="_blank" rel="noopener">https://www.cdrjobs.earth</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cdrjobs/" target="_blank" rel="noopener">cdrjobs</a></td></tr>
@@ -35,6 +35,8 @@ CDRjobs is a dedicated jobs board and industry-insights platform for the carbon 
 
 ## History
 
+- **2026-11-28** — Method set to Software and data ([source](https://www.cdrjobs.earth))
+- **2026-11-23** — News: CDRjobs: Another win for Arca and carbon removal! The Government of Canada has awarded Arca a... ([source](https://www.linkedin.com/company/cdrjobs/#post-77b2f34f4b1f))
 - **2026-10-24** — News: CDRjobs: Mineralization had a pretty good week last week Frontier buyers signed an $11.7 million… ([source](https://www.linkedin.com/company/cdrjobs/#post-fa41c9f39f1d))
 - **2026-09-10** — News: CDRjobs: We're excited to announce our partnership with atmosfair gGmbH This marks Atmosfair's… ([source](https://www.linkedin.com/company/cdrjobs/#post-cb9a19e874cc))
 - **2026-08-15** — Status Moderate → Active

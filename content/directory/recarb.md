@@ -7,7 +7,7 @@ url: "/directory/recarb/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "recarb: CDR enabling technology, Germany | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.recarb.earth/"
 company_linkedin: "https://www.linkedin.com/company/recarb-earth/"
 company_country: "Germany"
@@ -17,7 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Rating and insurance<br><small>Rates removal projects or insures their delivery.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.recarb.earth/" target="_blank" rel="noopener">https://www.recarb.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/recarb-earth/" target="_blank" rel="noopener">recarb-earth</a></td></tr>
@@ -36,6 +36,7 @@ recarb is a Hamburg-based nature-tech company founded in 2022 that provides a di
 
 ## History
 
+- **2026-11-28** — Method set to Rating and insurance ([source](https://www.recarb.earth/))
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.recarb.earth/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/recarb))

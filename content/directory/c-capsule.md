@@ -7,7 +7,7 @@ url: "/directory/c-capsule/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "C-Capsule: CDR enabling technology, Netherlands | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://c-capsule.com/"
 company_linkedin: "https://www.linkedin.com/company/c-capsule/"
 company_country: "Netherlands"
@@ -16,7 +16,7 @@ company_country: "Netherlands"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://c-capsule.com/" target="_blank" rel="noopener">https://c-capsule.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/c-capsule/" target="_blank" rel="noopener">c-capsule</a></td></tr>
@@ -35,6 +35,7 @@ C-Capsule is a carbon removal certification and registry service operated by Evi
 
 ## History
 
+- **2026-11-28** — Method set to Registry and standard ([source](https://c-capsule.com/))
 - **2026-09-07** — News: C-Capsule: Weâre excited to support Cowboy Clean Fuels and Absolute Climate raising the bar for… ([source](https://www.linkedin.com/company/c-capsule/#post-97784a80b61f))
 - **2026-08-30** — News: C-Capsule: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership to… ([source](https://www.linkedin.com/company/c-capsule/#post-c510d507effe))
 - **2026-08-15** — Status Moderate → Active

@@ -7,7 +7,7 @@ url: "/directory/carboncapture-inc/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "CarbonCapture Inc.: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carboncapture.com/"
 company_linkedin: "https://www.linkedin.com/company/carbon-capture-inc/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.carboncapture.com/" target="_blank" rel="noopener">https://www.carboncapture.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-capture-inc/" target="_blank" rel="noopener">carbon-capture-inc</a></td></tr>
@@ -35,6 +35,7 @@ CarbonCapture Inc. is a Los Angeles-based direct air capture technology company 
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.carboncapture.com/))
 - **2026-11-15** — Status Suspect → Active ([source](https://www.carboncapture.com/purchasing-crc))
 - **2026-10-15** — Status Active → Suspect ([source](https://www.carboncapture.com/purchasing-crc))
 - **2026-08-15** — Status Moderate → Active ([source](https://www.carboncapture.com/purchasing-crc))

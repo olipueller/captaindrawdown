@@ -7,7 +7,7 @@ url: "/directory/carboncure/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "CarbonCure: mineralization company, Canada | Captain Drawdown"
-lastmod: "2026-11-13"
+lastmod: "2026-11-28"
 company_url: "https://www.carboncure.com/"
 company_linkedin: "https://www.linkedin.com/company/carboncure-technologies/"
 company_country: "Canada"
@@ -16,7 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Carbon Utilization</td></tr>
+  <tr><th>Method</th><td>CO2 in concrete and building materials<br><small>Binds CO2 as carbonate in concrete, aggregates or other building products.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.carboncure.com/" target="_blank" rel="noopener">https://www.carboncure.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carboncure-technologies/" target="_blank" rel="noopener">carboncure-technologies</a></td></tr>
@@ -39,6 +39,10 @@ CarbonCure Technologies is a Halifax, Canada-based carbon utilization company th
 
 ## History
 
+- **2026-11-28** — Method set to CO2 in concrete and building materials ([source](https://www.carboncure.com/))
+- **2026-11-27** — News: CarbonCure Eyes New Global Markets Amid A Shifting US Political Landscape ([source](https://carbonherald.com/carboncure-eyes-new-global-markets-amid-a-shifting-us-political-landscape/?utm_source=rss&utm_medium=rss&utm_campaign=carboncure-eyes-new-global-markets-amid-a-shifting-us-political-landscape))
+- **2026-11-23** — News: Global CCU-Derived Carbon Materials Market 2026-2036 | Triple-Revenue Models Unlock Policy-Backed... ([source](https://www.globenewswire.com/news-release/2026/11/23/3408534/28124/en/global-ccu-derived-carbon-materials-market-2026-2036-triple-revenue-models-unlock-policy-backed-growth-in-batteries-construction-and-carbon-markets.html))
+- **2026-11-23** — News: Apples to Oranges: Perspectives from the Judges of the XPRIZE Carbon Removal ([source](https://doi.org/10.1017/cat.2026.10016))
 - **2026-11-13** — News: From the Midwest to the Middle East: CarbonCure Concrete at Airports Worldwide - CarbonCure... ([source](https://www.carboncure.com/blog/concrete-corner/from-the-midwest-to-the-middle-east-carboncure-concrete-at-airports-worldwide/))
 - **2026-11-05** — News: CarbonCure: We recently sat down with Vishnu Chaudhari, M.Eng., P.Eng. , CarbonCure's Sr. Research… ([source](https://www.linkedin.com/company/carboncure-technologies/#post-ce71039e0a68))
 - **2026-10-27** — News: Carbon Capture Market Trends And Forecast Analysis Reveal Strong Long-Term Potential ([source](https://www.einpresswire.com/article/951776681/carbon-capture-market-trends-and-forecast-analysis-reveal-strong-long-term-potential))
@@ -65,10 +69,6 @@ CarbonCure Technologies is a Halifax, Canada-based carbon utilization company th
 - **2026-06-09** — News: California just began to impose CO2-neutrality regulations on commercial buildings last year which… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mnucokzco227))
 - **2026-06-04** — News: Careers - CarbonCure Technologies Inc. ([source](https://www.carboncure.com/careers/))
 - **2026-06-04** — News: Ready to do the best work of your career—while literally saving the planet? #CarbonCure is hiring ([source](https://x.com/CarbonCure/status/2062560838926438843))
-- **2026-05-29** — News: I wonder if the lawyers attempting to convince the judge or jury will call upon "The Honest Broker" ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mmyvpmhw3k2q))
-- **2026-05-28** — News: "Our technology-based, high value carbon offset purchases were concrete carbon capture (from… ([source](https://x.com/CarbonCure/status/2059988982415396885))
-- **2026-05-23** — News: @Sammy_Roth I kept thinking: no book saves the world. The harder part is building the institutional ([source](https://x.com/makinggovq/status/2058127087651672315))
-- **2026-05-22** — News: Hold on. Before you purchase any nature-based #Offsets, what about certainty? CarbonCure #CarbonCr ([source](https://bsky.app/profile/carboncure.bsky.social/post/3mmhfsqfjr22e))
 
 ---
 

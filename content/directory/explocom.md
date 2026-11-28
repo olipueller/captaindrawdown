@@ -7,7 +7,7 @@ url: "/directory/explocom/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Explocom: biochar company, Romania | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://gekka.bio/"
 company_linkedin: "https://www.linkedin.com/company/biogekka/"
 company_country: "Romania"
@@ -16,6 +16,7 @@ company_country: "Romania"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Romania</td></tr>
   <tr><th>Website</th><td><a href="https://gekka.bio/" target="_blank" rel="noopener">https://gekka.bio/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biogekka/" target="_blank" rel="noopener">biogekka</a></td></tr>
@@ -37,6 +38,7 @@ Explocom GK SRL, operating under the GEKKA brand, is a Romanian biochar and wood
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://gekka.bio/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://www.trustpilot.com/review/gekka.bio))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://gekka.bio/en/))
 - **2026-04-19** — Merged a duplicate entry: Gekka Biochar

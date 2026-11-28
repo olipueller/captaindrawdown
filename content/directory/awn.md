@@ -7,7 +7,7 @@ url: "/directory/awn/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "AWN: biochar as a side business, Germany | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.awn-online.de/"
 company_linkedin: "https://www.linkedin.com/company/kwin-kreislaufwirtschaft-neckar-odenwald-a%C3%B6r/"
 company_country: "Germany"
@@ -16,6 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.awn-online.de/" target="_blank" rel="noopener">https://www.awn-online.de/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/kwin-kreislaufwirtschaft-neckar-odenwald-a%C3%B6r/" target="_blank" rel="noopener">kwin-kreislaufwirtschaft-neckar-odenwald-a%C3%B6r</a></td></tr>
@@ -34,6 +35,7 @@ AWN (Abfallwirtschaftsgesellschaft des Neckar-Odenwald-Kreises mbH) is a municip
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.awn-online.de/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.awn-online.de/unternehmen/biomassezentrum-buchen.html))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.awn-online.de/unternehmen/biomassezentrum-buchen.html))
 - **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.awn-online.de/unternehmen/biomassezentrum-buchen.html))

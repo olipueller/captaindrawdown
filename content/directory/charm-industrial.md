@@ -7,7 +7,7 @@ url: "/directory/charm-industrial/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "Charm Industrial: biomass burial company, United States | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_url: "https://charmindustrial.com/"
 company_linkedin: "https://www.linkedin.com/company/charm-industrial/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Bio-oil Sequestration</td></tr>
+  <tr><th>Method</th><td>Bio-oil injection<br><small>Turns biomass into bio-oil by pyrolysis and injects it underground.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://charmindustrial.com/" target="_blank" rel="noopener">https://charmindustrial.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/charm-industrial/" target="_blank" rel="noopener">charm-industrial</a></td></tr>
@@ -50,6 +50,11 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Bio-oil injection ([source](https://charmindustrial.com/))
+- **2026-11-26** — News: US non-profit, agri-tech company partner to scale African biochar ([source](https://www.qcintel.com/carbon/article/us-non-profit-agri-tech-company-partner-to-scale-african-biochar-78205.html))
+- **2026-11-25** — News: At Charm, we think leftovers go best with BBQ sauce. Why? Glad you asked. The smoky flavor in… ([source](https://www.linkedin.com/feed/update/urn:li:share:7531392710469935106/))
+- **2026-11-22** — News: Charm Industrial: Grinding through industrial scale-up is hard when it’s 2am, everything’s broken... ([source](https://www.linkedin.com/company/charm-industrial/#post-70f2fc83befa))
+- **2026-11-20** — News: Charm in NABC. This week, Brian Jamieson and Colleene Thomas represented Charm at the North... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7529565910198767616/))
 - **2026-11-17** — News: Building carbon removal at scale takes more than what happens inside our facility. It takes strong... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528322547050864641/))
 - **2026-11-13** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has... ([source](https://www.linkedin.com/company/nulife-greentech/#post-e66e2e377376))
 - **2026-11-06** — News: Google ↔ Charm Industrial — biochar ([source](https://www.datacenterdynamics.com/en/news/google-signs-biochar-carbon-removal-deal-with-charm-industrial))
@@ -75,11 +80,6 @@ Independently verified by carbon-credit registries:
 - **2026-09-02** — News: Charm Industrial: After 43,265 operating hours (equivalent to nearly 5 years of non-stop… ([source](https://www.linkedin.com/company/charm-industrial/#post-af8bd0e97b93))
 - **2026-08-30** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/nulife-greentech/#post-2acff671adf6))
 - **2026-08-29** — News: Frontier Climate: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/frontierclimate/#post-2acff671adf6))
-- **2026-08-28** — News: Before their students headed back to the classroom, 55 Colorado STEM teachers became students for… ([source](https://www.linkedin.com/feed/update/urn:li:share:7498575340143828992/))
-- **2026-08-21** — News: 175 measurement types. One Charm tonne. Every tonne of carbon removal we deliver is backed by a cha ([source](https://www.linkedin.com/feed/update/urn:li:share:7496052087542300672/))
-- **2026-08-13** — News: Graphyte: Midway through the year and happy to report that the Frontier portfolio has removed… ([source](https://www.linkedin.com/company/graphytecarbon/#post-98b280ac61ac))
-- **2026-08-13** — News: What happens to the wood that can’t become lumber? Wildfire mitigation and forest health projects ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7493147994209378304/))
-- **2026-08-10** — News: Flux: Isometric has reached a major milestone—signing our 100th carbon removal supplier, Flux .… ([source](https://www.linkedin.com/company/flux-earth/#post-a3091f3c0857))
 
 ---
 

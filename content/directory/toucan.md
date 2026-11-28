@@ -7,7 +7,7 @@ url: "/directory/toucan/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Toucan: CDR enabling technology, Germany | Captain Drawdown"
-lastmod: "2026-11-18"
+lastmod: "2026-11-28"
 company_url: "https://toucan.earth"
 company_linkedin: "https://www.linkedin.com/company/toucan-protocol/"
 company_country: "Germany"
@@ -17,7 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://toucan.earth" target="_blank" rel="noopener">https://toucan.earth</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/toucan-protocol/" target="_blank" rel="noopener">toucan-protocol</a></td></tr>
@@ -36,6 +36,7 @@ Toucan is a blockchain-based carbon market infrastructure provider that tokenize
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://toucan.earth))
 - **2026-11-18** — News: #carbonremoval #cdr #environmentalattributes #newhires #teampuro #soilcarbon | Puro.earth ([source](https://www.linkedin.com/feed/update/urn:li:share:7528823357031665664/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate

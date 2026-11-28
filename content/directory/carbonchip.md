@@ -7,7 +7,7 @@ url: "/directory/carbonchip/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "CarbonChip: biochar company, Australia | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonchip.com.au/"
 company_linkedin: "https://www.linkedin.com/company/carbonchip-pty-ltd/"
 company_country: "Australia"
@@ -16,6 +16,7 @@ company_country: "Australia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonchip.com.au/" target="_blank" rel="noopener">https://www.carbonchip.com.au/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonchip-pty-ltd/" target="_blank" rel="noopener">carbonchip-pty-ltd</a></td></tr>
@@ -34,6 +35,7 @@ Carbonchip is a small Brisbane-based biochar manufacturer, established in 2020, 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.carbonchip.com.au/))
 - **2026-08-30** — News: Biocare: At Biocare , we are proud to be working on Project Carbonchip: a pioneering initiative in… ([source](https://www.linkedin.com/company/biocare-projects/#post-1f5c7fc08580))
 - **2026-08-15** — Status Suspect → Active ([source](https://www.biocareprojects.com/post/biocare-biochar-portfolio-turning-waste-into-climate-solutions))
 - **2026-07-25** — News: Biocare: At Biocare , we are proud to be working on Project Carbonchip: a pioneering initiative in… ([source](https://www.linkedin.com/company/biocare-projects/#post-234842437edf))

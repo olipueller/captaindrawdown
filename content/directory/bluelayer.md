@@ -7,7 +7,7 @@ url: "/directory/bluelayer/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "BlueLayer: CDR enabling technology, Germany | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://bluelayer.io/"
 company_linkedin: "https://www.linkedin.com/company/getbluelayer/"
 company_country: "Germany"
@@ -16,7 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Software and data<br><small>Software, data or analytics for the removal market that is not MRV.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://bluelayer.io/" target="_blank" rel="noopener">https://bluelayer.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/getbluelayer/" target="_blank" rel="noopener">getbluelayer</a></td></tr>
@@ -35,6 +35,8 @@ BlueLayer is a Berlin-based software platform providing an end-to-end operating 
 
 ## History
 
+- **2026-11-28** — Method set to Software and data ([source](https://bluelayer.io/))
+- **2026-11-26** — News: ABII, Ministry of Environment, Offset8 Capital, Puro.earth, and BlueLayer Advance Carbon… ([source](https://biochartoday.com/news/abii-ministry-of-environment-offset8-capital-puro-earth-and-bluelayer-advance-carbon-governance-and-pilot-projects-in-indonesia/?utm_source=bluesky&utm_medium=jetpack_social))
 - **2026-10-10** — News: BlueLayer: The International Biochar Initiative 's recent “Guide to Digital MRV for Biochar” covers ([source](https://www.linkedin.com/company/getbluelayer/#post-a8ca5316fa9a))
 - **2026-09-15** — News: Tupana: Tupana RGN and BlueLayer are partnering to scale high-integrity industrial biochar carbon… ([source](https://www.linkedin.com/company/tupana-earth/#post-85daa4504bd9))
 - **2026-09-06** — News: Rewind.earth: We are excited to be attending Carbon Unbound East Coast in NYC next week! Meet… ([source](https://www.linkedin.com/company/rewindearth/#post-89bfab280b61))

@@ -7,7 +7,7 @@ url: "/directory/ncx/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "NCX: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "http://ncx.com"
 company_linkedin: "https://www.linkedin.com/company/ncx-carbon/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Software and data<br><small>Software, data or analytics for the removal market that is not MRV.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="http://ncx.com" target="_blank" rel="noopener">http://ncx.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ncx-carbon/" target="_blank" rel="noopener">ncx-carbon</a></td></tr>
@@ -36,6 +36,7 @@ NCX (Natural Capital Exchange), formerly SilviaTerra, is a US-based platform tha
 
 ## History
 
+- **2026-11-28** — Method set to Software and data ([source](http://ncx.com))
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active
 - **2026-04-19** — Status Active → Moderate

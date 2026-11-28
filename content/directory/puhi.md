@@ -7,7 +7,7 @@ url: "/directory/puhi/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "PUHI: biochar company, Finland | Captain Drawdown"
-lastmod: "2026-10-12"
+lastmod: "2026-11-28"
 company_url: "https://www.puhi.fi/"
 company_linkedin: "https://www.linkedin.com/company/puhi/"
 company_country: "Finland"
@@ -16,6 +16,7 @@ company_country: "Finland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Finland</td></tr>
   <tr><th>Website</th><td><a href="https://www.puhi.fi/" target="_blank" rel="noopener">https://www.puhi.fi/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/puhi/" target="_blank" rel="noopener">puhi</a></td></tr>
@@ -34,6 +35,7 @@ PUHI is a Finland-based biochar and carbon removal company operating its first p
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.puhi.fi/))
 - **2026-10-12** — News: PUHI: This week American Biochar Institute released the 2025 United States Biochar Market Report… ([source](https://www.linkedin.com/company/puhi/#post-ead518b181d8))
 - **2026-09-07** — News: Viochar: We are launching a new pyrolysis reactor. Say hi to the PBR-1400! We're currently putting… ([source](https://www.linkedin.com/company/viochar/#post-60ecba5e17e6))
 - **2026-09-06** — News: PUHI: This week American Biochar Institute released the 2025 United States Biochar Market Report… ([source](https://www.linkedin.com/company/puhi/#post-47db7d12d9b9))

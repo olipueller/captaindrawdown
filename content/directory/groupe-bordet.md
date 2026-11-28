@@ -7,7 +7,7 @@ url: "/directory/groupe-bordet/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Groupe Bordet: biochar as a side business, France | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.groupebordet.fr/"
 company_linkedin: "https://www.linkedin.com/company/groupe-bordet/"
 company_country: "France"
@@ -17,6 +17,7 @@ company_country: "France"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Biomass Burial</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.groupebordet.fr/" target="_blank" rel="noopener">https://www.groupebordet.fr/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/groupe-bordet/" target="_blank" rel="noopener">groupe-bordet</a></td></tr>
@@ -38,6 +39,7 @@ Groupe Bordet is a French industrial group based in Leuglay (Burgundy) that has 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.groupebordet.fr/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.usinenouvelle.com/article/bordet-construit-une-nouvelle-usine-de-charbon-vegetal-dans-la-nievre.N2233125))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.usinenouvelle.com/article/bordet-construit-une-nouvelle-usine-de-charbon-vegetal-dans-la-nievre.N2233125))
 - **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.usinenouvelle.com/article/bordet-construit-une-nouvelle-usine-de-charbon-vegetal-dans-la-nievre.N2233125))

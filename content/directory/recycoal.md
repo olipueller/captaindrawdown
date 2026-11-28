@@ -7,7 +7,7 @@ url: "/directory/recycoal/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "RecyCoal: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://recycoal.earth/"
 company_linkedin: "https://www.linkedin.com/company/recycoal/"
 company_country: "Germany"
@@ -16,6 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://recycoal.earth/" target="_blank" rel="noopener">https://recycoal.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/recycoal/" target="_blank" rel="noopener">recycoal</a></td></tr>
@@ -34,6 +35,7 @@ RecyCoal GmbH is an Aachen, Germany-based biochar startup incorporated in 2023, 
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://recycoal.earth/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.crunchbase.com/organization/recycoal-4057))
 - **2026-04-19** — Status Moderate → Active ([source](https://www.qcintel.com/carbon/article/feature-biochar-carbon-credit-prices-need-to-rise-not-fall-while-producers-of-the-substance-need-buyers-36047.html))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://de.linkedin.com/company/recycoal))

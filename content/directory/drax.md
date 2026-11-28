@@ -7,7 +7,7 @@ url: "/directory/drax/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Drax: BECCS as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-05"
+lastmod: "2026-11-28"
 company_url: "https://www.drax.com"
 company_linkedin: "https://www.linkedin.com/company/drax-group/"
 company_country: "United Kingdom"
@@ -16,6 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.drax.com" target="_blank" rel="noopener">https://www.drax.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/drax-group/" target="_blank" rel="noopener">drax-group</a></td></tr>
@@ -34,6 +35,8 @@ Drax Group plc is a UK-listed energy utility that operates the Drax Power Statio
 
 ## History
 
+- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://www.drax.com))
+- **2026-11-27** — News: Prioritising System-Wide Decarbonisation: Drax's 2026 Climate Transition Plan - Drax Global ([source](https://www.drax.com/opinion/prioritising-system-wide-decarbonisation-draxs-2026-climate-transition-plan/))
 - **2026-11-05** — News: Drax Leverages 4GW Grid Access in US$27bn Data Centre Deal | Energy Digital ([source](https://energydigital.com/news/drax-leverages-4gw-grid-access-in-us-27bn-data-centre-deal))
 - **2026-11-05** — News: Drax: Strategic partnership for GW-scale data centre. Drax, Brookfield , Radiant and Qai… ([source](https://www.linkedin.com/company/drax-group/#post-bdfe81454ac2))
 - **2026-10-04** — News: The CCC is Coming for Your Holiday - by David Turver ([source](https://davidturver.substack.com/p/the-ccc-is-coming-for-your-holiday))
@@ -62,8 +65,6 @@ Drax Group plc is a UK-listed energy utility that operates the Drax Power Statio
 - **2026-05-07** — News: Drax Group Trading Update Highlights Strong Visibility And Strategic Flexibility, Says Longspur… ([source](https://www.directorstalkinterviews.com/drax-group-trading-update-highlights-strong-visibility-and-strategic-flexibility-says-longspur-research/4121250700))
 - **2026-05-01** — Status Moderate → Active
 - **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://www.drax.com/financial-news/trading-update-strong-performance-and-options-to-invest/))
-- **2026-04-19** — Status Active → Moderate
 
 ---
 

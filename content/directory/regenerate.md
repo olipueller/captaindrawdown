@@ -7,7 +7,7 @@ url: "/directory/regenerate/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "ReGenerate: biochar as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_linkedin: "https://www.linkedin.com/company/regenerate-works/"
 company_country: "United States"
 ---
@@ -15,6 +15,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/regenerate-works/" target="_blank" rel="noopener">regenerate-works</a></td></tr>
   <tr><th>Status</th><td>Active (score: 65/100)</td></tr>
@@ -30,6 +31,7 @@ ReGenerate Livermore Falls, LLC runs a biomass power plant in Livermore Falls, M
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product
 - **2026-11-16** — Status Moderate → Active
 - **2026-11-16** — Classified as Biochar, side business, 🟡 Moderate ([source](https://puro.earth/cdr-credit-suppliers/facilities/regenerate-livermore-falls-llc/))
 - **2026-11-16** — Classified as Biochar, review needed, 🟡 Moderate

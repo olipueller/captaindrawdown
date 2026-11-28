@@ -7,7 +7,7 @@ url: "/directory/greencarbon/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Greencarbon: CDR enabling technology, Netherlands | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.greencarbon.nl"
 company_linkedin: "https://www.linkedin.com/company/greencarbon-bv/"
 company_country: "Netherlands"
@@ -17,7 +17,7 @@ company_country: "Netherlands"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation, Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://www.greencarbon.nl" target="_blank" rel="noopener">https://www.greencarbon.nl</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/greencarbon-bv/" target="_blank" rel="noopener">greencarbon-bv</a></td></tr>
@@ -36,6 +36,7 @@ Greencarbon is a Dutch broker/marketplace for CO2 removal certificates based in 
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.greencarbon.nl))
 - **2026-09-15** — Status Moderate → Active
 - **2026-09-08** — News: #industrie #landwirtschaft #regionale #kreislaufwirtschaft #syncraft #tirol #innovation… ([source](https://www.linkedin.com/feed/update/urn:li:share:7502632448141189120/))
 - **2026-04-19** — Status Active → Moderate

@@ -7,7 +7,7 @@ url: "/directory/international-biochar-initiative/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "International Biochar Initiative: biochar ecosystem company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://biochar-international.org/"
 company_linkedin: "https://www.linkedin.com/company/international-biochar-initiative/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://biochar-international.org/" target="_blank" rel="noopener">https://biochar-international.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/international-biochar-initiative/" target="_blank" rel="noopener">international-biochar-initiative</a></td></tr>
@@ -36,6 +36,8 @@ The International Biochar Initiative (IBI) is a U.S.-based 501(c)(3) nonprofit m
 
 ## History
 
+- **2026-11-28** — Method set to Services and field building ([source](https://biochar-international.org/))
+- **2026-11-21** — News: Gasification Biochar Combined with Humanure Enhances Early Radish Growth ([source](https://bioengineer.org/gasification-biochar-combined-with-humanure-enhances-early-radish-growth-without-phytotoxicity/))
 - **2026-10-10** — News: BlueLayer: The International Biochar Initiative 's recent “Guide to Digital MRV for Biochar” covers ([source](https://www.linkedin.com/company/getbluelayer/#post-a8ca5316fa9a))
 - **2026-08-12** — News: International Biochar Initiative: The International Biochar Initiative is proud to share that the… ([source](https://www.linkedin.com/company/international-biochar-initiative/#post-c7881325aa52))
 - **2026-08-05** — News: International Biochar Initiative: Member Opportunity: Request for Quotation — Industrial… ([source](https://www.linkedin.com/company/international-biochar-initiative/#post-a6870dedc510))

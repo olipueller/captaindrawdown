@@ -7,7 +7,7 @@ url: "/directory/eki-energy-services-limited/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "EKI Energy Services Limited: CDR enabling technology, India | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://enkingint.org"
 company_country: "India"
 ---
@@ -16,7 +16,7 @@ company_country: "India"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Afforestation</td></tr>
-  <tr><th>Method</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://enkingint.org" target="_blank" rel="noopener">https://enkingint.org</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -40,6 +40,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Advisory and project development ([source](https://enkingint.org))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://enkingint.org/publications/))
 - **2026-11-16** — Added to the directory ([source](https://registry.verra.org/app/projectDetail/VCS/4774))

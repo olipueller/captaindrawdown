@@ -7,7 +7,7 @@ url: "/directory/verde-resources/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Verde Resources: biochar company, United States | Captain Drawdown"
-lastmod: "2026-10-20"
+lastmod: "2026-11-28"
 company_url: "https://www.verderesources.com/"
 company_linkedin: "https://www.linkedin.com/company/verde-resources-inc-vrdr-/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.verderesources.com/" target="_blank" rel="noopener">https://www.verderesources.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/verde-resources-inc-vrdr-/" target="_blank" rel="noopener">verde-resources-inc-vrdr-</a></td></tr>
@@ -34,6 +35,8 @@ Verde Resources Inc. (OTCQB: VRDR) is a St. Louis-based sustainable infrastructu
 
 ## History
 
+- **2026-11-28** — Method set to Biochar products ([source](https://www.verderesources.com/))
+- **2026-11-27** — News: Verde Resources Partners to Scale Engineered Biochar Production ([source](https://biochartoday.com/news/verde-resources-and-lignetics-group-establish-supply-agreement-to-scale-engineered-biochar-manufacturing-for-u-s-road-infrastructure/?utm_source=bluesky&utm_medium=jetpack_social))
 - **2026-10-20** — News: Verde Resources: From innovation to validation. From validation to commercialization. Turning roads ([source](https://www.linkedin.com/company/verde-resources-inc-vrdr-/#post-fe8ed50bec53))
 - **2026-10-19** — News: Verde Resources Pioneering a Novel Approach For Turning Roads Into Carbon Assets | The Manila Times ([source](https://www.manilatimes.net/2026/10/19/tmt-newswire/globenewswire/verde-resources-pioneering-a-novel-approach-for-turning-roads-into-carbon-assets/2448962))
 - **2026-10-19** — News: Verde Resources Pioneering a Novel Approach For Turning Roads Into Carbon Assets ([source](https://www.globenewswire.com/news-release/2026/10/19/3383638/0/en/verde-resources-pioneering-a-novel-approach-for-turning-roads-into-carbon-assets.html))

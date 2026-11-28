@@ -7,7 +7,7 @@ url: "/directory/siotuu/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "SIOTUU: biochar company, Austria | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://siotuu.com/en/home-e/"
 company_country: "Austria"
 ---
@@ -15,6 +15,7 @@ company_country: "Austria"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Website</th><td><a href="https://siotuu.com/en/home-e/" target="_blank" rel="noopener">https://siotuu.com/en/home-e/</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
@@ -31,6 +32,7 @@ SIOTUU GmbH is an Austrian biochar producer based in Fließ/Landeck, Tyrol, that
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://siotuu.com/en/home-e/))
 - **2026-06-15** — Status Suspect → Likely Dead ([source](https://www.klimate.co/project/siotuu-biochar))
 - **2026-05-01** — Status Moderate → Suspect ([source](https://www.klimate.co/project/siotuu-biochar))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://siotuu.com/en/home-e/))

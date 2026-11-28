@@ -7,7 +7,7 @@ url: "/directory/vantaan-energia/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Vantaan Energia: BECCS as a side business, Finland | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.vantaanenergia.fi/en/"
 company_linkedin: "https://www.linkedin.com/company/vantaan-energia-oy/"
 company_country: "Finland"
@@ -16,7 +16,7 @@ company_country: "Finland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Waste-to-energy with CCS<br><small>Captures CO2 at waste incinerators; the biogenic share counts as removal.</small></td></tr>
   <tr><th>Country</th><td>Finland</td></tr>
   <tr><th>Website</th><td><a href="https://www.vantaanenergia.fi/en/" target="_blank" rel="noopener">https://www.vantaanenergia.fi/en/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/vantaan-energia-oy/" target="_blank" rel="noopener">vantaan-energia-oy</a></td></tr>
@@ -35,6 +35,8 @@ Vantaan Energia is a Finnish municipal energy utility majority-owned by the City
 
 ## History
 
+- **2026-11-28** — Method set to Waste-to-energy with CCS ([source](https://www.vantaanenergia.fi/en/))
+- **2026-11-23** — News: Vantaan Energia: Carbonaide bags significant funding from EIC Accelerator EIC just announced… ([source](https://www.linkedin.com/company/vantaan-energia-oy/#post-18c8ace2dfd6))
 - **2026-09-24** — News: Vantaan Energia: The EU ETS is not just a compliance cost for Waste-to-Energy. It is the instrument ([source](https://www.linkedin.com/company/vantaan-energia-oy/#post-7153a96489e8))
 - **2026-07-29** — News: Vantaan Energia: Rakennamme parhaillaan Vantaan Kuusikonmäkeen Varantoa, maailman suurinta lämmön… ([source](https://www.linkedin.com/company/vantaan-energia-oy/#post-06ef4d483475))
 - **2026-07-29** — News: Vantaan Energia: Suomen suurimman pakastevaraston hukkalämpö lämmittää nyt vantaalaisia koteja ja… ([source](https://www.linkedin.com/company/vantaan-energia-oy/#post-d038b5f7b10a))

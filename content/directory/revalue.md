@@ -7,7 +7,7 @@ url: "/directory/revalue/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Revalue: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.revalue.earth/"
 company_linkedin: "https://www.linkedin.com/company/revalue-nature/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.revalue.earth/" target="_blank" rel="noopener">https://www.revalue.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/revalue-nature/" target="_blank" rel="noopener">revalue-nature</a></td></tr>
@@ -40,6 +40,7 @@ Revalue Nature is a London-based climate tech company founded in 2022 that provi
 
 ## History
 
+- **2026-11-28** — Method set to Advisory and project development ([source](https://www.revalue.earth/))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.revalue.earth/))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
 

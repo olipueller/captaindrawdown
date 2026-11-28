@@ -7,7 +7,7 @@ url: "/directory/carbonmeld/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "CarbonMeld: CDR enabling technology, Italy | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://carbonmeld.com"
 company_linkedin: "https://www.linkedin.com/company/carbonmeld/"
 company_country: "Italy"
@@ -16,6 +16,7 @@ company_country: "Italy"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Rating and insurance<br><small>Rates removal projects or insures their delivery.</small></td></tr>
   <tr><th>Country</th><td>Italy</td></tr>
   <tr><th>Website</th><td><a href="https://carbonmeld.com" target="_blank" rel="noopener">https://carbonmeld.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonmeld/" target="_blank" rel="noopener">carbonmeld</a></td></tr>
@@ -33,6 +34,7 @@ CarbonMeld is an independent carbon-credit screening and scoring platform based 
 
 ## History
 
+- **2026-11-28** — Method set to Rating and insurance ([source](https://carbonmeld.com))
 - **2026-11-15** — News: CarbonMeld: The EU's central carbon removal registry is pencilled in for the end of 2028, and its... ([source](https://www.linkedin.com/company/carbonmeld/#post-28989bc1a797))
 - **2026-11-06** — Country set to Italy and description updated at the company's request (e-mail from the CarbonMeld team, 6 November 2026) ([source](https://carbonmeld.com/methodology/))
 - **2026-10-14** — News: CarbonMeld: Gold Standard has revised Paris alignment rules for 2026 vintages, easing the… ([source](https://www.linkedin.com/company/carbonmeld/#post-c778bdeb3c7d))
@@ -62,7 +64,6 @@ CarbonMeld is an independent carbon-credit screening and scoring platform based 
 - **2026-05-30** — News: Why a Forward Price Curve Could Change How the Voluntary Carbon Market Prices Risk · CarbonMeld ([source](https://carbonmeld.com/en/articles/why-a-forward-price-curve-could-change-how-the-voluntary-carbon-market-prices-risk/))
 - **2026-05-29** — News: Why North America’s Carbon Markets May Need a Common Rulebook Before They Can Scale · CarbonMeld ([source](https://carbonmeld.com/en/articles/why-north-america-s-carbon-markets-may-need-a-common-rulebook-before-they-can-scale/))
 - **2026-05-28** — News: Why the EU Carbon Rally May Be About Market Design, Not Just Higher Prices · CarbonMeld ([source](https://carbonmeld.com/en/articles/why-the-eu-carbon-rally-may-be-about-market-design-not-just-higher-prices/))
-- **2026-05-28** — News: Why Legacy Carbon Credits Are Becoming a Balance-Sheet Problem for Global Buyers · CarbonMeld ([source](https://carbonmeld.com/en/articles/why-legacy-carbon-credits-are-becoming-a-balance-sheet-problem-for-global-buyers/))
 
 ---
 

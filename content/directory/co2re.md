@@ -7,7 +7,7 @@ url: "/directory/co2re/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "CO2Re: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_url: "https://co2re.org/"
 company_linkedin: "https://www.linkedin.com/company/co2re/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://co2re.org/" target="_blank" rel="noopener">https://co2re.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/co2re/" target="_blank" rel="noopener">co2re</a></td></tr>
@@ -35,6 +35,7 @@ CO₂RE is the UK's national research hub on Greenhouse Gas Removal, led by the 
 
 ## History
 
+- **2026-11-28** — Method set to Research and field building ([source](https://co2re.org/))
 - **2026-11-17** — News: CO2Re: It's our penultimate post and our final policy briefing! Today we've published "Technology... ([source](https://www.linkedin.com/company/co2re/#post-ac951293c7c6))
 - **2026-10-30** — News: Five and a half years of CO2RE: what has changed for greenhouse gas removal? - CO2RE - The… ([source](https://co2re.org/five-and-a-half-years-of-co2re-what-has-changed-for-greenhouse-gas-removal/))
 - **2026-10-30** — News: This is our final post & Steve Smith, our Executive Director, has the last word… ([source](https://bsky.app/profile/co2rehub.bsky.social/post/3mz4hr4ok4223))

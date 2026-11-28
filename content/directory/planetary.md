@@ -7,7 +7,7 @@ url: "/directory/planetary/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
 seo_title: "Planetary: ocean CDR company, Canada | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://www.planetarytech.com/"
 company_linkedin: "https://www.linkedin.com/company/planetary-tech/"
 company_country: "Canada"
@@ -17,7 +17,7 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Ocean Alkalinity Enhancement</td></tr>
+  <tr><th>Method</th><td>Ocean alkalinity enhancement<br><small>Adds alkaline minerals or solutions directly to seawater or the coast.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.planetarytech.com/" target="_blank" rel="noopener">https://www.planetarytech.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/planetary-tech/" target="_blank" rel="noopener">planetary-tech</a></td></tr>
@@ -48,6 +48,10 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://www.planetarytech.com/))
+- **2026-11-26** — News: US non-profit, agri-tech company partner to scale African biochar ([source](https://www.qcintel.com/carbon/article/us-non-profit-agri-tech-company-partner-to-scale-african-biochar-78205.html))
+- **2026-11-26** — News: Swiss net-zero energy pathways require sufficiency measures to meet planetary boundaries |... ([source](https://www.nature.com/articles/s44458-026-00180-1))
+- **2026-11-23** — News: Thermodynamic limits to secondary mineral formation from US enhanced weathering ([source](https://doi.org/10.21203/rs.3.rs-11731731/v1))
 - **2026-11-19** — News: Don’t take our word for it. Take the science’s. For years, we’ve argued that cutting emissions... ([source](https://www.linkedin.com/feed/update/urn:li:share:7529151944498704384/))
 - **2026-11-18** — News: YCNCC News recently caught up with new YCNCC and Yale University Earth &amp… ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528816794325815296/))
 - **2026-11-18** — News: Congratulations to Yale University Earth &amp; Planetary Sciences (EPS) Graduate Student... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528827828558209024/))
@@ -74,10 +78,6 @@ Independently verified by carbon-credit registries:
 - **2026-09-25** — News: Evidence of rapid basalt dissolution in Southeastern US croplands ([source](https://cdrxiv.org/preprint/551))
 - **2026-09-24** — News: ENGINEERS OF THE PLANET, ETHICAL AND LEGAL GOVERNANCE OF GEOENGINEERING AND CLIMATE MODIFICATION ([source](https://doi.org/10.5281/zenodo.22834529))
 - **2026-09-24** — News: Planetary Science Institute: When did early Earth become stable enough for life’s chemistry to… ([source](https://www.linkedin.com/company/planetary-science-institute/#post-53fff1f8e03b))
-- **2026-09-19** — News: UPSC Editorial Analysis: UNEP’s “Limiting Overshoot” Report - INSIGHTS IAS - Simplifying UPSC IAS… ([source](https://www.insightsonindia.com/2026/09/19/upsc-editorial-analysis-uneps-limiting-overshoot-report/))
-- **2026-09-18** — News: Biochar as a climate-smart tool for long-term soil carbon sequestration: A comprehensive review ([source](https://doi.org/10.33545/2618060x.2026.v9.i9sc.6562))
-- **2026-09-18** — News: Ocean Alkalinity Enhancement ([source](https://doi.org/10.17226/29342/8.1.0))
-- **2026-09-15** — News: Planetary: Earlier this year, we launched Frontier 's Innovation Program to fund the most critical, ([source](https://www.linkedin.com/company/planetary-tech/#post-9ec7158aa672))
 
 ---
 

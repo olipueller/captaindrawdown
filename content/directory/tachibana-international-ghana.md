@@ -7,14 +7,14 @@ url: "/directory/tachibana-international-ghana/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Tachibana International Ghana: biochar as a side business, Ghana | Captain Drawdown"
-lastmod: "2026-05-01"
+lastmod: "2026-11-28"
 company_country: "Ghana"
 ---
 
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Ghana</td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>CDR Focus</th><td>side_business</td></tr>
@@ -28,6 +28,7 @@ Tachibana International Ghana is a cocoa and ingredients trading company that ru
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects
 - **2026-05-01** — Status Active → Moderate
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://planboo.eco/project-update-letter-from-the-tachibana-team-in-ghana/))
 - **2026-04-19** — Status Active → Moderate

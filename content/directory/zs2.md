@@ -7,7 +7,7 @@ url: "/directory/zs2/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "ZS2: mineralization as a side business, Canada | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://zs2technologies.com/"
 company_linkedin: "https://www.linkedin.com/company/zs2-technologies/"
 company_country: "Canada"
@@ -17,7 +17,7 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
   <tr><th>Secondary pathways</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>Mineralization (Other)</td></tr>
+  <tr><th>Method</th><td>CO2 in concrete and building materials<br><small>Binds CO2 as carbonate in concrete, aggregates or other building products.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://zs2technologies.com/" target="_blank" rel="noopener">https://zs2technologies.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/zs2-technologies/" target="_blank" rel="noopener">zs2-technologies</a></td></tr>
@@ -39,6 +39,7 @@ ZS2 Technologies is a Calgary-based building-materials manufacturer whose core b
 
 ## History
 
+- **2026-11-28** — Method set to CO2 in concrete and building materials ([source](https://zs2technologies.com/))
 - **2026-05-01** — Status Suspect → Active ([source](https://zs2technologies.com/zs2-scales-first-domestic-production-of-magnesium-cement-in-north-america/))
 - **2026-05-01** — Status Active → Suspect ([source](https://zs2technologies.com/zs2-scales-first-domestic-production-of-magnesium-cement-in-north-america/))
 - **2026-04-19** — Classified as Mineralization, side business, 🟢 Active ([source](https://zs2technologies.com/zs2-scales-first-domestic-production-of-magnesium-cement-in-north-america/))

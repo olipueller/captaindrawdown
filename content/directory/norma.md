@@ -7,7 +7,7 @@ url: "/directory/norma/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Norma: direct air capture company, France | Captain Drawdown"
-lastmod: "2026-11-06"
+lastmod: "2026-11-28"
 company_url: "https://norma.tech/"
 company_linkedin: "https://www.linkedin.com/company/norma-tech/"
 company_country: "France"
@@ -16,7 +16,7 @@ company_country: "France"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Other/Undisclosed)</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://norma.tech/" target="_blank" rel="noopener">https://norma.tech/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/norma-tech/" target="_blank" rel="noopener">norma-tech</a></td></tr>
@@ -35,6 +35,7 @@ Norma is a Paris-based climate tech startup building a novel Direct Air Capture 
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical ([source](https://norma.tech/))
 - **2026-11-06** — News: Marble: We've signed a project with SPRIND - Bundesagentur für Sprunginnovationen… ([source](https://www.linkedin.com/company/marble-climate/#post-82ec0ca76990))
 - **2026-10-26** — News: Norma: We've signed a project with SPRIND - Bundesagentur für Sprunginnovationen Germany's… ([source](https://www.linkedin.com/company/norma-tech/#post-15c0f4a750de))
 - **2026-09-17** — News: Normative: Normative.io and Greenly join forces to become the #1 global climate software… ([source](https://www.linkedin.com/company/normative.io/#post-becf1b1e2173))

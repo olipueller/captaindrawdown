@@ -7,7 +7,7 @@ url: "/directory/re-vi/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Re-Vi: biochar company, Australia | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://re-vi.com/"
 company_linkedin: "https://www.linkedin.com/company/re-vi-group/"
 company_country: "Australia"
@@ -16,6 +16,7 @@ company_country: "Australia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://re-vi.com/" target="_blank" rel="noopener">https://re-vi.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/re-vi-group/" target="_blank" rel="noopener">re-vi-group</a></td></tr>
@@ -34,6 +35,7 @@ Re-Vi is an Australian CDR developer building a large-scale biochar project on K
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://re-vi.com/))
 - **2026-06-15** — Status Active → Likely Dead ([source](https://re-vi.com/products/biochar/))
 - **2026-05-01** — Status Suspect → Active ([source](https://re-vi.com/products/biochar/))
 - **2026-05-01** — Status Active → Suspect ([source](https://re-vi.com/products/biochar/))

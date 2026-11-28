@@ -7,7 +7,7 @@ url: "/directory/ecoera/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Ecoera: biochar company, Sweden | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://ecoera.se/"
 company_linkedin: "https://www.linkedin.com/company/ecoera-ab/"
 company_country: "Sweden"
@@ -16,6 +16,7 @@ company_country: "Sweden"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://ecoera.se/" target="_blank" rel="noopener">https://ecoera.se/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ecoera-ab/" target="_blank" rel="noopener">ecoera-ab</a></td></tr>
@@ -46,6 +47,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://ecoera.se/))
 - **2026-09-27** — News: We have over 40 Biomass Carbon Removal and Storage projects in the Rainbow Registry. These include ([source](https://www.linkedin.com/feed/update/urn:li:share:7508797384219361280/))
 - **2026-06-24** — News: In 2009, ECOERA AB started one of Europe&amp;#39;s earliest industrial biochar projects. Their firs ([source](https://www.linkedin.com/feed/update/urn:li:share:7474748029082894336/))
 - **2026-05-11** — Status Moderate → Active ([source](https://puro.earth/marketplace/ecoera))

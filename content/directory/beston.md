@@ -7,7 +7,7 @@ url: "/directory/beston/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Beston: biochar as a side business, China | Captain Drawdown"
-lastmod: "2026-10-29"
+lastmod: "2026-11-28"
 company_url: "https://www.bestongroup.com/"
 company_linkedin: "https://www.linkedin.com/company/bestongroup/"
 company_country: "China"
@@ -16,7 +16,7 @@ company_country: "China"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Website</th><td><a href="https://www.bestongroup.com/" target="_blank" rel="noopener">https://www.bestongroup.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bestongroup/" target="_blank" rel="noopener">bestongroup</a></td></tr>
@@ -35,6 +35,8 @@ Beston Group is a Chinese pyrolysis equipment manufacturer based in Zhengzhou/Ji
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.bestongroup.com/))
+- **2026-11-26** — News: How to Build a Biochar CDR Project: A Guide for Investor - Beston Group ([source](https://www.bestongroup.com/industry-news/how-to-build-a-biochar-cdr-project-a-guide-for-investor/))
 - **2026-10-29** — News: Ecological Carbon Offset Partners: The carbon removal market showed up in force at the Puro.earth… ([source](https://www.linkedin.com/company/ep-carbon/#post-108532950bcf))
 - **2026-10-27** — News: Biochar CDR: Durable Removal’s Delivery Leader - Beston Group ([source](https://www.bestongroup.com/industry-news/biochar-cdr-durable-removals-delivery-leader/))
 - **2026-10-17** — News: Beston Group Launches Innovative Biochar and Pyrolysis Systems ([source](https://biochartoday.com/news/beston-group-introduces-the-bst-06quicker-and-blackgold-p30-units-at-global-product-launch-events-in-china/?utm_source=bluesky&utm_medium=jetpack_social))

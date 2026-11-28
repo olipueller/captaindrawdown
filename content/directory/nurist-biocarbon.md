@@ -7,7 +7,7 @@ url: "/directory/nurist-biocarbon/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Nurist Biocarbon: biochar company, India | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://nuristbiocarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/nurist-biocarbon/"
 company_country: "India"
@@ -16,7 +16,7 @@ company_country: "India"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://nuristbiocarbon.com/" target="_blank" rel="noopener">https://nuristbiocarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nurist-biocarbon/" target="_blank" rel="noopener">nurist-biocarbon</a></td></tr>
@@ -35,6 +35,7 @@ Nurist Biocarbon Private Limited is an early-stage Indian biochar producer based
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://nuristbiocarbon.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://nuristbiocarbon.com/))
 - **2026-04-19** — Status Suspect → Moderate
 - **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://nuristbiocarbon.com/))

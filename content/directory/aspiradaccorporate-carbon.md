@@ -7,7 +7,7 @@ url: "/directory/aspiradaccorporate-carbon/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "AspiraDAC/Corporate Carbon: direct air capture division, Australia | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.aspiradac.com/"
 company_linkedin: "https://www.linkedin.com/company/aspiradac/"
 company_country: "Australia"
@@ -17,7 +17,7 @@ aliases: ["/directory/aspiradac/"]
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://www.aspiradac.com/" target="_blank" rel="noopener">https://www.aspiradac.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aspiradac/" target="_blank" rel="noopener">aspiradac</a></td></tr>
@@ -36,6 +36,7 @@ AspiraDAC is a wholly-owned subsidiary of Corporate Carbon Group developing Aust
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.aspiradac.com/))
 - **2026-11-09** — News: AspiraDAC/Corporate Carbon: Isometric has certified the Savanna Fire Management (SFM) Protocol... ([source](https://www.linkedin.com/company/aspiradac/#post-230b014e2142))
 - **2026-10-08** — News: AspiraDAC/Corporate Carbon: Savanna fire management is going global. In less than a year, four… ([source](https://www.linkedin.com/company/aspiradac/#post-ca7ec40215d1))
 - **2026-08-24** — News: AspiraDAC/Corporate Carbon: An Australian-pioneered approach to savanna fire management is gaining… ([source](https://www.linkedin.com/company/aspiradac/#post-2dddd0fa7b65))

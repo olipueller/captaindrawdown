@@ -7,7 +7,7 @@ url: "/directory/carbo-force/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Carbo-FORCE: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_url: "https://www.carbo-force.de/en"
 company_linkedin: "https://www.linkedin.com/company/carbo-force/"
 company_country: "Germany"
@@ -16,6 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbo-force.de/en" target="_blank" rel="noopener">https://www.carbo-force.de/en</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbo-force/" target="_blank" rel="noopener">carbo-force</a></td></tr>
@@ -36,6 +37,7 @@ Carbo-FORCE GmbH is a pyrolysis technology company in Kassel, Germany. Malte Gra
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.carbo-force.de/en))
 - **2026-11-17** — News: CO2-Sync: https://lnkd.in/grH_sxNf A major milestone for CO2-Sync, Carbo-FORCE—and what we believe... ([source](https://www.linkedin.com/company/co2-sync/#post-7cdf002df5be))
 - **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbonherald.com/carbo-force-and-s-c-pure-carbon-solution-to-build-new-biochar-plant-in-romania/))
 - **2026-11-16** — Reactivated: website reachable again

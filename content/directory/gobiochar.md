@@ -7,7 +7,7 @@ url: "/directory/gobiochar/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "GoBiochar: biochar company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://gobiochar.com/"
 company_linkedin: "https://www.linkedin.com/company/gobiochar/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://gobiochar.com/" target="_blank" rel="noopener">https://gobiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/gobiochar/" target="_blank" rel="noopener">gobiochar</a></td></tr>
@@ -34,6 +35,7 @@ GoBiochar is a Salt Lake City, Utah-based biochar supply and production company 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://gobiochar.com/))
 - **2026-05-01** — Status Active → Moderate
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://gobiochar.com/))
 - **2026-04-19** — Status Active → Moderate

@@ -7,7 +7,7 @@ url: "/directory/carbon-cycle/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Carbon Cycle: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_url: "https://carbon-cycle.de"
 company_linkedin: "https://www.linkedin.com/company/carbon-cycle-gmbh-%26-co.-kg/"
 company_country: "Germany"
@@ -16,6 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://carbon-cycle.de" target="_blank" rel="noopener">https://carbon-cycle.de</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-cycle-gmbh-%26-co.-kg/" target="_blank" rel="noopener">carbon-cycle-gmbh-%26-co.-kg</a></td></tr>
@@ -37,6 +38,8 @@ Carbon Cycle GmbH & Co. KG is a biochar producer based in Rieden, Bavaria, Germa
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://carbon-cycle.de))
+- **2026-11-24** — News: Niloufar (Nilou) Sarvian has joined our team as a Science Expert. Nilou will develop and maintain... ([source](https://www.linkedin.com/feed/update/urn:li:share:7530918159558647810/))
 - **2026-11-17** — News: Why Metrology Matters for Ocean Alkalinity Enhancement ([source](https://doi.org/10.1029/2026eo260365))
 - **2026-11-17** — News: Ocean Alkalinity Enhancement Efficiency and Responses of Recalcitrant Dissolved Organic Carbon... ([source](https://doi.org/10.1007/s11802-026-6759-9))
 - **2026-11-11** — News: Enhanced rock weathering for sustainable carbon capture: advances, challenges, and future… ([source](https://doi.org/10.1007/s11157-026-09793-3))
@@ -65,8 +68,6 @@ Carbon Cycle GmbH & Co. KG is a biochar producer based in Rieden, Bavaria, Germa
 - **2026-08-01** — News: bioDYM: Dynamic material flow analysis for biogenic carbon management and CDR strategy assessment ([source](https://doi.org/10.21203/rs.3.rs-10156871/v1))
 - **2026-07-30** — News: Metal Accumulation Risks in Enhanced Rock Weathering: Risk Assessment Framework and Recommendations ([source](https://cdrxiv.org/preprint/546))
 - **2026-07-28** — News: Exeter climate conference 5 - Plenary: Carbon cycle ([source](https://suenethercott.substack.com/p/exeter-climate-conference-5-plenary))
-- **2026-07-26** — News: Reviews and syntheses: Experimental evidence of phytoplankton responses to Ocean Alkalinity… ([source](https://doi.org/10.5194/egusphere-2026-4055))
-- **2026-07-26** — News: How carbon dioxide removal lost its way: tracing the origin and transformation of the 10-Gt durable ([source](https://cdrxiv.org/preprint/330))
 
 ---
 

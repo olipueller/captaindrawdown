@@ -7,7 +7,7 @@ url: "/directory/airex-energy/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Airex Energy: biochar company, Canada | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://airex-energy.com/"
 company_linkedin: "https://www.linkedin.com/company/airex-energy/"
 company_country: "Canada"
@@ -16,6 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://airex-energy.com/" target="_blank" rel="noopener">https://airex-energy.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/airex-energy/" target="_blank" rel="noopener">airex-energy</a></td></tr>
@@ -38,6 +39,7 @@ Airex Energy is a Québec-based biochar technology company that licenses and ope
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://airex-energy.com/))
 - **2026-10-12** — News: Biochar Market Size, Share, Trends, Competitive Landscape, Regional Analysis and Forecast 2026–2035 ([source](https://www.marketbusinessinsights.com/biochar-market))
 - **2026-09-19** — News: Airex Energy: We are proud to see our portfolio company, Airex Energy , alongside Arbec Forest… ([source](https://www.linkedin.com/company/airex-energy/#post-389c81698361))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://airex-energy.com/inauguration-of-carbonity-canadas-largest-biochar-plant-a-concrete-solution-for-soil-regeneration-and-carbon-sequestration/))

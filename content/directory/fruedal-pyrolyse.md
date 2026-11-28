@@ -7,7 +7,7 @@ url: "/directory/fruedal-pyrolyse/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Fruedal Pyrolyse: biochar company, Denmark | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.fruedalenergy.dk/pyrolyse"
 company_country: "Denmark"
 ---
@@ -15,7 +15,7 @@ company_country: "Denmark"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Website</th><td><a href="https://www.fruedalenergy.dk/pyrolyse" target="_blank" rel="noopener">https://www.fruedalenergy.dk/pyrolyse</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -30,6 +30,7 @@ Fruedal Pyrolyse ApS is a Danish company that develops and runs pyrolysis projec
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.fruedalenergy.dk/pyrolyse))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.fruedalenergy.dk/pyrolyse))
 - **2026-11-16** — Added to the directory ([source](https://www.cdr.fyi/supplier/fruedal-pyrolyse))

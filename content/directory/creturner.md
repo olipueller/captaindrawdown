@@ -7,7 +7,7 @@ url: "/directory/creturner/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Creturner: biochar company, Sweden | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.creturner.com"
 company_linkedin: "https://www.linkedin.com/company/creturner-group-ab/"
 company_country: "Sweden"
@@ -17,7 +17,7 @@ company_country: "Sweden"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.creturner.com" target="_blank" rel="noopener">https://www.creturner.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/creturner-group-ab/" target="_blank" rel="noopener">creturner-group-ab</a></td></tr>
@@ -36,6 +36,7 @@ Creturner Group AB is a publicly listed Swedish environmental technology group w
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.creturner.com))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.inderes.dk/en/releases/notice-of-annual-general-meeting-of-creturner-group-ab))
 - **2026-04-19** — Status Suspect → Moderate
 - **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://www.creturner.com/))

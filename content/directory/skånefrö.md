@@ -7,7 +7,7 @@ url: "/directory/skånefrö/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Skånefrö: biochar as a side business, Sweden | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://skanefro.se/"
 company_linkedin: "https://www.linkedin.com/company/skanefro/"
 company_country: "Sweden"
@@ -17,6 +17,7 @@ company_country: "Sweden"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://skanefro.se/" target="_blank" rel="noopener">https://skanefro.se/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/skanefro/" target="_blank" rel="noopener">skanefro</a></td></tr>
@@ -35,6 +36,7 @@ As an adjacent activity, it operates a biochar production line using Pyreg pyrol
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://skanefro.se/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://skanefro.se/om-oss/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://skanefro.se/biokol/))
 - **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://skanefro.se/biokol/))

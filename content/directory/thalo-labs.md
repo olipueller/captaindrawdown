@@ -7,7 +7,7 @@ url: "/directory/thalo-labs/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Thalo Labs: direct air capture as a side business, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://thalolabs.com/"
 company_linkedin: "https://www.linkedin.com/company/thalo-labs/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Not disclosed<br><small>A DAC developer that has not published how it captures.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://thalolabs.com/" target="_blank" rel="noopener">https://thalolabs.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/thalo-labs/" target="_blank" rel="noopener">thalo-labs</a></td></tr>
@@ -40,6 +40,7 @@ Thalo Labs is a New York City-based climate-tech startup founded in 2021 whose p
 
 ## History
 
+- **2026-11-28** — Method set to Not disclosed ([source](https://thalolabs.com/))
 - **2026-04-19** — Classified as DAC, side business, 🟢 Active ([source](https://thalolabs.com/))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://thalolabs.com/innovations/))
 - **2026-04-18** — Classified as DAC, review needed, 🟡 Moderate ([source](https://thalolabs.com/))

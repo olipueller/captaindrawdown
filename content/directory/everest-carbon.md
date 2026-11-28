@@ -4,10 +4,10 @@ layout: "single"
 type: "directory"
 description: "Builds an in-situ, IoT-enabled alkalinity sensor using ion-exchange resin to measure cumulative carbonate alkalinity export from ERW fields for real-time MRV."
 url: "/directory/everest-carbon/"
-pathway: "Enabling Tech"
+pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
-seo_title: "Everest Carbon: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+seo_title: "Everest Carbon: enhanced weathering company, United States | Captain Drawdown"
+lastmod: "2026-11-28"
 company_url: "https://www.everestcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/nordran-inc/"
 company_country: "United States"
@@ -15,9 +15,9 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Secondary pathways</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
+  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.everestcarbon.com/" target="_blank" rel="noopener">https://www.everestcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nordran-inc/" target="_blank" rel="noopener">nordran-inc</a></td></tr>
@@ -41,6 +41,7 @@ Everest Carbon is a San Francisco- and Linz, Austria-based company that develops
 
 ## History
 
+- **2026-11-28** — Pathway changed from Enabling Tech to Enhanced Weathering; Method set to Services and field building ([source](https://www.everestcarbon.com/))
 - **2026-11-07** — News: Everest Carbon: Everest Carbon is now Nordran. We built deep expertise in chemical sensing and are... ([source](https://www.linkedin.com/company/everest-carbon/#post-57026af0ac66))
 - **2026-10-06** — News: Everest Carbon: Everest Carbon is now Nordran. We built deep expertise in chemical sensing and are… ([source](https://www.linkedin.com/company/everest-carbon/#post-d13f1c562b55))
 - **2026-08-03** — News: Everest Carbon: Everest Carbon is now Nordran. We built deep expertise in chemical sensing and are… ([source](https://www.linkedin.com/company/everest-carbon/#post-7231fccaf6c4))

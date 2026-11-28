@@ -7,7 +7,7 @@ url: "/directory/recycle-roots/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Recycle Roots: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.recycleroots.com/"
 company_country: "United Kingdom"
 ---
@@ -15,7 +15,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.recycleroots.com/" target="_blank" rel="noopener">https://www.recycleroots.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -32,6 +32,7 @@ Recycle Roots Ltd is an early-stage UK cleantech startup based in Crewkerne, Som
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.recycleroots.com/))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.recycleroots.com/))
 - **2026-11-16** — Classified as Biochar, review needed, 🟡 Moderate

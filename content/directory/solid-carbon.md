@@ -7,7 +7,7 @@ url: "/directory/solid-carbon/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Solid Carbon: direct air capture division, Canada | Captain Drawdown"
-lastmod: "2026-11-10"
+lastmod: "2026-11-28"
 company_url: "https://solidcarbon.ca/"
 company_linkedin: "https://www.linkedin.com/company/solidcarbon/"
 company_country: "Canada"
@@ -17,7 +17,7 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Other/Undisclosed)</td></tr>
+  <tr><th>Method</th><td>Project developer<br><small>Builds or operates DAC plants and hubs with capture technology licensed from others.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://solidcarbon.ca/" target="_blank" rel="noopener">https://solidcarbon.ca/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/solidcarbon/" target="_blank" rel="noopener">solidcarbon</a></td></tr>
@@ -36,6 +36,7 @@ Solid Carbon is a Canadian research initiative led by Ocean Networks Canada (a U
 
 ## History
 
+- **2026-11-28** — Method set to Project developer ([source](https://solidcarbon.ca/))
 - **2026-11-10** — News: Zem je zachránená. Odborníci našli konečné riešenie na klimatickú krízu, máme ho „pod nosom" ([source](https://fontech.startitup.sk/prelomovy-projekt-solid-carbon-zachrana-zeme-pokracuje-koniec-klimatickej-krizy/))
 - **2026-10-08** — News: Algorhythm Introduces Azure P2PTM, a Renewable Power Generation Process Designed to Deliver… ([source](https://techbullion.com/algorhythm-introduces-azure-p2p-a-renewable-power-generation-process-designed-to-deliver-around-the-clock-power/))
 - **2026-09-22** — News: Carbon Char Store: We are excited to share that Brian Reynolds , has joined subcommittee at the… ([source](https://www.linkedin.com/company/carbon-char-store/#post-e62accc79aad))

@@ -7,7 +7,7 @@ url: "/directory/carbonsmith/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Carbonsmith: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://carbonsmith.io/"
 company_linkedin: "https://www.linkedin.com/company/carbonsmith/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://carbonsmith.io/" target="_blank" rel="noopener">https://carbonsmith.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonsmith/" target="_blank" rel="noopener">carbonsmith</a></td></tr>
@@ -33,6 +33,7 @@ Carbonsmith is a very small startup in Los Angeles, founded around September 202
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://carbonsmith.io/))
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://carbonsmith.io/))
 - **2026-11-16** — Reactivated: website reachable again
 - **2026-04-19** — Deactivated: website unreachable

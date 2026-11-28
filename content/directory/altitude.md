@@ -7,7 +7,7 @@ url: "/directory/altitude/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Altitude: CDR enabling technology, Switzerland | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.altitudecarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/altitude-sustainable/"
 company_country: "Switzerland"
@@ -17,7 +17,7 @@ company_country: "Switzerland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.altitudecarbon.com/" target="_blank" rel="noopener">https://www.altitudecarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/altitude-sustainable/" target="_blank" rel="noopener">altitude-sustainable</a></td></tr>
@@ -37,6 +37,7 @@ Altitude is a Switzerland-based carbon removal financier that provides structure
 
 ## History
 
+- **2026-11-28** — Method set to Finance and investment ([source](https://www.altitudecarbon.com/))
 - **2026-11-08** — News: Equilibrium: #1 globally in Biochar Carbon Removal deliveries A defining milestone for our... ([source](https://www.linkedin.com/company/equilibrium-earth/#post-ff623d3b2e28))
 - **2026-09-25** — News: Carbon Removal India Alliance: ð®ð3 Indiaâs Top Carbon Removal Suppliers ð®ð3 As durable… ([source](https://www.linkedin.com/company/cria-earth/#post-503ebe639179))
 - **2026-08-23** — News: Altitude Carbon: Altitude is expanding its partnership with Fusinite: higher quality data to… ([source](https://www.linkedin.com/company/altitude-sustainable/#post-ff14607f0136))

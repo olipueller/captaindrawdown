@@ -7,7 +7,7 @@ url: "/directory/ulysses-ecosystem-engineering/"
 pathway: "Ocean CDR"
 liveliness: "🟡 Moderate"
 seo_title: "Ulysses Ecosystem Engineering: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://ulysses.eco"
 company_country: "United States"
 ---
@@ -16,7 +16,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Other<br><small>No method of the list fits; the company page says what it does.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://ulysses.eco" target="_blank" rel="noopener">https://ulysses.eco</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -33,6 +33,7 @@ Ulysses Ecosystem Engineering is a San Francisco-based marine robotics startup f
 
 ## History
 
+- **2026-11-28** — Method set to Other ([source](https://ulysses.eco))
 - **2026-05-01** — Status Active → Moderate
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://www.barrierreef.org/news/news/robot-a-new-era-in-seagrass-restoration))
 - **2026-04-19** — Status Active → Moderate

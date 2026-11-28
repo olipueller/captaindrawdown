@@ -7,7 +7,7 @@ url: "/directory/mangrove-systems/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Mangrove Systems: CDR enabling technology, Canada | Captain Drawdown"
-lastmod: "2026-10-30"
+lastmod: "2026-11-28"
 company_url: "https://www.mangrovesystems.com/"
 company_linkedin: "https://www.linkedin.com/company/mangrovesystems/"
 company_country: "Canada"
@@ -16,7 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.mangrovesystems.com/" target="_blank" rel="noopener">https://www.mangrovesystems.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/mangrovesystems/" target="_blank" rel="noopener">mangrovesystems</a></td></tr>
@@ -39,6 +39,8 @@ Mangrove Systems is a Toronto-based digital MRV software company whose Mangrove 
 
 ## History
 
+- **2026-11-28** — Method set to Measurement and verification ([source](https://www.mangrovesystems.com/))
+- **2026-11-22** — News: Mangrove Systems: Big news for two of our Canadian carbon removers! Svante and Remova Carbon... ([source](https://www.linkedin.com/company/mangrovesystems/#post-33a2ebaafaba))
 - **2026-10-30** — News: #carbonunbound #carbonremoval #cdr #corcs #london #mrv #vcm | Puro.earth ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7521935501537398784/))
 - **2026-10-11** — News: Pacific Biochar: Our Humboldt Sawmill project has been generating carbon credits since 2020, and… ([source](https://www.linkedin.com/company/pacific-biochar/#post-38dcca3fad4e))
 - **2026-10-02** — News: Grain Ecosystem: Today, weâre proud to share an important update in the Grain journey. Mangrove ([source](https://www.linkedin.com/company/grain-ecosystem/#post-0f744574a362))

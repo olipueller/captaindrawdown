@@ -7,7 +7,7 @@ url: "/directory/releaf-earth/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Releaf Earth: biochar as a side business, Nigeria | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.wereleaf.earth/"
 company_linkedin: "https://www.linkedin.com/company/releaf-earth/"
 company_country: "Nigeria"
@@ -16,6 +16,7 @@ company_country: "Nigeria"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Nigeria</td></tr>
   <tr><th>Website</th><td><a href="https://www.wereleaf.earth/" target="_blank" rel="noopener">https://www.wereleaf.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/releaf-earth/" target="_blank" rel="noopener">releaf-earth</a></td></tr>
@@ -34,6 +35,7 @@ Releaf Earth is a Nigerian climate-agritech company that processes palm nuts fro
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.wereleaf.earth/))
 - **2026-11-16** — News: Releaf Earth Iwuru biochar facility — Biochar ([source](https://news.sustainability-directory.com/innovation/industrial-biochar-plant-turns-agricultural-waste-into-stable-carbon-removal))
 - **2026-11-01** — News: Releaf Earth: Congratulations to Releaf Earth (YC W19) , who has delivered their first carbon… ([source](https://www.linkedin.com/company/releaf-earth/#post-a911bfa60a27))
 - **2026-10-28** — News: Ambitious carbon removal operators want a registry partner that’s responsive and efficient. That’s ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7518950549812174848/))

@@ -7,7 +7,7 @@ url: "/directory/apchemi/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "APChemi: biochar as a side business, India | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.apchemi.com/"
 company_linkedin: "https://www.linkedin.com/company/apchemi/"
 company_country: "India"
@@ -17,6 +17,7 @@ company_country: "India"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://www.apchemi.com/" target="_blank" rel="noopener">https://www.apchemi.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/apchemi/" target="_blank" rel="noopener">apchemi</a></td></tr>
@@ -35,6 +36,7 @@ APChemi is a Navi Mumbai-based pyrolysis technology company that designs and del
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.apchemi.com/))
 - **2026-09-19** — News: APChemi: Driving #CircularInnovation : reinforcing DRIIV’s commitment to bridge innovators… ([source](https://www.linkedin.com/company/apchemi/#post-ab00236c6110))
 - **2026-09-07** — News: Tapovanam Organic Farming Systems: Announcing Cohort 2 of our India CDR Startup #Accelerator… ([source](https://www.linkedin.com/company/tapovanam-organic-farming-systems-sustainable-business-regenerative-agriculture/#post-965deb7d47d8))
 - **2026-09-07** — News: Engrow: Announcing Cohort 2 of our ð®ð3 India CDR Startup #Accelerator Program ð We… ([source](https://www.linkedin.com/company/engrow-group/#post-bca5e13d4f54))

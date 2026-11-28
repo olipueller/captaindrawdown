@@ -7,7 +7,7 @@ url: "/directory/weact-pty-ltd/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "WeAct Pty Ltd.: CDR enabling technology, Australia | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.weact.com.au"
 company_country: "Australia"
 ---
@@ -16,7 +16,7 @@ company_country: "Australia"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://www.weact.com.au" target="_blank" rel="noopener">https://www.weact.com.au</a></td></tr>
   <tr><th>Status</th><td>Active (score: 80/100) <small>— verified via verra issuance on 2025-06-23</small></td></tr>
@@ -40,6 +40,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Advisory and project development ([source](https://www.weact.com.au))
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://weact.com.au/insights/))
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://www.weact.com.au))
 - **2026-11-16** — Classified as Biochar, ecosystem, 🟡 Moderate ([source](https://www.zoominfo.com/c/weact-pty-ltd/348833761))

@@ -7,7 +7,7 @@ url: "/directory/captura/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
 seo_title: "Captura: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://capturacorp.com/"
 company_linkedin: "https://www.linkedin.com/company/capturaco2/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Direct Ocean Removal</td></tr>
+  <tr><th>Method</th><td>Direct ocean removal<br><small>Strips CO2 from seawater, mostly by electrochemistry, so the water takes up CO2 from the air again.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://capturacorp.com/" target="_blank" rel="noopener">https://capturacorp.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/capturaco2/" target="_blank" rel="noopener">capturaco2</a></td></tr>
@@ -35,6 +35,8 @@ Captura is a Pasadena, California-based Direct Ocean Capture company founded at 
 
 ## History
 
+- **2026-11-28** — Method set to Direct ocean removal ([source](https://capturacorp.com/))
+- **2026-11-19** — News: Projeto de Remoção de Carbono North Star é selecionado pelo Governo do Canadá para programa... ([source](https://botucatuonline.com/341123-projeto-de-remocao-de-carbono-north-star-e-selecionado-pelo-governo-do-canada-para-programa-historico-de-aquisicao-de-remocao-de-carbono))
 - **2026-11-14** — News: Guía Completa sobre la Tecnología BECCS: Bioenergía y Captura de Carbono ([source](https://www.renovablesverdes.com/guia-completa-sobre-la-tecnologia-beccs-bioenergia-y-captura-de-carbono/))
 - **2026-11-13** — News: Desafios e lições do primeiro projeto mundial de captura e armazenamento de carbono - Portal... ([source](https://energialimpa.live/desafios-e-licoes-do-primeiro-projeto-mundial-de-captura-e-armazenamento-de-carbono/))
 - **2026-10-06** — News: BECCS integration in Brazil's RenovaBio: modified RenovaCalc workbooks and user guide ([source](https://doi.org/10.5281/zenodo.23092807))
@@ -63,8 +65,6 @@ Captura is a Pasadena, California-based Direct Ocean Capture company founded at 
 - **2026-06-29** — News: ProPublica's charge that capture projects underdeliver against nameplate is back in circulation… ([source](https://x.com/CaptainDrawdown/status/2071460579064107151))
 - **2026-06-29** — News: Worth separating CCS (point-source on emitters) from CDR (removing legacy CO2). Geologic storage… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mpfd25epqt26))
 - **2026-06-26** — News: Captura Secures New $12.5M To Grow The US Production Of Its Bipolar Membrane Electrodialysis Tech ([source](https://carbonherald.com/captura-secures-new-12-5m-to-grow-the-us-production-of-its-bipolar-membrane-electrodialysis-tech/?utm_source=rss&utm_medium=rss&utm_campaign=captura-secures-new-12-5m-to-grow-the-us-production-of-its-bipolar-membrane-electrodialysis-tech))
-- **2026-06-03** — News: Fishermen take interest in federal marine carbon dioxide removal research bill | National Fisherman ([source](https://www.nationalfisherman.com/fishermen-take-interest-in-federal-marine-carbon-dioxide-removal-research-bill))
-- **2026-05-26** — News: Captura to Supply Ocean-Captured CO2 for Franco-Canadian eSAF Facility in France - Renewable Carbon ([source](https://renewable-carbon.eu/news/?p=177076))
 
 ---
 

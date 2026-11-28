@@ -7,7 +7,7 @@ url: "/directory/skyrenu/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Skyrenu: direct air capture company, Canada | Captain Drawdown"
-lastmod: "2026-11-05"
+lastmod: "2026-11-28"
 company_url: "https://skyrenu.com/"
 company_linkedin: "https://www.linkedin.com/company/skyrenu-technologies/"
 company_country: "Canada"
@@ -17,7 +17,7 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://skyrenu.com/" target="_blank" rel="noopener">https://skyrenu.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/skyrenu-technologies/" target="_blank" rel="noopener">skyrenu-technologies</a></td></tr>
@@ -36,6 +36,7 @@ Skyrenu Technologies is a Quebec-based direct air capture company developing com
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://skyrenu.com/))
 - **2026-11-05** — News: Skyrenu: Some of this month's most interesting DAC news came from a tire plant. CarpeCarbon and Mi ([source](https://www.linkedin.com/company/skyrenu-technologies/#post-e671e0cd3d56))
 - **2026-10-05** — News: Skyrenu: 250 million allowances is not the same as 250 million tonnes removed. In July, the Europe ([source](https://www.linkedin.com/company/skyrenu-technologies/#post-46fd8a853546))
 - **2026-09-16** — News: Skyrenu Delivers First Batch Of Direct Air Captured CO2 For Utilization By Secant Fuel ([source](https://carbonherald.com/skyrenu-delivers-first-batch-of-direct-air-captured-co2-for-utilization-by-secant-fuel/?utm_source=rss&utm_medium=rss&utm_campaign=skyrenu-delivers-first-batch-of-direct-air-captured-co2-for-utilization-by-secant-fuel))

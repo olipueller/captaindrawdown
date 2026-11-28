@@ -7,7 +7,7 @@ url: "/directory/the-swiss-carbon-removal-platform/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "The Swiss Carbon Removal Platform: CDR enabling technology, Switzerland | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.carbon-removal.ch"
 company_linkedin: "https://www.linkedin.com/company/swiss-carbon-removal-platform/"
 company_country: "Switzerland"
@@ -16,7 +16,7 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbon-removal.ch" target="_blank" rel="noopener">https://www.carbon-removal.ch</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/swiss-carbon-removal-platform/" target="_blank" rel="noopener">swiss-carbon-removal-platform</a></td></tr>
@@ -32,6 +32,8 @@ The Swiss Carbon Removal Platform (CDR Swiss) is a Swiss multi-stakeholder assoc
 
 ## History
 
+- **2026-11-28** — Method set to Research and field building ([source](https://www.carbon-removal.ch))
+- **2026-11-20** — News: The Swiss Carbon Removal Platform: Eine weitere CO2-Speicheranlage in Betrieb und dazu ein Novum... ([source](https://www.linkedin.com/company/swiss-carbon-removal-platform/#post-9b15e0c911a0))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.carbon-removal.ch/en/))
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://www.carbon-removal.ch))

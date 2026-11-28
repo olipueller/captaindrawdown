@@ -7,7 +7,7 @@ url: "/directory/chooose-as/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Chooose AS: CDR enabling technology, Norway | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.chooose.today/"
 company_linkedin: "https://www.linkedin.com/company/chooose/"
 company_country: "Norway"
@@ -16,7 +16,7 @@ company_country: "Norway"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Software and data<br><small>Software, data or analytics for the removal market that is not MRV.</small></td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Website</th><td><a href="https://www.chooose.today/" target="_blank" rel="noopener">https://www.chooose.today/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/chooose/" target="_blank" rel="noopener">chooose</a></td></tr>
@@ -39,6 +39,7 @@ Chooose AS is an Oslo-based climate-tech SaaS company founded in 2017 that provi
 
 ## History
 
+- **2026-11-28** — Method set to Software and data ([source](https://www.chooose.today/))
 - **2026-08-27** — News: Chooose AS: Chooose and the RSB Book &amp; Claim Registry are partnering to connect our systems via ([source](https://www.linkedin.com/company/chooose/#post-fe0e6db2c8ab))
 - **2026-07-22** — News: Chooose AS: All Nippon Airways passengers can now support Sustainable Aviation Fuel (SAF) via their ([source](https://www.linkedin.com/company/chooose/#post-09a22ca56610))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.chooose.today/))

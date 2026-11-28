@@ -7,7 +7,7 @@ url: "/directory/biodiversal/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Biodiversal: biochar as a side business, Colombia | Captain Drawdown"
-lastmod: "2026-10-31"
+lastmod: "2026-11-28"
 company_url: "https://biodiversal.com/"
 company_linkedin: "https://www.linkedin.com/company/biodiversal/"
 company_country: "Colombia"
@@ -17,7 +17,7 @@ company_country: "Colombia"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Colombia</td></tr>
   <tr><th>Website</th><td><a href="https://biodiversal.com/" target="_blank" rel="noopener">https://biodiversal.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biodiversal/" target="_blank" rel="noopener">biodiversal</a></td></tr>
@@ -36,6 +36,7 @@ Biodiversal is a Colombian regenerative agriculture company founded in 2018 that
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://biodiversal.com/))
 - **2026-10-31** — News: Biodiversal: 2026 Q1: 6 clusters. 560 families. 72 production sites. From Pitalito (Huila) to… ([source](https://www.linkedin.com/company/biodiversal/#post-a2497b8e5fe9))
 - **2026-09-28** — News: Biodiversal: 2026 Q1: 6 clusters. 560 families. 72 production sites. From Pitalito (Huila) to… ([source](https://www.linkedin.com/company/biodiversal-biogrowth/#post-adc0b80d9dfe))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.biodiversal.com/en))

@@ -7,7 +7,7 @@ url: "/directory/regenerate-livermore-falls/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "ReGenerate Livermore Falls: biochar as a side business, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.regenerate-energy.com/"
 company_linkedin: "https://www.linkedin.com/company/regenerate-energy/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.regenerate-energy.com/" target="_blank" rel="noopener">https://www.regenerate-energy.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/regenerate-energy/" target="_blank" rel="noopener">regenerate-energy</a></td></tr>
@@ -44,6 +45,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.regenerate-energy.com/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.regenerate-energy.com/portfolio/regenerate-livermore-falls/))
 - **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/regenerate-livermore-falls-llc-151))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/regenerate-livermore-falls-llc-151))

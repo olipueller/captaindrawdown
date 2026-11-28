@@ -7,7 +7,7 @@ url: "/directory/aperam/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Aperam: biochar as a side business, Brazil | Captain Drawdown"
-lastmod: "2026-11-18"
+lastmod: "2026-11-28"
 company_url: "https://aperambioenergia.com.br/en/biochar/"
 company_linkedin: "https://www.linkedin.com/company/aperam-bioenergia-ltda./"
 company_country: "Brazil"
@@ -17,6 +17,7 @@ company_country: "Brazil"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Brazil</td></tr>
   <tr><th>Website</th><td><a href="https://aperambioenergia.com.br/en/biochar/" target="_blank" rel="noopener">https://aperambioenergia.com.br/en/biochar/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aperam-bioenergia-ltda./" target="_blank" rel="noopener">aperam-bioenergia-ltda.</a></td></tr>
@@ -38,6 +39,7 @@ Aperam BioEnergia is the Brazilian forestry and renewable-energy unit of Luxembo
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://aperambioenergia.com.br/en/biochar/))
 - **2026-11-18** — News: Circle Carbon: Aperam BioEnergia and Circle Carbon partnering to advance circular innovation and... ([source](https://www.linkedin.com/company/circlecarbon/#post-dea2f83e47a1))
 - **2026-10-05** — News: Inspiratus Technology: Biochar in Latin America will not scale through isolated projects alone. The ([source](https://www.linkedin.com/company/inspiratus-tech/#post-8a15371071ec))
 - **2026-09-29** — News: Aperam BioEnergia - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/aperam-bioenergia/))

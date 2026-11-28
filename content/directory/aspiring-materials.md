@@ -7,7 +7,7 @@ url: "/directory/aspiring-materials/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Aspiring Materials: mineralization company, New Zealand | Captain Drawdown"
-lastmod: "2026-10-26"
+lastmod: "2026-11-28"
 company_url: "https://www.aspiringmaterials.com/"
 company_linkedin: "https://www.linkedin.com/company/aspiring-materials/"
 company_country: "New Zealand"
@@ -17,7 +17,7 @@ company_country: "New Zealand"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
   <tr><th>Secondary pathways</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Mineral carbonation process<br><small>Runs a reactor process that turns CO2 and minerals into solid carbonate, not tied to one waste stream.</small></td></tr>
   <tr><th>Country</th><td>New Zealand</td></tr>
   <tr><th>Website</th><td><a href="https://www.aspiringmaterials.com/" target="_blank" rel="noopener">https://www.aspiringmaterials.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aspiring-materials/" target="_blank" rel="noopener">aspiring-materials</a></td></tr>
@@ -36,6 +36,8 @@ Aspiring Materials is a Christchurch, New Zealand cleantech company that process
 
 ## History
 
+- **2026-11-28** — Method set to Mineral carbonation process ([source](https://www.aspiringmaterials.com/))
+- **2026-11-27** — News: Aspiring Materials: Been waiting to hear the results of our SCM trial with Hynds Pipe Systems... ([source](https://www.linkedin.com/company/aspiring-materials/#post-f0d10414215a))
 - **2026-10-26** — News: Aspiring Materials: This week marks two years since we moved into our Bromley site. In just 24… ([source](https://www.linkedin.com/company/aspiring-materials/#post-cb921fa079f9))
 - **2026-08-15** — Status Moderate → Active
 - **2026-08-14** — News: Aspiring Materials: Big news for Aspiring Materials today - we’re heading to Southland! The news… ([source](https://www.linkedin.com/company/aspiring-materials/#post-2cef03e82470))

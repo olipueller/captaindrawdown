@@ -7,7 +7,7 @@ url: "/directory/removr/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Removr: direct air capture company, Norway | Captain Drawdown"
-lastmod: "2026-09-28"
+lastmod: "2026-11-28"
 company_url: "https://www.removr.com/"
 company_linkedin: "https://www.linkedin.com/company/removr/"
 company_country: "Norway"
@@ -16,7 +16,7 @@ company_country: "Norway"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Website</th><td><a href="https://www.removr.com/" target="_blank" rel="noopener">https://www.removr.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/removr/" target="_blank" rel="noopener">removr</a></td></tr>
@@ -35,6 +35,7 @@ Removr is a Norwegian direct air capture company jointly owned by Vanir Green In
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.removr.com/))
 - **2026-09-28** — News: Carbon Dioxide Removal Market Is Going to Boom |• Climeworks • Carbon Engineering • Global CCS… ([source](https://www.openpr.com/news/4645712/carbon-dioxide-removal-market-is-going-to-boom-climeworks))
 - **2026-09-15** — Status Suspect → Active ([source](https://cleantech.com/can-sorbent-innovation-make-dac-viable/))
 - **2026-05-01** — Status Active → Suspect ([source](https://cleantech.com/can-sorbent-innovation-make-dac-viable/))

@@ -7,7 +7,7 @@ url: "/directory/terrasols/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
 seo_title: "Terrasols: enhanced weathering company, India | Captain Drawdown"
-lastmod: "2026-09-22"
+lastmod: "2026-11-28"
 company_url: "https://terrasols.earth/"
 company_linkedin: "https://www.linkedin.com/company/terrasols/"
 company_country: "India"
@@ -16,7 +16,7 @@ company_country: "India"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://terrasols.earth/" target="_blank" rel="noopener">https://terrasols.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/terrasols/" target="_blank" rel="noopener">terrasols</a></td></tr>
@@ -35,6 +35,7 @@ Terrasols (Terrasols Solutions) is an India-based enhanced rock weathering start
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://terrasols.earth/))
 - **2026-09-22** — News: Terrasols: Data transparency is growing in ERW — and that's worth celebrating! Today we're… ([source](https://www.linkedin.com/company/terrasols/#post-79f5f4af12aa))
 - **2026-09-07** — News: Tapovanam Organic Farming Systems: Announcing Cohort 2 of our India CDR Startup #Accelerator… ([source](https://www.linkedin.com/company/tapovanam-organic-farming-systems-sustainable-business-regenerative-agriculture/#post-965deb7d47d8))
 - **2026-09-07** — News: Engrow: Announcing Cohort 2 of our ð®ð3 India CDR Startup #Accelerator Program ð We… ([source](https://www.linkedin.com/company/engrow-group/#post-bca5e13d4f54))

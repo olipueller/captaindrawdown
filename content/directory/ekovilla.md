@@ -7,7 +7,7 @@ url: "/directory/ekovilla/"
 pathway: "Biomass Burial"
 liveliness: "🔴 Likely Dead"
 seo_title: "Ekovilla: biomass burial as a side business, Finland | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.ekovilla.com"
 company_linkedin: "https://www.linkedin.com/company/ekovilla-oy/"
 company_country: "Finland"
@@ -16,7 +16,7 @@ company_country: "Finland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>Wooden Building Elements</td></tr>
+  <tr><th>Method</th><td>Biomass in building materials<br><small>Stores biogenic carbon in long-lived wood or fibre building products.</small></td></tr>
   <tr><th>Country</th><td>Finland</td></tr>
   <tr><th>Website</th><td><a href="https://www.ekovilla.com" target="_blank" rel="noopener">https://www.ekovilla.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ekovilla-oy/" target="_blank" rel="noopener">ekovilla-oy</a></td></tr>
@@ -38,6 +38,7 @@ Ekovilla is the thermal insulation brand of Finnish circular-economy company Eco
 
 ## History
 
+- **2026-11-28** — Method set to Biomass in building materials ([source](https://www.ekovilla.com))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://ekovilla.com/en/products/ekovillaslab/))
 - **2026-04-19** — Classified as Biomass Burial, side business, 🟢 Active ([source](https://ekovilla.com/en/))
 - **2026-04-19** — Classified as Biomass Burial, division, 🟢 Active ([source](https://ecoup.fi/en/))

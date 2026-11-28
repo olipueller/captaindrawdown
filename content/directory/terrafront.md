@@ -7,7 +7,7 @@ url: "/directory/terrafront/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Terrafront: biochar company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://terrafront.com/"
 company_linkedin: "https://www.linkedin.com/company/terrafrontventures/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://terrafront.com/" target="_blank" rel="noopener">https://terrafront.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/terrafrontventures/" target="_blank" rel="noopener">terrafrontventures</a></td></tr>
@@ -35,6 +36,7 @@ Terrafront Ventures develops carbon removal infrastructure in South Asia and Afr
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://terrafront.com/))
 - **2026-09-15** — Status Likely Dead → Active ([source](https://climateimpactx.com/perspectives/biochar-unlocked-a-buyers-roadmap-to-high-integrity-carbon-removal-credits/))
 - **2026-08-15** — Status Suspect → Likely Dead ([source](https://climateimpactx.com/perspectives/biochar-unlocked-a-buyers-roadmap-to-high-integrity-carbon-removal-credits/))
 - **2026-05-01** — Status Active → Suspect ([source](https://climateimpactx.com/perspectives/biochar-unlocked-a-buyers-roadmap-to-high-integrity-carbon-removal-credits/))

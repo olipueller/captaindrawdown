@@ -7,7 +7,7 @@ url: "/directory/ccs42-gmbh/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "CCS42 GmbH: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://ccs42.com/"
 company_country: "Germany"
 ---
@@ -15,7 +15,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://ccs42.com/" target="_blank" rel="noopener">https://ccs42.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -32,6 +32,7 @@ CCS42 GmbH is an early-stage startup in Lübeck, Germany (HRB 26247 HL), founded
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://ccs42.com/))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.startup-atlas.de/company/ccs42))
 - **2026-11-16** — Classified as Mineralization, review needed, 🟡 Moderate ([source](https://ccs42.com/))

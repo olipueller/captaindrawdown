@@ -7,7 +7,7 @@ url: "/directory/evident/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Evident: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-30"
+lastmod: "2026-11-28"
 company_url: "https://evident.global"
 company_linkedin: "https://www.linkedin.com/company/evidentstaffingmn/"
 company_country: "United Kingdom"
@@ -16,6 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://evident.global" target="_blank" rel="noopener">https://evident.global</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/evidentstaffingmn/" target="_blank" rel="noopener">evidentstaffingmn</a></td></tr>
@@ -34,6 +35,8 @@ Evident is a Sheffield, UK-based certification and registry provider, best known
 
 ## History
 
+- **2026-11-28** — Method set to Registry and standard ([source](https://evident.global))
+- **2026-11-23** — News: Sustainable biochar production from pine needle waste by retort heating for value-added functional... ([source](https://doi.org/10.55713/jmmm.v37i1.2639))
 - **2026-10-30** — News: A soil–feedstock greenhouse mesocosm matrix for screening carbon dioxide removal via enhanced rock… ([source](https://cdrxiv.org/preprint/564))
 - **2026-09-18** — News: Silicate rock remineralizers sustain soil potassium availability and irrigated rice yield in… ([source](https://www.researchsquare.com/article/rs-10778596/v1))
 - **2026-08-30** — News: C-Capsule: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership to… ([source](https://www.linkedin.com/company/c-capsule/#post-c510d507effe))

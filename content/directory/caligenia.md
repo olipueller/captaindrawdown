@@ -7,7 +7,7 @@ url: "/directory/caligenia/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Caligenia: biochar company, Argentina | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.caligenia.com/"
 company_linkedin: "https://www.linkedin.com/company/caligenia/"
 company_country: "Argentina"
@@ -16,6 +16,7 @@ company_country: "Argentina"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Argentina</td></tr>
   <tr><th>Website</th><td><a href="https://www.caligenia.com/" target="_blank" rel="noopener">https://www.caligenia.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/caligenia/" target="_blank" rel="noopener">caligenia</a></td></tr>
@@ -34,6 +35,7 @@ Caligenia is an Argentine biotechnology startup whose flagship product Bactercha
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.caligenia.com/))
 - **2026-11-15** — Status Likely Dead → Active ([source](https://tracxn.com/d/companies/caligenia/__nyWPrjpJ2QMzgA8TeflWFrLVGOjzmztO-CTDdlb7lak))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://tracxn.com/d/companies/caligenia/__nyWPrjpJ2QMzgA8TeflWFrLVGOjzmztO-CTDdlb7lak))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.caligenia.com/))

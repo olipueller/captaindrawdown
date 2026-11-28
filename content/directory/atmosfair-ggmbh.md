@@ -7,7 +7,7 @@ url: "/directory/atmosfair-ggmbh/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "atmosfair gGmbH: biochar as a side business, Germany | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.atmosfair.de/en/"
 company_linkedin: "https://www.linkedin.com/company/atmosfair-ggmbh-klimabewusst-reisen/"
 company_country: "Germany"
@@ -17,7 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.atmosfair.de/en/" target="_blank" rel="noopener">https://www.atmosfair.de/en/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/atmosfair-ggmbh-klimabewusst-reisen/" target="_blank" rel="noopener">atmosfair-ggmbh-klimabewusst-reisen</a></td></tr>
@@ -34,6 +34,7 @@ atmosfair gGmbH is a Berlin non-profit founded in 2005. It is best known for fli
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.atmosfair.de/en/))
 - **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://www.atmosfair.de/en/first-credits-industrial-biochar/))
 - **2026-11-16** — Reactivated: website reachable again
 - **2026-04-19** — Deactivated: website unreachable

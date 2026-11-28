@@ -7,7 +7,7 @@ url: "/directory/carbicrete/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "CarbiCrete: mineralization company, Canada | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://carbicrete.com/"
 company_linkedin: "https://www.linkedin.com/company/carbicrete/"
 company_country: "Canada"
@@ -16,7 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Mineralization (Other)</td></tr>
+  <tr><th>Method</th><td>CO2 in concrete and building materials<br><small>Binds CO2 as carbonate in concrete, aggregates or other building products.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://carbicrete.com/" target="_blank" rel="noopener">https://carbicrete.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbicrete/" target="_blank" rel="noopener">carbicrete</a></td></tr>
@@ -39,6 +39,7 @@ CarbiCrete is a Montreal-based carbon removal technology company that licenses a
 
 ## History
 
+- **2026-11-28** — Method set to CO2 in concrete and building materials ([source](https://carbicrete.com/))
 - **2026-11-16** — News: Global CO2 Initiative (University of Michigan): Following the incredible feature shared on our... ([source](https://www.linkedin.com/company/global-co2-initiative/#post-bee69e68c94f))
 - **2026-10-24** — News: CarbiCrete: CarbiCrete is proud to share that our carbon removals are some of the earliest verified ([source](https://www.linkedin.com/company/carbicrete/#post-4559c307dc65))
 - **2026-10-15** — News: CarbiCrete Issues First Carbon Removal Tons From CO2-Negative Concrete ([source](https://carbonherald.com/carbicrete-issues-first-carbon-removal-tons-from-co2-negative-concrete/?utm_source=rss&utm_medium=rss&utm_campaign=carbicrete-issues-first-carbon-removal-tons-from-co2-negative-concrete))

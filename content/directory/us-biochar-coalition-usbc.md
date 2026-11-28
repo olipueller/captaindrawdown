@@ -7,7 +7,7 @@ url: "/directory/us-biochar-coalition-usbc/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "US Biochar Coalition (USBC): biochar ecosystem company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://usbiocharcoalition.org"
 company_linkedin: "https://www.linkedin.com/company/u-s-biochar-coalition/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://usbiocharcoalition.org" target="_blank" rel="noopener">https://usbiocharcoalition.org</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/u-s-biochar-coalition/" target="_blank" rel="noopener">u-s-biochar-coalition</a></td></tr>
@@ -36,6 +36,7 @@ The U.S. Biochar Coalition (USBC) is a Washington, DC-based industry trade assoc
 
 ## History
 
+- **2026-11-28** — Method set to Services and field building ([source](https://usbiocharcoalition.org))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active

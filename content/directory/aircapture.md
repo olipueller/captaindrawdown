@@ -7,7 +7,7 @@ url: "/directory/aircapture/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Aircapture: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-10-27"
+lastmod: "2026-11-28"
 company_url: "https://www.aircapture.com/"
 company_linkedin: "https://www.linkedin.com/company/aircapture-llc/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.aircapture.com/" target="_blank" rel="noopener">https://www.aircapture.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aircapture-llc/" target="_blank" rel="noopener">aircapture-llc</a></td></tr>
@@ -40,6 +40,7 @@ Aircapture, headquartered in Berkeley, CA, is a direct air capture company found
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.aircapture.com/))
 - **2026-10-27** — News: Carbon Capture Market Trends And Forecast Analysis Reveal Strong Long-Term Potential ([source](https://www.einpresswire.com/article/951776681/carbon-capture-market-trends-and-forecast-analysis-reveal-strong-long-term-potential))
 - **2026-10-10** — News: Flux: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of its… ([source](https://www.linkedin.com/company/flux-carbon/#post-275de1ef31e9))
 - **2026-10-05** — News: Flux Carbon: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners… ([source](https://www.linkedin.com/company/flux-earth/#post-275de1ef31e9))

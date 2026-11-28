@@ -7,7 +7,7 @@ url: "/directory/carbonex/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Carbonex: biochar as a side business, France | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonex.fr"
 company_country: "France"
 ---
@@ -15,6 +15,7 @@ company_country: "France"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonex.fr" target="_blank" rel="noopener">https://www.carbonex.fr</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -31,6 +32,7 @@ Carbonex is a French charcoal and biocarbon maker founded in 1993 and based in G
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.carbonex.fr))
 - **2026-11-16** — Classified as Biochar, side business, 🟡 Moderate ([source](https://www.cbinsights.com/company/carbonex))
 - **2026-11-16** — Classified as Biochar, review needed, 🟡 Moderate
 - **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/carbonex/))

@@ -7,7 +7,7 @@ url: "/directory/ctrlz-climate-corporation/"
 pathway: "DAC"
 liveliness: "🟡 Moderate"
 seo_title: "CtrlZ Climate Corporation: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://ctrlzclimate.com/"
 company_linkedin: "https://www.linkedin.com/company/ctrlz-climate/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Not disclosed<br><small>A DAC developer that has not published how it captures.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://ctrlzclimate.com/" target="_blank" rel="noopener">https://ctrlzclimate.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ctrlz-climate/" target="_blank" rel="noopener">ctrlz-climate</a></td></tr>
@@ -35,6 +35,7 @@ CtrlZ Climate offers carbon removal and storage services based on chemical, engi
 
 ## History
 
+- **2026-11-28** — Method set to Not disclosed ([source](https://ctrlzclimate.com/))
 - **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://ctrlzclimate.com/))
 - **2026-04-19** — Status Suspect → Moderate
 - **2026-04-19** — Classified as DAC, supplier, 🟠 Suspect ([source](https://ctrlzclimate.com/))

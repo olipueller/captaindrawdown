@@ -7,7 +7,7 @@ url: "/directory/agroccs/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "AgroCCS: biochar company, Netherlands | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://agroccs.com/"
 company_linkedin: "https://www.linkedin.com/company/agro-ccs/"
 company_country: "Netherlands"
@@ -16,6 +16,7 @@ company_country: "Netherlands"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://agroccs.com/" target="_blank" rel="noopener">https://agroccs.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/agro-ccs/" target="_blank" rel="noopener">agro-ccs</a></td></tr>
@@ -34,6 +35,7 @@ AgroCCS B.V. is a Dutch biochar project developer running pyrolysis-based carbon
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://agroccs.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://agroccs.com/))
 - **2026-04-19** — Status Moderate → Active ([source](https://www.linkedin.com/posts/agro-ccs_agroccs-carbonremoval-biochar-activity-7307710950319550465-f8pS))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://agroccs.com/))

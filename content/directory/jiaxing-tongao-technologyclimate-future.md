@@ -7,7 +7,7 @@ url: "/directory/jiaxing-tongao-technologyclimate-future/"
 pathway: "Biochar"
 liveliness: "🟠 Suspect"
 seo_title: "Jiaxing Tongao Technology/Climate Future: biochar company, China | Captain Drawdown"
-lastmod: "2026-07-15"
+lastmod: "2026-11-28"
 company_country: "China"
 ---
 
@@ -15,6 +15,7 @@ company_country: "China"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Status</th><td>Suspect (score: 40/100)</td></tr>
   <tr><th>CDR Focus</th><td>supplier</td></tr>
@@ -28,6 +29,7 @@ Jiaxing Tongao Environmental Technology Co. Ltd. (part of Zhejiang Tongao Group)
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment
 - **2026-07-15** — Status Moderate → Suspect ([source](https://carbonherald.com/stack-carbon-to-develop-the-first-large-scale-biochar-facility-in-uganda/))
 - **2026-05-01** — Status Active → Moderate ([source](https://carbonherald.com/stack-carbon-to-develop-the-first-large-scale-biochar-facility-in-uganda/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/jiaxing-tongao-biochar-plant-157))

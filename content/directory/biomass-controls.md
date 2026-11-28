@@ -7,7 +7,7 @@ url: "/directory/biomass-controls/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Biomass Controls: biochar company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://biomasscontrols.com/"
 company_linkedin: "https://www.linkedin.com/company/biomasscontrols/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://biomasscontrols.com/" target="_blank" rel="noopener">https://biomasscontrols.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biomasscontrols/" target="_blank" rel="noopener">biomasscontrols</a></td></tr>
@@ -36,6 +36,7 @@ Biomass Controls PBC is a Connecticut-based manufacturer of the Biogenic Refiner
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://biomasscontrols.com/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-05-11** — Status Active → Moderate
 - **2026-05-11** — Status Moderate → Active

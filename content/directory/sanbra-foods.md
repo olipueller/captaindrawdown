@@ -7,7 +7,7 @@ url: "/directory/sanbra-foods/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Sanbra Foods: biochar as a side business, Ghana | Captain Drawdown"
-lastmod: "2026-10-13"
+lastmod: "2026-11-28"
 company_url: "https://sanbrafoods-ghana.com/"
 company_linkedin: "https://www.linkedin.com/company/sanbrafoods/"
 company_country: "Ghana"
@@ -16,6 +16,7 @@ company_country: "Ghana"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Ghana</td></tr>
   <tr><th>Website</th><td><a href="https://sanbrafoods-ghana.com/" target="_blank" rel="noopener">https://sanbrafoods-ghana.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sanbrafoods/" target="_blank" rel="noopener">sanbrafoods</a></td></tr>
@@ -34,6 +35,7 @@ Sanbra Foods Ghana is an agricultural services company providing soil testing, p
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://sanbrafoods-ghana.com/))
 - **2026-10-13** — News: Sanbra Foods Biochar - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/sanbra-foods-biochar/))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/sanbra-foods-biochar-161))
 - **2026-07-27** — News: Sanbra Foods: A quick look at the EcoFix Kenya Ltd (EFK) biochar facility as commissioning is… ([source](https://www.linkedin.com/company/sanbrafoods/#post-f788c2bc9d89))

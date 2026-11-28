@@ -7,7 +7,7 @@ url: "/directory/aymium/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Aymium: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://aymium.com/"
 company_linkedin: "https://www.linkedin.com/company/aymium/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://aymium.com/" target="_blank" rel="noopener">https://aymium.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aymium/" target="_blank" rel="noopener">aymium</a></td></tr>
@@ -35,6 +36,7 @@ Aymium is a U.S. biocarbon producer headquartered in Minnesota with 600+ patents
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://aymium.com/))
 - **2026-05-17** — News: CREW Carbon Secures $25M To Scale Its Wastewater Treatment Optimization Technology CREW Carbon has ([source](https://x.com/CaptainDrawdown/status/2055903220996714671))
 - **2026-05-17** — News: Canada has the geology to lead global CDR. Surficial mineralization in BC, Quebec, and the Prairies ([source](https://x.com/CaptainDrawdown/status/2055877885995446668))
 - **2026-05-16** — News: Explainer: Biochar is the largest delivered CDR pathway today by tonnes issued on registries like… ([source](https://x.com/CaptainDrawdown/status/2055544229963629021))

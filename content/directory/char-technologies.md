@@ -7,7 +7,7 @@ url: "/directory/char-technologies/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "CHAR Technologies: biochar company, Canada | Captain Drawdown"
-lastmod: "2026-10-23"
+lastmod: "2026-11-28"
 company_url: "https://www.chartechnologies.com"
 company_linkedin: "https://www.linkedin.com/company/char-technologies/"
 company_country: "Canada"
@@ -17,6 +17,7 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.chartechnologies.com" target="_blank" rel="noopener">https://www.chartechnologies.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/char-technologies/" target="_blank" rel="noopener">char-technologies</a></td></tr>
@@ -35,6 +36,7 @@ CHAR Technologies Ltd. (TSXV:YES) is a Toronto-based cleantech company operating
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.chartechnologies.com))
 - **2026-10-23** — News: CHAR Technologies wins price target raise from this analyst - Cantech Letter ([source](https://www.cantechletter.com/2026/10/char-technologies-wins-price-target-raise-from-this-analyst/))
 - **2026-10-10** — News: CHAR Technologies: CHAR Technologies completes Phase 1 at its Thorold Renewable Energy Facility.… ([source](https://www.linkedin.com/company/char-technologies/#post-ac749d0acc2d))
 - **2026-09-07** — News: Char Technologies Advances Pyrolysis Processing Facilities Across Canada and the United States… ([source](https://biochartoday.com/news/char-technologies-advances-pyrolysis-processing-facilities-across-canada-and-the-united-states/?utm_source=bluesky&utm_medium=jetpack_social))

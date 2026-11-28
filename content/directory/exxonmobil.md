@@ -7,7 +7,7 @@ url: "/directory/exxonmobil/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "ExxonMobil: direct air capture as a side business, United States | Captain Drawdown"
-lastmod: "2026-10-27"
+lastmod: "2026-11-28"
 company_url: "https://lowcarbon.exxonmobil.com/"
 company_linkedin: "https://www.linkedin.com/company/exxonmobil/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://lowcarbon.exxonmobil.com/" target="_blank" rel="noopener">https://lowcarbon.exxonmobil.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/exxonmobil/" target="_blank" rel="noopener">exxonmobil</a></td></tr>
@@ -39,6 +39,7 @@ ExxonMobil is one of the world's largest integrated oil and gas companies. Its L
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://lowcarbon.exxonmobil.com/))
 - **2026-10-27** — News: Carbon Capture Market Trends And Forecast Analysis Reveal Strong Long-Term Potential ([source](https://www.einpresswire.com/article/951776681/carbon-capture-market-trends-and-forecast-analysis-reveal-strong-long-term-potential))
 - **2026-09-22** — News: ExxonMobil: Another #CCS project starts up this year! We’ve started operations at Nucor Corporation ([source](https://www.linkedin.com/company/exxonmobil/#post-1fa4c581a6c1))
 - **2026-09-19** — News: Fidelis: Weâre thrilled to announce that AtmosClear BR, LLC has partnered with ExxonMobil for CO2 ([source](https://www.linkedin.com/company/fidelisenergy/#post-ffcff4aa994b))

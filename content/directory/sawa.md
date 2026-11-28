@@ -7,7 +7,7 @@ url: "/directory/sawa/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "SAWA: biochar company, Singapore | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.sawa.green/"
 company_linkedin: "https://www.linkedin.com/company/sawaecosolutions/"
 company_country: "Singapore"
@@ -16,6 +16,7 @@ company_country: "Singapore"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
   <tr><th>Website</th><td><a href="https://www.sawa.green/" target="_blank" rel="noopener">https://www.sawa.green/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sawaecosolutions/" target="_blank" rel="noopener">sawaecosolutions</a></td></tr>
@@ -34,6 +35,7 @@ SAWA EcoSolutions is a Singapore-based climate technology company with its Indon
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.sawa.green/))
 - **2026-09-15** — Status Likely Dead → Active ([source](https://tb.che.itb.ac.id/en/2024/04/25/kunjungan-pembukaan-pabrik-biochar-majalengka/))
 - **2026-06-15** — Status Active → Likely Dead ([source](https://tb.che.itb.ac.id/en/2024/04/25/kunjungan-pembukaan-pabrik-biochar-majalengka/))
 - **2026-05-01** — Status Likely Dead → Active ([source](https://tb.che.itb.ac.id/en/2024/04/25/kunjungan-pembukaan-pabrik-biochar-majalengka/))

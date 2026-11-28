@@ -7,7 +7,7 @@ url: "/directory/perivoli-climate-trust/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Perivoli Climate Trust: biochar company, Namibia | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://perivoliclimate.com/"
 company_country: "Namibia"
 ---
@@ -16,7 +16,7 @@ company_country: "Namibia"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Namibia</td></tr>
   <tr><th>Website</th><td><a href="https://perivoliclimate.com/" target="_blank" rel="noopener">https://perivoliclimate.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -33,6 +33,7 @@ Perivoli Climate Trust is a Namibia-domiciled not-for-profit (company limited by
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://perivoliclimate.com/))
 - **2026-05-01** — Status Active → Moderate
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://perivoliclimate.com/))
 - **2026-04-19** — Status Active → Moderate

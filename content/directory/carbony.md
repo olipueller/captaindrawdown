@@ -7,7 +7,7 @@ url: "/directory/carbony/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
 seo_title: "Carbony: enhanced weathering company, Austria | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://www.carbony.earth/"
 company_linkedin: "https://www.linkedin.com/company/carbony/"
 company_country: "Austria"
@@ -16,7 +16,7 @@ company_country: "Austria"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbony.earth/" target="_blank" rel="noopener">https://www.carbony.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbony/" target="_blank" rel="noopener">carbony</a></td></tr>
@@ -35,6 +35,7 @@ Carbony is an Austria-based CDR project developer focused on Enhanced Rock Weath
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://www.carbony.earth/))
 - **2026-11-19** — News: Rock Flour Company: Europe has taken a concrete step towards certifying enhanced rock weathering... ([source](https://www.linkedin.com/company/rockflourcompany/#post-5eeea27f9697))
 - **2026-11-15** — Status Suspect → Active ([source](https://www.carbonbusinesscouncil.org/news/ewalliance-2025))
 - **2026-10-15** — Status Active → Suspect ([source](https://www.carbonbusinesscouncil.org/news/ewalliance-2025))

@@ -7,7 +7,7 @@ url: "/directory/takatena/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Takatena: biochar company, Kenya | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://takatena.com/"
 company_country: "Kenya"
 ---
@@ -15,6 +15,7 @@ company_country: "Kenya"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Kenya</td></tr>
   <tr><th>Website</th><td><a href="https://takatena.com/" target="_blank" rel="noopener">https://takatena.com/</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
@@ -31,6 +32,7 @@ Takatena Biochar Solutions is a Nanyuki, Kenya-based biochar producer that conve
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://takatena.com/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.takatena.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://takatena.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.takatena.com/))

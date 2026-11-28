@@ -7,7 +7,7 @@ url: "/directory/blue-planet/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Blue Planet: mineralization company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.blueplanetsystems.com/"
 company_linkedin: "https://www.linkedin.com/company/blueplanetsystems/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Mineralization (Other)</td></tr>
+  <tr><th>Method</th><td>CO2 in concrete and building materials<br><small>Binds CO2 as carbonate in concrete, aggregates or other building products.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.blueplanetsystems.com/" target="_blank" rel="noopener">https://www.blueplanetsystems.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/blueplanetsystems/" target="_blank" rel="noopener">blueplanetsystems</a></td></tr>
@@ -35,6 +35,7 @@ Blue Planet Systems is a Silicon Valley-based carbon capture and mineralization 
 
 ## History
 
+- **2026-11-28** — Method set to CO2 in concrete and building materials ([source](https://www.blueplanetsystems.com/))
 - **2026-11-10** — News: Blue Planet: Blue Planet Systems Corporation, a leader in carbon capture and utilization... ([source](https://www.linkedin.com/company/blueplanetsystems/#post-fccf424abe30))
 - **2026-11-02** — News: Blue Planet Systems: Blue Planet Systems Corporation, a leader in carbon capture and utilization… ([source](https://www.linkedin.com/company/blueplanet-ltd/#post-fccf424abe30))
 - **2026-10-27** — News: Carbon Capture Market Trends And Forecast Analysis Reveal Strong Long-Term Potential ([source](https://www.einpresswire.com/article/951776681/carbon-capture-market-trends-and-forecast-analysis-reveal-strong-long-term-potential))

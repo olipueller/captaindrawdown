@@ -7,7 +7,7 @@ url: "/directory/gigablue/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
 seo_title: "Gigablue: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.gigablue.co/"
 company_linkedin: "https://www.linkedin.com/company/gigabluecarbon/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Marine CDR (Other)</td></tr>
+  <tr><th>Method</th><td>Ocean fertilisation<br><small>Adds nutrients such as iron so that plankton growth carries carbon to depth.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.gigablue.co/" target="_blank" rel="noopener">https://www.gigablue.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/gigabluecarbon/" target="_blank" rel="noopener">gigabluecarbon</a></td></tr>
@@ -39,6 +39,7 @@ Founded in 2022, Gigablue develops and deploys a marine carbon removal pathway b
 
 ## History
 
+- **2026-11-28** — Method set to Ocean fertilisation ([source](https://www.gigablue.co/))
 - **2026-10-25** — News: Gigablue: Developing ocean carbon removal approaches alongside emissions reduction pathways is… ([source](https://www.linkedin.com/company/gigabluecarbon/#post-a3df3e5e9b65))
 - **2026-09-19** — News: Gigablue: New Zealand's Southern Ocean is one of the most promising places on Earth for marine… ([source](https://www.linkedin.com/company/gigabluecarbon/#post-fa4932be010d))
 - **2026-08-23** — News: Alcove Labs: Huge milestone for mCDR: Puro.earth just approved the MCFS methodology! Alcove is… ([source](https://www.linkedin.com/company/alcove-io/#post-c1366e1c486f))

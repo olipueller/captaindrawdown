@@ -7,7 +7,7 @@ url: "/directory/pyropower/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "pyropower: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://pyro-power.com/"
 company_linkedin: "https://www.linkedin.com/company/pyropowergmbh/"
 company_country: "Germany"
@@ -17,6 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://pyro-power.com/" target="_blank" rel="noopener">https://pyro-power.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/pyropowergmbh/" target="_blank" rel="noopener">pyropowergmbh</a></td></tr>
@@ -35,6 +36,8 @@ pyropower GmbH is a German cleantech company based in Cottbus, Lusatia, founded 
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://pyro-power.com/))
+- **2026-11-22** — News: pyropower: Six months of construction in 18 seconds. Three Pyro-ClinX are going up at one site in... ([source](https://www.linkedin.com/company/pyropowergmbh/#post-6bd08886dcaf))
 - **2026-07-24** — News: pyropower: Die EU hat den ersten staatlich gestützten Standard für permanente CO2-Entnahme in Kraft ([source](https://www.linkedin.com/company/pyropowersystems/#post-e42e1d5d1d91))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://pyro-power.com/en/welcome-to-pyro-power/))
 - **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://pyro-power.com/en/welcome-to-pyro-power/))

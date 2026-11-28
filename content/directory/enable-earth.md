@@ -7,7 +7,7 @@ url: "/directory/enable-earth/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Enable Earth: biochar company, Thailand | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://enableearth.eco/"
 company_linkedin: "https://www.linkedin.com/company/enable-earth/"
 company_country: "Thailand"
@@ -16,6 +16,7 @@ company_country: "Thailand"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Thailand</td></tr>
   <tr><th>Website</th><td><a href="https://enableearth.eco/" target="_blank" rel="noopener">https://enableearth.eco/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/enable-earth/" target="_blank" rel="noopener">enable-earth</a></td></tr>
@@ -43,6 +44,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://enableearth.eco/))
 - **2026-09-07** — News: Enable Earth: New Post: Enable Earth Establishes Industrial Biochar Operations in Thailand to… ([source](https://www.linkedin.com/company/enable-earth/#post-45dd63ec268c))
 - **2026-09-07** — News: Enable Earth: ð1⁄2 80 tonnes of corn stalks that did not have to end in open burning. Enable Earth… ([source](https://www.linkedin.com/company/enable-earth/#post-6867f5fe40ad))
 - **2026-08-23** — News: Enable Earth: 80 tonnes of corn stalks that did not have to end in open burning. Enable Earth… ([source](https://www.linkedin.com/company/enable-earth/#post-40024b45edda))

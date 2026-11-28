@@ -7,7 +7,7 @@ url: "/directory/hafslund-celsio/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Hafslund Celsio: BECCS as a side business, Norway | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.hafslund.no/en/produkter-og-tjenester/oslo-ccs"
 company_linkedin: "https://www.linkedin.com/company/hafslund/"
 company_country: "Norway"
@@ -16,6 +16,7 @@ company_country: "Norway"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Waste-to-energy with CCS<br><small>Captures CO2 at waste incinerators; the biogenic share counts as removal.</small></td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Website</th><td><a href="https://www.hafslund.no/en/produkter-og-tjenester/oslo-ccs" target="_blank" rel="noopener">https://www.hafslund.no/en/produkter-og-tjenester/oslo-ccs</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/hafslund/" target="_blank" rel="noopener">hafslund</a></td></tr>
@@ -34,6 +35,7 @@ Hafslund Celsio is Norway's largest district heating and waste-to-energy company
 
 ## History
 
+- **2026-11-28** — Method set to Waste-to-energy with CCS ([source](https://www.hafslund.no/en/produkter-og-tjenester/oslo-ccs))
 - **2026-10-24** — News: Hafslund Celsio: Se Oslos karbonfangstanlegg ta form! Du har kanskje fått med deg at vi bygger ([source](https://www.linkedin.com/company/hafslund/#post-20b3e05ba135))
 - **2026-08-18** — News: Europe’s carbon removal market will develop alongside its industrial transition. At our Stockholm e ([source](https://www.linkedin.com/feed/update/urn:li:share:7495413597750329346/))
 - **2026-07-29** — News: Northern Lights: Today, Northern Lights is permanently storing CO2 captured by Heidelberg Materials ([source](https://www.linkedin.com/company/northern-lights-jv/#post-41d9cb53a855))

@@ -7,7 +7,7 @@ url: "/directory/tupana/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Tupana: biochar company, Brazil | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.tupana.earth/"
 company_linkedin: "https://www.linkedin.com/company/tupana-earth/"
 company_country: "Brazil"
@@ -16,7 +16,7 @@ company_country: "Brazil"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Brazil</td></tr>
   <tr><th>Website</th><td><a href="https://www.tupana.earth/" target="_blank" rel="noopener">https://www.tupana.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/tupana-earth/" target="_blank" rel="noopener">tupana-earth</a></td></tr>
@@ -35,6 +35,7 @@ Tupana (Tupana RGN) is a Brazilian climate-tech startup producing biochar from a
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.tupana.earth/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-09-15** — News: Tupana: Tupana RGN and BlueLayer are partnering to scale high-integrity industrial biochar carbon… ([source](https://www.linkedin.com/company/tupana-earth/#post-85daa4504bd9))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.tupana.earth/))

@@ -7,13 +7,14 @@ url: "/directory/tongao-greenchar/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Tongao Greenchar: biochar company, China | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_country: "China"
 ---
 
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>CDR Focus</th><td>supplier</td></tr>
@@ -27,6 +28,8 @@ Tongao Greenchar is a biochar carbon removal project developer in China. It was 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production
+- **2026-11-20** — News: GreenChar Climate Solutions: Isometric has signed its first project developers in China, providing... ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-304decc0732f))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://isometric.com/writing-articles/isometric-signs-its-first-carbon-removal-projects-in-china))
 - **2026-11-16** — Classified as Biochar, review needed, 🟡 Moderate

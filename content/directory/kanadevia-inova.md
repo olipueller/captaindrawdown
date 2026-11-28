@@ -7,7 +7,7 @@ url: "/directory/kanadevia-inova/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Kanadevia Inova: BECCS as a side business, Switzerland | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.kanadevia-inova.com/"
 company_linkedin: "https://www.linkedin.com/company/kanadevia-inova/"
 company_country: "Switzerland"
@@ -17,6 +17,7 @@ company_country: "Switzerland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.kanadevia-inova.com/" target="_blank" rel="noopener">https://www.kanadevia-inova.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/kanadevia-inova/" target="_blank" rel="noopener">kanadevia-inova</a></td></tr>
@@ -35,6 +36,7 @@ Kanadevia Inova (formerly Hitachi Zosen Inova) is a Swiss-based Waste-to-Energy 
 
 ## History
 
+- **2026-11-28** — Method set to Capture technology and project development ([source](https://www.kanadevia-inova.com/))
 - **2026-09-15** — News: Kanadevia Inova strengthens Northern European biogas platform with BioValue acquisition - Europe ([source](https://www.europesays.com/europe/138473/))
 - **2026-09-01** — News: Kanadevia Inova: We competed on a landfill tender with a Waste-to-X solution, and we won on price.… ([source](https://www.linkedin.com/company/kanadevia-inova/#post-8750bb8ab464))
 - **2026-05-01** — Status Moderate → Active ([source](https://www.rngcoalition.com/news/2026/3/5/kanadevia-inova-breaks-ground-on-minnesotas-first-organic-waste-to-biochar-renewable-gas-facility))

@@ -7,7 +7,7 @@ url: "/directory/nawaro-energie-betrieb/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "NAWARO ENERGIE Betrieb: biochar as a side business, Austria | Captain Drawdown"
-lastmod: "2026-11-06"
+lastmod: "2026-11-28"
 company_url: "https://www.nawaro-energie.at"
 company_linkedin: "https://www.linkedin.com/company/nawaro-energie/"
 company_country: "Austria"
@@ -17,6 +17,7 @@ company_country: "Austria"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Website</th><td><a href="https://www.nawaro-energie.at" target="_blank" rel="noopener">https://www.nawaro-energie.at</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nawaro-energie/" target="_blank" rel="noopener">nawaro-energie</a></td></tr>
@@ -35,6 +36,7 @@ NAWARO ENERGIE Betrieb GmbH is an Austrian bioenergy producer headquartered in Z
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.nawaro-energie.at))
 - **2026-11-06** — News: #gemeinsam #syncraft #rückwärtskraftwerk #bioenergie | SYNCRAFT ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7524391316571619328/))
 - **2026-09-15** — Status Likely Dead → Active ([source](https://www.nawaro-energie.at/willkommen-auf-der-website-von-nawaro-energie/))
 - **2026-06-15** — Status Active → Likely Dead ([source](https://www.nawaro-energie.at/willkommen-auf-der-website-von-nawaro-energie/))

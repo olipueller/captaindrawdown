@@ -4,10 +4,10 @@ layout: "single"
 type: "directory"
 description: "Software platform (MRV, LCA, feasibility modeling, credit sales management) for biochar and biocarbon carbon-removal projects; rebranded from CarbonPilot to Valorize Systems in 2025."
 url: "/directory/carbonpilot/"
-pathway: "Enabling Tech"
+pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "CarbonPilot: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+seo_title: "CarbonPilot: biochar ecosystem company, United States | Captain Drawdown"
+lastmod: "2026-11-28"
 company_url: "https://www.valorizesystems.com"
 company_linkedin: "https://www.linkedin.com/company/valorizesystems/"
 company_country: "United States"
@@ -15,9 +15,9 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.valorizesystems.com" target="_blank" rel="noopener">https://www.valorizesystems.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/valorizesystems/" target="_blank" rel="noopener">valorizesystems</a></td></tr>
@@ -36,6 +36,7 @@ CarbonPilot (now Valorize Systems) is a software platform that helps biochar and
 
 ## History
 
+- **2026-11-28** — Pathway changed from Enabling Tech to Biochar; Method set to Biochar products ([source](https://www.valorizesystems.com))
 - **2026-09-15** — Status Moderate → Active
 - **2026-08-22** — News: CarbonPilot: It's Biochar Trial Tuesday and we're excited for this one: 52% less ammonia in the… ([source](https://www.linkedin.com/company/valorizesystems/#post-33d3ebabde6c))
 - **2026-04-19** — Status Active → Moderate

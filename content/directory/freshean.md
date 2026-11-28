@@ -7,7 +7,7 @@ url: "/directory/freshean/"
 pathway: "DAC"
 liveliness: "🟠 Suspect"
 seo_title: "Freshean: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.freshean.com/"
 company_linkedin: "https://www.linkedin.com/company/freshean-corp/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Sorbents and components<br><small>Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.freshean.com/" target="_blank" rel="noopener">https://www.freshean.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/freshean-corp/" target="_blank" rel="noopener">freshean-corp</a></td></tr>
@@ -36,6 +36,7 @@ Freshean Corp. is a Scottsdale, Arizona nanotechnology startup founded in 2017 b
 
 ## History
 
+- **2026-11-28** — Method set to Sorbents and components ([source](https://www.freshean.com/))
 - **2026-09-15** — Status Moderate → Suspect ([source](https://fundraiseinsider.com/blog/pre-seed-startups/))
 - **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://forclimatetech.org/freshean-corp/))
 - **2026-04-19** — Status Suspect → Moderate ([source](https://fundraiseinsider.com/blog/pre-seed-startups/))

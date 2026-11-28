@@ -7,7 +7,7 @@ url: "/directory/pyronam/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Pyronam: biochar company, Namibia | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://pyronam.com/"
 company_country: "Namibia"
 ---
@@ -15,6 +15,7 @@ company_country: "Namibia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Namibia</td></tr>
   <tr><th>Website</th><td><a href="https://pyronam.com/" target="_blank" rel="noopener">https://pyronam.com/</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
@@ -31,6 +32,7 @@ PyroNam is the Namibian operating subsidiary of German biochar CDR company PyroC
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://pyronam.com/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://carbonherald.com/pyroccs-and-atmosfair-join-forces-to-scale-biochar-cdr-in-namibia/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://pyronam.com/))
 - **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://pyronam.com/))

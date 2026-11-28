@@ -7,7 +7,7 @@ url: "/directory/cawa/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "CAWA: CDR enabling technology, Netherlands | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.cawa.tech/"
 company_linkedin: "https://www.linkedin.com/company/cawa-tech/"
 company_country: "Netherlands"
@@ -17,7 +17,7 @@ company_country: "Netherlands"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Afforestation, DAC, Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://www.cawa.tech/" target="_blank" rel="noopener">https://www.cawa.tech/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cawa-tech/" target="_blank" rel="noopener">cawa-tech</a></td></tr>
@@ -36,6 +36,7 @@ Cawa is an Amsterdam-based software startup (founded 2022) that provides API inf
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.cawa.tech/))
 - **2026-08-30** — News: CAWA: Cawa has been endorsed as a C-Sink Trader. ð Cawa is a carbon removal platform built on… ([source](https://www.linkedin.com/company/cawa-tech/#post-446b2cca8591))
 - **2026-07-25** — News: CAWA: New offtake announcement: IMC x Cawa IMC Trading has just secured 4,000 tonnes of Carboneers… ([source](https://www.linkedin.com/company/cawa-tech/#post-3407f9d64c77))
 - **2026-07-25** — News: CAWA: Cawa has been endorsed as a C-Sink Trader. Cawa is a carbon removal platform built on… ([source](https://www.linkedin.com/company/cawa-tech/#post-61883bb56371))

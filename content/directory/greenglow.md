@@ -7,7 +7,7 @@ url: "/directory/greenglow/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "GreenGlow: biochar company, Malaysia | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://greenglow.earth/"
 company_linkedin: "https://www.linkedin.com/company/greenglowasia/"
 company_country: "Malaysia"
@@ -16,6 +16,7 @@ company_country: "Malaysia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Malaysia</td></tr>
   <tr><th>Website</th><td><a href="https://greenglow.earth/" target="_blank" rel="noopener">https://greenglow.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/greenglowasia/" target="_blank" rel="noopener">greenglowasia</a></td></tr>
@@ -34,6 +35,7 @@ GreenGlow is a Malaysia-based biochar project developer operating carbon hubs ac
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://greenglow.earth/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.altitudecarbon.com/news/corcs-greenglow))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
 

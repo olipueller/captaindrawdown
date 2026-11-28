@@ -7,7 +7,7 @@ url: "/directory/sustaera/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Sustaera: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.sustaera.com/"
 company_linkedin: "https://www.linkedin.com/company/sustaera/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.sustaera.com/" target="_blank" rel="noopener">https://www.sustaera.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sustaera/" target="_blank" rel="noopener">sustaera</a></td></tr>
@@ -35,6 +35,7 @@ Sustaera is a North Carolina-based Direct Air Capture startup spun out of Susteo
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.sustaera.com/))
 - **2026-08-20** — News: From Steam to Sparks: How Electric DAC Is Changing Carbon Capture ([source](https://spectrum.ieee.org/direct-air-carbon-capture-electric))
 - **2026-08-14** — News: Sustaera: When it comes to direct air capture (DAC), a lot may depend on a small but important… ([source](https://www.linkedin.com/company/sustaera/#post-c610f18dd9f4))
 - **2026-07-31** — News: Sustaera: Today is a big day—not just for Sustaera, but for the entire DAC industry. We have… ([source](https://www.linkedin.com/company/sustaera/#post-a70c43c42e18))

@@ -7,7 +7,7 @@ url: "/directory/carbon-neutral-initiative/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
 seo_title: "Carbon Neutral Initiative: enhanced weathering company, Netherlands | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://carbon-neutral-initiative.com/"
 company_linkedin: "https://www.linkedin.com/company/carbon-neutral-initiative/"
 company_country: "Netherlands"
@@ -16,7 +16,7 @@ company_country: "Netherlands"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://carbon-neutral-initiative.com/" target="_blank" rel="noopener">https://carbon-neutral-initiative.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-neutral-initiative/" target="_blank" rel="noopener">carbon-neutral-initiative</a></td></tr>
@@ -35,6 +35,7 @@ Carbon Neutral Initiative (CNI) is a Dutch company founded by Robert van der Lui
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://carbon-neutral-initiative.com/))
 - **2026-11-13** — News: Carbon Neutral Initiative: Our new paper, led by Spyros Foteinis and Heriot-Watt University... ([source](https://www.linkedin.com/company/carbon-neutral-initiative/#post-c7304a5b5cff))
 - **2026-10-12** — News: Carbon Neutral Initiative: Our new paper, led by Spyros Foteinis and Heriot-Watt University… ([source](https://www.linkedin.com/company/carbon-neutral-initiative/#post-105204fa223b))
 - **2026-09-06** — News: Carbon Neutral Initiative: NEW PAPER - Assessing urban green roofs for CO2 removal via enhanced… ([source](https://www.linkedin.com/company/carbon-neutral-initiative/#post-59751e1b90c3))

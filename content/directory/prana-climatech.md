@@ -7,7 +7,7 @@ url: "/directory/prana-climatech/"
 pathway: "Enhanced Weathering"
 liveliness: "🟡 Moderate"
 seo_title: "Prana Climatech: enhanced weathering company, India | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_country: "India"
 ---
 
@@ -15,7 +15,7 @@ company_country: "India"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>CDR Focus</th><td>supplier</td></tr>
@@ -29,6 +29,7 @@ Prana Climatech Private Limited is an Indian climate-tech company and carbon pro
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://www.linkedin.com/in/dr-ayan-banerjee-031972163/))
 - **2026-11-16** — Classified as Afforestation, review needed, 🟡 Moderate

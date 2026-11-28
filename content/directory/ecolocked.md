@@ -7,7 +7,7 @@ url: "/directory/ecolocked/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "ecoLocked: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.ecolocked.com/"
 company_linkedin: "https://www.linkedin.com/company/ecolocked/"
 company_country: "Germany"
@@ -17,7 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.ecolocked.com/" target="_blank" rel="noopener">https://www.ecolocked.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ecolocked/" target="_blank" rel="noopener">ecolocked</a></td></tr>
@@ -36,6 +36,7 @@ ecoLocked is a Berlin-based climate-tech startup founded in 2021 that produces b
 
 ## History
 
+- **2026-11-28** — Method set to Biochar products ([source](https://www.ecolocked.com/))
 - **2026-09-03** — News: ecoLocked: Carbon-storing concrete in the renovation of a 100+ year-old church Berger Beton GmbH… ([source](https://www.linkedin.com/company/ecolocked/#post-3fb5909485ed))
 - **2026-08-27** — News: ecoLocked: Carbon-storing concrete in the renovation of a 100+ year-old church âa Berger Beton… ([source](https://www.linkedin.com/company/ecolocked/#post-67ef50ad057c))
 - **2026-07-30** — News: ecoLocked: Biochar in Action: Wenn Denkmalschutz auf Klimaschutz trifft Wie können historische… ([source](https://www.linkedin.com/company/ecolocked/#post-fd9b39b3a0cf))

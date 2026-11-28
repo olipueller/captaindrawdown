@@ -7,7 +7,7 @@ url: "/directory/wild-asia-sdn-bhd/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Wild Asia Sdn. Bhd.: biochar as a side business, Malaysia | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.wildasia.org"
 company_country: "Malaysia"
 ---
@@ -15,7 +15,7 @@ company_country: "Malaysia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Malaysia</td></tr>
   <tr><th>Website</th><td><a href="https://www.wildasia.org" target="_blank" rel="noopener">https://www.wildasia.org</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -32,6 +32,7 @@ Wild Asia is a social enterprise based in Kuala Lumpur, founded in 2003. Its mai
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://www.wildasia.org))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://wildasia.org/))
 - **2026-11-16** — Classified as Afforestation, side business, 🟡 Moderate ([source](https://www.wildasia.org))

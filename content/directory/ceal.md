@@ -7,7 +7,7 @@ url: "/directory/ceal/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Ceal: mineralization company, Israel | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://ceal.earth/"
 company_linkedin: "https://www.linkedin.com/company/ceal-minerals/"
 company_country: "Israel"
@@ -17,7 +17,7 @@ company_country: "Israel"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
   <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Ocean Alkalinity Enhancement</td></tr>
+  <tr><th>Method</th><td>Carbonation of waste and tailings<br><small>Reacts CO2 with industrial residues, slags, ashes or mine tailings in a plant or heap.</small></td></tr>
   <tr><th>Country</th><td>Israel</td></tr>
   <tr><th>Website</th><td><a href="https://ceal.earth/" target="_blank" rel="noopener">https://ceal.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ceal-minerals/" target="_blank" rel="noopener">ceal-minerals</a></td></tr>
@@ -36,6 +36,7 @@ Ceal (Ceal Minerals) is an Israeli climate-tech startup founded in April 2024, s
 
 ## History
 
+- **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://ceal.earth/))
 - **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://ceal.earth/))
 - **2026-04-19** — Merged a duplicate entry: Ceal Minerals Ltd
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://ceal.earth/))

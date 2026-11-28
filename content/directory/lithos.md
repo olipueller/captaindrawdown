@@ -7,7 +7,7 @@ url: "/directory/lithos/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
 seo_title: "Lithos: enhanced weathering company, United States | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://www.lithoscarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/lithoscarbon/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.lithoscarbon.com/" target="_blank" rel="noopener">https://www.lithoscarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/lithoscarbon/" target="_blank" rel="noopener">lithoscarbon</a></td></tr>
@@ -49,6 +49,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://www.lithoscarbon.com/))
 - **2026-11-19** — News: Rock Flour Company: Europe has taken a concrete step towards certifying enhanced rock weathering... ([source](https://www.linkedin.com/company/rockflourcompany/#post-5eeea27f9697))
 - **2026-11-13** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has... ([source](https://www.linkedin.com/company/nulife-greentech/#post-e66e2e377376))
 - **2026-11-07** — News: Lithos: Four years ago, it was still an open question whether rocks would weather fast enough to... ([source](https://www.linkedin.com/company/lithoscarbon/#post-9fddbf3aecfa))
@@ -78,7 +79,6 @@ Independently verified by carbon-credit registries:
 - **2026-07-24** — News: Frontier Climate: Four years ago, it was still an open question whether rocks would weather fast… ([source](https://www.linkedin.com/company/frontierclimate/#post-60f4d9b90568))
 - **2026-07-24** — News: Frontier Climate: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/frontierclimate/#post-38d7c2844441))
 - **2026-07-22** — News: Lithos: Lithos has issued our first batch of Isometric -verified carbon removal credits from the… ([source](https://www.linkedin.com/company/lithoscarbon/#post-c72d5d77bc8c))
-- **2026-07-22** — News: Lithos: Today we’re announcing that Frontier has raised an additional $915M for carbon removal… ([source](https://www.linkedin.com/company/lithoscarbon/#post-e3e7a0ff2985))
 
 ---
 

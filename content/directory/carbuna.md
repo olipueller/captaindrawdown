@@ -7,7 +7,7 @@ url: "/directory/carbuna/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Carbuna: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://carbuna.com/"
 company_linkedin: "https://www.linkedin.com/company/carbuna/"
 company_country: "Germany"
@@ -16,6 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://carbuna.com/" target="_blank" rel="noopener">https://carbuna.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbuna/" target="_blank" rel="noopener">carbuna</a></td></tr>
@@ -34,6 +35,7 @@ Carbuna AG is a Memmingen, Germany-based biochar processing and trading company 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar products ([source](https://carbuna.com/))
 - **2026-11-15** — Status Suspect → Active ([source](https://www.compensate.com/projects/carbuna-biochar/))
 - **2026-10-15** — Status Active → Suspect ([source](https://www.compensate.com/projects/carbuna-biochar/))
 - **2026-08-15** — Status Suspect → Active ([source](https://www.compensate.com/projects/carbuna-biochar/))

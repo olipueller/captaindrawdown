@@ -7,7 +7,7 @@ url: "/directory/bluefield-renewable-energy/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Bluefield Renewable Energy: biochar company, Singapore | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://bluefieldrenewable.com/"
 company_linkedin: "https://www.linkedin.com/company/bluefieldrenewable/"
 company_country: "Singapore"
@@ -16,6 +16,7 @@ company_country: "Singapore"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
   <tr><th>Website</th><td><a href="https://bluefieldrenewable.com/" target="_blank" rel="noopener">https://bluefieldrenewable.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bluefieldrenewable/" target="_blank" rel="noopener">bluefieldrenewable</a></td></tr>
@@ -34,6 +35,7 @@ Bluefield Renewable Energy (BRE) was founded in 2014 and is headquartered in Sin
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://bluefieldrenewable.com/))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://bluefieldrenewable.com/))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://bluefieldrenewable.com/))
 - **2026-08-01** — News: Bluefield Renewable Energy: https://lnkd.in/gcAZQQRT We can surely use feed grade biochar for all… ([source](https://www.linkedin.com/company/bluefieldrenewable/#post-d20b1de985da))

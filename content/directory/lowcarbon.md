@@ -7,7 +7,7 @@ url: "/directory/lowcarbon/"
 pathway: "DAC"
 liveliness: "🔴 Likely Dead"
 seo_title: "LowCarbon: direct air capture company, South Korea | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.lowcarbon.co.kr/en/"
 company_linkedin: "https://www.linkedin.com/company/%EB%A1%9C%EC%9A%B0%EC%B9%B4%EB%B3%B8/"
 company_country: "South Korea"
@@ -17,7 +17,7 @@ company_country: "South Korea"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Other/Undisclosed)</td></tr>
+  <tr><th>Method</th><td>Not disclosed<br><small>A DAC developer that has not published how it captures.</small></td></tr>
   <tr><th>Country</th><td>South Korea</td></tr>
   <tr><th>Website</th><td><a href="https://www.lowcarbon.co.kr/en/" target="_blank" rel="noopener">https://www.lowcarbon.co.kr/en/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/%EB%A1%9C%EC%9A%B0%EC%B9%B4%EB%B3%B8/" target="_blank" rel="noopener">%EB%A1%9C%EC%9A%B0%EC%B9%B4%EB%B3%B8</a></td></tr>
@@ -36,6 +36,7 @@ LowCarbon is a South Korean climate-tech company founded in 2016 in Gangjin Coun
 
 ## History
 
+- **2026-11-28** — Method set to Not disclosed ([source](https://www.lowcarbon.co.kr/en/))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://www.lowcarbon.co.kr/communication/newsroom/%EB%A1%9C%EC%9A%B0%EC%B9%B4%EB%B3%B8-%ED%99%98%EA%B2%BD%EC%9E%AC%EB%8B%A8%EA%B3%BC-%EB%8C%80%EA%EA%B8%B0-%EC%A4%91-co%E2%82%82-%ED%8F%AC%EC%A7%91%EA%B8%B0-%EC%82%AC%EC%97%85-mou/))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://www.lowcarbon.co.kr/communication/newsroom/%EB%A1%9C%EC%9A%B0%EC%B9%B4%EB%B3%B8-%ED%99%98%EA%B2%BD%EC%9E%AC%EB%8B%A8%EA%B3%BC-%EB%8C%80%EA%EA%B8%B0-%EC%A4%91-co%E2%82%82-%ED%8F%AC%EC%A7%91%EA%B8%B0-%EC%82%AC%EC%97%85-mou/))
 - **2026-07-22** — News: CarbiCrete: CarbiCrete is happy to announce we have been awarded $1 million by Innovation, Science… ([source](https://www.linkedin.com/company/carbicrete/#post-1f5a7f9599c3))

@@ -7,7 +7,7 @@ url: "/directory/banyu-carbon/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
 seo_title: "Banyu Carbon: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.banyucarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/banyu-carbon/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Direct Ocean Removal</td></tr>
+  <tr><th>Method</th><td>Direct ocean removal<br><small>Strips CO2 from seawater, mostly by electrochemistry, so the water takes up CO2 from the air again.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.banyucarbon.com/" target="_blank" rel="noopener">https://www.banyucarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/banyu-carbon/" target="_blank" rel="noopener">banyu-carbon</a></td></tr>
@@ -35,6 +35,7 @@ Banyu Carbon is a Seattle-based ocean CDR startup spun out of the University of 
 
 ## History
 
+- **2026-11-28** — Method set to Direct ocean removal ([source](https://www.banyucarbon.com/))
 - **2026-11-15** — Status Likely Dead → Active ([source](https://www.youtube.com/watch?v=eIh_6oiK4U0))
 - **2026-11-06** — News: Sunlight-powered technology aims to remove carbon dioxide from the atmosphere - Caribbean... ([source](https://www.cbc.bb/main-stories/sunlight-powered-technology-aims-to-remove-carbon-dioxide-from-the-atmosphere/))
 - **2026-11-06** — News: How Marlon Brando’s private island inspired a plan to suck carbon pollution from the air - KVIA ([source](https://kvia.com/cnn-other/2026/11/06/how-marlon-brandos-private-island-inspired-a-plan-to-suck-carbon-pollution-from-the-air/))

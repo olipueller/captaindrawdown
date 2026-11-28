@@ -7,7 +7,7 @@ url: "/directory/gaia/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Gaia: BECCS division, Denmark | Captain Drawdown"
-lastmod: "2026-11-02"
+lastmod: "2026-11-28"
 company_url: "https://www.gaia-ccs.dk/"
 company_linkedin: "https://www.linkedin.com/company/gaia_3/"
 company_country: "Denmark"
@@ -17,6 +17,7 @@ company_country: "Denmark"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Waste-to-energy with CCS<br><small>Captures CO2 at waste incinerators; the biogenic share counts as removal.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Website</th><td><a href="https://www.gaia-ccs.dk/" target="_blank" rel="noopener">https://www.gaia-ccs.dk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/gaia_3/" target="_blank" rel="noopener">gaia_3</a></td></tr>
@@ -35,6 +36,7 @@ Gaia is a Danish joint venture (Gaia ProjectCo P/S) between Copenhagen Infrastru
 
 ## History
 
+- **2026-11-28** — Method set to Waste-to-energy with CCS ([source](https://www.gaia-ccs.dk/))
 - **2026-11-02** — News: Applied Gaia: Biochar is a shovel-ready climate solution, but regulatory frameworks were built for… ([source](https://www.linkedin.com/company/appliedgaia-corporation/#post-b467342fc1b5))
 - **2026-10-17** — News: Treeconomy: Today we’re announcing a new contract with the European Space Agency. Project GAIA-M… ([source](https://www.linkedin.com/company/treeconomyltd/#post-d79ce7d68800))
 - **2026-10-15** — Status Suspect → Active ([source](https://www.archyde.com/big-techs-carbon-removal-gamble-is-it-enough/))

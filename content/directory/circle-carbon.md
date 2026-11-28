@@ -7,7 +7,7 @@ url: "/directory/circle-carbon/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Circle Carbon: biochar company, Spain | Captain Drawdown"
-lastmod: "2026-11-18"
+lastmod: "2026-11-28"
 company_url: "https://circlecarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/circlecarbon/"
 company_country: "Spain"
@@ -16,7 +16,7 @@ company_country: "Spain"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Website</th><td><a href="https://circlecarbon.com/" target="_blank" rel="noopener">https://circlecarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/circlecarbon/" target="_blank" rel="noopener">circlecarbon</a></td></tr>
@@ -35,6 +35,7 @@ Circle Carbon Labs is a small social enterprise in Mallorca, Spain producing bio
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://circlecarbon.com/))
 - **2026-11-18** — News: Circle Carbon: Aperam BioEnergia and Circle Carbon partnering to advance circular innovation and... ([source](https://www.linkedin.com/company/circlecarbon/#post-dea2f83e47a1))
 - **2026-05-01** — Status Suspect → Moderate
 - **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://circlecarbon.com/))

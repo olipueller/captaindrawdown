@@ -7,7 +7,7 @@ url: "/directory/acr-carbon-acr/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "ACR Carbon (ACR): CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://acrcarbon.org/"
 company_linkedin: "https://www.linkedin.com/company/acratwinrockinternational/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://acrcarbon.org/" target="_blank" rel="noopener">https://acrcarbon.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/acratwinrockinternational/" target="_blank" rel="noopener">acratwinrockinternational</a></td></tr>
@@ -35,6 +35,7 @@ ACR (formerly American Carbon Registry) is a nonprofit carbon crediting program 
 
 ## History
 
+- **2026-11-28** — Method set to Registry and standard ([source](https://acrcarbon.org/))
 - **2026-11-15** — Status Active → Moderate
 - **2026-09-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate

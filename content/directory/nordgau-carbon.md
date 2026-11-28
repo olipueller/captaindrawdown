@@ -7,7 +7,7 @@ url: "/directory/nordgau-carbon/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Nordgau Carbon: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.nordgau-carbon.de/"
 company_country: "Germany"
 ---
@@ -15,6 +15,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.nordgau-carbon.de/" target="_blank" rel="noopener">https://www.nordgau-carbon.de/</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
@@ -32,6 +33,7 @@ Nordgau Carbon GmbH & Co. KG is a farm-based biochar producer in Wernberg-Köbli
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.nordgau-carbon.de/))
 - **2026-11-16** — Status Moderate → Likely Dead ([source](https://puro.earth/CORC-co2-removal-certificate/nordgau-carbon-biochar-se-germany-100027))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://puro.earth/cdr-credit-suppliers/facilities/nordgau-carbon-wernberg-koblitz/))
 - **2026-11-16** — Reactivated: website reachable again

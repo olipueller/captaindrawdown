@@ -7,7 +7,7 @@ url: "/directory/coastal-carbon/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Coastal Carbon: CDR enabling technology, Canada | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://coastalcarbon.ai/"
 company_linkedin: "https://www.linkedin.com/company/coastalcarbonsolutions/"
 company_country: "Canada"
@@ -17,7 +17,7 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Ocean CDR, Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://coastalcarbon.ai/" target="_blank" rel="noopener">https://coastalcarbon.ai/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/coastalcarbonsolutions/" target="_blank" rel="noopener">coastalcarbonsolutions</a></td></tr>
@@ -35,6 +35,7 @@ Coastal Carbon is a Canadian startup that uses AI and remote sensing to verify a
 
 ## History
 
+- **2026-11-28** — Method set to Measurement and verification ([source](https://coastalcarbon.ai/))
 - **2026-11-15** — Status Active → Moderate
 - **2026-08-15** — Status Moderate → Active
 - **2026-07-23** — News: Frontiers | Harnessing the microbial carbon pump: prospects and challenges for coastal carbon… ([source](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1897665/full))

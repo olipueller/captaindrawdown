@@ -7,7 +7,7 @@ url: "/directory/ecoregistry/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "EcoRegistry: CDR enabling technology, Colombia | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://www.ecoregistry.io"
 company_country: "Colombia"
 ---
@@ -15,6 +15,7 @@ company_country: "Colombia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>Colombia</td></tr>
   <tr><th>Website</th><td><a href="https://www.ecoregistry.io" target="_blank" rel="noopener">https://www.ecoregistry.io</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -31,6 +32,7 @@ EcoRegistry is a carbon credit registry based in Medellín, Colombia. It grew in
 
 ## History
 
+- **2026-11-28** — Method set to Registry and standard ([source](https://www.ecoregistry.io))
 - **2026-11-19** — News: Carbonmark: Carbonmark and EcoRegistry are now connected. Credits certified under the Cercarbono... ([source](https://www.linkedin.com/company/carbonmarkcom/#post-82e025ba879d))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.carbonmark.com/post/ecoregistry-carbonmark-integration))

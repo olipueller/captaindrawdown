@@ -7,7 +7,7 @@ url: "/directory/oxford-net-zero/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Oxford Net Zero: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-13"
+lastmod: "2026-11-28"
 company_url: "https://netzeroclimate.org/"
 company_linkedin: "https://www.linkedin.com/company/oxfordnetzero/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://netzeroclimate.org/" target="_blank" rel="noopener">https://netzeroclimate.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/oxfordnetzero/" target="_blank" rel="noopener">oxfordnetzero</a></td></tr>
@@ -35,6 +35,7 @@ Oxford Net Zero is an interdisciplinary research initiative based at the Univers
 
 ## History
 
+- **2026-11-28** — Method set to Research and field building ([source](https://netzeroclimate.org/))
 - **2026-11-13** — News: Oxford Net Zero: Out today: "Policy matters: charting a path to net zero", from the Taskforce on... ([source](https://www.linkedin.com/company/oxfordnetzero/#post-c84dadf2aa40))
 - **2026-09-02** — News: Oxford Net Zero: Climate standards are increasingly shaping regulation, investment and corporate… ([source](https://www.linkedin.com/company/oxfordnetzero/#post-f09ae02e08b3))
 - **2026-08-26** — News: Oxford Net Zero: Out today: a new briefing from our Net Zero Aviation project team on how to… ([source](https://www.linkedin.com/company/oxfordnetzero/#post-d26f81127332))

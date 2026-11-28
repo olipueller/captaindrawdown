@@ -7,7 +7,7 @@ url: "/directory/energnist-captureco/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Energnist CaptureCo: BECCS division, Denmark | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://energnist.dk"
 company_linkedin: "https://www.linkedin.com/company/energnist/"
 company_country: "Denmark"
@@ -17,6 +17,7 @@ company_country: "Denmark"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Waste-to-energy with CCS<br><small>Captures CO2 at waste incinerators; the biogenic share counts as removal.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Website</th><td><a href="https://energnist.dk" target="_blank" rel="noopener">https://energnist.dk</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/energnist/" target="_blank" rel="noopener">energnist</a></td></tr>
@@ -35,6 +36,7 @@ Energnist CaptureCo A/S is the dedicated carbon-capture subsidiary of Energnist,
 
 ## History
 
+- **2026-11-28** — Method set to Waste-to-energy with CCS ([source](https://energnist.dk))
 - **2026-07-25** — News: Energnist CaptureCo: Energnist har bestået den indledende vurdering hos Puro.earth ! Vi er stolte… ([source](https://www.linkedin.com/company/energnist/#post-1416cbf894ed))
 - **2026-04-19** — Classified as BECCS, division, 🟢 Active ([source](https://carbonherald.com/carbon-circle-and-energnist-advance-carbon-capture-plans-in-denmark/))
 - **2026-04-18** — Classified as BECCS, division, 🟢 Active ([source](https://carbonherald.com/carbon-circle-and-energnist-advance-carbon-capture-plans-in-denmark/))

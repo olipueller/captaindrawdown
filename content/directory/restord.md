@@ -7,7 +7,7 @@ url: "/directory/restord/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Restord: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.restord.earth/"
 company_linkedin: "https://www.linkedin.com/company/restord-earth/"
 company_country: "United Kingdom"
@@ -16,6 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.restord.earth/" target="_blank" rel="noopener">https://www.restord.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/restord-earth/" target="_blank" rel="noopener">restord-earth</a></td></tr>
@@ -34,6 +35,7 @@ Restord is a Cornwall-based UK biochar startup founded by Tom Previte that conve
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.restord.earth/))
 - **2026-08-29** — News: Restord: A couple of weeks ago, we went public with Restordâs Â£1m financing deal. This week on… ([source](https://www.linkedin.com/company/restord-earth/#post-109679f8ba79))
 - **2026-08-15** — News: Restord: ððð¬ð­ð ̈ð«ð ðððð®ð«ðð¬ ð ð¢ð«ð¬ð­-ð… ([source](https://www.linkedin.com/company/restord-earth/#post-9f21c0b106cc))
 - **2026-08-15** — News: Restord: How a $200,000 pre-purchase helped unlock a Â£1m bank loan. Terraset have written the… ([source](https://www.linkedin.com/company/restord-earth/#post-c1b6e8aba318))

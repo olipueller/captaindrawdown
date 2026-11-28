@@ -7,7 +7,7 @@ url: "/directory/woodtek/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Woodtek: biochar as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "http://www.woodtekengineering.co.uk"
 company_country: "United Kingdom"
 ---
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="http://www.woodtekengineering.co.uk" target="_blank" rel="noopener">http://www.woodtekengineering.co.uk</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -33,6 +33,7 @@ Woodtek Engineering Ltd is a family-run engineering and fabrication company in W
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](http://www.woodtekengineering.co.uk))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://www.linkedin.com/company/woodtek-engineering-ltd))
 - **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://newsroom.shropshire.gov.uk/2026/03/shropshire-council-partners-with-raft-energy-to-lead-the-way-in-sustainable-carbon-removal/))

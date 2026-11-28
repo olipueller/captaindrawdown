@@ -7,7 +7,7 @@ url: "/directory/silica/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
 seo_title: "Silica: enhanced weathering company, Mexico | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_url: "https://silica.earth"
 company_linkedin: "https://www.linkedin.com/company/silicaearth/"
 company_country: "Mexico"
@@ -16,7 +16,7 @@ company_country: "Mexico"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>Mexico</td></tr>
   <tr><th>Website</th><td><a href="https://silica.earth" target="_blank" rel="noopener">https://silica.earth</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/silicaearth/" target="_blank" rel="noopener">silicaearth</a></td></tr>
@@ -45,6 +45,9 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://silica.earth))
+- **2026-11-27** — News: Aspiring Materials: Been waiting to hear the results of our SCM trial with Hynds Pipe Systems... ([source](https://www.linkedin.com/company/aspiring-materials/#post-f0d10414215a))
+- **2026-11-23** — News: Alkalinity loss and limited ecological responses in a trio of tropical coastal ocean alkalinity... ([source](https://doi.org/10.5194/egusphere-2026-6827))
 - **2026-11-17** — News: Stepwise formation of authigenic clay from biogenic silica: are elemental and alkalinity sinks... ([source](https://www.researchsquare.com/article/rs-11436975/v1))
 - **2026-11-17** — News: Impact of repeated temperature cycling on the low-concentration CO2 adsorption capacity of grafted... ([source](https://doi.org/10.1007/s10450-026-00718-8))
 - **2026-11-13** — News: Impact of repeated temperature cycling on the low-concentration CO2 adsorption capacity of grafted... ([source](https://link.springer.com/article/10.1007/s10450-026-00718-8))
@@ -72,9 +75,6 @@ Independently verified by carbon-credit registries:
 - **2026-07-16** — News: High-Porosity Silica Aerogel Particles for Direct Air Capture CO2 Adsorption ([source](https://www.samaterials.com/blog/high-porosity-silica-aerogel-particles-for-direct-air-capture-co-adsorption.html))
 - **2026-06-26** — News: A Tour of Our CDR Greenhouse Experiment ([source](https://carbondrawdown.substack.com/p/a-tour-of-our-cdr-greenhouse-experiment))
 - **2026-05-31** — News: Advances in genome editing could significantly enhance plant-based carbon dioxide removal (#CDR) by ([source](https://x.com/geoengineering1/status/2061143468379107490))
-- **2026-05-29** — News: Most ERW assessments focus on alkalinity-driven carbon dioxide removal but there may be another… ([source](https://www.linkedin.com/feed/update/urn:li:share:7466111386818056192/))
-- **2026-05-28** — News: That's the core mechanism which is known over geological time scales. What's less often discussed i ([source](https://x.com/dpaessler/status/2059983386924417137))
-- **2026-05-14** — News: Carbon sequestration - Wikipedia ([source](https://en.wikipedia.org/wiki/Carbon_sequestration))
 
 ---
 

@@ -7,7 +7,7 @@ url: "/directory/energy-farmers/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Energy Farmers: biochar company, Australia | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.energyfarmers.com.au/"
 company_linkedin: "https://www.linkedin.com/company/energy-farmers-australia/"
 company_country: "Australia"
@@ -17,6 +17,7 @@ company_country: "Australia"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://www.energyfarmers.com.au/" target="_blank" rel="noopener">https://www.energyfarmers.com.au/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/energy-farmers-australia/" target="_blank" rel="noopener">energy-farmers-australia</a></td></tr>
@@ -35,6 +36,7 @@ Energy Farmers Australia is a Western Australia-based biochar and bioenergy proj
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.energyfarmers.com.au/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.energyfarmers.com.au/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.energyfarmers.com.au/))
 - **2026-04-19** — Status Moderate → Likely Dead ([source](https://www.energyfarmers.com.au/))

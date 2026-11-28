@@ -7,7 +7,7 @@ url: "/directory/inkan-negro/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Inkan Negro: biochar company, Peru | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://inkannegro.com/"
 company_linkedin: "https://www.linkedin.com/company/inkan-negro/"
 company_country: "Peru"
@@ -16,6 +16,7 @@ company_country: "Peru"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Peru</td></tr>
   <tr><th>Website</th><td><a href="https://inkannegro.com/" target="_blank" rel="noopener">https://inkannegro.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/inkan-negro/" target="_blank" rel="noopener">inkan-negro</a></td></tr>
@@ -43,6 +44,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://inkannegro.com/))
 - **2026-05-11** — Status Likely Dead → Active ([source](https://www.biocareprojects.com/post/inkan-negro))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://www.biocareprojects.com/post/inkan-negro))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://inkannegro.com/))

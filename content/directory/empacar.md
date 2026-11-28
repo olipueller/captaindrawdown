@@ -7,7 +7,7 @@ url: "/directory/empacar/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Empacar: biochar as a side business, Bolivia | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.empacar.com.bo/"
 company_linkedin: "https://www.linkedin.com/company/empacarbolivia/"
 company_country: "Bolivia"
@@ -16,7 +16,7 @@ company_country: "Bolivia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Bolivia</td></tr>
   <tr><th>Website</th><td><a href="https://www.empacar.com.bo/" target="_blank" rel="noopener">https://www.empacar.com.bo/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/empacarbolivia/" target="_blank" rel="noopener">empacarbolivia</a></td></tr>
@@ -35,6 +35,7 @@ Empacar S.A. is Bolivia's largest sustainable packaging and recycling company, f
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.empacar.com.bo/))
 - **2026-09-24** — News: Turkish producer ships 3,375 tonnes of wood pellets to EU and UK - Europe ([source](https://www.europesays.com/europe/145376/))
 - **2026-09-17** — News: Von der Leyen positions biomethane as Europe's strategic energy independence tool - Europe ([source](https://www.europesays.com/europe/140336/))
 - **2026-07-22** — News: Cercarbono: Cercarbono has opened the public comment period for the Carbon X Bolivia Circular… ([source](https://www.linkedin.com/company/cercarbono/#post-ab224c9a01f7))

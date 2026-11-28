@@ -7,7 +7,7 @@ url: "/directory/carbon-vault-sdn-bhd/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Carbon Vault Sdn Bhd: CDR enabling technology, Malaysia | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://co2bank.asia/"
 company_linkedin: "https://www.linkedin.com/company/carbonbank/"
 company_country: "Malaysia"
@@ -17,7 +17,7 @@ company_country: "Malaysia"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Malaysia</td></tr>
   <tr><th>Website</th><td><a href="https://co2bank.asia/" target="_blank" rel="noopener">https://co2bank.asia/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonbank/" target="_blank" rel="noopener">carbonbank</a></td></tr>
@@ -36,6 +36,7 @@ Carbon Vault Sdn Bhd (operating as Carbon Bank) is a Malaysia-based carbon credi
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://co2bank.asia/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active

@@ -7,7 +7,7 @@ url: "/directory/zero-carbon-systems/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Zero Carbon Systems: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-09-25"
+lastmod: "2026-11-28"
 company_url: "https://www.zerocarbonsystems.com/"
 company_linkedin: "https://www.linkedin.com/company/zero-carbon-systems/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.zerocarbonsystems.com/" target="_blank" rel="noopener">https://www.zerocarbonsystems.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/zero-carbon-systems/" target="_blank" rel="noopener">zero-carbon-systems</a></td></tr>
@@ -39,6 +39,7 @@ Zero Carbon Systems is a US-based direct air capture company that acquired Globa
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.zerocarbonsystems.com/))
 - **2026-09-25** — News: 「ネガティブエミッション技術市場規模、成長と動向分析レポート 2026-2033年」の市場調査レポート出版・販売開始のご案内 | 株式会社SEMABIZのプレスリリース ([source](https://www.dreamnews.jp/press/0000363578))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.zerocarbonsystems.com/news))
 - **2026-04-19** — Merged a duplicate entry: Global Thermostat

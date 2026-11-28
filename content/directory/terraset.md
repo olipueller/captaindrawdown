@@ -7,13 +7,14 @@ url: "/directory/terraset/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Terraset: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_country: "United States"
 ---
 
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>CDR Focus</th><td>ecosystem</td></tr>
@@ -27,6 +28,10 @@ Terraset is a US 501(c)(3) nonprofit founded in October 2022 by Alex Roetter and
 
 ## History
 
+- **2026-11-28** — Method set to Finance and investment
+- **2026-11-28** — News: PlantVillage+: Big news: We're partnering with PlantVillage+ to scale community-owned biochar... ([source](https://www.linkedin.com/company/carbon4good.net/#post-7a6a8c263423))
+- **2026-11-26** — News: US non-profit, agri-tech company partner to scale African biochar ([source](https://www.qcintel.com/carbon/article/us-non-profit-agri-tech-company-partner-to-scale-african-biochar-78205.html))
+- **2026-11-24** — News: PlantVillage+ and Terraset partnering to scale African biochar ([source](https://terraset.substack.com/p/plantvillage-and-terraset-partnering))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.linkedin.com/company/terraset))
 - **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/restord-earth/))

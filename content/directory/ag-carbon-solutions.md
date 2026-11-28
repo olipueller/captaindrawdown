@@ -7,7 +7,7 @@ url: "/directory/ag-carbon-solutions/"
 pathway: "Biomass Burial"
 liveliness: "🔴 Likely Dead"
 seo_title: "Ag Carbon Solutions: biomass burial company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://agcarbonsolutions.com/"
 company_linkedin: "https://www.linkedin.com/company/agricultural-fuels-corp./"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://agcarbonsolutions.com/" target="_blank" rel="noopener">https://agcarbonsolutions.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/agricultural-fuels-corp./" target="_blank" rel="noopener">agricultural-fuels-corp.</a></td></tr>
@@ -36,6 +36,7 @@ Ag Carbon Solutions (ACS) is a small family-run Orlando, Florida operator that b
 
 ## History
 
+- **2026-11-28** — Method set to Biomass burial on land ([source](https://agcarbonsolutions.com/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://agcarbonsolutions.com/wp-content/uploads/2024/03/ACS-THE-Climate-Change-Solution-10-X-Part-I-2020-10-27-Jenny-1.docx-1.pdf))
 - **2026-04-19** — Classified as Biomass Burial, supplier, 🟡 Moderate ([source](https://agcarbonsolutions.com/))
 - **2026-04-19** — Status Moderate → Likely Dead ([source](https://agcarbonsolutions.com/wp-content/uploads/2024/03/ACS-THE-Climate-Change-Solution-10-X-Part-I-2020-10-27-Jenny-1.docx-1.pdf))

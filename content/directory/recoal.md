@@ -7,7 +7,7 @@ url: "/directory/recoal/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "Recoal: biomass burial company, Switzerland | Captain Drawdown"
-lastmod: "2026-11-13"
+lastmod: "2026-11-28"
 company_url: "https://recoal.net/"
 company_linkedin: "https://www.linkedin.com/company/recoal-net/"
 company_country: "Switzerland"
@@ -16,7 +16,7 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biomass processing and storage<br><small>Dries, compacts or otherwise stabilises biomass for long-term storage, or stores its carbon in another durable form.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://recoal.net/" target="_blank" rel="noopener">https://recoal.net/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/recoal-net/" target="_blank" rel="noopener">recoal-net</a></td></tr>
@@ -35,6 +35,7 @@ Recoal AG is a Zurich-based CDR startup founded in 2023 that converts wet-waste 
 
 ## History
 
+- **2026-11-28** — Method set to Biomass processing and storage ([source](https://recoal.net/))
 - **2026-11-13** — News: 7 Climate Tech Startups Share $770,000 to Pilot Clean Solutions in Vietnam | Impactful Ninja ([source](https://impactful.ninja/7-climate-tech-startups-share-770000-to-pilot-clean-solutions-in-vietnam/))
 - **2026-10-30** — News: CDR Momentum, Edition IV NEP members are at the heart of this month’s carbon removal highlights. ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7521873958280011776/))
 - **2026-10-19** — News: Recoal: REACT-2 has arrived! REACT, short for Recoal Advanced Carbonization Technology, is the… ([source](https://www.linkedin.com/company/recoal-net/#post-587cb3373594))

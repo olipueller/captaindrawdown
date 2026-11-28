@@ -7,7 +7,7 @@ url: "/directory/nuwa-solutions/"
 pathway: "Ocean CDR"
 liveliness: "🟠 Suspect"
 seo_title: "NuWa Solutions: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.nuwasolutions.org/"
 company_linkedin: "https://www.linkedin.com/company/nuwasolutions/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Ocean Alkalinity Enhancement</td></tr>
+  <tr><th>Method</th><td>Ocean alkalinity enhancement<br><small>Adds alkaline minerals or solutions directly to seawater or the coast.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.nuwasolutions.org/" target="_blank" rel="noopener">https://www.nuwasolutions.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nuwasolutions/" target="_blank" rel="noopener">nuwasolutions</a></td></tr>
@@ -36,6 +36,7 @@ NuWa Solutions was founded in 2025 and is headquartered in Dover, DE, with 1 tot
 
 ## History
 
+- **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://www.nuwasolutions.org/))
 - **2026-11-15** — Status Active → Suspect ([source](https://www.carbontosea.org/2026-hill-day/))
 - **2026-08-15** — Status Moderate → Active ([source](https://www.carbontosea.org/2026-hill-day/))
 - **2026-08-02** — News: NuWa Solutions: Thank you to the ocean community at large for standing up for the Ocean… ([source](https://www.linkedin.com/company/nuwasolutions/#post-717fea37ec08))

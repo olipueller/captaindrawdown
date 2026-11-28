@@ -7,7 +7,7 @@ url: "/directory/carbocap/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "CarboCap: CDR enabling technology, India | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://carbocap.earth/"
 company_linkedin: "https://www.linkedin.com/company/carbocapglobal/"
 company_country: "India"
@@ -16,7 +16,7 @@ company_country: "India"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://carbocap.earth/" target="_blank" rel="noopener">https://carbocap.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbocapglobal/" target="_blank" rel="noopener">carbocapglobal</a></td></tr>
@@ -35,6 +35,7 @@ CarboCap is an unfunded company based in Delhi, India, founded in 2023 by Mayur 
 
 ## History
 
+- **2026-11-28** — Method set to Measurement and verification ([source](https://carbocap.earth/))
 - **2026-04-19** — Status Suspect → Moderate
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟠 Suspect ([source](https://carbocap.earth/))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/marketplace/carbocap))

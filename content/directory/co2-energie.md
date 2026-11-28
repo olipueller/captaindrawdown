@@ -7,7 +7,7 @@ url: "/directory/co2-energie/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "CO2 Energie: BECCS division, Switzerland | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.co2-energie.ch/"
 company_linkedin: "https://www.linkedin.com/company/verduurzaming/"
 company_country: "Switzerland"
@@ -17,6 +17,7 @@ company_country: "Switzerland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
+  <tr><th>Method</th><td>Biogas and biomethane with CCS<br><small>Captures the biogenic CO2 separated in biogas upgrading and stores it.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.co2-energie.ch/" target="_blank" rel="noopener">https://www.co2-energie.ch/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/verduurzaming/" target="_blank" rel="noopener">verduurzaming</a></td></tr>
@@ -35,6 +36,7 @@ CO2 Energie AG is a Swiss joint-venture subsidiary of Regionalwerke AG Baden (RW
 
 ## History
 
+- **2026-11-28** — Method set to Biogas and biomethane with CCS ([source](https://www.co2-energie.ch/))
 - **2026-09-15** — Status Suspect → Active ([source](https://carbonherald.com/swiss-beccs-project-secures-cross-border-co2-storage-deal/))
 - **2026-09-06** — News: Carbon Impact SAS: Les Ã©missions nÃ©gatives et en particulier le BioCCS progressent en Europe ! â ([source](https://www.linkedin.com/company/carbon-impact-france/#post-563bb58451de))
 - **2026-09-06** — News: Carbon Impact: Les Ã©missions nÃ©gatives et en particulier le BioCCS progressent en Europe ! â… ([source](https://www.linkedin.com/company/carbon-impact-france/#post-9803a6bd555a))

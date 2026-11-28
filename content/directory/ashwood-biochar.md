@@ -7,7 +7,7 @@ url: "/directory/ashwood-biochar/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Ashwood Biochar: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://ashwoodbiochar.com/"
 company_linkedin: "https://www.linkedin.com/company/ashwood-trinity/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://ashwoodbiochar.com/" target="_blank" rel="noopener">https://ashwoodbiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ashwood-trinity/" target="_blank" rel="noopener">ashwood-trinity</a></td></tr>
@@ -34,6 +35,7 @@ Ashwood Biochar is a Lexington, Kentucky producer of wood-based biochar made fro
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://ashwoodbiochar.com/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://ecmc.colorado.gov/sites/ecmc/files/documents/CO_HB_23_1069_Pilot_Study_Recommendation.pdf))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://ashwoodbiochar.com/))
 - **2026-04-19** — Status Active → Likely Dead ([source](https://ecmc.colorado.gov/sites/ecmc/files/documents/CO_HB_23_1069_Pilot_Study_Recommendation.pdf))

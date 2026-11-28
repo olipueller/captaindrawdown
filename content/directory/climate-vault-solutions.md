@@ -7,7 +7,7 @@ url: "/directory/climate-vault-solutions/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Climate Vault Solutions: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://climatevault.com"
 company_linkedin: "https://www.linkedin.com/company/climatevault/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>DAC, Biochar, Enhanced Weathering</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://climatevault.com" target="_blank" rel="noopener">https://climatevault.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/climatevault/" target="_blank" rel="noopener">climatevault</a></td></tr>
@@ -35,6 +36,7 @@ Climate Vault Solutions, Inc. is the commercial/sales arm of the University of C
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://climatevault.com))
 - **2026-09-12** — News: Climate Vault Solutions: Built by a former Tesla engineer. Factory-assembled DAC units powered by… ([source](https://www.linkedin.com/company/climatevault/#post-fe23a3d53744))
 - **2026-08-15** — Status Moderate → Active
 - **2026-07-31** — News: Climate Vault Solutions: What happens when a Wyoming company turns sugar beet molasses and… ([source](https://www.linkedin.com/company/climatevault/#post-ac281c83884c))

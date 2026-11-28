@@ -7,7 +7,7 @@ url: "/directory/cella-mineral-storage/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Cella Mineral Storage: mineralization company, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.cellamineralstorage.com/"
 company_linkedin: "https://www.linkedin.com/company/cellamineral/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Mineralization (Other)</td></tr>
+  <tr><th>Method</th><td>In-situ mineralization<br><small>Injects CO2 into reactive rock (basalt, peridotite) where it turns to carbonate.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.cellamineralstorage.com/" target="_blank" rel="noopener">https://www.cellamineralstorage.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cellamineral/" target="_blank" rel="noopener">cellamineral</a></td></tr>
@@ -36,6 +36,7 @@ Cella Mineral Storage is a New York-based carbon mineralization startup operatin
 
 ## History
 
+- **2026-11-28** — Method set to In-situ mineralization ([source](https://www.cellamineralstorage.com/))
 - **2026-10-10** — News: Flux: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of its… ([source](https://www.linkedin.com/company/flux-carbon/#post-275de1ef31e9))
 - **2026-10-05** — News: Flux Carbon: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners… ([source](https://www.linkedin.com/company/flux-earth/#post-275de1ef31e9))
 - **2026-09-16** — News: Carbon Dioxide Removal Market - A Global and Regional Analysis: Focus on Technology Type, Carbon… ([source](https://bisresearch.com/industry-report/carbon-dioxide-removal-market.html))

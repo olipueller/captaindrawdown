@@ -7,7 +7,7 @@ url: "/directory/reverce/"
 pathway: "Enhanced Weathering"
 liveliness: "🔴 Likely Dead"
 seo_title: "reverce: enhanced weathering company, Germany | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://reverce.com/"
 company_linkedin: "https://www.linkedin.com/company/reverce-carbon/"
 company_country: "Germany"
@@ -16,7 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://reverce.com/" target="_blank" rel="noopener">https://reverce.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/reverce-carbon/" target="_blank" rel="noopener">reverce-carbon</a></td></tr>
@@ -35,6 +35,7 @@ reverce is a German enhanced rock weathering (ERW) startup that launched in 2023
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://reverce.com/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://carbonherald.com/new-german-startup-reverce-aims-to-tackle-carbon-emissions-with-enhanced-rock-weathering/))
 - **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟡 Moderate ([source](https://reverce.com/))
 - **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟠 Suspect ([source](https://reverce.com/))

@@ -7,7 +7,7 @@ url: "/directory/social-carbon/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Social Carbon: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.socialcarbon.org/"
 company_linkedin: "https://www.linkedin.com/company/social-carbon/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.socialcarbon.org/" target="_blank" rel="noopener">https://www.socialcarbon.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/social-carbon/" target="_blank" rel="noopener">social-carbon</a></td></tr>
@@ -36,6 +36,7 @@ The SocialCarbon Standard was developed by the Ecológica Institute in Brazil in
 
 ## History
 
+- **2026-11-28** — Method set to Registry and standard ([source](https://www.socialcarbon.org/))
 - **2026-10-09** — News: Social Carbon: SOCIALCARBON ranks highest in independent assessment of environmental and social… ([source](https://www.linkedin.com/company/social-carbon/#post-8af271b899cc))
 - **2026-09-04** — News: Social Carbon: What happens when vegetation recovers — but fire keeps resetting the carbon… ([source](https://www.linkedin.com/company/social-carbon/#post-b79133937282))
 - **2026-08-20** — News: Social Carbon: 30 km of drainage ditches filled. More than 300 surface dams built. Almost 500… ([source](https://www.linkedin.com/company/social-carbon/#post-684741275d56))

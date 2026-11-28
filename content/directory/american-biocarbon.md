@@ -7,7 +7,7 @@ url: "/directory/american-biocarbon/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "American BioCarbon: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://americanbiocarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/americanbiocarbon/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://americanbiocarbon.com/" target="_blank" rel="noopener">https://americanbiocarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/americanbiocarbon/" target="_blank" rel="noopener">americanbiocarbon</a></td></tr>
@@ -47,6 +48,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://americanbiocarbon.com/))
 - **2026-10-16** — News: American BioCarbon CT, LLC - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/american-biocarbon-ct-llc/))
 - **2026-08-29** — News: BBI International and Biomass Magazine Co-Locate the North American Biocarbon Conference to Expand… ([source](https://biochartoday.com/news/bbi-international-and-biomass-magazine-co-locate-the-north-american-biocarbon-conference-to-expand-commercial-synergies/?utm_source=bluesky&utm_medium=jetpack_social))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://americanbiocarbon.com/pages/about-us))

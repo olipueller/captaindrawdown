@@ -7,7 +7,7 @@ url: "/directory/3degrees/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "3Degrees: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-24"
+lastmod: "2026-11-28"
 company_url: "https://3degreesinc.com/"
 company_linkedin: "https://www.linkedin.com/company/3degrees/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Afforestation, Enhanced Weathering, Mineralization</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://3degreesinc.com/" target="_blank" rel="noopener">https://3degreesinc.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/3degrees/" target="_blank" rel="noopener">3degrees</a></td></tr>
@@ -45,6 +45,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://3degreesinc.com/))
 - **2026-10-24** — News: CarbiCrete: CarbiCrete is proud to share that our carbon removals are some of the earliest verified ([source](https://www.linkedin.com/company/carbicrete/#post-4559c307dc65))
 - **2026-09-13** — News: Onnu: Another household name is backing biochar PayPal is continuing to build a diversified carbo ([source](https://www.linkedin.com/company/onnuhq/#post-cfca6d15d35a))
 - **2026-08-19** — News: 3Degrees: Tackling hard-to-abate upstream emissions requires a new approach to value chain… ([source](https://www.linkedin.com/company/3degrees/#post-532adc5273d7))

@@ -7,7 +7,7 @@ url: "/directory/greener-tokens/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Greener Tokens: CDR enabling technology, Switzerland | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.greenertokens.com/"
 company_linkedin: "https://www.linkedin.com/company/greenertokens/"
 company_country: "Switzerland"
@@ -17,7 +17,7 @@ company_country: "Switzerland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.greenertokens.com/" target="_blank" rel="noopener">https://www.greenertokens.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/greenertokens/" target="_blank" rel="noopener">greenertokens</a></td></tr>
@@ -36,6 +36,7 @@ Greener Tokens is a climatech that tokenizes carbon credits from Brazilian Amazo
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.greenertokens.com/))
 - **2026-08-01** — News: Greener Tokens: NASCAR Brasil agora é carbono neutro! Reforçando o legado de sustentabilidade em ([source](https://www.linkedin.com/company/greenertoken/#post-2f73a694e89f))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.greenertokens.com/tokens))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/greener-tokens))

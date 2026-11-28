@@ -7,7 +7,7 @@ url: "/directory/standard-gascarbon-char-store/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Standard Gas/Carbon Char Store: biochar as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://standardgas.com/"
 company_linkedin: "https://www.linkedin.com/company/standardgas/"
 company_country: "United Kingdom"
@@ -17,6 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://standardgas.com/" target="_blank" rel="noopener">https://standardgas.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/standardgas/" target="_blank" rel="noopener">standardgas</a></td></tr>
@@ -35,6 +36,7 @@ London-based Standard Gas Technologies is commercialising its carbon-negative en
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://standardgas.com/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://standardgas.com/decarbonisation-solutions/))
 - **2026-04-19** — Merged a duplicate entry: Standard Gas
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://standardgas.com/sg100-technology/))

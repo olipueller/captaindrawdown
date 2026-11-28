@@ -7,7 +7,7 @@ url: "/directory/kairos/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Kairos: BECCS company, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.kairoscarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/kairos-carbon/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Other<br><small>No method of the list fits; the company page says what it does.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.kairoscarbon.com/" target="_blank" rel="noopener">https://www.kairoscarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/kairos-carbon/" target="_blank" rel="noopener">kairos-carbon</a></td></tr>
@@ -36,6 +36,7 @@ Kairos Carbon, founded in 2024 and headquartered in Ingatestone, United Kingdom,
 
 ## History
 
+- **2026-11-28** — Method set to Other ([source](https://www.kairoscarbon.com/))
 - **2026-08-08** — News: Kairos: Check out our lead process engineer Dr. Robbie Sait-Stewart 's latest research on biomass… ([source](https://www.linkedin.com/company/kairos-carbon/#post-96f0e8fd0a20))
 - **2026-07-25** — News: Kairos Carbon: We are very proud to announce Milkywire has completed Salesforce -backed… ([source](https://www.linkedin.com/company/kairos-carbon/#post-474172222e8f))
 - **2026-07-25** — News: Kairos Carbon: Happy to announce that I've published more research from my PhD which is available… ([source](https://www.linkedin.com/company/kairos-carbon/#post-f4f5824ddc1f))

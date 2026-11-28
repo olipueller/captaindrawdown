@@ -4,19 +4,19 @@ layout: "single"
 type: "directory"
 description: "Runs independent field monitoring, MRV and environmental-safety research on mineral-based ocean alkalinity enhancement deployments, such as Vesta's olivine project."
 url: "/directory/hourglass-climate/"
-pathway: "Enabling Tech"
+pathway: "Ocean CDR"
 liveliness: "🟡 Moderate"
-seo_title: "Hourglass Climate: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+seo_title: "Hourglass Climate: ocean CDR ecosystem company, United States | Captain Drawdown"
+lastmod: "2026-11-28"
 company_url: "https://www.hourglassclimate.org"
 company_country: "United States"
 ---
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Secondary pathways</th><td>Ocean CDR, Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Pathway</th><td>Ocean CDR</td></tr>
+  <tr><th>Secondary pathways</th><td>Enhanced Weathering, Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.hourglassclimate.org" target="_blank" rel="noopener">https://www.hourglassclimate.org</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -33,6 +33,10 @@ Hourglass Climate is a US nonprofit that studies how safe and effective mineral-
 
 ## History
 
+- **2026-11-28** — Pathway changed from Enabling Tech to Ocean CDR; Method set to Services and field building ([source](https://www.hourglassclimate.org))
+- **2026-11-26** — News: Olivine-based marine carbon dioxide removal field trial shows no adverse effects on the benthic... ([source](https://cdrxiv.org/preprint/327))
+- **2026-11-25** — News: The effects of silicate mineral dissolution on seagrass functioning: Assessing olivine-based... ([source](https://cdrxiv.org/preprint/568))
+- **2026-11-25** — News: Project Vesta: This brand new preprint publication from Hourglass Climate on our field trial in... ([source](https://www.linkedin.com/company/projectvesta/#post-d96226a91b37))
 - **2026-11-16** — News: Carbon dioxide removal and environmental impacts from the suspended sediment fraction of a... ([source](https://cdrxiv.org/preprint/585))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.outerbanksvoice.com/2026/11/08/science-on-the-sound-highlights-carbon-removal-project-in-duck/))

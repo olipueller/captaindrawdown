@@ -7,7 +7,7 @@ url: "/directory/nordvästra-skånes-renhållnings/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Nordvästra Skånes Renhållnings: biochar as a side business, Sweden | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://nsr.se/"
 company_linkedin: "https://www.linkedin.com/company/nsr-ab/"
 company_country: "Sweden"
@@ -16,6 +16,7 @@ company_country: "Sweden"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://nsr.se/" target="_blank" rel="noopener">https://nsr.se/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nsr-ab/" target="_blank" rel="noopener">nsr-ab</a></td></tr>
@@ -34,6 +35,7 @@ NSR (Nordvästra Skånes Renhållnings AB) is a municipal waste-management utili
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://nsr.se/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://bioenergyinternational.com/nsr-closes-the-circle-with-novel-biochar-plant/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://bioenergyinternational.com/nsr-closes-the-circle-with-novel-biochar-plant/))
 - **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://bioenergyinternational.com/nsr-closes-the-circle-with-novel-biochar-plant/))

@@ -7,7 +7,7 @@ url: "/directory/arbon/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Arbon: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.arboncorp.com/"
 company_linkedin: "https://www.linkedin.com/company/arbon-corp/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.arboncorp.com/" target="_blank" rel="noopener">https://www.arboncorp.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/arbon-corp/" target="_blank" rel="noopener">arbon-corp</a></td></tr>
@@ -39,6 +39,7 @@ Arbon is a Brooklyn-based climate tech startup spun out of Columbia University d
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.arboncorp.com/))
 - **2026-10-16** — News: Arbon Earth: Arbon Earth has secured a pioneering permit in Indonesia to expand its seaweed-based… ([source](https://www.linkedin.com/company/arbon-earth-ab/#post-1b406c4eb4a6))
 - **2026-09-30** — News: Arbon Earth Secures Pioneering mCDR Permit In Indonesia ([source](https://carbonherald.com/arbon-earth-secures-pioneering-mcdr-permit-in-indonesia/?utm_source=rss&utm_medium=rss&utm_campaign=arbon-earth-secures-pioneering-mcdr-permit-in-indonesia))
 - **2026-08-20** — News: Events ([source](https://www.fraunhofer.org/en/media/events.html))

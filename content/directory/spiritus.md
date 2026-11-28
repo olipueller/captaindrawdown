@@ -7,7 +7,7 @@ url: "/directory/spiritus/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Spiritus: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-11"
+lastmod: "2026-11-28"
 company_url: "https://spiritus.com/"
 company_linkedin: "https://www.linkedin.com/company/spiritus-cdr/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://spiritus.com/" target="_blank" rel="noopener">https://spiritus.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/spiritus-cdr/" target="_blank" rel="noopener">spiritus-cdr</a></td></tr>
@@ -35,6 +35,7 @@ Spiritus is a Los Alamos National Lab spinout developing low-cost Direct Air Cap
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://spiritus.com/))
 - **2026-11-11** — News: Spiritus: On Monday, Spiritus cut the ribbon on our pilot facility at Nambé Pueblo, just outside... ([source](https://www.linkedin.com/company/spiritus-cdr/#post-cda1af89ee38))
 - **2026-10-11** — News: Spiritus: On Monday, Spiritus cut the ribbon on our pilot facility at Nambé Pueblo, just outside… ([source](https://www.linkedin.com/company/spiritus-cdr/#post-f7594aa10671))
 - **2026-09-25** — News: Spiritus Insk First Three Letters Of Intent With US Oil And Gas Producers For On-Site EOR CO2… ([source](https://carbonherald.com/spiritus-insk-first-three-letters-of-intent-with-us-oil-and-gas-producers-for-on-site-eor-co2-supply/?utm_source=rss&utm_medium=rss&utm_campaign=spiritus-insk-first-three-letters-of-intent-with-us-oil-and-gas-producers-for-on-site-eor-co2-supply))

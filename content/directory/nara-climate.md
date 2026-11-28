@@ -7,7 +7,7 @@ url: "/directory/nara-climate/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Nara Climate: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://naraclimate.com"
 company_country: "United Kingdom"
 ---
@@ -16,6 +16,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://naraclimate.com" target="_blank" rel="noopener">https://naraclimate.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -32,6 +33,7 @@ NARA Climate is a Scottish agro-ecology startup founded in 2021. It restores sal
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://naraclimate.com))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://biochartoday.com/news/the-nara-climate-community-biochar-project-criou-energy-ltd-and-planboo-issue-and-sell-initial-carbon-dioxide-removal-credits/))
 - **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/planboo/))

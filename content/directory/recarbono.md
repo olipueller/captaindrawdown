@@ -7,7 +7,7 @@ url: "/directory/recarbono/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Recarbono: biochar company, Portugal | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.recarbono.com"
 company_country: "Portugal"
 ---
@@ -15,7 +15,7 @@ company_country: "Portugal"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Portugal</td></tr>
   <tr><th>Website</th><td><a href="https://www.recarbono.com" target="_blank" rel="noopener">https://www.recarbono.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -32,6 +32,7 @@ Recarbono Next, Lda is a young carbon removal project developer registered in Ca
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.recarbono.com))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.recarbono.com/insights/eu-crcf-explained))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.recarbono.com))
 - **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.recarbono.com/insights/eu-crcf-explained))

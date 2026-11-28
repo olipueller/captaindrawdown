@@ -7,7 +7,7 @@ url: "/directory/carbon-15/"
 pathway: "DAC"
 liveliness: "🔴 Likely Dead"
 seo_title: "Carbon 1.5: direct air capture company, France | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbon15.eu/"
 company_country: "France"
 ---
@@ -15,7 +15,7 @@ company_country: "France"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbon15.eu/" target="_blank" rel="noopener">https://www.carbon15.eu/</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
@@ -32,6 +32,7 @@ Carbon 1.5 is a France-based direct air capture startup said to be developing so
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.carbon15.eu/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.carbon15.eu/))
 - **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.carbon15.eu/))
 - **2026-04-19** — Status Suspect → Likely Dead ([source](https://www.carbon15.eu/))

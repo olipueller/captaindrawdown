@@ -7,7 +7,7 @@ url: "/directory/myno/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "MYNO: biochar company, United States | Captain Drawdown"
-lastmod: "2026-09-20"
+lastmod: "2026-11-28"
 company_url: "https://mynocarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/myno-carbon/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://mynocarbon.com/" target="_blank" rel="noopener">https://mynocarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/myno-carbon/" target="_blank" rel="noopener">myno-carbon</a></td></tr>
@@ -34,6 +35,7 @@ MYNO Carbon Corp. is a Washington-based biochar company founded in 2020 that is 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://mynocarbon.com/))
 - **2026-09-20** — News: Myno Carbon: We're excited to share that bp Remediation Management Services Company has selected… ([source](https://www.linkedin.com/company/myno-enterprises/#post-24dde8817d2a))
 - **2026-09-15** — News: MYNO: We're excited to share that bp Remediation Management Services Company has selected Myno… ([source](https://www.linkedin.com/company/myno-carbon/#post-ba6a8e7f815f))
 - **2026-08-15** — News: Myno Carbon: We're excited to share that bp Remediation Management Services Company has selected… ([source](https://www.linkedin.com/company/myno-enterprises/#post-d65e97153628))

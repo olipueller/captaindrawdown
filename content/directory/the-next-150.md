@@ -7,7 +7,7 @@ url: "/directory/the-next-150/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "The Next 150: biochar company, Switzerland | Captain Drawdown"
-lastmod: "2026-05-01"
+lastmod: "2026-11-28"
 company_url: "https://thenext150.com/"
 company_linkedin: "https://www.linkedin.com/company/thenext150/"
 company_country: "Switzerland"
@@ -16,7 +16,7 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://thenext150.com/" target="_blank" rel="noopener">https://thenext150.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/thenext150/" target="_blank" rel="noopener">thenext150</a></td></tr>
@@ -44,6 +44,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://thenext150.com/))
 - **2026-05-01** — Status Moderate → Active
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://thenext150.com/))
 - **2026-04-19** — Status Active → Moderate

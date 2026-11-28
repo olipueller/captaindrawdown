@@ -7,7 +7,7 @@ url: "/directory/varhad/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Varhad: biochar company, India | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://varhad.in/"
 company_linkedin: "https://www.linkedin.com/company/the-varhad-group/"
 company_country: "India"
@@ -17,6 +17,7 @@ company_country: "India"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://varhad.in/" target="_blank" rel="noopener">https://varhad.in/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/the-varhad-group/" target="_blank" rel="noopener">the-varhad-group</a></td></tr>
@@ -44,6 +45,8 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://varhad.in/))
+- **2026-11-24** — News: Varhad: Biochar is officially recognized under India’s Fertiliser (Control) Order—and Gramkalyan... ([source](https://www.linkedin.com/company/the-varhad-group/#post-3322631ea617))
 - **2026-09-15** — Status Moderate → Active ([source](https://www.argusmedia.com/en/news-and-insights/latest-market-news/2789227-india-s-varhad-advances-multi-pathway-carbon-removal))
 - **2026-08-20** — News: Varhad: Varhad is thrilled to announce a major IP milestone! The Patent Office, Government of… ([source](https://www.linkedin.com/company/the-varhad-group/#post-ae7c110a9934))
 - **2026-06-15** — Status Active → Moderate ([source](https://www.argusmedia.com/en/news-and-insights/latest-market-news/2789227-india-s-varhad-advances-multi-pathway-carbon-removal))

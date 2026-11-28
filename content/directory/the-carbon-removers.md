@@ -7,7 +7,7 @@ url: "/directory/the-carbon-removers/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "The Carbon Removers: BECCS company, United Kingdom | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://thecarbonremovers.com/"
 company_linkedin: "https://www.linkedin.com/company/thecarbonremovers/"
 company_country: "United Kingdom"
@@ -17,6 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
+  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://thecarbonremovers.com/" target="_blank" rel="noopener">https://thecarbonremovers.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/thecarbonremovers/" target="_blank" rel="noopener">thecarbonremovers</a></td></tr>
@@ -35,6 +36,7 @@ The Carbon Removers (formerly Carbon Capture Scotland) is a Scottish CDR company
 
 ## History
 
+- **2026-11-28** — Method set to Capture technology and project development ([source](https://thecarbonremovers.com/))
 - **2026-09-07** — News: Sunstones: Hos Sunstones er vi glade og stolte over at vÃ¦re en del af LOCASH-projektet som er en… ([source](https://www.linkedin.com/company/sunstones-aps/#post-30168dd4f8eb))
 - **2026-08-15** — News: Sunstones: Hos Sunstones er vi glade og stolte over at være en del af LOCASH-projektet som er en… ([source](https://www.linkedin.com/company/sunstones-aps/#post-d142c2d1bf5f))
 - **2026-08-15** — Status Suspect → Active ([source](https://carbonherald.com/the-carbon-removers-locks-in-nearly-1-3-million-in-support-from-sose/))

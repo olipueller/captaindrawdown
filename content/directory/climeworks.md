@@ -7,7 +7,7 @@ url: "/directory/climeworks/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Climeworks: direct air capture company, Switzerland | Captain Drawdown"
-lastmod: "2026-11-18"
+lastmod: "2026-11-28"
 company_url: "https://climeworks.com/"
 company_linkedin: "https://www.linkedin.com/company/climeworks/"
 company_country: "Switzerland"
@@ -17,7 +17,7 @@ company_country: "Switzerland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://climeworks.com/" target="_blank" rel="noopener">https://climeworks.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/climeworks/" target="_blank" rel="noopener">climeworks</a></td></tr>
@@ -52,6 +52,10 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://climeworks.com/))
+- **2026-11-27** — News: Climeworks | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7532064541539749888/))
+- **2026-11-26** — News: US non-profit, agri-tech company partner to scale African biochar ([source](https://www.qcintel.com/carbon/article/us-non-profit-agri-tech-company-partner-to-scale-african-biochar-78205.html))
+- **2026-11-23** — News: Don’t Bet on It - by Roger Pielke Jr. - The Honest Broker ([source](https://rogerpielkejr.substack.com/p/dont-bet-on-it))
 - **2026-11-18** — News: Explore carbon removal for individuals | Climeworks ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528754606533677057/))
 - **2026-11-17** — News: EXCLUSIVE: Terradot To Bring Its ERW To Europe In A New CRCF-Aligned Partnership With Climeworks... ([source](https://www.europesays.com/europe/183709/))
 - **2026-11-17** — News: EXCLUSIVE: Terradot To Bring Its ERW To Europe In A New CRCF-Aligned Partnership With Climeworks... ([source](https://carbonherald.com/exclusive-terradot-to-bring-its-erw-to-europe-in-a-new-crcf-aligned-partnership-with-climeworks-solutions/?utm_source=rss&utm_medium=rss&utm_campaign=exclusive-terradot-to-bring-its-erw-to-europe-in-a-new-crcf-aligned-partnership-with-climeworks-solutions))
@@ -78,10 +82,6 @@ Independently verified by carbon-credit registries:
 - **2026-10-20** — News: Terraton Issues First Carbon Removal Credits from Agricultural Waste, Signs Agreements with… ([source](https://www.finanzwire.com/press-release/terraton-issues-first-carbon-removal-credits-from-agricultural-waste-signs-agreements-with-climeworks-solutions-climate-impact-partners-carbonfuture-cur8-and-terraset-PEWExVWMRQY))
 - **2026-10-20** — News: Terraton Issues First Carbon Removal Credits from Agricultural Waste, Signs Agreements with… ([source](https://lifestyle.middletownlifemagazine.com/story/771038/terraton-issues-first-carbon-removal-credits-from-agricultural-waste-signs-agreements-with-climeworks-solutions-climate-impact-partners-carbonfuture-cur8-and-terraset/))
 - **2026-10-20** — News: EXCLUSIVE: Terraton Signs Offtakes With Climeworks And Climate Impact Partners ([source](https://carbonherald.com/exclusive-terraton-signs-offtakes-with-climeworks-climate-impact-partners/?utm_source=rss&utm_medium=rss&utm_campaign=exclusive-terraton-signs-offtakes-with-climeworks-climate-impact-partners))
-- **2026-10-20** — News: EXCLUSIVE: Terraton Signs Offtakes With Climeworks, Coca-Cola, And Climate Impact Partners ([source](https://carbonherald.com/exclusive-terraton-signs-offtakes-with-climeworks-coca-cola-and-climate-impact-partners/?utm_source=rss&utm_medium=rss&utm_campaign=exclusive-terraton-signs-offtakes-with-climeworks-coca-cola-and-climate-impact-partners))
-- **2026-10-14** — News: Carbon removal has a role to play in the AI infrastructure boom ([source](https://esgpost.com/carbon-removal-has-a-role-to-play-in-the-ai-infrastructure-boom/))
-- **2026-10-13** — News: How Carbon Accounting Can Help Climate Tech Take Off ([source](https://climatecapitalstack.substack.com/p/how-carbon-accounting-can-help-climate))
-- **2026-10-13** — News: The Fan Machines - by Stefan Adolf - The Good Climate ([source](https://thegoodclimate.substack.com/p/the-fan-machines))
 
 ---
 

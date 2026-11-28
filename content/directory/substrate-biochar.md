@@ -7,7 +7,7 @@ url: "/directory/substrate-biochar/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Substrate Biochar: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-26"
+lastmod: "2026-11-28"
 company_url: "https://www.substrate-biochar.com/"
 company_linkedin: "https://www.linkedin.com/company/substrate-biochar/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.substrate-biochar.com/" target="_blank" rel="noopener">https://www.substrate-biochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/substrate-biochar/" target="_blank" rel="noopener">substrate-biochar</a></td></tr>
@@ -35,6 +35,7 @@ Substrate Biochar is a UK-registered carbon-removal startup whose leadership com
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.substrate-biochar.com/))
 - **2026-10-26** — News: Substrate Biochar Launches First Production Site In South Africa ([source](https://carbonherald.com/substrate-biochar-launches-first-production-site-in-south-africa/?utm_source=rss&utm_medium=rss&utm_campaign=substrate-biochar-launches-first-production-site-in-south-africa))
 - **2026-10-26** — News: Substrate Biochar: BIG NEWS - Charworks 01, our first site in South Africa, is now operational. Our ([source](https://www.linkedin.com/company/substrate-biochar/#post-d0966624a72c))
 - **2026-07-26** — News: Substrate Biochar: Big news: Substrate Biochar has secured investment from Okavango Capital… ([source](https://www.linkedin.com/company/substrate-biochar/#post-a2c90615b35b))

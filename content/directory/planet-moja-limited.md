@@ -7,7 +7,7 @@ url: "/directory/planet-moja-limited/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Planet Moja Limited: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://planetmoja.com/"
 company_linkedin: "https://www.linkedin.com/company/planet-moja/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://planetmoja.com/" target="_blank" rel="noopener">https://planetmoja.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/planet-moja/" target="_blank" rel="noopener">planet-moja</a></td></tr>
@@ -35,6 +35,7 @@ Planet Moja is a UK-based carbon credit portfolio curator and broker with a rese
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://planetmoja.com/))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://planetmoja.com/))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/marketplace/planet-moja-limited))
 

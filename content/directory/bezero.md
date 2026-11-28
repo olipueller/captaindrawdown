@@ -7,7 +7,7 @@ url: "/directory/bezero/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "BeZero: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://bezerocarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/bezero-carbon/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Rating and insurance<br><small>Rates removal projects or insures their delivery.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://bezerocarbon.com/" target="_blank" rel="noopener">https://bezerocarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bezero-carbon/" target="_blank" rel="noopener">bezero-carbon</a></td></tr>
@@ -35,6 +35,8 @@ BeZero Carbon is a global ratings agency for the Voluntary Carbon Market whose c
 
 ## History
 
+- **2026-11-28** — Method set to Rating and insurance ([source](https://bezerocarbon.com/))
+- **2026-11-24** — News: InPlanet and Idemitsu Americas Holdings Close Non-Recourse Debt Facility, Setting a New Standard... ([source](https://www.financialcontent.com/article/newsfile-2026-11-24-inplanet-and-idemitsu-americas-holdings-close-non-recourse-debt-facility-setting-a-new-standard-for-financing-erw-carbon-removal))
 - **2026-11-19** — News: InPlanet and Idemitsu Americas Holdings Close Non-Recourse Debt Facility, Setting a New Standard... ([source](https://markets.businessinsider.com/news/stocks/inplanet-and-idemitsu-americas-holdings-close-non-recourse-debt-facility-setting-a-new-standard-for-financing-erw-carbon-removal-1036783152))
 - **2026-11-16** — News: Varaha’s Community Biochar Project Gets BeZero A.pre Rating Ahead of 2027 Credit Issuance • Carbon... ([source](https://carboncredits.com/varahas-community-biochar-project-gets-bezero-a-pre-rating-ahead-of-2027-credit-issuance/))
 - **2026-11-15** — News: Varaha Biochar Project Earns BeZero Carbon A.pre Rating ([source](https://biochartoday.com/news/varaha-and-rainbow-secure-a-pre-bezero-carbon-rating-for-community-led-biochar-project-in-india/?utm_source=bluesky&utm_medium=jetpack_social))
@@ -63,8 +65,6 @@ BeZero Carbon is a global ratings agency for the Voluntary Carbon Market whose c
 - **2026-08-28** — News: BlueLayer: Congratulations to Permian Global on a milestone issuance from their Katingan Mentaya… ([source](https://www.linkedin.com/company/getbluelayer/#post-19d3993700e4))
 - **2026-08-28** — News: Ruuts: Our Carbon Program SARA, developed together with Anthesis Group , has been assigned a BeZero ([source](https://www.linkedin.com/company/ruutsnetwork/#post-7a53b4ab1a7c))
 - **2026-08-22** — News: Anew Climate: Project Quality Spotlight | Gray Wolf Forestry Project The Gray Wolf Forestry Projec ([source](https://www.linkedin.com/company/anewclimate/#post-f2e4a4653c8d))
-- **2026-08-21** — News: Aurora Sustainable Lands: Aurora is excited to announce that our Gray Wolf Forestry Project has… ([source](https://www.linkedin.com/company/aurora-sustainable-lands/#post-748fcce9a527))
-- **2026-08-20** — News: BeZero Offers A Unique Look Inside Microsoft’s CDR Risk Ratings ([source](https://carbonherald.com/bezero-offers-a-unique-look-inside-microsofts-cdr-risk-ratings/?utm_source=rss&utm_medium=rss&utm_campaign=bezero-offers-a-unique-look-inside-microsofts-cdr-risk-ratings))
 
 ---
 

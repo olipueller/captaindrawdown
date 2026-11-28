@@ -7,7 +7,7 @@ url: "/directory/nordiczero/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Nordiczero: biochar company, Sweden | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://nordiczero.com/en/"
 company_linkedin: "https://www.linkedin.com/company/nordiczero/"
 company_country: "Sweden"
@@ -17,6 +17,7 @@ company_country: "Sweden"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://nordiczero.com/en/" target="_blank" rel="noopener">https://nordiczero.com/en/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nordiczero/" target="_blank" rel="noopener">nordiczero</a></td></tr>
@@ -35,6 +36,7 @@ Nordiczero is an early-stage Swedish venture developing solutions that incorpora
 
 ## History
 
+- **2026-11-28** — Method set to Biochar products ([source](https://nordiczero.com/en/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://nordiczero.com/en/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://nordiczero.com/en/))
 - **2026-04-19** — Merged a duplicate entry: Nordiczero AB

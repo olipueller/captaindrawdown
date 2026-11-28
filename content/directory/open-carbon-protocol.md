@@ -7,7 +7,7 @@ url: "/directory/open-carbon-protocol/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Open Carbon Protocol: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.ocp.earth/"
 company_linkedin: "https://www.linkedin.com/company/open-carbon-protocol/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.ocp.earth/" target="_blank" rel="noopener">https://www.ocp.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/open-carbon-protocol/" target="_blank" rel="noopener">open-carbon-protocol</a></td></tr>
@@ -35,6 +35,7 @@ Open Carbon Protocol (OCP) is a collaborative carbon crediting registry and meth
 
 ## History
 
+- **2026-11-28** — Method set to Registry and standard ([source](https://www.ocp.earth/))
 - **2026-11-15** — Status Moderate → Active
 - **2026-11-02** — News: Carbon Containment Lab: Ready for development and destruction! After a multi-year process, we are… ([source](https://www.linkedin.com/company/carbon-containment-lab/#post-7212b2be185d))
 - **2026-04-19** — Status Active → Moderate

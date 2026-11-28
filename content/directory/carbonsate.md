@@ -7,7 +7,7 @@ url: "/directory/carbonsate/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "Carbonsate: biomass burial company, Germany | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonsate.com/"
 company_linkedin: "https://www.linkedin.com/company/carbonsate/"
 company_country: "Germany"
@@ -16,7 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonsate.com/" target="_blank" rel="noopener">https://www.carbonsate.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonsate/" target="_blank" rel="noopener">carbonsate</a></td></tr>
@@ -48,6 +48,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biomass burial on land ([source](https://www.carbonsate.com/))
 - **2026-10-22** — News: Last Friday, we marked the opening of our third biomass storage chamber in Namibia, joined by Hon.… ([source](https://www.linkedin.com/feed/update/urn:li:share:7518665500814422016/))
 - **2026-09-28** — News: A lot can happen in 3 years. You can start a company. You can turn a new carbon removal methodolog ([source](https://www.linkedin.com/feed/update/urn:li:share:7510281826712858624/))
 - **2026-09-28** — News: Carbonsate: 50,000 tonnes of permanent carbon removal. A major step for biomass storage carbon… ([source](https://www.linkedin.com/company/carbonsate/#post-bcfc42be10c9))

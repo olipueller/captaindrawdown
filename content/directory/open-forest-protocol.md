@@ -7,7 +7,7 @@ url: "/directory/open-forest-protocol/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Open Forest Protocol: CDR enabling technology, Switzerland | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.openforestprotocol.org"
 company_linkedin: "https://www.linkedin.com/company/theopenforestprotocol/"
 company_country: "Switzerland"
@@ -17,7 +17,7 @@ company_country: "Switzerland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.openforestprotocol.org" target="_blank" rel="noopener">https://www.openforestprotocol.org</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/theopenforestprotocol/" target="_blank" rel="noopener">theopenforestprotocol</a></td></tr>
@@ -36,6 +36,7 @@ Open Forest Protocol (Open Forest AG) is a Swiss-based, blockchain-powered MRV a
 
 ## History
 
+- **2026-11-28** — Method set to Registry and standard ([source](https://www.openforestprotocol.org))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.openforestprotocol.org/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/open-forest-protocol))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/marketplace/open-forest-protocol))

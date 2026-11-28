@@ -7,7 +7,7 @@ url: "/directory/carbon180/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Carbon180: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://carbon180.org"
 company_linkedin: "https://www.linkedin.com/company/the-center-for-carbon-removal/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>DAC, Afforestation, Enhanced Weathering</td></tr>
+  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://carbon180.org" target="_blank" rel="noopener">https://carbon180.org</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/the-center-for-carbon-removal/" target="_blank" rel="noopener">the-center-for-carbon-removal</a></td></tr>
@@ -35,6 +36,8 @@ Carbon180 is a Washington, D.C.-based nonprofit, nonpartisan climate NGO founded
 
 ## History
 
+- **2026-11-28** — Method set to Research and field building ([source](https://carbon180.org))
+- **2026-11-22** — News: What Is Carbon Removal? | Carbon180 ([source](https://carbon180.org/what-is-carbon-removal/))
 - **2026-11-19** — News: Bipartisan Resilience: Carbon180 Secures $200M for Carbon Removal - BriefGlance.com ([source](https://briefglance.com/articles/bipartisan-resilience-carbon180-secures-200m-for-carbon-removal))
 - **2026-11-18** — News: Carbon180 Advances Climate Action with Federal Policy Wins, Community Partnerships, and New Carbon... ([source](https://www.financialcontent.com/article/gnwcq-2026-11-18-carbon180-advances-climate-action-with-federal-policy-wins-community-partnerships-and-new-carbon-removal-frameworks))
 - **2026-11-18** — News: Carbon180 Advances Climate Action with Federal Policy Wins, Community Partnerships, and New Carbon... ([source](https://www.manilatimes.net/2026/11/18/tmt-newswire/globenewswire/carbon180-advances-climate-action-with-federal-policy-wins-community-partnerships-and-new-carbon-removal-frameworks/2473257))

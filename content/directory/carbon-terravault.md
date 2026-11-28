@@ -4,19 +4,19 @@ layout: "single"
 type: "directory"
 description: "Develops and operates Class VI geologic CO2 storage sites in California's San Joaquin basin (Elk Hills)."
 url: "/directory/carbon-terravault/"
-pathway: "Mineralization"
+pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
-seo_title: "Carbon TerraVault: mineralization division, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+seo_title: "Carbon TerraVault: CDR enabling technology, United States | Captain Drawdown"
+lastmod: "2026-11-28"
 company_url: "https://www.crc.com/carbon-terravault"
 company_country: "United States"
 ---
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Secondary pathways</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Secondary pathways</th><td>DAC, Mineralization</td></tr>
+  <tr><th>Method</th><td>CO2 transport and storage<br><small>Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.crc.com/carbon-terravault" target="_blank" rel="noopener">https://www.crc.com/carbon-terravault</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -31,6 +31,7 @@ Carbon TerraVault Holdings (CTV) is the carbon management subsidiary of oil and 
 
 ## History
 
+- **2026-11-28** — Pathway changed from Mineralization to Enabling Tech; Method set to CO2 transport and storage ([source](https://www.crc.com/carbon-terravault))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Mineralization, division, 🟢 Active ([source](https://www.crc.com/news-releases/news-release-details/carbon-terravault-provides-2025-update))
 - **2026-11-16** — Added to the directory ([source](https://www.paloaltoonline.com/calmatters/2026/11/05/californias-first-carbon-capture-project-shot-down-in-court-in-setback-for-climate-policy/))

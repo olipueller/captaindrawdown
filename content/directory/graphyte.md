@@ -7,7 +7,7 @@ url: "/directory/graphyte/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "Graphyte: biomass burial company, United States | Captain Drawdown"
-lastmod: "2026-11-18"
+lastmod: "2026-11-28"
 company_url: "https://www.graphyte.com/"
 company_linkedin: "https://www.linkedin.com/company/graphytecarbon/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biomass processing and storage<br><small>Dries, compacts or otherwise stabilises biomass for long-term storage, or stores its carbon in another durable form.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.graphyte.com/" target="_blank" rel="noopener">https://www.graphyte.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/graphytecarbon/" target="_blank" rel="noopener">graphytecarbon</a></td></tr>
@@ -49,6 +49,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biomass processing and storage ([source](https://www.graphyte.com/))
 - **2026-11-18** — News: Cula: 7,142 credits issued for Graphyte Isometric has certified 7,142 carbon removal certificates... ([source](https://www.linkedin.com/company/cula-technologies/#post-874a534d341b))
 - **2026-11-13** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has... ([source](https://www.linkedin.com/company/nulife-greentech/#post-e66e2e377376))
 - **2026-10-25** — News: Graphyte: It's #ClimateWeekNYC and excited to share the latest episode of the Climate Confident… ([source](https://www.linkedin.com/company/graphytecarbon/#post-f41aa72be41f))
@@ -78,7 +79,6 @@ Independently verified by carbon-credit registries:
 - **2026-06-04** — News: Graphyte just stacked something no DAC pure-play has: a Sumitomo balance sheet behind it AND a live ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mngu5pzrfo2o))
 - **2026-06-04** — News: Graphyte just stacked what no DAC pure-play has: Sumitomo balance-sheet backing AND a live… ([source](https://x.com/CaptainDrawdown/status/2062401024032153630))
 - **2026-06-04** — News: Good primer. The headline number worth flagging: durable CDR (DAC, enhanced weathering, biochar… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mngqzczegr2e))
-- **2026-06-03** — News: Startup scores big investment for storing carbon in wood bricks - E&E News by POLITICO ([source](https://www.eenews.net/articles/startup-scores-big-investment-for-storing-carbon-in-wood-bricks/))
 
 ---
 

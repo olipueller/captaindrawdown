@@ -7,7 +7,7 @@ url: "/directory/indaver/"
 pathway: "BECCS"
 liveliness: "🟡 Moderate"
 seo_title: "Indaver: BECCS as a side business, Belgium | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://indaver.com"
 company_country: "Belgium"
 ---
@@ -15,7 +15,7 @@ company_country: "Belgium"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Waste-to-energy with CCS<br><small>Captures CO2 at waste incinerators; the biogenic share counts as removal.</small></td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Website</th><td><a href="https://indaver.com" target="_blank" rel="noopener">https://indaver.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -30,6 +30,7 @@ Indaver is a Belgian waste-management company that treats household and industri
 
 ## History
 
+- **2026-11-28** — Method set to Waste-to-energy with CCS ([source](https://indaver.com))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://indaver.com/news/single/indaver-launches-groundbreaking-plastics2chemicals-installation-in-antwerp-first-recycled-raw-materials-leave-the-site-and-start-a-new-life))
 - **2026-11-16** — Added to the directory ([source](https://www.cdr.fyi/supplier/indaver))

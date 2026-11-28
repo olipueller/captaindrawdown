@@ -7,7 +7,7 @@ url: "/directory/plantvillage/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "PlantVillage+: biochar company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://plantvillageplus.coop/"
 company_linkedin: "https://www.linkedin.com/company/carbon4good.net/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation, Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://plantvillageplus.coop/" target="_blank" rel="noopener">https://plantvillageplus.coop/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon4good.net/" target="_blank" rel="noopener">carbon4good.net</a></td></tr>
@@ -36,6 +36,7 @@ PlantVillage+ is a worker-owned cooperative spun out of Penn State's PlantVillag
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://plantvillageplus.coop/))
 - **2026-05-01** — Status Moderate → Active
 - **2026-05-01** — Status Active → Moderate
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://plantvillageplus.coop/))

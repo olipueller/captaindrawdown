@@ -7,7 +7,7 @@ url: "/directory/japan-cdr-coalition/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Japan CDR Coalition: CDR enabling technology, Japan | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://icf.mri.co.jp/j-cdr/"
 company_country: "Japan"
 ---
@@ -15,7 +15,7 @@ company_country: "Japan"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>Japan</td></tr>
   <tr><th>Website</th><td><a href="https://icf.mri.co.jp/j-cdr/" target="_blank" rel="noopener">https://icf.mri.co.jp/j-cdr/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -33,6 +33,7 @@ The Japan CDR Coalition (J-CDR) is a multi-stakeholder platform launched in Sept
 
 ## History
 
+- **2026-11-28** — Method set to Research and field building ([source](https://icf.mri.co.jp/j-cdr/))
 - **2026-05-01** — Status Active → Moderate
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.mri.co.jp/en/news/20250806.html))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/japan-cdr-coalition))

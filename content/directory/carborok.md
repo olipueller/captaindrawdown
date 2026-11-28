@@ -7,7 +7,7 @@ url: "/directory/carborok/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Carborok: mineralization company, France | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carborok.com/"
 company_linkedin: "https://www.linkedin.com/company/carborok/"
 company_country: "France"
@@ -16,7 +16,7 @@ company_country: "France"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Mineralization (Other)</td></tr>
+  <tr><th>Method</th><td>CO2 in concrete and building materials<br><small>Binds CO2 as carbonate in concrete, aggregates or other building products.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.carborok.com/" target="_blank" rel="noopener">https://www.carborok.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carborok/" target="_blank" rel="noopener">carborok</a></td></tr>
@@ -38,6 +38,7 @@ Carborok is a Nantes-based French startup, spin-off of engineering firm Voltigit
 
 ## History
 
+- **2026-11-28** — Method set to CO2 in concrete and building materials ([source](https://www.carborok.com/))
 - **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.carborok.com/en))
 - **2026-04-18** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.carborok.com/en))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))

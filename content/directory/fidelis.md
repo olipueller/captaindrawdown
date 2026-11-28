@@ -7,7 +7,7 @@ url: "/directory/fidelis/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Fidelis: BECCS company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://fidelisinfra.com/"
 company_linkedin: "https://www.linkedin.com/company/fidelisenergy/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
+  <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://fidelisinfra.com/" target="_blank" rel="noopener">https://fidelisinfra.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/fidelisenergy/" target="_blank" rel="noopener">fidelisenergy</a></td></tr>
@@ -35,6 +36,7 @@ Fidelis New Energy, LLC is a Houston-based energy infrastructure developer focus
 
 ## History
 
+- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://fidelisinfra.com/))
 - **2026-09-19** — News: Fidelis: Weâre thrilled to announce that AtmosClear BR, LLC has partnered with ExxonMobil for CO2 ([source](https://www.linkedin.com/company/fidelisenergy/#post-ffcff4aa994b))
 - **2026-08-15** — News: Fidelis: We’re thrilled to announce that AtmosClear BR, LLC has partnered with ExxonMobil for CO2… ([source](https://www.linkedin.com/company/fidelisenergy/#post-2a044b74c6f7))
 - **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://fidelisinfra.com/project/atmosclear/))

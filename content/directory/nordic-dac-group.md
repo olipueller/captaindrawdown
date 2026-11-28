@@ -7,7 +7,7 @@ url: "/directory/nordic-dac-group/"
 pathway: "DAC"
 liveliness: "🟡 Moderate"
 seo_title: "Nordic DAC Group: direct air capture ecosystem company, Sweden | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.nordicdacgroup.com/"
 company_linkedin: "https://www.linkedin.com/company/nordicdacgroup/"
 company_country: "Sweden"
@@ -17,7 +17,7 @@ company_country: "Sweden"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Project developer<br><small>Builds or operates DAC plants and hubs with capture technology licensed from others.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.nordicdacgroup.com/" target="_blank" rel="noopener">https://www.nordicdacgroup.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nordicdacgroup/" target="_blank" rel="noopener">nordicdacgroup</a></td></tr>
@@ -36,6 +36,7 @@ Nordic DAC Group AB is a Swedish company (est. 2021) that markets and sells Dire
 
 ## History
 
+- **2026-11-28** — Method set to Project developer ([source](https://www.nordicdacgroup.com/))
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as DAC, ecosystem, 🟢 Active ([source](https://www.directaircapture.com/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/nordic-dac-group))

@@ -7,7 +7,7 @@ url: "/directory/yard-stick-pbc/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Yard Stick PBC: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.useyardstick.com/"
 company_linkedin: "https://www.linkedin.com/company/useyardstick/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.useyardstick.com/" target="_blank" rel="noopener">https://www.useyardstick.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/useyardstick/" target="_blank" rel="noopener">useyardstick</a></td></tr>
@@ -36,6 +36,7 @@ Yard Stick PBC is a Cambridge, Massachusetts-based soil carbon MRV company found
 
 ## History
 
+- **2026-11-28** — Method set to Measurement and verification ([source](https://www.useyardstick.com/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active

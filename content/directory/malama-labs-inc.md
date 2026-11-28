@@ -7,7 +7,7 @@ url: "/directory/malama-labs-inc/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "malama labs inc: biochar company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.malamalabs.com/"
 company_linkedin: "https://www.linkedin.com/company/malama-labs-incorporated/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.malamalabs.com/" target="_blank" rel="noopener">https://www.malamalabs.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/malama-labs-incorporated/" target="_blank" rel="noopener">malama-labs-incorporated</a></td></tr>
@@ -36,6 +36,7 @@ Mālama Labs is a Hawaii-based carbon removal startup founded in 2024 that produ
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.malamalabs.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.malamalabs.com/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/malama-labs))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/malama-labs))

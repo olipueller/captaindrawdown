@@ -7,7 +7,7 @@ url: "/directory/adm/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "ADM: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.adm.com/en-us/standalone-pages/adm-and-carbon-capture-and-storage/"
 company_linkedin: "https://www.linkedin.com/company/adm/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
+  <tr><th>Method</th><td>Fermentation CO2 with storage<br><small>Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.adm.com/en-us/standalone-pages/adm-and-carbon-capture-and-storage/" target="_blank" rel="noopener">https://www.adm.com/en-us/standalone-pages/adm-and-carbon-capture-and-storage/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/adm/" target="_blank" rel="noopener">adm</a></td></tr>
@@ -35,6 +36,7 @@ Its CCS operation at Decatur is one of the few commercial-scale BECCS projects i
 
 ## History
 
+- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://www.adm.com/en-us/standalone-pages/adm-and-carbon-capture-and-storage/))
 - **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://www.adm.com/en-us/news/news-releases/2025/10/adm-super6-carbon-announce-plans-to-produce-cdr-credits-in-decatur/))
 - **2026-04-19** — Classified as BECCS, division, 🟢 Active ([source](https://www.adm.com/en-us/news/news-releases/2025/10/adm-super6-carbon-announce-plans-to-produce-cdr-credits-in-decatur/))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))

@@ -7,7 +7,7 @@ url: "/directory/xilva/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Xilva: CDR enabling technology, Switzerland | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://xilva.global/"
 company_linkedin: "https://www.linkedin.com/company/xilva/"
 company_country: "Switzerland"
@@ -17,7 +17,7 @@ company_country: "Switzerland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Rating and insurance<br><small>Rates removal projects or insures their delivery.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://xilva.global/" target="_blank" rel="noopener">https://xilva.global/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/xilva/" target="_blank" rel="noopener">xilva</a></td></tr>
@@ -36,6 +36,7 @@ Xilva is a Zurich-based startup (founded 2021) that provides due diligence, rati
 
 ## History
 
+- **2026-11-28** — Method set to Rating and insurance ([source](https://xilva.global/))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://xilva.global/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/xilva))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/xilva))

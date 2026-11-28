@@ -7,7 +7,7 @@ url: "/directory/alcom-carbon-markets/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Alcom Carbon Markets: biochar company, Singapore | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://alcomcm.com"
 company_linkedin: "https://www.linkedin.com/company/alcom-pte-ltd/"
 company_country: "Singapore"
@@ -17,7 +17,7 @@ company_country: "Singapore"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
   <tr><th>Website</th><td><a href="https://alcomcm.com" target="_blank" rel="noopener">https://alcomcm.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/alcom-pte-ltd/" target="_blank" rel="noopener">alcom-pte-ltd</a></td></tr>
@@ -49,6 +49,8 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://alcomcm.com))
+- **2026-11-20** — News: Alcom Carbon Markets: Fertilizers support the hands that feed the world. The next step is making... ([source](https://www.linkedin.com/company/alcom-pte-ltd/#post-0aa69f489b73))
 - **2026-10-12** — News: Alcom Carbon Markets: On 3 October 2026, Alcom inaugurated VitaNim, the Philippines' first… ([source](https://www.linkedin.com/company/alcom-pte-ltd/#post-f12cc4be3039))
 - **2026-09-06** — News: Alcom Carbon Markets: 1,100+ tonnes of CO2 permanently removed. Every tonne started as rice husk.… ([source](https://www.linkedin.com/company/alcom-pte-ltd/#post-60a3eb69c3a4))
 - **2026-05-01** — Status Moderate → Active

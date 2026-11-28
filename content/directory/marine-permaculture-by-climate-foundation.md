@@ -7,7 +7,7 @@ url: "/directory/marine-permaculture-by-climate-foundation/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
 seo_title: "Marine Permaculture by Climate Foundation: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.climatefoundation.org/"
 company_linkedin: "https://www.linkedin.com/company/climate-foundation/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Macroalgae cultivation and sinking<br><small>Grows seaweed or other algae and sinks the biomass in deep water.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.climatefoundation.org/" target="_blank" rel="noopener">https://www.climatefoundation.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/climate-foundation/" target="_blank" rel="noopener">climate-foundation</a></td></tr>
@@ -36,6 +36,7 @@ The Climate Foundation is a US-based 501(c)(3) nonprofit, founded and led by Dr.
 
 ## History
 
+- **2026-11-28** — Method set to Macroalgae cultivation and sinking ([source](https://www.climatefoundation.org/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active

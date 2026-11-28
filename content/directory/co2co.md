@@ -7,7 +7,7 @@ url: "/directory/co2co/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "CO2CO: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.co2co.earth/"
 company_linkedin: "https://www.linkedin.com/company/co2co-ltd/"
 company_country: "United Kingdom"
@@ -17,6 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
+  <tr><th>Method</th><td>Hydrothermal carbonisation<br><small>Converts wet biomass into hydrochar under pressure and heat.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.co2co.earth/" target="_blank" rel="noopener">https://www.co2co.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/co2co-ltd/" target="_blank" rel="noopener">co2co-ltd</a></td></tr>
@@ -35,6 +36,7 @@ CO2CO is a 2021 Imperial College London startup focused on atmospheric carbon di
 
 ## History
 
+- **2026-11-28** — Method set to Hydrothermal carbonisation ([source](https://www.co2co.earth/))
 - **2026-05-11** — Status Suspect → Likely Dead ([source](https://co2co.earth/))
 - **2026-05-01** — Status Moderate → Suspect ([source](https://co2co.earth/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.co2co.earth/))

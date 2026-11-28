@@ -7,7 +7,7 @@ url: "/directory/tambora/"
 pathway: "Enhanced Weathering"
 liveliness: "🔴 Likely Dead"
 seo_title: "Tambora: enhanced weathering company, Indonesia | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.tambora.asia"
 company_linkedin: "https://www.linkedin.com/company/tamboracdr/"
 company_country: "Indonesia"
@@ -17,7 +17,7 @@ company_country: "Indonesia"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>Indonesia</td></tr>
   <tr><th>Website</th><td><a href="https://www.tambora.asia" target="_blank" rel="noopener">https://www.tambora.asia</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/tamboracdr/" target="_blank" rel="noopener">tamboracdr</a></td></tr>
@@ -36,6 +36,7 @@ Tambora Carbon Removal (TCR) is an Indonesian CDR startup scaling Enhanced Rock 
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://www.tambora.asia))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.cdr.fyi/blog/this-week-in-cdr-week-17-2025))
 - **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟡 Moderate ([source](https://www.tambora.asia))
 - **2026-04-19** — Merged a duplicate entry: Tambora Carbon Removal

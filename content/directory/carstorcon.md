@@ -7,7 +7,7 @@ url: "/directory/carstorcon/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "CarStorCon: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://carstorcon.technology/en/"
 company_linkedin: "https://www.linkedin.com/company/carstorcon-technologies/"
 company_country: "Germany"
@@ -17,7 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Mineralization (Other)</td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://carstorcon.technology/en/" target="_blank" rel="noopener">https://carstorcon.technology/en/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carstorcon-technologies/" target="_blank" rel="noopener">carstorcon-technologies</a></td></tr>
@@ -36,6 +36,7 @@ CarStorCon Technologies is a company founded in 2022 in Marienhafe, Germany. Car
 
 ## History
 
+- **2026-11-28** — Method set to Biochar products ([source](https://carstorcon.technology/en/))
 - **2026-10-05** — News: CarStorCon: Neugründung der „Allianz für CO2-Entnahme im Bau“ Am 23.9. haben wir gemeinsam mit… ([source](https://www.linkedin.com/company/carstorcon-technologies/#post-169d556114da))
 - **2026-08-30** — News: CarStorCon: „Decarbonizing the Built Environment with Biochar: A Blueprint“ - das Whitepaper von ([source](https://www.linkedin.com/company/carstorcon-technologies/#post-3c105b05636a))
 - **2026-08-23** — News: CarStorCon: Gemeinsam für die CO2-Entnahme in der Schweiz: Holcim investiert in die Inkoh AG Wir… ([source](https://www.linkedin.com/company/carstorcon-technologies/#post-6cdeea8de3be))

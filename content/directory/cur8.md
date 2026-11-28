@@ -7,7 +7,7 @@ url: "/directory/cur8/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "CUR8: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://cur8.earth/"
 company_linkedin: "https://www.linkedin.com/company/cur8earth/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://cur8.earth/" target="_blank" rel="noopener">https://cur8.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cur8earth/" target="_blank" rel="noopener">cur8earth</a></td></tr>
@@ -39,6 +39,7 @@ CUR8 is an intelligence provider for the carbon removal market, positioned at th
 
 ## History
 
+- **2026-11-28** — Method set to Advisory and project development ([source](https://cur8.earth/))
 - **2026-11-15** — News: CUR8: When it comes to climate action it pays to use portfolios. A new paper in Nature Climate... ([source](https://www.linkedin.com/company/cur8earth/#post-5e123e4c5e4e))
 - **2026-11-03** — News: Driving progress, on and off the track. Congratulations to Andrea Kimi Antonelli on becoming th ([source](https://www.linkedin.com/feed/update/urn:li:share:7523324735842181121/))
 - **2026-11-03** — News: Terraton: Big news: Isometric has issued Terraton’s first carbon removal credits, from our facility ([source](https://www.linkedin.com/company/terraton/#post-7f7eb454f249))

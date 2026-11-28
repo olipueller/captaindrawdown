@@ -7,7 +7,7 @@ url: "/directory/charline/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "CharLine: biochar division, Austria | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.char-line.com/"
 company_linkedin: "https://www.linkedin.com/company/charlinegmbh/"
 company_country: "Austria"
@@ -16,6 +16,7 @@ company_country: "Austria"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Website</th><td><a href="https://www.char-line.com/" target="_blank" rel="noopener">https://www.char-line.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/charlinegmbh/" target="_blank" rel="noopener">charlinegmbh</a></td></tr>
@@ -34,6 +35,7 @@ CharLine GmbH is an Austrian biochar-products subsidiary of composting company S
 
 ## History
 
+- **2026-11-28** — Method set to Biochar products ([source](https://www.char-line.com/))
 - **2026-11-02** — News: Soil and crop responses to basalt, tephrite and lime amendments in a 16-month maize field trial ([source](https://cdrxiv.org/preprint/577))
 - **2026-08-15** — Status Moderate → Active ([source](registry_activity))
 - **2026-07-21** — News: Integrating experiments and models to unravel interactions between soil organic matter and enhanced ([source](https://cdrxiv.org/preprint/473))

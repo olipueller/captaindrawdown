@@ -4,10 +4,10 @@ layout: "single"
 type: "directory"
 description: "Sinks compressed sugarcane bagasse bales into the anoxic, hypersaline Orca Basin in the Gulf of Mexico, where oxygen-free conditions are expected to preserve the biomass and lock in its carbon for…"
 url: "/directory/carboniferous/"
-pathway: "Ocean CDR"
+pathway: "Biomass Burial"
 liveliness: "🟢 Active"
-seo_title: "Carboniferous: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+seo_title: "Carboniferous: biomass burial company, United States | Captain Drawdown"
+lastmod: "2026-11-28"
 company_url: "https://www.carboniferous.co/"
 company_linkedin: "https://www.linkedin.com/company/carboniferous/"
 company_country: "United States"
@@ -15,9 +15,9 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Ocean CDR</td></tr>
-  <tr><th>Secondary pathways</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>Marine CDR (Other)</td></tr>
+  <tr><th>Pathway</th><td>Biomass Burial</td></tr>
+  <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
+  <tr><th>Method</th><td>Biomass sinking at sea<br><small>Sinks terrestrial biomass or crop residues in deep or oxygen-free water.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.carboniferous.co/" target="_blank" rel="noopener">https://www.carboniferous.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carboniferous/" target="_blank" rel="noopener">carboniferous</a></td></tr>
@@ -36,6 +36,7 @@ Carboniferous places densified crop byproducts (biomass) in the hypersaline and 
 
 ## History
 
+- **2026-11-28** — Pathway changed from Ocean CDR to Biomass Burial; Method set to Biomass sinking at sea ([source](https://www.carboniferous.co/))
 - **2026-08-30** — News: Carboniferous: Huge news: After close coordination with the Environmental Protection Agency and two ([source](https://www.linkedin.com/company/carboniferous/#post-4e7cdd3c2d04))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://oceanvisions.org/launchpad/carboniferous-inc/))
 - **2026-08-01** — News: Carboniferous: Sharing progress on our EPA permit. You can enter comments related to this narrow… ([source](https://www.linkedin.com/company/carboniferous/#post-2ef30f42c019))

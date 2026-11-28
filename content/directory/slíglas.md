@@ -7,7 +7,7 @@ url: "/directory/slíglas/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Slíglas: biochar company, Ireland | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://sliglas.com/"
 company_linkedin: "https://www.linkedin.com/company/sliglas/"
 company_country: "Ireland"
@@ -16,6 +16,7 @@ company_country: "Ireland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Ireland</td></tr>
   <tr><th>Website</th><td><a href="https://sliglas.com/" target="_blank" rel="noopener">https://sliglas.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sliglas/" target="_blank" rel="noopener">sliglas</a></td></tr>
@@ -34,6 +35,7 @@ Slíglas is an Irish biochar startup based in Sligo, founded in 2024 by Paul McG
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://sliglas.com/))
 - **2026-10-15** — Status Suspect → Active ([source](https://irishtechnews.ie/regional-winners-intertradeirelands-seedcorn/))
 - **2026-09-23** — News: Slíglas: A busy summer at Slíglas validating our technological approach with our second… ([source](https://www.linkedin.com/company/sliglas/#post-fb2e16d1e9a1))
 - **2026-09-15** — Status Active → Suspect ([source](https://irishtechnews.ie/regional-winners-intertradeirelands-seedcorn/))

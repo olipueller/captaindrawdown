@@ -7,12 +7,13 @@ url: "/directory/mafix/"
 pathway: "Enhanced Weathering"
 liveliness: "🟡 Moderate"
 seo_title: "Mafix: enhanced weathering company | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 ---
 
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>Unknown</td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>CDR Focus</th><td>supplier</td></tr>
@@ -26,6 +27,7 @@ Mafix is an early-stage enhanced rock weathering startup. It treats silicate roc
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://agfundernews.com/mafix-raises-5-4m-to-activate-silicate-rock-into-climate-smart-fertilizer))
 - **2026-11-16** — Classified as Enhanced Weathering, review needed, 🟡 Moderate

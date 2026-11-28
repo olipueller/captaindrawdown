@@ -7,7 +7,7 @@ url: "/directory/ecm-environmental-commodities-marketplace/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "ECM | Environmental Commodities Marketplace: CDR enabling technology, Turkey | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.erguvan.co/"
 company_linkedin: "https://www.linkedin.com/company/erguvan/"
 company_country: "Turkey"
@@ -16,7 +16,7 @@ company_country: "Turkey"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Turkey</td></tr>
   <tr><th>Website</th><td><a href="https://www.erguvan.co/" target="_blank" rel="noopener">https://www.erguvan.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/erguvan/" target="_blank" rel="noopener">erguvan</a></td></tr>
@@ -35,6 +35,7 @@ ECM (Environmental Commodities Marketplace) is the flagship platform of Erguvan,
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.erguvan.co/))
 - **2026-08-21** — News: ECM | Environmental Commodities Marketplace: EUA dropped to EUR 66.65 on March 20 — an 11-month low ([source](https://www.linkedin.com/company/erguvan/#post-783e7a863991))
 - **2026-04-19** — Merged a duplicate entry: Erguvan
 - **2026-04-19** — Status Moderate → Active

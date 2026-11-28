@@ -7,7 +7,7 @@ url: "/directory/križevci-produkt/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "KRIŽEVCI-PRODUKT: biochar as a side business, Croatia | Captain Drawdown"
-lastmod: "2026-11-08"
+lastmod: "2026-11-28"
 company_url: "https://www.krizevci-produkt.hr/en/"
 company_linkedin: "https://www.linkedin.com/company/kri%C5%BEevci-produkt-d-o-o/"
 company_country: "Croatia"
@@ -16,6 +16,7 @@ company_country: "Croatia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Croatia</td></tr>
   <tr><th>Website</th><td><a href="https://www.krizevci-produkt.hr/en/" target="_blank" rel="noopener">https://www.krizevci-produkt.hr/en/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/kri%C5%BEevci-produkt-d-o-o/" target="_blank" rel="noopener">kri%C5%BEevci-produkt-d-o-o</a></td></tr>
@@ -34,6 +35,7 @@ KRIŽEVCI-PRODUKT d.o.o. is a small Croatian company founded in 1992 in Križevc
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.krizevci-produkt.hr/en/))
 - **2026-11-08** — review 2026-11-08 (Dirk's HR/EE check): cdr_focus review_needed -> side_business; country_code HR. Charcoal producer in Križevci since 1995… ([source](https://www.krizevci-produkt.hr/en/))
 - **2026-09-15** — Status Likely Dead → Active ([source](https://tracxn.com/d/companies/krizevci-produkt/__Jm5DH3d_0sgsXy-jP5hjmpS3XJG7zwd_DoERGrsiyDE))
 - **2026-06-15** — Status Active → Likely Dead ([source](https://tracxn.com/d/companies/krizevci-produkt/__Jm5DH3d_0sgsXy-jP5hjmpS3XJG7zwd_DoERGrsiyDE))

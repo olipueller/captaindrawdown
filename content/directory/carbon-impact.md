@@ -7,7 +7,7 @@ url: "/directory/carbon-impact/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Carbon Impact: BECCS company, France | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.carbon-impact.net/"
 company_linkedin: "https://www.linkedin.com/company/carbon-impact-france/"
 company_country: "France"
@@ -16,6 +16,7 @@ company_country: "France"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbon-impact.net/" target="_blank" rel="noopener">https://www.carbon-impact.net/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-impact-france/" target="_blank" rel="noopener">carbon-impact-france</a></td></tr>
@@ -34,6 +35,7 @@ Carbon Impact is a French carbon removal project developer, co-founded by energy
 
 ## History
 
+- **2026-11-28** — Method set to Capture technology and project development ([source](https://www.carbon-impact.net/))
 - **2026-11-16** — News: Truecoco Ghana: We are pleased to announce that Truecoco Ghana, Tikobo One has been assigned a... ([source](https://www.linkedin.com/company/truecoco-ghana-ltd/#post-7443e0f8705d))
 - **2026-10-15** — News: Truecoco Ghana: We are pleased to announce that Truecoco Ghana, Tikobo One has been assigned a… ([source](https://www.linkedin.com/company/truecoco-ghana-ltd/#post-2eba577641a0))
 - **2026-09-15** — News: BELOW2 Inc.: BELOW2 has published version 2.0 of the BELOW2 Standard and opened it for public… ([source](https://www.linkedin.com/company/below2/#post-69959f977fd5))
@@ -63,7 +65,6 @@ Carbon Impact is a French carbon removal project developer, co-founded by energy
 - **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.carbon-impact.net/monetise-co2/))
 - **2026-04-19** — Status Moderate → Likely Dead ([source](https://www.carbon-impact.net/))
 - **2026-04-19** — Classified as BECCS, supplier, 🟡 Moderate ([source](https://www.carbon-impact.net/monetise-co2/))
-- **2026-04-18** — Classified as BECCS, supplier, 🟡 Moderate ([source](https://www.carbon-impact.net/))
 
 ---
 

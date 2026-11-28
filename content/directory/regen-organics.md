@@ -7,7 +7,7 @@ url: "/directory/regen-organics/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Regen Organics: biochar as a side business, Kenya | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.regenorganics.co/"
 company_linkedin: "https://www.linkedin.com/company/regenorganics/"
 company_country: "Kenya"
@@ -17,6 +17,7 @@ company_country: "Kenya"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Kenya</td></tr>
   <tr><th>Website</th><td><a href="https://www.regenorganics.co/" target="_blank" rel="noopener">https://www.regenorganics.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/regenorganics/" target="_blank" rel="noopener">regenorganics</a></td></tr>
@@ -35,6 +36,7 @@ Regen Organics is a Nairobi-based social venture and founding member of The Sane
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.regenorganics.co/))
 - **2026-09-15** — Status Suspect → Active ([source](https://www.regenorganics.co/))
 - **2026-06-15** — Status Active → Suspect ([source](https://www.regenorganics.co/))
 - **2026-05-01** — Status Suspect → Active ([source](https://www.regenorganics.co/))

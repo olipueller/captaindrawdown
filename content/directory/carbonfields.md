@@ -7,7 +7,7 @@ url: "/directory/carbonfields/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "CarbonFields: biochar company, Spain | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonfields.earth/"
 company_linkedin: "https://www.linkedin.com/company/carbon-fields/"
 company_country: "Spain"
@@ -16,6 +16,7 @@ company_country: "Spain"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonfields.earth/" target="_blank" rel="noopener">https://www.carbonfields.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-fields/" target="_blank" rel="noopener">carbon-fields</a></td></tr>
@@ -34,6 +35,7 @@ Carbon Fields is a Madrid-based biochar company that transforms biomass waste in
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.carbonfields.earth/))
 - **2026-08-24** — News: CarbonFields: Menorca acaba de anunciar un proyecto que, aunque no sea gigantesco, me parece… ([source](https://www.linkedin.com/company/carbon-fields/#post-eec7b76068d3))
 - **2026-07-26** — News: CarbonFields: After years of hard work, we are so proud to announce the launch of CARBON-4-LIFE… ([source](https://www.linkedin.com/company/carbon-fields/#post-b6a8f9aef9ca))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.carbonfields.earth/))

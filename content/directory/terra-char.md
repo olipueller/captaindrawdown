@@ -7,7 +7,7 @@ url: "/directory/terra-char/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Terra Char: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.terra-char.com/"
 company_linkedin: "https://www.linkedin.com/company/terra-char/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.terra-char.com/" target="_blank" rel="noopener">https://www.terra-char.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/terra-char/" target="_blank" rel="noopener">terra-char</a></td></tr>
@@ -34,6 +35,7 @@ Terra Char is the registered brand of BioEnergy Innovations Global, Inc., a Colu
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.terra-char.com/))
 - **2026-09-15** — Status Moderate → Active
 - **2026-08-31** — News: Terra Char: New from our backyard: the University of Missouri just landed a $960,000 USDA grant… ([source](https://www.linkedin.com/company/terra-char/#post-5420bd42e321))
 - **2026-08-15** — News: Terra Char: Peer-reviewed and confirmed: a University of Missouri-led study found biochar… ([source](https://www.linkedin.com/company/terra-char/#post-dcaf1ec9c451))

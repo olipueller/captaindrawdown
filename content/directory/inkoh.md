@@ -7,7 +7,7 @@ url: "/directory/inkoh/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Inkoh: biochar division, Switzerland | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://inkoh.swiss/"
 company_linkedin: "https://www.linkedin.com/company/inkoh-biochar-and-beyond/"
 company_country: "Switzerland"
@@ -16,6 +16,7 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://inkoh.swiss/" target="_blank" rel="noopener">https://inkoh.swiss/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/inkoh-biochar-and-beyond/" target="_blank" rel="noopener">inkoh-biochar-and-beyond</a></td></tr>
@@ -34,6 +35,7 @@ Inkoh AG is a Swiss biochar producer headquartered in Maienfeld, Graubünden, an
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://inkoh.swiss/))
 - **2026-10-13** — News: Inkoh: Fifth site, different equipment manufacturers, same software stack Inkoh opened Landquart… ([source](https://www.linkedin.com/company/inkoh-biochar-and-beyond/#post-04a6f1b63e4e))
 - **2026-10-11** — News: Cula: Fifth site, different equipment manufacturers, same software stack Inkoh opened Landquart… ([source](https://www.linkedin.com/company/cula-technologies/#post-01ddd67b2dca))
 - **2026-10-06** — News: Inkoh Opens New Biochar HQ In Switzerland, Supported By Cula & Next Generation Elements Tech ([source](https://carbonherald.com/inkoh-opens-new-biochar-hq-in-switzerland-supported-by-cula-next-generation-elements-tech/?utm_source=rss&utm_medium=rss&utm_campaign=inkoh-opens-new-biochar-hq-in-switzerland-supported-by-cula-next-generation-elements-tech))

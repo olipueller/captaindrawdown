@@ -7,7 +7,7 @@ url: "/directory/bella-biochar-corp/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Bella Biochar Corp: biochar company, Canada | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://bellabiochar.com/"
 company_linkedin: "https://www.linkedin.com/company/bella-biochar-corporation/"
 company_country: "Canada"
@@ -16,6 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://bellabiochar.com/" target="_blank" rel="noopener">https://bellabiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bella-biochar-corporation/" target="_blank" rel="noopener">bella-biochar-corporation</a></td></tr>
@@ -43,6 +44,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://bellabiochar.com/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://link.springer.com/article/10.1007/s42773-024-00366-7))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://bellabiochar.com/))
 - **2026-04-19** — Merged a duplicate entry: Bella Biochar

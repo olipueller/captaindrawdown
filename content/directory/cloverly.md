@@ -7,7 +7,7 @@ url: "/directory/cloverly/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Cloverly: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.cloverly.com/"
 company_linkedin: "https://www.linkedin.com/company/cloverly/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.cloverly.com/" target="_blank" rel="noopener">https://www.cloverly.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cloverly/" target="_blank" rel="noopener">cloverly</a></td></tr>
@@ -35,6 +35,7 @@ Cloverly is an Atlanta-based carbon credit marketplace and software platform fou
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.cloverly.com/))
 - **2026-08-15** — Status Moderate → Active
 - **2026-07-29** — News: Cloverly: We are pleased to announce that the US SecondCropâ¢ Project has been assigned a Sylvera… ([source](https://www.linkedin.com/company/cloverly/#post-c3d3e540d467))
 - **2026-07-22** — News: Cloverly: We are pleased to announce that the US SecondCropTM Project has been assigned a Sylvera… ([source](https://www.linkedin.com/company/cloverly/#post-9bd8e7bd4c8e))

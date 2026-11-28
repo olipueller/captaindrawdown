@@ -7,7 +7,7 @@ url: "/directory/rewind/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "Rewind: biomass burial company, Israel | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.rewind.earth/"
 company_linkedin: "https://www.linkedin.com/company/rewindearth/"
 company_country: "Israel"
@@ -17,7 +17,7 @@ company_country: "Israel"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
   <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Marine CDR (Other)</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
   <tr><th>Country</th><td>Israel</td></tr>
   <tr><th>Website</th><td><a href="https://www.rewind.earth/" target="_blank" rel="noopener">https://www.rewind.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/rewindearth/" target="_blank" rel="noopener">rewindearth</a></td></tr>
@@ -45,6 +45,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biomass burial on land ([source](https://www.rewind.earth/))
 - **2026-09-06** — News: Rewind.earth: We are excited to be attending Carbon Unbound East Coast in NYC next week! Meet… ([source](https://www.linkedin.com/company/rewindearth/#post-89bfab280b61))
 - **2026-08-22** — News: Rewind.earth: SBTi released V2.0 of their net-zero standard. Most of the conversation has been… ([source](https://www.linkedin.com/company/rewindearth/#post-a8cc88f1b060))
 - **2026-08-17** — News: The feasibility loop is the killer. Deeper overshoot means degraded soils, stressed forests, and… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mtbkvzsmky2u))

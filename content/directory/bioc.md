@@ -7,7 +7,7 @@ url: "/directory/bioc/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "BioC: biochar company, Singapore | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://bio-c.com/"
 company_linkedin: "https://www.linkedin.com/company/bioc-global/"
 company_country: "Singapore"
@@ -17,6 +17,7 @@ company_country: "Singapore"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
   <tr><th>Website</th><td><a href="https://bio-c.com/" target="_blank" rel="noopener">https://bio-c.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bioc-global/" target="_blank" rel="noopener">bioc-global</a></td></tr>
@@ -35,6 +36,7 @@ BioC is a Singapore-based biochar carbon removal supplier that operates PyroCCS 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://bio-c.com/))
 - **2026-08-01** — News: Ibero Massa Florestal, S.A.: Novo artigo científico publicado pela equipa de I&amp;D da Ibero Massa ([source](https://www.linkedin.com/company/imflorestal/#post-3a5156800d05))
 - **2026-07-30** — News: Meva Energy AB: How IKEA’s furniture waste is becoming biochar At this year’s Biochar Summit… ([source](https://www.linkedin.com/company/meva-energy/#post-edc5b0d7ba7a))
 - **2026-07-25** — News: Ibero Massa Florestal: Novo artigo científico publicado pela equipa de I&amp;D da Ibero Massa… ([source](https://www.linkedin.com/company/imflorestal/#post-eabb17791263))

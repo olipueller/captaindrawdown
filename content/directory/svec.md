@@ -7,7 +7,7 @@ url: "/directory/svec/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "SVEC: biochar company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://scottsvalleyenergycompany.com/"
 company_linkedin: "https://www.linkedin.com/company/microsoft-learn-student-club-svec/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://scottsvalleyenergycompany.com/" target="_blank" rel="noopener">https://scottsvalleyenergycompany.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/microsoft-learn-student-club-svec/" target="_blank" rel="noopener">microsoft-learn-student-club-svec</a></td></tr>
@@ -35,6 +36,7 @@ Scotts Valley Energy Corporation (SVEC), a tribal enterprise of the Scotts Valle
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://scottsvalleyenergycompany.com/))
 - **2026-10-15** — Status Moderate → Active ([source](N/A))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://scottsvalleyenergycompany.com/))
 - **2026-04-19** — Status Likely Dead → Moderate ([source](N/A))

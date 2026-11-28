@@ -7,7 +7,7 @@ url: "/directory/carbon-removal-alliance/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Carbon Removal Alliance: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-10"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonremovalalliance.org/"
 company_linkedin: "https://www.linkedin.com/company/carbon-removal-alliance/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonremovalalliance.org/" target="_blank" rel="noopener">https://www.carbonremovalalliance.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-removal-alliance/" target="_blank" rel="noopener">carbon-removal-alliance</a></td></tr>
@@ -35,6 +35,7 @@ Carbon Removal Alliance (CRA) is a US-based policy advocacy coalition founded in
 
 ## History
 
+- **2026-11-28** — Method set to Research and field building ([source](https://www.carbonremovalalliance.org/))
 - **2026-11-10** — News: Carbon Removal Alliance: We’re thrilled that the Carbon Removal Institute, the 501(c)(3) arm of… ([source](https://www.linkedin.com/company/carbon-removal-alliance/#post-2971fb9d4aea))
 - **2026-11-05** — News: Carbon Removal Alliance: US CDR Industry Ready To Deliver Jobs And Innovation After Midterm... ([source](https://carbonherald.com/carbon-removal-alliance-us-cdr-industry-ready-to-deliver-jobs-and-innovation-after-midterm-elections/?utm_source=rss&utm_medium=rss&utm_campaign=carbon-removal-alliance-us-cdr-industry-ready-to-deliver-jobs-and-innovation-after-midterm-elections))
 - **2026-10-10** — News: Carbon Removal Alliance: BIG News! Today Terradot and Google are announcing the world’s first… ([source](https://www.linkedin.com/company/carbon-removal-alliance/#post-271059d94826))

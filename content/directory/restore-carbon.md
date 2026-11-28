@@ -7,7 +7,7 @@ url: "/directory/restore-carbon/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "Restore Carbon: biomass burial company, Netherlands | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://restorecarbon.eu/"
 company_linkedin: "https://www.linkedin.com/company/re-store-carbon/"
 company_country: "Netherlands"
@@ -17,7 +17,7 @@ company_country: "Netherlands"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://restorecarbon.eu/" target="_blank" rel="noopener">https://restorecarbon.eu/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/re-store-carbon/" target="_blank" rel="noopener">re-store-carbon</a></td></tr>
@@ -36,6 +36,7 @@ Restore Carbon is a Netherlands-based CDR startup developing a patented peatland
 
 ## History
 
+- **2026-11-28** — Method set to Biomass burial on land ([source](https://restorecarbon.eu/))
 - **2026-11-15** — Status Moderate → Active
 - **2026-10-18** — News: Weathering-derived calcium supports carbon storage in grassland soils ([source](https://doi.org/10.1038/s43247-026-04142-2))
 - **2026-04-19** — Classified as Biomass Burial, supplier, 🟡 Moderate ([source](https://restorecarbon.eu/))

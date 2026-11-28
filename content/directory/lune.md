@@ -7,7 +7,7 @@ url: "/directory/lune/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Lune: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://lune.co/"
 company_linkedin: "https://www.linkedin.com/company/lune-climate/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://lune.co/" target="_blank" rel="noopener">https://lune.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/lune-climate/" target="_blank" rel="noopener">lune-climate</a></td></tr>
@@ -35,6 +35,7 @@ Lune (Lune Climate Ltd) is a London-based climate API and platform that helps bu
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://lune.co/))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://lune.co/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/lune))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/marketplace/lune))

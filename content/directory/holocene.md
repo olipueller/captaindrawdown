@@ -7,7 +7,7 @@ url: "/directory/holocene/"
 pathway: "DAC"
 liveliness: "🟡 Moderate"
 seo_title: "Holocene: direct air capture division, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://theholocene.co/"
 company_linkedin: "https://www.linkedin.com/company/holocene-climate/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Liquid solvent<br><small>Air contacts a liquid (hydroxide or amino-acid solution) that binds CO2; heat regenerates the liquid.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://theholocene.co/" target="_blank" rel="noopener">https://theholocene.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/holocene-climate/" target="_blank" rel="noopener">holocene-climate</a></td></tr>
@@ -35,6 +35,7 @@ Holocene Climate Corporation is a Knoxville, Tennessee DAC startup founded in 20
 
 ## History
 
+- **2026-11-28** — Method set to Liquid solvent ([source](https://theholocene.co/))
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active
 - **2026-05-01** — Status Active → Moderate

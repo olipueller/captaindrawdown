@@ -7,7 +7,7 @@ url: "/directory/carba/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Carba: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://carba.com/"
 company_linkedin: "https://www.linkedin.com/company/carbainc/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://carba.com/" target="_blank" rel="noopener">https://carba.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbainc/" target="_blank" rel="noopener">carbainc</a></td></tr>
@@ -49,6 +49,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://carba.com/))
 - **2026-11-10** — News: Carba: Great news to share for the Carba team! Carba earned the largest allocation in Milkywire's... ([source](https://www.linkedin.com/company/carbainc/#post-e128652c81e3))
 - **2026-11-01** — News: U.S. Bank ↔ Carba — biochar ([source](https://carbonherald.com/u-s-bank-makes-its-first-cdr-investment-backing-carbas-biochar-approach))
 - **2026-10-10** — News: Carba: Great news to share for the Carba team! Carba earned the largest allocation in Milkywire's… ([source](https://www.linkedin.com/company/carbainc/#post-2089ebb73691))

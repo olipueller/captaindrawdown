@@ -7,7 +7,7 @@ url: "/directory/transformando-la-zoca-en-biochar/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Transformando la Zoca en Biochar.: biochar as a side business, Colombia | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://biodiversal.odoo.com/en"
 company_country: "Colombia"
 ---
@@ -15,7 +15,7 @@ company_country: "Colombia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Colombia</td></tr>
   <tr><th>Website</th><td><a href="https://biodiversal.odoo.com/en" target="_blank" rel="noopener">https://biodiversal.odoo.com/en</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -33,6 +33,7 @@ company_country: "Colombia"
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://biodiversal.odoo.com/en))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://sdgs.un.org/partnerships/transformando-la-zoca-en-biochar-community-led-coffee-residue-biochar-climate-soil))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate

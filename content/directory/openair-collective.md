@@ -7,7 +7,7 @@ url: "/directory/openair-collective/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "OpenAir Collective: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://openaircollective.cc/"
 company_linkedin: "https://www.linkedin.com/company/openair-collective/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://openaircollective.cc/" target="_blank" rel="noopener">https://openaircollective.cc/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/openair-collective/" target="_blank" rel="noopener">openair-collective</a></td></tr>
@@ -35,6 +35,7 @@ OpenAir Collective is a distributed global volunteer network advancing carbon di
 
 ## History
 
+- **2026-11-28** — Method set to Research and field building ([source](https://openaircollective.cc/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active

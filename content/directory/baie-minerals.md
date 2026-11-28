@@ -7,7 +7,7 @@ url: "/directory/baie-minerals/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "BAIE Minerals: mineralization company, Canada | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.baieminerals.com/"
 company_linkedin: "https://www.linkedin.com/company/baie-minerals-inc/"
 company_country: "Canada"
@@ -16,7 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Mineralization (Other)</td></tr>
+  <tr><th>Method</th><td>Carbonation of waste and tailings<br><small>Reacts CO2 with industrial residues, slags, ashes or mine tailings in a plant or heap.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.baieminerals.com/" target="_blank" rel="noopener">https://www.baieminerals.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/baie-minerals-inc/" target="_blank" rel="noopener">baie-minerals-inc</a></td></tr>
@@ -35,6 +35,9 @@ BAIE Minerals is a Canadian startup based in Baie Verte, Newfoundland (with a Ca
 
 ## History
 
+- **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://www.baieminerals.com/))
+- **2026-11-26** — News: BAIE Minerals: We are pleased to announce that Baie Minerals Inc/BAIE Technologies Inc.… ([source](https://www.linkedin.com/company/baie-minerals-inc/#post-094a31da4ed0))
+- **2026-11-21** — News: Isometric: 14 projects from developers certified by Isometric have been selected to supply carbon... ([source](https://www.linkedin.com/company/exponential-hq/#post-6e07c8396890))
 - **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.baieminerals.com/))
 - **2026-04-18** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.baieminerals.com/))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))

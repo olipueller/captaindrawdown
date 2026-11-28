@@ -7,7 +7,7 @@ url: "/directory/atoa-carbon/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "ATOA Carbon: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://atoacarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/atoa-carbon/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://atoacarbon.com/" target="_blank" rel="noopener">https://atoacarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/atoa-carbon/" target="_blank" rel="noopener">atoa-carbon</a></td></tr>
@@ -35,6 +35,7 @@ ATOA Carbon is a US-based carbon markets consultancy and project developer that 
 
 ## History
 
+- **2026-11-28** — Method set to Advisory and project development ([source](https://atoacarbon.com/))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://atoacarbon.com/))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/atoa-carbon))
 

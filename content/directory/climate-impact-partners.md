@@ -7,7 +7,7 @@ url: "/directory/climate-impact-partners/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Climate Impact Partners: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-03"
+lastmod: "2026-11-28"
 company_url: "https://www.climateimpact.com"
 company_linkedin: "https://www.linkedin.com/company/climate-impact-partners/"
 company_country: "United Kingdom"
@@ -17,6 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.climateimpact.com" target="_blank" rel="noopener">https://www.climateimpact.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/climate-impact-partners/" target="_blank" rel="noopener">climate-impact-partners</a></td></tr>
@@ -35,6 +36,7 @@ Climate Impact Partners is a UK/US-based voluntary carbon market specialist form
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.climateimpact.com))
 - **2026-11-03** — News: Terraton: Big news: Isometric has issued Terraton’s first carbon removal credits, from our facility ([source](https://www.linkedin.com/company/terraton/#post-7f7eb454f249))
 - **2026-10-22** — News: Climate Impact Partners: Big news: Isometric has issued Terraton’s first carbon removal credits… ([source](https://www.linkedin.com/company/climate-impact-partners/#post-1aafc5e850aa))
 - **2026-10-21** — News: Terraton Issues First Carbon Removal Credits from Agricultural Waste, Signs Agreements with… ([source](https://www.usatoday.com/press-release/story/51596/terraton-issues-first-carbon-removal-credits-from-agricultural-waste-signs-agreements-with-climeworks-solutions-climate-impact-partners-carbonfuture-cur8-and-terraset/))

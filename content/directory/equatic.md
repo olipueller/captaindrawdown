@@ -7,7 +7,7 @@ url: "/directory/equatic/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
 seo_title: "Equatic: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.equatic.tech/"
 company_linkedin: "https://www.linkedin.com/company/equatic-tech/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Liquid Solvent)</td></tr>
+  <tr><th>Method</th><td>Direct ocean removal<br><small>Strips CO2 from seawater, mostly by electrochemistry, so the water takes up CO2 from the air again.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.equatic.tech/" target="_blank" rel="noopener">https://www.equatic.tech/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/equatic-tech/" target="_blank" rel="noopener">equatic-tech</a></td></tr>
@@ -40,6 +40,7 @@ Equatic is a carbon removal company combining carbon dioxide removal and green h
 
 ## History
 
+- **2026-11-28** — Method set to Direct ocean removal ([source](https://www.equatic.tech/))
 - **2026-11-02** — News: Equatic: Equatic's Singapore demonstration plant, Equatic-1, has been endorsed as a UN Ocean Decade ([source](https://www.linkedin.com/company/equatic-tech/#post-8c1b62fb1374))
 - **2026-08-28** — News: Equatic: Equatic's Singapore demonstration plant, Equatic-1, has been endorsed as a UN Ocean Decade ([source](https://www.linkedin.com/company/equatic-tech/#post-8b65d23acaa0))
 - **2026-07-23** — News: Equatic: Equatic's Singapore demonstration plant, Equatic-1, has been endorsed as a UN Ocean Decade ([source](https://www.linkedin.com/company/equatic-tech/#post-c0e080253003))

@@ -7,7 +7,7 @@ url: "/directory/carbonzero/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "CarbonZero: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://carbonzero.eco/"
 company_linkedin: "https://www.linkedin.com/company/carbonzero-eco/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://carbonzero.eco/" target="_blank" rel="noopener">https://carbonzero.eco/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonzero-eco/" target="_blank" rel="noopener">carbonzero-eco</a></td></tr>
@@ -43,6 +44,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://carbonzero.eco/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.prnewswire.com/news-releases/carbonzeroeco-unveils-first-biochar-production-plant-and-announces-major-carbon-credit-deal-with-climeworks-302632929.html))
 - **2026-04-19** — Merged a duplicate entry: CarbonZero.eco
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbonzero.eco/))

@@ -7,14 +7,14 @@ url: "/directory/catharos/"
 pathway: "DAC"
 liveliness: "🟡 Moderate"
 seo_title: "Catharos: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_country: "United States"
 ---
 
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>CDR Focus</th><td>supplier</td></tr>
@@ -28,6 +28,7 @@ Catheros (seeded as "Catharos") is a direct air capture startup spun out of the 
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical
 - **2026-11-16** — Classified as DAC, supplier, 🟡 Moderate ([source](https://sustainability-accelerator.stanford.edu/project/breaking-energy-barrier-novel-chemistry-could-unlock-direct-air-capture-scale))
 - **2026-11-16** — Added to the directory ([source](https://www.cdr.fyi/supplier/catharos))
 

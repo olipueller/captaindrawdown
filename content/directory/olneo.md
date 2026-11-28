@@ -7,7 +7,7 @@ url: "/directory/olneo/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "OLNEO: biochar company, France | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.olneo.green/"
 company_linkedin: "https://www.linkedin.com/company/olneo-%E2%80%A2-biochar-carbone/"
 company_country: "France"
@@ -16,6 +16,7 @@ company_country: "France"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.olneo.green/" target="_blank" rel="noopener">https://www.olneo.green/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/olneo-%E2%80%A2-biochar-carbone/" target="_blank" rel="noopener">olneo-%E2%80%A2-biochar-carbone</a></td></tr>
@@ -34,6 +35,7 @@ OLNEO is a Paris-based climate deeptech startup developing biochar carbon remova
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.olneo.green/))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://www.instagram.com/olneo_green/))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://www.instagram.com/olneo_green/))
 - **2026-07-27** — News: OLNEO: Annonce Officielle – OLNEO entre dans une nouvelle dimension Depuis notre création, nous… ([source](https://www.linkedin.com/company/olneo-%e2%80%a2-biochar-carbone/#post-b97a2207e05c))

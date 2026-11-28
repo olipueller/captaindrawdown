@@ -7,7 +7,7 @@ url: "/directory/envirapac/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "EnviraPAC: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://envira-pac.com/"
 company_linkedin: "https://www.linkedin.com/company/envirapac-monticello-llc/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://envira-pac.com/" target="_blank" rel="noopener">https://envira-pac.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/envirapac-monticello-llc/" target="_blank" rel="noopener">envirapac-monticello-llc</a></td></tr>
@@ -32,6 +33,7 @@ EnviraPAC Monticello LLC is a biochar maker in Monticello, Arkansas, founded aro
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://envira-pac.com/))
 - **2026-11-16** — Status Moderate → Active ([source](https://envira-pac.com/))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.linkedin.com/company/envirapac-monticello-llc))
 - **2026-11-16** — Reactivated: website reachable again

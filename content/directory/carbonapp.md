@@ -7,7 +7,7 @@ url: "/directory/carbonapp/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Carbonapp: CDR enabling technology, France | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonapp.fr/"
 company_linkedin: "https://www.linkedin.com/company/carbonapp-fr/"
 company_country: "France"
@@ -17,7 +17,7 @@ company_country: "France"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Afforestation</td></tr>
-  <tr><th>Method</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonapp.fr/" target="_blank" rel="noopener">https://www.carbonapp.fr/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonapp-fr/" target="_blank" rel="noopener">carbonapp-fr</a></td></tr>
@@ -46,6 +46,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.carbonapp.fr/))
 - **2026-09-06** — News: CarbonConnect: ð¬ Dans le cadre de la dÃ©marche de contribution carbone volontaire du Festival de ([source](https://www.linkedin.com/company/hempconnecthamburg/#post-f4b86980a60b))
 - **2026-08-27** — News: Carbonapp: We issued our 500,000th carbon credit in July. It's been three and a half years since we ([source](https://www.linkedin.com/company/carbonapp-fr/#post-48f56ecd54ab))
 - **2026-08-13** — News: Carbonapp: Le projet de reconditionnement de matériel IT porté par Largo vient d'émettre pour la… ([source](https://www.linkedin.com/company/carbonapp-fr/#post-8881a34b4bdf))

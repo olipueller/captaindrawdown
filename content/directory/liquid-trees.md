@@ -7,7 +7,7 @@ url: "/directory/liquid-trees/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
 seo_title: "Liquid Trees: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-09-27"
+lastmod: "2026-11-28"
 company_url: "https://www.liquidtrees.org/"
 company_linkedin: "https://www.linkedin.com/company/liquidtrees/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Ocean Fertilization</td></tr>
+  <tr><th>Method</th><td>Ocean fertilisation<br><small>Adds nutrients such as iron so that plankton growth carries carbon to depth.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.liquidtrees.org/" target="_blank" rel="noopener">https://www.liquidtrees.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/liquidtrees/" target="_blank" rel="noopener">liquidtrees</a></td></tr>
@@ -40,6 +40,7 @@ Liquid Trees is a seed-stage CDR company founded in 2022 by Daniel Neetzel, head
 
 ## History
 
+- **2026-11-28** — Method set to Ocean fertilisation ([source](https://www.liquidtrees.org/))
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://www.liquidtrees.org/))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
 

@@ -7,7 +7,7 @@ url: "/directory/clean-energy-systems/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Clean Energy Systems: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.cleanenergysystems.com/"
 company_linkedin: "https://www.linkedin.com/company/parimal-clean-energy-systems/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.cleanenergysystems.com/" target="_blank" rel="noopener">https://www.cleanenergysystems.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/parimal-clean-energy-systems/" target="_blank" rel="noopener">parimal-clean-energy-systems</a></td></tr>
@@ -35,6 +36,7 @@ Clean Energy Systems develops patented oxy-fuel combustion systems derived from 
 
 ## History
 
+- **2026-11-28** — Method set to Capture technology and project development ([source](https://www.cleanenergysystems.com/))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://globalenergynetwork.net/news-item/schlumberger-new-energy-chevron-and-microsoft-develop-bioenergy-project/))
 - **2026-07-24** — News: Clean Energy Systems: ZEUS Agreement Signed at Energy Asia 2025, Accelerating Pathway to… ([source](https://www.linkedin.com/company/clean-energy-systems-inc./#post-ff04be7e8dda))
 - **2026-06-15** — Status Active → Likely Dead ([source](https://globalenergynetwork.net/news-item/schlumberger-new-energy-chevron-and-microsoft-develop-bioenergy-project/))

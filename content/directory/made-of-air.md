@@ -7,7 +7,7 @@ url: "/directory/made-of-air/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Made of Air: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.madeofair.com/"
 company_linkedin: "https://www.linkedin.com/company/made-of-air/"
 company_country: "Germany"
@@ -17,7 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.madeofair.com/" target="_blank" rel="noopener">https://www.madeofair.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/made-of-air/" target="_blank" rel="noopener">made-of-air</a></td></tr>
@@ -36,6 +36,7 @@ Made of Air is a Berlin-based carbon-negative materials company, founded in 2016
 
 ## History
 
+- **2026-11-28** — Method set to Biochar products ([source](https://www.madeofair.com/))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://www.materially.eu/en/made-of-air-2/))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://www.materially.eu/en/made-of-air-2/))
 - **2026-08-06** — News: Made of Air: Sequoia façade panels weigh just 9.8 kg/m2 - significantly reducing structural load… ([source](https://www.linkedin.com/company/made-of-air/#post-30965abefb24))

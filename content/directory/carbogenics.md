@@ -7,7 +7,7 @@ url: "/directory/carbogenics/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Carbogenics: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbogenics.com/"
 company_linkedin: "https://www.linkedin.com/company/carbogenics-ltd/"
 company_country: "United Kingdom"
@@ -16,6 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbogenics.com/" target="_blank" rel="noopener">https://www.carbogenics.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbogenics-ltd/" target="_blank" rel="noopener">carbogenics-ltd</a></td></tr>
@@ -34,6 +35,7 @@ Carbogenics is a University of Edinburgh spinout (2016) that produces CreChar, a
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.carbogenics.com/))
 - **2026-09-17** — News: Carbogenics USA secures first US production facility in Raton, New Mexico | Biomass Magazine ([source](https://biomassmagazine.com/articles/carbogenics-usa-secures-first-us-production-facility-in-raton-new-mexico))
 - **2026-09-17** — News: Republicans will do everything they possibly can to help defend the fossil fuel industry from… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mvq2syeavk2c))
 - **2026-09-10** — News: Biochar firm launches first US facility in Raton - The World Journal ([source](https://worldjournalnewspaper.com/biochar-firm-launches-first-us-facility-in-raton/))

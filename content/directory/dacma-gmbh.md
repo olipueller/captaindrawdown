@@ -7,7 +7,7 @@ url: "/directory/dacma-gmbh/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "DACMA GmbH: direct air capture company, Germany | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://dacma.com/"
 company_linkedin: "https://www.linkedin.com/company/dacma/"
 company_country: "Germany"
@@ -16,7 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://dacma.com/" target="_blank" rel="noopener">https://dacma.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/dacma/" target="_blank" rel="noopener">dacma</a></td></tr>
@@ -38,6 +38,7 @@ DACMA GmbH is a Hamburg, Germany-headquartered manufacturer of Direct Air Captur
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://dacma.com/))
 - **2026-11-19** — News: DACMA GmbH: DACMA is pleased to draw your attention to a particular talk at the GHGT-18 in Perth... ([source](https://www.linkedin.com/company/dacma/#post-bae2df1c5684))
 - **2026-10-19** — News: DACMA GmbH: Today is the day: The DACMA Competence Center is officially open. Together with… ([source](https://www.linkedin.com/company/dacma/#post-08d286ef5a33))
 - **2026-07-24** — News: DACMA GmbH: DACMA Sets the Course for Its Next Phase of Growth A new shareholder structure and a… ([source](https://www.linkedin.com/company/dacma/#post-f1feff4546cc))

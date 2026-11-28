@@ -7,7 +7,7 @@ url: "/directory/karbonetiq/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Karbonetiq: mineralization company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.karbonetiq.com/"
 company_linkedin: "https://www.linkedin.com/company/karbonetiq-inc/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Mineralization (Other)</td></tr>
+  <tr><th>Method</th><td>Carbonation of waste and tailings<br><small>Reacts CO2 with industrial residues, slags, ashes or mine tailings in a plant or heap.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.karbonetiq.com/" target="_blank" rel="noopener">https://www.karbonetiq.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/karbonetiq-inc/" target="_blank" rel="noopener">karbonetiq-inc</a></td></tr>
@@ -47,6 +47,8 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://www.karbonetiq.com/))
+- **2026-11-21** — News: Isometric: 14 projects from developers certified by Isometric have been selected to supply carbon... ([source](https://www.linkedin.com/company/exponential-hq/#post-6e07c8396890))
 - **2026-09-01** — News: Karbonetiq: At Karbonetiq, we accelerate natural mineralization to deliver carbon removal that… ([source](https://www.linkedin.com/company/karbonetiq-inc/#post-30b19228b44a))
 - **2026-07-26** — News: Karbonetiq: At Karbonetiq, we accelerate natural mineralization to deliver carbon removal that… ([source](https://www.linkedin.com/company/karbonetiq-inc/#post-fafc740674fd))
 - **2026-07-02** — News: Frontier Climate - Wikipedia ([source](https://en.wikipedia.org/wiki/Frontier_Climate))

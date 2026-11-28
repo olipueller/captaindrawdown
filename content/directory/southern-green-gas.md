@@ -7,7 +7,7 @@ url: "/directory/southern-green-gas/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Southern Green Gas: direct air capture company, Australia | Captain Drawdown"
-lastmod: "2026-10-22"
+lastmod: "2026-11-28"
 company_url: "https://www.southerngreengas.com.au/"
 company_linkedin: "https://www.linkedin.com/company/southern-green-gas/"
 company_country: "Australia"
@@ -16,7 +16,7 @@ company_country: "Australia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://www.southerngreengas.com.au/" target="_blank" rel="noopener">https://www.southerngreengas.com.au/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/southern-green-gas/" target="_blank" rel="noopener">southern-green-gas</a></td></tr>
@@ -35,6 +35,7 @@ Southern Green Gas (SGG) is an Australian company extracting CO2 from air using 
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.southerngreengas.com.au/))
 - **2026-10-22** — News: Southern Green Gas: Capturing CO2 directly from the atmosphere is a vital step for decarbonising… ([source](https://www.linkedin.com/company/southern-green-gas/#post-dc61a5d1dd94))
 - **2026-08-23** — News: Southern Green Gas: Capturing COâ directly from the atmosphere is a vital step for decarbonising… ([source](https://www.linkedin.com/company/southern-green-gas/#post-327a694ce7d9))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://southerngreengas.com.au/news/southern-green-gas-secures-22m-order-to-develop-renewable-methane-demonstration-project))

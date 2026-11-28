@@ -7,7 +7,7 @@ url: "/directory/frontier-climate/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Frontier Climate: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-18"
+lastmod: "2026-11-28"
 company_url: "https://frontierclimate.com/"
 company_linkedin: "https://www.linkedin.com/company/frontierclimate/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://frontierclimate.com/" target="_blank" rel="noopener">https://frontierclimate.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/frontierclimate/" target="_blank" rel="noopener">frontierclimate</a></td></tr>
@@ -34,6 +35,7 @@ Frontier Climate is an advance market commitment (AMC) that aggregates buyer dem
 
 ## History
 
+- **2026-11-28** — Method set to Finance and investment ([source](https://frontierclimate.com/))
 - **2026-11-18** — News: Frontier Climate: Frontier buyers signed $11.7M in offtake agreements with 44.01 to remove 20,932... ([source](https://www.linkedin.com/company/frontierclimate/#post-911cbddddbf3))
 - **2026-10-29** — News: Scaling carbon removal starts long before a single ton goes underground. Scott Litzelman from Fro ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7521372109206626304/))
 - **2026-10-16** — News: Frontier Climate buyers ink deal to store CO2 as solid rock | ESG Dive ([source](https://www.esgdive.com/news/frontier-climate-buyers-ink-deal-to-store-co2-as-solid-rock/833250/))

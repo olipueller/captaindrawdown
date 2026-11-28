@@ -7,7 +7,7 @@ url: "/directory/greenerth-climatech/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Greenerth Climatech: biochar company, India | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.greenerthsolutions.com/"
 company_country: "India"
 ---
@@ -15,7 +15,7 @@ company_country: "India"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://www.greenerthsolutions.com/" target="_blank" rel="noopener">https://www.greenerthsolutions.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -30,6 +30,7 @@ Greenerth ClimaTech and Impact Solutions Pvt. Ltd. (Greenerth Solutions) is a cl
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://www.greenerthsolutions.com/))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.greenerthsolutions.com/))
 - **2026-11-16** — Added to the directory ([source](https://www.cdr.fyi/supplier/greenerth-climatech))

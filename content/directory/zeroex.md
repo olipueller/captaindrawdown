@@ -7,7 +7,7 @@ url: "/directory/zeroex/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
 seo_title: "ZeroEx: enhanced weathering company, Germany | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://zeroex.com/en"
 company_linkedin: "https://www.linkedin.com/company/zeroex/"
 company_country: "Germany"
@@ -16,7 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://zeroex.com/en" target="_blank" rel="noopener">https://zeroex.com/en</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/zeroex/" target="_blank" rel="noopener">zeroex</a></td></tr>
@@ -46,6 +46,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://zeroex.com/en))
 - **2026-11-19** — News: Rock Flour Company: Europe has taken a concrete step towards certifying enhanced rock weathering... ([source](https://www.linkedin.com/company/rockflourcompany/#post-5eeea27f9697))
 - **2026-11-18** — News: European Commission Presents Draft Rules for Certifying Enhanced Rock Weathering - EIN Presswire ([source](https://www.einnews.com/pr_news/957361293/european-commission-presents-draft-rules-for-certifying-enhanced-rock-weathering))
 - **2026-11-16** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://registry.isometric.com/supplier/spl_1J6CH94Q61S0DFA8))

@@ -7,7 +7,7 @@ url: "/directory/midori-partner/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Midori Partner: biochar company, Singapore | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://midori-partner.com/"
 company_linkedin: "https://www.linkedin.com/company/midoriclimate/"
 company_country: "Singapore"
@@ -17,7 +17,7 @@ company_country: "Singapore"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Biomass Carbon Removal</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
   <tr><th>Website</th><td><a href="https://midori-partner.com/" target="_blank" rel="noopener">https://midori-partner.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/midoriclimate/" target="_blank" rel="noopener">midoriclimate</a></td></tr>
@@ -40,6 +40,7 @@ Midori Climate Partner Pte. Ltd. is a Singapore-based carbon credit developer sp
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://midori-partner.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://midori-partner.com/))
 - **2026-04-19** — Merged a duplicate entry: Midori Climate Partner Pre. Ltd
 - **2026-04-19** — Status Active → Moderate

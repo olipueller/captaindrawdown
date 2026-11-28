@@ -7,7 +7,7 @@ url: "/directory/industrielle-werke-basel/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Industrielle Werke Basel: biochar as a side business, Switzerland | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.iwb.ch/"
 company_linkedin: "https://www.linkedin.com/company/iwb-industrielle-werke-basel/"
 company_country: "Switzerland"
@@ -16,6 +16,7 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.iwb.ch/" target="_blank" rel="noopener">https://www.iwb.ch/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/iwb-industrielle-werke-basel/" target="_blank" rel="noopener">iwb-industrielle-werke-basel</a></td></tr>
@@ -34,6 +35,7 @@ IWB (Industrielle Werke Basel) is the municipal utility of Basel-City providing 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.iwb.ch/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.biomacon.com/post/participation-of-biomacon-in-the-maispracher-w%C3%A4rmeverbund-project-switzerland))
 - **2026-04-19** — Merged a duplicate entry: Industrielle Werke Basel IWB
 - **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://www.iwb.ch/angebote/produkte/pflanzenkohle))

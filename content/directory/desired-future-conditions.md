@@ -7,7 +7,7 @@ url: "/directory/desired-future-conditions/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Desired Future Conditions: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.dfconditions.com/"
 company_linkedin: "https://www.linkedin.com/company/desired-future-conditions/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.dfconditions.com/" target="_blank" rel="noopener">https://www.dfconditions.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/desired-future-conditions/" target="_blank" rel="noopener">desired-future-conditions</a></td></tr>
@@ -34,6 +35,7 @@ Desired Future Conditions, PBC (DFC) is a U.S. public benefit corporation produc
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.dfconditions.com/))
 - **2026-09-01** — News: Desired Future Conditions: BeZero Carbon just published ex ante risk ratings on 14 carbon removal… ([source](https://www.linkedin.com/company/desired-future-conditions/#post-34f936a86852))
 - **2026-08-17** — News: Desired Future Conditions: 5 million tonnes of carbon. Going up in smoke. Every single year. That's ([source](https://www.linkedin.com/company/desired-future-conditions/#post-937bfe40ad59))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://www.dfconditions.com/))

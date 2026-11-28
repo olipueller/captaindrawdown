@@ -7,7 +7,7 @@ url: "/directory/sacurn/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Sacurn: CDR enabling technology, Taiwan | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://sacurn.com/"
 company_linkedin: "https://www.linkedin.com/company/sacurn-carbon/"
 company_country: "Taiwan"
@@ -16,7 +16,7 @@ company_country: "Taiwan"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Taiwan</td></tr>
   <tr><th>Website</th><td><a href="https://sacurn.com/" target="_blank" rel="noopener">https://sacurn.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sacurn-carbon/" target="_blank" rel="noopener">sacurn-carbon</a></td></tr>
@@ -35,6 +35,7 @@ Sacurn Carbon is a Taiwan-based voluntary carbon credit developer and trader, no
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://sacurn.com/))
 - **2026-04-19** — Merged a duplicate entry: Sacurn Carbon Co.,LTD
 - **2026-04-19** — Status Moderate → Active
 - **2026-04-19** — Classified as Biochar, ecosystem, 🟡 Moderate ([source](https://www.prnewswire.com/apac/news-releases/sacurn-carbon-the-first-and-only-taiwanese-seller-on-the-taiwan-carbon-solution-exchanges-trading-platform-302044195.html))

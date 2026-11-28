@@ -7,7 +7,7 @@ url: "/directory/retort-biofuels/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Retort Biofuels: biochar as a side business, India | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.indiamart.com/retort-biofuels/"
 company_country: "India"
 ---
@@ -15,6 +15,7 @@ company_country: "India"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://www.indiamart.com/retort-biofuels/" target="_blank" rel="noopener">https://www.indiamart.com/retort-biofuels/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -29,6 +30,7 @@ Retort Biofuels is a small company in Jaipur, Rajasthan, that sells through Indi
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.indiamart.com/retort-biofuels/))
 - **2026-11-16** — Classified as Biochar, side business, 🟡 Moderate ([source](https://www.indiamart.com/retort-biofuels/other-products.html))
 - **2026-11-16** — Reactivated: website reachable again
 - **2026-04-19** — Deactivated: website unreachable

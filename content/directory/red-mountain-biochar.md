@@ -7,7 +7,7 @@ url: "/directory/red-mountain-biochar/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Red Mountain Biochar: biochar company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://redmountainbiochar.com/"
 company_linkedin: "https://www.linkedin.com/company/red-mountain-biochar/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://redmountainbiochar.com/" target="_blank" rel="noopener">https://redmountainbiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/red-mountain-biochar/" target="_blank" rel="noopener">red-mountain-biochar</a></td></tr>
@@ -34,6 +35,7 @@ Red Mountain Biochar is a Texas-based (Atlanta, TX) biochar producer that conver
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://redmountainbiochar.com/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://bluskycarbon.com/blusky-carbon-enters-joint-venture-with-red-mountain-biochar/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://bluskycarbon.com/blusky-carbon-enters-joint-venture-with-red-mountain-biochar/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://bluskycarbon.com/blusky-carbon-enters-joint-venture-with-red-mountain-biochar/))

@@ -7,7 +7,7 @@ url: "/directory/undo/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
 seo_title: "UNDO: enhanced weathering company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://un-do.com/"
 company_linkedin: "https://www.linkedin.com/company/undocarbon/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://un-do.com/" target="_blank" rel="noopener">https://un-do.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/undocarbon/" target="_blank" rel="noopener">undocarbon</a></td></tr>
@@ -39,6 +39,9 @@ UNDO Carbon Ltd. is a UK-based CO2 removal company specializing in enhanced rock
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://un-do.com/))
+- **2026-11-21** — News: Isometric: 14 projects from developers certified by Isometric have been selected to supply carbon... ([source](https://www.linkedin.com/company/exponential-hq/#post-6e07c8396890))
+- **2026-11-20** — News: UNDO | 35 likes · 2 comments | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:share:7529480163751923712/))
 - **2026-11-19** — News: Rock Flour Company: Europe has taken a concrete step towards certifying enhanced rock weathering... ([source](https://www.linkedin.com/company/rockflourcompany/#post-5eeea27f9697))
 - **2026-11-17** — News: #ontariofarming #easternontario #kingston #agriculture | UNDO ([source](https://www.linkedin.com/feed/update/urn:li:share:7528492650258399232/))
 - **2026-11-07** — News: UNDO: A bumper month for spreading, an award-winning CFO, and a closer look at scaling carbon... ([source](https://www.linkedin.com/company/undocarbon/#post-106add182f99))
@@ -66,9 +69,6 @@ UNDO Carbon Ltd. is a UK-based CO2 removal company specializing in enhanced rock
 - **2026-07-26** — News: Canadian Wollastonite: Major Win! Our Canadian Wollastonite Partnership with UNDO won the $5… ([source](https://www.linkedin.com/company/canadian-wollastonite/#post-40da88a85506))
 - **2026-07-26** — News: Soil cation storage is a key control on the carbon removal dynamics of enhanced weathering ([source](https://cdrxiv.org/preprint/351))
 - **2026-07-22** — News: UNDO: Happy Canada Day Two years ago, we began working in Kingston, Ontario. Today, Canada is… ([source](https://www.linkedin.com/company/undocarbon/#post-00e0521873ee))
-- **2026-07-21** — News: Earlier this month, researchers, project developers, verification bodies, and industry partners… ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7485266763698479104/))
-- **2026-07-21** — News: A Novel Soil Porewater Extraction Technique for Enhanced Rock Weathering Products: SATuration… ([source](https://cdrxiv.org/preprint/496))
-- **2026-07-14** — News: You're right on timescales. Novel CDR removes well under 0.01 Gt CO2/yr today vs ~40 Gt emitted.… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mql6p4ky3a2r))
 
 ---
 

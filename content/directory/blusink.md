@@ -7,7 +7,7 @@ url: "/directory/blusink/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
 seo_title: "Blusink: ocean CDR company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.blusink.com/"
 company_linkedin: "https://www.linkedin.com/company/blusink/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Ocean Alkalinity Enhancement</td></tr>
+  <tr><th>Method</th><td>Ocean alkalinity enhancement<br><small>Adds alkaline minerals or solutions directly to seawater or the coast.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.blusink.com/" target="_blank" rel="noopener">https://www.blusink.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/blusink/" target="_blank" rel="noopener">blusink</a></td></tr>
@@ -36,6 +36,7 @@ Blusink is a London-based ocean CDR startup founded in 2022 that deploys enginee
 
 ## History
 
+- **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://www.blusink.com/))
 - **2026-11-16** — News: Blusink: Environmental standard Cercarbono launched the final version of its biodiversity credit... ([source](https://www.linkedin.com/company/blusink/#post-2445ac90ca78))
 - **2026-10-15** — News: Blusink: A major shift for Colombia’s carbon market. The country’s newly appointed environment ([source](https://www.linkedin.com/company/blusink/#post-8dab68615db9))
 - **2026-10-15** — Status Likely Dead → Active ([source](https://tracxn.com/d/companies/blusink/__KT8yySwuSItcRGccE9bmxa_xgbPyW2Ggi4FCQNkk-p0))

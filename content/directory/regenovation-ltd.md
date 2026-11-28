@@ -7,14 +7,14 @@ url: "/directory/regenovation-ltd/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Regenovation Ltd: biochar company | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://regenovation.net/"
 ---
 
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Unknown</td></tr>
   <tr><th>Website</th><td><a href="https://regenovation.net/" target="_blank" rel="noopener">https://regenovation.net/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -31,6 +31,7 @@ Regenovation Ltd (also called Regen) is a small company with founders including 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://regenovation.net/))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://regenovation.net/solutions/))
 - **2026-11-16** — Added to the directory ([source](https://regenovation.net/))
 

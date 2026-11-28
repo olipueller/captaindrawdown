@@ -7,7 +7,7 @@ url: "/directory/dacworx/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "DACworx: direct air capture company, Austria | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://dacworx.eu/"
 company_linkedin: "https://www.linkedin.com/company/dacworx/"
 company_country: "Austria"
@@ -16,6 +16,7 @@ company_country: "Austria"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Website</th><td><a href="https://dacworx.eu/" target="_blank" rel="noopener">https://dacworx.eu/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/dacworx/" target="_blank" rel="noopener">dacworx</a></td></tr>
@@ -34,6 +35,7 @@ DACworx is an Austrian direct air capture technology developer that co-designed 
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://dacworx.eu/))
 - **2026-11-16** — News: DACworx: Exciting milestone for DACLAB . Our first carbon sequestration project is on the horizon.... ([source](https://www.linkedin.com/company/dacworx/#post-0c4824587573))
 - **2026-11-13** — News: DACworx Engineering: Exciting milestone for DACLAB . Our first carbon sequestration project is on... ([source](https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-3298dc86737b))
 - **2026-10-15** — News: DACworx: Exciting milestone for DACLAB . Our first carbon sequestration project is on the horizon.… ([source](https://www.linkedin.com/company/dacworx/#post-415b5a86b4b0))

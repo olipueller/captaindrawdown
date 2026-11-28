@@ -7,7 +7,7 @@ url: "/directory/douglas-county-forest-products/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Douglas County Forest Products: biochar as a side business, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "http://www.dcfp.com/"
 company_linkedin: "https://www.linkedin.com/company/douglas-county-forest-products/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="http://www.dcfp.com/" target="_blank" rel="noopener">http://www.dcfp.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/douglas-county-forest-products/" target="_blank" rel="noopener">douglas-county-forest-products</a></td></tr>
@@ -37,6 +38,7 @@ Douglas County Forest Products is an independently owned sawmill in Roseburg, Or
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](http://www.dcfp.com/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](http://www.dcfp.com/))
 - **2026-04-19** — Status Moderate → Active ([source](http://www.dcfp.com/contact/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](http://www.dcfp.com/))

@@ -7,7 +7,7 @@ url: "/directory/c2x/"
 pathway: "BECCS"
 liveliness: "🟡 Moderate"
 seo_title: "C2X: BECCS as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.c2xglobal.com/"
 company_linkedin: "https://www.linkedin.com/company/c2x-solutions-llc/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biomass to hydrogen or fuels with CCS<br><small>Gasifies or converts biomass into hydrogen or fuels and stores the CO2 of the process.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.c2xglobal.com/" target="_blank" rel="noopener">https://www.c2xglobal.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/c2x-solutions-llc/" target="_blank" rel="noopener">c2x-solutions-llc</a></td></tr>
@@ -36,6 +36,7 @@ C2X is a green methanol project developer majority-owned by A.P. Moller Holding 
 
 ## History
 
+- **2026-11-28** — Method set to Biomass to hydrogen or fuels with CCS ([source](https://www.c2xglobal.com/))
 - **2026-05-01** — Status Active → Moderate
 - **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://www.c2xglobal.com/))
 - **2026-04-19** — Status Active → Moderate

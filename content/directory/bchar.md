@@ -7,7 +7,7 @@ url: "/directory/bchar/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "BCHAR: biochar company, Switzerland | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://bchar.earth/"
 company_linkedin: "https://www.linkedin.com/company/bchar/"
 company_country: "Switzerland"
@@ -16,6 +16,7 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://bchar.earth/" target="_blank" rel="noopener">https://bchar.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bchar/" target="_blank" rel="noopener">bchar</a></td></tr>
@@ -34,6 +35,7 @@ BCHAR AG was founded in 2023 and is headquartered in Zürich, Switzerland. The c
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://bchar.earth/))
 - **2026-11-15** — Status Suspect → Active ([source](https://pitchbook.com/profiles/company/533180-35))
 - **2026-10-15** — Status Active → Suspect ([source](https://pitchbook.com/profiles/company/533180-35))
 - **2026-08-15** — Status Moderate → Active ([source](https://pitchbook.com/profiles/company/533180-35))

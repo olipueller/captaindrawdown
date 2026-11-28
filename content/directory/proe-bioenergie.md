@@ -7,7 +7,7 @@ url: "/directory/proe-bioenergie/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "ProE Bioenergie: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.proe-bioenergie.de/en/"
 company_linkedin: "https://www.linkedin.com/company/proe-bioenergie-gmbh/"
 company_country: "Germany"
@@ -16,6 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.proe-bioenergie.de/en/" target="_blank" rel="noopener">https://www.proe-bioenergie.de/en/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/proe-bioenergie-gmbh/" target="_blank" rel="noopener">proe-bioenergie-gmbh</a></td></tr>
@@ -34,6 +35,7 @@ ProE Bioenergie GmbH is a small German company in Auenwald, founded in 2006, tha
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.proe-bioenergie.de/en/))
 - **2026-05-01** — Status Moderate → Active ([source](https://www.proe-bioenergie.de/contact/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.proe-bioenergie.de/en/))
 - **2026-04-19** — Status Moderate → Active ([source](https://www.proe-bioenergie.de/contact/))

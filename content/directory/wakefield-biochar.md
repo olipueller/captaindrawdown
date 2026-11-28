@@ -7,7 +7,7 @@ url: "/directory/wakefield-biochar/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Wakefield BioChar: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-04"
+lastmod: "2026-11-28"
 company_url: "https://wakefieldbiochar.com/"
 company_linkedin: "https://www.linkedin.com/company/wakefieldbiochar/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://wakefieldbiochar.com/" target="_blank" rel="noopener">https://wakefieldbiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/wakefieldbiochar/" target="_blank" rel="noopener">wakefieldbiochar</a></td></tr>
@@ -39,6 +40,7 @@ Wakefield BioChar (Wakefield Agricultural Carbon LLC) is a US family-owned bioch
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://wakefieldbiochar.com/))
 - **2026-11-04** — News: Wakefield BioChar: Wakefield BioChar ranks sixth globally on CDR.fyi ’s all-time leaderboard for… ([source](https://www.linkedin.com/company/wakefieldbiochar/#post-aabd27fbf499))
 - **2026-09-16** — News: Carbon Dioxide Removal Market - A Global and Regional Analysis: Focus on Technology Type, Carbon… ([source](https://bisresearch.com/industry-report/carbon-dioxide-removal-market.html))
 - **2026-07-14** — News: Wakefield Biochar Facility 4 - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/wakefield-biochar-facility-4/))

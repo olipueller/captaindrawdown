@@ -7,7 +7,7 @@ url: "/directory/azure-engineering/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Azure Engineering: biochar as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://azure-eng.com/"
 company_country: "United States"
 ---
@@ -16,7 +16,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://azure-eng.com/" target="_blank" rel="noopener">https://azure-eng.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -33,6 +33,7 @@ Azure Engineering is a US power-generation engineering consultancy founded by Ke
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://azure-eng.com/))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://azure-eng.com/))
 - **2026-11-16** — Classified as Enabling Tech, review needed, 🟡 Moderate

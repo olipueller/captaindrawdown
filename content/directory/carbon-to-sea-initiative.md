@@ -7,7 +7,7 @@ url: "/directory/carbon-to-sea-initiative/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
 seo_title: "Carbon to Sea Initiative: ocean CDR ecosystem company, United States | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_url: "https://carbontosea.org/"
 company_linkedin: "https://www.linkedin.com/company/carbontosea/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://carbontosea.org/" target="_blank" rel="noopener">https://carbontosea.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbontosea/" target="_blank" rel="noopener">carbontosea</a></td></tr>
@@ -36,6 +36,7 @@ Carbon to Sea Initiative is a non-profit research and development effort launche
 
 ## History
 
+- **2026-11-28** — Method set to Services and field building ([source](https://carbontosea.org/))
 - **2026-11-17** — News: Is Anthropogenic Climate Change Reversible? Results from CDRMIP on transient Earth system response... ([source](https://doi.org/10.5194/egusphere-2026-5520))
 - **2026-11-16** — News: Submarine Scientific: We’re excited to announce the launch of the OAE Data Commons, developed by... ([source](https://www.linkedin.com/company/submarinescientific/#post-a8135d664b19))
 - **2026-11-11** — News: 154th Edition - by Delaney Demark - Seaking Blue ([source](https://seakingblue.substack.com/p/154th-edition))
@@ -65,7 +66,6 @@ Carbon to Sea Initiative is a non-profit research and development effort launche
 - **2026-07-30** — News: Carbon to Sea Initiative: Today, Carbon to Sea — in partnership with DC Water , HRSD , Ocean Sewa ([source](https://www.linkedin.com/company/carbontosea/#post-080a48500a10))
 - **2026-07-29** — News: CDR.fyi: ð° This week saw some key developments in durable CDR, as Inherit Carbon Solutions… ([source](https://www.linkedin.com/company/cdr-fyi/#post-e608dbc98de9))
 - **2026-07-23** — News: Carbon to Sea Initiative: A new paper featuring Carbon to Sea co-authors has been published on… ([source](https://www.linkedin.com/company/carbontosea/#post-02ef9501f0cb))
-- **2026-07-23** — News: Carbon to Sea Initiative: Today at the 11th Our Ocean Conference in Kenya, Carbon to Sea… ([source](https://www.linkedin.com/company/carbontosea/#post-3bdae23ae046))
 
 ---
 

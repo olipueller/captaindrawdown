@@ -7,7 +7,7 @@ url: "/directory/offstream/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Offstream: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-26"
+lastmod: "2026-11-28"
 company_url: "https://www.useoffstream.com/"
 company_linkedin: "https://www.linkedin.com/company/useoffstream/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.useoffstream.com/" target="_blank" rel="noopener">https://www.useoffstream.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/useoffstream/" target="_blank" rel="noopener">useoffstream</a></td></tr>
@@ -45,6 +45,8 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Measurement and verification ([source](https://www.useoffstream.com/))
+- **2026-11-27** — News: Offstream: Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal... ([source](https://www.linkedin.com/company/useoffstream/#post-b19f0a7b7d90))
 - **2026-10-26** — News: Offstream: Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal… ([source](https://www.linkedin.com/company/useoffstream/#post-208cf8b9f2c3))
 - **2026-08-29** — News: Offstream: If you're building a carbon removal project, this is the most useful 5-minute read we've ([source](https://www.linkedin.com/company/useoffstream/#post-7b7bbc606008))
 - **2026-08-10** — News: ecoX: This week eco-x.com unveils its Biochar Production Facility in Minneapolis at USBI and then… ([source](https://www.linkedin.com/company/eco-x-llc/#post-1d74a3c111f2))

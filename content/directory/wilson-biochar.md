@@ -7,7 +7,7 @@ url: "/directory/wilson-biochar/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Wilson Biochar: biochar ecosystem company, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://wilsonbiochar.com"
 company_country: "United States"
 ---
@@ -16,6 +16,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://wilsonbiochar.com" target="_blank" rel="noopener">https://wilsonbiochar.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -32,6 +33,7 @@ Wilson Biochar, LLC is a small Oregon business led by mechanical engineer and au
 
 ## History
 
+- **2026-11-28** — Method set to Services and field building ([source](https://wilsonbiochar.com))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, ecosystem, 🟢 Active ([source](https://wilsonbiochar.com/about/))
 - **2026-11-16** — Classified as Biochar, ecosystem, 🟡 Moderate ([source](https://biochar-us.org/kelpie-wilson-outreach-and-education-chair-wilson-biochar))

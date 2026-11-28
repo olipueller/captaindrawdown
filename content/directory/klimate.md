@@ -7,7 +7,7 @@ url: "/directory/klimate/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Klimate: CDR enabling technology, Denmark | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://www.klimate.co/"
 company_linkedin: "https://www.linkedin.com/company/klimate-co/"
 company_country: "Denmark"
@@ -17,7 +17,7 @@ company_country: "Denmark"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, BECCS, Afforestation</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Website</th><td><a href="https://www.klimate.co/" target="_blank" rel="noopener">https://www.klimate.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/klimate-co/" target="_blank" rel="noopener">klimate-co</a></td></tr>
@@ -40,6 +40,7 @@ Klimate is a Copenhagen-based carbon asset management platform founded in 2020 t
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.klimate.co/))
 - **2026-11-19** — News: What’s stopping companies buying more carbon removal? At COP31, buyers told us it’s not just price... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7529173037703671809/))
 - **2026-11-02** — News: Evaneos ↔ Klimate — biochar ([source](https://carbonherald.com/evaneos-to-support-a-portfolio-of-high-quality-cdr-via-klimate))
 - **2026-10-05** — News: For example, Alphabet, Meta, Amazon and Microsoft went from 14,200 permanent-removal carbon credits ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mx532gf3mc2a))

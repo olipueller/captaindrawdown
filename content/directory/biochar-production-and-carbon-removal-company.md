@@ -7,7 +7,7 @@ url: "/directory/biochar-production-and-carbon-removal-company/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "CapChar: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://capchar.com/"
 company_linkedin: "https://www.linkedin.com/company/capchar/"
 company_country: "United Kingdom"
@@ -17,6 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://capchar.com/" target="_blank" rel="noopener">https://capchar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/capchar/" target="_blank" rel="noopener">capchar</a></td></tr>
@@ -35,6 +36,7 @@ CapChar is a UK carbon removal company developing on-farm biochar production tec
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://capchar.com/))
 - **2026-11-16** — renamed: 'Biochar Production and Carbon Removal Company' was the page title, the company is CapChar ([source](https://capchar.com/))
 - **2026-11-07** — News: Biochar Production and Carbon Removal Company: From pilot to commercial deployment: an important... ([source](https://www.linkedin.com/company/capchar/#post-da83e6692925))
 - **2026-10-06** — News: Biochar Production and Carbon Removal Company: From pilot to commercial deployment: an important… ([source](https://www.linkedin.com/company/capchar/#post-4d7becf25605))

@@ -7,7 +7,7 @@ url: "/directory/climate-bridge/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Climate Bridge: CDR enabling technology, China | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.climatebridge.com"
 company_country: "China"
 ---
@@ -16,7 +16,7 @@ company_country: "China"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Website</th><td><a href="https://www.climatebridge.com" target="_blank" rel="noopener">https://www.climatebridge.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -33,6 +33,7 @@ Climate Bridge is a carbon finance company founded in 2006 and based in China, f
 
 ## History
 
+- **2026-11-28** — Method set to Advisory and project development ([source](https://www.climatebridge.com))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://carbonherald.com/climate-bridge-joins-saudi-vcm-to-boost-carbon-project-development/))
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.linkedin.com/company/climate-bridge))

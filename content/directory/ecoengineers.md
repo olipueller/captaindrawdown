@@ -7,7 +7,7 @@ url: "/directory/ecoengineers/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "EcoEngineers: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.ecoengineers.us/"
 company_linkedin: "https://www.linkedin.com/company/ecoengineers/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.ecoengineers.us/" target="_blank" rel="noopener">https://www.ecoengineers.us/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ecoengineers/" target="_blank" rel="noopener">ecoengineers</a></td></tr>
@@ -35,6 +35,7 @@ EcoEngineers is a Des Moines, Iowa-based consulting, auditing, and advisory firm
 
 ## History
 
+- **2026-11-28** — Method set to Measurement and verification ([source](https://www.ecoengineers.us/))
 - **2026-09-15** — Status Moderate → Active
 - **2026-09-12** — News: ACT Group: Brimex Energy® emite el primer certificado de biometano de México para Norteamérica Br ([source](https://www.linkedin.com/company/actgroup/#post-b7ef658e7aa9))
 - **2026-09-03** — News: EcoEngineers: We’re proud to share that EcoEngineers, an LRQA company, has been named a qualified… ([source](https://www.linkedin.com/company/ecoengineers/#post-c84a55bcd980))

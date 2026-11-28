@@ -7,7 +7,7 @@ url: "/directory/ecomerit-technologies/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
 seo_title: "Ecomerit Technologies: ocean CDR as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.ecomerittech.com/"
 company_linkedin: "https://www.linkedin.com/company/ecomerit-technologies/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Ocean Alkalinity Enhancement</td></tr>
+  <tr><th>Method</th><td>Ocean alkalinity enhancement<br><small>Adds alkaline minerals or solutions directly to seawater or the coast.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.ecomerittech.com/" target="_blank" rel="noopener">https://www.ecomerittech.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ecomerit-technologies/" target="_blank" rel="noopener">ecomerit-technologies</a></td></tr>
@@ -36,6 +36,7 @@ Ecomerit Technologies is a Santa Barbara, California-based marine renewable ener
 
 ## History
 
+- **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://www.ecomerittech.com/))
 - **2026-11-15** — Status Suspect → Active ([source](https://ecomerittech.com/))
 - **2026-08-15** — Status Moderate → Suspect ([source](https://ecomerittech.com/))
 - **2026-04-19** — Classified as Ocean CDR, side business, 🟡 Moderate ([source](https://www.ecomerittech.com/))

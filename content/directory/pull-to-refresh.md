@@ -7,7 +7,7 @@ url: "/directory/pull-to-refresh/"
 pathway: "Biochar"
 liveliness: "🟠 Suspect"
 seo_title: "Pull to Refresh: biochar company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://pulltorefresh.earth/"
 company_linkedin: "https://www.linkedin.com/company/pulltorefresh/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Biomass Burial</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://pulltorefresh.earth/" target="_blank" rel="noopener">https://pulltorefresh.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/pulltorefresh/" target="_blank" rel="noopener">pulltorefresh</a></td></tr>
@@ -35,6 +36,7 @@ Pull To Refresh Inc. is a San Francisco-based carbon removal startup founded in 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://pulltorefresh.earth/))
 - **2026-09-15** — Status Moderate → Suspect ([source](registry_activity))
 - **2026-05-01** — Status Active → Moderate ([source](registry_activity))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://pulltorefresh.earth/how-it-works/))

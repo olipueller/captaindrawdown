@@ -7,7 +7,7 @@ url: "/directory/carbon-removed/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Carbon Removed: CDR enabling technology, Switzerland | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://carbonremoved.com"
 company_linkedin: "https://www.linkedin.com/company/carbon-removed/"
 company_country: "Switzerland"
@@ -16,7 +16,7 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://carbonremoved.com" target="_blank" rel="noopener">https://carbonremoved.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-removed/" target="_blank" rel="noopener">carbon-removed</a></td></tr>
@@ -35,6 +35,7 @@ Carbon Removed is a B2C/B2B carbon removal marketplace operated by Climacrux Gmb
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://carbonremoved.com))
 - **2026-11-16** — News: UN climate talks hear calls for efforts to remove carbon directly from the atmosphere ([source](https://www.irishexaminer.com/world/arid-41938098.html))
 - **2026-11-16** — News: Efforts to suck carbon directly from atmosphere championed at UN climate talks | Cop31 | The... ([source](https://www.theguardian.com/environment/2026/nov/16/cop31-carbon-un-climate-talks))
 - **2026-10-31** — News: Biodiversal: 2026 Q1: 6 clusters. 560 families. 72 production sites. From Pitalito (Huila) to… ([source](https://www.linkedin.com/company/biodiversal/#post-a2497b8e5fe9))

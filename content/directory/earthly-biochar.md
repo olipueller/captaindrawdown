@@ -7,7 +7,7 @@ url: "/directory/earthly-biochar/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Earthly Biochar: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.earthlybiochar.com"
 company_linkedin: "https://www.linkedin.com/company/earthlybiochar/"
 company_country: "United Kingdom"
@@ -16,6 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.earthlybiochar.com" target="_blank" rel="noopener">https://www.earthlybiochar.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/earthlybiochar/" target="_blank" rel="noopener">earthlybiochar</a></td></tr>
@@ -34,6 +35,7 @@ Earthly Biochar is a small UK biochar producer founded in 2018 that sells EBC-ce
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.earthlybiochar.com))
 - **2026-08-15** — Status Active → Likely Dead ([source](https://rootsandall.co.uk/podcast/episode-88-biochar-with-lottie-connor-of-earthly-biochar/))
 - **2026-05-11** — Status Likely Dead → Active ([source](https://rootsandall.co.uk/podcast/episode-88-biochar-with-lottie-connor-of-earthly-biochar/))
 - **2026-05-07** — News: Earthly Biochar Kiln: Original ([source](https://oldtreesoil.org/products/earthly-biochar-kiln))

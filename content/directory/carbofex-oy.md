@@ -7,7 +7,7 @@ url: "/directory/carbofex-oy/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Carbofex Oy: biochar company, Finland | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://carbofex.fi/"
 company_linkedin: "https://www.linkedin.com/company/carbofex/"
 company_country: "Finland"
@@ -16,6 +16,7 @@ company_country: "Finland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Finland</td></tr>
   <tr><th>Website</th><td><a href="https://carbofex.fi/" target="_blank" rel="noopener">https://carbofex.fi/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbofex/" target="_blank" rel="noopener">carbofex</a></td></tr>
@@ -46,6 +47,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://carbofex.fi/))
 - **2026-10-11** — News: Carbofex Oy: New Publication from the Laboratory for Future Electronics, Tampere University I am… ([source](https://www.linkedin.com/company/carbofex/#post-d2faff1ce861))
 - **2026-09-05** — News: Carbofex Oy: New Publication from the Laboratory for Future Electronics, Tampere University I am… ([source](https://www.linkedin.com/company/carbofex/#post-608526007ca4))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbofex.fi/))

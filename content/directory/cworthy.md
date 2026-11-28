@@ -4,10 +4,10 @@ layout: "single"
 type: "directory"
 description: "Builds C-Star, an open-source oceanographic and biogeochemical modeling platform for MRV of marine CDR (ocean alkalinity enhancement, direct ocean capture, etc.)."
 url: "/directory/cworthy/"
-pathway: "Enabling Tech"
+pathway: "Ocean CDR"
 liveliness: "🟢 Active"
-seo_title: "[C]Worthy: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+seo_title: "[C]Worthy: ocean CDR ecosystem company, United States | Captain Drawdown"
+lastmod: "2026-11-28"
 company_url: "https://cworthy.org/"
 company_linkedin: "https://www.linkedin.com/company/cworthy/"
 company_country: "United States"
@@ -15,9 +15,9 @@ company_country: "United States"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Pathway</th><td>Ocean CDR</td></tr>
+  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://cworthy.org/" target="_blank" rel="noopener">https://cworthy.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cworthy/" target="_blank" rel="noopener">cworthy</a></td></tr>
@@ -40,6 +40,7 @@ company_country: "United States"
 
 ## History
 
+- **2026-11-28** — Pathway changed from Enabling Tech to Ocean CDR; Method set to Services and field building ([source](https://cworthy.org/))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.cworthy.org/media))
 - **2026-04-18** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://cworthy.org/))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))

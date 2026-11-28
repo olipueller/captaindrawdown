@@ -7,7 +7,7 @@ url: "/directory/arca/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Arca: mineralization company, Canada | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://arcaclimate.com/"
 company_linkedin: "https://www.linkedin.com/company/arcaclimate/"
 company_country: "Canada"
@@ -16,7 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Mineralization (Other)</td></tr>
+  <tr><th>Method</th><td>Carbonation of waste and tailings<br><small>Reacts CO2 with industrial residues, slags, ashes or mine tailings in a plant or heap.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://arcaclimate.com/" target="_blank" rel="noopener">https://arcaclimate.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/arcaclimate/" target="_blank" rel="noopener">arcaclimate</a></td></tr>
@@ -38,6 +38,10 @@ Arca Climate Technologies is a UBC spin-off based in Vancouver that works in par
 
 ## History
 
+- **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://arcaclimate.com/))
+- **2026-11-24** — News: Arca: BREAKING: The Government of Canada has just announced that Arca has been awarded a standing... ([source](https://www.linkedin.com/company/arcaclimate/#post-3aa944f6ab66))
+- **2026-11-23** — News: CDRjobs: Another win for Arca and carbon removal! The Government of Canada has awarded Arca a... ([source](https://www.linkedin.com/company/cdrjobs/#post-77b2f34f4b1f))
+- **2026-11-21** — News: Isometric: 14 projects from developers certified by Isometric have been selected to supply carbon... ([source](https://www.linkedin.com/company/exponential-hq/#post-6e07c8396890))
 - **2026-11-08** — News: Swift Creek sediment carbon removal research project — other-emerging ([source](https://www.einpresswire.com/article/954831388/capturing-carbon-while-capturing-asbestos))
 - **2026-10-09** — News: Climate overshoot is here. Canada can build the industry that helps contain it | Canada's National… ([source](https://www.nationalobserver.com/2026/10/09/opinion/climate-overshoot-carbon-removal-tech))
 - **2026-09-18** — News: CO2 Mineralization Market Expected to Grow at 10.1% CAGR During 2026-2032 Amid Rising Net-Zero… ([source](https://www.openpr.com/news/4635752/co2-mineralization-market-expected-to-grow-at-10-1-cagr-during))

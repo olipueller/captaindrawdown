@@ -7,7 +7,7 @@ url: "/directory/forge-minerals/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Forge Minerals: mineralization company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://forgeminerals.com/"
 company_linkedin: "https://www.linkedin.com/company/forge-minerals/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Mineralization (Other)</td></tr>
+  <tr><th>Method</th><td>Mineral carbonation process<br><small>Runs a reactor process that turns CO2 and minerals into solid carbonate, not tied to one waste stream.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://forgeminerals.com/" target="_blank" rel="noopener">https://forgeminerals.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/forge-minerals/" target="_blank" rel="noopener">forge-minerals</a></td></tr>
@@ -35,6 +35,7 @@ Forge Minerals is an Edinburgh-based deep-tech startup incorporated in June 2024
 
 ## History
 
+- **2026-11-28** — Method set to Mineral carbonation process ([source](https://forgeminerals.com/))
 - **2026-08-30** — News: Forge Minerals: We’ve closed our pre-seed round and are getting straight back to work. Our focus… ([source](https://www.linkedin.com/company/forge-minerals/#post-65c0087eb0f7))
 - **2026-08-01** — News: Forge Minerals Limited: We’ve just closed a £1m pre-seed round, co-led by Sustainable Ventures and… ([source](https://www.linkedin.com/company/forge-minerals/#post-a5f2647129ee))
 - **2026-07-25** — News: Forge Minerals: We’ve just closed a £1m pre-seed round, co-led by Sustainable Ventures and The… ([source](https://www.linkedin.com/company/forge-minerals/#post-70ae841e146a))

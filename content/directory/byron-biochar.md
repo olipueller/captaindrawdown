@@ -7,7 +7,7 @@ url: "/directory/byron-biochar/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Byron Biochar: biochar company, Australia | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://byronbiochar.com.au/"
 company_linkedin: "https://www.linkedin.com/company/byron-biochar/"
 company_country: "Australia"
@@ -16,7 +16,7 @@ company_country: "Australia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://byronbiochar.com.au/" target="_blank" rel="noopener">https://byronbiochar.com.au/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/byron-biochar/" target="_blank" rel="noopener">byron-biochar</a></td></tr>
@@ -34,6 +34,7 @@ Byron Biochar is a small Australian social enterprise founded and operated by ho
 
 ## History
 
+- **2026-11-28** — Method set to Services and field building ([source](https://byronbiochar.com.au/))
 - **2026-11-15** — Status Moderate → Active
 - **2026-11-01** — News: Byron Biochar: Pleased to see pecan-shell biochar supplied through Byron Biochar used in new… ([source](https://www.linkedin.com/company/byron-biochar/#post-04fb7b6499d1))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.byronbiochar.com.au/about-us/))

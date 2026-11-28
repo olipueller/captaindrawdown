@@ -7,7 +7,7 @@ url: "/directory/ecofix/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "EcoFix: biochar as a side business, Kenya | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.efk.co.ke/"
 company_linkedin: "https://www.linkedin.com/company/ecofix-kenya/"
 company_country: "Kenya"
@@ -16,6 +16,7 @@ company_country: "Kenya"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Kenya</td></tr>
   <tr><th>Website</th><td><a href="https://www.efk.co.ke/" target="_blank" rel="noopener">https://www.efk.co.ke/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ecofix-kenya/" target="_blank" rel="noopener">ecofix-kenya</a></td></tr>
@@ -34,6 +35,8 @@ EcoFix Kenya Ltd (formerly Eco Fuels Kenya) is a Nanyuki-based social enterprise
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.efk.co.ke/))
+- **2026-11-27** — News: Offstream: Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal... ([source](https://www.linkedin.com/company/useoffstream/#post-b19f0a7b7d90))
 - **2026-11-03** — News: Terraton: Big news: Isometric has issued Terraton’s first carbon removal credits, from our facility ([source](https://www.linkedin.com/company/terraton/#post-7f7eb454f249))
 - **2026-10-26** — News: Offstream: Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal… ([source](https://www.linkedin.com/company/useoffstream/#post-208cf8b9f2c3))
 - **2026-10-23** — News: Terraton Issues First Verified Biochar Carbon Removal Credits And Signs Agreements Covering Up To… ([source](https://www.ccarbon.info/news/terraton-issues-first-verified-biochar-carbon-removal-credits-and-signs-agreements-covering-up-to-97240-tonnes/))

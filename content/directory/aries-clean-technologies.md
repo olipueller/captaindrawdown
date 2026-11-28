@@ -7,7 +7,7 @@ url: "/directory/aries-clean-technologies/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Aries Clean Technologies: biochar as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://ariescleantech.com/"
 company_linkedin: "https://www.linkedin.com/company/aries-clean-tech/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://ariescleantech.com/" target="_blank" rel="noopener">https://ariescleantech.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aries-clean-tech/" target="_blank" rel="noopener">aries-clean-tech</a></td></tr>
@@ -35,6 +36,7 @@ Aries Clean Technologies, based in Franklin, Tennessee, designs, builds, and ope
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://ariescleantech.com/))
 - **2026-08-15** — News: Aries Clean Technologies: PFAS was detected in biosolids from all 15 states studied. A… ([source](https://www.linkedin.com/company/aries-clean-tech/#post-369ed21be3f7))
 - **2026-08-15** — Status Moderate → Active ([source](https://www.mainepublic.org/environment-and-outdoors/2026-02-24/sanford-could-host-sludge-processing-plant))
 - **2026-06-15** — Status Active → Moderate ([source](https://www.mainepublic.org/environment-and-outdoors/2026-02-24/sanford-could-host-sludge-processing-plant))

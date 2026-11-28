@@ -7,7 +7,7 @@ url: "/directory/carbon-hill/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Carbon Hill: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonhill.co.uk"
 company_linkedin: "https://www.linkedin.com/company/accend-conusulting/"
 company_country: "United Kingdom"
@@ -16,6 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonhill.co.uk" target="_blank" rel="noopener">https://www.carbonhill.co.uk</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/accend-conusulting/" target="_blank" rel="noopener">accend-conusulting</a></td></tr>
@@ -35,6 +36,7 @@ Carbon Hill is a biochar producer owned by the Jones family at Caebardd farm nea
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.carbonhill.co.uk))
 - **2026-11-16** — Status Active → Likely Dead ([source](https://biochartoday.com/2024/04/20/shropshire-council-supports-launch-of-the-uks-largest-biochar-facility-in-wales/))
 - **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://puro.earth/cdr-credit-suppliers/facilities/carbon-hill/))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.carbonhill.co.uk))

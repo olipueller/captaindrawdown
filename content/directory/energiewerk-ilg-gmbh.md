@@ -7,7 +7,7 @@ url: "/directory/energiewerk-ilg-gmbh/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "EnergieWerk Ilg GmbH: biochar as a side business, Austria | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.biomassehof.at/energiewerk-ilg/"
 company_linkedin: "https://www.linkedin.com/company/energiewerk-ilg/"
 company_country: "Austria"
@@ -17,6 +17,7 @@ company_country: "Austria"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Website</th><td><a href="https://www.biomassehof.at/energiewerk-ilg/" target="_blank" rel="noopener">https://www.biomassehof.at/energiewerk-ilg/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/energiewerk-ilg/" target="_blank" rel="noopener">energiewerk-ilg</a></td></tr>
@@ -38,6 +39,7 @@ EnergieWerk Ilg GmbH is a family-owned regional energy utility in Dornbirn, Vora
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.biomassehof.at/energiewerk-ilg/))
 - **2026-10-17** — News: EnergieWerk Ilg GmbH: First Fire in der Energiezentrale Wallenmahd Nach rund drei Jahren Planung… ([source](https://www.linkedin.com/company/energiewerk-ilg/#post-ad84deebca5e))
 - **2026-09-08** — News: EnergieWerk Ilg GmbH: Neues Heizwerk Wallenmahd: Investition in eine zukunftsorientierte… ([source](https://www.linkedin.com/company/energiewerk-ilg/#post-b7cdfdf0a0f8))
 - **2026-08-15** — Status Suspect → Active ([source](registry_activity))

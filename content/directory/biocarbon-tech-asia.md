@@ -7,13 +7,14 @@ url: "/directory/biocarbon-tech-asia/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Biocarbon Tech Asia: biochar company, Malaysia | Captain Drawdown"
-lastmod: "2026-08-15"
+lastmod: "2026-11-28"
 company_country: "Malaysia"
 ---
 
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Malaysia</td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
   <tr><th>CDR Focus</th><td>supplier</td></tr>
@@ -27,6 +28,8 @@ Biocarbon Tech Asia is a biochar carbon removal supplier listed on Puro.earth, t
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production
+- **2026-11-25** — News: Oil palm and biochar - Planboo ([source](https://planboo.eco/oil-palm-and-biochar/))
 - **2026-08-15** — Status Suspect → Likely Dead ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/biocarbon-tech-asia-145))
 - **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/biocarbon-tech-asia-145))
 - **2026-04-18** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/biocarbon-tech-asia-145))

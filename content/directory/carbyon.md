@@ -7,7 +7,7 @@ url: "/directory/carbyon/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Carbyon: direct air capture company, Netherlands | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://carbyon.com/"
 company_linkedin: "https://www.linkedin.com/company/carbyon/"
 company_country: "Netherlands"
@@ -16,7 +16,7 @@ company_country: "Netherlands"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Membrane)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://carbyon.com/" target="_blank" rel="noopener">https://carbyon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbyon/" target="_blank" rel="noopener">carbyon</a></td></tr>
@@ -35,6 +35,7 @@ Carbyon is a Dutch DAC startup founded in 2019 as a spin-off from research insti
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://carbyon.com/))
 - **2026-10-01** — News: Carbyon: Today marks a significant step for Carbyon: Airhive has acquired Carbyon. Two European… ([source](https://www.linkedin.com/company/carbyon/#post-2c042cfc38ac))
 - **2026-08-29** — News: Airhive: Welcome to the Airhive team, Carbyon ! Building DAC at commercial scale has never been… ([source](https://www.linkedin.com/company/carbonnet-limited/#post-ac68b7f0ced4))
 - **2026-08-27** — News: Carbyon: Today marks a significant step for Carbyon: Airhive has acquired Carbyon. Two European… ([source](https://www.linkedin.com/company/carbyon/#post-199116260e4a))

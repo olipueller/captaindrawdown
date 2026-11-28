@@ -7,7 +7,7 @@ url: "/directory/carbon-energy/"
 pathway: "DAC"
 liveliness: "🟡 Moderate"
 seo_title: "Carbon Energy: direct air capture company, South Korea | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "http://www.carbonenergy.ai/"
 company_linkedin: "https://www.linkedin.com/company/carbonenergy/"
 company_country: "South Korea"
@@ -17,7 +17,7 @@ company_country: "South Korea"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Other/Undisclosed)</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>South Korea</td></tr>
   <tr><th>Website</th><td><a href="http://www.carbonenergy.ai/" target="_blank" rel="noopener">http://www.carbonenergy.ai/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonenergy/" target="_blank" rel="noopener">carbonenergy</a></td></tr>
@@ -34,6 +34,8 @@ CarbonEnergy Inc. is a Daegu-based climate-tech startup founded in March 2022. I
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical ([source](http://www.carbonenergy.ai/))
+- **2026-11-28** — News: Carbon Energy: We're excited to share an important milestone for Carbon Energy! Our Direct Air... ([source](https://www.linkedin.com/company/carbonenergy/#post-f1e2a296d04e))
 - **2026-11-16** — Status Active → Moderate ([source](N/A))
 - **2026-11-16** — Classified as DAC, supplier, 🟢 Active ([source](https://www.startupn.kr/news/articleView.html?idxno=60603))
 - **2026-11-16** — Classified as DAC, review needed, 🟡 Moderate ([source](http://www.carbonenergy.ai/))

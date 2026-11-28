@@ -7,7 +7,7 @@ url: "/directory/carbondrop/"
 pathway: "Enhanced Weathering"
 liveliness: "🟠 Suspect"
 seo_title: "Carbondrop: enhanced weathering company, Austria | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://carbondrop.net/"
 company_linkedin: "https://www.linkedin.com/company/carbondop1/"
 company_country: "Austria"
@@ -16,7 +16,7 @@ company_country: "Austria"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Website</th><td><a href="https://carbondrop.net/" target="_blank" rel="noopener">https://carbondrop.net/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbondop1/" target="_blank" rel="noopener">carbondop1</a></td></tr>
@@ -33,6 +33,7 @@ Carbondrop is a carbon removal startup in Vienna, Austria, founded in 2023, that
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://carbondrop.net/))
 - **2026-11-16** — Status Moderate → Suspect ([source](https://pitchbook.com/profiles/company/532653-58))
 - **2026-11-16** — Classified as Enhanced Weathering, supplier, 🟡 Moderate ([source](https://carbondrop.net/))
 - **2026-11-16** — Reactivated: website reachable again

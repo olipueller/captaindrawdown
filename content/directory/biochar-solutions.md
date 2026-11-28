@@ -7,7 +7,7 @@ url: "/directory/biochar-solutions/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Biochar Solutions: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.biocharsolutions.com/"
 company_country: "United States"
 ---
@@ -15,6 +15,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.biocharsolutions.com/" target="_blank" rel="noopener">https://www.biocharsolutions.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -38,6 +39,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.biocharsolutions.com/))
 - **2026-11-16** — Status Suspect → Moderate
 - **2026-11-16** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://pitchbook.com/profiles/company/459179-92))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](http://www.biocharsolutions.com))

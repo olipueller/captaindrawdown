@@ -7,7 +7,7 @@ url: "/directory/sponge-dac/"
 pathway: "DAC"
 liveliness: "🔴 Likely Dead"
 seo_title: "Sponge DAC: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.spongedac.com"
 company_linkedin: "https://www.linkedin.com/company/sponge-dac/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Other/Undisclosed)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.spongedac.com" target="_blank" rel="noopener">https://www.spongedac.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sponge-dac/" target="_blank" rel="noopener">sponge-dac</a></td></tr>
@@ -35,6 +35,7 @@ Sponge DAC, Inc. is an early-stage Direct Air Capture startup based in Cambridge
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.spongedac.com))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://uspto.report/TM/98677960))
 - **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://patents.justia.com/inventor/marek-herrmann-nowosielski))
 - **2026-04-19** — Status Suspect → Likely Dead ([source](https://uspto.report/TM/98677960))

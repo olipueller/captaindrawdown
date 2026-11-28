@@ -7,7 +7,7 @@ url: "/directory/seafields/"
 pathway: "Ocean CDR"
 liveliness: "🔴 Likely Dead"
 seo_title: "Seafields: ocean CDR company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.seafields.eco"
 company_linkedin: "https://www.linkedin.com/company/seafieldssl/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Marine CDR (Other)</td></tr>
+  <tr><th>Method</th><td>Other<br><small>No method of the list fits; the company page says what it does.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.seafields.eco" target="_blank" rel="noopener">https://www.seafields.eco</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/seafieldssl/" target="_blank" rel="noopener">seafieldssl</a></td></tr>
@@ -36,6 +36,7 @@ Seafields is a UK-based aquaculture carbon-removal company that intercepts, farm
 
 ## History
 
+- **2026-11-28** — Method set to Other ([source](https://www.seafields.eco))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://carbonherald.com/seafields-is-gathering-funds-to-turn-coastal-seaweed-crisis-into-a-cdr-solution/))
 - **2026-08-15** — Status Suspect → Active ([source](https://carbonherald.com/seafields-is-gathering-funds-to-turn-coastal-seaweed-crisis-into-a-cdr-solution/))
 - **2026-08-07** — News: Seafields Solutions Limited: We've been looking forward to sharing this news for quite some… ([source](https://www.linkedin.com/company/seafieldssl/#post-0930e2933591))

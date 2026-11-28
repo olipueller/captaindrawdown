@@ -7,7 +7,7 @@ url: "/directory/cdrexperts/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "CDRexperts: CDR enabling technology, Germany | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_url: "https://cdrexperts.earth/"
 company_linkedin: "https://www.linkedin.com/company/cdrexperts/"
 company_country: "Germany"
@@ -17,7 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Enhanced Weathering, Biochar</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://cdrexperts.earth/" target="_blank" rel="noopener">https://cdrexperts.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cdrexperts/" target="_blank" rel="noopener">cdrexperts</a></td></tr>
@@ -38,6 +38,7 @@ CDRexperts is a Bremen-based carbon dioxide removal consultancy led by geochemis
 
 ## History
 
+- **2026-11-28** — Method set to Advisory and project development ([source](https://cdrexperts.earth/))
 - **2026-11-17** — News: CDRexperts: How close is mineral carbonation (MC) to commercial-scale carbon removal? We checked... ([source](https://www.linkedin.com/company/cdrexperts/#post-b6a69920a794))
 - **2026-11-16** — Status Moderate → Active ([source](https://cdrexperts.com/))
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://cdrexperts.org/))

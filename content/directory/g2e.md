@@ -7,7 +7,7 @@ url: "/directory/g2e/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "G2E: biochar as a side business, Mexico | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_linkedin: "https://www.linkedin.com/company/g2eargentina/"
 company_country: "Mexico"
 ---
@@ -15,6 +15,7 @@ company_country: "Mexico"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Mexico</td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/g2eargentina/" target="_blank" rel="noopener">g2eargentina</a></td></tr>
   <tr><th>Status</th><td>Active (score: 70/100)</td></tr>
@@ -30,6 +31,7 @@ G2E (Green to Energy) is a Mexican company that sells biomass gasification plant
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment
 - **2026-11-16** — Status Moderate → Active
 - **2026-11-16** — Classified as Biochar, side business, 🟡 Moderate ([source](https://biochar-international.org/event/biochar-for-climate-action-masterclass/))
 - **2026-11-16** — Classified as Biochar, review needed, 🟡 Moderate

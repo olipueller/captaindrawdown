@@ -7,7 +7,7 @@ url: "/directory/frichs-pyrolysis-aps/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Frichs Pyrolysis Aps: biochar company, Denmark | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://frichs-pyrolysis.com/"
 company_linkedin: "https://www.linkedin.com/company/frichs-pyrolysis/"
 company_country: "Denmark"
@@ -17,7 +17,7 @@ company_country: "Denmark"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Website</th><td><a href="https://frichs-pyrolysis.com/" target="_blank" rel="noopener">https://frichs-pyrolysis.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/frichs-pyrolysis/" target="_blank" rel="noopener">frichs-pyrolysis</a></td></tr>
@@ -36,6 +36,7 @@ Frichs Pyrolysis ApS is a Danish development company based in Horsens that build
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://frichs-pyrolysis.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://energywatch.com/EnergyNews/Utilities/article18369276.ece))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://frichs-pyrolysis.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.biochareurope.eu/members))

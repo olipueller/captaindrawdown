@@ -7,7 +7,7 @@ url: "/directory/nordic-offset/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Nordic Offset: CDR enabling technology, Finland | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://nordicoffset.fi/"
 company_country: "Finland"
 ---
@@ -16,7 +16,7 @@ company_country: "Finland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>Finland</td></tr>
   <tr><th>Website</th><td><a href="https://nordicoffset.fi/" target="_blank" rel="noopener">https://nordicoffset.fi/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -33,6 +33,7 @@ Nordic Offset (Nordic Offset Oy) is a Finnish carbon footprint management consul
 
 ## History
 
+- **2026-11-28** — Method set to Advisory and project development ([source](https://nordicoffset.fi/))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://nordicoffset.fi/en/carbon-offsetting/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/nordic-offset))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/marketplace/nordic-offset))

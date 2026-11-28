@@ -7,7 +7,7 @@ url: "/directory/shropshire-council/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Shropshire Council: biochar as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.shropshire.gov.uk"
 company_country: "United Kingdom"
 ---
@@ -15,7 +15,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.shropshire.gov.uk" target="_blank" rel="noopener">https://www.shropshire.gov.uk</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -30,6 +30,7 @@ Shropshire Council is the unitary local authority for Shropshire in England. As 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.shropshire.gov.uk))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://newsroom.shropshire.gov.uk/2025/03/plans-to-produce-biochar-in-ludlow-given-the-go-ahead/))
 - **2026-11-16** — Added to the directory ([source](https://www.cdr.fyi/supplier/shropshire-council))

@@ -7,7 +7,7 @@ url: "/directory/global-carbon-council-gcc/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Global Carbon Council (GCC): CDR enabling technology, Qatar | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://globalcarboncouncil.com/"
 company_linkedin: "https://www.linkedin.com/company/globalcarboncouncil/"
 company_country: "Qatar"
@@ -17,7 +17,7 @@ company_country: "Qatar"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>Qatar</td></tr>
   <tr><th>Website</th><td><a href="https://globalcarboncouncil.com/" target="_blank" rel="noopener">https://globalcarboncouncil.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/globalcarboncouncil/" target="_blank" rel="noopener">globalcarboncouncil</a></td></tr>
@@ -36,6 +36,7 @@ Global Carbon Council (GCC) is an international carbon crediting program and reg
 
 ## History
 
+- **2026-11-28** — Method set to Registry and standard ([source](https://globalcarboncouncil.com/))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://globalcarboncouncil.com/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/global-carbon-council))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/marketplace/global-carbon-council))

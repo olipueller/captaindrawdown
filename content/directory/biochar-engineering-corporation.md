@@ -7,7 +7,7 @@ url: "/directory/biochar-engineering-corporation/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Biochar Engineering Corporation: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.forsale.dynadot.com/biocharengineering.com"
 company_country: "United States"
 ---
@@ -15,6 +15,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.forsale.dynadot.com/biocharengineering.com" target="_blank" rel="noopener">https://www.forsale.dynadot.com/biocharengineering.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -29,6 +30,7 @@ Biochar Engineering Corporation was a biochar technology company founded in 2009
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.forsale.dynadot.com/biocharengineering.com))
 - **2026-11-16** — Status Likely Dead → Moderate
 - **2026-11-16** — Classified as Biochar, supplier, 🔴 Likely Dead ([source](https://renewable-carbon.eu/news/biochar-engineering-corporation-adds-biochar-to-usda-biopreferred-online-catalog/))
 - **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/biochar-engineering-corporation))

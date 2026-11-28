@@ -7,7 +7,7 @@ url: "/directory/crew-carbon/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
 seo_title: "CREW Carbon: enhanced weathering company, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://crewcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/crew-carbon/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
   <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Ocean Alkalinity Enhancement</td></tr>
+  <tr><th>Method</th><td>Wastewater alkalinity enhancement<br><small>Doses alkaline minerals in wastewater treatment plants.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://crewcarbon.com/" target="_blank" rel="noopener">https://crewcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/crew-carbon/" target="_blank" rel="noopener">crew-carbon</a></td></tr>
@@ -51,6 +51,8 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Wastewater alkalinity enhancement ([source](https://crewcarbon.com/))
+- **2026-11-25** — News: CREW Carbon: PARC Pilot Spotlight | CREW Carbon How can we improve wastewater treatment while... ([source](https://www.linkedin.com/company/crew-carbon/#post-efc489f273a8))
 - **2026-11-13** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has... ([source](https://www.linkedin.com/company/nulife-greentech/#post-e66e2e377376))
 - **2026-10-19** — News: CREW Carbon: PARC Spotlight | CREW Carbon How can we improve wastewater treatment while reducing… ([source](https://www.linkedin.com/company/crew-carbon/#post-cab200f52e4f))
 - **2026-10-12** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/nulife-greentech/#post-5e4eb86cc6d0))
@@ -79,8 +81,6 @@ Independently verified by carbon-credit registries:
 - **2026-08-10** — News: CREW Carbon: CREW has signed a long-term CO2 removal offtake agreement with Microsoft ! When some ([source](https://www.linkedin.com/company/crew-carbon/#post-ea42e8b16d24))
 - **2026-08-08** — News: Microsoft Secures 23,602 Carbon Removal Credits from CREW Carbon to Diversify Portfolio &#8211… ([source](https://biochartoday.com/news/microsoft-secures-23602-carbon-removal-credits-from-crew-carbon-to-diversify-portfolio/?utm_source=bluesky&utm_medium=jetpack_social))
 - **2026-08-07** — News: Microsoft inks wastewater carbon removal deal with Crew Carbon | BusinessGreen News ([source](https://www.businessgreen.com/news/4534043/microsoft-inks-wastewater-carbon-removal-deal-crew-carbon))
-- **2026-08-07** — News: Why Wastewater Carbon Removal Matters for Oceans - CREW Carbon ([source](https://crewcarbon.com/why-wastewater-carbon-removal-matters-for-oceans/))
-- **2026-08-07** — News: CarbonPlan's collective case for preprinting in CDR is right: preprints surface results 5 to 15… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mshyra2ki426))
 
 ---
 

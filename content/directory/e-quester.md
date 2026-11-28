@@ -7,7 +7,7 @@ url: "/directory/e-quester/"
 pathway: "DAC"
 liveliness: "🔴 Likely Dead"
 seo_title: "E-quester: direct air capture company, Canada | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://e-quester.com/"
 company_linkedin: "https://www.linkedin.com/company/e-quester/"
 company_country: "Canada"
@@ -16,7 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Liquid Solvent)</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://e-quester.com/" target="_blank" rel="noopener">https://e-quester.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/e-quester/" target="_blank" rel="noopener">e-quester</a></td></tr>
@@ -35,6 +35,7 @@ E-quester is a University of Toronto spinout founded in 2021 that is developing 
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical ([source](https://e-quester.com/))
 - **2026-09-15** — Status Suspect → Likely Dead ([source](https://pubs.rsc.org/en/content/articlehtml/2025/su/d5su00227c))
 - **2026-04-19** — Classified as DAC, supplier, 🟠 Suspect ([source](https://e-quester.com/))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))

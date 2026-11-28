@@ -7,7 +7,7 @@ url: "/directory/beetle-regen-solutions/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Beetle Regen Solutions: biochar company, India | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.beetleregen.com/"
 company_linkedin: "https://www.linkedin.com/company/beetle-regen-solutions/"
 company_country: "India"
@@ -17,7 +17,7 @@ company_country: "India"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://www.beetleregen.com/" target="_blank" rel="noopener">https://www.beetleregen.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/beetle-regen-solutions/" target="_blank" rel="noopener">beetle-regen-solutions</a></td></tr>
@@ -36,6 +36,7 @@ Beetle Regen Solutions is an India-based regenerative agriculture startup founde
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://www.beetleregen.com/))
 - **2026-09-19** — News: Beetle Regen Solutions: Beetle Regen Solutions has partnered with IDH India and BESTSELLER on a new ([source](https://www.linkedin.com/company/beetle-regen-solutions/#post-ef3208ce8351))
 - **2026-09-07** — News: Tapovanam Organic Farming Systems: Announcing Cohort 2 of our India CDR Startup #Accelerator… ([source](https://www.linkedin.com/company/tapovanam-organic-farming-systems-sustainable-business-regenerative-agriculture/#post-965deb7d47d8))
 - **2026-09-07** — News: Engrow: Announcing Cohort 2 of our ð®ð3 India CDR Startup #Accelerator Program ð We… ([source](https://www.linkedin.com/company/engrow-group/#post-bca5e13d4f54))

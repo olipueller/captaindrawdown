@@ -7,7 +7,7 @@ url: "/directory/northmore-gordon/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Northmore Gordon: CDR enabling technology, Australia | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://northmoregordon.com/"
 company_linkedin: "https://www.linkedin.com/company/northmore-gordon-pty-ltd/"
 company_country: "Australia"
@@ -16,7 +16,7 @@ company_country: "Australia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://northmoregordon.com/" target="_blank" rel="noopener">https://northmoregordon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/northmore-gordon-pty-ltd/" target="_blank" rel="noopener">northmore-gordon-pty-ltd</a></td></tr>
@@ -35,6 +35,7 @@ Northmore Gordon is an Australian energy and carbon advisory consultancy (founde
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://northmoregordon.com/))
 - **2026-09-12** — News: Northmore Gordon: CCMAP REPORTING FOR NSW SITES IS COMING SOON New Mandatory Climate Change… ([source](https://www.linkedin.com/company/northmore-gordon-pty-ltd/#post-126fdfe1fa84))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://northmoregordon.com/))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/marketplace/northmore-gordon))

@@ -7,7 +7,7 @@ url: "/directory/natural-capital-rebank-inc/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Natural Capital ReBank Inc: CDR enabling technology, Canada | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://ncrb.world/"
 company_country: "Canada"
 ---
@@ -15,7 +15,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://ncrb.world/" target="_blank" rel="noopener">https://ncrb.world/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -32,6 +32,7 @@ Natural Capital ReBank (NCRB) is building a trading platform for carbon and othe
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://ncrb.world/))
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://ncrb.world/))
 - **2026-11-16** — Added to the directory ([source](https://www.cdr.fyi/marketplace/natural-capital-rebank))
 

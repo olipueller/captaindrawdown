@@ -7,7 +7,7 @@ url: "/directory/european-biochar-industry-consortium/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "European Biochar Industry Consortium: biochar ecosystem company, Germany | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.biochareurope.eu/"
 company_linkedin: "https://www.linkedin.com/company/biochareurope/"
 company_country: "Germany"
@@ -17,7 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.biochareurope.eu/" target="_blank" rel="noopener">https://www.biochareurope.eu/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biochareurope/" target="_blank" rel="noopener">biochareurope</a></td></tr>
@@ -36,6 +36,7 @@ The European Biochar Industry Consortium (EBI), now operating as Biochar Europe,
 
 ## History
 
+- **2026-11-28** — Method set to Services and field building ([source](https://www.biochareurope.eu/))
 - **2026-08-30** — News: CarStorCon: „Decarbonizing the Built Environment with Biochar: A Blueprint“ - das Whitepaper von ([source](https://www.linkedin.com/company/carstorcon-technologies/#post-3c105b05636a))
 - **2026-08-15** — Status Moderate → Active
 - **2026-08-05** — News: Novocarbo: A year ago, we shared insights from our first collaborations testing biochar in asphalt. ([source](https://www.linkedin.com/company/carbo3-gmbh/#post-761801bb416b))

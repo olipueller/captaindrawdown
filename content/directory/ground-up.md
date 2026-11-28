@@ -7,7 +7,7 @@ url: "/directory/ground-up/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Ground Up: biochar company, India | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.ground-up.in"
 company_linkedin: "https://www.linkedin.com/company/ground-up-in/"
 company_country: "India"
@@ -16,6 +16,7 @@ company_country: "India"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://www.ground-up.in" target="_blank" rel="noopener">https://www.ground-up.in</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ground-up-in/" target="_blank" rel="noopener">ground-up-in</a></td></tr>
@@ -43,6 +44,9 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.ground-up.in))
+- **2026-11-23** — News: Ground Up: The Government of India issued S.O. 6170(E) on 11 November 2026, which introduces the... ([source](https://www.linkedin.com/company/ground-up-in/#post-2a9c09447383))
+- **2026-11-21** — News: Supercritical: Big news: India just recognized biochar under its fertilizer regulations. The... ([source](https://www.linkedin.com/company/gosupercritical/#post-43d1a07e0415))
 - **2026-10-14** — News: Ground Up: Project Nandani is rated A by Sylvera . 5/5 for permanence. 5/5 for additionality. 5/5… ([source](https://www.linkedin.com/company/ground-up-in/#post-76f306421da9))
 - **2026-10-06** — News: What I ask a biochar project before we sign an exclusive deal ([source](https://thecarbonlowdown.substack.com/p/what-i-ask-a-biochar-project-before))
 - **2026-09-14** — News: Biochar Demand Hits 2.99 Million Tonnes: Can Corporate Buyers Trigger a Supply Crunch? • Carbon… ([source](https://carboncredits.com/biochar-demand-hits-2-99-million-tonnes-can-corporate-buyers-trigger-a-supply-crunch/))

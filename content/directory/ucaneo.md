@@ -7,7 +7,7 @@ url: "/directory/ucaneo/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Ucaneo: direct air capture company, Germany | Captain Drawdown"
-lastmod: "2026-11-14"
+lastmod: "2026-11-28"
 company_url: "https://www.ucaneo.com/"
 company_linkedin: "https://www.linkedin.com/company/ucaneo/"
 company_country: "Germany"
@@ -16,7 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Liquid Solvent)</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.ucaneo.com/" target="_blank" rel="noopener">https://www.ucaneo.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ucaneo/" target="_blank" rel="noopener">ucaneo</a></td></tr>
@@ -39,6 +39,7 @@ Ucaneo is a Berlin-based direct air capture startup developing a biomimetic elec
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical ([source](https://www.ucaneo.com/))
 - **2026-11-14** — News: CDR.fyi: This week saw some key developments in durable CDR, as carbon removal was included in... ([source](https://www.linkedin.com/company/cdr-fyi/#post-ae970693ba2c))
 - **2026-09-25** — News: Ucaneo: Our CEO &amp; Co-Founder Florian Tiller spoke to Sophie Gregory from gasworld about what… ([source](https://www.linkedin.com/company/ucaneo/#post-95614e29c79e))
 - **2026-08-20** — News: Ucaneo: Our CEO &amp; Co-Founder Florian Tiller spoke to Sophie Gregory from gasworld about what… ([source](https://www.linkedin.com/company/ucaneo/#post-c1c78251f64f))

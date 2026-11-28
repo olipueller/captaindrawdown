@@ -7,7 +7,7 @@ url: "/directory/sosna-metelyk/"
 pathway: "DAC"
 liveliness: "🟠 Suspect"
 seo_title: "Sosna Metelyk: direct air capture company, Ukraine | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://sosnametelyk.com/"
 company_country: "Ukraine"
 ---
@@ -15,7 +15,7 @@ company_country: "Ukraine"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Cryogenic)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Ukraine</td></tr>
   <tr><th>Website</th><td><a href="https://sosnametelyk.com/" target="_blank" rel="noopener">https://sosnametelyk.com/</a></td></tr>
   <tr><th>Status</th><td>Suspect (score: 40/100)</td></tr>
@@ -32,6 +32,7 @@ Sosna Metelyk is an unfunded American-Ukrainian early-stage climate hardware sta
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://sosnametelyk.com/))
 - **2026-08-15** — Status Moderate → Suspect ([source](https://www.startus-insights.com/innovators-guide/energy-startups-and-companies/))
 - **2026-05-01** — Status Suspect → Moderate ([source](https://www.startus-insights.com/innovators-guide/energy-startups-and-companies/))
 - **2026-04-19** — Classified as DAC, supplier, 🟠 Suspect ([source](https://sosnametelyk.com/))

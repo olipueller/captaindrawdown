@@ -7,7 +7,7 @@ url: "/directory/novocarbo/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Novocarbo: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-09-29"
+lastmod: "2026-11-28"
 company_url: "https://www.novocarbo.com/"
 company_linkedin: "https://www.linkedin.com/company/novocarbo/"
 company_country: "Germany"
@@ -16,6 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.novocarbo.com/" target="_blank" rel="noopener">https://www.novocarbo.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/novocarbo/" target="_blank" rel="noopener">novocarbo</a></td></tr>
@@ -46,6 +47,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.novocarbo.com/))
 - **2026-09-29** — News: Novocarbo: European cities are counting on carbon removal #CDR to compensate for a fifth of their… ([source](https://www.linkedin.com/company/novocarbo/#post-801575a0833b))
 - **2026-09-16** — News: Carbon Dioxide Removal Market - A Global and Regional Analysis: Focus on Technology Type, Carbon… ([source](https://bisresearch.com/industry-report/carbon-dioxide-removal-market.html))
 - **2026-08-05** — News: Novocarbo: A year ago, we shared insights from our first collaborations testing biochar in asphalt. ([source](https://www.linkedin.com/company/carbo3-gmbh/#post-761801bb416b))

@@ -7,7 +7,7 @@ url: "/directory/biochar-byte/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Biochar Byte: biochar company, India | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://biocharbyte.com/"
 company_linkedin: "https://www.linkedin.com/company/biochar-byte-agtech-pvt-ltd/"
 company_country: "India"
@@ -16,6 +16,7 @@ company_country: "India"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://biocharbyte.com/" target="_blank" rel="noopener">https://biocharbyte.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biochar-byte-agtech-pvt-ltd/" target="_blank" rel="noopener">biochar-byte-agtech-pvt-ltd</a></td></tr>
@@ -34,6 +35,7 @@ Biochar Byte AgTech Pvt Ltd is an early-stage Pune-based Indian startup incorpor
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://biocharbyte.com/))
 - **2026-09-07** — News: Tapovanam Organic Farming Systems: Announcing Cohort 2 of our India CDR Startup #Accelerator… ([source](https://www.linkedin.com/company/tapovanam-organic-farming-systems-sustainable-business-regenerative-agriculture/#post-965deb7d47d8))
 - **2026-09-07** — News: Engrow: Announcing Cohort 2 of our ð®ð3 India CDR Startup #Accelerator Program ð We… ([source](https://www.linkedin.com/company/engrow-group/#post-bca5e13d4f54))
 - **2026-08-15** — Status Suspect → Active ([source](https://tracxn.com/d/companies/biochar-byte/__oGsOjgGJIIi-WRbeNbFFekm8Hs7wmYdLOM02gKb7fAs))

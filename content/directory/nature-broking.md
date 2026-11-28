@@ -7,7 +7,7 @@ url: "/directory/nature-broking/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Nature Broking: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.naturebroking.com/"
 company_linkedin: "https://www.linkedin.com/company/nature-broking/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.naturebroking.com/" target="_blank" rel="noopener">https://www.naturebroking.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nature-broking/" target="_blank" rel="noopener">nature-broking</a></td></tr>
@@ -36,6 +36,8 @@ Nature Broking is a UK-based natural capital brokerage that builds and manages t
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.naturebroking.com/))
+- **2026-11-27** — News: Nature Broking: In the first half of 2026, UK companies spent £1.8m on carbon credits from UK... ([source](https://www.linkedin.com/company/nature-broking/#post-817efd30df45))
 - **2026-08-29** — News: Nature Broking: CCP approval covers 95% of the market. Real progress, although not a substitute for ([source](https://www.linkedin.com/company/nature-broking/#post-a9f693da1c3c))
 - **2026-07-24** — News: Nature Broking: Last week we announced the QBE Buyers Club, and in 48 hours the coverage reached… ([source](https://www.linkedin.com/company/nature-broking/#post-11b7e6ae4a98))
 - **2026-06-27** — News: Breakfast and Learn | InPlanet ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7476192017988116481/))

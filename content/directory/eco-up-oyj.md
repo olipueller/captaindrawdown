@@ -7,7 +7,7 @@ url: "/directory/eco-up-oyj/"
 pathway: "Biomass Burial"
 liveliness: "🟡 Moderate"
 seo_title: "Eco Up Oyj: biomass burial as a side business, Finland | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://ecoup.fi"
 company_country: "Finland"
 ---
@@ -15,7 +15,7 @@ company_country: "Finland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biomass in building materials<br><small>Stores biogenic carbon in long-lived wood or fibre building products.</small></td></tr>
   <tr><th>Country</th><td>Finland</td></tr>
   <tr><th>Website</th><td><a href="https://ecoup.fi" target="_blank" rel="noopener">https://ecoup.fi</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -39,6 +39,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biomass in building materials ([source](https://ecoup.fi))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biomass Burial, side business, 🟢 Active ([source](https://registry.puro.earth/projects/926954))
 - **2026-11-16** — Added to the directory ([source](https://registry.puro.earth/projects))

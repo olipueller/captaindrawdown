@@ -7,7 +7,7 @@ url: "/directory/patch/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Patch: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-06"
+lastmod: "2026-11-28"
 company_url: "https://www.patch.io/"
 company_linkedin: "https://www.linkedin.com/company/usepatch/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.patch.io/" target="_blank" rel="noopener">https://www.patch.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/usepatch/" target="_blank" rel="noopener">usepatch</a></td></tr>
@@ -39,6 +39,7 @@ Patch is a San Francisco-based carbon credit platform that combines software, da
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.patch.io/))
 - **2026-11-06** — News: Patch: Supply says 6%. Buyers say 92%. That's the gap I keep coming back to in our 2026 data... ([source](https://www.linkedin.com/company/usepatch/#post-0b7ef5b4594b))
 - **2026-10-29** — News: A patch of the Gulf of Maine turned hot pink: scientists poured 16,500 gallons of lye into the sea… ([source](https://www.futura-sciences.com/en/a-patch-of-the-gulf-of-maine-turned-hot-pink-scientists-poured-16500-gallons-of-lye-into-the-sea-to-help-it-absorb-co2_901932/))
 - **2026-10-20** — News: Munich Climate Week is underway, and Carbon Dioxide Remov ([source](https://www.linkedin.com/feed/update/urn:li:share:7518225992646250496/))

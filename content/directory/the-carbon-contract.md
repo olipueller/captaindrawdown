@@ -4,19 +4,19 @@ layout: "single"
 type: "directory"
 description: "Online marketplace that sells certified biochar carbon removal credits from Swedish producers (for example Solör Bioenergy's retrofitted district-heating boilers) to companies, packaged as \"Sink…"
 url: "/directory/the-carbon-contract/"
-pathway: "Enabling Tech"
+pathway: "Biochar"
 liveliness: "🟡 Moderate"
-seo_title: "The Carbon Contract: CDR enabling technology, Sweden | Captain Drawdown"
-lastmod: "2026-11-16"
+seo_title: "The Carbon Contract: biochar ecosystem company, Sweden | Captain Drawdown"
+lastmod: "2026-11-28"
 company_url: "https://thecarboncontract.com/"
 company_country: "Sweden"
 ---
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://thecarboncontract.com/" target="_blank" rel="noopener">https://thecarboncontract.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -31,6 +31,7 @@ The Carbon Contract is a Swedish marketplace that connects companies with certif
 
 ## History
 
+- **2026-11-28** — Pathway changed from Enabling Tech to Biochar; Method set to Services and field building ([source](https://thecarboncontract.com/))
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://thecarboncontract.com/))
 - **2026-11-16** — Classified as Enabling Tech, review needed, 🟡 Moderate
 - **2026-11-16** — Classified as Enabling Tech, review needed, 🟡 Moderate ([source](https://en.wikipedia.org/wiki/The_Carbon_Removers))

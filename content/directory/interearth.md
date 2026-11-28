@@ -7,7 +7,7 @@ url: "/directory/interearth/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "InterEarth: biomass burial company, Australia | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.inter.earth/"
 company_linkedin: "https://www.linkedin.com/company/interearth/"
 company_country: "Australia"
@@ -17,7 +17,7 @@ company_country: "Australia"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://www.inter.earth/" target="_blank" rel="noopener">https://www.inter.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/interearth/" target="_blank" rel="noopener">interearth</a></td></tr>
@@ -48,6 +48,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biomass burial on land ([source](https://www.inter.earth/))
 - **2026-04-19** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://www.inter.earth/whatwedo))
 - **2026-04-19** — Status Moderate → Active ([source](https://www.cdr.fyi/blog/cdr-monthly-recap-july-24))
 - **2026-04-19** — Classified as Biomass Burial, supplier, 🟡 Moderate ([source](https://www.inter.earth/whatwedo))

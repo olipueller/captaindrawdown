@@ -7,7 +7,7 @@ url: "/directory/bio-restorative-ideas/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Bio-Restorative Ideas: biochar company, Puerto Rico | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://bri.earth/"
 company_linkedin: "https://www.linkedin.com/company/bio-restorative-ideas-llc/"
 company_country: "Puerto Rico"
@@ -16,6 +16,7 @@ company_country: "Puerto Rico"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Puerto Rico</td></tr>
   <tr><th>Website</th><td><a href="https://bri.earth/" target="_blank" rel="noopener">https://bri.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bio-restorative-ideas-llc/" target="_blank" rel="noopener">bio-restorative-ideas-llc</a></td></tr>
@@ -34,6 +35,7 @@ Bio-Restorative Ideas (BRi) is a Puerto Rico-based biochar producer that transfo
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://bri.earth/))
 - **2026-05-22** — Status Suspect → Likely Dead ([source](https://tracxn.com/d/companies/bio-restorative-ideas/__izSsxVBTDyidnC5QquHTc8oP4jrX7VY_dlkO7USseoQ))
 - **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://bri.earth/))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/bio-restorative-ideas))

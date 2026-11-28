@@ -7,7 +7,7 @@ url: "/directory/super6-carbon/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Super6 Carbon: BECCS company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.super6carbon.com/"
 company_linkedin: "https://www.linkedin.com/company/super6-carbon-inc/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.super6carbon.com/" target="_blank" rel="noopener">https://www.super6carbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/super6-carbon-inc/" target="_blank" rel="noopener">super6-carbon-inc</a></td></tr>
@@ -36,6 +36,7 @@ Super6 Carbon is a U.S. engineered-CDR project developer that aggregates concent
 
 ## History
 
+- **2026-11-28** — Method set to Capture technology and project development ([source](https://www.super6carbon.com/))
 - **2026-09-01** — News: Super6 Carbon: Excited to share some big news: Super6 Carbon, Inc. and ADM have signed an MOU to… ([source](https://www.linkedin.com/company/super6-carbon-inc/#post-0d3ba0d48e01))
 - **2026-08-15** — Status Suspect → Active ([source](https://carbonherald.com/adm-teams-up-with-super6-carbon-to-monetise-carbon-removal-at-decatur-site/))
 - **2026-08-03** — News: Super6 Carbon: https://lnkd.in/gV-ryxDh ADM Teams Up with Super6 Carbon To Monetise Carbon Removal… ([source](https://www.linkedin.com/company/super6-carbon-inc/#post-29d2fed8ccd4))

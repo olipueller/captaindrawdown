@@ -7,7 +7,7 @@ url: "/directory/ceres/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "CERES: CDR enabling technology, Germany | Captain Drawdown"
-lastmod: "2026-10-31"
+lastmod: "2026-11-28"
 company_url: "https://www.ceres-cert.de"
 company_linkedin: "https://www.linkedin.com/company/ceres-certification-of-environmental-standards-gmbh/"
 company_country: "Germany"
@@ -17,7 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Afforestation</td></tr>
-  <tr><th>Method</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.ceres-cert.de" target="_blank" rel="noopener">https://www.ceres-cert.de</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ceres-certification-of-environmental-standards-gmbh/" target="_blank" rel="noopener">ceres-certification-of-environmental-standards-gmbh</a></td></tr>
@@ -36,6 +36,7 @@ CERES (CERtification of Environmental Standards GmbH) is a German inspection and
 
 ## History
 
+- **2026-11-28** — Method set to Measurement and verification ([source](https://www.ceres-cert.de))
 - **2026-10-31** — News: Biodiversal: 2026 Q1: 6 clusters. 560 families. 72 production sites. From Pitalito (Huila) to… ([source](https://www.linkedin.com/company/biodiversal/#post-a2497b8e5fe9))
 - **2026-09-28** — News: Biodiversal: 2026 Q1: 6 clusters. 560 families. 72 production sites. From Pitalito (Huila) to… ([source](https://www.linkedin.com/company/biodiversal-biogrowth/#post-adc0b80d9dfe))
 - **2026-09-17** — News: Reverion: When great partners scale together, exciting things happen! Great to see the partnership… ([source](https://www.linkedin.com/company/reverion/#post-f2028d3cda61))

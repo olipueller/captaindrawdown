@@ -7,7 +7,7 @@ url: "/directory/minera-systems/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "Minera Systems: biomass burial company, Canada | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://minerasystems.com/"
 company_linkedin: "https://www.linkedin.com/company/minera-systems/"
 company_country: "Canada"
@@ -17,7 +17,7 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Other<br><small>No method of the list fits; the company page says what it does.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://minerasystems.com/" target="_blank" rel="noopener">https://minerasystems.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/minera-systems/" target="_blank" rel="noopener">minera-systems</a></td></tr>
@@ -36,6 +36,7 @@ Minera Systems is an early-stage Canadian cleantech startup based in Squamish, B
 
 ## History
 
+- **2026-11-28** — Method set to Other ([source](https://minerasystems.com/))
 - **2026-05-01** — Status Moderate → Active ([source](https://minerasystems.com/))
 - **2026-04-19** — Classified as Biomass Burial, supplier, 🟡 Moderate ([source](https://minerasystems.com/))
 - **2026-04-19** — Status Moderate → Active ([source](https://minerasystems.com/))

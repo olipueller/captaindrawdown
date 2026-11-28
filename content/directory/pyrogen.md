@@ -7,7 +7,7 @@ url: "/directory/pyrogen/"
 pathway: "Biochar"
 liveliness: "🟠 Suspect"
 seo_title: "Pyrogen: biochar company, Kenya | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.pyrogen.energy/"
 company_linkedin: "https://www.linkedin.com/company/pyrogen-energy/"
 company_country: "Kenya"
@@ -17,6 +17,7 @@ company_country: "Kenya"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
   <tr><th>Country</th><td>Kenya</td></tr>
   <tr><th>Website</th><td><a href="https://www.pyrogen.energy/" target="_blank" rel="noopener">https://www.pyrogen.energy/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/pyrogen-energy/" target="_blank" rel="noopener">pyrogen-energy</a></td></tr>
@@ -35,6 +36,7 @@ Pyrogen is a Kenya-based biochar-concrete carbon removal startup founded in 2022
 
 ## History
 
+- **2026-11-28** — Method set to Biochar products ([source](https://www.pyrogen.energy/))
 - **2026-11-15** — Status Active → Suspect ([source](registry_activity))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.pyrogen.energy/))
 - **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.pyrogen.energy/))

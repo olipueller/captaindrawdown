@@ -7,7 +7,7 @@ url: "/directory/leilaccalix/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Leilac/Calix: direct air capture as a side business, Australia | Captain Drawdown"
-lastmod: "2026-10-18"
+lastmod: "2026-11-28"
 company_url: "https://www.leilac.com/"
 company_linkedin: "https://www.linkedin.com/company/leilac/"
 company_country: "Australia"
@@ -17,7 +17,7 @@ company_country: "Australia"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Ocean Alkalinity Enhancement</td></tr>
+  <tr><th>Method</th><td>Sorbents and components<br><small>Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://www.leilac.com/" target="_blank" rel="noopener">https://www.leilac.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/leilac/" target="_blank" rel="noopener">leilac</a></td></tr>
@@ -36,6 +36,7 @@ Leilac is a 93%-owned subsidiary of ASX-listed Calix Limited that develops indir
 
 ## History
 
+- **2026-11-28** — Method set to Sorbents and components ([source](https://www.leilac.com/))
 - **2026-10-18** — News: Leilac/Calix: A major step forward for low-carbon cement production. Leilac and Adani Cement 's ([source](https://www.linkedin.com/company/leilac/#post-4449b24d8f12))
 - **2026-08-29** — News: Leilac/Calix: Another step towards commercial deployment. #Leilac has signed a paid engineering… ([source](https://www.linkedin.com/company/leilac/#post-9d76a8670eab))
 - **2026-08-15** — Status Moderate → Active ([source](https://www.calix.com/careers.html))

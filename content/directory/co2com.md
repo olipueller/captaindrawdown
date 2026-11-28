@@ -7,7 +7,7 @@ url: "/directory/co2com/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "CO2.com: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.co2.com/"
 company_linkedin: "https://www.linkedin.com/company/co2/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.co2.com/" target="_blank" rel="noopener">https://www.co2.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/co2/" target="_blank" rel="noopener">co2</a></td></tr>
@@ -35,6 +35,7 @@ CO2.com is a curated climate portfolio provider that packages and sells carbon c
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.co2.com/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active

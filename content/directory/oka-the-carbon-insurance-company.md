@@ -7,7 +7,7 @@ url: "/directory/oka-the-carbon-insurance-company/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Oka, The Carbon Insurance Company: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://carboninsurance.co"
 company_country: "United States"
 ---
@@ -15,6 +15,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Rating and insurance<br><small>Rates removal projects or insures their delivery.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://carboninsurance.co" target="_blank" rel="noopener">https://carboninsurance.co</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -31,6 +32,7 @@ Oka, The Carbon Insurance Company is a carbon-credit insurer that sells cover to
 
 ## History
 
+- **2026-11-28** — Method set to Rating and insurance ([source](https://carboninsurance.co))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://carboninsurance.co/resources?category_equal=news))
 - **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/carbonpool/))

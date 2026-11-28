@@ -7,7 +7,7 @@ url: "/directory/pacific-biochar/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Pacific Biochar: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-12"
+lastmod: "2026-11-28"
 company_url: "https://www.pacificbiochar.com"
 company_linkedin: "https://www.linkedin.com/company/pacific-biochar/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Biomass Carbon Removal</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.pacificbiochar.com" target="_blank" rel="noopener">https://www.pacificbiochar.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/pacific-biochar/" target="_blank" rel="noopener">pacific-biochar</a></td></tr>
@@ -48,6 +48,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.pacificbiochar.com))
 - **2026-11-12** — News: Pacific Biochar: Isometric has issued Pacific Biochar ’s first verified carbon removal credits... ([source](https://www.linkedin.com/company/pacific-biochar/#post-1c26064fe40a))
 - **2026-11-05** — News: HSC Biochar Carbon Removal — biochar ([source](https://www.icvcm.org/case_study/using-biochar-to-improve-soils-and-remove-carbon-in-california))
 - **2026-10-11** — News: Pacific Biochar: Our Humboldt Sawmill project has been generating carbon credits since 2020, and… ([source](https://www.linkedin.com/company/pacific-biochar/#post-38dcca3fad4e))

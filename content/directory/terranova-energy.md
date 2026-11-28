@@ -7,7 +7,7 @@ url: "/directory/terranova-energy/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "TerraNova Energy: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.terranova-energy.com/"
 company_linkedin: "https://www.linkedin.com/company/terranova-energy/"
 company_country: "Germany"
@@ -17,6 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.terranova-energy.com/" target="_blank" rel="noopener">https://www.terranova-energy.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/terranova-energy/" target="_blank" rel="noopener">terranova-energy</a></td></tr>
@@ -35,6 +36,7 @@ TerraNova Energy is a Düsseldorf-based technology provider and licensor that bu
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.terranova-energy.com/))
 - **2026-08-31** — News: TerraNova Energy: TerraNovaÂ®ultra HTC plant receives Japanese JS certification ð for sewage… ([source](https://www.linkedin.com/company/terranova-energy/#post-bdce17702e6c))
 - **2026-08-31** — News: TerraNova Energy: Sewage sludge reaches End-of-Waste status in Poland after TerraNovaÂ®ultra… ([source](https://www.linkedin.com/company/terranova-energy/#post-1ef75b2fa217))
 - **2026-08-16** — News: TerraNova Energy: How can we transform the waste from one of the world's largest landfills - from… ([source](https://www.linkedin.com/company/terranova-energy/#post-8f5068c9dabf))

@@ -7,7 +7,7 @@ url: "/directory/biochar-life/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Biochar Life: biochar company, Thailand | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://biochar.life/"
 company_linkedin: "https://www.linkedin.com/company/biochar-life/"
 company_country: "Thailand"
@@ -16,6 +16,7 @@ company_country: "Thailand"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Thailand</td></tr>
   <tr><th>Website</th><td><a href="https://biochar.life/" target="_blank" rel="noopener">https://biochar.life/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biochar-life/" target="_blank" rel="noopener">biochar-life</a></td></tr>
@@ -34,6 +35,7 @@ Biochar Life is a Delaware Public Benefit Corporation and impact venture of the 
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://biochar.life/))
 - **2026-11-02** — News: Biochar Life Updates, Team, and Funding Progress | Wefunder, Home of the Community Round ([source](https://wefunder.com/biocharlife))
 - **2026-09-04** — News: Biochar Life: [BREAKING] European Union set to create &gt;€50,000,000,000 compliance market for… ([source](https://www.linkedin.com/company/biochar-life/#post-b8b26e6485af))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://carbonherald.com/biochar-life-is-helping-farmers-double-their-income-while-saving-the-planet/))

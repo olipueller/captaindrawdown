@@ -7,7 +7,7 @@ url: "/directory/recarber/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "ReCarber: BECCS ecosystem company, Sweden | Captain Drawdown"
-lastmod: "2026-10-22"
+lastmod: "2026-11-28"
 company_url: "https://recarber.com/"
 company_linkedin: "https://www.linkedin.com/company/recarber/"
 company_country: "Sweden"
@@ -17,6 +17,7 @@ company_country: "Sweden"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://recarber.com/" target="_blank" rel="noopener">https://recarber.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/recarber/" target="_blank" rel="noopener">recarber</a></td></tr>
@@ -35,6 +36,8 @@ ReCarber is a Stockholm-based startup founded in 2024 that operates a platform t
 
 ## History
 
+- **2026-11-28** — Method set to Capture technology and project development ([source](https://recarber.com/))
+- **2026-11-23** — News: ReCarber: On Friday the Swedish Energy Agency ( Energimyndigheten ) announced the results of the... ([source](https://www.linkedin.com/company/recarber/#post-12755ff81f76))
 - **2026-10-22** — News: ReCarber: On Friday the Swedish Energy Agency ( Energimyndigheten ) announced the results of the… ([source](https://www.linkedin.com/company/recarber/#post-1841a262140a))
 - **2026-04-19** — Classified as BECCS, ecosystem, 🟢 Active ([source](https://recarber.com/))
 - **2026-04-18** — Classified as BECCS, supplier, 🟢 Active ([source](https://recarber.com/))

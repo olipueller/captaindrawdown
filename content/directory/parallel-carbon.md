@@ -7,7 +7,7 @@ url: "/directory/parallel-carbon/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Parallel Carbon: direct air capture company, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-10"
+lastmod: "2026-11-28"
 company_url: "https://www.parallelcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/parallel-carbon/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.parallelcarbon.com/" target="_blank" rel="noopener">https://www.parallelcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/parallel-carbon/" target="_blank" rel="noopener">parallel-carbon</a></td></tr>
@@ -36,6 +36,7 @@ Parallel Carbon is a Manchester, UK-based company founded in 2021 that develops 
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical ([source](https://www.parallelcarbon.com/))
 - **2026-10-10** — News: Flux: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of its… ([source](https://www.linkedin.com/company/flux-carbon/#post-275de1ef31e9))
 - **2026-10-05** — News: Flux Carbon: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners… ([source](https://www.linkedin.com/company/flux-earth/#post-275de1ef31e9))
 - **2026-09-05** — News: PyroCCS: Happy news from our alumni community! During London Climate Action Week, four remove… ([source](https://www.linkedin.com/company/pyroccs/#post-9c412fcfa15e))

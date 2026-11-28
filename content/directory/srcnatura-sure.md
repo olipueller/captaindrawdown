@@ -7,7 +7,7 @@ url: "/directory/srcnatura-sure/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "SRCNatura Sure: biochar company, India | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://srcnaturaproducts.com/"
 company_country: "India"
 ---
@@ -15,7 +15,7 @@ company_country: "India"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://srcnaturaproducts.com/" target="_blank" rel="noopener">https://srcnaturaproducts.com/</a></td></tr>
   <tr><th>Status</th><td>Active (score: 80/100) <small>— verified via verra issuance on 2025-06-30</small></td></tr>
@@ -41,6 +41,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://srcnaturaproducts.com/))
 - **2026-05-11** — Status Moderate → Active
 - **2026-05-01** — Status Active → Moderate
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.green.earth/news/verra-registers-first-biochar-carbon-removal-project))

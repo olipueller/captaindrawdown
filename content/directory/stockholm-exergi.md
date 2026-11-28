@@ -7,7 +7,7 @@ url: "/directory/stockholm-exergi/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Stockholm Exergi: BECCS as a side business, Sweden | Captain Drawdown"
-lastmod: "2026-11-18"
+lastmod: "2026-11-28"
 company_url: "https://www.stockholmexergi.se/en/"
 company_linkedin: "https://www.linkedin.com/company/stockholm-exergi/"
 company_country: "Sweden"
@@ -17,6 +17,7 @@ aliases: ["/directory/exergi/"]
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.stockholmexergi.se/en/" target="_blank" rel="noopener">https://www.stockholmexergi.se/en/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/stockholm-exergi/" target="_blank" rel="noopener">stockholm-exergi</a></td></tr>
@@ -35,6 +36,9 @@ Stockholm Exergi is the municipal energy utility for the Stockholm region, provi
 
 ## History
 
+- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://www.stockholmexergi.se/en/))
+- **2026-11-27** — News: Big CDR Deal Alert! Stockholm Exergi&lt;&gt;Granitor ([source](https://www.cdr.fyi/blog/cdr-deal-alert-2026-09-17))
+- **2026-11-21** — News: Stockholm Exergi: The first process equipment is now in place at Beccs Stockholm Another important... ([source](https://www.linkedin.com/company/stockholm-exergi/#post-f4b27d4cd1b0))
 - **2026-11-18** — News: Snam Names Hyaccelerator 2026 Winners to Advance Industrial Carbon Capture and Energy Integration… ([source](https://news.europawire.eu/snam-names-hyaccelerator-2026-winners-to-advance-industrial-carbon-capture-and-energy-integration/eu-press-release/2026/11/18/16/06/04/188454/))
 - **2026-11-17** — News: Beccs Stockholm: The first process equipment is now in place at Beccs Stockholm Another important... ([source](https://www.linkedin.com/company/beccs-stockholm/#post-8ae3a68c7817))
 - **2026-11-06** — News: Microsoft ↔ Stockholm Exergi — beccs ([source](https://www.datacenterdynamics.com/en/news/microsoft-expands-carbon-removal-agreement-with-stockholm-exergi))
@@ -62,9 +66,6 @@ Stockholm Exergi is the municipal energy utility for the Stockholm region, provi
 - **2026-08-23** — News: Carbon Impact SAS: Un nouveau levier climatique pour les municipalitÃ©s franÃ§aises ? Le 25 mai… ([source](https://www.linkedin.com/company/carbon-impact-france/#post-70f43983599f))
 - **2026-08-22** — News: #carbonremoval #cdr #euets #crcf #carbonmarkets #climatepolicy #europe #corcs | Puro.earth ([source](https://www.linkedin.com/feed/update/urn:li:share:7496554645104988160/))
 - **2026-08-21** — News: Beccs Stockholm: A significant milestone for Beccs Stockholm and Stockholm Exergi Over the past few ([source](https://www.linkedin.com/company/beccs-stockholm/#post-4b32526d4bac))
-- **2026-08-20** — News: ClimeFi: In Q2 this year, seven new buyers made their first carbon removal commitment. Notably, the ([source](https://www.linkedin.com/company/carbonx-world/#post-c5c559524666))
-- **2026-08-13** — News: Beccs Stockholm: Stockholm Exergi's reaction to the Commission's proposal on the revised EU ETS. We ([source](https://www.linkedin.com/company/beccs-stockholm/#post-ddc296180687))
-- **2026-08-12** — News: Carbonx SAS: In Q2 this year, seven new buyers made their first carbon removal commitment. Notably, ([source](https://www.linkedin.com/company/carbonx-world/#post-6b8af173d0db))
 
 ---
 

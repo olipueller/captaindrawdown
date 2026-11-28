@@ -4,10 +4,10 @@ layout: "single"
 type: "directory"
 description: "Carbon project developer that designs, structures, and documents biochar and BECCS carbon removal projects for industrial biomass asset owners, handling methodology, MRV, ratings readiness, and buyer…"
 url: "/directory/residual-carbon/"
-pathway: "Biochar"
+pathway: "Enabling Tech"
 liveliness: "🟢 Active"
-seo_title: "Residual Carbon: biochar ecosystem company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-18"
+seo_title: "Residual Carbon: CDR enabling technology, United Kingdom | Captain Drawdown"
+lastmod: "2026-11-28"
 company_url: "https://www.residualcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/residualcarbon/"
 company_country: "United Kingdom"
@@ -15,9 +15,9 @@ company_country: "United Kingdom"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Secondary pathways</th><td>BECCS, Biochar</td></tr>
+  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.residualcarbon.com/" target="_blank" rel="noopener">https://www.residualcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/residualcarbon/" target="_blank" rel="noopener">residualcarbon</a></td></tr>
@@ -36,6 +36,7 @@ Residual is a UK-based carbon project developer that partners with industrials t
 
 ## History
 
+- **2026-11-28** — Pathway changed from Biochar to Enabling Tech; Method set to Advisory and project development ([source](https://www.residualcarbon.com/))
 - **2026-11-18** — News: Residual Carbon: The UK government just told companies which carbon credits to buy....but not that... ([source](https://www.linkedin.com/company/residualcarbon/#post-b7ede5950bb2))
 - **2026-10-06** — News: Residual Opens Carbon Removal Buyer Portal With 25 Major Buyers Signed Up ([source](https://carbonherald.com/residual-opens-carbon-removal-buyer-portal-with-25-major-buyers-signed-up/?utm_source=rss&utm_medium=rss&utm_campaign=residual-opens-carbon-removal-buyer-portal-with-25-major-buyers-signed-up))
 - **2026-09-30** — News: Agricultural liming is a carbon sink in the Mississippi River Basin ([source](https://doi.org/10.1038/s41586-026-11040-2))

@@ -7,7 +7,7 @@ url: "/directory/vycarb/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
 seo_title: "Vycarb: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-11-06"
+lastmod: "2026-11-28"
 company_url: "https://www.vy-carb.com/"
 company_linkedin: "https://www.linkedin.com/company/vycarb/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Ocean Alkalinity Enhancement</td></tr>
+  <tr><th>Method</th><td>Ocean alkalinity enhancement<br><small>Adds alkaline minerals or solutions directly to seawater or the coast.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.vy-carb.com/" target="_blank" rel="noopener">https://www.vy-carb.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/vycarb/" target="_blank" rel="noopener">vycarb</a></td></tr>
@@ -36,6 +36,8 @@ Vycarb is a Brooklyn-based ocean alkalinity enhancement startup founded in 2022 
 
 ## History
 
+- **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://www.vy-carb.com/))
+- **2026-11-19** — News: Colorado grants $2.7M to show idea of capturing carbon isn’t dead yet | HPPR ([source](https://www.hppr.org/hppr-news/2026-11-19/colorado-grants-2-7m-to-show-idea-of-capturing-carbon-isnt-dead-yet))
 - **2026-11-06** — News: Vycarb Secures A $2.7M Govt Grant For Carbon Capture And Storage In Colorado ([source](https://carbonherald.com/vycarb-secures-a-2-7m-govt-grant-for-carbon-capture-and-storage-in-colorado/?utm_source=rss&utm_medium=rss&utm_campaign=vycarb-secures-a-2-7m-govt-grant-for-carbon-capture-and-storage-in-colorado))
 - **2026-10-15** — News: Vycarb: We’ve demonstrated something that could change CCS entirely: permanently storing low-purity ([source](https://www.linkedin.com/company/vycarb/#post-3f3d973aa7c8))
 - **2026-10-15** — Status Suspect → Active ([source](https://pitchbook.com/profiles/company/515320-12))

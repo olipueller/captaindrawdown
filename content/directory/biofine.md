@@ -7,7 +7,7 @@ url: "/directory/biofine/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Biofine: biochar as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.biofinedevelopments.com/"
 company_linkedin: "https://www.linkedin.com/company/biofine-north-america/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.biofinedevelopments.com/" target="_blank" rel="noopener">https://www.biofinedevelopments.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biofine-north-america/" target="_blank" rel="noopener">biofine-north-america</a></td></tr>
@@ -35,6 +36,7 @@ Biofine Developments Northeast (BDNE) is a Maine-based biorefinery developer com
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.biofinedevelopments.com/))
 - **2026-08-31** — News: Biofine: Biofine Developments NE is excited to announce that it has entered into a collaboration ag ([source](https://www.linkedin.com/company/biofine-north-america/#post-521a6aa189c2))
 - **2026-07-26** — News: Biofine: Biofine Developments NE is excited to announce that it has entered into a collaboration ag ([source](https://www.linkedin.com/company/biofine-developments-northeast/#post-a34833f5c98c))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.biofinedevelopments.com/))

@@ -7,13 +7,14 @@ url: "/directory/harvestone-low-carbon-partners/"
 pathway: "BECCS"
 liveliness: "🟡 Moderate"
 seo_title: "Harvestone Low Carbon Partners: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_country: "United States"
 ---
 
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Fermentation CO2 with storage<br><small>Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>CDR Focus</th><td>side_business</td></tr>
@@ -27,6 +28,7 @@ Harvestone Low Carbon Partners was formed in 2022 by Harvestone Group and Energy
 
 ## History
 
+- **2026-11-28** — Method set to Fermentation CO2 with storage
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://www.agweek.com/agribusiness/as-carbon-pipeline-efforts-stall-company-eyes-trucking-the-gas-through-north-dakota))
 - **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/harvestonelcp/#post-63334eebea2f))

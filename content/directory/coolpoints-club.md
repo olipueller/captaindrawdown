@@ -7,7 +7,7 @@ url: "/directory/coolpoints-club/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Coolpoints Club: CDR enabling technology, Australia | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://coolpoints.club/"
 company_country: "Australia"
 ---
@@ -16,7 +16,7 @@ company_country: "Australia"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>DAC, Mineralization, Ocean CDR, Biomass Burial</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://coolpoints.club/" target="_blank" rel="noopener">https://coolpoints.club/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -33,6 +33,7 @@ Cool Points Club is a consumer climate brand co-founded by Leanne Bats and Jussa
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://coolpoints.club/))
 - **2026-11-16** — Status Suspect → Moderate
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟠 Suspect ([source](https://coolpoints.club/))
 - **2026-11-16** — Reactivated: website reachable again

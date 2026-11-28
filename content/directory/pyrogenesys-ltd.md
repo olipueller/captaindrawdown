@@ -7,7 +7,7 @@ url: "/directory/pyrogenesys-ltd/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "PyroGenesys LTD: biochar as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://pyrogenesys.com/"
 company_linkedin: "https://www.linkedin.com/company/pyrogenesys/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://pyrogenesys.com/" target="_blank" rel="noopener">https://pyrogenesys.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/pyrogenesys/" target="_blank" rel="noopener">pyrogenesys</a></td></tr>
@@ -34,6 +34,7 @@ PyroGenesys is a Birmingham, UK pyrolysis technology developer. It builds, owns 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://pyrogenesys.com/))
 - **2026-11-16** — Classified as Biochar, side business, 🟡 Moderate ([source](https://carbonherald.com/carbonfuture-signs-prepurchase-agreement-with-pyrogenesys/))
 - **2026-11-16** — Reactivated: website reachable again
 - **2026-04-19** — Deactivated: website unreachable

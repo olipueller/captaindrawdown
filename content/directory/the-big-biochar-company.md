@@ -7,14 +7,14 @@ url: "/directory/the-big-biochar-company/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "The Big Biochar Company: biochar company | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://thebigbiochar.com/"
 ---
 
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Unknown</td></tr>
   <tr><th>Website</th><td><a href="https://thebigbiochar.com/" target="_blank" rel="noopener">https://thebigbiochar.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -31,6 +31,7 @@ The Big Biochar Company produces biochar for carbon removal using distributed, m
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://thebigbiochar.com/))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://thebigbiochar.com/))
 - **2026-11-16** — Added to the directory ([source](https://www.cdr.fyi/supplier/the-big-biochar-company))
 

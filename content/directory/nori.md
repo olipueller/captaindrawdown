@@ -7,7 +7,7 @@ url: "/directory/nori/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Nori: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://nori.com"
 company_linkedin: "https://www.linkedin.com/company/nori-consulting/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://nori.com" target="_blank" rel="noopener">https://nori.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nori-consulting/" target="_blank" rel="noopener">nori-consulting</a></td></tr>
@@ -36,6 +36,7 @@ Nori was a Seattle-based carbon removal marketplace and registry that connected 
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://nori.com))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active

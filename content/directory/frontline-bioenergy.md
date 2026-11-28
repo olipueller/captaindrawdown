@@ -7,7 +7,7 @@ url: "/directory/frontline-bioenergy/"
 pathway: "BECCS"
 liveliness: "🟡 Moderate"
 seo_title: "Frontline BioEnergy: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://frontlinebioenergy.com"
 company_country: "United States"
 ---
@@ -16,7 +16,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biomass to hydrogen or fuels with CCS<br><small>Gasifies or converts biomass into hydrogen or fuels and stores the CO2 of the process.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://frontlinebioenergy.com" target="_blank" rel="noopener">https://frontlinebioenergy.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -33,6 +33,7 @@ Frontline BioEnergy is a gasification technology developer based in Nevada, Iowa
 
 ## History
 
+- **2026-11-28** — Method set to Biomass to hydrogen or fuels with CCS ([source](https://frontlinebioenergy.com))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://www.renewableenergymagazine.com/biofuels/companies-join-forces-to-transform-the-production-20250123))
 - **2026-11-16** — Classified as BECCS, side business, 🟡 Moderate ([source](https://www.newswire.com/news/frontline-bioenergy-achieves-breakthrough-no-tar-gasification-22145899))

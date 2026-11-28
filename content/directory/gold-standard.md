@@ -7,7 +7,7 @@ url: "/directory/gold-standard/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Gold Standard: CDR enabling technology, Switzerland | Captain Drawdown"
-lastmod: "2026-11-10"
+lastmod: "2026-11-28"
 company_url: "https://www.goldstandard.org/"
 company_linkedin: "https://www.linkedin.com/company/gold-standard/"
 company_country: "Switzerland"
@@ -16,7 +16,7 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.goldstandard.org/" target="_blank" rel="noopener">https://www.goldstandard.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/gold-standard/" target="_blank" rel="noopener">gold-standard</a></td></tr>
@@ -35,6 +35,9 @@ Gold Standard is a non-profit carbon credit certification standard and registry 
 
 ## History
 
+- **2026-11-28** — Method set to Registry and standard ([source](https://www.goldstandard.org/))
+- **2026-11-22** — News: Removall Carbon: A new partnership to advance agroforestry in Rwanda! We’re pleased to… ([source](https://www.linkedin.com/company/removall-carbon/#post-f0765e80a291))
+- **2026-11-20** — News: Gold Standard: Chile has recognised Gold Standard as an eligible programme under its Article 6... ([source](https://www.linkedin.com/company/gold-standard/#post-ec54238503ec))
 - **2026-11-10** — News: We know how to remove CO2 from the air. We will use rocks for this – Adrian Podgórny (Green... ([source](https://mamstartup.pl/wiemy-jak-usunac-co2-z-powietrza-wykorzystamy-do-tego-skaly-adrian-podgorny-green-sequest/))
 - **2026-11-09** — News: Gold Standard Launches Biochar Methodology for 200-Year Carbon Removal ([source](https://onestopesg.com/esg-news/gold-standard-biochar-removal-methodology))
 - **2026-11-09** — News: Gold Standard releases PARC methodology for biochar carbon removal projects ([source](https://www.carbon.fyi/news/89c0d466))
@@ -62,9 +65,6 @@ Gold Standard is a non-profit carbon credit certification standard and registry 
 - **2026-09-04** — News: CarbonMeld: Green hydrogen just got its first dedicated carbon credit pathway from a major… ([source](https://www.linkedin.com/company/carbonmeld/#post-8b41be930acd))
 - **2026-09-03** — News: Removall Carbon: ð§ A new milestone for the Pungue Clean Water Project, the project has… ([source](https://www.linkedin.com/company/removall-carbon/#post-de6632070f34))
 - **2026-09-02** — News: Gold Standard: Hard-to-abate sectors need real action today, not just 2050 targets We are seeing… ([source](https://www.linkedin.com/company/gold-standard/#post-981c9cca2bfb))
-- **2026-09-02** — News: Gold Standard: Carbon markets are evolving quickly, with rising integrity expectations. Here are… ([source](https://www.linkedin.com/company/gold-standard/#post-e25e47dea997))
-- **2026-08-31** — News: Agasco: Agasco is pleased to announce that we have received a Letter of Authorization (LoA) from… ([source](https://www.linkedin.com/company/agasco/#post-ea511d10b76b))
-- **2026-08-29** — News: Andes: We’re excited to share that Gold Standard’s Microbial Carbon Dioxide Mineralisation… ([source](https://www.linkedin.com/company/andesbio/#post-7b4f2165608b))
 
 ---
 

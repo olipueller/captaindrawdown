@@ -7,7 +7,7 @@ url: "/directory/erda-illumine/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Erda Illumine: biochar as a side business, India | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://erdaillumine.com/"
 company_country: "India"
 ---
@@ -16,7 +16,7 @@ company_country: "India"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://erdaillumine.com/" target="_blank" rel="noopener">https://erdaillumine.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -31,6 +31,7 @@ Erda Illumine Low Carbon Solutions Pvt. Ltd. is a small climate project develope
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://erdaillumine.com/))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://erdaillumine.com/carbon-removal-through-biochar-initiative/))
 - **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://erdaillumine.com/))

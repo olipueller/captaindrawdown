@@ -7,7 +7,7 @@ url: "/directory/pyrogreen/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Pyrogreen: biochar company, China | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.pyrogreen-energy.com/"
 company_linkedin: "https://www.linkedin.com/company/wuxi-pyrogreen-energy-technology-co-ltd/"
 company_country: "China"
@@ -17,7 +17,7 @@ company_country: "China"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Website</th><td><a href="https://www.pyrogreen-energy.com/" target="_blank" rel="noopener">https://www.pyrogreen-energy.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/wuxi-pyrogreen-energy-technology-co-ltd/" target="_blank" rel="noopener">wuxi-pyrogreen-energy-technology-co-ltd</a></td></tr>
@@ -36,6 +36,7 @@ Pyrogreen Energy is the biochar brand of Wuxi Powermax Renewable Energy Technolo
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.pyrogreen-energy.com/))
 - **2026-09-15** — Status Moderate → Active
 - **2026-08-27** — News: Pyrogreen Energy: Identity Upgrade! Pyrogreenâs First Self-Developed Carbon Credit Project… ([source](https://www.linkedin.com/company/wuxi-pyrogreen-energy-technology-co-ltd/#post-f7a7b7fae063))
 - **2026-08-27** — News: Pyrogreen: Identity Upgrade! Pyrogreen’s First Self-Developed Carbon Credit Project Officially… ([source](https://www.linkedin.com/company/wuxi-pyrogreen-energy-technology-co-ltd/#post-92df3b3165af))

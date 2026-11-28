@@ -7,7 +7,7 @@ url: "/directory/tchar/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "TCHAR: biochar company, Taiwan | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.tchar.com.tw/"
 company_linkedin: "https://www.linkedin.com/company/taiwanbiochar/"
 company_country: "Taiwan"
@@ -16,6 +16,7 @@ company_country: "Taiwan"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Taiwan</td></tr>
   <tr><th>Website</th><td><a href="https://www.tchar.com.tw/" target="_blank" rel="noopener">https://www.tchar.com.tw/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/taiwanbiochar/" target="_blank" rel="noopener">taiwanbiochar</a></td></tr>
@@ -34,6 +35,7 @@ TCHAR (Guangtai Environmental Energy) is a Taiwanese biochar producer founded in
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.tchar.com.tw/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.reccessary.com/en/interview/tchar-biochar))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
 

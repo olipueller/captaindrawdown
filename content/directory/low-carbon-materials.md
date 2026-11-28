@@ -7,7 +7,7 @@ url: "/directory/low-carbon-materials/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Low Carbon Materials: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.lowcarbonmaterials.com/"
 company_linkedin: "https://www.linkedin.com/company/lowcarbonmaterials/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.lowcarbonmaterials.com/" target="_blank" rel="noopener">https://www.lowcarbonmaterials.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/lowcarbonmaterials/" target="_blank" rel="noopener">lowcarbonmaterials</a></td></tr>
@@ -36,6 +36,7 @@ Low Carbon Materials (LCM) is a Durham University spin-out based in Seaham, UK, 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar products ([source](https://www.lowcarbonmaterials.com/))
 - **2026-11-16** — News: Global CO2 Initiative (University of Michigan): Following the incredible feature shared on our... ([source](https://www.linkedin.com/company/global-co2-initiative/#post-bee69e68c94f))
 - **2026-10-29** — News: Low Carbon Materials: ACLA® has been used to enable net zero asphalt to surface the roads of a… ([source](https://www.linkedin.com/company/lowcarbonmaterials/#post-4ce840250044))
 - **2026-09-22** — News: Low Carbon Materials: ð 2 more projects out the door. We sold out in 2025. Every tonne we… ([source](https://www.linkedin.com/company/lowcarbonmaterials/#post-476f30025cd6))

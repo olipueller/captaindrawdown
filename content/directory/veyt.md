@@ -7,7 +7,7 @@ url: "/directory/veyt/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Veyt: CDR enabling technology, Norway | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://veyt.com"
 company_linkedin: "https://www.linkedin.com/company/veyt-no/"
 company_country: "Norway"
@@ -16,7 +16,7 @@ company_country: "Norway"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Software and data<br><small>Software, data or analytics for the removal market that is not MRV.</small></td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Website</th><td><a href="https://veyt.com" target="_blank" rel="noopener">https://veyt.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/veyt-no/" target="_blank" rel="noopener">veyt-no</a></td></tr>
@@ -35,6 +35,7 @@ Veyt is an Oslo-based independent market intelligence provider for carbon market
 
 ## History
 
+- **2026-11-28** — Method set to Software and data ([source](https://veyt.com))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active

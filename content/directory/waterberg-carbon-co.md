@@ -7,7 +7,7 @@ url: "/directory/waterberg-carbon-co/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Waterberg Carbon Co: biochar company, South Africa | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_url: "https://www.linkedin.com/company/waterberg-carbon-co/about/"
 company_linkedin: "https://www.linkedin.com/company/waterberg-carbon-co/"
 company_country: "South Africa"
@@ -16,6 +16,7 @@ company_country: "South Africa"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>South Africa</td></tr>
   <tr><th>Website</th><td><a href="https://www.linkedin.com/company/waterberg-carbon-co/about/" target="_blank" rel="noopener">https://www.linkedin.com/company/waterberg-carbon-co/about/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/waterberg-carbon-co/" target="_blank" rel="noopener">waterberg-carbon-co</a></td></tr>
@@ -33,6 +34,7 @@ Waterberg Carbon Co is a small South African biochar venture that produces bioch
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.linkedin.com/company/waterberg-carbon-co/about/))
 - **2026-11-16** — Status Likely Dead → Active ([source](https://www.linkedin.com/posts/waterberg-carbon-co_biochar-carboncredits-carbonremoval-activity-7382402966462283776-YxmU))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.linkedin.com/posts/waterberg-carbon-co_biochar-carboncredits-carbonremoval-activity-7382402966462283776-YxmU))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.linkedin.com/posts/waterberg-carbon-co_biochar-carboncredits-carbonremoval-activity-7382402966462283776-YxmU))

@@ -7,7 +7,7 @@ url: "/directory/arbor/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Arbor: BECCS company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://arbor.co/"
 company_linkedin: "https://www.linkedin.com/company/arborenergy/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://arbor.co/" target="_blank" rel="noopener">https://arbor.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/arborenergy/" target="_blank" rel="noopener">arborenergy</a></td></tr>
@@ -34,6 +35,8 @@ Arbor is a US-based BECCS startup founded in 2022 that converts waste biomass in
 
 ## History
 
+- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://arbor.co/))
+- **2026-11-22** — News: Arbor: Last month, the turbine inside ATLAS, our 1 MW pilot system, ran at supercritical... ([source](https://www.linkedin.com/company/arborenergy/#post-651bad31fd94))
 - **2026-10-17** — News: Arbor: MAJOR COMPANY ANNOUNCEMENT: Arbor Energy just demonstrated a world first in energy and… ([source](https://www.linkedin.com/company/arborenergy/#post-ca945c4828c3))
 - **2026-10-17** — News: Arbor Energy: MAJOR COMPANY ANNOUNCEMENT: Arbor Energy just demonstrated a world first in energy… ([source](https://www.linkedin.com/company/arbor-energy-resources/#post-b50205c17bc4))
 - **2026-07-26** — News: Naturalness catalyzes public support for carbon dioxide removal and low-carbon energy technologies ([source](https://doi.org/10.1038/s43247-026-03829-w))

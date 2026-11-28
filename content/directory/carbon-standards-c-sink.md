@@ -7,7 +7,7 @@ url: "/directory/carbon-standards-c-sink/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Carbon Standards (C-Sink): CDR enabling technology, Switzerland | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbon-standards.com/en/home"
 company_linkedin: "https://www.linkedin.com/company/carbon-standards/"
 company_country: "Switzerland"
@@ -17,7 +17,7 @@ company_country: "Switzerland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbon-standards.com/en/home" target="_blank" rel="noopener">https://www.carbon-standards.com/en/home</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-standards/" target="_blank" rel="noopener">carbon-standards</a></td></tr>
@@ -36,6 +36,7 @@ Carbon Standards International develops reliable solutions for the production of
 
 ## History
 
+- **2026-11-28** — Method set to Registry and standard ([source](https://www.carbon-standards.com/en/home))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.carbon-standards.com/en/home))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/carbon-standards))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/marketplace/carbon-standards))

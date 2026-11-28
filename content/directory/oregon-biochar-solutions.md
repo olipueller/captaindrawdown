@@ -7,7 +7,7 @@ url: "/directory/oregon-biochar-solutions/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Oregon Biochar Solutions: biochar company, United States | Captain Drawdown"
-lastmod: "2026-09-16"
+lastmod: "2026-11-28"
 company_url: "https://www.chardirect.com/"
 company_linkedin: "https://www.linkedin.com/company/oregon-biochar-solutions/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.chardirect.com/" target="_blank" rel="noopener">https://www.chardirect.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/oregon-biochar-solutions/" target="_blank" rel="noopener">oregon-biochar-solutions</a></td></tr>
@@ -46,6 +47,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.chardirect.com/))
 - **2026-09-16** — News: Carbon Dioxide Removal Market - A Global and Regional Analysis: Focus on Technology Type, Carbon… ([source](https://bisresearch.com/industry-report/carbon-dioxide-removal-market.html))
 - **2026-08-23** — News: Verde Resources: Waste Biochar Roads Carbon sinks Verde has finalized a key supply and carbon ([source](https://www.linkedin.com/company/verde-resources-inc-vrdr-/#post-b6ece6dae5b1))
 - **2026-07-25** — News: Oregon Biochar Solutions: Roads that remove carbon? That future is closer. Verde Resources Inc.… ([source](https://www.linkedin.com/company/oregon-biochar-solutions/#post-2f24e6aab591))

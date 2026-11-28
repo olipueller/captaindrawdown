@@ -7,7 +7,7 @@ url: "/directory/carbonblue/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
 seo_title: "CarbonBlue: ocean CDR company, Israel | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://carbonblue.cc/"
 company_linkedin: "https://www.linkedin.com/company/carbonblue-cc/"
 company_country: "Israel"
@@ -17,7 +17,7 @@ company_country: "Israel"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Direct Ocean Removal</td></tr>
+  <tr><th>Method</th><td>Direct ocean removal<br><small>Strips CO2 from seawater, mostly by electrochemistry, so the water takes up CO2 from the air again.</small></td></tr>
   <tr><th>Country</th><td>Israel</td></tr>
   <tr><th>Website</th><td><a href="https://carbonblue.cc/" target="_blank" rel="noopener">https://carbonblue.cc/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonblue-cc/" target="_blank" rel="noopener">carbonblue-cc</a></td></tr>
@@ -36,6 +36,7 @@ CarbonBlue is an Israeli climate-tech startup founded in 2022 by Dr. Dan Deviri 
 
 ## History
 
+- **2026-11-28** — Method set to Direct ocean removal ([source](https://carbonblue.cc/))
 - **2026-11-08** — News: SeaO2: A new chapter for SeaO2 , and for me personally. After an intense period, I'm very happy to... ([source](https://www.linkedin.com/company/seao2-io/#post-07fbe3726f2a))
 - **2026-11-02** — News: CarbonBlue: A new chapter for SeaO2 , and for me personally. After an intense period, I'm very… ([source](https://www.linkedin.com/company/carbonblue-cc/#post-68291396bd61))
 - **2026-10-09** — News: SeaO2: A new chapter for SeaO2 , and for me personally. After an intense period, I'm very happy to… ([source](https://www.linkedin.com/company/seao2-io/#post-eb832fd56eb3))

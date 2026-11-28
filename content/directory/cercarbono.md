@@ -7,7 +7,7 @@ url: "/directory/cercarbono/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Cercarbono: CDR enabling technology, Colombia | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.cercarbono.com/"
 company_linkedin: "https://www.linkedin.com/company/cercarbono/"
 company_country: "Colombia"
@@ -17,7 +17,7 @@ company_country: "Colombia"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>Colombia</td></tr>
   <tr><th>Website</th><td><a href="https://www.cercarbono.com/" target="_blank" rel="noopener">https://www.cercarbono.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cercarbono/" target="_blank" rel="noopener">cercarbono</a></td></tr>
@@ -36,6 +36,7 @@ Cercarbono is a voluntary carbon certification standard established in Colombia 
 
 ## History
 
+- **2026-11-28** — Method set to Registry and standard ([source](https://www.cercarbono.com/))
 - **2026-11-16** — News: Blusink: Environmental standard Cercarbono launched the final version of its biodiversity credit... ([source](https://www.linkedin.com/company/blusink/#post-2445ac90ca78))
 - **2026-11-09** — News: Taranis: Project announcement: Taranis launches Carraco ARR+, a landscape-scale nature-based... ([source](https://www.linkedin.com/company/taranis-investment/#post-14bc99d8a632))
 - **2026-10-19** — News: Carbonmark: Carbonmark and EcoRegistry are now connected. Credits certified under the Cercarbono… ([source](https://www.linkedin.com/company/carbonmarkcom/#post-82e025ba879d))

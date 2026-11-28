@@ -7,7 +7,7 @@ url: "/directory/repsol-sinopec/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Repsol Sinopec: direct air capture as a side business, Brazil | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://www.repsolsinopecbr.com.br/"
 company_linkedin: "https://www.linkedin.com/company/repsol-sinopec-brasil/"
 company_country: "Brazil"
@@ -17,7 +17,7 @@ company_country: "Brazil"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Other/Undisclosed)</td></tr>
+  <tr><th>Method</th><td>Project developer<br><small>Builds or operates DAC plants and hubs with capture technology licensed from others.</small></td></tr>
   <tr><th>Country</th><td>Brazil</td></tr>
   <tr><th>Website</th><td><a href="https://www.repsolsinopecbr.com.br/" target="_blank" rel="noopener">https://www.repsolsinopecbr.com.br/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/repsol-sinopec-brasil/" target="_blank" rel="noopener">repsol-sinopec-brasil</a></td></tr>
@@ -34,6 +34,7 @@ Repsol Sinopec Brasil is an offshore oil and gas exploration and production join
 
 ## History
 
+- **2026-11-28** — Method set to Project developer ([source](https://www.repsolsinopecbr.com.br/))
 - **2026-11-19** — News: DACMA GmbH: DACMA is pleased to draw your attention to a particular talk at the GHGT-18 in Perth... ([source](https://www.linkedin.com/company/dacma/#post-bae2df1c5684))
 - **2026-11-16** — Classified as DAC, side business, 🟢 Active ([source](https://datamarnews.com/noticias/port-of-acu-and-repsol-sinopec-brasil-sign-agreement-for-maritime-port-sector-decarbonization-study/))
 - **2026-11-16** — Reactivated: website reachable again

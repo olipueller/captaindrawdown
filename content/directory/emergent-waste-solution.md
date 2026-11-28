@@ -7,7 +7,7 @@ url: "/directory/emergent-waste-solution/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Emergent Waste Solution: biochar as a side business, Canada | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.ewscanada.com/"
 company_linkedin: "https://www.linkedin.com/company/emergent-waste-solutions/"
 company_country: "Canada"
@@ -16,7 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.ewscanada.com/" target="_blank" rel="noopener">https://www.ewscanada.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/emergent-waste-solutions/" target="_blank" rel="noopener">emergent-waste-solutions</a></td></tr>
@@ -35,6 +35,7 @@ Emergent Waste Solutions (EWS) is a British Columbia–based private company tha
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.ewscanada.com/))
 - **2026-05-01** — Status Active → Moderate
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.ewscanada.com/about))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.ewscanada.com/about))

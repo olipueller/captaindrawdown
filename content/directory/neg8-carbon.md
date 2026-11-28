@@ -7,7 +7,7 @@ url: "/directory/neg8-carbon/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "NEG8 Carbon: direct air capture company, Ireland | Captain Drawdown"
-lastmod: "2026-11-03"
+lastmod: "2026-11-28"
 company_url: "https://neg8carbon.com/"
 company_linkedin: "https://www.linkedin.com/company/neg8carbon/"
 company_country: "Ireland"
@@ -16,7 +16,7 @@ company_country: "Ireland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Ireland</td></tr>
   <tr><th>Website</th><td><a href="https://neg8carbon.com/" target="_blank" rel="noopener">https://neg8carbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/neg8carbon/" target="_blank" rel="noopener">neg8carbon</a></td></tr>
@@ -35,6 +35,7 @@ NEG8 Carbon is a Waterford, Ireland-based Direct Air Capture company (originally
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://neg8carbon.com/))
 - **2026-11-03** — News: NEG8 Carbon Selected for Net Zero Innovation Hub for Data Centres Accelerator Programme ([source](https://neg8carbon.com/data-centre-innovation-nzih))
 - **2026-11-03** — News: NEG8 Carbon Wins WCCUS Breakthrough Technology Award for Electrostatic Direct Air Capture ([source](https://neg8carbon.com/wccus-breakthrough-technology-award-for-electrostatic-direct-air-capture))
 - **2026-10-12** — News: The International Maritime Organization have adopted formal assessment frameworks for three marine… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mxopnlvrxk2x))

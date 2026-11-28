@@ -7,7 +7,7 @@ url: "/directory/heartyculture-natural-products/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Heartyculture Natural Products: biochar as a side business, India | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://biochar.heartyculture.com/"
 company_linkedin: "https://www.linkedin.com/company/heartyculture-biochar/"
 company_country: "India"
@@ -16,7 +16,7 @@ company_country: "India"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://biochar.heartyculture.com/" target="_blank" rel="noopener">https://biochar.heartyculture.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/heartyculture-biochar/" target="_blank" rel="noopener">heartyculture-biochar</a></td></tr>
@@ -35,6 +35,7 @@ Heartyculture Natural Products LLP is an Indian wellness brand offering natural 
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://biochar.heartyculture.com/))
 - **2026-05-01** — Status Active → Moderate
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://biochar.heartyculture.com/terms))
 - **2026-04-19** — Status Active → Moderate

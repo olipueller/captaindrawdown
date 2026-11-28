@@ -7,7 +7,7 @@ url: "/directory/sylvera/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Sylvera: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.sylvera.com/"
 company_linkedin: "https://www.linkedin.com/company/sylveracarbon/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Rating and insurance<br><small>Rates removal projects or insures their delivery.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.sylvera.com/" target="_blank" rel="noopener">https://www.sylvera.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sylveracarbon/" target="_blank" rel="noopener">sylveracarbon</a></td></tr>
@@ -39,6 +39,7 @@ Sylvera is a UK-based carbon credit ratings and data platform that independently
 
 ## History
 
+- **2026-11-28** — Method set to Rating and insurance ([source](https://www.sylvera.com/))
 - **2026-11-16** — News: Truecoco Ghana: We are pleased to announce that Truecoco Ghana, Tikobo One has been assigned a... ([source](https://www.linkedin.com/company/truecoco-ghana-ltd/#post-7443e0f8705d))
 - **2026-10-22** — News: Cool Effect Inc: Mitti Labs has received an 'A' rating from BeZero Carbon , placing the project in… ([source](https://www.linkedin.com/company/cool-effect-carbon-offset/#post-18ccff9e558e))
 - **2026-10-15** — News: Truecoco Ghana: We are pleased to announce that Truecoco Ghana, Tikobo One has been assigned a… ([source](https://www.linkedin.com/company/truecoco-ghana-ltd/#post-2eba577641a0))
@@ -68,7 +69,6 @@ Sylvera is a UK-based carbon credit ratings and data platform that independently
 - **2026-07-31** — News: Sylvera Launches First-Of-Its-Kind Open Carbon Data Project Backed By The Rockefeller Foundation… ([source](https://carbonherald.com/sylvera-launches-first-of-its-kind-open-carbon-data-project-backed-by-the-rockefeller-foundation-and-meta/?utm_source=rss&utm_medium=rss&utm_campaign=sylvera-launches-first-of-its-kind-open-carbon-data-project-backed-by-the-rockefeller-foundation-and-meta))
 - **2026-07-31** — News: Tera Carbon Pte Ltd: An exciting update as we focus on transparency and quality as an impact… ([source](https://www.linkedin.com/company/teracarbon/#post-9db35c156663))
 - **2026-07-30** — News: Ruuts: We are pleased to announce that ReMonte has been assigned a Sylvera Pre-Issuance Rating of… ([source](https://www.linkedin.com/company/ruutsnetwork/#post-9feb6a0bf41b))
-- **2026-07-29** — News: Cloverly: We are pleased to announce that the US SecondCropâ¢ Project has been assigned a Sylvera… ([source](https://www.linkedin.com/company/cloverly/#post-c3d3e540d467))
 
 ---
 

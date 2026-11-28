@@ -7,7 +7,7 @@ url: "/directory/koros/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Koros: biochar company, Philippines | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://koros.earth/"
 company_linkedin: "https://www.linkedin.com/company/koros-biochar/"
 company_country: "Philippines"
@@ -17,7 +17,7 @@ company_country: "Philippines"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Philippines</td></tr>
   <tr><th>Website</th><td><a href="https://koros.earth/" target="_blank" rel="noopener">https://koros.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/koros-biochar/" target="_blank" rel="noopener">koros-biochar</a></td></tr>
@@ -36,6 +36,7 @@ Koros is a Philippines-based biochar venture, spun out of Freya (a Spanish-Filip
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://koros.earth/))
 - **2026-08-15** — Status Moderate → Active
 - **2026-07-26** — News: Koros: On November 28th, Koros reached a key R&amp;D milestone by formalizing a research and… ([source](https://www.linkedin.com/company/koros-biochar/#post-d6c24a9c700b))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://koros.earth/))

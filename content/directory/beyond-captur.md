@@ -7,7 +7,7 @@ url: "/directory/beyond-captur/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Beyond Captur: direct air capture company, South Korea | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.beyondcaptur.com"
 company_linkedin: "https://www.linkedin.com/company/beyond-captur/"
 company_country: "South Korea"
@@ -16,7 +16,7 @@ company_country: "South Korea"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Other/Undisclosed)</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>South Korea</td></tr>
   <tr><th>Website</th><td><a href="https://www.beyondcaptur.com" target="_blank" rel="noopener">https://www.beyondcaptur.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/beyond-captur/" target="_blank" rel="noopener">beyond-captur</a></td></tr>
@@ -35,6 +35,7 @@ Beyond Captur is a South Korea-based direct air capture startup developing elect
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical ([source](https://www.beyondcaptur.com))
 - **2026-05-14** — News: From South Korea to Kenya,carbon removal collaboration is going global. This week, we had the ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7460597675093139458/))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.f6s.com/company/beyond-captur))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.greatcarbonvalley.com/news-and-insights))

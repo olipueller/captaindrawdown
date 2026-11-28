@@ -7,7 +7,7 @@ url: "/directory/suncarbon/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "SunCarbon: biochar company, India | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://suncarbon.in/"
 company_linkedin: "https://www.linkedin.com/company/suncarbon/"
 company_country: "India"
@@ -16,6 +16,7 @@ company_country: "India"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://suncarbon.in/" target="_blank" rel="noopener">https://suncarbon.in/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/suncarbon/" target="_blank" rel="noopener">suncarbon</a></td></tr>
@@ -34,6 +35,7 @@ SunCarbon is a biochar brand operated by Teo Ventures in India that converts agr
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://suncarbon.in/))
 - **2026-09-07** — News: Tapovanam Organic Farming Systems: Announcing Cohort 2 of our India CDR Startup #Accelerator… ([source](https://www.linkedin.com/company/tapovanam-organic-farming-systems-sustainable-business-regenerative-agriculture/#post-965deb7d47d8))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://www.youtube.com/watch?v=xM5XyDath98))
 - **2026-08-02** — News: Engrow: Announcing Cohort 2 of our India CDR Startup #Accelerator Program We continued to be… ([source](https://www.linkedin.com/company/engrow-group/#post-58e84bdaa764))

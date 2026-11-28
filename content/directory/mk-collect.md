@@ -7,7 +7,7 @@ url: "/directory/mk-collect/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "MK Collect: direct air capture company, Australia | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://mkcollect.com.au/"
 company_linkedin: "https://www.linkedin.com/company/mk-collect/"
 company_country: "Australia"
@@ -17,7 +17,7 @@ company_country: "Australia"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Liquid Solvent)</td></tr>
+  <tr><th>Method</th><td>Liquid solvent<br><small>Air contacts a liquid (hydroxide or amino-acid solution) that binds CO2; heat regenerates the liquid.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://mkcollect.com.au/" target="_blank" rel="noopener">https://mkcollect.com.au/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/mk-collect/" target="_blank" rel="noopener">mk-collect</a></td></tr>
@@ -34,6 +34,7 @@ MK Collect is an Australian startup spun out of the University of Melbourne that
 
 ## History
 
+- **2026-11-28** — Method set to Liquid solvent ([source](https://mkcollect.com.au/))
 - **2026-11-16** — Status Moderate → Active ([source](https://mkcollect.com.au/))
 - **2026-11-16** — Classified as DAC, supplier, 🟡 Moderate ([source](https://about.unimelb.edu.au/news-resources/awards-and-achievements/research-grants-funding/researchers-secure-$1.6m-to-scale-up-direct-air-capture-technology-for-reducing-co2-emissions))
 - **2026-11-16** — Reactivated: website reachable again

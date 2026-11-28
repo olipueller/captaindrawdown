@@ -83,7 +83,7 @@
    "growth": "×12.6",
    "growth_factor": 12.6,
    "researchers": 3034,
-   "companies": 45,
+   "companies": 49,
    "shops": 0,
    "subline": "",
    "note": "",
@@ -100,7 +100,7 @@
    },
    "bar_works": 33,
    "bar_researchers": 35,
-   "bar_companies": 10
+   "bar_companies": 11
   },
   {
    "label": "BECCS",
@@ -115,7 +115,7 @@
    "growth": "×1.6",
    "growth_factor": 1.6,
    "researchers": 2593,
-   "companies": 99,
+   "companies": 96,
    "shops": 0,
    "subline": "",
    "note": "",
@@ -132,7 +132,7 @@
    },
    "bar_works": 43,
    "bar_researchers": 30,
-   "bar_companies": 22
+   "bar_companies": 21
   },
   {
    "label": "Enhanced weathering",
@@ -147,7 +147,7 @@
    "growth": "×8.7",
    "growth_factor": 8.7,
    "researchers": 2064,
-   "companies": 42,
+   "companies": 43,
    "shops": 2,
    "subline": "",
    "note": "",
@@ -179,7 +179,7 @@
    "growth": "×6.6",
    "growth_factor": 6.6,
    "researchers": 2035,
-   "companies": 45,
+   "companies": 43,
    "shops": 0,
    "subline": "",
    "note": "",
@@ -196,7 +196,7 @@
    },
    "bar_works": 21,
    "bar_researchers": 23,
-   "bar_companies": 10
+   "bar_companies": 9
   },
   {
    "label": "Biomass burial",
@@ -211,7 +211,7 @@
    "growth": "0 → 26",
    "growth_factor": 0,
    "researchers": 381,
-   "companies": 35,
+   "companies": 37,
    "shops": 3,
    "subline": "",
    "note": "",
@@ -243,7 +243,7 @@
    "growth": "×3.2",
    "growth_factor": 3.2,
    "researchers": 2379,
-   "companies": 211,
+   "companies": 209,
    "shops": 2,
    "subline": "comparisons, policy, markets, verification",
    "note": "companies: enabling technology",
@@ -260,7 +260,7 @@
    },
    "bar_works": 38,
    "bar_researchers": 27,
-   "bar_companies": 47
+   "bar_companies": 46
   }
  ],
  "totals": {

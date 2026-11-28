@@ -7,14 +7,14 @@ url: "/directory/sequest-horizon/"
 pathway: "Biomass Burial"
 liveliness: "🟡 Moderate"
 seo_title: "Sequest Horizon: biomass burial company, Saudi Arabia | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_country: "Saudi Arabia"
 ---
 
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
   <tr><th>Country</th><td>Saudi Arabia</td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>CDR Focus</th><td>supplier</td></tr>
@@ -28,6 +28,7 @@ Sequest Horizon is the first commercial carbon-removal facility of the startup S
 
 ## History
 
+- **2026-11-28** — Method set to Biomass burial on land
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://puro.earth/cdr-credit-suppliers/facilities/sequest-horizon/))
 - **2026-11-16** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://www.linkedin.com/in/gary-ganz-96a705b6/))

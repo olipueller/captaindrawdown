@@ -7,7 +7,7 @@ url: "/directory/yuanchu-technology/"
 pathway: "Mineralization"
 liveliness: "🔴 Likely Dead"
 seo_title: "Yuanchu Technology: mineralization company, China | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "http://www.yuanchutech.cn/en/"
 company_country: "China"
 ---
@@ -16,7 +16,7 @@ company_country: "China"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
   <tr><th>Secondary pathways</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>Mineralization (Other)</td></tr>
+  <tr><th>Method</th><td>Mineral carbonation process<br><small>Runs a reactor process that turns CO2 and minerals into solid carbonate, not tied to one waste stream.</small></td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Website</th><td><a href="http://www.yuanchutech.cn/en/" target="_blank" rel="noopener">http://www.yuanchutech.cn/en/</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
@@ -33,6 +33,7 @@ Yuanchu Technology (原初科技) is a Beijing-based startup founded in 2014 tha
 
 ## History
 
+- **2026-11-28** — Method set to Mineral carbonation process ([source](http://www.yuanchutech.cn/en/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://www.xprize.org/prizes/carbonremoval/articles/20-teams-bring-cutting-edge-solutions-to-xprize-carbon-removal-finals))
 - **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](http://www.yuanchutech.cn/en/))
 - **2026-04-19** — Status Active → Likely Dead ([source](https://www.xprize.org/prizes/carbonremoval/articles/20-teams-bring-cutting-edge-solutions-to-xprize-carbon-removal-finals))

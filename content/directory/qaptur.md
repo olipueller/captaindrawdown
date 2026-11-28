@@ -7,7 +7,7 @@ url: "/directory/qaptur/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Qaptur: CDR enabling technology, France | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.qaptur.earth/"
 company_linkedin: "https://www.linkedin.com/company/qaptur-earth/"
 company_country: "France"
@@ -17,7 +17,7 @@ company_country: "France"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation, Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Software and data<br><small>Software, data or analytics for the removal market that is not MRV.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.qaptur.earth/" target="_blank" rel="noopener">https://www.qaptur.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/qaptur-earth/" target="_blank" rel="noopener">qaptur-earth</a></td></tr>
@@ -34,6 +34,7 @@ Qaptur is a Paris-based startup founded in 2024 that helps nature and impact inv
 
 ## History
 
+- **2026-11-28** — Method set to Software and data ([source](https://www.qaptur.earth/))
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://www.qaptur.earth/))
 - **2026-11-16** — Reactivated: website reachable again
 - **2026-04-19** — Deactivated: website unreachable

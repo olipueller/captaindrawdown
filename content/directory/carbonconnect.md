@@ -7,7 +7,7 @@ url: "/directory/carbonconnect/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "CarbonConnect: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonconnect.earth/"
 company_linkedin: "https://www.linkedin.com/company/carbonconnectearth/"
 company_country: "Germany"
@@ -16,7 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonconnect.earth/" target="_blank" rel="noopener">https://www.carbonconnect.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonconnectearth/" target="_blank" rel="noopener">carbonconnectearth</a></td></tr>
@@ -35,6 +35,7 @@ CarbonConnect GmbH is a Hamburg-based biochar CDR project developer founded in 2
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://www.carbonconnect.earth/))
 - **2026-11-16** — News: CarbonConnect: 5,000+ tonnes of CO2. Back in the soil, not the air. That’s what CarbonConnect’s... ([source](https://www.linkedin.com/company/carbonconnectearth/#post-ff50139f4b74))
 - **2026-10-13** — News: CarbonConnect: 5,000+ tonnes of CO2. Back in the soil, not the air. That’s what CarbonConnect’s… ([source](https://www.linkedin.com/company/hempconnecthamburg/#post-ff50139f4b74))
 - **2026-09-06** — News: CarbonConnect: ð¬ Dans le cadre de la dÃ©marche de contribution carbone volontaire du Festival de ([source](https://www.linkedin.com/company/hempconnecthamburg/#post-f4b86980a60b))

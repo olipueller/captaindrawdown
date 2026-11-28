@@ -7,7 +7,7 @@ url: "/directory/climate-action-reserve-car/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Climate Action Reserve (CAR): CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.climateactionreserve.org/"
 company_linkedin: "https://www.linkedin.com/company/climate-action-reserve/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.climateactionreserve.org/" target="_blank" rel="noopener">https://www.climateactionreserve.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/climate-action-reserve/" target="_blank" rel="noopener">climate-action-reserve</a></td></tr>
@@ -36,6 +36,7 @@ Climate Action Reserve (CAR) is a Los Angeles-based environmental nonprofit carb
 
 ## History
 
+- **2026-11-28** — Method set to Registry and standard ([source](https://www.climateactionreserve.org/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active

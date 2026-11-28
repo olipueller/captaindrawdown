@@ -7,7 +7,7 @@ url: "/directory/carbon-lock-tech/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Carbon Lock Tech: biochar company, Canada | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://carbonlocktech.com"
 company_linkedin: "https://www.linkedin.com/company/carbonlocktech/"
 company_country: "Canada"
@@ -16,7 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://carbonlocktech.com" target="_blank" rel="noopener">https://carbonlocktech.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonlocktech/" target="_blank" rel="noopener">carbonlocktech</a></td></tr>
@@ -35,6 +35,9 @@ Carbon Lock Tech is a Manitoba-based cleantech start-up developing systems and p
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://carbonlocktech.com))
+- **2026-11-22** — News: Carbon Lock Tech: Carbon Lock Tech is proud to have been selected by the Government of Canada... ([source](https://www.linkedin.com/company/carbonlocktech/#post-6f87ab0b069d))
+- **2026-11-21** — News: Isometric: 14 projects from developers certified by Isometric have been selected to supply carbon... ([source](https://www.linkedin.com/company/exponential-hq/#post-6e07c8396890))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbonlocktech.com/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/carbon-lock-tech))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/carbon-lock-tech))

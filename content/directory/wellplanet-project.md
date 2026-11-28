@@ -7,7 +7,7 @@ url: "/directory/wellplanet-project/"
 pathway: "DAC"
 liveliness: "🟡 Moderate"
 seo_title: "WellPlanet Project: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://wellplanet.pro/"
 company_linkedin: "https://www.linkedin.com/company/wellplanetpro/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Not disclosed<br><small>A DAC developer that has not published how it captures.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://wellplanet.pro/" target="_blank" rel="noopener">https://wellplanet.pro/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/wellplanetpro/" target="_blank" rel="noopener">wellplanetpro</a></td></tr>
@@ -35,6 +35,7 @@ WellPlanet is a direct air capture and sequestration company partnering with org
 
 ## History
 
+- **2026-11-28** — Method set to Not disclosed ([source](https://wellplanet.pro/))
 - **2026-05-01** — Status Suspect → Moderate
 - **2026-04-19** — Classified as DAC, supplier, 🟠 Suspect ([source](https://wellplanet.pro/))
 - **2026-04-19** — Status Suspect → Moderate

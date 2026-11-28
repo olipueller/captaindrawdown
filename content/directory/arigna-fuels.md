@@ -7,7 +7,7 @@ url: "/directory/arigna-fuels/"
 pathway: "Biochar"
 liveliness: "🟠 Suspect"
 seo_title: "Arigna Fuels: biochar as a side business, Ireland | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://arignafuels.ie/"
 company_country: "Ireland"
 ---
@@ -15,6 +15,7 @@ company_country: "Ireland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Ireland</td></tr>
   <tr><th>Website</th><td><a href="https://arignafuels.ie/" target="_blank" rel="noopener">https://arignafuels.ie/</a></td></tr>
   <tr><th>Status</th><td>Suspect (score: 40/100)</td></tr>
@@ -31,6 +32,7 @@ Arigna Fuels is a fifth-generation Irish family-run solid fuel manufacturer (par
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://arignafuels.ie/))
 - **2026-05-22** — Status Moderate → Suspect ([source](https://www.boyletoday.com/e800k-investment-fuels-green-transition-at-arigna-group/))
 - **2026-05-01** — Status Active → Moderate ([source](https://www.boyletoday.com/e800k-investment-fuels-green-transition-at-arigna-group/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://arignafuels.ie/biochar/))

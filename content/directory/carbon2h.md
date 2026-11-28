@@ -7,7 +7,7 @@ url: "/directory/carbon2h/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Carbon2H: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbon2h.com/"
 company_country: "Germany"
 ---
@@ -16,6 +16,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbon2h.com/" target="_blank" rel="noopener">https://www.carbon2h.com/</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
@@ -32,6 +33,7 @@ Based in Berlin, Germany, Carbon2H specializes in advanced biomass gasification 
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.carbon2h.com/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.carbon2h.com/blog/how-biomass-gasification-can-help-companies-reduce-pollution))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.carbon2h.com/about))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.carbon2h.com/))

@@ -7,7 +7,7 @@ url: "/directory/standard-biocarbon/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Standard Biocarbon: biochar company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.standardbiocarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/standardbiocarbon/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.standardbiocarbon.com/" target="_blank" rel="noopener">https://www.standardbiocarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/standardbiocarbon/" target="_blank" rel="noopener">standardbiocarbon</a></td></tr>
@@ -34,6 +35,7 @@ Standard Biocarbon is a Maine-based biochar manufacturer operating a Pyreg-techn
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.standardbiocarbon.com/))
 - **2026-08-22** — News: Standard Biocarbon: Standard Biocarbon and Black Earth Compost are excited to announce our… ([source](https://www.linkedin.com/company/carbonx-llc/#post-5df00497230d))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.standardbiocarbon.com/))
 - **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.standardbiocarbon.com/))

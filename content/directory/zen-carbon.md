@@ -7,7 +7,7 @@ url: "/directory/zen-carbon/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "ZEN Carbon: mineralization company, Kenya | Captain Drawdown"
-lastmod: "2026-11-18"
+lastmod: "2026-11-28"
 company_url: "https://www.zencarbon.org/"
 company_linkedin: "https://www.linkedin.com/company/zencarbon/"
 company_country: "Kenya"
@@ -16,7 +16,7 @@ company_country: "Kenya"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Mineralization (Construction)</td></tr>
+  <tr><th>Method</th><td>CO2 in concrete and building materials<br><small>Binds CO2 as carbonate in concrete, aggregates or other building products.</small></td></tr>
   <tr><th>Country</th><td>Kenya</td></tr>
   <tr><th>Website</th><td><a href="https://www.zencarbon.org/" target="_blank" rel="noopener">https://www.zencarbon.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/zencarbon/" target="_blank" rel="noopener">zencarbon</a></td></tr>
@@ -36,6 +36,7 @@ ZEN Carbon is a Nairobi-based startup developing reactor-driven CO₂ mineraliza
 
 ## History
 
+- **2026-11-28** — Method set to CO2 in concrete and building materials ([source](https://www.zencarbon.org/))
 - **2026-11-18** — News: The question is no longer just whether we can turn captured CO2 into construction materials. It is... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528825428707348482/))
 - **2026-09-16** — News: Building climate technology takes more than good ideas. It takes an ecosystem that can execute. At ([source](https://www.linkedin.com/feed/update/urn:li:share:7505911997990010880/))
 - **2026-09-02** — News: When science meets deployment, the conversation changes. We recently had the privilege of hosting r ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7500602750380957696/))

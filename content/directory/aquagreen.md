@@ -7,7 +7,7 @@ url: "/directory/aquagreen/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "AquaGreen: biochar company, Denmark | Captain Drawdown"
-lastmod: "2026-10-18"
+lastmod: "2026-11-28"
 company_url: "https://aquagreen.dk/"
 company_linkedin: "https://www.linkedin.com/company/aquagreenaps/"
 company_country: "Denmark"
@@ -16,7 +16,7 @@ company_country: "Denmark"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Website</th><td><a href="https://aquagreen.dk/" target="_blank" rel="noopener">https://aquagreen.dk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aquagreenaps/" target="_blank" rel="noopener">aquagreenaps</a></td></tr>
@@ -35,6 +35,8 @@ AquaGreen is a Danish cleantech company that develops and sells HECLA® integrat
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://aquagreen.dk/))
+- **2026-11-25** — News: AquaGreen: One plant. Three test settings. Data the whole sector can use. Yesterday at the… ([source](https://www.linkedin.com/company/aquagreenaps/#post-91a491a9115f))
 - **2026-10-18** — News: AquaGreen: The disc in these slides is concrete. The black plaque next to it is a composite. Both… ([source](https://www.linkedin.com/company/aquagreenaps/#post-e89b0b70d9fa))
 - **2026-08-28** — News: AquaGreen: "The plant has run with very few stoppages over the past year, and the technology has… ([source](https://www.linkedin.com/company/aquagreenaps/#post-7d62d2828e86))
 - **2026-08-28** — News: AquaGreen: Congratulations to Severn Trent on leading this pioneering research. Sewage sludge is… ([source](https://www.linkedin.com/company/aquagreenaps/#post-939b7ca0f0de))

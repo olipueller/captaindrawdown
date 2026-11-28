@@ -7,7 +7,7 @@ url: "/directory/robinson-lumber/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Robinson Lumber: biochar as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-05"
+lastmod: "2026-11-28"
 company_url: "https://www.roblumco.com/"
 company_linkedin: "https://www.linkedin.com/company/roblumco/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.roblumco.com/" target="_blank" rel="noopener">https://www.roblumco.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/roblumco/" target="_blank" rel="noopener">roblumco</a></td></tr>
@@ -34,6 +35,7 @@ The company's core business is international hardwood and softwood lumber wholes
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.roblumco.com/))
 - **2026-11-05** — News: Robinson Carbon To Build New $16.3M Biochar Facility In Louisiana ([source](https://carbonherald.com/robinson-carbon-to-build-new-16-3m-biochar-facility-in-louisiana/?utm_source=rss&utm_medium=rss&utm_campaign=robinson-carbon-to-build-new-16-3m-biochar-facility-in-louisiana))
 - **2026-11-05** — News: New Orleans company, Robinson Carbon, to invest $16M in biochar facility in central Louisiana ([source](https://www.nola.com/news/business/new-orleans-company-robinson-carbon-to-invest-16m-in-biochar-facility-in-central-louisiana/article_127295cb-02d1-4119-a23c-d1452bc820f1.html))
 - **2026-10-13** — News: Robinson Lumber: Robinson Carbon produced its first batch of #biochar last week at our Silver Creek ([source](https://www.linkedin.com/company/roblumco/#post-90d95d476026))

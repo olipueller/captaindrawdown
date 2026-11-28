@@ -7,7 +7,7 @@ url: "/directory/carbonrun/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
 seo_title: "CarbonRun: enhanced weathering company, Canada | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonrun.io/"
 company_linkedin: "https://www.linkedin.com/company/carbonrun/"
 company_country: "Canada"
@@ -17,7 +17,7 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
   <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Ocean Alkalinity Enhancement</td></tr>
+  <tr><th>Method</th><td>River alkalinity enhancement<br><small>Adds alkaline minerals to rivers; the bicarbonate travels to the sea.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonrun.io/" target="_blank" rel="noopener">https://www.carbonrun.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonrun/" target="_blank" rel="noopener">carbonrun</a></td></tr>
@@ -48,6 +48,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to River alkalinity enhancement ([source](https://www.carbonrun.io/))
 - **2026-11-13** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has... ([source](https://www.linkedin.com/company/nulife-greentech/#post-e66e2e377376))
 - **2026-10-13** — News: #rae #rae #cdrcoffeetalk | Yale Center for Natural Carbon Capture ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7515489465713291267/))
 - **2026-10-12** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/nulife-greentech/#post-5e4eb86cc6d0))

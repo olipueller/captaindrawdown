@@ -7,7 +7,7 @@ url: "/directory/carbon-unbound/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Carbon Unbound: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonunboundeurope.com/"
 company_country: "United Kingdom"
 ---
@@ -15,7 +15,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonunboundeurope.com/" target="_blank" rel="noopener">https://www.carbonunboundeurope.com/</a></td></tr>
   <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
@@ -33,6 +33,7 @@ Carbon Unbound is a CDR-focused events organization that runs the Carbon Unbound
 
 ## History
 
+- **2026-11-28** — Method set to Research and field building ([source](https://www.carbonunboundeurope.com/))
 - **2026-11-10** — News: Timber Carbon: Thank you, Negative Emissions Platform , for filming Frank's announcements at… ([source](https://www.linkedin.com/company/timberfinance/#post-86492eb4da9c))
 - **2026-10-30** — News: #carbonunbound #carbonremoval #cdr #corcs #london #mrv #vcm | Puro.earth ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7521935501537398784/))
 - **2026-10-27** — News: Timing of EU procurement, wider buyer base, bankable offtakes emerge as key tests for scaling the… ([source](https://www.fastmarkets.com/insights/timing-of-eu-procurement-wider-buyer-base-bankable-offtakes-emerge-as-key-tests-for-scaling-the-cdr-market-carbon-unbound/))

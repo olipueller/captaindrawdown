@@ -7,7 +7,7 @@ url: "/directory/negative-emissions-platform/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Negative Emissions Platform: CDR enabling technology, Belgium | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://www.negative-emissions.org"
 company_linkedin: "https://www.linkedin.com/company/negative-emissions-platform/"
 company_country: "Belgium"
@@ -16,6 +16,7 @@ company_country: "Belgium"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Website</th><td><a href="https://www.negative-emissions.org" target="_blank" rel="noopener">https://www.negative-emissions.org</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/negative-emissions-platform/" target="_blank" rel="noopener">negative-emissions-platform</a></td></tr>
@@ -34,6 +35,10 @@ The Negative Emissions Platform (NEP) is a Brussels-based non-profit membership 
 
 ## History
 
+- **2026-11-28** — Method set to Research and field building ([source](https://www.negative-emissions.org))
+- **2026-11-25** — News: For hard-to-abate sectors like aviation, permanent carbon removal is part of the route to net… ([source](https://www.linkedin.com/feed/update/urn:li:share:7531330266636632067/))
+- **2026-11-24** — News: Negative Emissions Platform | 7 likes · 2 comments | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:share:7530983294897885186/))
+- **2026-11-23** — News: Negative Emissions Platform | 1 like · 1 comment | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:share:7530606868021538816/))
 - **2026-11-19** — News: Don’t take our word for it. Take the science’s. For years, we’ve argued that cutting emissions... ([source](https://www.linkedin.com/feed/update/urn:li:share:7529151944498704384/))
 - **2026-11-13** — News: BREAKING Carbon dioxide removal has entered the COP31 cover decision conversation. Today the... ([source](https://www.linkedin.com/feed/update/urn:li:share:7526913302829113345/))
 - **2026-11-12** — News: What does a day in carbon removal actually look like? Welcome to A Day in Removals, a new NEP... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7526564013783261184/))
@@ -60,10 +65,6 @@ The Negative Emissions Platform (NEP) is a Brussels-based non-profit membership 
 - **2026-09-16** — News: Exomad Green joins the Negative Emissions Platform | Negative Emissions Platform ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7505949087230218241/))
 - **2026-09-16** — News: Exomad Green joins the Negative Emissions Platform ([source](https://www.negative-emissions.org/updates/exomad-green-joins-the-negative-emissions-platform))
 - **2026-09-16** — News: Not even lunchtime in Strasbourg, and we’ve already had two useful conversations about permanent… ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7505556891750670336/))
-- **2026-09-15** — News: #etsneedsremovals | Negative Emissions Platform ([source](https://www.linkedin.com/feed/update/urn:li:share:7505248675892465664/))
-- **2026-09-09** — News: Sysav joins the Negative Emissions Platform ([source](https://www.negative-emissions.org/updates/sysav-joins-the-negative-emissions-platform))
-- **2026-09-09** — News: The Negative Emissions Platform has published a new position paper on integrating permanent carbon… ([source](https://www.negative-emissions.org/updates/the-negative-emissions-platform-has-published-a-new-position-paper-on-integrating-permanent-carbon-removals-into-the-eu-ets))
-- **2026-09-07** — News: Pre-2031 CDR delivery timeline | Negative Emissions Platform ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7502683295449628673/))
 
 ---
 

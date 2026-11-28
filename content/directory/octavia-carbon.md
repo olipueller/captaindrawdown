@@ -7,7 +7,7 @@ url: "/directory/octavia-carbon/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Octavia Carbon: direct air capture company, Kenya | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://www.octaviacarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/octavia-carbon/"
 company_country: "Kenya"
@@ -17,7 +17,7 @@ company_country: "Kenya"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Kenya</td></tr>
   <tr><th>Website</th><td><a href="https://www.octaviacarbon.com/" target="_blank" rel="noopener">https://www.octaviacarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/octavia-carbon/" target="_blank" rel="noopener">octavia-carbon</a></td></tr>
@@ -41,6 +41,7 @@ Octavia Carbon is a Nairobi-based direct air capture startup founded in 2022 by 
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.octaviacarbon.com/))
 - **2026-11-19** — News: Hosting the UK Minister for Africa at our project site This week, we had the honor of... ([source](https://www.linkedin.com/feed/update/urn:li:share:7529142816443101185/))
 - **2026-11-17** — News: The Download: Jensen Huang’s open-source dilemma and cognitive immortality | MIT Technology Review ([source](https://www.technologyreview.com/2026/11/17/1148679/the-download-jensen-huang-open-source-ai-cognitive-immortality/))
 - **2026-11-11** — News: COP31: Kenya backs flexible CDR regulation to protect innovation ([source](https://www.qcintel.com/carbon/article/cop31-kenya-backs-flexible-cdr-regulation-to-protect-innovation-77145.html))
@@ -70,7 +71,6 @@ Octavia Carbon is a Nairobi-based direct air capture startup founded in 2022 by 
 - **2026-08-06** — News: Cella Mineral Storage: Grateful to Frontier , Stripe , Shopify , and Google for continued… ([source](https://www.linkedin.com/company/cellamineral/#post-d32136400c45))
 - **2026-08-03** — News: ZEN Carbon: Nairobi's Walkway That Eats Carbon A quiet stretch of pavement in Upper Hill is… ([source](https://www.linkedin.com/company/clitruct/#post-a6d66524bd17))
 - **2026-08-03** — News: Octavia Carbon: ð We are proud to have unveiled Africa's first real-world green concrete… ([source](https://www.linkedin.com/company/octavia-carbon/#post-f9410da87b28))
-- **2026-08-03** — News: Flux: From Lab to Scale.....CarbonX 2.0 Winners of $30M are in. We at CDR.fyi are thrilled to… ([source](https://www.linkedin.com/company/flux-earth/#post-04a10797fc3a))
 
 ---
 

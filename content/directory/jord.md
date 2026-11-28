@@ -7,7 +7,7 @@ url: "/directory/jord/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Jord: biochar company, Sweden | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.jord.one/"
 company_linkedin: "https://www.linkedin.com/company/jordab/"
 company_country: "Sweden"
@@ -17,6 +17,7 @@ company_country: "Sweden"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.jord.one/" target="_blank" rel="noopener">https://www.jord.one/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/jordab/" target="_blank" rel="noopener">jordab</a></td></tr>
@@ -35,6 +36,7 @@ Jord AB (formerly Skymining) is a Swedish company founded in 2017 and headquarte
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.jord.one/))
 - **2026-10-05** — News: OBIO: Det er svært positivt å se at både Bondeorganisasjonene og Statsforvaltere i 5 fylker velger… ([source](https://www.linkedin.com/company/obio-norge/#post-e6d176589867))
 - **2026-09-03** — News: Oplandske Bioenergi (OBIO): Det er svÃ¦rt positivt Ã¥ se at bÃ¥de Bondeorganisasjonene og… ([source](https://www.linkedin.com/company/obio-norge/#post-79e1921bbc30))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.jord.one/news/jord-secures-300-hectares-for-flagship-biofuel-project-in-senegal))

@@ -7,7 +7,7 @@ url: "/directory/unyte/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Unyte: biochar as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://unyte.co.uk/"
 company_linkedin: "https://www.linkedin.com/company/unyte-capital/"
 company_country: "United Kingdom"
@@ -17,6 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://unyte.co.uk/" target="_blank" rel="noopener">https://unyte.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/unyte-capital/" target="_blank" rel="noopener">unyte-capital</a></td></tr>
@@ -35,6 +36,7 @@ Unyte Group is a UK-based sustainability holding company headquartered in Market
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://unyte.co.uk/))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://carboncheck.org/sites/default/files/2024-11/RIVERSE%20CCIPL%202313%20Validation%20Report_Final.pdf))
 - **2026-09-15** — Status Likely Dead → Active ([source](https://carboncheck.org/sites/default/files/2024-11/RIVERSE%20CCIPL%202313%20Validation%20Report_Final.pdf))
 - **2026-06-15** — Status Active → Likely Dead ([source](https://carboncheck.org/sites/default/files/2024-11/RIVERSE%20CCIPL%202313%20Validation%20Report_Final.pdf))

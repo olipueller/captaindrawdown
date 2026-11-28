@@ -7,7 +7,7 @@ url: "/directory/act-group/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "ACT Group: CDR enabling technology, Netherlands | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.actgroup.com/"
 company_linkedin: "https://www.linkedin.com/company/actgroup/"
 company_country: "Netherlands"
@@ -17,7 +17,7 @@ company_country: "Netherlands"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://www.actgroup.com/" target="_blank" rel="noopener">https://www.actgroup.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/actgroup/" target="_blank" rel="noopener">actgroup</a></td></tr>
@@ -39,6 +39,7 @@ ACT Group (founded 2009, headquartered in Amsterdam) is a global environmental c
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.actgroup.com/))
 - **2026-11-14** — News: ACT Group: New ITMO transfer from Ghana! #Ghana and #Switzerland have taken another important step... ([source](https://www.linkedin.com/company/actgroup/#post-0f516d008325))
 - **2026-09-12** — News: ACT Group: Brimex Energy® emite el primer certificado de biometano de México para Norteamérica Br ([source](https://www.linkedin.com/company/actgroup/#post-b7ef658e7aa9))
 - **2026-09-04** — News: CarbonMeld: Ghana has crossed a threshold that matters for anyone buying or developing African… ([source](https://www.linkedin.com/company/carbonmeld/#post-861470a45f6a))

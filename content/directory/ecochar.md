@@ -7,7 +7,7 @@ url: "/directory/ecochar/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "EcoChar: biochar company, France | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.ecochar.tech/"
 company_linkedin: "https://www.linkedin.com/company/ecochar1/"
 company_country: "France"
@@ -17,6 +17,7 @@ company_country: "France"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.ecochar.tech/" target="_blank" rel="noopener">https://www.ecochar.tech/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ecochar1/" target="_blank" rel="noopener">ecochar1</a></td></tr>
@@ -35,6 +36,7 @@ EcoChar is a France-based company that develops projects in agroforestry and reg
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.ecochar.tech/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.ecoverse.net/brands/ecochar/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.ecochar.tech/))
 - **2026-04-19** — Status Suspect → Likely Dead ([source](https://www.ecoverse.net/brands/ecochar/))

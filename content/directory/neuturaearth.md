@@ -7,7 +7,7 @@ url: "/directory/neuturaearth/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Neutura.Earth: biochar company, Singapore | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://neutura.earth/"
 company_linkedin: "https://www.linkedin.com/company/neutura-earth/"
 company_country: "Singapore"
@@ -16,7 +16,7 @@ company_country: "Singapore"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
   <tr><th>Website</th><td><a href="https://neutura.earth/" target="_blank" rel="noopener">https://neutura.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/neutura-earth/" target="_blank" rel="noopener">neutura-earth</a></td></tr>
@@ -35,6 +35,7 @@ Neutura (PT Penyerapan Karbon Khatulistiwa) is a Singapore/Jakarta-based carbon 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://neutura.earth/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://neutura.earth/))
 - **2026-04-19** — Merged a duplicate entry: Neutura
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))

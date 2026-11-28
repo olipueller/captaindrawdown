@@ -7,7 +7,7 @@ url: "/directory/carbon-america/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Carbon America: BECCS company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonamerica.com/"
 company_linkedin: "https://www.linkedin.com/company/carbonamerica/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Fermentation CO2 with storage<br><small>Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonamerica.com/" target="_blank" rel="noopener">https://www.carbonamerica.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonamerica/" target="_blank" rel="noopener">carbonamerica</a></td></tr>
@@ -35,6 +36,7 @@ Carbon America is a Colorado-based vertically integrated CCS developer that fina
 
 ## History
 
+- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://www.carbonamerica.com/))
 - **2026-11-15** — Status Suspect → Active ([source](https://www.climatory.com/company/carbon-america))
 - **2026-10-15** — Status Active → Suspect ([source](https://www.climatory.com/company/carbon-america))
 - **2026-05-22** — News: Carbon America - 2026 Funding Rounds & List of Investors - Tracxn ([source](https://tracxn.com/d/companies/carbonamerica/__TikgzqtJoFKisRM45W8vT_YZTNwpyzOF6JQ-aCbiiIM/funding-and-investors))

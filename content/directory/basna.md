@@ -7,7 +7,7 @@ url: "/directory/basna/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Basna: biochar company, Serbia | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.basna.net/"
 company_linkedin: "https://www.linkedin.com/company/basnaholdings/"
 company_country: "Serbia"
@@ -16,6 +16,7 @@ company_country: "Serbia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Serbia</td></tr>
   <tr><th>Website</th><td><a href="https://www.basna.net/" target="_blank" rel="noopener">https://www.basna.net/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/basnaholdings/" target="_blank" rel="noopener">basnaholdings</a></td></tr>
@@ -37,6 +38,7 @@ Basna d.o.o. is a small Swiss-owned, family-run company founded in 2010 and head
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.basna.net/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://cordmagazine.com/equality/vesna-baur-basna-biochar-protects-our-planet/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.basna.net/))
 - **2026-04-19** — Merged a duplicate entry: Basna d.o.o

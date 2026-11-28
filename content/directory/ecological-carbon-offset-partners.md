@@ -7,7 +7,7 @@ url: "/directory/ecological-carbon-offset-partners/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "Ecological Carbon Offset Partners: biomass burial company, United States | Captain Drawdown"
-lastmod: "2026-10-29"
+lastmod: "2026-11-28"
 company_url: "https://www.epcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/ep-carbon/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.epcarbon.com/" target="_blank" rel="noopener">https://www.epcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ep-carbon/" target="_blank" rel="noopener">ep-carbon</a></td></tr>
@@ -36,6 +36,7 @@ EP Carbon (Ecological Carbon Offset Partners LLC) is a US-based carbon project d
 
 ## History
 
+- **2026-11-28** — Method set to Biomass burial on land ([source](https://www.epcarbon.com/))
 - **2026-10-29** — News: Ecological Carbon Offset Partners: The carbon removal market showed up in force at the Puro.earth… ([source](https://www.linkedin.com/company/ep-carbon/#post-108532950bcf))
 - **2026-09-29** — News: Ecological Carbon Offset Partners: The carbon removal market showed up in force at the Puro.earth… ([source](https://www.linkedin.com/company/ep-carbon/#post-7d70ebb6bd3c))
 - **2026-08-29** — News: Ecological Carbon Offset Partners: ð¢ We are proud to announce our Carbon Yards project has… ([source](https://www.linkedin.com/company/ecopartners-carbon/#post-61e79152beeb))

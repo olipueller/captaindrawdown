@@ -7,7 +7,7 @@ url: "/directory/greencap-solutions/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "GreenCap Solutions: direct air capture company, Norway | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://greencap-solutions.com/"
 company_linkedin: "https://www.linkedin.com/company/greencap-solutions-as/"
 company_country: "Norway"
@@ -16,7 +16,7 @@ company_country: "Norway"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Website</th><td><a href="https://greencap-solutions.com/" target="_blank" rel="noopener">https://greencap-solutions.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/greencap-solutions-as/" target="_blank" rel="noopener">greencap-solutions-as</a></td></tr>
@@ -38,6 +38,7 @@ GreenCap Solutions AS is a Norwegian environmental technology company developing
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://greencap-solutions.com/))
 - **2026-08-07** — News: GreenCap Solutions AS: Off we go into the outside world! ð ð¢ GreenCap Solutions AS Solutions… ([source](https://www.linkedin.com/company/greencap-solutions-as/#post-2e19614d0558))
 - **2026-07-24** — News: GreenCap Solutions AS: Off we go into the outside world! GreenCap Solutions AS Solutions has… ([source](https://www.linkedin.com/company/greencap-solutions-as/#post-64881037baf0))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://greencap-solutions.com/))

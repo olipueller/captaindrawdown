@@ -7,7 +7,7 @@ url: "/directory/terranova/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "Terranova: biomass burial as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_url: "https://www.terranova.inc/"
 company_linkedin: "https://www.linkedin.com/company/terranova-inc/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.terranova.inc/" target="_blank" rel="noopener">https://www.terranova.inc/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/terranova-inc/" target="_blank" rel="noopener">terranova-inc</a></td></tr>
@@ -36,6 +36,7 @@ Terranova (formerly Levitree) is a San Francisco/Berkeley-based terraforming rob
 
 ## History
 
+- **2026-11-28** — Method set to Biomass burial on land ([source](https://www.terranova.inc/))
 - **2026-11-17** — News: Foundation models for predicting enhanced rock weathering at operational scale ([source](https://doi.org/10.5281/zenodo.24156304))
 - **2026-11-14** — News: TerraNova AI models enhanced rock weathering — CASRAI ([source](https://casrai.org/news/microsoft-terradot-terranova-ai-rock-weathering-2026))
 - **2026-08-31** — News: TerraNova Energy: TerraNovaÂ®ultra HTC plant receives Japanese JS certification ð for sewage… ([source](https://www.linkedin.com/company/terranova-energy/#post-bdce17702e6c))

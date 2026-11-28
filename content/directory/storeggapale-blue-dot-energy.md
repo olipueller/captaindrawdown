@@ -7,7 +7,7 @@ url: "/directory/storeggapale-blue-dot-energy/"
 pathway: "DAC"
 liveliness: "🔴 Likely Dead"
 seo_title: "Storegga/Pale Blue Dot Energy: direct air capture company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://storegga.earth/"
 company_linkedin: "https://www.linkedin.com/company/storegga/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>DAC (Other/Undisclosed)</td></tr>
+  <tr><th>Method</th><td>Project developer<br><small>Builds or operates DAC plants and hubs with capture technology licensed from others.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://storegga.earth/" target="_blank" rel="noopener">https://storegga.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/storegga/" target="_blank" rel="noopener">storegga</a></td></tr>
@@ -36,6 +36,7 @@ Storegga (holding company of Pale Blue Dot Energy) is a UK-based independent dev
 
 ## History
 
+- **2026-11-28** — Method set to Project developer ([source](https://storegga.earth/))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://tracxn.com/d/companies/storegga-geotechnologies/__hCSdFXwyS0v6KUYLPxphAW2Neg61LXtkP1vl-IU3yG8/funding-and-investors))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://tracxn.com/d/companies/storegga-geotechnologies/__hCSdFXwyS0v6KUYLPxphAW2Neg61LXtkP1vl-IU3yG8/funding-and-investors))
 - **2026-07-22** — News: Storegga/Pale Blue Dot Energy: Today, we welcomed Chancellor of the Exchequer, Rt Hon Rachel… ([source](https://www.linkedin.com/company/storegga-geotechnologies/#post-acb6b9fc0770))

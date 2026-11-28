@@ -7,7 +7,7 @@ url: "/directory/viktor-gbv/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Viktor G.BV: biochar as a side business, Belgium | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.viktorgoesgreen.be/"
 company_linkedin: "https://www.linkedin.com/company/viktor-goes-green.be/"
 company_country: "Belgium"
@@ -17,7 +17,7 @@ company_country: "Belgium"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Website</th><td><a href="https://www.viktorgoesgreen.be/" target="_blank" rel="noopener">https://www.viktorgoesgreen.be/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/viktor-goes-green.be/" target="_blank" rel="noopener">viktor-goes-green.be</a></td></tr>
@@ -36,6 +36,7 @@ Viktor Goes Green is a Belgian green-energy company founded in 2011/2015 by Marc
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.viktorgoesgreen.be/))
 - **2026-05-01** — Status Active → Moderate
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.marccornelissenbrightlandsaward.com/marc-moons))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.viktorgoesgreen.be/))

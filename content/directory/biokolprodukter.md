@@ -7,7 +7,7 @@ url: "/directory/biokolprodukter/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Biokolprodukter: biochar company, Sweden | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://biokolprodukter.se/"
 company_linkedin: "https://www.linkedin.com/company/biokolprodukter/"
 company_country: "Sweden"
@@ -16,7 +16,7 @@ company_country: "Sweden"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://biokolprodukter.se/" target="_blank" rel="noopener">https://biokolprodukter.se/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biokolprodukter/" target="_blank" rel="noopener">biokolprodukter</a></td></tr>
@@ -35,6 +35,7 @@ Biokolprodukter is a Swedish biochar company established in 2019 that partners w
 
 ## History
 
+- **2026-11-28** — Method set to Biochar products ([source](https://biokolprodukter.se/))
 - **2026-05-01** — Status Active → Moderate
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://biokolprodukter.se/))
 - **2026-04-19** — Status Active → Moderate

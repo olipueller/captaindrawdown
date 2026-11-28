@@ -7,7 +7,7 @@ url: "/directory/airbus/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Airbus: direct air capture as a side business, Netherlands | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.airbus.com"
 company_linkedin: "https://www.linkedin.com/company/airbusgroup/"
 company_country: "Netherlands"
@@ -16,7 +16,7 @@ company_country: "Netherlands"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://www.airbus.com" target="_blank" rel="noopener">https://www.airbus.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/airbusgroup/" target="_blank" rel="noopener">airbusgroup</a></td></tr>
@@ -35,6 +35,7 @@ In November 2025, Airbus delivered and launched operations of a 250 t/yr DAC uni
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.airbus.com))
 - **2026-10-02** — News: Eaton Fuel Cell 2026, 12% Growth, Airbus Partnership ([source](https://enkiai.com/fuel-cells/eaton-fuel-cell-strategy-winning-the-2025-hydrogen-race/))
 - **2026-08-01** — News: Southern Green Gas: After seven years of development, our team has successfully demonstrated our… ([source](https://www.linkedin.com/company/southern-green-gas/#post-59d76eeb45a8))
 - **2026-07-22** — News: Air Canada and Airbus launch joint initiative to scale domestic Canadian SAF and help reduce the… ([source](https://biomassmagazine.com/articles/air-canada-and-airbus-launch-joint-initiative-to-scale-domestic-canadian-saf-and-help-reduce-the-life-cycle-emissions-of-corporate-travel))

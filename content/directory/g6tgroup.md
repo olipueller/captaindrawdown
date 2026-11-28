@@ -7,7 +7,7 @@ url: "/directory/g6tgroup/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "G6Tgroup: biochar company, United Arab Emirates | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://g6tgroup.com/"
 company_country: "United Arab Emirates"
 ---
@@ -15,7 +15,7 @@ company_country: "United Arab Emirates"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Arab Emirates</td></tr>
   <tr><th>Website</th><td><a href="https://g6tgroup.com/" target="_blank" rel="noopener">https://g6tgroup.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -30,6 +30,7 @@ G6T Group is a UAE-based firm, co-founded and led by Dr. Harald Freissmuth, that
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://g6tgroup.com/))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://g6tgroup.com/))
 - **2026-11-16** — Classified as Enabling Tech, review needed, 🟡 Moderate
 - **2026-11-16** — Added to the directory ([source](https://www.cdr.fyi/supplier/g6tgroup))

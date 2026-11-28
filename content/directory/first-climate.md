@@ -4,10 +4,10 @@ layout: "single"
 type: "directory"
 description: "Carbon project developer and credit marketer running a biochar carbon removal program (industrial and artisanal biochar projects) alongside nature-based and peatland projects, selling verified…"
 url: "/directory/first-climate/"
-pathway: "Biochar"
+pathway: "Enabling Tech"
 liveliness: "🟢 Active"
-seo_title: "First Climate: biochar ecosystem company, Germany | Captain Drawdown"
-lastmod: "2026-11-15"
+seo_title: "First Climate: CDR enabling technology, Germany | Captain Drawdown"
+lastmod: "2026-11-28"
 company_url: "https://www.firstclimate.com/"
 company_linkedin: "https://www.linkedin.com/company/first-climate/"
 company_country: "Germany"
@@ -15,9 +15,9 @@ company_country: "Germany"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Secondary pathways</th><td>Afforestation, Biochar</td></tr>
+  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.firstclimate.com/" target="_blank" rel="noopener">https://www.firstclimate.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/first-climate/" target="_blank" rel="noopener">first-climate</a></td></tr>
@@ -36,6 +36,8 @@ First Climate is a German/Swiss carbon asset manager and climate services firm f
 
 ## History
 
+- **2026-11-28** — Pathway changed from Biochar to Enabling Tech; Method set to Advisory and project development ([source](https://www.firstclimate.com/))
+- **2026-11-21** — News: First Climate: #Kenya and #Switzerland grant first-ever Article 6.2 authorisation for landmark... ([source](https://www.linkedin.com/company/first-climate/#post-319bfa58b3d4))
 - **2026-10-18** — News: Negative carbon footprint in kimberlite diamond mining: ALROSA’s case ([source](https://doi.org/10.31242/2618-9712-2026-31-3-398-405))
 - **2026-08-23** — News: Sinkco Labs: I’m incredibly proud to share that Sinkco Labs has been selected as the winner of the… ([source](https://www.linkedin.com/company/sinkco-labs/#post-b9a3192f4355))
 - **2026-05-05** — News: Inkoh, Puro.earth, Cula, and First Climate Demonstrate Scalable Carbon Removal at Climate Week… ([source](https://biochartoday.com/news/inkoh-puro-earth-cula-and-first-climate-demonstrate-scalable-carbon-removal-at-climate-week-zurich/))

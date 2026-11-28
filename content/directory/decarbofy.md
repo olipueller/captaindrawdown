@@ -7,7 +7,7 @@ url: "/directory/decarbofy/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Decarbofy: biochar company, Argentina | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://decarbofy.com/"
 company_linkedin: "https://www.linkedin.com/company/decarbofy/"
 company_country: "Argentina"
@@ -16,7 +16,7 @@ company_country: "Argentina"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Argentina</td></tr>
   <tr><th>Website</th><td><a href="https://decarbofy.com/" target="_blank" rel="noopener">https://decarbofy.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/decarbofy/" target="_blank" rel="noopener">decarbofy</a></td></tr>
@@ -35,6 +35,7 @@ Decarbofy is an early-stage Argentinean biochar project developer that presented
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://decarbofy.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://agroempresario.com/publicacion/96714/decarbofy-planea-instalar-una-planta-de-biochar-en-el-parque-industrial-de-ituzaingo/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/decarbofy))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/decarbofy))

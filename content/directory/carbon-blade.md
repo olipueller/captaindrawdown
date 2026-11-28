@@ -7,7 +7,7 @@ url: "/directory/carbon-blade/"
 pathway: "DAC"
 liveliness: "🟡 Moderate"
 seo_title: "Carbon Blade: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.carbon-blade.com/"
 company_linkedin: "https://www.linkedin.com/company/carbon-blade-dac/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbon-blade.com/" target="_blank" rel="noopener">https://www.carbon-blade.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-blade-dac/" target="_blank" rel="noopener">carbon-blade-dac</a></td></tr>
@@ -33,6 +33,7 @@ Carbon Blade is a San Diego-based startup founded around 2021 that develops modu
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical ([source](https://www.carbon-blade.com/))
 - **2026-11-16** — Status Suspect → Moderate
 - **2026-11-16** — Classified as DAC, supplier, 🟠 Suspect ([source](https://www.hgpauction.com/auctions/33033/carbon-blade/))
 - **2026-11-16** — Reactivated: website reachable again

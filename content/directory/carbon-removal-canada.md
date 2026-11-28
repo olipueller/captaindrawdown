@@ -7,7 +7,7 @@ url: "/directory/carbon-removal-canada/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Carbon Removal Canada: CDR enabling technology, Canada | Captain Drawdown"
-lastmod: "2026-11-13"
+lastmod: "2026-11-28"
 company_url: "https://carbonremoval.ca/"
 company_linkedin: "https://www.linkedin.com/company/carbon-removal-canada/"
 company_country: "Canada"
@@ -16,7 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://carbonremoval.ca/" target="_blank" rel="noopener">https://carbonremoval.ca/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-removal-canada/" target="_blank" rel="noopener">carbon-removal-canada</a></td></tr>
@@ -35,6 +35,8 @@ Carbon Removal Canada is an independent policy advocacy initiative, a project of
 
 ## History
 
+- **2026-11-28** — Method set to Research and field building ([source](https://carbonremoval.ca/))
+- **2026-11-23** — News: Carbon Removal Canada: Thank you, Minister Julie Dabrusin. With 19 Canadian projects now able to... ([source](https://www.linkedin.com/company/carbon-removal-canada/#post-acdd22f3fbcb))
 - **2026-11-13** — News: Treasury Board Secretariat contracts carbon removal advocacy charity for $39,550 'backgrounders'... ([source](https://www.rebelnews.com/exclusive_treasury_board_secretariat_contracts_carbon_removal_advocacy_charity_for_39_550_backgrounders))
 - **2026-11-03** — News: Carbon Removal Canada Reflects On The Country’s CO2 Removal Progress So Far ([source](https://carbonherald.com/carbon-removal-canada-reflects-on-the-countrys-co2-removal-progress-so-far/?utm_source=rss&utm_medium=rss&utm_campaign=carbon-removal-canada-reflects-on-the-countrys-co2-removal-progress-so-far))
 - **2026-10-17** — News: Carbon Removal Canada: Last call for CDR developers and the carbon removal community: Ontario's… ([source](https://www.linkedin.com/company/carbon-removal-canada/#post-af926dbb4a7a))

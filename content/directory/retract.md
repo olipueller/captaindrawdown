@@ -7,7 +7,7 @@ url: "/directory/retract/"
 pathway: "DAC"
 liveliness: "🟡 Moderate"
 seo_title: "Retract: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://retract.com/"
 company_linkedin: "https://www.linkedin.com/company/retract/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Other/Undisclosed)</td></tr>
+  <tr><th>Method</th><td>Not disclosed<br><small>A DAC developer that has not published how it captures.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://retract.com/" target="_blank" rel="noopener">https://retract.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/retract/" target="_blank" rel="noopener">retract</a></td></tr>
@@ -35,6 +35,7 @@ Retract is a Boulder, Colorado-based early-stage startup that describes itself a
 
 ## History
 
+- **2026-11-28** — Method set to Not disclosed ([source](https://retract.com/))
 - **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.linkedin.com/company/retract))
 - **2026-04-19** — Status Suspect → Moderate
 - **2026-04-19** — Classified as DAC, supplier, 🟠 Suspect ([source](https://retract.com/))

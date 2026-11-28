@@ -7,7 +7,7 @@ url: "/directory/electrocean/"
 pathway: "Ocean CDR"
 liveliness: "🟡 Moderate"
 seo_title: "Electrocean: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://electrocean.eco/"
 company_linkedin: "https://www.linkedin.com/company/electrocean/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
+  <tr><th>Method</th><td>Direct ocean removal<br><small>Strips CO2 from seawater, mostly by electrochemistry, so the water takes up CO2 from the air again.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://electrocean.eco/" target="_blank" rel="noopener">https://electrocean.eco/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/electrocean/" target="_blank" rel="noopener">electrocean</a></td></tr>
@@ -35,6 +36,7 @@ Electrocean is an early-stage, Purdue University student-founded US startup deve
 
 ## History
 
+- **2026-11-28** — Method set to Direct ocean removal ([source](https://electrocean.eco/))
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://electrocean.eco/))
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://electrocean.eco/))

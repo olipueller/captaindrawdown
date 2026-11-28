@@ -7,7 +7,7 @@ url: "/directory/airzyme/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "AirZyme: direct air capture company, Sweden | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://airzy.me/"
 company_linkedin: "https://www.linkedin.com/company/airzyme/"
 company_country: "Sweden"
@@ -17,7 +17,7 @@ company_country: "Sweden"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Sorbents and components<br><small>Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://airzy.me/" target="_blank" rel="noopener">https://airzy.me/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/airzyme/" target="_blank" rel="noopener">airzyme</a></td></tr>
@@ -40,6 +40,7 @@ AirZyme is a Stockholm-based climate tech startup (founded 2022) developing a bi
 
 ## History
 
+- **2026-11-28** — Method set to Sorbents and components ([source](https://airzy.me/))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.f6s.com/company/airzyme))
 - **2026-04-19** — Merged a duplicate entry: AirZyme Sweden AB
 - **2026-04-19** — Status Active → Moderate

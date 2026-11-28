@@ -7,7 +7,7 @@ url: "/directory/carbon-remove/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Carbon Remove: biochar company, Brazil | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonremove.com.br/en"
 company_linkedin: "https://www.linkedin.com/company/carbon-remove-biochar-solutions/"
 company_country: "Brazil"
@@ -16,6 +16,7 @@ company_country: "Brazil"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Brazil</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonremove.com.br/en" target="_blank" rel="noopener">https://www.carbonremove.com.br/en</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-remove-biochar-solutions/" target="_blank" rel="noopener">carbon-remove-biochar-solutions</a></td></tr>
@@ -34,6 +35,7 @@ Carbon Remove is a small Brazilian biochar startup founded in 2022 and based at 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.carbonremove.com.br/en))
 - **2026-09-15** — Status Active → Likely Dead ([source](https://www.carbonremove.com.br/post/biochar-a-transformative-tool-for-reforestation-and-sustainable-soil-management))
 - **2026-05-22** — Status Likely Dead → Active ([source](https://www.carbonremove.com.br/post/biochar-a-transformative-tool-for-reforestation-and-sustainable-soil-management))
 - **2026-05-21** — News: In a series we present you our members and their solutions for carbon dioxide removal (CDR). This… ([source](https://www.linkedin.com/feed/update/urn:li:share:7462449426238885889/))

@@ -7,7 +7,7 @@ url: "/directory/seagen/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
 seo_title: "SeaGen: ocean CDR company, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.seagen.io/"
 company_linkedin: "https://www.linkedin.com/company/seaweed-generation/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Ocean-based CDR</td></tr>
+  <tr><th>Method</th><td>Macroalgae cultivation and sinking<br><small>Grows seaweed or other algae and sinks the biomass in deep water.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.seagen.io/" target="_blank" rel="noopener">https://www.seagen.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/seaweed-generation/" target="_blank" rel="noopener">seaweed-generation</a></td></tr>
@@ -40,6 +40,7 @@ SeaGen (Seaweed Generation Ltd), based in Falmouth, UK and founded in 2021, buil
 
 ## History
 
+- **2026-11-28** — Method set to Macroalgae cultivation and sinking ([source](https://www.seagen.io/))
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://www.seagen.io/))
 - **2026-04-19** — Reactivated: website reachable again
 - **2026-04-19** — Deactivated: website unreachable

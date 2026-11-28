@@ -7,7 +7,7 @@ url: "/directory/bluegreen/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
 seo_title: "BlueGreen: ocean CDR as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://bluegreenwatertech.com/"
 company_linkedin: "https://www.linkedin.com/company/bluegreen-water-tech/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>Marine CDR (Other)</td></tr>
+  <tr><th>Method</th><td>Other<br><small>No method of the list fits; the company page says what it does.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://bluegreenwatertech.com/" target="_blank" rel="noopener">https://bluegreenwatertech.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bluegreen-water-tech/" target="_blank" rel="noopener">bluegreen-water-tech</a></td></tr>
@@ -36,6 +36,7 @@ BlueGreen Water Technologies is a US-headquartered (Israel R&D) environmental te
 
 ## History
 
+- **2026-11-28** — Method set to Other ([source](https://bluegreenwatertech.com/))
 - **2026-11-15** — Status Likely Dead → Active ([source](https://carbonherald.com/bluegreen-water-technologies-raises-millions-in-series-b-funding-to-accelerate-water-based-co2-removal-at-scale/))
 - **2026-10-15** — Status Active → Likely Dead ([source](https://carbonherald.com/bluegreen-water-technologies-raises-millions-in-series-b-funding-to-accelerate-water-based-co2-removal-at-scale/))
 - **2026-05-01** — Status Likely Dead → Active ([source](https://carbonherald.com/bluegreen-water-technologies-raises-millions-in-series-b-funding-to-accelerate-water-based-co2-removal-at-scale/))

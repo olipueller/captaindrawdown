@@ -7,7 +7,7 @@ url: "/directory/biomass-projects/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Biomass Projects: biochar company, Australia | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://biomassprojects.com.au/"
 company_linkedin: "https://www.linkedin.com/company/biomass-projects/"
 company_country: "Australia"
@@ -16,6 +16,7 @@ company_country: "Australia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://biomassprojects.com.au/" target="_blank" rel="noopener">https://biomassprojects.com.au/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biomass-projects/" target="_blank" rel="noopener">biomass-projects</a></td></tr>
@@ -34,6 +35,7 @@ Biomass Projects is an Australian pure-play CDR developer behind the Mardie char
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://biomassprojects.com.au/))
 - **2026-09-15** — Status Likely Dead → Active ([source](https://biomassprojects.com.au/))
 - **2026-08-30** — News: Biomass Projects: There is not a lot of talk about Carbon Dioxide Removal #CDR in Australia, until… ([source](https://www.linkedin.com/company/biomass-projects/#post-73e6ea96fc6c))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://biomassprojects.com.au/))

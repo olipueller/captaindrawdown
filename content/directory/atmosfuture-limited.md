@@ -7,7 +7,7 @@ url: "/directory/atmosfuture-limited/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Atmosfuture Limited: direct air capture company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.atmosfuture.co.uk/"
 company_linkedin: "https://www.linkedin.com/company/atmosfutureltd/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Cryogenic)</td></tr>
+  <tr><th>Method</th><td>Cryogenic<br><small>CO2 is frozen out of cold air.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.atmosfuture.co.uk/" target="_blank" rel="noopener">https://www.atmosfuture.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/atmosfutureltd/" target="_blank" rel="noopener">atmosfutureltd</a></td></tr>
@@ -35,6 +35,7 @@ Atmosfuture Limited is a UK early-stage startup developing REVFRACC, a patented 
 
 ## History
 
+- **2026-11-28** — Method set to Cryogenic ([source](https://www.atmosfuture.co.uk/))
 - **2026-05-01** — Status Moderate → Active ([source](https://fundraiseinsider.com/blog/pre-seed-startups/))
 - **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.atmosfuture.co.uk/))
 - **2026-04-19** — Merged a duplicate entry: Atmosfuture

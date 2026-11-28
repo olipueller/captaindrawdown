@@ -7,7 +7,7 @@ url: "/directory/sirius-regenerative-solutions/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Sirius Regenerative Solutions: biochar company, Colombia | Captain Drawdown"
-lastmod: "2026-10-06"
+lastmod: "2026-11-28"
 company_url: "https://www.siriusregenerative.co/"
 company_country: "Colombia"
 ---
@@ -16,7 +16,7 @@ company_country: "Colombia"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Colombia</td></tr>
   <tr><th>Website</th><td><a href="https://www.siriusregenerative.co/" target="_blank" rel="noopener">https://www.siriusregenerative.co/</a></td></tr>
   <tr><th>Status</th><td>Active (score: 80/100) <small>— in active puro crediting window through 2029-08-28</small></td></tr>
@@ -42,6 +42,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.siriusregenerative.co/))
 - **2026-10-06** — News: Guaicaramo - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/guaicaramo/))
 - **2026-05-11** — Status Moderate → Active
 - **2026-05-01** — Status Active → Moderate

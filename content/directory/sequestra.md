@@ -7,7 +7,7 @@ url: "/directory/sequestra/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Sequestra: mineralization company, Austria | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://sequestra.tech/"
 company_linkedin: "https://www.linkedin.com/company/sequestra-tech/"
 company_country: "Austria"
@@ -16,7 +16,7 @@ company_country: "Austria"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Carbonation of waste and tailings<br><small>Reacts CO2 with industrial residues, slags, ashes or mine tailings in a plant or heap.</small></td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Website</th><td><a href="https://sequestra.tech/" target="_blank" rel="noopener">https://sequestra.tech/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sequestra-tech/" target="_blank" rel="noopener">sequestra-tech</a></td></tr>
@@ -36,6 +36,8 @@ Sequestra is a Vienna-based climate tech startup founded in 2024 that develops a
 
 ## History
 
+- **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://sequestra.tech/))
+- **2026-11-23** — News: Long-term biogas slurry application drives molecular evolution of soil organic matter: from active... ([source](https://doi.org/10.17221/380/2026-pse))
 - **2026-10-12** — News: Sequestra: sequestra opens the world's first laboratory for carbonation analytics in Vienna. We… ([source](https://www.linkedin.com/company/sequestra-tech/#post-e9c0150e34cb))
 - **2026-10-08** — News: sequestra Welcomes Robert Pachler As New Chief Commercial Officer ([source](https://carbonherald.com/sequestra-welcomes-robert-pachler-as-new-chief-commercial-officer/?utm_source=rss&utm_medium=rss&utm_campaign=sequestra-welcomes-robert-pachler-as-new-chief-commercial-officer))
 - **2026-09-18** — News: Cultivar variation has a stronger influence than crop type on the properties of maize and sorghum… ([source](https://doi.org/10.1038/s41598-026-70589-0))

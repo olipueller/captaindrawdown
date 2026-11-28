@@ -7,7 +7,7 @@ url: "/directory/eversink-limited/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Eversink Limited: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://eversink.com/"
 company_country: "United States"
 ---
@@ -16,7 +16,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://eversink.com/" target="_blank" rel="noopener">https://eversink.com/</a></td></tr>
   <tr><th>Status</th><td>Active (score: 80/100) <small>— in active puro crediting window through 2028-08-07</small></td></tr>
@@ -40,6 +40,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://eversink.com/))
 - **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://puro.earth/cdr-credit-suppliers/facilities/nianda-biochar-facility/))
 - **2026-11-16** — Classified as Biomass Burial, review needed, 🟡 Moderate ([source](https://eversink.com/))
 - **2026-11-16** — Reactivated: website reachable again

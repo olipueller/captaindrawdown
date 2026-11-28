@@ -7,7 +7,7 @@ url: "/directory/opna/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Opna: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://opna.earth"
 company_linkedin: "https://www.linkedin.com/company/opna-earth/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://opna.earth" target="_blank" rel="noopener">https://opna.earth</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/opna-earth/" target="_blank" rel="noopener">opna-earth</a></td></tr>
@@ -35,6 +35,7 @@ Opna is a UK-based climate finance platform founded in 2022 by Shilpika Gautam t
 
 ## History
 
+- **2026-11-28** — Method set to Finance and investment ([source](https://opna.earth))
 - **2026-10-15** — Status Moderate → Active
 - **2026-04-19** — Merged a duplicate entry: SALT Global Tech
 - **2026-04-19** — Status Active → Moderate

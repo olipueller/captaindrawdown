@@ -7,7 +7,7 @@ url: "/directory/recarbn/"
 pathway: "DAC"
 liveliness: "🟡 Moderate"
 seo_title: "ReCarbn: direct air capture company, Netherlands | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://recarbn.eu/"
 company_linkedin: "https://www.linkedin.com/company/recarbneu/"
 company_country: "Netherlands"
@@ -16,7 +16,7 @@ company_country: "Netherlands"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://recarbn.eu/" target="_blank" rel="noopener">https://recarbn.eu/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/recarbneu/" target="_blank" rel="noopener">recarbneu</a></td></tr>
@@ -35,6 +35,7 @@ ReCarbn was a Dutch direct air capture startup spun out of the University of Twe
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://recarbn.eu/))
 - **2026-05-01** — Status Likely Dead → Moderate
 - **2026-04-19** — Classified as DAC, supplier, 🔴 Likely Dead ([source](https://skytree.tech/en-en/news/skytree-acquires-direct-air-capture-startup-recarbn))
 - **2026-04-19** — Status Likely Dead → Moderate

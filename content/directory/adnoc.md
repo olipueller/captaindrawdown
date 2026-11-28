@@ -7,7 +7,7 @@ url: "/directory/adnoc/"
 pathway: "DAC"
 liveliness: "🟠 Suspect"
 seo_title: "ADNOC: direct air capture as a side business, United Arab Emirates | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.adnoc.ae"
 company_linkedin: "https://www.linkedin.com/company/adnoc/"
 company_country: "United Arab Emirates"
@@ -17,7 +17,7 @@ company_country: "United Arab Emirates"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Other/Undisclosed)</td></tr>
+  <tr><th>Method</th><td>Project developer<br><small>Builds or operates DAC plants and hubs with capture technology licensed from others.</small></td></tr>
   <tr><th>Country</th><td>United Arab Emirates</td></tr>
   <tr><th>Website</th><td><a href="https://www.adnoc.ae" target="_blank" rel="noopener">https://www.adnoc.ae</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/adnoc/" target="_blank" rel="noopener">adnoc</a></td></tr>
@@ -36,6 +36,7 @@ ADNOC (Abu Dhabi National Oil Company) is the UAE's state-owned oil, gas, and pe
 
 ## History
 
+- **2026-11-28** — Method set to Project developer ([source](https://www.adnoc.ae))
 - **2026-11-16** — Status Active → Suspect ([source](https://www.pravasinewsdaily.com/2026/03/08/adnoc-careers-2025-adnoc-hiring-now-view-the-latest-2025-vacancy-list-and-employee-benefits/))
 - **2026-08-18** — News: Holcim: Marking a milestone in industrial decarbonization, Holcim UAE and carbon storage innovator… ([source](https://www.linkedin.com/company/lafargeholcim/#post-25cc7b80c6d0))
 - **2026-08-15** — Status Moderate → Active ([source](https://www.pravasinewsdaily.com/2026/03/08/adnoc-careers-2025-adnoc-hiring-now-view-the-latest-2025-vacancy-list-and-employee-benefits/))

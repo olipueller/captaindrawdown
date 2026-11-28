@@ -7,7 +7,7 @@ url: "/directory/beyond-sustainable-tech-inc/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Beyond Sustainable Tech inc.: biochar company, Canada | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.beyonders.tech"
 company_linkedin: "https://www.linkedin.com/company/beyond-sustainable-tech/"
 company_country: "Canada"
@@ -16,7 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.beyonders.tech" target="_blank" rel="noopener">https://www.beyonders.tech</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/beyond-sustainable-tech/" target="_blank" rel="noopener">beyond-sustainable-tech</a></td></tr>
@@ -35,6 +35,7 @@ Beyond Sustainable Tech (BST) is a small Canadian company based in Kedgwick, New
 
 ## History
 
+- **2026-11-28** — Method set to Biochar products ([source](https://www.beyonders.tech))
 - **2026-10-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.beyonders.tech))

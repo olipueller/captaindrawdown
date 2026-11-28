@@ -7,7 +7,7 @@ url: "/directory/xpansiv/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Xpansiv: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.xpansiv.com/"
 company_linkedin: "https://www.linkedin.com/company/xpansiv-data-systems/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.xpansiv.com/" target="_blank" rel="noopener">https://www.xpansiv.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/xpansiv-data-systems/" target="_blank" rel="noopener">xpansiv-data-systems</a></td></tr>
@@ -35,6 +35,7 @@ Xpansiv operates market infrastructure for environmental commodities, including 
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.xpansiv.com/))
 - **2026-09-24** — News: Xpansiv raises $150m in growth capital from Verdane ([source](https://asymmetrixintelligence.substack.com/p/xpansiv-raises-150m-in-growth-capital))
 - **2026-09-02** — News: Xpansiv: SouthStar Energy Services Services has purchased 5 million MiQ - Methane Intelligence… ([source](https://www.linkedin.com/company/xpansiv-data-systems/#post-6368737fbfb7))
 - **2026-08-26** — News: Xpansiv: Nuclear power-based Zero Emission Credits are coming to Xpansiv’s North American… ([source](https://www.linkedin.com/company/xpansiv-data-systems/#post-8d5ae5768a1b))

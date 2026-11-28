@@ -7,7 +7,7 @@ url: "/directory/pannonia-bio/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Pannonia Bio: BECCS as a side business, Hungary | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.pannoniabio.com/"
 company_linkedin: "https://www.linkedin.com/company/pannonia-bio-zrt/"
 company_country: "Hungary"
@@ -16,6 +16,7 @@ company_country: "Hungary"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Fermentation CO2 with storage<br><small>Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</small></td></tr>
   <tr><th>Country</th><td>Hungary</td></tr>
   <tr><th>Website</th><td><a href="https://www.pannoniabio.com/" target="_blank" rel="noopener">https://www.pannoniabio.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/pannonia-bio-zrt/" target="_blank" rel="noopener">pannonia-bio-zrt</a></td></tr>
@@ -34,6 +35,7 @@ Pannonia Bio is Europe's largest single-site grain biorefinery in Dunaföldvár,
 
 ## History
 
+- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://www.pannoniabio.com/))
 - **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://danubecarbon.com/about-us))
 - **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://danubeenergy.com/danube-removals/))
 - **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://carbon-pulse.com/206719/))

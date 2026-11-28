@@ -7,7 +7,7 @@ url: "/directory/uk-carbon-registry/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "UK Carbon Registry: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonregistry.co.uk/"
 company_linkedin: "https://www.linkedin.com/company/uk-carbon-registry/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonregistry.co.uk/" target="_blank" rel="noopener">https://www.carbonregistry.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/uk-carbon-registry/" target="_blank" rel="noopener">uk-carbon-registry</a></td></tr>
@@ -35,6 +35,7 @@ UK Carbon Registry (UKCR) is a UK-based carbon credit registry that onboards, va
 
 ## History
 
+- **2026-11-28** — Method set to Registry and standard ([source](https://www.carbonregistry.co.uk/))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.carbonregistry.co.uk/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/uk-carbon-registry))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/marketplace/uk-carbon-registry))

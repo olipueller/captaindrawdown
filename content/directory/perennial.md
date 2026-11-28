@@ -7,7 +7,7 @@ url: "/directory/perennial/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Perennial: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-21"
+lastmod: "2026-11-28"
 company_url: "https://www.perennial.earth/"
 company_linkedin: "https://www.linkedin.com/company/perennial-earth/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Soil Carbon Sequestration</td></tr>
+  <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.perennial.earth/" target="_blank" rel="noopener">https://www.perennial.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/perennial-earth/" target="_blank" rel="noopener">perennial-earth</a></td></tr>
@@ -40,6 +40,8 @@ Perennial (formerly Cloud Agronomics) is a Boulder, Colorado-based MRV company f
 
 ## History
 
+- **2026-11-28** — Method set to Measurement and verification ([source](https://www.perennial.earth/))
+- **2026-11-23** — News: Physicochemical properties of Juncao grass (Cenchrus fungigraminus) feedstock and biochar ([source](https://doi.org/10.1038/s41598-026-81467-0))
 - **2026-10-21** — News: Adaptable MMRV — Delivering the Best Monitoring Approach for Each Project | Perennial ([source](https://www.perennial.earth/post/adaptable-mmrv-monitoring-via-dsm-bgcm-measure-remeasure))
 - **2026-10-18** — News: Weathering-derived calcium supports carbon storage in grassland soils ([source](https://doi.org/10.1038/s43247-026-04142-2))
 - **2026-10-16** — News: Perennial: Isometric has just certified a new Grazing Lands Management Module, opening another… ([source](https://www.linkedin.com/company/perennial-earth/#post-81d3f583bace))

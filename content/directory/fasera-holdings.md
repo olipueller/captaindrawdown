@@ -7,7 +7,7 @@ url: "/directory/fasera-holdings/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Fasera Holdings: biochar as a side business, Australia | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://fasera.com/"
 company_linkedin: "https://www.linkedin.com/company/fasera/"
 company_country: "Australia"
@@ -17,6 +17,7 @@ company_country: "Australia"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://fasera.com/" target="_blank" rel="noopener">https://fasera.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/fasera/" target="_blank" rel="noopener">fasera</a></td></tr>
@@ -48,6 +49,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://fasera.com/))
 - **2026-05-11** — Status Moderate → Active ([source](https://fasera.com/products/biochar/))
 - **2026-05-01** — Status Active → Moderate ([source](https://fasera.com/products/biochar/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://fasera.com/))

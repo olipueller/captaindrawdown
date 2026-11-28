@@ -7,7 +7,7 @@ url: "/directory/ecogaia/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "EcoGaia: biochar as a side business, Argentina | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.ecogaia.earth/"
 company_linkedin: "https://www.linkedin.com/company/eco2gaia/"
 company_country: "Argentina"
@@ -17,7 +17,7 @@ company_country: "Argentina"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Argentina</td></tr>
   <tr><th>Website</th><td><a href="https://www.ecogaia.earth/" target="_blank" rel="noopener">https://www.ecogaia.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/eco2gaia/" target="_blank" rel="noopener">eco2gaia</a></td></tr>
@@ -36,6 +36,7 @@ EcoGaia is an Argentina-based sustainability consultancy and carbon project deve
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.ecogaia.earth/))
 - **2026-08-15** — Status Moderate → Active
 - **2026-07-25** — News: EcoGaia: Carbon credits are only as good as the measurement behind them. Most soil carbon programs… ([source](https://www.linkedin.com/company/eco2gaia/#post-e6aad02e0cc8))
 - **2026-06-15** — Status Active → Moderate

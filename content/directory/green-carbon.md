@@ -7,7 +7,7 @@ url: "/directory/green-carbon/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Green Carbon: biochar company, Japan | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://green-carbon.co.jp/"
 company_linkedin: "https://www.linkedin.com/company/green-carbon-inc/"
 company_country: "Japan"
@@ -17,6 +17,7 @@ company_country: "Japan"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Japan</td></tr>
   <tr><th>Website</th><td><a href="https://green-carbon.co.jp/" target="_blank" rel="noopener">https://green-carbon.co.jp/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/green-carbon-inc/" target="_blank" rel="noopener">green-carbon-inc</a></td></tr>
@@ -48,6 +49,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://green-carbon.co.jp/))
 - **2026-10-17** — News: Green Carbon: Selected for the Tokyo Bay eSG Project | Advancing Direct Ocean Capture in Tokyo… ([source](https://www.linkedin.com/company/green-carbon-inc/#post-187fe1f50c14))
 - **2026-09-03** — News: Green Carbon: 【 Green Carbon Signs MOU with New Forests in Vietnam】 We are pleased to announce… ([source](https://www.linkedin.com/company/green-carbon-inc/#post-9c317eb4e2c2))
 - **2026-09-02** — News: Green Carbon, New Forests Target Large-Scale Rice Methane Projects In Vietnam ([source](https://carbonherald.com/green-carbon-new-forests-target-large-scale-rice-methane-projects-in-vietnam/?utm_source=rss&utm_medium=rss&utm_campaign=green-carbon-new-forests-target-large-scale-rice-methane-projects-in-vietnam))

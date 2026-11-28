@@ -7,14 +7,14 @@ url: "/directory/vertree/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Vertree: CDR enabling technology | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 ---
 
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Unknown</td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>CDR Focus</th><td>ecosystem</td></tr>
@@ -28,6 +28,7 @@ Vertree is a carbon-solutions firm founded in early 2020 and accredited by ICROA
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://icroa.org/vertree-receives-icroa-accreditation/))
 - **2026-11-16** — Added to the directory ([source](https://www.cdr.fyi/supplier/vertree))
 

@@ -7,7 +7,7 @@ url: "/directory/marinix-ocean-tech-as/"
 pathway: "Ocean CDR"
 liveliness: "🟡 Moderate"
 seo_title: "MARINIX Ocean Tech AS: ocean CDR company, Norway | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://marinix.org/"
 company_linkedin: "https://www.linkedin.com/company/gea-carbon-capture/"
 company_country: "Norway"
@@ -17,6 +17,7 @@ company_country: "Norway"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Other<br><small>No method of the list fits; the company page says what it does.</small></td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Website</th><td><a href="https://marinix.org/" target="_blank" rel="noopener">https://marinix.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/gea-carbon-capture/" target="_blank" rel="noopener">gea-carbon-capture</a></td></tr>
@@ -35,6 +36,7 @@ MARINIX Ocean Tech AS is a Norwegian early-stage ocean CDR startup developing te
 
 ## History
 
+- **2026-11-28** — Method set to Other ([source](https://marinix.org/))
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://marinix.org/wp-content/uploads/2025/02/TWP2025.pdf))

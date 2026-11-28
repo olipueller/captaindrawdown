@@ -7,7 +7,7 @@ url: "/directory/mash-makes/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "MASH Makes: biochar company, Denmark | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.mashmakes.com/"
 company_linkedin: "https://www.linkedin.com/company/mashmakes/"
 company_country: "Denmark"
@@ -17,6 +17,7 @@ company_country: "Denmark"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Website</th><td><a href="https://www.mashmakes.com/" target="_blank" rel="noopener">https://www.mashmakes.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/mashmakes/" target="_blank" rel="noopener">mashmakes</a></td></tr>
@@ -39,6 +40,7 @@ MASH Makes is an Indo-Danish cleantech company that operates India's first large
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.mashmakes.com/))
 - **2026-09-15** — News: MASH Makes: Seven seasons. One biochar application. And the crops are STILL outperforming the… ([source](https://www.linkedin.com/company/mashmakes/#post-61420ad5b7e9))
 - **2026-08-30** — News: Ground Up: ð° This week key developments in durable CDR, as Google launched a $6M R&amp;D funding ([source](https://www.linkedin.com/company/ground-up-in/#post-ad9e2d1f2f43))
 - **2026-08-19** — News: CDR.fyi: It's August 2026. How confident are you in the durable CDR market right now? July was… ([source](https://www.linkedin.com/company/cdr-fyi/#post-a0c497a2cd45))

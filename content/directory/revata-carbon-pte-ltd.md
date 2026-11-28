@@ -7,7 +7,7 @@ url: "/directory/revata-carbon-pte-ltd/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Revata Carbon PTE LTD: biochar company, Singapore | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://revatacarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/revatacarbon/"
 company_country: "Singapore"
@@ -16,7 +16,7 @@ company_country: "Singapore"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
   <tr><th>Website</th><td><a href="https://revatacarbon.com/" target="_blank" rel="noopener">https://revatacarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/revatacarbon/" target="_blank" rel="noopener">revatacarbon</a></td></tr>
@@ -35,6 +35,7 @@ Revata Carbon is a Singapore-incorporated biochar project developer that convert
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://revatacarbon.com/))
 - **2026-10-12** — News: Revata Carbon PTE LTD: On 18 June 2026, Valency | Revata Carbon inaugurated its biochar production… ([source](https://www.linkedin.com/company/revatacarbon/#post-02c5345c9e8b))
 - **2026-09-06** — News: Revata Carbon PTE LTD: On 18 June 2026, Valency | Revata Carbon inaugurated its biochar production… ([source](https://www.linkedin.com/company/revatacarbon/#post-7148b98e5abf))
 - **2026-08-30** — News: Revata Carbon PTE LTD: On 18 June 2026, Valency | Revata Carbon inaugurated its biochar production… ([source](https://www.linkedin.com/company/revatacarbon/#post-7676ae6221ad))

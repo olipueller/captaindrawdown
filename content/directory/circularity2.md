@@ -7,7 +7,7 @@ url: "/directory/circularity2/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Circularity2: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.circularity2.com/"
 company_linkedin: "https://www.linkedin.com/company/c2carbon/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.circularity2.com/" target="_blank" rel="noopener">https://www.circularity2.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/c2carbon/" target="_blank" rel="noopener">c2carbon</a></td></tr>
@@ -34,6 +35,7 @@ Circularity2 is a Minneapolis, Minnesota-based biochar producer founded in 2022 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.circularity2.com/))
 - **2026-11-15** — Status Likely Dead → Active ([source](https://archive.is/DpwiB))
 - **2026-10-15** — Status Active → Likely Dead ([source](https://archive.is/DpwiB))
 - **2026-08-15** — Status Suspect → Active ([source](https://archive.is/DpwiB))

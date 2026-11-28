@@ -7,7 +7,7 @@ url: "/directory/silk-grass-farms-ltd/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Silk Grass Farms. Ltd: biochar as a side business, Belize | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.silkgrassfarms.com"
 company_country: "Belize"
 ---
@@ -16,6 +16,7 @@ company_country: "Belize"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Belize</td></tr>
   <tr><th>Website</th><td><a href="https://www.silkgrassfarms.com" target="_blank" rel="noopener">https://www.silkgrassfarms.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -39,6 +40,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.silkgrassfarms.com))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://www.silkgrassfarms.com/carbon))
 - **2026-11-16** — Added to the directory ([source](https://registry.verra.org/app/projectDetail/VCS/5035))

@@ -7,7 +7,7 @@ url: "/directory/north-star-ccs/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "North Star CCS: BECCS division, Canada | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonalpha.com/northstar"
 company_linkedin: "https://www.linkedin.com/company/carbon-alpha/"
 company_country: "Canada"
@@ -16,6 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonalpha.com/northstar" target="_blank" rel="noopener">https://www.carbonalpha.com/northstar</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-alpha/" target="_blank" rel="noopener">carbon-alpha</a></td></tr>
@@ -34,6 +35,7 @@ North Star Carbon Solutions LP is a dedicated BECCS project joint venture betwee
 
 ## History
 
+- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://www.carbonalpha.com/northstar))
 - **2026-08-29** — News: North Star CCS: ð ð¡ð2ð ððμð®ð1⁄2ðð2ð¿ ð3ð1⁄4ð¿ ðð®ð¿ð… ([source](https://www.linkedin.com/company/carbon-alpha/#post-7d83a9f1a71e))
 - **2026-08-15** — Status Moderate → Active
 - **2026-08-14** — News: North Star CCS: A New Chapter for Carbon Alpha: Joining Forces with Svante! We are thrilled to… ([source](https://www.linkedin.com/company/carbon-alpha/#post-529edf72eeb8))

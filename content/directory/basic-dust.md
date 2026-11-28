@@ -7,7 +7,7 @@ url: "/directory/basic-dust/"
 pathway: "Enhanced Weathering"
 liveliness: "🔴 Likely Dead"
 seo_title: "Basic Dust: enhanced weathering company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://basicdust.com/"
 company_country: "United States"
 ---
@@ -16,7 +16,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
   <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://basicdust.com/" target="_blank" rel="noopener">https://basicdust.com/</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
@@ -33,6 +33,7 @@ Basic Dust is a US-based enhanced weathering project developer that deploys alka
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://basicdust.com/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://basicdust.com/))
 - **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟡 Moderate ([source](https://basicdust.com/))
 - **2026-04-19** — Merged a duplicate entry: Basic Dust SPC Inc

@@ -7,7 +7,7 @@ url: "/directory/kita/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Kita: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.kita.earth/"
 company_linkedin: "https://www.linkedin.com/company/kitaearth/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Rating and insurance<br><small>Rates removal projects or insures their delivery.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.kita.earth/" target="_blank" rel="noopener">https://www.kita.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/kitaearth/" target="_blank" rel="noopener">kitaearth</a></td></tr>
@@ -39,6 +39,7 @@ Kita is a UK-based Lloyd's of London coverholder and carbon insurance specialist
 
 ## History
 
+- **2026-11-28** — Method set to Rating and insurance ([source](https://www.kita.earth/))
 - **2026-11-15** — News: Kita: Pioneering new paper out in Nature Climate Change! Carbon markets need a common language... ([source](https://www.linkedin.com/company/kitaearth/#post-a5e27177a414))
 - **2026-10-16** — News: Kita.Earth: New paper announcement: Reframing Permanence for Natural Climate Solutions in Article… ([source](https://www.linkedin.com/company/kitaearth/#post-fcac7f5391aa))
 - **2026-08-20** — News: Kita.Earth: We are pleased to formally announce a strategic investment from the Tokio Marine Group… ([source](https://www.linkedin.com/company/kitaearth/#post-07bf417d221b))

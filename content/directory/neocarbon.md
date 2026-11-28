@@ -7,7 +7,7 @@ url: "/directory/neocarbon/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "NeoCarbon: direct air capture company, Germany | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.neocarbon.tech/"
 company_linkedin: "https://www.linkedin.com/company/neocarbon-tech/"
 company_country: "Germany"
@@ -17,7 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.neocarbon.tech/" target="_blank" rel="noopener">https://www.neocarbon.tech/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/neocarbon-tech/" target="_blank" rel="noopener">neocarbon-tech</a></td></tr>
@@ -40,6 +40,7 @@ NeoCarbon GmbH is a Berlin-based DAC startup founded in 2022 by René Haas and S
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.neocarbon.tech/))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://dvne.org/en/news-en/four-members-achieve-federal-funding/))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://carbondrawdown.substack.com/p/portfolio-spotlight-neocarbon-turning))
 - **2026-04-18** — Classified as DAC, supplier, 🟢 Active ([source](https://www.neocarbon.tech/))

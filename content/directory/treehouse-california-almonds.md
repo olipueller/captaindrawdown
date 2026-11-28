@@ -7,7 +7,7 @@ url: "/directory/treehouse-california-almonds/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Treehouse California Almonds: biochar as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.treehousealmonds.com"
 company_country: "United States"
 ---
@@ -15,6 +15,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Other<br><small>No method of the list fits; the company page says what it does.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.treehousealmonds.com" target="_blank" rel="noopener">https://www.treehousealmonds.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -31,6 +32,7 @@ Treehouse California Almonds is a California almond grower, processor and suppli
 
 ## History
 
+- **2026-11-28** — Method set to Other ([source](https://www.treehousealmonds.com))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://igrownews.com/sitos-group-latest-news/))
 - **2026-11-16** — Classified as Biochar, side business, 🟡 Moderate ([source](https://igrownews.com/treehouse-california-almonds-sitos-group-partner-on-9m-biochar-production-facility/))

@@ -7,7 +7,7 @@ url: "/directory/green-state-biochar/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Green State Biochar: biochar company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://greenstatebiochar.com/"
 company_linkedin: "https://www.linkedin.com/company/green-state-biochar/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://greenstatebiochar.com/" target="_blank" rel="noopener">https://greenstatebiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/green-state-biochar/" target="_blank" rel="noopener">green-state-biochar</a></td></tr>
@@ -34,6 +35,7 @@ Green State Biochar is a Vermont-based company in Greensboro Bend founded by Rog
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://greenstatebiochar.com/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://greenstatebiochar.com/newsroom/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://greenstatebiochar.com/))
 - **2026-04-19** — Status Suspect → Likely Dead ([source](https://greenstatebiochar.com/newsroom/))

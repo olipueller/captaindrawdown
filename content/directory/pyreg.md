@@ -7,7 +7,7 @@ url: "/directory/pyreg/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Pyreg: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://pyreg.com/"
 company_linkedin: "https://www.linkedin.com/company/pyreg-gmbh/"
 company_country: "Germany"
@@ -17,7 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://pyreg.com/" target="_blank" rel="noopener">https://pyreg.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/pyreg-gmbh/" target="_blank" rel="noopener">pyreg-gmbh</a></td></tr>
@@ -36,6 +36,8 @@ PYREG GmbH is a German cleantech company founded in 2009 as a TH Bingen Universi
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://pyreg.com/))
+- **2026-11-24** — News: Pyreg: Industrial-scale data is essential when evaluating how PFAS treatment performs under real... ([source](https://www.linkedin.com/company/pyreg-gmbh/#post-f925f4595ba5))
 - **2026-08-06** — News: GECA Environnement: Canada just put federal money behind biochar infrastructure â and it's coming ([source](https://www.linkedin.com/company/geca-environnement/#post-ccec5b0d8103))
 - **2026-07-23** — News: Pyreg: New scientific insights on PFAS destruction in biosolids biochar will soon be presented at… ([source](https://www.linkedin.com/company/pyreg-gmbh/#post-755029ca8ca2))
 - **2026-07-23** — News: Pyreg: A major milestone for circularity in wastewater treatment! We are thrilled to see our sta ([source](https://www.linkedin.com/company/pyreg-gmbh/#post-e19253a69034))

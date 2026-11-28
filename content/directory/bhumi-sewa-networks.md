@@ -7,7 +7,7 @@ url: "/directory/bhumi-sewa-networks/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Bhumi Sewa Networks: biochar company, Nepal | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://bhumi.earth/"
 company_linkedin: "https://www.linkedin.com/company/bhumi-sewa/"
 company_country: "Nepal"
@@ -17,6 +17,7 @@ company_country: "Nepal"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Nepal</td></tr>
   <tr><th>Website</th><td><a href="https://bhumi.earth/" target="_blank" rel="noopener">https://bhumi.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bhumi-sewa/" target="_blank" rel="noopener">bhumi-sewa</a></td></tr>
@@ -35,6 +36,7 @@ Bhumi Sewa Networks is a Pokhara, Nepal-based for-purpose, profit-not-distributi
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://bhumi.earth/))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://bhumi.earth/?page_id=87))
 - **2026-06-15** — Status Active → Likely Dead ([source](https://bhumi.earth/?page_id=87))
 - **2026-05-01** — Status Likely Dead → Active ([source](https://bhumi.earth/?page_id=87))

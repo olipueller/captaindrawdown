@@ -7,7 +7,7 @@ url: "/directory/miraïa/"
 pathway: "Biochar"
 liveliness: "🟠 Suspect"
 seo_title: "Miraïa: biochar company, France | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://miraia.fr/en/home/"
 company_linkedin: "https://www.linkedin.com/company/mira%C3%AFa/"
 company_country: "France"
@@ -16,6 +16,7 @@ company_country: "France"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://miraia.fr/en/home/" target="_blank" rel="noopener">https://miraia.fr/en/home/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/mira%C3%AFa/" target="_blank" rel="noopener">mira%C3%AFa</a></td></tr>
@@ -34,6 +35,7 @@ Miraïa is a French climate-tech startup founded in May 2023 in Toulouse by Jean
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://miraia.fr/en/home/))
 - **2026-09-15** — Status Active → Suspect ([source](https://www.agence-adocc.com/presse/communique-de-presse-miraia-sinstalle-a-colomiers/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://miraia.fr/en/home/))
 - **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://miraia.fr/en/home/))

@@ -7,7 +7,7 @@ url: "/directory/edac-labs/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "EDAC Labs: mineralization company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://edaclabs.com/"
 company_linkedin: "https://www.linkedin.com/company/edac-labs/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech, DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Liquid Solvent)</td></tr>
+  <tr><th>Method</th><td>Carbonation of waste and tailings<br><small>Reacts CO2 with industrial residues, slags, ashes or mine tailings in a plant or heap.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://edaclabs.com/" target="_blank" rel="noopener">https://edaclabs.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/edac-labs/" target="_blank" rel="noopener">edac-labs</a></td></tr>
@@ -36,6 +36,7 @@ EDAC Labs is a Baltimore-based Johns Hopkins spin-out founded in July 2022 that 
 
 ## History
 
+- **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://edaclabs.com/))
 - **2026-11-15** — Status Likely Dead → Active ([source](https://tracxn.com/d/companies/edac-labs/__M0SdvT2c4Zmc4AU5oeGjM6ENTnBhCGSjD30X_47lbXA))
 - **2026-10-15** — Status Active → Likely Dead ([source](https://tracxn.com/d/companies/edac-labs/__M0SdvT2c4Zmc4AU5oeGjM6ENTnBhCGSjD30X_47lbXA))
 - **2026-08-15** — Status Suspect → Active ([source](https://tracxn.com/d/companies/edac-labs/__M0SdvT2c4Zmc4AU5oeGjM6ENTnBhCGSjD30X_47lbXA))

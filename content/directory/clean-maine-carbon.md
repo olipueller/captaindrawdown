@@ -7,7 +7,7 @@ url: "/directory/clean-maine-carbon/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Clean Maine Carbon: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://cleanmainecarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/clean-maine-carbon/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://cleanmainecarbon.com/" target="_blank" rel="noopener">https://cleanmainecarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/clean-maine-carbon/" target="_blank" rel="noopener">clean-maine-carbon</a></td></tr>
@@ -46,6 +47,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://cleanmainecarbon.com/))
 - **2026-05-11** — Status Moderate → Active ([source](https://mainebiz.biz/article/biochar-startups-use-thermal-process-to-transform-waste-wood-into-a-versatile-product/))
 - **2026-05-01** — Status Active → Moderate ([source](https://mainebiz.biz/article/biochar-startups-use-thermal-process-to-transform-waste-wood-into-a-versatile-product/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://cleanmainecarbon.com/))

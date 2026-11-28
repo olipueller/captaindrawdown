@@ -7,7 +7,7 @@ url: "/directory/woodtek-biochar/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Woodtek Biochar: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.woodtekbiochar.com/"
 company_linkedin: "https://www.linkedin.com/company/carbonhillbiochar/"
 company_country: "United Kingdom"
@@ -16,6 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.woodtekbiochar.com/" target="_blank" rel="noopener">https://www.woodtekbiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonhillbiochar/" target="_blank" rel="noopener">carbonhillbiochar</a></td></tr>
@@ -34,6 +35,7 @@ Woodtek is a family-run Mid-Wales engineering firm that designs and manufactures
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.woodtekbiochar.com/))
 - **2026-09-15** — Status Suspect → Likely Dead ([source](https://biochartoday.com/news/ibi-study-tour-day-2-woodtek-biochar/))
 - **2026-05-01** — Status Active → Suspect ([source](https://biochartoday.com/news/ibi-study-tour-day-2-woodtek-biochar/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://biochartoday.com/news/ibi-study-tour-day-2-woodtek-biochar/))

@@ -7,7 +7,7 @@ url: "/directory/char2cool/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Char2Cool: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://char2cool.org"
 company_linkedin: "https://www.linkedin.com/company/char2cool-e-v/"
 company_country: "Germany"
@@ -16,6 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://char2cool.org" target="_blank" rel="noopener">https://char2cool.org</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/char2cool-e-v/" target="_blank" rel="noopener">char2cool-e-v</a></td></tr>
@@ -34,6 +35,7 @@ Char2Cool e.V. is a registered German non-profit association based in Reisbach, 
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://char2cool.org))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://char2cool.org/?lang=en))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://char2cool.org/the-project/?lang=en))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://char2cool.org/?lang=en))

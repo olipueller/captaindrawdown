@@ -7,7 +7,7 @@ url: "/directory/deep-sky/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Deep Sky: direct air capture company, Canada | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.deepskyclimate.com/"
 company_linkedin: "https://www.linkedin.com/company/deep-sky-climate/"
 company_country: "Canada"
@@ -17,7 +17,7 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Ocean CDR, Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Other/Undisclosed)</td></tr>
+  <tr><th>Method</th><td>Project developer<br><small>Builds or operates DAC plants and hubs with capture technology licensed from others.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.deepskyclimate.com/" target="_blank" rel="noopener">https://www.deepskyclimate.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/deep-sky-climate/" target="_blank" rel="noopener">deep-sky-climate</a></td></tr>
@@ -49,6 +49,10 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Project developer ([source](https://www.deepskyclimate.com/))
+- **2026-11-26** — News: US non-profit, agri-tech company partner to scale African biochar ([source](https://www.qcintel.com/carbon/article/us-non-profit-agri-tech-company-partner-to-scale-african-biochar-78205.html))
+- **2026-11-21** — News: Isometric: 14 projects from developers certified by Isometric have been selected to supply carbon... ([source](https://www.linkedin.com/company/exponential-hq/#post-6e07c8396890))
+- **2026-11-21** — News: Deep Sky: Deep Sky is pleased to see the Government of Alberta taking another important step to... ([source](https://www.linkedin.com/company/deep-sky-climate/#post-d93277639891))
 - **2026-11-16** — News: Carbon capture makes bold new moves In Central Alberta town - The Albertan News ([source](https://www.thealbertan.com/innisfail-news/deep-sky-alpha-makes-bold-new-carbon-capture-moves-in-innisfail-12985599))
 - **2026-11-16** — News: DACworx: Exciting milestone for DACLAB . Our first carbon sequestration project is on the horizon.... ([source](https://www.linkedin.com/company/dacworx/#post-0c4824587573))
 - **2026-11-13** — News: DACworx Engineering: Exciting milestone for DACLAB . Our first carbon sequestration project is on... ([source](https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-3298dc86737b))
@@ -75,10 +79,6 @@ Independently verified by carbon-credit registries:
 - **2026-08-31** — News: DACLAB: Exciting milestone for DACLAB . Our first carbon sequestration project is on the horizon.… ([source](https://www.linkedin.com/company/daclab-us/#post-3744a19beb75))
 - **2026-08-19** — News: CDR.fyi: It's August 2026. How confident are you in the durable CDR market right now? July was… ([source](https://www.linkedin.com/company/cdr-fyi/#post-a0c497a2cd45))
 - **2026-08-10** — News: Flux: Isometric has reached a major milestone—signing our 100th carbon removal supplier, Flux .… ([source](https://www.linkedin.com/company/flux-earth/#post-a3091f3c0857))
-- **2026-08-10** — News: DACworx Engineering: Coming soon to Deep Sky Alpha. Deep Sky Alpha is welcoming DACLAB and its… ([source](https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-b68bdbc18fe2))
-- **2026-08-10** — News: DACworx Engineering: Exciting milestone for DACLAB . Our first carbon sequestration project is on… ([source](https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-7a3528ae7b8f))
-- **2026-08-06** — News: Phlair: Congrats to Alex Petre and our partner and customer Deep Sky . This is an important… ([source](https://www.linkedin.com/company/phlair/#post-ab9934934138))
-- **2026-08-03** — News: DACworx: Coming soon to Deep Sky Alpha. Deep Sky Alpha is welcoming DACLAB and its Kelvin Tower, a… ([source](https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-1bbafa726523))
 
 ---
 

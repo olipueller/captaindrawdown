@@ -7,7 +7,7 @@ url: "/directory/biorecro/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Biorecro: BECCS company, Sweden | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.biorecro.com/"
 company_linkedin: "https://www.linkedin.com/company/biorecro/"
 company_country: "Sweden"
@@ -16,6 +16,7 @@ company_country: "Sweden"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.biorecro.com/" target="_blank" rel="noopener">https://www.biorecro.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biorecro/" target="_blank" rel="noopener">biorecro</a></td></tr>
@@ -34,6 +35,7 @@ Biorecro is a Stockholm-based BECCS project developer that integrates carbon cap
 
 ## History
 
+- **2026-11-28** — Method set to Capture technology and project development ([source](https://www.biorecro.com/))
 - **2026-09-18** — News: CO2 Mineralization Market Expected to Grow at 10.1% CAGR During 2026-2032 Amid Rising Net-Zero… ([source](https://www.openpr.com/news/4635752/co2-mineralization-market-expected-to-grow-at-10-1-cagr-during))
 - **2026-09-06** — News: Biorecro AB: ð ̈Richardton BECCS: Operational. Permanent. Proven. ð¿Since 2022, the Richardton… ([source](https://www.linkedin.com/company/biorecro-ab/#post-ff03a4cb488d))
 - **2026-09-06** — News: Biorecro: ð ̈Richardton BECCS: Operational. Permanent. Proven. ð¿Since 2022, the Richardton… ([source](https://www.linkedin.com/company/biorecro/#post-ff03a4cb488d))

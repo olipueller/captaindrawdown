@@ -7,7 +7,7 @@ url: "/directory/bynamic-group-inc/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Bynamic Group Inc.: CDR enabling technology, Canada | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.bynamicgroup.com"
 company_linkedin: "https://www.linkedin.com/company/bynamic-group/"
 company_country: "Canada"
@@ -16,7 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.bynamicgroup.com" target="_blank" rel="noopener">https://www.bynamicgroup.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bynamic-group/" target="_blank" rel="noopener">bynamic-group</a></td></tr>
@@ -35,6 +35,7 @@ Bynamic Group is a Calgary, Canada-based consultancy and carbon-credit trading f
 
 ## History
 
+- **2026-11-28** — Method set to Advisory and project development ([source](https://www.bynamicgroup.com))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.bynamicgroup.com))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/marketplace/bynamic-group))
 

@@ -7,7 +7,7 @@ url: "/directory/ebb-carbon/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
 seo_title: "Ebb Carbon: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.ebbcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/ebb-carbon/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Ocean Alkalinity Enhancement</td></tr>
+  <tr><th>Method</th><td>Ocean alkalinity enhancement<br><small>Adds alkaline minerals or solutions directly to seawater or the coast.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.ebbcarbon.com/" target="_blank" rel="noopener">https://www.ebbcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ebb-carbon/" target="_blank" rel="noopener">ebb-carbon</a></td></tr>
@@ -35,6 +35,7 @@ Ebb Carbon is a South San Francisco-based marine CDR pure-play that integrates b
 
 ## History
 
+- **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://www.ebbcarbon.com/))
 - **2026-09-16** — News: Carbon Dioxide Removal Market - A Global and Regional Analysis: Focus on Technology Type, Carbon… ([source](https://bisresearch.com/industry-report/carbon-dioxide-removal-market.html))
 - **2026-08-31** — News: Integrating laboratory-based secondary precipitation thresholds with ocean biogeochemistry models… ([source](https://doi.org/10.21203/rs.3.rs-10639502/v1))
 - **2026-08-27** — News: Ebb Carbon: New research in Frontiers in Climate, led by Monash University's Water Studies Centre… ([source](https://www.linkedin.com/company/ebb-carbon/#post-19ea1d489ee5))

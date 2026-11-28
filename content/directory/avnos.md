@@ -7,7 +7,7 @@ url: "/directory/avnos/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Avnos: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.avnos.com/"
 company_linkedin: "https://www.linkedin.com/company/avnos-inc/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.avnos.com/" target="_blank" rel="noopener">https://www.avnos.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/avnos-inc/" target="_blank" rel="noopener">avnos-inc</a></td></tr>
@@ -35,6 +35,7 @@ Los Angeles-based Avnos develops Hybrid Direct Air Capture technology that produ
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.avnos.com/))
 - **2026-10-10** — News: Avnos: Avnos has introduced its Avnos HDACTM Module, its first standardized, factory-built product ([source](https://www.linkedin.com/company/avnos-inc/#post-af673869a703))
 - **2026-10-06** — News: NGK Ceramics Begin Operating at New Jersey Direct Air Capture Facility - Travel And Tour World ([source](https://www.travelandtourworld.com/news/article/ngyg6bmg07og/))
 - **2026-09-29** — News: Batería atrapa CO2: el avance electroquímico de Delaware – El Ecosistema Startup ([source](https://ecosistemastartup.com/bateria-atrapa-co2-el-avance-electroquimico-de-delaware/))

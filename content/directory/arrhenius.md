@@ -7,7 +7,7 @@ url: "/directory/arrhenius/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "Arrhenius: biomass burial company, Switzerland | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://arrhenius.com/"
 company_linkedin: "https://www.linkedin.com/company/arrhenius-ag/"
 company_country: "Switzerland"
@@ -17,7 +17,7 @@ company_country: "Switzerland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://arrhenius.com/" target="_blank" rel="noopener">https://arrhenius.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/arrhenius-ag/" target="_blank" rel="noopener">arrhenius-ag</a></td></tr>
@@ -36,6 +36,7 @@ Arrhenius AG is a Swiss HSLU (Lucerne University of Applied Sciences and Arts) s
 
 ## History
 
+- **2026-11-28** — Method set to Biomass burial on land ([source](https://arrhenius.com/))
 - **2026-11-13** — News: Arrhenius: Construction has started! We’re building a 500 m2 pilot plant at the... ([source](https://www.linkedin.com/company/arrhenius-ag/#post-205ff7abc9a6))
 - **2026-09-18** — News: Carbon Capture, Utilization, and Storage in the Production of Heavy Construction Materials ([source](https://doi.org/10.5281/zenodo.22748975))
 - **2026-09-06** — News: Arrhenius: We are pleased to announce the successful closing of our seed funding round. This… ([source](https://www.linkedin.com/company/arrhenius-ag/#post-39082e928d5e))

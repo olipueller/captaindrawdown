@@ -7,7 +7,7 @@ url: "/directory/carbon-removal-partners/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Carbon Removal Partners: CDR enabling technology, Switzerland | Captain Drawdown"
-lastmod: "2026-11-09"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonremoval.partners"
 company_linkedin: "https://www.linkedin.com/company/carbon-removal-partners/"
 company_country: "Switzerland"
@@ -16,7 +16,7 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonremoval.partners" target="_blank" rel="noopener">https://www.carbonremoval.partners</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-removal-partners/" target="_blank" rel="noopener">carbon-removal-partners</a></td></tr>
@@ -35,6 +35,7 @@ Carbon Removal Partners (CRP) is a Zurich-based venture capital firm exclusively
 
 ## History
 
+- **2026-11-28** — Method set to Finance and investment ([source](https://www.carbonremoval.partners))
 - **2026-11-09** — News: Carbon Removal Partners AG → Cotierra ([source](https://carbonherald.com/cotierra-secures-new-3m-to-advance-biochar-towards-commercial-scale))
 - **2026-11-09** — News: Cotierra: Big news from Cotierra: we’ve raised USD 3 million to make tropical agriculture more... ([source](https://www.linkedin.com/company/cotierra-ag/#post-93394e764835))
 - **2026-11-01** — News: Carbon Removal Partners: Congrats to the team at Cotierra , especially Thomas Käslin and Lorenz… ([source](https://www.linkedin.com/company/carbon-removal-partners/#post-7c89ca09dee2))

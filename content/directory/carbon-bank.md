@@ -7,7 +7,7 @@ url: "/directory/carbon-bank/"
 pathway: "Enhanced Weathering"
 liveliness: "🟠 Suspect"
 seo_title: "Carbon Bank: enhanced weathering division, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonbank.co.uk/"
 company_linkedin: "https://www.linkedin.com/company/thecarbonbank/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonbank.co.uk/" target="_blank" rel="noopener">https://www.carbonbank.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/thecarbonbank/" target="_blank" rel="noopener">thecarbonbank</a></td></tr>
@@ -36,6 +36,7 @@ Carbon Bank is a UK CDR project developer based in Stroud, Gloucestershire and p
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://www.carbonbank.co.uk/))
 - **2026-11-15** — Status Active → Suspect ([source](https://www.carbonbank.co.uk/))
 - **2026-08-15** — Status Suspect → Active ([source](https://www.carbonbank.co.uk/))
 - **2026-07-29** — News: Our revolving fund as a model for a national carbon bank ([source](https://terraset.substack.com/p/our-revolving-fund-as-a-model-for))

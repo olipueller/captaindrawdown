@@ -7,7 +7,7 @@ url: "/directory/bionero/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "bionero: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.bionero.de/"
 company_linkedin: "https://www.linkedin.com/company/bionero-gmbh/"
 company_country: "Germany"
@@ -16,6 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.bionero.de/" target="_blank" rel="noopener">https://www.bionero.de/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bionero-gmbh/" target="_blank" rel="noopener">bionero-gmbh</a></td></tr>
@@ -34,6 +35,7 @@ bionero GmbH, based in Thurnau near Bayreuth in Upper Franconia, was founded in 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.bionero.de/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.bionero.de/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.bionero.de/pflanzenkohle))
 - **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.bionero.de/))

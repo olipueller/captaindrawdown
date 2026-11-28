@@ -7,7 +7,7 @@ url: "/directory/stathmos/"
 pathway: "DAC"
 liveliness: "🟠 Suspect"
 seo_title: "Stathmos: direct air capture company, France | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://stathmos.earth/"
 company_linkedin: "https://www.linkedin.com/company/stathmos-balance-the-climate/"
 company_country: "France"
@@ -16,7 +16,7 @@ company_country: "France"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://stathmos.earth/" target="_blank" rel="noopener">https://stathmos.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/stathmos-balance-the-climate/" target="_blank" rel="noopener">stathmos-balance-the-climate</a></td></tr>
@@ -35,6 +35,7 @@ Stathmos is a French DAC startup founded in 2023 in Le Mans by Dr. Amandine Cadi
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://stathmos.earth/))
 - **2026-09-15** — Status Moderate → Suspect ([source](https://tracxn.com/d/companies/stathmos/__wuTY1uaXRBSwNi_qZvZFpDTqy4NtXGRpMmDA))
 - **2026-05-01** — Status Active → Moderate ([source](https://tracxn.com/d/companies/stathmos/__wuTY1uaXRBSwNi_qZvZFpDTqy4NtXGRpMmDA))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://stathmos.earth/))

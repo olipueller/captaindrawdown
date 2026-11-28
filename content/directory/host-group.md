@@ -7,7 +7,7 @@ url: "/directory/host-group/"
 pathway: "BECCS"
 liveliness: "🟡 Moderate"
 seo_title: "HoSt Group: BECCS as a side business, Netherlands | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://host-bioenergy.com/"
 company_country: "Netherlands"
 ---
@@ -15,7 +15,7 @@ company_country: "Netherlands"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://host-bioenergy.com/" target="_blank" rel="noopener">https://host-bioenergy.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -32,6 +32,7 @@ HoSt Group (HoSt Bioenergy Systems) is a Dutch engineering company founded in 19
 
 ## History
 
+- **2026-11-28** — Method set to Capture technology and project development ([source](https://host-bioenergy.com/))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://biogascommunity.com/2025/04/15/host-energy-systems-signed-contracts-with-five-bioenergy/))
 - **2026-11-16** — Added to the directory ([source](https://host-bioenergy.com/))

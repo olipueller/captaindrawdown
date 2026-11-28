@@ -7,7 +7,7 @@ url: "/directory/egos/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "EGoS: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.pflanzenkohle24.de/"
 company_linkedin: "https://www.linkedin.com/company/3-1-2-egos-productions/"
 company_country: "Germany"
@@ -17,6 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.pflanzenkohle24.de/" target="_blank" rel="noopener">https://www.pflanzenkohle24.de/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/3-1-2-egos-productions/" target="_blank" rel="noopener">3-1-2-egos-productions</a></td></tr>
@@ -35,6 +36,7 @@ EGoS was founded in 2002 by Theo Houy and has been based at its current site in 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.pflanzenkohle24.de/))
 - **2026-10-15** — Status Likely Dead → Active ([source](https://gutschein.coupert.com/store/pflanzenkohle24.de))
 - **2026-08-15** — Status Active → Likely Dead ([source](https://gutschein.coupert.com/store/pflanzenkohle24.de))
 - **2026-05-11** — Status Likely Dead → Active ([source](https://gutschein.coupert.com/store/pflanzenkohle24.de))

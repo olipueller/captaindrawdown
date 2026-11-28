@@ -7,7 +7,7 @@ url: "/directory/applied-gaia/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Applied Gaia: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://appliedgaia.com/"
 company_linkedin: "https://www.linkedin.com/company/appliedgaia-corporation/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://appliedgaia.com/" target="_blank" rel="noopener">https://appliedgaia.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/appliedgaia-corporation/" target="_blank" rel="noopener">appliedgaia-corporation</a></td></tr>
@@ -34,6 +35,7 @@ Applied Gaia Corporation is a Houston, Texas-based pyrolysis technology manufact
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://appliedgaia.com/))
 - **2026-11-15** — Status Likely Dead → Active ([source](https://greentownlabs.com/members/applied-gaia/))
 - **2026-11-02** — News: Applied Gaia: Biochar is a shovel-ready climate solution, but regulatory frameworks were built for… ([source](https://www.linkedin.com/company/appliedgaia-corporation/#post-b467342fc1b5))
 - **2026-07-15** — Status Suspect → Likely Dead ([source](https://greentownlabs.com/members/applied-gaia/))

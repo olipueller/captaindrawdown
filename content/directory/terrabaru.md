@@ -7,7 +7,7 @@ url: "/directory/terrabaru/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "TerraBaru: biochar company, Indonesia | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://terrabaru.com/"
 company_linkedin: "https://www.linkedin.com/company/terrabaru/"
 company_country: "Indonesia"
@@ -16,7 +16,7 @@ company_country: "Indonesia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Biomass Carbon Removal</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Indonesia</td></tr>
   <tr><th>Website</th><td><a href="https://terrabaru.com/" target="_blank" rel="noopener">https://terrabaru.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/terrabaru/" target="_blank" rel="noopener">terrabaru</a></td></tr>
@@ -39,6 +39,7 @@ TerraBaru produces TerraKarbon, a stable carbon-rich biochar made through pyroly
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://terrabaru.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://terrabaru.com/))
 - **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://terrabaru.com/about-us/))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))

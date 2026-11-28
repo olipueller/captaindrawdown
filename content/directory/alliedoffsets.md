@@ -7,7 +7,7 @@ url: "/directory/alliedoffsets/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "AlliedOffsets: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.alliedoffsets.com"
 company_country: "United Kingdom"
 ---
@@ -15,7 +15,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Software and data<br><small>Software, data or analytics for the removal market that is not MRV.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.alliedoffsets.com" target="_blank" rel="noopener">https://www.alliedoffsets.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -32,6 +32,7 @@ AlliedOffsets is a London-based carbon market intelligence company. It runs a da
 
 ## History
 
+- **2026-11-28** — Method set to Software and data ([source](https://www.alliedoffsets.com))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://blog.alliedoffsets.com/))
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://blog.alliedoffsets.com/pricing-highlights-a-growing-picture-of-carbon-market-data))

@@ -4,19 +4,19 @@ layout: "single"
 type: "directory"
 description: "A journalism and data platform that tracks marine CDR investments, field trials and research. It does not remove any carbon itself."
 url: "/directory/ocean-carbon-removal-watch/"
-pathway: "Enabling Tech"
+pathway: "Ocean CDR"
 liveliness: "🟡 Moderate"
-seo_title: "Ocean Carbon Removal Watch: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+seo_title: "Ocean Carbon Removal Watch: ocean CDR ecosystem company, United States | Captain Drawdown"
+lastmod: "2026-11-28"
 company_url: "https://oceancdrwatch.org/"
 company_country: "United States"
 ---
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Ocean CDR</td></tr>
+  <tr><th>Pathway</th><td>Ocean CDR</td></tr>
+  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://oceancdrwatch.org/" target="_blank" rel="noopener">https://oceancdrwatch.org/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -33,6 +33,7 @@ Ocean Carbon Removal Watch is an investigative journalism platform supported by 
 
 ## History
 
+- **2026-11-28** — Pathway changed from Enabling Tech to Ocean CDR; Method set to Services and field building ([source](https://oceancdrwatch.org/))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://oceancdrwatch.org/))
 - **2026-11-16** — Added to the directory ([source](https://carbonherald.com/new-ocean-carbon-removal-watch-platform-to-track-the-mcdr-field/))

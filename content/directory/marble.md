@@ -7,7 +7,7 @@ url: "/directory/marble/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Marble: CDR enabling technology, France | Captain Drawdown"
-lastmod: "2026-11-06"
+lastmod: "2026-11-28"
 company_url: "https://marble.studio/"
 company_linkedin: "https://www.linkedin.com/company/marble-climate/"
 company_country: "France"
@@ -17,7 +17,7 @@ company_country: "France"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>DAC, Ocean CDR, Enhanced Weathering, Mineralization</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://marble.studio/" target="_blank" rel="noopener">https://marble.studio/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/marble-climate/" target="_blank" rel="noopener">marble-climate</a></td></tr>
@@ -36,6 +36,8 @@ Marble is a Paris-based climate-tech venture studio founded in 2021 by Benjamin 
 
 ## History
 
+- **2026-11-28** — Method set to Finance and investment ([source](https://marble.studio/))
+- **2026-11-24** — News: Niloufar (Nilou) Sarvian has joined our team as a Science Expert. Nilou will develop and maintain... ([source](https://www.linkedin.com/feed/update/urn:li:share:7530918159558647810/))
 - **2026-11-06** — News: Marble: We've signed a project with SPRIND - Bundesagentur für Sprunginnovationen… ([source](https://www.linkedin.com/company/marble-climate/#post-82ec0ca76990))
 - **2026-09-09** — News: Marble: ð©ðað¥ ̈ We've signed a project with SPRIND - Bundesagentur fÃ1⁄4r Sprunginnovationen ð¥… ([source](https://www.linkedin.com/company/marble-climate/#post-0a251afdead3))
 - **2026-07-29** — News: Marble: We've signed a project with SPRIND - Bundesagentur für Sprunginnovationen Germany's ([source](https://www.linkedin.com/company/marble-climate/#post-ecd2cbc06ae0))

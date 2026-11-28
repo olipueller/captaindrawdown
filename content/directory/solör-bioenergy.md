@@ -7,7 +7,7 @@ url: "/directory/solör-bioenergy/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Solör Bioenergy: biochar as a side business, Sweden | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://solorbioenergi.com/"
 company_linkedin: "https://www.linkedin.com/company/sol%C3%B6r-bioenergi-ab/"
 company_country: "Sweden"
@@ -17,6 +17,7 @@ company_country: "Sweden"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://solorbioenergi.com/" target="_blank" rel="noopener">https://solorbioenergi.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sol%C3%B6r-bioenergi-ab/" target="_blank" rel="noopener">sol%C3%B6r-bioenergi-ab</a></td></tr>
@@ -35,6 +36,7 @@ Solör Bioenergy Group is a major Scandinavian renewable energy utility operatin
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://solorbioenergi.com/))
 - **2026-09-14** — News: Solör Bioenergy: https://lnkd.in/e7muktQE Solör Bioenergi Utility Solutions förvärvar Trosabygdens… ([source](https://www.linkedin.com/company/sol%c3%b6r-bioenergi-ab/#post-3e3d727cb22c))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://solorbioenergi.com/about-solor-bioenergi/))
 - **2026-08-02** — News: Solör Bioenergy: https://lnkd.in/e7muktQE SolÃ¶r Bioenergi Utility Solutions fÃ¶rvÃ¤rvar… ([source](https://www.linkedin.com/company/sol%c3%b6r-bioenergi-ab/#post-c5b430940e35))

@@ -7,7 +7,7 @@ url: "/directory/bioenergie-frauenfeld/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Bioenergie Frauenfeld: biochar as a side business, Switzerland | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.bioenergie-frauenfeld.ch/"
 company_linkedin: "https://www.linkedin.com/company/bioenergie-frauenfeld/"
 company_country: "Switzerland"
@@ -17,6 +17,7 @@ company_country: "Switzerland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.bioenergie-frauenfeld.ch/" target="_blank" rel="noopener">https://www.bioenergie-frauenfeld.ch/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bioenergie-frauenfeld/" target="_blank" rel="noopener">bioenergie-frauenfeld</a></td></tr>
@@ -35,6 +36,7 @@ Bioenergie Frauenfeld AG is a Swiss wood CHP plant operator jointly owned by Ene
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.bioenergie-frauenfeld.ch/))
 - **2026-11-13** — News: Bioenergie Frauenfeld: More than 70% of all biochar carbon removal delivered worldwide in… ([source](https://www.linkedin.com/company/bioenergie-frauenfeld/#post-542926d6ae99))
 - **2026-10-12** — News: Bioenergie Frauenfeld: Bioenergie Frauenfeld AG issues first Credits into Isometric registry We… ([source](https://www.linkedin.com/company/bioenergie-frauenfeld/#post-d3b934415a1f))
 - **2026-09-06** — News: Bioenergie Frauenfeld: ð± Bioenergie Frauenfeld AG issues first Credits into Isometric… ([source](https://www.linkedin.com/company/bioenergie-frauenfeld/#post-03ca7a7db669))

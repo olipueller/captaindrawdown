@@ -7,7 +7,7 @@ url: "/directory/tierra-foods/"
 pathway: "Mineralization"
 liveliness: "🔴 Likely Dead"
 seo_title: "Tierra Foods: mineralization company, United Kingdom | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://tierra-foods.com/"
 company_linkedin: "https://www.linkedin.com/company/tierra-foods-mexico/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Mineralization (Other)</td></tr>
+  <tr><th>Method</th><td>Biological mineralization<br><small>Microbes or plants turn CO2 into carbonate in the soil.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://tierra-foods.com/" target="_blank" rel="noopener">https://tierra-foods.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/tierra-foods-mexico/" target="_blank" rel="noopener">tierra-foods-mexico</a></td></tr>
@@ -36,6 +36,7 @@ Tierra Foods is a UK-based climate tech startup developing agroforestry projects
 
 ## History
 
+- **2026-11-28** — Method set to Biological mineralization ([source](https://tierra-foods.com/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://www.leadsontrees.com/news/tierrasphere-fuels-tierra-foods-vision-520k-grant-ignites-climate-tech-innovation-for-permanent-carbon-capture-and-restoration))
 - **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://tierra-foods.com/about-us))
 - **2026-04-19** — Status Active → Likely Dead ([source](https://www.leadsontrees.com/news/tierrasphere-fuels-tierra-foods-vision-520k-grant-ignites-climate-tech-innovation-for-permanent-carbon-capture-and-restoration))

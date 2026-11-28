@@ -7,7 +7,7 @@ url: "/directory/350solutions/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "350solutions: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-29"
+lastmod: "2026-11-28"
 company_url: "https://350solutions.com/"
 company_linkedin: "https://www.linkedin.com/company/350solutions/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://350solutions.com/" target="_blank" rel="noopener">https://350solutions.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/350solutions/" target="_blank" rel="noopener">350solutions</a></td></tr>
@@ -39,6 +39,7 @@ company_country: "United States"
 
 ## History
 
+- **2026-11-28** — Method set to Measurement and verification ([source](https://350solutions.com/))
 - **2026-10-29** — News: 350solutions: We're thrilled to announce BC Biocarbon 's second Puro.earth CORC issuance from our… ([source](https://www.linkedin.com/company/350solutions/#post-29b0bc4c75d4))
 - **2026-09-28** — News: 350solutions: We're thrilled to announce BC Biocarbon 's second Puro.earth CORC issuance from our… ([source](https://www.linkedin.com/company/350solutions/#post-c07f7c45aff0))
 - **2026-08-23** — News: 350solutions: ð¥3 Microsoft is excited to share its latest carbon removal purchase agreement with… ([source](https://www.linkedin.com/company/350solutions/#post-d886485cafd6))

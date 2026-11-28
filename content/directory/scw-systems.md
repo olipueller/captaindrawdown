@@ -7,7 +7,7 @@ url: "/directory/scw-systems/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "SCW Systems: BECCS as a side business, Netherlands | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.scwsystems.com/"
 company_linkedin: "https://www.linkedin.com/company/scw-systems/"
 company_country: "Netherlands"
@@ -17,7 +17,7 @@ company_country: "Netherlands"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Other/Undisclosed)</td></tr>
+  <tr><th>Method</th><td>Biomass to hydrogen or fuels with CCS<br><small>Gasifies or converts biomass into hydrogen or fuels and stores the CO2 of the process.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://www.scwsystems.com/" target="_blank" rel="noopener">https://www.scwsystems.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/scw-systems/" target="_blank" rel="noopener">scw-systems</a></td></tr>
@@ -36,6 +36,7 @@ SCW Systems is a Dutch energy-services company in Alkmaar that operates an indus
 
 ## History
 
+- **2026-11-28** — Method set to Biomass to hydrogen or fuels with CCS ([source](https://www.scwsystems.com/))
 - **2026-09-04** — News: SCW Systems: For the past years, SCW Systems has been building quietly. Now, we are ready to share… ([source](https://www.linkedin.com/company/scw-systems/#post-3347ef9aa658))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://tracxn.com/d/companies/scw-systems/__hOHKyc6IYxk3Js88F7noQAnbzcnYjmEtfhIalUBdUEY/funding-and-investors))
 - **2026-07-30** — News: SCW Systems: PFAS pollution is one of the most pressing environmental challenges of our… ([source](https://www.linkedin.com/company/scw-systems/#post-289e343bdf45))

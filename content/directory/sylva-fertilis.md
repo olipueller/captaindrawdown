@@ -7,7 +7,7 @@ url: "/directory/sylva-fertilis/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Sylva Fertilis: biochar company, France | Captain Drawdown"
-lastmod: "2026-11-18"
+lastmod: "2026-11-28"
 company_url: "https://terrafertilis.com/"
 company_linkedin: "https://www.linkedin.com/company/terra-fertilis/"
 company_country: "France"
@@ -16,6 +16,7 @@ company_country: "France"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://terrafertilis.com/" target="_blank" rel="noopener">https://terrafertilis.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/terra-fertilis/" target="_blank" rel="noopener">terra-fertilis</a></td></tr>
@@ -37,6 +38,7 @@ Sylva Fertilis is a French biochar producer based in Argentan, Normandy, operati
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://terrafertilis.com/))
 - **2026-11-18** — News: Sylva Fertilis: ’ADEME vient de publier son avis d’experts sur les biochars. Voici ce qu’il faut… ([source](https://www.linkedin.com/company/terra-fertilis/#post-7995b128d3e6))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://terrafertilis.com/qui-sommes-nous/))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://terrafertilis.com/qui-sommes-nous/))

@@ -7,7 +7,7 @@ url: "/directory/regenearth/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "ReGenEarth: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://regenearth.co.uk/"
 company_linkedin: "https://www.linkedin.com/company/regenearth/"
 company_country: "United Kingdom"
@@ -16,6 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://regenearth.co.uk/" target="_blank" rel="noopener">https://regenearth.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/regenearth/" target="_blank" rel="noopener">regenearth</a></td></tr>
@@ -34,6 +35,7 @@ ReGenEarth is a UK sustainability venture originating from Stephen Lansdown's Ea
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://regenearth.co.uk/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbonherald.com/onnu-and-regenearth-to-launch-a-landmark-pyrolysis-project-in-the-uk/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://regenearth.co.uk/news/regenearth-and-rer-financial-launch-green-bond-biochar-initiative))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://regenearth.co.uk/circularity-products/biochar))

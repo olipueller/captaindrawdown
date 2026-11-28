@@ -7,7 +7,7 @@ url: "/directory/onepoint5/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "OnePoint5: biochar company, India | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.onepoint5.org/"
 company_linkedin: "https://www.linkedin.com/company/onepoint5-climate-tech/"
 company_country: "India"
@@ -16,6 +16,7 @@ company_country: "India"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://www.onepoint5.org/" target="_blank" rel="noopener">https://www.onepoint5.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/onepoint5-climate-tech/" target="_blank" rel="noopener">onepoint5-climate-tech</a></td></tr>
@@ -34,6 +35,7 @@ OnePoint5 is an India-based biomass carbon removal and storage company focused o
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.onepoint5.org/))
 - **2026-09-15** — Status Suspect → Likely Dead ([source](https://www.safinvestor.com/event/145508/saf-investor-london-2025/))
 - **2026-05-01** — Status Active → Suspect ([source](https://www.safinvestor.com/event/145508/saf-investor-london-2025/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.onepoint5.org/))

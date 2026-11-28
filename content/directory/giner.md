@@ -7,7 +7,7 @@ url: "/directory/giner/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Giner: direct air capture as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.ginerinc.com/"
 company_linkedin: "https://www.linkedin.com/company/giner-inc/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>DAC (Liquid Solvent)</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.ginerinc.com/" target="_blank" rel="noopener">https://www.ginerinc.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/giner-inc/" target="_blank" rel="noopener">giner-inc</a></td></tr>
@@ -36,6 +36,7 @@ Giner, Inc. (Giner Labs) is a Newton, Massachusetts electrochemical R&D firm fou
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical ([source](https://www.ginerinc.com/))
 - **2026-11-15** — Status Likely Dead → Active ([source](https://www.linkedin.com/posts/giner-inc_arpa-e-project-anion-exchange-membrane-activity-7075535683221647360-ML1X?trk=public_profile_like_view))
 - **2026-10-15** — Status Active → Likely Dead ([source](https://www.linkedin.com/posts/giner-inc_arpa-e-project-anion-exchange-membrane-activity-7075535683221647360-ML1X?trk=public_profile_like_view))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://www.linkedin.com/posts/giner-inc_arpa-e-project-anion-exchange-membrane-activity-7075535683221647360-ML1X?trk=public_profile_like_view))

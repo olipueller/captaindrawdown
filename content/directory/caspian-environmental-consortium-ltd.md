@@ -4,10 +4,10 @@ layout: "single"
 type: "directory"
 description: "Cultivates local Caspian Sea diatom microalgae in coastal aquaponds using the Brilliant Planet model, then converts biomass to a stable form and buries it for long-term CO2 storage."
 url: "/directory/caspian-environmental-consortium-ltd/"
-pathway: "Ocean CDR"
+pathway: "Biomass Burial"
 liveliness: "🟡 Moderate"
-seo_title: "Caspian Environmental Consortium Ltd.: ocean CDR company, Kazakhstan | Captain Drawdown"
-lastmod: "2026-10-15"
+seo_title: "Caspian Environmental Consortium Ltd.: biomass burial company, Kazakhstan | Captain Drawdown"
+lastmod: "2026-11-28"
 company_url: "https://www.caspian.eco/"
 company_linkedin: "https://www.linkedin.com/company/caspian-environmental-consortium-ltd/"
 company_country: "Kazakhstan"
@@ -15,9 +15,9 @@ company_country: "Kazakhstan"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Ocean CDR</td></tr>
-  <tr><th>Secondary pathways</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Pathway</th><td>Biomass Burial</td></tr>
+  <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
   <tr><th>Country</th><td>Kazakhstan</td></tr>
   <tr><th>Website</th><td><a href="https://www.caspian.eco/" target="_blank" rel="noopener">https://www.caspian.eco/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/caspian-environmental-consortium-ltd/" target="_blank" rel="noopener">caspian-environmental-consortium-ltd</a></td></tr>
@@ -36,6 +36,7 @@ Caspian Environmental Consortium Ltd. is a Kazakhstan-based bio-economy research
 
 ## History
 
+- **2026-11-28** — Pathway changed from Ocean CDR to Biomass Burial; Method set to Biomass burial on land ([source](https://www.caspian.eco/))
 - **2026-05-01** — Status Active → Moderate
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://www.caspian.eco/projects/caspiancdr))
 - **2026-04-19** — Status Active → Moderate

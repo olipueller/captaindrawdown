@@ -7,7 +7,7 @@ url: "/directory/oncra/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Oncra: CDR enabling technology, Netherlands | Captain Drawdown"
-lastmod: "2026-11-07"
+lastmod: "2026-11-28"
 company_url: "https://oncra.org"
 company_linkedin: "https://www.linkedin.com/company/oncra/"
 company_country: "Netherlands"
@@ -17,7 +17,7 @@ company_country: "Netherlands"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation, Enhanced Weathering, Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://oncra.org" target="_blank" rel="noopener">https://oncra.org</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/oncra/" target="_blank" rel="noopener">oncra</a></td></tr>
@@ -36,6 +36,7 @@ Oncra (Open Natural Carbon Removal Accounting) is a carbon-removal certification
 
 ## History
 
+- **2026-11-28** — Method set to Registry and standard ([source](https://oncra.org))
 - **2026-11-07** — News: Oncra: New Horizon Europe calls for proposals are now final and public, with strong synergies to... ([source](https://www.linkedin.com/company/oncra/#post-c59cc32b57a7))
 - **2026-08-30** — News: Scature: Q2 2026 just became the biggest quarter carbon removal has ever seen. 2.1 million tonnes… ([source](https://www.linkedin.com/company/scature/#post-9b16d4fa6d95))
 - **2026-08-16** — News: Oncra: 466 tonnes of COâ sequestered in Dutch soil. ð¦ Arlande , together with Coppa… ([source](https://www.linkedin.com/company/oncra/#post-cb798760feba))

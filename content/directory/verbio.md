@@ -7,7 +7,7 @@ url: "/directory/verbio/"
 pathway: "BECCS"
 liveliness: "🟡 Moderate"
 seo_title: "Verbio: BECCS as a side business, Germany | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.verbio.de"
 company_country: "Germany"
 ---
@@ -15,6 +15,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Fermentation CO2 with storage<br><small>Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.verbio.de" target="_blank" rel="noopener">https://www.verbio.de</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -31,6 +32,7 @@ VERBIO SE is a listed German biofuel producer making bioethanol, biodiesel and b
 
 ## History
 
+- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://www.verbio.de))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://biodieselmagazine.com/articles/verbio-reports-increased-ethanol-biodiesel-and-biomethane-production-for-fy-2025-26))
 - **2026-11-16** — Added to the directory ([source](https://ethanolproducer.com/articles/verbio-marks-20-years-since-its-ipo))

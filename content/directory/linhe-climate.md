@@ -7,7 +7,7 @@ url: "/directory/linhe-climate/"
 pathway: "DAC"
 liveliness: "🟡 Moderate"
 seo_title: "Linhe Climate: direct air capture company, China | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.co2loop.com"
 company_linkedin: "https://www.linkedin.com/company/linhe-climate-science-technology-co-ltd/"
 company_country: "China"
@@ -17,7 +17,7 @@ company_country: "China"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Website</th><td><a href="https://www.co2loop.com" target="_blank" rel="noopener">https://www.co2loop.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/linhe-climate-science-technology-co-ltd/" target="_blank" rel="noopener">linhe-climate-science-technology-co-ltd</a></td></tr>
@@ -36,6 +36,7 @@ Linhe Climate Technology (霖和气候科技, Carbon Loop / co2loop) is a Beijin
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.co2loop.com))
 - **2026-05-01** — Status Active → Moderate
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://thenextchina.com/beijing-based-climate-tech-startup-linhe-climate-technology-secures-multimillion-rmb-pre-series-a-funding/))
 - **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.crunchbase.com/organization/linhe-climate-technology))

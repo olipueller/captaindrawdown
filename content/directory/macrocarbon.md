@@ -4,10 +4,10 @@ layout: "single"
 type: "directory"
 description: "Harvests free-floating Sargassum macroalgae in the open Atlantic and pyrolyzes the biomass into biochar plus bio-oil/SAF precursors for long-term carbon storage."
 url: "/directory/macrocarbon/"
-pathway: "Ocean CDR"
+pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "Macrocarbon: ocean CDR company, Spain | Captain Drawdown"
-lastmod: "2026-09-15"
+seo_title: "Macrocarbon: biochar company, Spain | Captain Drawdown"
+lastmod: "2026-11-28"
 company_url: "https://www.macrocarbon.world/"
 company_linkedin: "https://www.linkedin.com/company/macrocarbon/"
 company_country: "Spain"
@@ -15,9 +15,9 @@ company_country: "Spain"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Ocean CDR</td></tr>
-  <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Biochar</td></tr>
+  <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Website</th><td><a href="https://www.macrocarbon.world/" target="_blank" rel="noopener">https://www.macrocarbon.world/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/macrocarbon/" target="_blank" rel="noopener">macrocarbon</a></td></tr>
@@ -36,6 +36,7 @@ MacroCarbon SL is a Las Palmas (Gran Canaria) startup spun out of Germany's Alfr
 
 ## History
 
+- **2026-11-28** — Pathway changed from Ocean CDR to Biochar; Method set to Biochar production ([source](https://www.macrocarbon.world/))
 - **2026-08-22** — News: Macrocarbon: We have completed our NEOTEC 2024 Project! We are glad to announce the successful… ([source](https://www.linkedin.com/company/macrocarbon/#post-02335664bef2))
 - **2026-08-15** — Status Moderate → Active ([source](https://climatedrift.substack.com/p/what-if-seaweed-could-build-its-own))
 - **2026-07-24** — News: Macrocarbon: Sargassum to SAF Validation ongoing !!! MacroCarbon has secured financial support… ([source](https://www.linkedin.com/company/macrocarbon/#post-6456ebdda12a))

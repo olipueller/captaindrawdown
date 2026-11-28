@@ -7,7 +7,7 @@ url: "/directory/pronoe/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
 seo_title: "Pronoe: ocean CDR company, France | Captain Drawdown"
-lastmod: "2026-11-02"
+lastmod: "2026-11-28"
 company_url: "https://www.pronoe.earth/"
 company_linkedin: "https://www.linkedin.com/company/pronoe-earth/"
 company_country: "France"
@@ -17,7 +17,7 @@ company_country: "France"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Ocean Alkalinity Enhancement</td></tr>
+  <tr><th>Method</th><td>Ocean alkalinity enhancement<br><small>Adds alkaline minerals or solutions directly to seawater or the coast.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.pronoe.earth/" target="_blank" rel="noopener">https://www.pronoe.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/pronoe-earth/" target="_blank" rel="noopener">pronoe-earth</a></td></tr>
@@ -36,6 +36,7 @@ Pronoe is a Paris-based ocean CDR startup developing electrochemical ocean alkal
 
 ## History
 
+- **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://www.pronoe.earth/))
 - **2026-11-02** — News: Pronoe: ### BREAKING NEWS ### PRONOE is thrilled to announce the signing of a catalytic, Salesforce ([source](https://www.linkedin.com/company/pronoe-earth/#post-83ad5055f2a2))
 - **2026-10-03** — News: Pronoe: ### BREAKING NEWS ### PRONOE is thrilled to announce the signing of a catalytic, Salesforce ([source](https://www.linkedin.com/company/pronoe-earth/#post-bd31ecf5a1ed))
 - **2026-10-01** — News: Milkywire: Milkywire has completed eight Salesforce-backed pre-purchases, securing 3,661 tonnes… ([source](https://www.linkedin.com/company/milkywire/#post-08426181283f))

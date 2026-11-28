@@ -7,7 +7,7 @@ url: "/directory/exterra/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Exterra: mineralization as a side business, Canada | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://exterratechnologies.com/"
 company_linkedin: "https://www.linkedin.com/company/exterratechnologies/"
 company_country: "Canada"
@@ -16,7 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Mineralization (Other)</td></tr>
+  <tr><th>Method</th><td>Carbonation of waste and tailings<br><small>Reacts CO2 with industrial residues, slags, ashes or mine tailings in a plant or heap.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://exterratechnologies.com/" target="_blank" rel="noopener">https://exterratechnologies.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/exterratechnologies/" target="_blank" rel="noopener">exterratechnologies</a></td></tr>
@@ -35,6 +35,7 @@ Exterra Technologies (formerly Exterra Carbon Solutions, rebranded February 2026
 
 ## History
 
+- **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://exterratechnologies.com/))
 - **2026-09-05** — News: Exterra Carbon Solutions: Proud to formalize our strategic collaboration with SGS to accelerate the ([source](https://www.linkedin.com/company/esgnr/#post-6562348b19b4))
 - **2026-08-29** — News: Exterra: We're in. Exterra got picked for the inaugural MaRS Discovery District First-of-a-Kind… ([source](https://www.linkedin.com/company/exterratechnologies/#post-5386da66a545))
 - **2026-08-15** — Status Suspect → Active ([source](https://enkiai.com/exterra-carbon-solutions-dac-initiatives-for-2025-key-projects-strategies-and-partnerships))

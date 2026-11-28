@@ -7,7 +7,7 @@ url: "/directory/nextgen-cdr/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "NextGen CDR: CDR enabling technology, Switzerland | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://nextgencdr.com/"
 company_linkedin: "https://www.linkedin.com/company/nextgencdr/"
 company_country: "Switzerland"
@@ -17,7 +17,7 @@ company_country: "Switzerland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>DAC, Biochar, Enhanced Weathering, Mineralization, BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://nextgencdr.com/" target="_blank" rel="noopener">https://nextgencdr.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nextgencdr/" target="_blank" rel="noopener">nextgencdr</a></td></tr>
@@ -36,6 +36,7 @@ NextGen CDR is a buyers' club and advance-market-commitment facility jointly est
 
 ## History
 
+- **2026-11-28** — Method set to Finance and investment ([source](https://nextgencdr.com/))
 - **2026-09-19** — News: Exomad Green: Agreement secured with Carbonfuture . When we partnered in mid-2023, Carbonfuture… ([source](https://www.linkedin.com/company/exomadgreen/#post-37e0b8c705a7))
 - **2026-08-21** — News: Corporate demand does not translate into project deployment automatically. Companies need credible ([source](https://www.linkedin.com/feed/update/urn:li:share:7496158307972390912/))
 - **2026-07-15** — Status Moderate → Active

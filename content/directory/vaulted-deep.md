@@ -7,7 +7,7 @@ url: "/directory/vaulted-deep/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "Vaulted Deep: biomass burial company, United States | Captain Drawdown"
-lastmod: "2026-11-10"
+lastmod: "2026-11-28"
 company_url: "https://vaulteddeep.com/"
 company_linkedin: "https://www.linkedin.com/company/vaulted-deep/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://vaulteddeep.com/" target="_blank" rel="noopener">https://vaulteddeep.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/vaulted-deep/" target="_blank" rel="noopener">vaulted-deep</a></td></tr>
@@ -49,6 +49,8 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biomass burial on land ([source](https://vaulteddeep.com/))
+- **2026-11-21** — News: Isometric: 14 projects from developers certified by Isometric have been selected to supply carbon... ([source](https://www.linkedin.com/company/exponential-hq/#post-6e07c8396890))
 - **2026-11-10** — News: Exclusive: Vaulted Deep Welcomes Former RMI CEO Jules Kortenhorst As Senior Advisor ([source](https://carbonherald.com/exclusive-vaulted-deep-welcomes-former-rmi-ceo-jules-kortenhorst-as-senior-advisor/?utm_source=rss&utm_medium=rss&utm_campaign=exclusive-vaulted-deep-welcomes-former-rmi-ceo-jules-kortenhorst-as-senior-advisor))
 - **2026-11-01** — News: ClimeFi: Lenders are increasingly willing to provide debt financing to carbon removal projects… ([source](https://www.linkedin.com/company/carbonx-world/#post-a8fe4eb97a13))
 - **2026-10-16** — News: Houston-based Coflux, DexMat named to 2026 Cleantech 50 to Watch list - Energy Capital ([source](https://energycapitalhtx.com/2026-cleantech-50-to-watch-list))

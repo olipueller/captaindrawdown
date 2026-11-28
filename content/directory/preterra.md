@@ -7,7 +7,7 @@ url: "/directory/preterra/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Preterra: biochar company, Canada | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://preterra.ca/"
 company_linkedin: "https://www.linkedin.com/company/preterra-biocarbon-solutions-ltd/"
 company_country: "Canada"
@@ -17,6 +17,7 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://preterra.ca/" target="_blank" rel="noopener">https://preterra.ca/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/preterra-biocarbon-solutions-ltd/" target="_blank" rel="noopener">preterra-biocarbon-solutions-ltd</a></td></tr>
@@ -35,6 +36,7 @@ Preterra BioCarbon Solutions Ltd. is a Salt Spring Island, BC-based biochar prod
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://preterra.ca/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://preterra.ca/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://preterra.ca/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://preterra.ca/))

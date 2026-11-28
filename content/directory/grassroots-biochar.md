@@ -7,7 +7,7 @@ url: "/directory/grassroots-biochar/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Grassroots Biochar: biochar company, Sweden | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://grassrootsbiochar.nu/"
 company_linkedin: "https://www.linkedin.com/company/grassroots-biochar-ab/"
 company_country: "Sweden"
@@ -16,6 +16,7 @@ company_country: "Sweden"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://grassrootsbiochar.nu/" target="_blank" rel="noopener">https://grassrootsbiochar.nu/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/grassroots-biochar-ab/" target="_blank" rel="noopener">grassroots-biochar-ab</a></td></tr>
@@ -34,6 +35,7 @@ Grassroots Biochar AB is a small Swedish biochar producer based on Öland/Kalmar
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://grassrootsbiochar.nu/))
 - **2026-07-15** — Status Suspect → Likely Dead ([source](https://biochartoday.com/blog/context-is-everything-lessons-from-small-scale-biochar-production/))
 - **2026-05-01** — Status Moderate → Suspect ([source](https://biochartoday.com/blog/context-is-everything-lessons-from-small-scale-biochar-production/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://grassrootsbiochar.nu/))

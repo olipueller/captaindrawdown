@@ -7,7 +7,7 @@ url: "/directory/biopower-tana/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Biopower Tana: biochar company, Norway | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://biopowertana.no"
 company_linkedin: "https://www.linkedin.com/company/biopower-tana/"
 company_country: "Norway"
@@ -16,6 +16,7 @@ company_country: "Norway"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Website</th><td><a href="https://biopowertana.no" target="_blank" rel="noopener">https://biopowertana.no</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biopower-tana/" target="_blank" rel="noopener">biopower-tana</a></td></tr>
@@ -34,6 +35,7 @@ Biopower Tana AS is a Norwegian biochar developer founded in 2020, based in Aust
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://biopowertana.no))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://biopowertana.no/wp-content/uploads/2024/11/Biopower-Tana-Final-English-Investor-presentation.pdf))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://biochar-international.org/news/this-is-biochar-harnessing-biomass-to-power-a-circular-economy/))
 - **2026-04-19** — Status Active → Likely Dead ([source](https://biopowertana.no/wp-content/uploads/2024/11/Biopower-Tana-Final-English-Investor-presentation.pdf))

@@ -7,7 +7,7 @@ url: "/directory/carbo-culture/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Carbo Culture: biochar company, Finland | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://carboculture.com/"
 company_linkedin: "https://www.linkedin.com/company/carbo-culture/"
 company_country: "Finland"
@@ -16,6 +16,7 @@ company_country: "Finland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Finland</td></tr>
   <tr><th>Website</th><td><a href="https://carboculture.com/" target="_blank" rel="noopener">https://carboculture.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbo-culture/" target="_blank" rel="noopener">carbo-culture</a></td></tr>
@@ -47,6 +48,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://carboculture.com/))
 - **2026-10-23** — News: Carbo Culture: The European Parliament ’s rapporteur on the EU ETS review just told us he wants… ([source](https://www.linkedin.com/company/carbo-culture/#post-efcf74c3984e))
 - **2026-09-17** — News: Carbo Culture: Impact Loop dove into Carbo Culture 's first of a kind 'ARC' in Middenmeer, NL where ([source](https://www.linkedin.com/company/carbo-culture/#post-686817ed0340))
 - **2026-08-22** — News: CDR Supply Showcases, nasdaq, Stockholm | Negative Emissions Platform ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7496548530556366848/))

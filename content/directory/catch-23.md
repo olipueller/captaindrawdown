@@ -7,7 +7,7 @@ url: "/directory/catch-23/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Catch 23: BECCS ecosystem company, Sweden | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://catch23.se/"
 company_linkedin: "https://www.linkedin.com/company/catch-23se/"
 company_country: "Sweden"
@@ -17,7 +17,7 @@ company_country: "Sweden"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://catch23.se/" target="_blank" rel="noopener">https://catch23.se/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/catch-23se/" target="_blank" rel="noopener">catch-23se</a></td></tr>
@@ -36,6 +36,7 @@ Catch 23 AB is a Swedish reseller/broker of carbon removal certificates (CRCs), 
 
 ## History
 
+- **2026-11-28** — Method set to Services and field building ([source](https://catch23.se/))
 - **2026-10-04** — News: Catch 23: Historic day for carbon removals in Europe! The European Commission today proposed… ([source](https://www.linkedin.com/company/catch-23se/#post-54c56eac8ff8))
 - **2026-09-02** — News: Catch 23: Historic day for carbon removals in Europe! The European Commission today proposed… ([source](https://www.linkedin.com/company/catch-23se/#post-d1f013eec339))
 - **2026-07-26** — News: Catch 23: Historic day for carbon removals in Europe! The European Commission today proposed… ([source](https://www.linkedin.com/company/catch-23se/#post-1e035614cb2b))

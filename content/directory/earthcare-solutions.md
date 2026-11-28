@@ -7,7 +7,7 @@ url: "/directory/earthcare-solutions/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Earthcare Solutions: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://earthcare-solutions.com/"
 company_linkedin: "https://www.linkedin.com/company/earthcare-solutions-llc/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://earthcare-solutions.com/" target="_blank" rel="noopener">https://earthcare-solutions.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/earthcare-solutions-llc/" target="_blank" rel="noopener">earthcare-solutions-llc</a></td></tr>
@@ -37,6 +38,7 @@ Earthcare Solutions is a U.S. biochar producer that deploys patented gasificatio
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://earthcare-solutions.com/))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://earthcare-solutions.com/solutions/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://earthcare-solutions.com/solutions/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.waste360.com/wastewater/earthcare-makes-biochar-from-wastewater-biosolids-and-msw-digestate))

@@ -7,7 +7,7 @@ url: "/directory/dall-energy/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Dall Energy: biochar as a side business, Denmark | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.dallenergy.com"
 company_country: "Denmark"
 ---
@@ -15,7 +15,7 @@ company_country: "Denmark"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Biomass Burial</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Website</th><td><a href="https://www.dallenergy.com" target="_blank" rel="noopener">https://www.dallenergy.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -32,6 +32,7 @@ Dall Energy is a Danish cleantech company, now part of Dall Group, that designs 
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.dallenergy.com))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://bioenergyinternational.com/dall-energy-transitions-to-dall-group/))
 - **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/dall-energy))

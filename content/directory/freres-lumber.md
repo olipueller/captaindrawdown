@@ -7,7 +7,7 @@ url: "/directory/freres-lumber/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Freres Lumber: biochar as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://frereswood.com"
 company_linkedin: "https://www.linkedin.com/company/freres-engineered-wood/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://frereswood.com" target="_blank" rel="noopener">https://frereswood.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/freres-engineered-wood/" target="_blank" rel="noopener">freres-engineered-wood</a></td></tr>
@@ -38,6 +39,7 @@ Biochar is generated as a byproduct of its Evergreen BioPower 100%-biomass-fired
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://frereswood.com))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://shc.foundation/donor-spotlight/freres-engineered-wood/))
 - **2026-06-15** — Status Active → Likely Dead ([source](https://shc.foundation/donor-spotlight/freres-engineered-wood/))
 - **2026-05-01** — Status Likely Dead → Active ([source](https://shc.foundation/donor-spotlight/freres-engineered-wood/))

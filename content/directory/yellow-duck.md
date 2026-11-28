@@ -7,7 +7,7 @@ url: "/directory/yellow-duck/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Yellow Duck: direct air capture company, Japan | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://wave-dac.com/"
 company_linkedin: "https://www.linkedin.com/company/big-yellow-duck/"
 company_country: "Japan"
@@ -17,7 +17,7 @@ company_country: "Japan"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>DAC (Liquid Solvent)</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>Japan</td></tr>
   <tr><th>Website</th><td><a href="https://wave-dac.com/" target="_blank" rel="noopener">https://wave-dac.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/big-yellow-duck/" target="_blank" rel="noopener">big-yellow-duck</a></td></tr>
@@ -36,6 +36,7 @@ Yellow Duck Inc. is a Kobe, Japan startup led by CEO Shigeo Nakayama developing 
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical ([source](https://wave-dac.com/))
 - **2026-10-15** — Status Likely Dead → Active ([source](https://wave-dac.com/))
 - **2026-05-11** — Status Suspect → Likely Dead ([source](https://wave-dac.com/))
 - **2026-05-01** — Status Moderate → Suspect ([source](https://wave-dac.com/))

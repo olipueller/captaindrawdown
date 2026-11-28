@@ -7,7 +7,7 @@ url: "/directory/stiftung-risiko-dialog/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Stiftung Risiko-Dialog: CDR enabling technology, Switzerland | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.risiko-dialog.ch"
 company_linkedin: "https://www.linkedin.com/company/risk-dialogue-foundation/"
 company_country: "Switzerland"
@@ -16,7 +16,7 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.risiko-dialog.ch" target="_blank" rel="noopener">https://www.risiko-dialog.ch</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/risk-dialogue-foundation/" target="_blank" rel="noopener">risk-dialogue-foundation</a></td></tr>
@@ -33,6 +33,7 @@ Stiftung Risiko-Dialog (Risk Dialogue Foundation) is a Swiss non-profit foundati
 
 ## History
 
+- **2026-11-28** — Method set to Research and field building ([source](https://www.risiko-dialog.ch))
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.risiko-dialog.ch/en/gruppe/experts/))
 - **2026-11-16** — Reactivated: website reachable again
 - **2026-04-19** — Deactivated: website unreachable

@@ -7,7 +7,7 @@ url: "/directory/carbon-char-store/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Carbon Char Store: biochar division, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://carboncharstore.com/"
 company_linkedin: "https://www.linkedin.com/company/carbon-char-store/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://carboncharstore.com/" target="_blank" rel="noopener">https://carboncharstore.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-char-store/" target="_blank" rel="noopener">carbon-char-store</a></td></tr>
@@ -36,6 +36,7 @@ Carbon Char Store (CCS) is the UK-based carbon-removals sales and marketing arm 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://carboncharstore.com/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-09-22** — News: Carbon Char Store: We are excited to share that Brian Reynolds , has joined subcommittee at the… ([source](https://www.linkedin.com/company/carbon-char-store/#post-e62accc79aad))
 - **2026-05-01** — Status Active → Moderate

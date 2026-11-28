@@ -7,7 +7,7 @@ url: "/directory/carbon-to-stone/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Carbon To Stone: mineralization company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://carbontostone.com/"
 company_linkedin: "https://www.linkedin.com/company/revoramaterials/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
   <tr><th>Secondary pathways</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Liquid Solvent)</td></tr>
+  <tr><th>Method</th><td>Carbonation of waste and tailings<br><small>Reacts CO2 with industrial residues, slags, ashes or mine tailings in a plant or heap.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://carbontostone.com/" target="_blank" rel="noopener">https://carbontostone.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/revoramaterials/" target="_blank" rel="noopener">revoramaterials</a></td></tr>
@@ -36,6 +36,7 @@ Carbon To Stone (CTS) is a Cornell University spinout in Ithaca, New York, comme
 
 ## History
 
+- **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://carbontostone.com/))
 - **2026-11-15** — News: Carbon To Stone: Carbon To Stone is now Revora Materials. Our new name more accurately reflects… ([source](https://www.linkedin.com/company/revoramaterials/#post-a3e2f77236af))
 - **2026-08-30** — News: Carbon To Stone: We are thrilled to share that Carbon To Stone has been awarded funding by Carbont ([source](https://www.linkedin.com/company/carbon-to-stone/#post-ef3f95c3791b))
 - **2026-08-16** — News: Carbon To Stone: We are excited to announce the startup cohort for #GoBuild2026 with Amazon and the ([source](https://www.linkedin.com/company/carbon-to-stone/#post-05a4e1a726f1))

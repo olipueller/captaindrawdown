@@ -7,7 +7,7 @@ url: "/directory/plantd-materials/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "Plantd Materials: biomass burial company, United States | Captain Drawdown"
-lastmod: "2026-11-08"
+lastmod: "2026-11-28"
 company_url: "https://www.plantdmaterials.com/"
 company_linkedin: "https://www.linkedin.com/company/plantdmaterials/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>Biomass Carbon Removal</td></tr>
+  <tr><th>Method</th><td>Biomass in building materials<br><small>Stores biogenic carbon in long-lived wood or fibre building products.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.plantdmaterials.com/" target="_blank" rel="noopener">https://www.plantdmaterials.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/plantdmaterials/" target="_blank" rel="noopener">plantdmaterials</a></td></tr>
@@ -39,6 +39,7 @@ Plantd is an Oxford, North Carolina-based company founded in 2021 that cultivate
 
 ## History
 
+- **2026-11-28** — Method set to Biomass in building materials ([source](https://www.plantdmaterials.com/))
 - **2026-11-08** — News: Plantd Materials: Plantd is proud to be among the biochar producers partnering with American... ([source](https://www.linkedin.com/company/plantdmaterials/#post-11ec8af4f722))
 - **2026-09-03** — News: Plantd Materials: Today, Plantd is expanding beyond structural building panels with the launch of… ([source](https://www.linkedin.com/company/plantdmaterials/#post-62837e807e09))
 - **2026-08-20** — News: Plantd Materials: Plantd built a fully electric production line that turns fast-growing grass into… ([source](https://www.linkedin.com/company/plantdmaterials/#post-4fac16a1e079))

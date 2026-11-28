@@ -7,7 +7,7 @@ url: "/directory/remova/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Remova: BECCS company, Canada | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://www.remova.earth/"
 company_linkedin: "https://www.linkedin.com/company/remova-carbon-systems/"
 company_country: "Canada"
@@ -16,6 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.remova.earth/" target="_blank" rel="noopener">https://www.remova.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/remova-carbon-systems/" target="_blank" rel="noopener">remova-carbon-systems</a></td></tr>
@@ -34,6 +35,10 @@ Remova Carbon Systems Ltd. is a Calgary-based Canadian carbon dioxide removal de
 
 ## History
 
+- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://www.remova.earth/))
+- **2026-11-22** — News: Mangrove Systems: Big news for two of our Canadian carbon removers! Svante and Remova Carbon... ([source](https://www.linkedin.com/company/mangrovesystems/#post-33a2ebaafaba))
+- **2026-11-22** — News: Carbo Culture: The European Parliament ’s rapporteur on the EU ETS review just told us he wants... ([source](https://www.linkedin.com/company/carbo-culture/#post-efcf74c3984e))
+- **2026-11-21** — News: Isometric: 14 projects from developers certified by Isometric have been selected to supply carbon... ([source](https://www.linkedin.com/company/exponential-hq/#post-6e07c8396890))
 - **2026-11-19** — News: Remova Carbon Systems selected by Government of Canada to supply durable carbon removal credits |... ([source](https://www.manilatimes.net/2026/11/19/tmt-newswire/globenewswire/remova-carbon-systems-selected-by-government-of-canada-to-supply-durable-carbon-removal-credits/2474363))
 - **2026-11-19** — News: Remova Carbon Systems selected by Government of Canada to supply durable carbon removal credits ([source](https://www.globenewswire.com/news-release/2026/11/19/3406813/0/en/remova-carbon-systems-selected-by-government-of-canada-to-supply-durable-carbon-removal-credits.html))
 - **2026-10-16** — News: Ceezer: CEEZER is supporting Gevo, Inc. in its first multi-year supply agreement for its BECCS… ([source](https://www.linkedin.com/company/ceezer/#post-f95293c64f99))

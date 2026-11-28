@@ -7,12 +7,13 @@ url: "/directory/cirkular-origin/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Cirkular Origin: biochar company | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 ---
 
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Unknown</td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>CDR Focus</th><td>supplier</td></tr>
@@ -26,6 +27,7 @@ Cirkular Origin develops and finances biochar carbon removal projects with small
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.bioflux.earth/blog/the-distributed-model-for-biochar-production))
 - **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://it.linkedin.com/in/theoodonnell))

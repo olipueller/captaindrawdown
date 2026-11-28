@@ -7,7 +7,7 @@ url: "/directory/ocean-based-climate-solutions-inc/"
 pathway: "Ocean CDR"
 liveliness: "🟡 Moderate"
 seo_title: "Ocean-based Climate Solutions, Inc.: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://ocean-based.com/"
 company_linkedin: "https://www.linkedin.com/company/ocean-based-climate-solutions-inc/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Artificial upwelling and downwelling<br><small>Pumps water between depths to raise productivity or carry carbon down.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://ocean-based.com/" target="_blank" rel="noopener">https://ocean-based.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ocean-based-climate-solutions-inc/" target="_blank" rel="noopener">ocean-based-climate-solutions-inc</a></td></tr>
@@ -35,6 +35,7 @@ Ocean-based Climate Solutions, Inc. (now rebranded as The Sea Upwelling Company 
 
 ## History
 
+- **2026-11-28** — Method set to Artificial upwelling and downwelling ([source](https://ocean-based.com/))
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://ocean-based.com/about-us/))
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://climatebase.org/company/1759/the-sea-upwelling-company-formerly-ocean-based-climate-solutions))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/ocean-based-climate-solutions,-inc-))

@@ -7,7 +7,7 @@ url: "/directory/lynemouth-power-limited/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Lynemouth Power Limited: BECCS as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.lynemouthpower.com/"
 company_linkedin: "https://www.linkedin.com/company/lynemouth-power-limited/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.lynemouthpower.com/" target="_blank" rel="noopener">https://www.lynemouthpower.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/lynemouth-power-limited/" target="_blank" rel="noopener">lynemouth-power-limited</a></td></tr>
@@ -35,6 +35,7 @@ Lynemouth Power Limited operates a 420MW biomass power station in Northumberland
 
 ## History
 
+- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://www.lynemouthpower.com/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-05-01** — Status Active → Moderate
 - **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://www.lynemouthpower.com/significant-opportunities-and-advances-at-lynemouth-power-station/))

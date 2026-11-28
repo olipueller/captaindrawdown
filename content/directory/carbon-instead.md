@@ -7,7 +7,7 @@ url: "/directory/carbon-instead/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Carbon Instead: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://carboninstead.de/"
 company_linkedin: "https://www.linkedin.com/company/carbon-instead/"
 company_country: "Germany"
@@ -17,6 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://carboninstead.de/" target="_blank" rel="noopener">https://carboninstead.de/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-instead/" target="_blank" rel="noopener">carbon-instead</a></td></tr>
@@ -35,6 +36,7 @@ Carbon Instead (Carbon Instead Solutions GmbH) is a Germany-based small company 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar products ([source](https://carboninstead.de/))
 - **2026-07-31** — News: Wastewater treatment plants produce CO2 continuously — inside enclosed, monitored reactors — as a… ([source](https://www.linkedin.com/feed/update/urn:li:share:7488578005435314177/))
 - **2026-05-13** — News: ScienceDaily: Your source for the latest research news ([source](https://www.sciencedaily.com/))
 - **2026-05-01** — Status Moderate → Active ([source](https://carboninstead.de/))

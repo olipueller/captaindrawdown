@@ -7,7 +7,7 @@ url: "/directory/high-hopes-labs/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "High Hopes Labs: direct air capture company, Israel | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.highopeslabs.com/"
 company_linkedin: "https://www.linkedin.com/company/high-hopes-labs/"
 company_country: "Israel"
@@ -16,7 +16,7 @@ company_country: "Israel"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Cryogenic)</td></tr>
+  <tr><th>Method</th><td>Cryogenic<br><small>CO2 is frozen out of cold air.</small></td></tr>
   <tr><th>Country</th><td>Israel</td></tr>
   <tr><th>Website</th><td><a href="https://www.highopeslabs.com/" target="_blank" rel="noopener">https://www.highopeslabs.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/high-hopes-labs/" target="_blank" rel="noopener">high-hopes-labs</a></td></tr>
@@ -35,6 +35,7 @@ High Hopes Labs is an Israeli startup (Ramat Gan/Tel Aviv) founded by Nadav Mans
 
 ## History
 
+- **2026-11-28** — Method set to Cryogenic ([source](https://www.highopeslabs.com/))
 - **2026-11-15** — Status Likely Dead → Active ([source](https://carbonherald.com/high-hopes-labs-receives-patent-for-its-carbon-capture-balloons/))
 - **2026-10-15** — Status Active → Likely Dead ([source](https://carbonherald.com/high-hopes-labs-receives-patent-for-its-carbon-capture-balloons/))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://carbonherald.com/high-hopes-labs-receives-patent-for-its-carbon-capture-balloons/))

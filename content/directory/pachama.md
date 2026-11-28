@@ -7,7 +7,7 @@ url: "/directory/pachama/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Pachama: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://pachama.com/"
 company_linkedin: "https://www.linkedin.com/company/pachama/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://pachama.com/" target="_blank" rel="noopener">https://pachama.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/pachama/" target="_blank" rel="noopener">pachama</a></td></tr>
@@ -36,6 +36,7 @@ Pachama, based in California and launched in 2018, provided digital MRV products
 
 ## History
 
+- **2026-11-28** — Method set to Measurement and verification ([source](https://pachama.com/))
 - **2026-10-15** — News: Pachama: We’re thrilled to share that Pachama is joining the Carbon Direct family! Today we’re… ([source](https://www.linkedin.com/company/pachama/#post-8e7fdb5e4a92))
 - **2026-10-15** — Status Moderate → Active
 - **2026-04-19** — Status Suspect → Moderate

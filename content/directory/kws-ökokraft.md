@@ -7,7 +7,7 @@ url: "/directory/kws-ökokraft/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "KWS Ökokraft: biochar as a side business, Austria | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.oekokraft.at"
 company_country: "Austria"
 ---
@@ -16,6 +16,7 @@ company_country: "Austria"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Website</th><td><a href="https://www.oekokraft.at" target="_blank" rel="noopener">https://www.oekokraft.at</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
@@ -32,6 +33,7 @@ KWS Ökokraft GmbH is a small Austrian district-heating and electricity utility 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.oekokraft.at))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://www.biomasseverband.at/wp-content/uploads/Holzenergiepreis2023SiegerHACKGUT.pdf))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.syncraft.at/en/references/ternitz/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.syncraft.at/en/references/ternitz/))

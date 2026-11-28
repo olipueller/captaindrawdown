@@ -7,7 +7,7 @@ url: "/directory/cdrterra/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "CDRterra: CDR enabling technology, Germany | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_url: "https://cdrterra.de/en/"
 company_linkedin: "https://www.linkedin.com/company/cdrterra/"
 company_country: "Germany"
@@ -17,7 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation, BECCS, Biochar, Enhanced Weathering, DAC</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://cdrterra.de/en/" target="_blank" rel="noopener">https://cdrterra.de/en/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cdrterra/" target="_blank" rel="noopener">cdrterra</a></td></tr>
@@ -36,6 +36,10 @@ CDRterra is a German federal research funding program (BMFTR, formerly BMBF) lau
 
 ## History
 
+- **2026-11-28** — Method set to Research and field building ([source](https://cdrterra.de/en/))
+- **2026-11-25** — News: SAFE-CO2 - CDRterra ([source](https://cdrterra.de/consortia/safe-co2/))
+- **2026-11-20** — News: Carbon Cascadia – The Carbon Dioxide Removal Game | Think Negative Pavilion | Blue Zone Pavilion... ([source](https://www.linkedin.com/feed/update/urn:li:share:7529461047737565184/))
+- **2026-11-20** — News: CDRterra: COP31: CO2-Entnahme wird zum Verhandlungsthema CO2-Entnahmen könnten erstmals... ([source](https://www.linkedin.com/company/cdrterra/#post-697bec58b5ee))
 - **2026-11-17** — News: Wie die EU dauerhafte CO2-Entnahme zertifiziert - CDRterra ([source](https://cdrterra.de/news/wie-die-eu-dauerhafte-co%e2%82%82-entnahme-zertifiziert/))
 - **2026-11-12** — News: Parlamentarisches Frühstück im Bundestag | CDRterra ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7526608245356953603/))
 - **2026-11-11** — News: #cdrterra #climateaction #carbondioxideremoval | CDRterra ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7526203394231844864/))
@@ -62,10 +66,6 @@ CDRterra is a German federal research funding program (BMFTR, formerly BMBF) lau
 - **2026-08-07** — News: CDRterra: New paper out: “Combining biochar and basanite rock powder enhances carbon dioxide… ([source](https://www.linkedin.com/company/cdrterra/#post-e4f2b8d926b2))
 - **2026-08-07** — News: CDRterra: How can different CDR approaches be combined effectively? A study from our Phase 1… ([source](https://www.linkedin.com/company/cdrterra/#post-ca3322893d5a))
 - **2026-08-06** — News: Frontiers | Combining biochar and basanite rock powder enhances carbon dioxide removal by carbonate ([source](https://www.linkedin.com/feed/update/urn:li:share:7490701047317815296/))
-- **2026-07-28** — News: Meet CDRterra scientists: Anikendra Das and Finn Haberkost for RESET | CDRterra ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7487814957787418625/))
-- **2026-07-24** — News: CDRterra: How can carbon dioxide removal (CDR) policies be designed to be not only effective, but… ([source](https://www.linkedin.com/company/cdrterra/#post-144aab44c262))
-- **2026-07-24** — News: CDRterra: Wie viel Platz braucht CO2-Entnahme eigentlich – und was bedeutet das für die Landnutzung ([source](https://www.linkedin.com/company/cdrterra/#post-82798dbe8556))
-- **2026-07-02** — News: CDR: POLICIES AND ETHICS | CDRterra ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7478387791521959936/))
 
 ---
 

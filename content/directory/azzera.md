@@ -7,7 +7,7 @@ url: "/directory/azzera/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Azzera: CDR enabling technology, Switzerland | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://azzera.com"
 company_linkedin: "https://www.linkedin.com/company/azzera/"
 company_country: "Switzerland"
@@ -16,7 +16,7 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://azzera.com" target="_blank" rel="noopener">https://azzera.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/azzera/" target="_blank" rel="noopener">azzera</a></td></tr>
@@ -35,6 +35,7 @@ Azzera is a carbon offset marketplace and aviation compliance services provider,
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://azzera.com))
 - **2026-11-15** — Status Moderate → Active
 - **2026-11-10** — News: Azzera: The 2025 CORSIA Sector’s Growth Factor is out. Here is what airlines need to know. On 31... ([source](https://www.linkedin.com/company/azzera/#post-8369fb09279d))
 - **2026-06-15** — Status Active → Moderate

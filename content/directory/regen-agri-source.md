@@ -7,7 +7,7 @@ url: "/directory/regen-agri-source/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Regen Agri-Source: biochar as a side business, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.ragris.com/"
 company_country: "United States"
 ---
@@ -15,6 +15,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.ragris.com/" target="_blank" rel="noopener">https://www.ragris.com/</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
@@ -31,6 +32,7 @@ Regen Agri-Source is a small Missouri-based agricultural retailer in Stover, MO 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar products ([source](https://www.ragris.com/))
 - **2026-09-15** — Status Suspect → Likely Dead ([source](https://www.ragris.com/))
 - **2026-05-01** — Status Active → Suspect ([source](https://www.ragris.com/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.ragris.com/))

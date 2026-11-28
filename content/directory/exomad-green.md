@@ -7,7 +7,7 @@ url: "/directory/exomad-green/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Exomad Green: biochar division, Bolivia | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.exomadgreen.com/"
 company_linkedin: "https://www.linkedin.com/company/exomadgreen/"
 company_country: "Bolivia"
@@ -16,6 +16,7 @@ company_country: "Bolivia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Bolivia</td></tr>
   <tr><th>Website</th><td><a href="https://www.exomadgreen.com/" target="_blank" rel="noopener">https://www.exomadgreen.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/exomadgreen/" target="_blank" rel="noopener">exomadgreen</a></td></tr>
@@ -47,6 +48,9 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.exomadgreen.com/))
+- **2026-11-27** — News: 1M Biochar CORCs | Puro.earth ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7532050615749787648/))
+- **2026-11-27** — News: What it takes to deliver: Exomad Green on 1 million biochar CORCs ([source](https://puro.earth/insights/post/what-it-takes-to-deliver-exomad-green-on-1-million-biochar-corcs))
 - **2026-11-01** — News: Exomad Green and Carbonfuture announced an expansion of their partnership. According to the… ([source](https://www.carbonfuture.earth/magazine/exomad-green-and-carbonfuture-expand-long-term-supply-as-buyers-prioritize-proven-delivery))
 - **2026-10-15** — News: Biochar Production Equipment: Puro.earth & Isomtric Vetted ([source](https://www.bestongroup.com/biochar-production-equipment/))
 - **2026-10-13** — News: Top 15 Companies in Global Biochar Market Trends, Share, Size ([source](https://www.sphericalinsights.com/blogs/top-15-companies-in-global-biochar-market-2026-2035-expert-view-by-spherical-insights))
@@ -74,9 +78,6 @@ Independently verified by carbon-credit registries:
 - **2026-07-27** — News: Tierra Prieta: Latin America Gets A New Carbon Removal Investment Roadmap Carbon Business… ([source](https://www.linkedin.com/company/tierra-prieta/#post-c00fd4911a62))
 - **2026-06-24** — News: #climateweeknyc #carbonremoval #cdr #corcs #newyork #purocdrsummit | Puro.earth ([source](https://www.linkedin.com/feed/update/urn:li:share:7473721490056609793/))
 - **2026-05-22** — News: Senken | Senken Signs Multi-Year Offtake for Tech- and Nature-Based Carbon Removal with Lufthansa… ([source](https://www.finanzwire.com/press-release/senken-etr-senken-signs-multi-year-offtake-for-tech-and-nature-based-carbon-removal-with-lufthansa-group-europes-largest-airline-QwmoFEP258J))
-- **2026-05-02** — News: Exomad Green and Supercritical taped a 10-min podcast announcing a 3-year, up-to-500k-tonne biochar ([source](https://x.com/CaptainDrawdown/status/2050590646575006137))
-- **2026-04-20** — News: Exomad Green, Supercritical Sign 500,000-Ton Biochar Carbon Removal Agreement - ESG Today ([source](https://www.esgtoday.com/exomad-green-supercritical-sign-500000-ton-biochar-carbon-removal-agreement/))
-- **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://www.exomadgreen.com/))
 
 ---
 

@@ -7,7 +7,7 @@ url: "/directory/urjanovac/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "UrjanovaC: direct air capture company, India | Captain Drawdown"
-lastmod: "2026-10-09"
+lastmod: "2026-11-28"
 company_url: "https://www.urjanovac.com/"
 company_linkedin: "https://www.linkedin.com/company/urjanovac-pvt-ltd/"
 company_country: "India"
@@ -17,7 +17,7 @@ company_country: "India"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Other/Undisclosed)</td></tr>
+  <tr><th>Method</th><td>Liquid solvent<br><small>Air contacts a liquid (hydroxide or amino-acid solution) that binds CO2; heat regenerates the liquid.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://www.urjanovac.com/" target="_blank" rel="noopener">https://www.urjanovac.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/urjanovac-pvt-ltd/" target="_blank" rel="noopener">urjanovac-pvt-ltd</a></td></tr>
@@ -36,6 +36,7 @@ UrjanovaC is a Mumbai-based climate-tech startup founded in 2023 by IIT Bombay p
 
 ## History
 
+- **2026-11-28** — Method set to Liquid solvent ([source](https://www.urjanovac.com/))
 - **2026-10-09** — News: UrjanovaC: #INDIA × #JAPAN : #CARBON_MARKETS GOT A BIG BOOST! India and Japan have… ([source](https://www.linkedin.com/company/urjanovac-pvt-ltd/#post-671d73b2ef6d))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://dst.gov.in/newly-developed-resilient-cost-effective-carbon-capture-technology-represents-significant))
 - **2026-04-18** — Classified as Mineralization, supplier, 🟢 Active ([source](https://in.linkedin.com/company/urjanovac-pvt-ltd))

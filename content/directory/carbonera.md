@@ -7,7 +7,7 @@ url: "/directory/carbonera/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Carbonera: CDR enabling technology, Spain | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://carbonera.vc/"
 company_country: "Spain"
 ---
@@ -15,6 +15,7 @@ company_country: "Spain"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Website</th><td><a href="https://carbonera.vc/" target="_blank" rel="noopener">https://carbonera.vc/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -29,6 +30,8 @@ Carbonera (carbonera.vc) describes itself as an investor set up to back innovato
 
 ## History
 
+- **2026-11-28** — Method set to Finance and investment ([source](https://carbonera.vc/))
+- **2026-11-20** — News: Carbonera, Inc.: This will help several of our well-plugging clients monetize their investments... ([source](https://www.linkedin.com/company/carboneraexchange2023/#post-88276c991f38))
 - **2026-11-16** — Status Suspect → Moderate
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟠 Suspect ([source](https://carbonera.vc/))
 - **2026-11-16** — Classified as Enabling Tech, review needed, 🟡 Moderate

@@ -7,7 +7,7 @@ url: "/directory/metalplant/"
 pathway: "Enhanced Weathering"
 liveliness: "🟠 Suspect"
 seo_title: "Metalplant: enhanced weathering company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://metalplant.com/"
 company_linkedin: "https://www.linkedin.com/company/phytomining/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://metalplant.com/" target="_blank" rel="noopener">https://metalplant.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/phytomining/" target="_blank" rel="noopener">phytomining</a></td></tr>
@@ -35,6 +35,7 @@ Metalplant is a US-domiciled startup with field operations in northern Albania t
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://metalplant.com/))
 - **2026-11-15** — Status Active → Suspect ([source](https://metalplant.com/))
 - **2026-09-15** — Status Suspect → Active ([source](https://metalplant.com/))
 - **2026-07-15** — Status Moderate → Suspect ([source](https://metalplant.com/))

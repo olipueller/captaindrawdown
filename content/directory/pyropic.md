@@ -7,7 +7,7 @@ url: "/directory/pyropic/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Pyropic: biochar company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://pyropic.com"
 company_country: "United States"
 ---
@@ -15,7 +15,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://pyropic.com" target="_blank" rel="noopener">https://pyropic.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -32,6 +32,7 @@ Pyropic is a US-based pure-play biochar company that deploys integrated, turn-ke
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://pyropic.com))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://pyropic.com/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/pyropic))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/pyropic))

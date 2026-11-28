@@ -7,7 +7,7 @@ url: "/directory/kanadevia/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Kanadevia: BECCS as a side business, Japan | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.kanadevia.com/english/"
 company_linkedin: "https://www.linkedin.com/company/kanadevia/"
 company_country: "Japan"
@@ -17,7 +17,7 @@ company_country: "Japan"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Capture technology and project development<br><small>Supplies capture equipment for biogenic sources or develops BECCS projects without owning the plant.</small></td></tr>
   <tr><th>Country</th><td>Japan</td></tr>
   <tr><th>Website</th><td><a href="https://www.kanadevia.com/english/" target="_blank" rel="noopener">https://www.kanadevia.com/english/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/kanadevia/" target="_blank" rel="noopener">kanadevia</a></td></tr>
@@ -36,6 +36,7 @@ Through its Swiss subsidiary Kanadevia Inova, it supplies amine-scrubbing carbon
 
 ## History
 
+- **2026-11-28** — Method set to Capture technology and project development ([source](https://www.kanadevia.com/english/))
 - **2026-09-15** — News: Kanadevia Inova strengthens Northern European biogas platform with BioValue acquisition - Europe ([source](https://www.europesays.com/europe/138473/))
 - **2026-09-15** — Status Moderate → Active
 - **2026-09-01** — News: Kanadevia Inova: We competed on a landfill tender with a Waste-to-X solution, and we won on price.… ([source](https://www.linkedin.com/company/kanadevia-inova/#post-8750bb8ab464))

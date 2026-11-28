@@ -7,7 +7,7 @@ url: "/directory/jeevan-climate-solutions/"
 pathway: "DAC"
 liveliness: "🟠 Suspect"
 seo_title: "Jeevan Climate Solutions: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://jeevanclimate.com/"
 company_country: "United States"
 ---
@@ -16,7 +16,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://jeevanclimate.com/" target="_blank" rel="noopener">https://jeevanclimate.com/</a></td></tr>
   <tr><th>Status</th><td>Suspect (score: 40/100)</td></tr>
@@ -33,6 +33,7 @@ Jeevan Climate Solutions (also operating as Jeevan Technology) is a U.S. DAC sta
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://jeevanclimate.com/))
 - **2026-06-15** — Status Moderate → Suspect ([source](https://startup-seeker.com/company/jeevanclimate~com))
 - **2026-05-01** — Status Active → Moderate ([source](https://startup-seeker.com/company/jeevanclimate~com))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://jeevanclimate.com/news))

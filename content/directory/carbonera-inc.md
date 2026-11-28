@@ -7,7 +7,7 @@ url: "/directory/carbonera-inc/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Carbonera, Inc.: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://carboneraexchange.com/"
 company_linkedin: "https://www.linkedin.com/company/carboneraexchange2023/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://carboneraexchange.com/" target="_blank" rel="noopener">https://carboneraexchange.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carboneraexchange2023/" target="_blank" rel="noopener">carboneraexchange2023</a></td></tr>
@@ -35,6 +35,7 @@ Carbonera eXchange is a small US-based online marketplace platform for buying an
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://carboneraexchange.com/))
 - **2026-10-15** — Status Active → Moderate
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://carboneraexchange.com/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/carbonera))

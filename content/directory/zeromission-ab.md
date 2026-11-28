@@ -7,7 +7,7 @@ url: "/directory/zeromission-ab/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "ZeroMission AB: CDR enabling technology, Sweden | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://zeromission.se/"
 company_linkedin: "https://www.linkedin.com/company/zeromission-ab/"
 company_country: "Sweden"
@@ -17,7 +17,7 @@ company_country: "Sweden"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation, Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://zeromission.se/" target="_blank" rel="noopener">https://zeromission.se/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/zeromission-ab/" target="_blank" rel="noopener">zeromission-ab</a></td></tr>
@@ -36,6 +36,7 @@ ZeroMission AB is a Stockholm-based climate strategy consultancy and carbon cred
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://zeromission.se/))
 - **2026-08-21** — News: ZeroMission AB: New quality milestone for Plan Vivo on the voluntary carbon market Plan Vivo , a… ([source](https://www.linkedin.com/company/zeromission-ab/#post-9de7ac65cb33))
 - **2026-08-14** — News: ZeroMission AB: Historiskt genombrott för klimatfinansiering då ZeroMission var på plats i Zürich ([source](https://www.linkedin.com/company/zeromission-ab/#post-22104a233d8f))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://zeromission.se/en/))

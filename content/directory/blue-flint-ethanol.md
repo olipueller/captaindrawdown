@@ -7,7 +7,7 @@ url: "/directory/blue-flint-ethanol/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Blue Flint Ethanol: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://harvestonelcp.com/fccp-blue-flint-19634"
 company_linkedin: "https://www.linkedin.com/company/harvestonelcp/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Fermentation CO2 with storage<br><small>Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://harvestonelcp.com/fccp-blue-flint-19634" target="_blank" rel="noopener">https://harvestonelcp.com/fccp-blue-flint-19634</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/harvestonelcp/" target="_blank" rel="noopener">harvestonelcp</a></td></tr>
@@ -34,6 +35,7 @@ Blue Flint Ethanol is a corn ethanol biorefinery near Underwood, North Dakota, o
 
 ## History
 
+- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://harvestonelcp.com/fccp-blue-flint-19634))
 - **2026-11-05** — News: Blue Flint Ethanol: The Andersons announced today that it has entered into a definitive agreement… ([source](https://www.linkedin.com/company/harvestonelcp/#post-63334eebea2f))
 - **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://www.businesswire.com/news/home/20240905948295/en/Harvestone-Low-Carbon-Partners-and-Bank-of-America-Close-205-Million-Carbon-Capture-and-Sequestration-Tax-Equity-Financing))
 - **2026-04-19** — Merged a duplicate entry: Harvestone

@@ -7,7 +7,7 @@ url: "/directory/gigadac/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "GigaDAC: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.gigadac.org/"
 company_linkedin: "https://www.linkedin.com/company/gigadac/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Liquid solvent<br><small>Air contacts a liquid (hydroxide or amino-acid solution) that binds CO2; heat regenerates the liquid.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.gigadac.org/" target="_blank" rel="noopener">https://www.gigadac.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/gigadac/" target="_blank" rel="noopener">gigadac</a></td></tr>
@@ -35,6 +35,7 @@ GigaDAC (legal name Victory Over Carbon Inc.) is a Houston-based direct air capt
 
 ## History
 
+- **2026-11-28** — Method set to Liquid solvent ([source](https://www.gigadac.org/))
 - **2026-09-15** — Status Moderate → Active
 - **2026-08-31** — News: GigaDAC/Victory Over Carbon: 700–1,000 tons of CO2 removal per year, per system. Third-party… ([source](https://www.linkedin.com/company/gigadac/#post-7d69bb9e5d10))
 - **2026-05-01** — Status Active → Moderate

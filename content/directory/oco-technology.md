@@ -7,7 +7,7 @@ url: "/directory/oco-technology/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "O.C.O Technology: mineralization division, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-02"
+lastmod: "2026-11-28"
 company_url: "https://oco.co.uk/"
 company_linkedin: "https://www.linkedin.com/company/o-c-o-technology-ltd/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
   <tr><th>Secondary pathways</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>Mineralization (Other)</td></tr>
+  <tr><th>Method</th><td>Carbonation of waste and tailings<br><small>Reacts CO2 with industrial residues, slags, ashes or mine tailings in a plant or heap.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://oco.co.uk/" target="_blank" rel="noopener">https://oco.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/o-c-o-technology-ltd/" target="_blank" rel="noopener">o-c-o-technology-ltd</a></td></tr>
@@ -49,6 +49,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://oco.co.uk/))
 - **2026-11-02** — News: O.C.O Technology: This week at the Waste Expo Australia in Melbourne, O.C.O and City Circle Group… ([source](https://www.linkedin.com/company/o-c-o-technology-ltd/#post-2a5b7b56df06))
 - **2026-09-19** — News: Leeds Production Facility - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/leeds-production-facility/))
 - **2026-08-07** — News: O.C.O Technology: What if industrial waste and captured CO2 could become a valuable resource for… ([source](https://www.linkedin.com/company/o-c-o-technology-ltd/#post-3d55eb14ffe5))

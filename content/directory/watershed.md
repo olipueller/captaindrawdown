@@ -7,7 +7,7 @@ url: "/directory/watershed/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Watershed: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-29"
+lastmod: "2026-11-28"
 company_url: "https://watershed.com/"
 company_linkedin: "https://www.linkedin.com/company/watershedclimate/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://watershed.com/" target="_blank" rel="noopener">https://watershed.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/watershedclimate/" target="_blank" rel="noopener">watershedclimate</a></td></tr>
@@ -39,6 +39,8 @@ Watershed is an enterprise sustainability software platform that helps companies
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://watershed.com/))
+- **2026-11-23** — News: Field testing of floating mat systems for grass cultivation and biochar generation under variable... ([source](https://doi.org/10.1186/s12302-026-01577-4))
 - **2026-10-29** — News: Scaling carbon removal starts long before a single ton goes underground. Scott Litzelman from Fro ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7521372109206626304/))
 - **2026-10-26** — News: US Biochar Coalition (USBC): For biochar to scale to gigaton impact, one of the hardest leaps is ([source](https://www.linkedin.com/company/u-s-biochar-coalition/#post-fe43dee1f7c8))
 - **2026-10-12** — News: Assessing the potential and cost of enhanced rock weathering in China ([source](https://doi.org/10.1038/s43247-026-04136-0))
@@ -67,8 +69,6 @@ Watershed is an enterprise sustainability software platform that helps companies
 - **2026-05-25** — News: Trees work, but they cap out fast. Limited land, fire risk, and carbon that returns to the air in… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mmndtpxfi62y))
 - **2026-04-25** — News: @remineralize Watershed-scale MRV with seasonal predictability finally gives us the empirical… ([source](https://x.com/makinggovq/status/2048007575560404995))
 - **2026-04-24** — News: A Watershed Reveals Carbon Removal, Soil Buffering, and Metal Stabilization ([source](https://remineralize.org/2026/04/a-watershed-reveals-carbon-removal-soil-buffering-and-metal-stabilization/))
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://watershed.com/platform/marketplace))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

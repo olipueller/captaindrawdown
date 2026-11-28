@@ -7,7 +7,7 @@ url: "/directory/dark-earth-carbon/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Dark Earth Carbon: biochar company, Tanzania | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.darkearthcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/dark-earth-carbon/"
 company_country: "Tanzania"
@@ -16,6 +16,7 @@ company_country: "Tanzania"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Tanzania</td></tr>
   <tr><th>Website</th><td><a href="https://www.darkearthcarbon.com/" target="_blank" rel="noopener">https://www.darkearthcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/dark-earth-carbon/" target="_blank" rel="noopener">dark-earth-carbon</a></td></tr>
@@ -43,6 +44,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.darkearthcarbon.com/))
 - **2026-10-21** — News: Dark Earth Carbon: Biochar + compost produced maize yields 4.6–6.6× higher than an unamended… ([source](https://www.linkedin.com/company/dark-earth-carbon/#post-18454328f148))
 - **2026-09-06** — News: Dark Earth Carbon: Biochar + compost produced maize yields 4.6â6.6Ã higher than an unamended… ([source](https://www.linkedin.com/company/dark-earth-carbon/#post-65347d628454))
 - **2026-08-01** — News: Dark Earth Carbon: Biochar + compost produced maize yields 4.6–6.6× higher than an unamended… ([source](https://www.linkedin.com/company/dark-earth-carbon/#post-aa48b5fe57e4))

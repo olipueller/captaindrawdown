@@ -7,7 +7,7 @@ url: "/directory/vital-chemical/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Vital Chemical: biochar as a side business, Australia | Captain Drawdown"
-lastmod: "2026-11-11"
+lastmod: "2026-11-28"
 company_url: "https://vitalindustries.com.au/"
 company_linkedin: "https://www.linkedin.com/company/vitalchemical/"
 company_country: "Australia"
@@ -16,6 +16,7 @@ company_country: "Australia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://vitalindustries.com.au/" target="_blank" rel="noopener">https://vitalindustries.com.au/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/vitalchemical/" target="_blank" rel="noopener">vitalchemical</a></td></tr>
@@ -34,6 +35,7 @@ Vital Chemical is a ~50-year-old Australian environmental products manufacturer 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar products ([source](https://vitalindustries.com.au/))
 - **2026-11-11** — News: Environmental life cycle assessment of forestry biochar for low-carbon concrete: influence of... ([source](https://doi.org/10.1007/s11356-026-38335-1))
 - **2026-07-31** — News: Vital Chemical: Vital Chemical has released its Sustainability Impact Report for VE Geo-Loc Made by ([source](https://www.linkedin.com/company/vitalchemical/#post-0a0307de76b8))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://vitalindustries.com.au/products/vital-biochar/))

@@ -7,7 +7,7 @@ url: "/directory/amata-green-consulting-sl-amata-green/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Amata Green Consulting, SL (Amata Green): biochar company, Spain | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.amatagreen.com/"
 company_linkedin: "https://www.linkedin.com/company/amata-green-llc/"
 company_country: "Spain"
@@ -16,7 +16,7 @@ company_country: "Spain"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Website</th><td><a href="https://www.amatagreen.com/" target="_blank" rel="noopener">https://www.amatagreen.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/amata-green-llc/" target="_blank" rel="noopener">amata-green-llc</a></td></tr>
@@ -35,6 +35,7 @@ Amata Green is a Spain-based biochar startup planning a production facility in J
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.amatagreen.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.amatagreen.com/))
 - **2026-04-19** — Status Suspect → Moderate
 - **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://www.amatagreen.com/blog/amata-green-secures-spot-in-air-miners-launchpad))

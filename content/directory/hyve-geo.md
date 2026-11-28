@@ -7,7 +7,7 @@ url: "/directory/hyve-geo/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Hyve Geo: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.hyvegeo.com/"
 company_linkedin: "https://www.linkedin.com/company/hyvegeo/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.hyvegeo.com/" target="_blank" rel="noopener">https://www.hyvegeo.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/hyvegeo/" target="_blank" rel="noopener">hyvegeo</a></td></tr>
@@ -36,6 +36,7 @@ HyveGeo is a climate-tech startup with operations in Cambridge, England and Abu 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.hyvegeo.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.cnn.com/2025/03/30/business/hyvegeo-green-desert-microalgae-charcoal-spc))
 - **2026-04-19** — Merged a duplicate entry: HyveGeo
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://hyvegeo.com/))

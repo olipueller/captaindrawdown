@@ -7,7 +7,7 @@ url: "/directory/renewables-plus/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Renewables Plus: biochar as a side business, Malaysia | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.renewablesplus.com/"
 company_linkedin: "https://www.linkedin.com/company/renewables-plus/"
 company_country: "Malaysia"
@@ -17,6 +17,7 @@ company_country: "Malaysia"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Malaysia</td></tr>
   <tr><th>Website</th><td><a href="https://www.renewablesplus.com/" target="_blank" rel="noopener">https://www.renewablesplus.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/renewables-plus/" target="_blank" rel="noopener">renewables-plus</a></td></tr>
@@ -35,6 +36,7 @@ Renewables Plus Sdn Bhd (R+) is a Malaysian biomass gasification specialist and 
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.renewablesplus.com/))
 - **2026-09-15** — Status Likely Dead → Active ([source](https://www.greenstories.org.uk/anthology-for-cop27/solutions/biochar/))
 - **2026-06-15** — Status Active → Likely Dead ([source](https://www.greenstories.org.uk/anthology-for-cop27/solutions/biochar/))
 - **2026-05-01** — Status Likely Dead → Active ([source](https://www.greenstories.org.uk/anthology-for-cop27/solutions/biochar/))

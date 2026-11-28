@@ -7,7 +7,7 @@ url: "/directory/ankur-scientific/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Ankur Scientific: biochar as a side business, India | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.ankurscientific.com"
 company_linkedin: "https://www.linkedin.com/company/ankur-scientific-energy-technologies-pvt-ltd/"
 company_country: "India"
@@ -16,6 +16,7 @@ company_country: "India"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://www.ankurscientific.com" target="_blank" rel="noopener">https://www.ankurscientific.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ankur-scientific-energy-technologies-pvt-ltd/" target="_blank" rel="noopener">ankur-scientific-energy-technologies-pvt-ltd</a></td></tr>
@@ -34,6 +35,7 @@ Ankur Scientific Energy Technologies is a gasification and waste-to-energy equip
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.ankurscientific.com))
 - **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://ankurscientific.com/about.php))
 - **2026-11-16** — Added to the directory ([source](https://economictimes.indiatimes.com/small-biz/sustainability/from-biomass-to-biochar-ankur-scientifics-4-decade-journey-of-turning-waste-into-wealth/articleshow/135790506.cms))
 

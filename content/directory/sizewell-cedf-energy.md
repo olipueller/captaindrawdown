@@ -7,7 +7,7 @@ url: "/directory/sizewell-cedf-energy/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Sizewell C/EDF Energy: direct air capture as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-09-23"
+lastmod: "2026-11-28"
 company_url: "https://www.sizewellc.com/"
 company_linkedin: "https://www.linkedin.com/company/sizewellc/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Other/Undisclosed)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.sizewellc.com/" target="_blank" rel="noopener">https://www.sizewellc.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sizewellc/" target="_blank" rel="noopener">sizewellc</a></td></tr>
@@ -35,6 +35,7 @@ Sizewell C is a 3.2 GW nuclear power station project in Suffolk being developed 
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.sizewellc.com/))
 - **2026-09-23** — News: Sizewell C/EDF Energy: Up to 400 jobs are coming to Avonmouth as Sizewell C secures planning… ([source](https://www.linkedin.com/company/sizewellc/#post-e9a5c4469598))
 - **2026-04-19** — Classified as DAC, side business, 🟢 Active ([source](https://www.sizewellc.com/environment/net-zero/direct-air-capture/))
 - **2026-04-19** — Classified as DAC, division, 🟢 Active ([source](https://www.sizewellc.com/environment/net-zero/direct-air-capture/))

@@ -7,7 +7,7 @@ url: "/directory/clo-carbon-cymru/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Clo Carbon Cymru: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://clocarbon.cymru/"
 company_linkedin: "https://www.linkedin.com/company/clo-carbon-cymru/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://clocarbon.cymru/" target="_blank" rel="noopener">https://clocarbon.cymru/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/clo-carbon-cymru/" target="_blank" rel="noopener">clo-carbon-cymru</a></td></tr>
@@ -36,6 +36,7 @@ Clo Carbon Cymru Ltd is a Welsh CDR startup (incorporated 2021, based in Llandei
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://clocarbon.cymru/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://clocarbon.cymru/))
 - **2026-04-18** — Added to the directory ([source](https://clocarbon.cymru/))
 

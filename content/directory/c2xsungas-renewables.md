@@ -7,7 +7,7 @@ url: "/directory/c2xsungas-renewables/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "C2X/SunGas Renewables: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://sungasrenewables.com/"
 company_linkedin: "https://www.linkedin.com/company/sungas-renewables/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biomass to hydrogen or fuels with CCS<br><small>Gasifies or converts biomass into hydrogen or fuels and stores the CO2 of the process.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://sungasrenewables.com/" target="_blank" rel="noopener">https://sungasrenewables.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sungas-renewables/" target="_blank" rel="noopener">sungas-renewables</a></td></tr>
@@ -34,6 +35,7 @@ SunGas Renewables (headquartered in Houston, Texas, and majority-owned by C2X Lt
 
 ## History
 
+- **2026-11-28** — Method set to Biomass to hydrogen or fuels with CCS ([source](https://sungasrenewables.com/))
 - **2026-11-15** — Status Suspect → Active ([source](https://sungasrenewables.com/carbo-direct-and-c2x-announce-collaboration-on-pioneering-forestry-residue-to-biofuel-project/))
 - **2026-10-15** — Status Active → Suspect ([source](https://sungasrenewables.com/carbo-direct-and-c2x-announce-collaboration-on-pioneering-forestry-residue-to-biofuel-project/))
 - **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://sungasrenewables.com/c2x-to-deliver-3-6-million-metric-tons-of-carbon-removal-to-microsoft-over-12-years/))

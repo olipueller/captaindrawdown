@@ -7,7 +7,7 @@ url: "/directory/viridor/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Viridor: BECCS as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.viridor.co.uk/"
 company_linkedin: "https://www.linkedin.com/company/viridor/"
 company_country: "United Kingdom"
@@ -16,6 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Waste-to-energy with CCS<br><small>Captures CO2 at waste incinerators; the biogenic share counts as removal.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.viridor.co.uk/" target="_blank" rel="noopener">https://www.viridor.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/viridor/" target="_blank" rel="noopener">viridor</a></td></tr>
@@ -34,6 +35,7 @@ Viridor is a UK resource recovery and recycling company (majority-owned by KKR) 
 
 ## History
 
+- **2026-11-28** — Method set to Waste-to-energy with CCS ([source](https://www.viridor.co.uk/))
 - **2026-09-15** — Status Likely Dead → Active ([source](https://energy-oil-gas.com/news/viridors-vision-is-to-be-the-uks-leading-innovator-of-resource-recovery-and-recycling-transforming-waste-for-a-climate-positive-future/))
 - **2026-09-02** — News: Viridor: The UK ETS Authority has confirmed that the UK Emissions Trading Scheme will not be… ([source](https://www.linkedin.com/company/viridor/#post-f892416384a5))
 - **2026-08-26** — News: Viridor: Data centres need power fast, but a conventional grid connection can take up to 12 years… ([source](https://www.linkedin.com/company/viridor/#post-00453db423f0))

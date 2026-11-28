@@ -4,10 +4,10 @@ layout: "single"
 type: "directory"
 description: "It ships liquefied CO2 through a terminal at Port Esbjerg and injects it into the depleted Nini oil field, about 1,800 m below the Danish North Sea seabed."
 url: "/directory/ineos-greensand/"
-pathway: "BECCS"
+pathway: "Enabling Tech"
 liveliness: "🟢 Active"
-seo_title: "INEOS Greensand: BECCS as a side business, Denmark | Captain Drawdown"
-lastmod: "2026-11-16"
+seo_title: "INEOS Greensand: CDR enabling technology, Denmark | Captain Drawdown"
+lastmod: "2026-11-28"
 company_url: "https://www.ineos.com/businesses/ineos-energy/"
 company_linkedin: "https://www.linkedin.com/company/ineos/"
 company_country: "Denmark"
@@ -15,9 +15,9 @@ company_country: "Denmark"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>CO2 transport and storage<br><small>Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Website</th><td><a href="https://www.ineos.com/businesses/ineos-energy/" target="_blank" rel="noopener">https://www.ineos.com/businesses/ineos-energy/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ineos/" target="_blank" rel="noopener">ineos</a></td></tr>
@@ -36,6 +36,7 @@ INEOS Greensand is an offshore CO2 storage project in the Danish North Sea. INEO
 
 ## History
 
+- **2026-11-28** — Pathway changed from BECCS to Enabling Tech; Method set to CO2 transport and storage ([source](https://www.ineos.com/businesses/ineos-energy/))
 - **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://www.ineos.com/news/shared-news/ineos-opens-the-first-full-scale-co%E2%82%82-storage-site-in-the-eu/))
 - **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/biocirc/#post-554bbe27b3e1))
 

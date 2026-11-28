@@ -7,7 +7,7 @@ url: "/directory/carbon-curve-intelligence/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Carbon Curve Intelligence: CDR enabling technology, Canada | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://intelligence.carboncurve.co"
 company_country: "Canada"
 ---
@@ -15,6 +15,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Software and data<br><small>Software, data or analytics for the removal market that is not MRV.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://intelligence.carboncurve.co" target="_blank" rel="noopener">https://intelligence.carboncurve.co</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -31,29 +32,36 @@ Carbon Curve Intelligence is a carbon removal market-intelligence platform launc
 
 ## History
 
-- **2026-11-19** — News: National standing offers for carbon dioxide removal credits ([source](https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/national-standing-offers-for-carbon-dioxide-removal-credits.html))
-- **2026-11-19** — News: Colorado Gains Sole Authority to Approve Underground Carbon Storage Projects → Policy ([source](https://news.sustainability-directory.com/policy/colorado-gains-sole-authority-to-approve-underground-carbon-storage-projects))
-- **2026-11-19** — News: The European Commission presented its Carbon Removals Expert Group with draft provisions for an... ([source](https://circularwire.com/articles/eight-developers-shape-eu-methodology-for-enhanced-rock-weathering))
-- **2026-11-18** — News: VEAS wastewater treatment plant BECCS value chain — BECCS ([source](https://www.inheritcs.com/insight/what-is-a-carbon-removal-credit))
-- **2026-11-18** — News: CBI and Boomitra Bring Carbon Footprint Insights and Voluntary Soil Carbon Removal to Everyday... ([source](https://boomitra.com/cbi-and-boomitra))
-- **2026-11-18** — News: Commission invites public to shape new carbon storage certification for buildings ([source](https://climate.ec.europa.eu/news-other-reads/news/commission-invites-public-shape-new-carbon-storage-certification-buildings-2026-11-18_en))
-- **2026-11-18** — News: Europe’s Net-Zero Pledges Face €68 Billion Annual Carbon Removal Bill ([source](https://foundernews.eu/europes-net-zero-pledges-face-e68-billion-annual-carbon-removal-bill))
-- **2026-11-18** — News: Terradot Spain enhanced rock weathering project — Other emerging ([source](https://circularwire.com/articles/terradot-deploys-enhanced-rock-weathering-in-spain))
-- **2026-11-18** — News: North Kalimantan blue carbon project — Other emerging ([source](https://en.antaranews.com/news/443343/indonesia-launches-three-blue-carbon-projects-at-cop31))
-- **2026-11-17** — News: Enhancing the Marine Carbonate System for Durable CDR — a Q&A with YCNCC s Noah Planavsky and... ([source](https://naturalcarboncapture.yale.edu/posts/2026-11-02-enhancing-the-marine-carbonate-system-for-durable-cdr-a-qa-with-ycnccs-noah))
-- **2026-11-17** — News: Individuals Retire 344 Tonnes of Carbon Removal in Platform's First Year ([source](https://circularwire.com/articles/individuals-retire-344-tonnes-of-carbon-removal-in-platform-s-first-year))
-- **2026-11-17** — News: Open-Access Toolkit Launched to Evaluate Nations Carbon Removal Capacity ([source](https://carbontier.de/open-access-toolkit-launched-to-evaluate-nations-carbon-removal-capacity))
-- **2026-11-17** — News: Enhanced Rock Weathering: Can Rock Dust on Farms Remove CO2? ([source](https://scibeat.com/articles/rock-dust-on-farmland-could-pull-billions-of-tons-of-co2-but-the-money-is-ahead))
-- **2026-11-17** — News: COP31: Carbon removal gains ground as concerns grow over climate overshoot ([source](https://www.carboncopy.info/is-the-world-preparing-to-live-with-climate-overshoot))
-- **2026-11-17** — News: Durable CDR purchases fall 74% in 2026 Q1-Q3 as Microsoft volumes drop ([source](https://www.carbon.fyi/news/c104b4ea))
-- **2026-11-17** — News: The afterburner that makes biomass power carbon-negative ([source](https://blog.sintef.com/energy/the-afterburner-that-makes-biomass-power-carbon-negative))
-- **2026-11-17** — News: Biochar Carbon Removal Project — Biochar ([source](https://environews.asia/indonesia-unveils-climate-partnership-offers-14-carbon-projects))
-- **2026-11-16** — News: Releaf Earth Iwuru biochar facility — Biochar ([source](https://news.sustainability-directory.com/innovation/industrial-biochar-plant-turns-agricultural-waste-into-stable-carbon-removal))
-- **2026-11-16** — News: Senken: Net-Zero Carbon Removals Could Cost European Companies €60B a Year ([source](https://onestopesg.com/esg-news/senken-carbon-removal-costs-europe-pace-of-change-2026-report))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://carboncurve.substack.com/p/introducing-carbon-curve-intelligence))
-- **2026-11-16** — Classified as Enabling Tech, review needed, 🟡 Moderate
-- **2026-11-16** — Added to the directory ([source](https://carbonherald.com/carbon-curve-intelligence-a-new-free-tool-that-tracks-the-cdr-sector/))
+- **2026-11-28** — Method set to Software and data ([source](https://intelligence.carboncurve.co))
+- **2026-11-28** — News: The Rock Paradox: New Studies Warn Enhanced Weathering May Undermine Crop Yields ([source](https://www.scitech.top/en/news/the-rock-paradox-new-studies-warn-enhanced-weathering-may-undermine-crop-yields))
+- **2026-11-28** — News: Only 1.2% of Contracted Carbon Removal Was Delivered in 2025 ([source](https://circularwire.com/articles/only-1-2-of-contracted-carbon-removal-was-delivered))
+- **2026-11-27** — News: What it takes to deliver: Exomad Green on 1 million biochar CORCs ([source](https://puro.earth/insights/post/what-it-takes-to-deliver-exomad-green-on-1-million-biochar-corcs))
+- **2026-11-27** — News: 1 million biochar CORCs issued ([source](https://puro.earth/insights/post/1-million-biochar-corcs-issued-and-what-comes-next))
+- **2026-11-27** — News: Evaluating Optimized Potentially Net-Negative Algal Systems and Biochar Production in Global Carbon ([source](https://www.sciltp.com/journals/gefr/articles/2611005720))
+- **2026-11-26** — News: Magnesium First Slows, Then Speeds Undersea Carbon Storage ([source](https://en.sedaily.com/business/2026/11/26/magnesium-first-slows-then-speeds-undersea-carbon-storage))
+- **2026-11-25** — News: State and Local Leaders’ Guide to Carbon Dioxide Removal Technology ([source](https://newdealleaders.org/news/state-and-local-leaders-guide-to-carbon-dioxide-removal-technology))
+- **2026-11-25** — News: [Korea Agriculture & Fisheries News] Wando County: Expectations grow for a 'sea pension' based on... ([source](https://kffnews.com/News/Section/articleView/5600))
+- **2026-11-25** — News: Singapore and Australia set rules for CO2 transfers ([source](https://sbr.com.sg/news/singapore-and-australia-set-rules-co2-transfers))
+- **2026-11-25** — News: Global Study Maps Basalt Potential for Carbon Removal ([source](https://scienmag.com/global-study-maps-basalt-potential-for-carbon-removal))
+- **2026-11-25** — News: 海洋の視点から二酸化炭素除去を評価する統一的枠組みを開発(A unified framework for carbon dioxide removal ([source](https://tiisys.com/blog/2026/11/25/post-214799))
+- **2026-11-25** — News: Global intercomparison of ocean-based geochemical carbon dioxide removal efficiencies ([source](https://vidshive.com/news/global-intercomparison-of-ocean-based-geochemical-carbon-dioxide-removal-efficiencies-nature))
+- **2026-11-25** — News: Carbon farming innovation and scale-up – Grant in European Union · closes 23 Sept 2027 · FreeTender ([source](https://freetender.net/tender/carbon-farming-innovation-and-scale-up-horizon-cl6-2027-02-climate-03))
+- **2026-11-24** — News: Datavault AI and Biochar Now connect insured carbon dioxide removal certificates with patented... ([source](https://www.news.de/pressemeldungen/860174590/pressemeldung-datavault-ai-und-biochar-now-verbinden-versicherte-co-entnahmezertifikate-mit-patentierter-tokenisierungstechnologie/1))
+- **2026-11-24** — News: Canada’s CDR sector needs C$2.2bn to hit 2030 target ([source](https://sustainableconstructionreview.com/2026/11/09/canadas-cdr-sector-needs-c2-2bn-to-hit-2030-target))
+- **2026-11-24** — News: How Stone-Based Carbon Removal Can Reduce Crop Growth ([source](https://hitechub.com/how-stone-based-carbon-removal-can-reduce-crop-growth))
+- **2026-11-24** — News: Enhanced Rock Weathering for Carbon Removal May Have a Crop Yield Limit ([source](https://www.valuedrivepost.com/blog/enhanced-rock-weathering-carbon-removal-crop-yield-limit))
+- **2026-11-23** — News: Cotierra (funding) — $3M ([source](https://algeriatech.news/cotierra-3m-biochar-commercial-scale-2026))
+- **2026-11-23** — News: National offers for carbon dioxide removal credits 2026 ([source](https://eawaz.com/local-news/national-carbon-dioxide-removal-credits))
+- **2026-11-23** — News: Enhanced Rock Weathering Shows Promise for Carbon Capture ([source](https://biblinkage.com/enhanced-rock-weathering-shows-promise-for-carbon-capture))
+- **2026-11-23** — News: Canada Opens Standing Offer for Carbon Removal Credits ([source](https://circularwire.com/articles/canada-opens-standing-offer-for-carbon-removal-credits-names-19-suppliers))
+- **2026-11-23** — News: Datavault AI Targets Carbon Credit Revenue With Biochar Deal ([source](https://www.mychesco.com/a/news/regional/datavault-ai-targets-carbon-credit-revenue-with-biochar-deal))
+- **2026-11-22** — News: The Treasury Board of Canada Secretariat announced the national master standing offer for CDR... ([source](https://tsnmedia.org/canada-cdr-standing-offers))
+- **2026-11-22** — News: Enhanced Rock Weathering Monitoring Services Market to Reach USD... ([source](https://www.panchit.com/blogs/144198/Enhanced-Rock-Weathering-Monitoring-Services-Market-to-Reach-USD-49))
+- **2026-11-22** — News: Стандарты ERW в ЕС: индустриализация удаления углерода ([source](https://ecowise.report/ru/news/eu-drafts-erw-standards-to-industrialize-geological-carbon-removal))
+- **2026-11-22** — News: The Canadian federal government announced a national carbon removal credit standing offer under... ([source](https://nglobenews.com/article/canada-carbon-dioxide-removal-credits-standing-offers-2026-11-19))
+- **2026-11-21** — News: Indonesia urges fair coastal gains in blue carbon trading push ([source](https://en.antaranews.com/news/443979/indonesia-urges-fair-coastal-gains-in-blue-carbon-trading-push))
+- **2026-11-21** — News: The Carbon at Risk measure for managing carbon removal risk and guiding portfolio construction ([source](https://www.lse.ac.uk/granthaminstitute/publication/the-carbon-at-risk-measure-for-managing-carbon-removal-risk-and-guiding-portfolio-construction))
+- **2026-11-21** — News: 캐나다, 세계 첫 탄소제거 크레딧 경쟁조달...19개 사업 구매대상 선정 ([source](https://www.impacton.net/news/articleView.html?idxno=30760))
 
 ---
 

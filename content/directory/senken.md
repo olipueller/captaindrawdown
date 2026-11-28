@@ -7,7 +7,7 @@ url: "/directory/senken/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Senken: CDR enabling technology, Germany | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.senken.io/"
 company_linkedin: "https://www.linkedin.com/company/senken/"
 company_country: "Germany"
@@ -16,7 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.senken.io/" target="_blank" rel="noopener">https://www.senken.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/senken/" target="_blank" rel="noopener">senken</a></td></tr>
@@ -35,6 +35,8 @@ Senken is a Berlin-based carbon credit procurement platform and marketplace that
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.senken.io/))
+- **2026-11-23** — News: Senken: Today Senken publishes Pace of Change 2026, the first edition of our annual Fortune 500... ([source](https://www.linkedin.com/company/senken/#post-411b34186ee1))
 - **2026-11-16** — News: Senken: Net-Zero Carbon Removals Could Cost European Companies €60B a Year ([source](https://onestopesg.com/esg-news/senken-carbon-removal-costs-europe-pace-of-change-2026-report))
 - **2026-11-16** — News: The Price of Zero: Europe’s Corporate Giants Face €60bn Annual Carbon Removal Bill, a Report by... ([source](https://www.emeoutlookmag.com/industry-insights/the-price-of-zero-europes-corporate-giants-face-e60bn-annual-carbon-removal-bill-a-report-by-senken-states))
 - **2026-11-16** — News: New Senken Report: The Largest European Companies Will Need $66B Annual CDR Investments For Net… ([source](https://carbonherald.com/new-senken-report-the-largest-european-companies-will-need-66b-annual-cdr-investments-for-net-zero/?utm_source=rss&utm_medium=rss&utm_campaign=new-senken-report-the-largest-european-companies-will-need-66b-annual-cdr-investments-for-net-zero))
@@ -63,8 +65,6 @@ Senken is a Berlin-based carbon credit procurement platform and marketplace that
 - **2026-08-07** — News: Welcome, senken! | Deutscher Verband für negative Emissionen e.V. (DVNE) ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7490262133469986816/))
 - **2026-08-06** — News: Senken: Senken is partnering with Envoria to bring high-quality carbon credits directly to… ([source](https://www.linkedin.com/company/senken/#post-00e8aee51158))
 - **2026-07-22** — News: Senken: Most corporate net zero targets are a press release with a date attached, or not? ISO just… ([source](https://www.linkedin.com/company/senken/#post-a0a72af1e879))
-- **2026-07-22** — News: Senken: "Can we still afford carbon removals in 2031?" Your board should be asking this question… ([source](https://www.linkedin.com/company/senken/#post-a539b38bd296))
-- **2026-06-10** — News: Wie Pflanzenkohle Landwirtschaft und Bauindustrie zusammenbringen kann | top agrar ([source](https://www.topagrar.com/energie/news/neues-geschaftsfeld-pflanzenkohle-a-20025927.html))
 
 ---
 

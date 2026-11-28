@@ -7,7 +7,7 @@ url: "/directory/tellus/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Tellus: biochar company, Brazil | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://tellusbiocarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/tellusbiocarbon/"
 company_country: "Brazil"
@@ -16,6 +16,7 @@ company_country: "Brazil"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Brazil</td></tr>
   <tr><th>Website</th><td><a href="https://tellusbiocarbon.com/" target="_blank" rel="noopener">https://tellusbiocarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/tellusbiocarbon/" target="_blank" rel="noopener">tellusbiocarbon</a></td></tr>
@@ -34,6 +35,7 @@ Tellus is a Brazilian climate-tech company transforming biomass residues into bi
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://tellusbiocarbon.com/))
 - **2026-08-15** — News: Tellus: Tellus is pleased to partner with Climeworks, a global leader in high-integrity carbon… ([source](https://www.linkedin.com/company/tellusbiocarbon/#post-d845015f5c01))
 - **2026-08-15** — Status Suspect → Active ([source](https://cdr30.org/member/tellus/))
 - **2026-05-01** — Status Moderate → Suspect ([source](https://cdr30.org/member/tellus/))

@@ -7,7 +7,7 @@ url: "/directory/antmind/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "AntMind: BECCS company, Canada | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.antmind.io/"
 company_linkedin: "https://www.linkedin.com/company/antmindenergy/"
 company_country: "Canada"
@@ -17,7 +17,7 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biomass to hydrogen or fuels with CCS<br><small>Gasifies or converts biomass into hydrogen or fuels and stores the CO2 of the process.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.antmind.io/" target="_blank" rel="noopener">https://www.antmind.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/antmindenergy/" target="_blank" rel="noopener">antmindenergy</a></td></tr>
@@ -36,6 +36,7 @@ AntMind is a Canadian startup developing a biomass gasification platform that co
 
 ## History
 
+- **2026-11-28** — Method set to Biomass to hydrogen or fuels with CCS ([source](https://www.antmind.io/))
 - **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.antmind.io/))
 - **2026-04-19** — Status Moderate → Active ([source](https://www.ibtimes.com/antmind-its-scalable-approach-carbon-negative-energy-forestry-waste-3788373))
 - **2026-04-19** — Classified as BECCS, supplier, 🟡 Moderate ([source](https://www.antmind.io/))

@@ -7,7 +7,7 @@ url: "/directory/carbon8-systems-limited/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Carbon8 Systems Limited: mineralization company, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbon8.co.uk/"
 company_linkedin: "https://www.linkedin.com/company/carbon8-systems-limited/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Carbonation of waste and tailings<br><small>Reacts CO2 with industrial residues, slags, ashes or mine tailings in a plant or heap.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbon8.co.uk/" target="_blank" rel="noopener">https://www.carbon8.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon8-systems-limited/" target="_blank" rel="noopener">carbon8-systems-limited</a></td></tr>
@@ -35,6 +35,7 @@ Carbon8 Systems was a UK-based CCUS/mineralization company spun out of the Unive
 
 ## History
 
+- **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://www.carbon8.co.uk/))
 - **2026-08-28** — News: Carbon8 Systems Limited: ð Carbon8: Accelerating Decarbonisation in Cement Weâre proud to… ([source](https://www.linkedin.com/company/carbon8-systems-limited/#post-4afb25b6b631))
 - **2026-08-15** — Status Moderate → Active
 - **2026-08-06** — News: Carbon8 Systems Limited: Carbon8: Accelerating Decarbonisation in Cement We’re proud to share… ([source](https://www.linkedin.com/company/carbon8-systems-limited/#post-95388ee9d5ac))

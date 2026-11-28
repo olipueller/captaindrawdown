@@ -7,7 +7,7 @@ url: "/directory/earth-foundries/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Earth Foundries: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.earthfoundriesinc.com/"
 company_linkedin: "https://www.linkedin.com/company/earth-foundries-inc/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.earthfoundriesinc.com/" target="_blank" rel="noopener">https://www.earthfoundriesinc.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/earth-foundries-inc/" target="_blank" rel="noopener">earth-foundries-inc</a></td></tr>
@@ -43,6 +44,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.earthfoundriesinc.com/))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://www.earthfoundriesinc.com/news/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.earthfoundriesinc.com/))
 - **2026-04-19** — Status Moderate → Active ([source](https://www.earthfoundriesinc.com/news/))

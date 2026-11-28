@@ -7,7 +7,7 @@ url: "/directory/rainbow-bee-eater/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Rainbow Bee Eater: biochar company, Australia | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.rainbowbeeeater.com.au/"
 company_linkedin: "https://www.linkedin.com/company/rainbow-bee-eater/"
 company_country: "Australia"
@@ -16,6 +16,7 @@ company_country: "Australia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://www.rainbowbeeeater.com.au/" target="_blank" rel="noopener">https://www.rainbowbeeeater.com.au/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/rainbow-bee-eater/" target="_blank" rel="noopener">rainbow-bee-eater</a></td></tr>
@@ -41,6 +42,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.rainbowbeeeater.com.au/))
 - **2026-11-16** — Status Moderate → Active ([source](https://www.reuters.com/business/sustainable-business/biochar-black-gold-soils-that-is-getting-big-bets-offset-markets-2022-10-05/))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.rainbowbeeeater.com.au/))
 - **2026-11-16** — Reactivated: website reachable again

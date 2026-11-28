@@ -7,7 +7,7 @@ url: "/directory/varme/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Varme: BECCS company, Canada | Captain Drawdown"
-lastmod: "2026-10-24"
+lastmod: "2026-11-28"
 company_url: "https://www.varme.ca/"
 company_linkedin: "https://www.linkedin.com/company/varme-energy/"
 company_country: "Canada"
@@ -16,6 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Waste-to-energy with CCS<br><small>Captures CO2 at waste incinerators; the biogenic share counts as removal.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.varme.ca/" target="_blank" rel="noopener">https://www.varme.ca/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/varme-energy/" target="_blank" rel="noopener">varme-energy</a></td></tr>
@@ -34,6 +35,7 @@ Varme Energy is a Canadian developer (subsidiary of Norway's Varme Energy AS) bu
 
 ## History
 
+- **2026-11-28** — Method set to Waste-to-energy with CCS ([source](https://www.varme.ca/))
 - **2026-10-24** — News: Hafslund Celsio: Se Oslos karbonfangstanlegg ta form! Du har kanskje fått med deg at vi bygger ([source](https://www.linkedin.com/company/hafslund/#post-20b3e05ba135))
 - **2026-09-04** — News: Varme: Over $40 billion of low-carbon projects in Canada are at risk. And the runway to save them… ([source](https://www.linkedin.com/company/varme-energy/#post-6e370cc0f926))
 - **2026-09-04** — News: Varme: Over $2.3 billion in clean fuel credit value has been leaking outside Canada to the US just… ([source](https://www.linkedin.com/company/varme-energy/#post-47018e9cacb8))

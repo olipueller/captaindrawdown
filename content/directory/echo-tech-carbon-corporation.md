@@ -7,7 +7,7 @@ url: "/directory/echo-tech-carbon-corporation/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Echo Tech Carbon Corporation: biochar company, Canada | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.echotechcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/echotech-carbon-corporation/"
 company_country: "Canada"
@@ -16,6 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.echotechcarbon.com/" target="_blank" rel="noopener">https://www.echotechcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/echotech-carbon-corporation/" target="_blank" rel="noopener">echotech-carbon-corporation</a></td></tr>
@@ -37,6 +38,7 @@ Echo Tech Carbon Corporation is a Vancouver-based biochar project developer oper
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.echotechcarbon.com/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.linkedin.com/posts/cleantech-group_innovation-investments-biochar-activity-7150200963901915136-Q3Du))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.echotechcarbon.com/))
 - **2026-04-19** — Status Active → Likely Dead ([source](https://www.linkedin.com/posts/cleantech-group_innovation-investments-biochar-activity-7150200963901915136-Q3Du))

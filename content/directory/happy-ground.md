@@ -7,7 +7,7 @@ url: "/directory/happy-ground/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Happy Ground: biochar company, Thailand | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://happyground.org/"
 company_linkedin: "https://www.linkedin.com/company/happy-ground/"
 company_country: "Thailand"
@@ -16,6 +16,7 @@ company_country: "Thailand"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Thailand</td></tr>
   <tr><th>Website</th><td><a href="https://happyground.org/" target="_blank" rel="noopener">https://happyground.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/happy-ground/" target="_blank" rel="noopener">happy-ground</a></td></tr>
@@ -35,6 +36,8 @@ Happy Ground is developing a large-scale biochar project in Thailand with a nati
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://happyground.org/))
+- **2026-11-24** — News: Happy Ground: Puro.earth has updated the biochar methodology it will use under the EU's carbon... ([source](https://www.linkedin.com/company/happy-ground/#post-68e20470a372))
 - **2026-10-31** — News: #farmers #biochar #soilhealth #thailand | Happy Ground ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7522206147655749632/))
 - **2026-10-27** — News: #soilhealth #biochar #sugarcane #oilpalm #thailand | Happy Ground ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7520756732734640129/))
 - **2026-10-27** — News: #biochar #ricestraw #soilhealth #thailand #cleanair | Happy Ground ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7520394219459477504/))

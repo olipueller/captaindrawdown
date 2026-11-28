@@ -7,7 +7,7 @@ url: "/directory/cdrfyi/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "CDR.fyi: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://cdr.fyi"
 company_linkedin: "https://www.linkedin.com/company/cdr-fyi/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Software and data<br><small>Software, data or analytics for the removal market that is not MRV.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://cdr.fyi" target="_blank" rel="noopener">https://cdr.fyi</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cdr-fyi/" target="_blank" rel="noopener">cdr-fyi</a></td></tr>
@@ -34,6 +35,10 @@ CDR.fyi is a market intelligence and data platform for the durable carbon dioxid
 
 ## History
 
+- **2026-11-28** — Method set to Software and data ([source](https://cdr.fyi))
+- **2026-11-27** — News: Big CDR Deal Alert! Stockholm Exergi&lt;&gt;Granitor ([source](https://www.cdr.fyi/blog/cdr-deal-alert-2026-09-17))
+- **2026-11-26** — News: Big CDR Deal Alert! 44.01&lt;&gt;Frontier ([source](https://www.cdr.fyi/blog/cdr-deal-alert-2026-10-15))
+- **2026-11-26** — News: Mega CDR Deal Alert! Terradot &lt;&gt; Google ([source](https://www.cdr.fyi/blog/cdr-deal-alert-2026-09-16))
 - **2026-11-19** — News: What’s stopping companies buying more carbon removal? At COP31, buyers told us it’s not just price... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7529173037703671809/))
 - **2026-11-16** — News: Durable CDR Market Update: Bridging the Gap to Compliance Demand ([source](https://www.cdr.fyi/blog/durable-cdr-market-update-carbon-unbound-europe-2026))
 - **2026-11-14** — News: CDR.fyi: This week saw some key developments in durable CDR, as carbon removal was included in... ([source](https://www.linkedin.com/company/cdr-fyi/#post-ae970693ba2c))
@@ -60,10 +65,6 @@ CDR.fyi is a market intelligence and data platform for the durable carbon dioxid
 - **2026-09-25** — News: Carbon Removal India Alliance: ð®ð3 Indiaâs Top Carbon Removal Suppliers ð®ð3 As durable… ([source](https://www.linkedin.com/company/cria-earth/#post-503ebe639179))
 - **2026-09-16** — News: Exomad Green joins the Negative Emissions Platform | Negative Emissions Platform ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7505949087230218241/))
 - **2026-09-09** — News: Supercritical: Most companies buying removal this year will find in December that the tonnes they… ([source](https://www.linkedin.com/company/gosupercritical/#post-3d46bc919598))
-- **2026-09-05** — News: Flux: From Lab to Scale.....CarbonX 2.0 Winners of $30M are in. We at CDR.fyi are thrilled to… ([source](https://www.linkedin.com/company/flux-carbon/#post-04a10797fc3a))
-- **2026-09-04** — News: atmosfair gGmbH: A new chapter begins for atmosfair's carbon removal projects: With our Brazilian… ([source](https://www.linkedin.com/company/atmosfair-ggmbh-klimabewusst-reisen/#post-94c103fcc82d))
-- **2026-09-02** — News: CDR.fyi: Huge CDR Deal Alert! Höganäs AB , a Swedish advanced ceramic and metal powders… ([source](https://www.linkedin.com/company/cdr-fyi/#post-61ac825a402f))
-- **2026-09-02** — News: CDR.fyi: This week saw some key developments in durable CDR, Höganäs signed a 10-year agreement… ([source](https://www.linkedin.com/company/cdr-fyi/#post-c875aec5ecec))
 
 ---
 

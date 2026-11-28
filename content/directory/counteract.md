@@ -7,7 +7,7 @@ url: "/directory/counteract/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Counteract: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-05"
+lastmod: "2026-11-28"
 company_url: "https://counteract.vc/"
 company_linkedin: "https://www.linkedin.com/company/wecounteract/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://counteract.vc/" target="_blank" rel="noopener">https://counteract.vc/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/wecounteract/" target="_blank" rel="noopener">wecounteract</a></td></tr>
@@ -35,6 +35,7 @@ Counteract is a London-based venture capital fund dedicated exclusively to carbo
 
 ## History
 
+- **2026-11-28** — Method set to Finance and investment ([source](https://counteract.vc/))
 - **2026-11-05** — News: Additionality of climate benefits from emission reduction and carbon dioxide removal ([source](https://doi.org/10.1088/1748-9326/aebb4e))
 - **2026-10-22** — News: #carbonforward #carbonremoval #enhancedrockweathering #cdr #climatetech #carbonmarkets #erw… ([source](https://www.linkedin.com/feed/update/urn:li:share:7518700840581443584/))
 - **2026-10-18** — News: Counteract: We're delighted to officially announce our investment in Mafix ! If you spoke to us a… ([source](https://www.linkedin.com/company/wecounteract/#post-d95f466f3bfe))

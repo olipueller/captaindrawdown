@@ -7,7 +7,7 @@ url: "/directory/thanks-a-ton/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Thanks-A-Ton: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://thanksaton.earth/"
 company_linkedin: "https://www.linkedin.com/company/thanks-a-ton/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>DAC, Biochar, Mineralization, Afforestation, Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://thanksaton.earth/" target="_blank" rel="noopener">https://thanksaton.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/thanks-a-ton/" target="_blank" rel="noopener">thanks-a-ton</a></td></tr>
@@ -36,6 +36,7 @@ Thanks a Ton is a B2C/B2B platform that pairs custom digital greeting cards with
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://thanksaton.earth/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active

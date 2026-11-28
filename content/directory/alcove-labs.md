@@ -7,7 +7,7 @@ url: "/directory/alcove-labs/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Alcove Labs: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.alcove.io/"
 company_linkedin: "https://www.linkedin.com/company/alcove-io/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Software and data<br><small>Software, data or analytics for the removal market that is not MRV.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.alcove.io/" target="_blank" rel="noopener">https://www.alcove.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/alcove-io/" target="_blank" rel="noopener">alcove-io</a></td></tr>
@@ -35,6 +35,7 @@ Alcove (alcove.io) is a New York-based software company building inventory manag
 
 ## History
 
+- **2026-11-28** — Method set to Software and data ([source](https://www.alcove.io/))
 - **2026-08-30** — News: Alcove Labs: We’re proud to support the next generation of carbon crediting. Today Puro.earth launc ([source](https://www.linkedin.com/company/alcove-io/#post-0ac1dfdea5ab))
 - **2026-08-23** — News: Alcove Labs: Huge milestone for mCDR: Puro.earth just approved the MCFS methodology! Alcove is… ([source](https://www.linkedin.com/company/alcove-io/#post-c1366e1c486f))
 - **2026-08-15** — News: Alcove Labs: Environmental markets are scaling fast, but the infrastructure powering them hasn’t… ([source](https://www.linkedin.com/company/alcove-io/#post-3caad2de2d7f))

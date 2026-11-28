@@ -7,7 +7,7 @@ url: "/directory/greentradetech/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "greentrade.tech: CDR enabling technology, Germany | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://greentrade.tech/"
 company_linkedin: "https://www.linkedin.com/company/greentradetech/"
 company_country: "Germany"
@@ -17,7 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://greentrade.tech/" target="_blank" rel="noopener">https://greentrade.tech/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/greentradetech/" target="_blank" rel="noopener">greentradetech</a></td></tr>
@@ -36,6 +36,7 @@ GreenTrade (GreenTrade Impact GmbH) is a Berlin-based marketplace founded in 202
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://greentrade.tech/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-10-12** — News: greentrade.tech: Special Edition: Science Based Targets initiative releases… ([source](https://www.linkedin.com/company/greentradetech/#post-4719ae54e14c))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://greentrade.tech/))

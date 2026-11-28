@@ -7,7 +7,7 @@ url: "/directory/rainbow/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Rainbow: CDR enabling technology, France | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://rainbowstandard.io/"
 company_linkedin: "https://www.linkedin.com/company/rainbowstandard/"
 company_country: "France"
@@ -16,7 +16,7 @@ company_country: "France"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://rainbowstandard.io/" target="_blank" rel="noopener">https://rainbowstandard.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/rainbowstandard/" target="_blank" rel="noopener">rainbowstandard</a></td></tr>
@@ -35,6 +35,11 @@ Rainbow (formerly Riverse) is a France-based carbon credit standard and registry
 
 ## History
 
+- **2026-11-28** — Method set to Registry and standard ([source](https://rainbowstandard.io/))
+- **2026-11-26** — News: What does it actually take to get a biochar project from production to issued carbon credits? Our... ([source](https://www.linkedin.com/feed/update/urn:li:share:7531637007408656384/))
+- **2026-11-24** — News: Niloufar (Nilou) Sarvian has joined our team as a Science Expert. Nilou will develop and maintain... ([source](https://www.linkedin.com/feed/update/urn:li:share:7530918159558647810/))
+- **2026-11-23** — News: Scature: The Royal Palace in Amsterdam stands on 13,000+ wooden piles. Underground Forest was... ([source](https://www.linkedin.com/company/scature/#post-d708045def65))
+- **2026-11-19** — News: Open-Kiln Biochar Methodology: Rainbow's dMRV Rules ([source](https://www.citizenclimate.net/post/open-kiln-biochar-methodology-rainbow-dmrv))
 - **2026-11-19** — News: SOLER Group has been producing charcoal in France since 1993. Two generations later, they’re still... ([source](https://www.linkedin.com/feed/update/urn:li:share:7529107331398209536/))
 - **2026-11-17** — News: CDRexperts: How close is mineral carbonation (MC) to commercial-scale carbon removal? We checked... ([source](https://www.linkedin.com/company/cdrexperts/#post-b6a69920a794))
 - **2026-11-16** — News: Rainbow at COP31 | Rainbow ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7527810271915134976/))
@@ -60,11 +65,6 @@ Rainbow (formerly Riverse) is a France-based carbon credit standard and registry
 - **2026-10-20** — News: Timber Carbon Launches AI-Powered Infrastructure for Carbon Removals in Buildings ([source](https://www.einpresswire.com/article/950925458/timber-carbon-launches-ai-powered-infrastructure-for-carbon-removals-in-buildings))
 - **2026-10-20** — News: Internationaler Launch der weltweit ersten KI-gestützten Infrastruktur für Carbon Removals im… ([source](https://immofokus.at/a/internationaler-launch-der-weltweit-ersten-ki-gestuetzten-infrastruktur-fuer-carbon-removals-im-gebaeudesektor))
 - **2026-10-17** — News: Takachar: We are excited to share that Takachar's Takavator technology has officially earned… ([source](https://www.linkedin.com/company/takachar/#post-4b537b8f394b))
-- **2026-10-15** — News: Rainbow: Our biomass burial module is now published after a full review of feedback from the public ([source](https://www.linkedin.com/company/rainbowstandard/#post-f0166027f87c))
-- **2026-10-13** — News: Our biomass burial module is now published after a full review of feedback from the public… ([source](https://www.linkedin.com/feed/update/urn:li:share:7515743214117699585/))
-- **2026-10-09** — News: The carbon removal community is quickly pivoting to focus on scaled deployment, and the open… ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7514239815651860480/))
-- **2026-10-07** — News: At the recent Carbon Removal Policy Summit, Carbon Gap presented their new Policy Levers Library. T ([source](https://www.linkedin.com/feed/update/urn:li:share:7513517834539528193/))
-- **2026-10-03** — News: Underground Forest: Underground Forest is working on a Rainbow certification, under the Biobased… ([source](https://www.linkedin.com/company/underground-forest-b-v/#post-1b9e564ef7c6))
 
 ---
 

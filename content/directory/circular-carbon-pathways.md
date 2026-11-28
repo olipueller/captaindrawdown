@@ -7,7 +7,7 @@ url: "/directory/circular-carbon-pathways/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Circular Carbon Pathways: biochar company, Zambia | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://ccp.africa/"
 company_linkedin: "https://www.linkedin.com/company/ccpafrica/"
 company_country: "Zambia"
@@ -16,6 +16,7 @@ company_country: "Zambia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Zambia</td></tr>
   <tr><th>Website</th><td><a href="https://ccp.africa/" target="_blank" rel="noopener">https://ccp.africa/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ccpafrica/" target="_blank" rel="noopener">ccpafrica</a></td></tr>
@@ -34,6 +35,7 @@ Circular Carbon Pathways (CCP) is a Zambia-based early-stage biochar project dev
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://ccp.africa/))
 - **2026-08-15** — Status Moderate → Active ([source](https://circular-carbon.com/en/carbon-credits/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://ccp.africa/))
 - **2026-04-19** — Status Suspect → Moderate ([source](https://circular-carbon.com/en/carbon-credits/))

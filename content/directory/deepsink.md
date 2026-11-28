@@ -7,7 +7,7 @@ url: "/directory/deepsink/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Deepsink: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://deepsink.co.uk/"
 company_linkedin: "https://www.linkedin.com/company/deepsink/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://deepsink.co.uk/" target="_blank" rel="noopener">https://deepsink.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/deepsink/" target="_blank" rel="noopener">deepsink</a></td></tr>
@@ -39,6 +39,7 @@ Deepsink is a UK-based fractional sales and commercialization service for engine
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://deepsink.co.uk/))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://deepsink.co.uk/about))
 - **2026-04-18** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://deepsink.co.uk/about))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))

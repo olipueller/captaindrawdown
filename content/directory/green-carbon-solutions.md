@@ -7,7 +7,7 @@ url: "/directory/green-carbon-solutions/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Green Carbon Solutions: biochar as a side business, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.greencarbonsolutions.com/"
 company_linkedin: "https://www.linkedin.com/company/green-carbon-solutions/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Biomass Burial</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.greencarbonsolutions.com/" target="_blank" rel="noopener">https://www.greencarbonsolutions.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/green-carbon-solutions/" target="_blank" rel="noopener">green-carbon-solutions</a></td></tr>
@@ -35,6 +36,7 @@ Green Carbon Solutions is an Indiantown, Florida climate-tech company founded by
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.greencarbonsolutions.com/))
 - **2026-10-15** — Status Likely Dead → Active ([source](https://www.greencarbonsolutions.com/blog/biochar-basics---what-is-biochar))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://www.greencarbonsolutions.com/blog/biochar-basics---what-is-biochar))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.theepochtimes.com/us/south-florida-biochar-plant-poised-to-be-key-for-domestic-silicon-chip-makers-5827011))

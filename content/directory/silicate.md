@@ -7,7 +7,7 @@ url: "/directory/silicate/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
 seo_title: "Silicate: enhanced weathering company, Ireland | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://www.silicatecarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/silicate-carbon/"
 company_country: "Ireland"
@@ -16,7 +16,7 @@ company_country: "Ireland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>Ireland</td></tr>
   <tr><th>Website</th><td><a href="https://www.silicatecarbon.com/" target="_blank" rel="noopener">https://www.silicatecarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/silicate-carbon/" target="_blank" rel="noopener">silicate-carbon</a></td></tr>
@@ -36,6 +36,10 @@ Silicate is an Irish enhanced weathering CDR supplier headquartered at NovaUCD i
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://www.silicatecarbon.com/))
+- **2026-11-26** — News: Silicate: New paper published by the Silicate team What we did: Sampled returned concrete... ([source](https://www.linkedin.com/company/silicate-carbon/#post-d909144ec4ee))
+- **2026-11-24** — News: InPlanet and Idemitsu Americas Holdings Close Non-Recourse Debt Facility, Setting a New Standard... ([source](https://www.financialcontent.com/article/newsfile-2026-11-24-inplanet-and-idemitsu-americas-holdings-close-non-recourse-debt-facility-setting-a-new-standard-for-financing-erw-carbon-removal))
+- **2026-11-23** — News: Biomimetic Carbonate Aerogel via γ-Dicalcium Silicate Mineralization for Concurrent CO2... ([source](https://pubmed.ncbi.nlm.nih.gov/43068863/))
 - **2026-11-19** — News: InPlanet and Idemitsu Americas Holdings Close Non-Recourse Debt Facility, Setting a New Standard... ([source](https://markets.businessinsider.com/news/stocks/inplanet-and-idemitsu-americas-holdings-close-non-recourse-debt-facility-setting-a-new-standard-for-financing-erw-carbon-removal-1036783152))
 - **2026-11-17** — News: Stepwise formation of authigenic clay from biogenic silica: are elemental and alkalinity sinks... ([source](https://www.researchsquare.com/article/rs-11436975/v1))
 - **2026-11-17** — News: Enhanced rock weathering increases crop yield: a global meta-analysis ([source](https://doi.org/10.21203/rs.3.rs-11680921/v1))
@@ -62,10 +66,6 @@ Silicate is an Irish enhanced weathering CDR supplier headquartered at NovaUCD i
 - **2026-10-18** — News: Enhanced rock weathering opportunity in Ghana: a scenario-dependent reconnaissance framework ([source](https://doi.org/10.3389/fclim.2026.1967900))
 - **2026-10-12** — News: Field evidence for rapid precipitation of non-crystalline secondary phases during enhanced rock… ([source](https://doi.org/10.21203/rs.3.rs-10166427/v1))
 - **2026-10-12** — News: Alkalinity generation and trace metal dynamics during olivine-based marine enhanced rock weathering ([source](https://doi.org/10.5194/egusphere-2026-5968))
-- **2026-10-12** — News: CO2 Sequestration Eciency within the Porous Matrix of Concrete - Advanced Physicochemical… ([source](https://doi.org/10.5281/zenodo.23286155))
-- **2026-10-07** — News: It&amp;#39;s been a busy time for the Silicate team! Over the past five years we have been working ([source](https://www.linkedin.com/feed/update/urn:li:share:7513198728179126272/))
-- **2026-10-06** — News: Geochemical modelling of coupled sulfide–silicate systems during sulfuric acid leaching of Ni… ([source](https://link.springer.com/article/10.1007/s44346-026-00021-y))
-- **2026-10-06** — News: Reply on RC1 ([source](https://doi.org/10.5194/egusphere-2026-4380-ac1))
 
 ---
 

@@ -7,7 +7,7 @@ url: "/directory/normec-verifavia/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Normec Verifavia: CDR enabling technology, France | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://normecverifavia.com/"
 company_country: "France"
 ---
@@ -15,7 +15,7 @@ company_country: "France"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://normecverifavia.com/" target="_blank" rel="noopener">https://normecverifavia.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -32,6 +32,8 @@ Normec Verifavia is an accredited verification body, part of the Dutch testing a
 
 ## History
 
+- **2026-11-28** — Method set to Measurement and verification ([source](https://normecverifavia.com/))
+- **2026-11-23** — News: Scature: The Royal Palace in Amsterdam stands on 13,000+ wooden piles. Underground Forest was... ([source](https://www.linkedin.com/company/scature/#post-d708045def65))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://normecverifavia.com/news/eu-carbon-removal-certification-framework-crcf/))
 - **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/carbonplace/#post-2f4b89f4097a))

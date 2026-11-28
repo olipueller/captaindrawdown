@@ -7,7 +7,7 @@ url: "/directory/preol/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Preol: biochar as a side business, Czech Republic | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.preol.cz/"
 company_linkedin: "https://www.linkedin.com/company/aspreol/"
 company_country: "Czech Republic"
@@ -16,6 +16,7 @@ company_country: "Czech Republic"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Czech Republic</td></tr>
   <tr><th>Website</th><td><a href="https://www.preol.cz/" target="_blank" rel="noopener">https://www.preol.cz/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aspreol/" target="_blank" rel="noopener">aspreol</a></td></tr>
@@ -34,6 +35,7 @@ PREOL, a.s. is the largest Czech rapeseed processor and a member of the AGROFERT
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.preol.cz/))
 - **2026-09-15** — Status Likely Dead → Active ([source](https://uroda.cz/zaostreno-na-snizeni-emisi-z-repky/))
 - **2026-06-15** — Status Active → Likely Dead ([source](https://uroda.cz/zaostreno-na-snizeni-emisi-z-repky/))
 - **2026-05-01** — Status Likely Dead → Active ([source](https://uroda.cz/zaostreno-na-snizeni-emisi-z-repky/))

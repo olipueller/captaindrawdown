@@ -7,7 +7,7 @@ url: "/directory/decarbon/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Decarbon: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.decarbon.tech/"
 company_linkedin: "https://www.linkedin.com/company/decarbontek/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Sorbents and components<br><small>Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.decarbon.tech/" target="_blank" rel="noopener">https://www.decarbon.tech/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/decarbontek/" target="_blank" rel="noopener">decarbontek</a></td></tr>
@@ -36,6 +36,10 @@ Decarbontek, Inc. is a Massachusetts-based climate tech startup founded by Dr. Y
 
 ## History
 
+- **2026-11-28** — Method set to Sorbents and components ([source](https://www.decarbon.tech/))
+- **2026-11-26** — News: InPlanet | 12 likes | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7531713231648780288/))
+- **2026-11-23** — News: Puro.earth | 7 likes · 1 comment | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:share:7530590600434319360/))
+- **2026-11-20** — News: GreenChar Climate Solutions: Isometric has signed its first project developers in China, providing... ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-304decc0732f))
 - **2026-11-05** — News: Decarbon: Another milestone reached! Decarbontek has successfully completed parametric testing of ([source](https://www.linkedin.com/company/decarbontek/#post-ac6a1076e07b))
 - **2026-09-28** — News: Decarbon: Another milestone reached! Decarbontek has successfully completed parametric testing of ([source](https://www.linkedin.com/company/decarbontek/#post-632b3a443edd))
 - **2026-09-17** — News: GreenChar Climate Solutions: Isometric has signed its first project developers in China, providing… ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-f29efe144e74))

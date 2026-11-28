@@ -7,7 +7,7 @@ url: "/directory/levitree/"
 pathway: "Biomass Burial"
 liveliness: "🔴 Likely Dead"
 seo_title: "Levitree: biomass burial company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.levitree.com/"
 company_linkedin: "https://www.linkedin.com/company/levitree/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.levitree.com/" target="_blank" rel="noopener">https://www.levitree.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/levitree/" target="_blank" rel="noopener">levitree</a></td></tr>
@@ -35,6 +35,7 @@ Levitree is a California-based startup (founded 2021, Berkeley/San Rafael) that 
 
 ## History
 
+- **2026-11-28** — Method set to Biomass burial on land ([source](https://www.levitree.com/))
 - **2026-10-15** — Status Suspect → Likely Dead ([source](https://tracxn.com/d/companies/levitree/__plZdKRJIcopt8QBpbShVpTfBjzz3g1ekNnqbdDxOys0))
 - **2026-06-15** — Status Active → Suspect ([source](https://tracxn.com/d/companies/levitree/__plZdKRJIcopt8QBpbShVpTfBjzz3g1ekNnqbdDxOys0))
 - **2026-05-01** — Status Suspect → Active ([source](https://tracxn.com/d/companies/levitree/__plZdKRJIcopt8QBpbShVpTfBjzz3g1ekNnqbdDxOys0))

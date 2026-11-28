@@ -7,7 +7,7 @@ url: "/directory/trusted-carbon/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Trusted Carbon: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://trustedcarbon.org/"
 company_linkedin: "https://www.linkedin.com/company/trusted-carbon/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation, Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://trustedcarbon.org/" target="_blank" rel="noopener">https://trustedcarbon.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/trusted-carbon/" target="_blank" rel="noopener">trusted-carbon</a></td></tr>
@@ -36,6 +36,7 @@ Trusted Carbon is a carbon credit platform focused on nature-based carbon remova
 
 ## History
 
+- **2026-11-28** — Method set to Registry and standard ([source](https://trustedcarbon.org/))
 - **2026-04-19** — Status Suspect → Moderate
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟠 Suspect ([source](https://trustedcarbon.org/company/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/trusted-carbon))

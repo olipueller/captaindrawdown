@@ -7,7 +7,7 @@ url: "/directory/adaptavate/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Adaptavate: mineralization company, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://adaptavate.com/"
 company_linkedin: "https://www.linkedin.com/company/adaptavate-limited/"
 company_country: "United Kingdom"
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Biomass Burial</td></tr>
-  <tr><th>Method</th><td>Mineralization (Other)</td></tr>
+  <tr><th>Method</th><td>CO2 in concrete and building materials<br><small>Binds CO2 as carbonate in concrete, aggregates or other building products.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://adaptavate.com/" target="_blank" rel="noopener">https://adaptavate.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/adaptavate-limited/" target="_blank" rel="noopener">adaptavate-limited</a></td></tr>
@@ -36,6 +36,7 @@ Bristol, UK-based construction materials company developing Breathaboard, a carb
 
 ## History
 
+- **2026-11-28** — Method set to CO2 in concrete and building materials ([source](https://adaptavate.com/))
 - **2026-07-24** — News: Adaptavate: What does it take to bring material innovation into mainstream use? Performance… ([source](https://www.linkedin.com/company/adaptavate-limited/#post-fe36166c6f2a))
 - **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://adaptavate.com/news/adaptavate-secures-2-7-million-in-a-pre-series-a-round-to-accelerate-global-scale-up-of-low-carbon-construction-technology))
 - **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://adaptavate.com/technology))

@@ -7,7 +7,7 @@ url: "/directory/arti/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "ARTi: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.arti.com/"
 company_linkedin: "https://www.linkedin.com/company/arti-advanced-renewable-technology-international/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.arti.com/" target="_blank" rel="noopener">https://www.arti.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/arti-advanced-renewable-technology-international/" target="_blank" rel="noopener">arti-advanced-renewable-technology-international</a></td></tr>
@@ -35,6 +35,7 @@ ARTi (Advanced Renewable Technology International) is a U.S.-based biochar compa
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.arti.com/))
 - **2026-11-15** — News: ARTi: Pyronexus Licenses ARTi Pyrolysis Technology Pyronexus Announces Licensing of ARTi's... ([source](https://www.linkedin.com/company/arti-advanced-renewable-technology-international/#post-1fdef19de7b6))
 - **2026-07-24** — News: ARTi: Pyronexus Licenses ARTi Pyrolysis Technology Pyronexus Announces Licensing of ARTi's… ([source](https://www.linkedin.com/company/advanced-renewable-technology-international-inc-artichar-/#post-1fdef19de7b6))
 - **2026-07-21** — News: Closing the carbon removal attribution gap requires an objective atmospheric basis ([source](https://cdrxiv.org/preprint/303))

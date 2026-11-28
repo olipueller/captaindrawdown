@@ -7,7 +7,7 @@ url: "/directory/africa-climate-ventures/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Africa Climate Ventures: CDR enabling technology, Rwanda | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://africaclimateventures.com/"
 company_linkedin: "https://www.linkedin.com/company/africa-climate-ventures/"
 company_country: "Rwanda"
@@ -17,7 +17,7 @@ company_country: "Rwanda"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, DAC</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>Rwanda</td></tr>
   <tr><th>Website</th><td><a href="https://africaclimateventures.com/" target="_blank" rel="noopener">https://africaclimateventures.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/africa-climate-ventures/" target="_blank" rel="noopener">africa-climate-ventures</a></td></tr>
@@ -36,6 +36,7 @@ Africa Climate Ventures (ACV) is a Kigali-based venture builder and early-stage 
 
 ## History
 
+- **2026-11-28** — Method set to Finance and investment ([source](https://africaclimateventures.com/))
 - **2026-11-15** — Status Active → Moderate
 - **2026-09-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate

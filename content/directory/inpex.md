@@ -4,18 +4,18 @@ layout: "single"
 type: "directory"
 description: "Develops geological CO2 storage hubs (Bonaparte CCS offshore Australia, plus projects in Japan, Asia and Europe), mainly for point-source emissions from its LNG operations, and does some DAC research."
 url: "/directory/inpex/"
-pathway: "Mineralization"
+pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
-seo_title: "INPEX: mineralization as a side business, Japan | Captain Drawdown"
-lastmod: "2026-11-16"
+seo_title: "INPEX: CDR enabling technology, Japan | Captain Drawdown"
+lastmod: "2026-11-28"
 company_country: "Japan"
 ---
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Secondary pathways</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Secondary pathways</th><td>DAC, Mineralization</td></tr>
+  <tr><th>Method</th><td>CO2 transport and storage<br><small>Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</small></td></tr>
   <tr><th>Country</th><td>Japan</td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>CDR Focus</th><td>side_business</td></tr>
@@ -29,6 +29,7 @@ INPEX is Japan's largest oil and gas exploration and production company and oper
 
 ## History
 
+- **2026-11-28** — Pathway changed from Mineralization to Enabling Tech; Method set to CO2 transport and storage
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Mineralization, side business, 🟢 Active ([source](https://carbonherald.com/inpex-secures-landmark-offshore-carbon-storage-approval-in-australia/))
 - **2026-11-16** — Added to the directory ([source](https://www.cdr.fyi/supplier/inpex))

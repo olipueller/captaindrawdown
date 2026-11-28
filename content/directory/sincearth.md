@@ -7,7 +7,7 @@ url: "/directory/sincearth/"
 pathway: "Enhanced Weathering"
 liveliness: "🟡 Moderate"
 seo_title: "Sinc.Earth: enhanced weathering company, Ghana | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.sinc.earth/"
 company_country: "Ghana"
 ---
@@ -15,7 +15,7 @@ company_country: "Ghana"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>Ghana</td></tr>
   <tr><th>Website</th><td><a href="https://www.sinc.earth/" target="_blank" rel="noopener">https://www.sinc.earth/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -32,6 +32,7 @@ Sinc.Earth (also styled SINC) is an early-stage enhanced rock weathering startup
 
 ## History
 
+- **2026-11-28** — Method set to Cropland rock application ([source](https://www.sinc.earth/))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://www.linkedin.com/in/youpdumas/))
 - **2026-11-16** — Classified as Enhanced Weathering, supplier, 🟡 Moderate ([source](https://www.sinc.earth/))

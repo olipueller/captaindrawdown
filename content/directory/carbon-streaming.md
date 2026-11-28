@@ -7,7 +7,7 @@ url: "/directory/carbon-streaming/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Carbon Streaming: CDR enabling technology, Canada | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonstreaming.com/"
 company_linkedin: "https://www.linkedin.com/company/carbonstreaming/"
 company_country: "Canada"
@@ -17,7 +17,7 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonstreaming.com/" target="_blank" rel="noopener">https://www.carbonstreaming.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonstreaming/" target="_blank" rel="noopener">carbonstreaming</a></td></tr>
@@ -36,6 +36,7 @@ Carbon Streaming Corporation is a publicly traded (NETZ/OFSTF) carbon credit str
 
 ## History
 
+- **2026-11-28** — Method set to Finance and investment ([source](https://www.carbonstreaming.com/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-10-05** — News: For example, Alphabet, Meta, Amazon and Microsoft went from 14,200 permanent-removal carbon credits ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mx532gf3mc2a))
 - **2026-10-02** — News: Carbon Streaming Sells 100% of the Community Carbon Stream and Inventory of Carbon Credits for… ([source](https://www.globenewswire.com/news-release/2026/10/01/3373470/0/en/carbon-streaming-sells-100-of-the-community-carbon-stream-and-inventory-of-carbon-credits-for-us-6-000-000.html))

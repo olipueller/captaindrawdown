@@ -7,7 +7,7 @@ url: "/directory/v-grid-energy-systems/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "V-Grid Energy Systems: biochar company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://vgridenergy.com/"
 company_linkedin: "https://www.linkedin.com/company/vgrid-energy-systems/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://vgridenergy.com/" target="_blank" rel="noopener">https://vgridenergy.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/vgrid-energy-systems/" target="_blank" rel="noopener">vgrid-energy-systems</a></td></tr>
@@ -46,6 +47,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://vgridenergy.com/))
 - **2026-05-01** — Status Likely Dead → Active ([source](https://tracxn.com/d/companies/vgrid-energy-systems/__20sNMytyR040TanyeM8j9NQOUWvwGtPgzjWBNiFzWZc))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://tracxn.com/d/companies/vgrid-energy-systems/__20sNMytyR040TanyeM8j9NQOUWvwGtPgzjWBNiFzWZc))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://vgridenergy.com/))

@@ -7,7 +7,7 @@ url: "/directory/nulife-greentech/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "NULIFE GreenTech: biomass burial company, Canada | Captain Drawdown"
-lastmod: "2026-11-13"
+lastmod: "2026-11-28"
 company_url: "https://nulifegreentech.com/"
 company_linkedin: "https://www.linkedin.com/company/nulife-greentech/"
 company_country: "Canada"
@@ -17,7 +17,7 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Bio-oil Sequestration</td></tr>
+  <tr><th>Method</th><td>Bio-oil injection<br><small>Turns biomass into bio-oil by pyrolysis and injects it underground.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://nulifegreentech.com/" target="_blank" rel="noopener">https://nulifegreentech.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nulife-greentech/" target="_blank" rel="noopener">nulife-greentech</a></td></tr>
@@ -48,6 +48,8 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Bio-oil injection ([source](https://nulifegreentech.com/))
+- **2026-11-21** — News: Isometric: 14 projects from developers certified by Isometric have been selected to supply carbon... ([source](https://www.linkedin.com/company/exponential-hq/#post-6e07c8396890))
 - **2026-11-13** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has... ([source](https://www.linkedin.com/company/nulife-greentech/#post-e66e2e377376))
 - **2026-11-06** — News: Frontier ↔ NULIFE GreenTech — biomass-injection ([source](https://www.datacenterdynamics.com/en/news/frontier-to-purchase-122000-tons-of-co2-removal-credits-from-canadas-nulife-greentech))
 - **2026-10-12** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/nulife-greentech/#post-5e4eb86cc6d0))

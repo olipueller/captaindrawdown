@@ -7,7 +7,7 @@ url: "/directory/global-co2-initiative-university-of-michigan/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Global CO2 Initiative (University of Michigan): CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.globalco2initiative.org/"
 company_linkedin: "https://www.linkedin.com/company/global-co2-initiative/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.globalco2initiative.org/" target="_blank" rel="noopener">https://www.globalco2initiative.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/global-co2-initiative/" target="_blank" rel="noopener">global-co2-initiative</a></td></tr>
@@ -35,6 +35,7 @@ The Global CO2 Initiative is a University of Michigan research program (housed i
 
 ## History
 
+- **2026-11-28** — Method set to Research and field building ([source](https://www.globalco2initiative.org/))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.globalco2initiative.org/))
 - **2026-04-19** — Added to the directory ([source](https://www.cdrjobs.earth/job-board))
 

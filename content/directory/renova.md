@@ -7,7 +7,7 @@ url: "/directory/renova/"
 pathway: "BECCS"
 liveliness: "🟡 Moderate"
 seo_title: "Renova: BECCS as a side business, Sweden | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.renova.se"
 company_country: "Sweden"
 ---
@@ -15,6 +15,7 @@ company_country: "Sweden"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Waste-to-energy with CCS<br><small>Captures CO2 at waste incinerators; the biogenic share counts as removal.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.renova.se" target="_blank" rel="noopener">https://www.renova.se</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -31,6 +32,7 @@ Renova AB is a municipally owned waste-management and recycling company in Gothe
 
 ## History
 
+- **2026-11-28** — Method set to Waste-to-energy with CCS ([source](https://www.renova.se))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://www.energinyheter.se/20261028/35541/renova-far-347-miljoner-euro-fran-eu-ska-fanga-100-000-ton-koldioxid-ar))
 - **2026-11-16** — Added to the directory ([source](https://biochartoday.com/news/swedish-energy-agency-awards-nearly-one-billion-dollars-to-renova-sysav-and-oresundskraft-to-secure-millions-of-tonnes-of-biogenic-carbon-storage/))

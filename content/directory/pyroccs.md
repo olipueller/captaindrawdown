@@ -7,7 +7,7 @@ url: "/directory/pyroccs/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "PyroCCS: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-18"
+lastmod: "2026-11-28"
 company_url: "https://pyroccs.com"
 company_linkedin: "https://www.linkedin.com/company/pyroccs/"
 company_country: "Germany"
@@ -17,7 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://pyroccs.com" target="_blank" rel="noopener">https://pyroccs.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/pyroccs/" target="_blank" rel="noopener">pyroccs</a></td></tr>
@@ -36,6 +36,7 @@ PyroCCS is a Cologne, Germany-based climate tech startup founded in 2022 that de
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://pyroccs.com))
 - **2026-11-18** — News: Circle Carbon: Aperam BioEnergia and Circle Carbon partnering to advance circular innovation and... ([source](https://www.linkedin.com/company/circlecarbon/#post-dea2f83e47a1))
 - **2026-09-14** — News: PyroCCS Secures Funding To Scale Biocarbon And Carbon Removal Supply Chain ([source](https://carbonherald.com/pyroccs-secures-funding-to-scale-biocarbon-and-carbon-removal-supply-chain/?utm_source=rss&utm_medium=rss&utm_campaign=pyroccs-secures-funding-to-scale-biocarbon-and-carbon-removal-supply-chain))
 - **2026-09-08** — News: PyroCCS Secures Growth Funding to Scale Pyrolysis Infrastructure and Industrial Bioproduct Offtake… ([source](https://biochartoday.com/news/pyroccs-secures-growth-funding-to-scale-pyrolysis-infrastructure-and-industrial-bioproduct-offtake-globally/?utm_source=bluesky&utm_medium=jetpack_social))

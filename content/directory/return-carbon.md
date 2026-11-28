@@ -7,7 +7,7 @@ url: "/directory/return-carbon/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Return Carbon: direct air capture company, Netherlands | Captain Drawdown"
-lastmod: "2026-09-29"
+lastmod: "2026-11-28"
 company_url: "https://returncarbon.nl/"
 company_linkedin: "https://www.linkedin.com/company/returncarbon/"
 company_country: "Netherlands"
@@ -17,7 +17,7 @@ company_country: "Netherlands"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS, Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Other/Undisclosed)</td></tr>
+  <tr><th>Method</th><td>Project developer<br><small>Builds or operates DAC plants and hubs with capture technology licensed from others.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://returncarbon.nl/" target="_blank" rel="noopener">https://returncarbon.nl/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/returncarbon/" target="_blank" rel="noopener">returncarbon</a></td></tr>
@@ -36,6 +36,7 @@ Return Carbon B.V. is a Dutch CDR project developer that integrates capture tech
 
 ## History
 
+- **2026-11-28** — Method set to Project developer ([source](https://returncarbon.nl/))
 - **2026-09-29** — News: Cotierra raises $3M to scale decentralised biochar across tropical agriculture - Tech.eu ([source](https://tech.eu/2026/09/29/cotierra-raises-3m-to-scale-decentralised-biochar-across-tropical-agriculture))
 - **2026-09-07** — News: Return Carbon: Return Carbon and the Permian Energy Development Lab (PEDL) just announced the… ([source](https://www.linkedin.com/company/returncarbon/#post-99a9453e1574))
 - **2026-07-25** — News: Return Carbon: Return Carbon and the Permian Energy Development Lab (PEDL) just announced the… ([source](https://www.linkedin.com/company/returncarbon/#post-b9592e58e12f))

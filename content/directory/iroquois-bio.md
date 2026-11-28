@@ -7,7 +7,7 @@ url: "/directory/iroquois-bio/"
 pathway: "BECCS"
 liveliness: "🟡 Moderate"
 seo_title: "Iroquois Bio: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://ibecethanol.com/"
 company_country: "United States"
 ---
@@ -15,7 +15,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Fermentation CO2 with storage<br><small>Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://ibecethanol.com/" target="_blank" rel="noopener">https://ibecethanol.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -30,6 +30,7 @@ Iroquois Bio-Energy Company (IBEC) runs a corn ethanol plant in Rensselaer, Indi
 
 ## History
 
+- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://ibecethanol.com/))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://carbonstorage.io/facilities/ibec-ccs))
 - **2026-11-16** — Classified as BECCS, side business, 🟡 Moderate ([source](https://ibecethanol.com/))

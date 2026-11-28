@@ -7,7 +7,7 @@ url: "/directory/arc/"
 pathway: "BECCS"
 liveliness: "🔴 Likely Dead"
 seo_title: "ARC: BECCS as a side business, Denmark | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://a-r-c.dk/"
 company_country: "Denmark"
 ---
@@ -16,6 +16,7 @@ company_country: "Denmark"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Waste-to-energy with CCS<br><small>Captures CO2 at waste incinerators; the biogenic share counts as removal.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Website</th><td><a href="https://a-r-c.dk/" target="_blank" rel="noopener">https://a-r-c.dk/</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
@@ -33,6 +34,7 @@ ARC (Amager Resource Center) is a Danish inter-municipal waste management compan
 
 ## History
 
+- **2026-11-28** — Method set to Waste-to-energy with CCS ([source](https://a-r-c.dk/))
 - **2026-09-15** — Status Suspect → Likely Dead ([source](https://a-r-c.dk/klima-og-miljo/co2-fangst/arc-og-carbon-capture/))
 - **2026-05-01** — Status Active → Suspect ([source](https://a-r-c.dk/klima-og-miljo/co2-fangst/arc-og-carbon-capture/))
 - **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://bioenergyinternational.com/e-on-and-arc-upgrade-copencapture-partnership/))

@@ -7,7 +7,7 @@ url: "/directory/econew/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Econew: biochar as a side business, Brazil | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://econew.net"
 company_linkedin: "https://www.linkedin.com/company/econew/"
 company_country: "Brazil"
@@ -16,6 +16,7 @@ company_country: "Brazil"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Brazil</td></tr>
   <tr><th>Website</th><td><a href="https://econew.net" target="_blank" rel="noopener">https://econew.net</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/econew/" target="_blank" rel="noopener">econew</a></td></tr>
@@ -34,6 +35,7 @@ Econew is a Brazilian bioenergy company in northern Minas Gerais whose core busi
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://econew.net))
 - **2026-08-01** — News: Econew: Uma nova era de sustentabilidade começa em Várzea da Palma! Temos o prazer de anunciar… ([source](https://www.linkedin.com/company/econew/#post-fd72061cdec2))
 - **2026-07-25** — News: Econew: Uma nova era de sustentabilidade comeÃ§a em VÃ¡rzea da Palma! ð±ð¥ Temos o prazer de… ([source](https://www.linkedin.com/company/econew/#post-ecb9661121e2))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://econew.net/en/about-us/))

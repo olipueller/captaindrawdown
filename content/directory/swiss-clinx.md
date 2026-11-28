@@ -7,14 +7,14 @@ url: "/directory/swiss-clinx/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Swiss ClinX: biochar as a side business, Switzerland | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_country: "Switzerland"
 ---
 
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
   <tr><th>CDR Focus</th><td>side_business</td></tr>
@@ -28,6 +28,7 @@ Swiss ClinX GmbH is a small GmbH founded in December 2021, based at Bernapark in
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment
 - **2026-11-16** — Classified as Biochar, side business, 🟡 Moderate ([source](https://www.moneyhouse.ch/en/company/swiss-clinx-gmbh-13442178701))
 - **2026-11-16** — Classified as Enabling Tech, review needed, 🟡 Moderate ([source](https://www.moneyhouse.ch/en/company/swiss-clinx-gmbh-13442178701))
 - **2026-11-16** — Classified as Enabling Tech, review needed, 🟡 Moderate

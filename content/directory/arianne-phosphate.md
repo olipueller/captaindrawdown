@@ -7,7 +7,7 @@ url: "/directory/arianne-phosphate/"
 pathway: "Mineralization"
 liveliness: "🟡 Moderate"
 seo_title: "Arianne Phosphate: mineralization as a side business, Canada | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.arianne-inc.com"
 company_country: "Canada"
 ---
@@ -15,6 +15,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
+  <tr><th>Method</th><td>Carbonation of waste and tailings<br><small>Reacts CO2 with industrial residues, slags, ashes or mine tailings in a plant or heap.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.arianne-inc.com" target="_blank" rel="noopener">https://www.arianne-inc.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -31,6 +32,7 @@ Arianne Phosphate is a development-stage phosphate mining company listed on the 
 
 ## History
 
+- **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://www.arianne-inc.com))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Mineralization, side business, 🟢 Active ([source](https://finance.yahoo.com/markets/commodities/articles/arianne-phosphate-partnership-produces-marketable-110000333.html))
 - **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/travertine/#post-917e551bd6ec))

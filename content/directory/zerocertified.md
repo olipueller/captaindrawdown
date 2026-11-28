@@ -7,7 +7,7 @@ url: "/directory/zerocertified/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "ZEROCertified: CDR enabling technology, Netherlands | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://zerocertified.com/"
 company_country: "Netherlands"
 ---
@@ -15,7 +15,7 @@ company_country: "Netherlands"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://zerocertified.com/" target="_blank" rel="noopener">https://zerocertified.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -32,6 +32,7 @@ ZEROCertified was a Netherlands-based voluntary carbon market consultancy and me
 
 ## History
 
+- **2026-11-28** — Method set to Advisory and project development ([source](https://zerocertified.com/))
 - **2026-04-19** — Status Likely Dead → Moderate
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🔴 Likely Dead ([source](https://zerocertified.com/))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/marketplace/zerocertified))

@@ -7,7 +7,7 @@ url: "/directory/ag-e-gen/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Ag-e-Gen: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.ag-e-gen.com"
 company_country: "United States"
 ---
@@ -15,6 +15,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.ag-e-gen.com" target="_blank" rel="noopener">https://www.ag-e-gen.com</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -31,6 +32,7 @@ Ag-e-Gen is an early-stage agtech startup based in Binghamton, New York. It is b
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.ag-e-gen.com))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.linkedin.com/company/ag-e-gen))
 - **2026-11-16** — Classified as Biochar, review needed, 🟡 Moderate ([source](https://www.ag-e-gen.com))
 - **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/ag-e-gen))

@@ -7,7 +7,7 @@ url: "/directory/wren-climate-pbc/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Wren Climate, PBC: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.wren.co/"
 company_linkedin: "https://www.linkedin.com/company/project-wren/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.wren.co/" target="_blank" rel="noopener">https://www.wren.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/project-wren/" target="_blank" rel="noopener">project-wren</a></td></tr>
@@ -36,6 +36,7 @@ Wren Climate, PBC is a US-based public benefit corporation operating a consumer-
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.wren.co/))
 - **2026-09-15** — Status Moderate → Active
 - **2026-09-11** — News: Wren Climate, PBC: ð°ð Wren Launches 2026 Climate Funding Call Wren has opened its 2026 Call… ([source](https://www.linkedin.com/company/project-wren/#post-5cbf0ba654ce))
 - **2026-06-15** — Status Active → Moderate

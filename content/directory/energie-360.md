@@ -7,7 +7,7 @@ url: "/directory/energie-360/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Energie 360°: biochar as a side business, Switzerland | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.energie360.ch/"
 company_linkedin: "https://www.linkedin.com/company/energie360/"
 company_country: "Switzerland"
@@ -17,7 +17,7 @@ company_country: "Switzerland"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.energie360.ch/" target="_blank" rel="noopener">https://www.energie360.ch/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/energie360/" target="_blank" rel="noopener">energie360</a></td></tr>
@@ -36,6 +36,7 @@ Energie 360° AG is a Zurich-based energy utility, 96% owned by the City of Zuri
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.energie360.ch/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.energie360.ch/de/leistungen/co2-entfernung/))
 - **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://www.bioenergie-frauenfeld.ch/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/energie-360))

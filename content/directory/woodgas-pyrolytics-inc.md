@@ -7,7 +7,7 @@ url: "/directory/woodgas-pyrolytics-inc/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Woodgas Pyrolytics Inc: biochar company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://woodgas.com/"
 company_country: "United States"
 ---
@@ -15,7 +15,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://woodgas.com/" target="_blank" rel="noopener">https://woodgas.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -32,6 +32,7 @@ Woodgas Pyrolytics, Inc. is an Illinois-based small company led by Dr. Paul S. A
 
 ## History
 
+- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://woodgas.com/))
 - **2026-05-01** — Status Active → Moderate
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://woodgas.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://woodgas.com/))

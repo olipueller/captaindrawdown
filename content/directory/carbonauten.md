@@ -7,7 +7,7 @@ url: "/directory/carbonauten/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Carbonauten: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://carbonauten.com/en/"
 company_linkedin: "https://www.linkedin.com/company/carbonauten-polymers/"
 company_country: "Germany"
@@ -17,6 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://carbonauten.com/en/" target="_blank" rel="noopener">https://carbonauten.com/en/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonauten-polymers/" target="_blank" rel="noopener">carbonauten-polymers</a></td></tr>
@@ -35,6 +36,7 @@ Carbonauten GmbH is a German cleantech company founded in 2017 and headquartered
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://carbonauten.com/en/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://ambivation.com/2024/12/26/fuck-co2-carbonauten-and-arburg-cooperate-in-the-production-of-co2-negative-materials/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://ndion.de/en/carbonauten-biochar/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbonauten.com/en/))

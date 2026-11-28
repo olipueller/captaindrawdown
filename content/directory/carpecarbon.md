@@ -7,7 +7,7 @@ url: "/directory/carpecarbon/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "CarpeCarbon: direct air capture company, Italy | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carpecarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/carpecarbon/"
 company_country: "Italy"
@@ -16,7 +16,7 @@ company_country: "Italy"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Other/Undisclosed)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Italy</td></tr>
   <tr><th>Website</th><td><a href="https://www.carpecarbon.com/" target="_blank" rel="noopener">https://www.carpecarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carpecarbon/" target="_blank" rel="noopener">carpecarbon</a></td></tr>
@@ -35,6 +35,7 @@ CarpeCarbon is a Turin-based Italian climate-tech startup founded in 2022, posit
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.carpecarbon.com/))
 - **2026-11-05** — News: Skyrenu: Some of this month's most interesting DAC news came from a tire plant. CarpeCarbon and Mi ([source](https://www.linkedin.com/company/skyrenu-technologies/#post-e671e0cd3d56))
 - **2026-11-04** — News: CarpeCarbon DAC plant at Michelin Cuneo tyre factory — 300 t/yr · dac ([source](https://en.ilsole24ore.com/art/co-capture-capecarbon-and-michelin-agreement-first-industrial-plant-AJUwqsrB))
 - **2026-11-02** — News: CarpeCarbon: CarpeCarbon partners with Michelin Italiana to launch its first industrial-scale DAC ([source](https://www.linkedin.com/company/carpecarbon/#post-420ebc86edbb))

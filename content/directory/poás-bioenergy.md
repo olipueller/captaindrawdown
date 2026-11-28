@@ -7,7 +7,7 @@ url: "/directory/poás-bioenergy/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Poás Bioenergy: biochar company, United States | Captain Drawdown"
-lastmod: "2026-10-07"
+lastmod: "2026-11-28"
 company_url: "https://www.poasbioenergy.com/"
 company_linkedin: "https://www.linkedin.com/company/po%C3%A1s-bioenergy/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.poasbioenergy.com/" target="_blank" rel="noopener">https://www.poasbioenergy.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/po%C3%A1s-bioenergy/" target="_blank" rel="noopener">po%C3%A1s-bioenergy</a></td></tr>
@@ -35,6 +36,7 @@ Poás Bioenergy is a University of Michigan spinout (founded 2021, HQ Ann Arbor,
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.poasbioenergy.com/))
 - **2026-10-07** — News: Poás Bioenergy: We are excited to announce that we signed a carbon removal funding agreement with… ([source](https://www.linkedin.com/company/po%C3%A1s-bioenergy/#post-76712a089b66))
 - **2026-08-09** — News: Poás Bioenergy: Biochar hits pineapple fields in Costa Rica Our CEO Jose Alfaro visited NICOVERDE… ([source](https://www.linkedin.com/company/po%c3%a1s-bioenergy/#post-7f461ce00701))
 - **2026-08-02** — News: Poás Bioenergy: ðð ðð«ð ðð±ðð¢ð­ðð ð­ð ̈ ðð§ð§ð… ([source](https://www.linkedin.com/company/po%c3%a1s-bioenergy/#post-18869c8cd623))

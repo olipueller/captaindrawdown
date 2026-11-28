@@ -7,7 +7,7 @@ url: "/directory/marnova/"
 pathway: "Ocean CDR"
 liveliness: "🟡 Moderate"
 seo_title: "Marnova: ocean CDR company | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.marnova.co/"
 ---
 
@@ -15,7 +15,7 @@ company_url: "https://www.marnova.co/"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Macroalgae cultivation and sinking<br><small>Grows seaweed or other algae and sinks the biomass in deep water.</small></td></tr>
   <tr><th>Country</th><td>Unknown</td></tr>
   <tr><th>Website</th><td><a href="https://www.marnova.co/" target="_blank" rel="noopener">https://www.marnova.co/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -30,6 +30,7 @@ Marnova is an early-stage climate-tech startup that wants to manage Sargassum se
 
 ## History
 
+- **2026-11-28** — Method set to Macroalgae cultivation and sinking ([source](https://www.marnova.co/))
 - **2026-11-16** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://www.marnova.co/oursolution))
 - **2026-11-16** — Classified as Ocean CDR, review needed, 🟡 Moderate ([source](https://marnova.co/))
 - **2026-11-16** — Added to the directory ([source](https://marnova.co/))

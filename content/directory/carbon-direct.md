@@ -7,7 +7,7 @@ url: "/directory/carbon-direct/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Carbon Direct: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-10-30"
+lastmod: "2026-11-28"
 company_url: "https://www.carbon-direct.com/"
 company_linkedin: "https://www.linkedin.com/company/carbon-direct/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>CDR Platform/Marketplace</td></tr>
+  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbon-direct.com/" target="_blank" rel="noopener">https://www.carbon-direct.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-direct/" target="_blank" rel="noopener">carbon-direct</a></td></tr>
@@ -39,6 +39,8 @@ Carbon Direct is a New York-based science-driven carbon management firm that adv
 
 ## History
 
+- **2026-11-28** — Method set to Advisory and project development ([source](https://www.carbon-direct.com/))
+- **2026-11-27** — News: Carbon Direct: At a COP31 that failed to enhance climate finance or decarbonisation commitments... ([source](https://www.linkedin.com/company/carbon-direct/#post-ee488b8fd66e))
 - **2026-10-30** — News: Banyu Carbon direct-air-capture prototype trial at CSIRO In-Situ Laboratory — dac ([source](https://www.greatlakesadvocate.com.au/story/9378644/aussie-sun-meets-us-tech-in-carbon-capture-experiment))
 - **2026-10-15** — News: Pachama: We’re thrilled to share that Pachama is joining the Carbon Direct family! Today we’re… ([source](https://www.linkedin.com/company/pachama/#post-8e7fdb5e4a92))
 - **2026-09-23** — News: Relae, Microsoft Publish New High-Quality CDR Criteria, Addressing Delivery Risk For The First Time ([source](https://carbonherald.com/relae-microsoft-publish-new-high-quality-cdr-criteria-addressing-delivery-risk-for-the-first-time/?utm_source=rss&utm_medium=rss&utm_campaign=relae-microsoft-publish-new-high-quality-cdr-criteria-addressing-delivery-risk-for-the-first-time))
@@ -67,8 +69,6 @@ Carbon Direct is a New York-based science-driven carbon management firm that adv
 - **2026-04-28** — News: Arca And Carbon Direct Team Up On Scaling Industrial Mineralization ([source](https://carbonherald.com/arca-and-carbon-direct-team-up-on-scaling-industrial-mineralization/?utm_source=rss&utm_medium=rss&utm_campaign=arca-and-carbon-direct-team-up-on-scaling-industrial-mineralization))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.carbon-direct.com/))
 - **2026-04-18** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.carbon-direct.com/))
-- **2026-04-18** — News: US Energy Department Restores Funding to Carbon Removal Projects - Today in Oil and Gas ([source](https://www.todayinoilandgas.com/2026/04/17/us-energy-department-restores-funding-to-carbon-removal-projects/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

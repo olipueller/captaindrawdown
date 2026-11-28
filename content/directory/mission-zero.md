@@ -7,7 +7,7 @@ url: "/directory/mission-zero/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Mission Zero: direct air capture company, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-27"
+lastmod: "2026-11-28"
 company_url: "https://www.missionzero.tech/"
 company_linkedin: "https://www.linkedin.com/company/missionzerotech/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Liquid Solvent)</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.missionzero.tech/" target="_blank" rel="noopener">https://www.missionzero.tech/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/missionzerotech/" target="_blank" rel="noopener">missionzerotech</a></td></tr>
@@ -35,6 +35,7 @@ Mission Zero Technologies is a UK-based company that develops electrochemical di
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical ([source](https://www.missionzero.tech/))
 - **2026-10-27** — News: Carbon Capture Market Trends And Forecast Analysis Reveal Strong Long-Term Potential ([source](https://www.einpresswire.com/article/951776681/carbon-capture-market-trends-and-forecast-analysis-reveal-strong-long-term-potential))
 - **2026-09-15** — News: Mission Zero: Huge congratulations to our PhD alumni, Shiladitya Ghosh and Jasper Wong , on the… ([source](https://www.linkedin.com/company/missionzerotech/#post-c98522899895))
 - **2026-09-05** — News: Airhive: We’re joining Progressive Energy and Mission Zero Technologies to form UnionDAC - a… ([source](https://www.linkedin.com/company/carbonnet-limited/#post-d2dee555d4ee))

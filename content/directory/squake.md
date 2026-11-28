@@ -7,7 +7,7 @@ url: "/directory/squake/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "SQUAKE: CDR enabling technology, Germany | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.squake.earth"
 company_linkedin: "https://www.linkedin.com/company/squake/"
 company_country: "Germany"
@@ -16,7 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.squake.earth" target="_blank" rel="noopener">https://www.squake.earth</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/squake/" target="_blank" rel="noopener">squake</a></td></tr>
@@ -35,6 +35,7 @@ SQUAKE is a Berlin-based climate tech company providing an API-based platform fo
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.squake.earth))
 - **2026-08-15** — Status Moderate → Active
 - **2026-07-24** — News: Rewind: World's first Deep Mine Storage CDR credits are here! 6 months ago we announced our… ([source](https://www.linkedin.com/company/rewindearth/#post-2323d0d6e9e9))
 - **2026-07-23** — News: SQUAKE: #Rail is the most underreported mode in corporate travel. Today, we're changing that. We're ([source](https://www.linkedin.com/company/squake/#post-8a3dc5a72f0d))

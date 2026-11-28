@@ -7,7 +7,7 @@ url: "/directory/phykos/"
 pathway: "Ocean CDR"
 liveliness: "🔴 Likely Dead"
 seo_title: "Phykos: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.phykos.co/"
 company_linkedin: "https://www.linkedin.com/company/phykos-pbc/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Secondary pathways</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>Marine CDR (Other)</td></tr>
+  <tr><th>Method</th><td>Macroalgae cultivation and sinking<br><small>Grows seaweed or other algae and sinks the biomass in deep water.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.phykos.co/" target="_blank" rel="noopener">https://www.phykos.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/phykos-pbc/" target="_blank" rel="noopener">phykos-pbc</a></td></tr>
@@ -36,6 +36,7 @@ Phykos, PBC is an Oakland, California ocean CDR startup founded in 2020 by ex-Go
 
 ## History
 
+- **2026-11-28** — Method set to Macroalgae cultivation and sinking ([source](https://www.phykos.co/))
 - **2026-05-01** — Status Suspect → Likely Dead ([source](https://newzchain.com/ocean-carbon-removal-a-new-frontier-in-climate-solutions-with-phykos/))
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟠 Suspect ([source](https://www.phykos.co/))
 - **2026-04-19** — Status Suspect → Likely Dead ([source](https://newzchain.com/ocean-carbon-removal-a-new-frontier-in-climate-solutions-with-phykos/))

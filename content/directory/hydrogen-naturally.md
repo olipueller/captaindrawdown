@@ -7,7 +7,7 @@ url: "/directory/hydrogen-naturally/"
 pathway: "BECCS"
 liveliness: "🔴 Likely Dead"
 seo_title: "Hydrogen Naturally: BECCS company, Canada | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.h2naturally.com/"
 company_linkedin: "https://www.linkedin.com/company/hydrogen-naturally/"
 company_country: "Canada"
@@ -16,6 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biomass to hydrogen or fuels with CCS<br><small>Gasifies or converts biomass into hydrogen or fuels and stores the CO2 of the process.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.h2naturally.com/" target="_blank" rel="noopener">https://www.h2naturally.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/hydrogen-naturally/" target="_blank" rel="noopener">hydrogen-naturally</a></td></tr>
@@ -34,6 +35,7 @@ Hydrogen Naturally (H2N) is a Canadian startup founded by Brian Fehr and Ian Mac
 
 ## History
 
+- **2026-11-28** — Method set to Biomass to hydrogen or fuels with CCS ([source](https://www.h2naturally.com/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://www.h2naturally.com/home-2))
 - **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.h2naturally.com))
 - **2026-04-19** — Status Active → Likely Dead ([source](https://www.h2naturally.com/home-2))

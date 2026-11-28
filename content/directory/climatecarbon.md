@@ -7,7 +7,7 @@ url: "/directory/climatecarbon/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "ClimateCarbon: biochar division, Germany | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.climatecarbon.de/"
 company_country: "Germany"
 ---
@@ -16,6 +16,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.climatecarbon.de/" target="_blank" rel="noopener">https://www.climatecarbon.de/</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
@@ -32,6 +33,7 @@ ClimateCarbon Eberswalde GmbH & Co. KG is a dedicated biochar subsidiary/SPV of 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.climatecarbon.de/))
 - **2026-05-01** — Status Suspect → Likely Dead ([source](https://www.climatecarbon.de/))
 - **2026-04-19** — Classified as Biochar, division, 🟠 Suspect ([source](https://www.climatecarbon.de/ueber-uns/))
 - **2026-04-19** — Status Moderate → Likely Dead ([source](https://www.climatecarbon.de/))

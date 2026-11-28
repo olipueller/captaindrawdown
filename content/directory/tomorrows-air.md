@@ -7,7 +7,7 @@ url: "/directory/tomorrows-air/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Tomorrow's Air: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.tomorrowsair.com/"
 company_linkedin: "https://www.linkedin.com/company/tomorrows-air/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>DAC, Biochar, Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.tomorrowsair.com/" target="_blank" rel="noopener">https://www.tomorrowsair.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/tomorrows-air/" target="_blank" rel="noopener">tomorrows-air</a></td></tr>
@@ -36,6 +36,7 @@ Tomorrow's Air is a carbon removal collective and marketplace for the travel ind
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.tomorrowsair.com/))
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.tomorrowsair.com/))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/tomorrows-air))

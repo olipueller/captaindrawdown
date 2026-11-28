@@ -7,7 +7,7 @@ url: "/directory/bioflux/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "BioFlux: biochar ecosystem company, Netherlands | Captain Drawdown"
-lastmod: "2026-10-17"
+lastmod: "2026-11-28"
 company_url: "https://www.bioflux.earth/"
 company_linkedin: "https://www.linkedin.com/company/bioflux-eu/"
 company_country: "Netherlands"
@@ -17,7 +17,7 @@ company_country: "Netherlands"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Biomass Carbon Removal</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://www.bioflux.earth/" target="_blank" rel="noopener">https://www.bioflux.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bioflux-eu/" target="_blank" rel="noopener">bioflux-eu</a></td></tr>
@@ -40,6 +40,7 @@ BioFlux is a consultancy focused on biochar carbon removal project development. 
 
 ## History
 
+- **2026-11-28** — Method set to Services and field building ([source](https://www.bioflux.earth/))
 - **2026-10-17** — News: #carbonremoval #carbonmarkets #enhancedrockweathering #brusselsclimateweek | Mati Carbon ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7516726775444361216/))
 - **2026-10-12** — News: EU’s Carbon Removal Push Opens New Opportunities In Emerging Markets ([source](https://carbonherald.com/eus-carbon-removal-push-opens-new-opportunities-emerging-markets/?utm_source=rss&utm_medium=rss&utm_campaign=eus-carbon-removal-push-opens-new-opportunities-emerging-markets))
 - **2026-09-01** — News: IDH, reVive, and BioFlux Publish Report on In-Setting Biochar Applications Across Agricultural… ([source](https://biochartoday.com/news/idh-revive-and-bioflux-publish-report-on-in-setting-biochar-applications-across-agricultural-supply-chains/?utm_source=bluesky&utm_medium=jetpack_social))

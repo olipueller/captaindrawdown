@@ -7,7 +7,7 @@ url: "/directory/rock-flour-company/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
 seo_title: "Rock Flour Company: enhanced weathering company, Denmark | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://www.rockflour.co/"
 company_linkedin: "https://www.linkedin.com/company/rockflourcompany/"
 company_country: "Denmark"
@@ -16,7 +16,7 @@ company_country: "Denmark"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Enhanced Rock Weathering</td></tr>
+  <tr><th>Method</th><td>Rock and input supply<br><small>Quarries, mills, treats or supplies the rock, or products that speed its weathering, and spreads none itself.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Website</th><td><a href="https://www.rockflour.co/" target="_blank" rel="noopener">https://www.rockflour.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/rockflourcompany/" target="_blank" rel="noopener">rockflourcompany</a></td></tr>
@@ -39,6 +39,8 @@ Founded in 2023 by Greenland native and noted geologist Minik Rosing and climate
 
 ## History
 
+- **2026-11-28** — Method set to Rock and input supply ([source](https://www.rockflour.co/))
+- **2026-11-26** — News: Rock Flour Company | 13 likes · 1 comment | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:share:7531636918963318784/))
 - **2026-11-19** — News: Rock Flour Company: Europe has taken a concrete step towards certifying enhanced rock weathering... ([source](https://www.linkedin.com/company/rockflourcompany/#post-5eeea27f9697))
 - **2026-11-19** — News: #enhancedweathering #carbonremoval #crcf #soilhealth #greenland | Rock Flour Company ([source](https://www.linkedin.com/feed/update/urn:li:share:7528938164049182721/))
 - **2026-10-20** — News: Rock Flour Company in the EBC AgTech Catalogue 2026 | Rock Flour Company ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7518247467411476480/))

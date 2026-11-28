@@ -7,7 +7,7 @@ url: "/directory/aquafin/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Aquafin: biochar as a side business, Belgium | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.aquafin.be/"
 company_linkedin: "https://www.linkedin.com/company/aquafin/"
 company_country: "Belgium"
@@ -16,6 +16,7 @@ company_country: "Belgium"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Website</th><td><a href="https://www.aquafin.be/" target="_blank" rel="noopener">https://www.aquafin.be/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aquafin/" target="_blank" rel="noopener">aquafin</a></td></tr>
@@ -34,6 +35,7 @@ Aquafin is the Flemish wastewater treatment utility, owned by the Flemish Enviro
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.aquafin.be/))
 - **2026-05-01** — Status Moderate → Active ([source](https://carbonherald.com/belgian-wastewater-treatment-expert-aquafin-to-develop-a-biochar-project/))
 - **2026-05-01** — Status Active → Moderate ([source](https://carbonherald.com/belgian-wastewater-treatment-expert-aquafin-to-develop-a-biochar-project/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://carbonherald.com/belgian-wastewater-treatment-expert-aquafin-to-develop-a-biochar-project/))

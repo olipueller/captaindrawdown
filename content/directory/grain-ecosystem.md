@@ -7,7 +7,7 @@ url: "/directory/grain-ecosystem/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Grain Ecosystem: biochar ecosystem company, United States | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://grainecosystem.com/"
 company_linkedin: "https://www.linkedin.com/company/grain-ecosystem/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://grainecosystem.com/" target="_blank" rel="noopener">https://grainecosystem.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/grain-ecosystem/" target="_blank" rel="noopener">grain-ecosystem</a></td></tr>
@@ -35,6 +36,7 @@ Grain Ecosystem was a Boston-based digital platform (founded 2022) that provided
 
 ## History
 
+- **2026-11-28** — Method set to Services and field building ([source](https://grainecosystem.com/))
 - **2026-10-02** — News: Grain Ecosystem: Today, weâre proud to share an important update in the Grain journey. Mangrove ([source](https://www.linkedin.com/company/grain-ecosystem/#post-0f744574a362))
 - **2026-08-15** — Status Moderate → Active
 - **2026-07-23** — News: Grain Ecosystem: Today, we’re proud to share an important update in the Grain journey. Mangrove Sy ([source](https://www.linkedin.com/company/grain-ecosystem/#post-6b24e80dbaec))

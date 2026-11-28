@@ -7,7 +7,7 @@ url: "/directory/pure-carbon-partners-pcp/"
 pathway: "Enabling Tech"
 liveliness: "🟡 Moderate"
 seo_title: "Pure Carbon Partners (PCP): CDR enabling technology | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.purecarbon.partners/"
 company_linkedin: "https://www.linkedin.com/company/pure-carbon-partners/"
 ---
@@ -15,7 +15,7 @@ company_linkedin: "https://www.linkedin.com/company/pure-carbon-partners/"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
   <tr><th>Country</th><td>Unknown</td></tr>
   <tr><th>Website</th><td><a href="https://www.purecarbon.partners/" target="_blank" rel="noopener">https://www.purecarbon.partners/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/pure-carbon-partners/" target="_blank" rel="noopener">pure-carbon-partners</a></td></tr>
@@ -34,6 +34,7 @@ Pure Carbon Partners (PCP) is a buyer-side carbon asset management and procureme
 
 ## History
 
+- **2026-11-28** — Method set to Advisory and project development ([source](https://www.purecarbon.partners/))
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.purecarbon.partners/))
 - **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/marketplace/pure-carbon-partners-pcp))

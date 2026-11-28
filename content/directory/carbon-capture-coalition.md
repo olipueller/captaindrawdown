@@ -7,7 +7,7 @@ url: "/directory/carbon-capture-coalition/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Carbon Capture Coalition: CDR enabling technology, United States | Captain Drawdown"
-lastmod: "2026-11-10"
+lastmod: "2026-11-28"
 company_url: "https://carboncapturecoalition.org/"
 company_linkedin: "https://www.linkedin.com/company/carbon-capture-coalition/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://carboncapturecoalition.org/" target="_blank" rel="noopener">https://carboncapturecoalition.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-capture-coalition/" target="_blank" rel="noopener">carbon-capture-coalition</a></td></tr>
@@ -36,6 +36,8 @@ The Carbon Capture Coalition is a US nonpartisan policy advocacy coalition conve
 
 ## History
 
+- **2026-11-28** — Method set to Research and field building ([source](https://carboncapturecoalition.org/))
+- **2026-11-24** — News: Carbon Capture Coalition Submits Class VI Permitting Reform Proposals To EPA ([source](https://carbonherald.com/carbon-capture-coalition-submits-class-vi-permitting-reform-proposals-to-epa/?utm_source=rss&utm_medium=rss&utm_campaign=carbon-capture-coalition-submits-class-vi-permitting-reform-proposals-to-epa))
 - **2026-11-10** — News: Carbon Capture Coalition: Class VI Primacy Updates The U.S. EPA's proposed approval of Class VI... ([source](https://www.linkedin.com/company/carbon-capture-coalition/#post-61161a97ab21))
 - **2026-10-29** — News: How to Foster a Direct Air Capture Cost ‘Miracle’: What DAC Can Learn from Solar ([source](https://kleinmanenergy.upenn.edu/research/publications/how-to-foster-a-direct-air-capture-cost-miracle-what-dac-can-learn-from-solar/))
 - **2026-10-10** — News: Carbon Capture Coalition: ADM is preparing to enter the voluntary carbon removal market with a new… ([source](https://www.linkedin.com/company/carbon-capture-coalition/#post-ee7de7609525))

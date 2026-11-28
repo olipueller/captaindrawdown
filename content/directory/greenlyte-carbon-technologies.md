@@ -7,7 +7,7 @@ url: "/directory/greenlyte-carbon-technologies/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Greenlyte Carbon Technologies: direct air capture company, Germany | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.greenlyte.tech/"
 company_linkedin: "https://www.linkedin.com/company/greenlyte-carbon-technologies/"
 company_country: "Germany"
@@ -16,7 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Liquid Solvent)</td></tr>
+  <tr><th>Method</th><td>Liquid solvent<br><small>Air contacts a liquid (hydroxide or amino-acid solution) that binds CO2; heat regenerates the liquid.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.greenlyte.tech/" target="_blank" rel="noopener">https://www.greenlyte.tech/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/greenlyte-carbon-technologies/" target="_blank" rel="noopener">greenlyte-carbon-technologies</a></td></tr>
@@ -39,6 +39,7 @@ Greenlyte Carbon Technologies is a German DAC startup founded in 2022 and headqu
 
 ## History
 
+- **2026-11-28** — Method set to Liquid solvent ([source](https://www.greenlyte.tech/))
 - **2026-11-08** — review 2026-11-08: stays supplier. Own business is e-fuels (LiquidSolar SNG plant Duisburg, e-SAF and e-methanol offtakes), but its 100 t… ([source](https://www.greenlyte.tech/))
 - **2026-10-08** — News: Greenlyte Carbon Technologies: Our team is making strong progress towards de-risking our… ([source](https://www.linkedin.com/company/greenlyte-carbon-technologies/#post-6ce18673a40a))
 - **2026-09-03** — News: Greenlyte Carbon Technologies: Our team is making strong progress towards de-risking our… ([source](https://www.linkedin.com/company/greenlyte-carbon-technologies/#post-a76640f9153a))

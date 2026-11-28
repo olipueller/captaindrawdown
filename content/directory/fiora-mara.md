@@ -7,7 +7,7 @@ url: "/directory/fiora-mara/"
 pathway: "Ocean CDR"
 liveliness: "🔴 Likely Dead"
 seo_title: "Fiora Mara: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://fioramara.com/"
 company_linkedin: "https://www.linkedin.com/company/fiora-mara/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Marine CDR (Other)</td></tr>
+  <tr><th>Method</th><td>Macroalgae cultivation and sinking<br><small>Grows seaweed or other algae and sinks the biomass in deep water.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://fioramara.com/" target="_blank" rel="noopener">https://fioramara.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/fiora-mara/" target="_blank" rel="noopener">fiora-mara</a></td></tr>
@@ -35,6 +35,7 @@ Fiora Mara is an early-stage New York–based marine CDR startup founded in 2024
 
 ## History
 
+- **2026-11-28** — Method set to Macroalgae cultivation and sinking ([source](https://fioramara.com/))
 - **2026-08-15** — Status Active → Likely Dead ([source](https://www.1000gretas.org/post/1000-gretas-welcomes-fiora-mara-pioneering-ocean-based-climate-solutions))
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://fioramara.com/blog/))
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://fioramara.com/))

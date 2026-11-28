@@ -7,7 +7,7 @@ url: "/directory/deep-carbon-africa-pvt-ltd/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "Deep Carbon Africa Pvt Ltd: biochar company, Mauritius | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://parallelsouth.earth/"
 company_linkedin: "https://www.linkedin.com/company/dca-earth/"
 company_country: "Mauritius"
@@ -17,7 +17,7 @@ company_country: "Mauritius"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Mauritius</td></tr>
   <tr><th>Website</th><td><a href="https://parallelsouth.earth/" target="_blank" rel="noopener">https://parallelsouth.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/dca-earth/" target="_blank" rel="noopener">dca-earth</a></td></tr>
@@ -36,6 +36,7 @@ Parallel South, formerly Deep Carbon Africa Pvt Ltd, is an early-stage carbon re
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://parallelsouth.earth/))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://parallelsouth.earth/about-2/))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://deepcarbonafrica.com/))
 - **2026-11-16** — Reactivated: website reachable again

@@ -7,7 +7,7 @@ url: "/directory/poet/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "POET: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://poet.com/"
 company_linkedin: "https://www.linkedin.com/company/poet/"
 company_country: "United States"
@@ -16,6 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Fermentation CO2 with storage<br><small>Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://poet.com/" target="_blank" rel="noopener">https://poet.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/poet/" target="_blank" rel="noopener">poet</a></td></tr>
@@ -34,6 +35,7 @@ POET LLC is the world's largest bioethanol producer, headquartered in Sioux Fall
 
 ## History
 
+- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://poet.com/))
 - **2026-07-24** — News: CDRterra: How can carbon dioxide removal (CDR) policies be designed to be not only effective, but… ([source](https://www.linkedin.com/company/cdrterra/#post-144aab44c262))
 - **2026-07-02** — News: CDR: POLICIES AND ETHICS | CDRterra ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7478387791521959936/))
 - **2026-05-29** — News: It must be painful to share a story about a biofuels decarbonization project, but I know what a big ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mmynkylfb22q))

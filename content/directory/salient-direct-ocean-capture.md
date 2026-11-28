@@ -7,14 +7,14 @@ url: "/directory/salient-direct-ocean-capture/"
 pathway: "Ocean CDR"
 liveliness: "🟢 Active"
 seo_title: "Salient Direct Ocean Capture: ocean CDR company | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_linkedin: "https://www.linkedin.com/company/salient-doc/"
 ---
 
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Direct ocean removal<br><small>Strips CO2 from seawater, mostly by electrochemistry, so the water takes up CO2 from the air again.</small></td></tr>
   <tr><th>Country</th><td>Unknown</td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/salient-doc/" target="_blank" rel="noopener">salient-doc</a></td></tr>
   <tr><th>Status</th><td>Active (score: 70/100)</td></tr>
@@ -30,6 +30,7 @@ Salient Direct Ocean Capture (Salient DOC) is an early-stage startup pioneering 
 
 ## History
 
+- **2026-11-28** — Method set to Direct ocean removal
 - **2026-10-15** — Status Moderate → Active
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://www.linkedin.com/company/salient-doc))
 - **2026-04-19** — Status Suspect → Moderate

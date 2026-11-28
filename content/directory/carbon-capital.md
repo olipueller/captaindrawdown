@@ -7,7 +7,7 @@ url: "/directory/carbon-capital/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Carbon Capital: biochar company, Namibia | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carboncapital.com.na/"
 company_linkedin: "https://www.linkedin.com/company/carboncapitalnamibia/"
 company_country: "Namibia"
@@ -16,6 +16,7 @@ company_country: "Namibia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Namibia</td></tr>
   <tr><th>Website</th><td><a href="https://www.carboncapital.com.na/" target="_blank" rel="noopener">https://www.carboncapital.com.na/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carboncapitalnamibia/" target="_blank" rel="noopener">carboncapitalnamibia</a></td></tr>
@@ -34,6 +35,7 @@ Carbon Capital is a Namibian bioeconomy company established in 2020 by Cirrus Ca
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.carboncapital.com.na/))
 - **2026-08-31** — News: Carbon Capital: Credit where credit’s due (literally). Farm Gai Kaisa 159 is now A-rated by… ([source](https://www.linkedin.com/company/carboncapitalnamibia/#post-5bd751b5f8bf))
 - **2026-08-16** — News: Carbon Capital: Weâre excited to share that Farm Gai Kaisa 159 in Namibia has earned an A rating… ([source](https://www.linkedin.com/company/carboncapitalnamibia/#post-8f2a1817afd8))
 - **2026-08-16** — News: Carbon Capital: Credit where creditâs due (literally). Farm Gai Kaisa 159 is now A-rated by… ([source](https://www.linkedin.com/company/carboncapitalnamibia/#post-c70ae0875c12))

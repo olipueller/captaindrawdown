@@ -7,7 +7,7 @@ url: "/directory/nellie/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Nellie: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-05"
+lastmod: "2026-11-28"
 company_url: "https://www.nellie.tech/"
 company_linkedin: "https://www.linkedin.com/company/nellie-tech/"
 company_country: "United Kingdom"
@@ -17,6 +17,7 @@ company_country: "United Kingdom"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>DAC, BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.nellie.tech/" target="_blank" rel="noopener">https://www.nellie.tech/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nellie-tech/" target="_blank" rel="noopener">nellie-tech</a></td></tr>
@@ -35,6 +36,7 @@ Nellie Technologies is a UK pure-play CDR supplier operating a pilot site at Mwy
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.nellie.tech/))
 - **2026-11-05** — News: Nellie Mwyndy Cross - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/nellie-mwyndy-cross/))
 - **2026-08-01** — News: Nellie Technologies: Today, on #EarthDay 2026, weâve switched on something important. Nellie has… ([source](https://www.linkedin.com/company/nellie-tech/#post-0683373a71ab))
 - **2026-07-25** — News: Nellie: Today, on #EarthDay 2026, we’ve switched on something important. Nellie has deployed its… ([source](https://www.linkedin.com/company/nellie-tech/#post-55b617ca06fb))

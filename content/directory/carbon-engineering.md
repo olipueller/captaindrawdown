@@ -7,7 +7,7 @@ url: "/directory/carbon-engineering/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Carbon Engineering: direct air capture division, Canada | Captain Drawdown"
-lastmod: "2026-10-27"
+lastmod: "2026-11-28"
 company_url: "https://carbonengineering.com/"
 company_linkedin: "https://www.linkedin.com/company/carbonengineering/"
 company_country: "Canada"
@@ -16,7 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Liquid solvent<br><small>Air contacts a liquid (hydroxide or amino-acid solution) that binds CO2; heat regenerates the liquid.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://carbonengineering.com/" target="_blank" rel="noopener">https://carbonengineering.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonengineering/" target="_blank" rel="noopener">carbonengineering</a></td></tr>
@@ -35,6 +35,8 @@ Carbon Engineering is a Canadian DAC technology developer headquartered in Squam
 
 ## History
 
+- **2026-11-28** — Method set to Liquid solvent ([source](https://carbonengineering.com/))
+- **2026-11-25** — News: “Carbon Engineering ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7531031312103706624/))
 - **2026-10-27** — News: Carbon Capture Market Trends And Forecast Analysis Reveal Strong Long-Term Potential ([source](https://www.einpresswire.com/article/951776681/carbon-capture-market-trends-and-forecast-analysis-reveal-strong-long-term-potential))
 - **2026-10-22** — News: &amp;quot;We should be taking carbon out of the atmosphere to help solve some of the problem. Don’t ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7518806160716574720/))
 - **2026-10-19** — News: Modular Carbon Capture Machine Market Report 2026 Market Research Explores Growth Within A $3.12… ([source](https://www.openpr.com/news/4666083/modular-carbon-capture-machine-market-report-2026-market))
@@ -63,8 +65,6 @@ Carbon Engineering is a Canadian DAC technology developer headquartered in Squam
 - **2026-04-19** — Classified as DAC, division, 🟢 Active ([source](https://carbonengineering.com/news-updates/carbon-engineering-to-invest-in-technology-development-and-research-facilities/))
 - **2026-04-19** — Merged a duplicate entry: Carbon Engineering/Occidental Petroleum
 - **2026-04-19** — Status Active → Moderate ([source](https://carbonengineering.com/news-updates/carbon-engineering-to-invest-in-technology-development-and-research-facilities/))
-- **2026-04-19** — Classified as DAC, division, 🟢 Active ([source](https://carbonengineering.com/))
-- **2026-04-19** — Classified as DAC, division, 🟢 Active ([source](https://www.oxy.com/news/news-releases/occidental-enters-into-agreement-to-acquire-direct-air-capture-technology-innovator-carbon-engineering/))
 
 ---
 

@@ -7,7 +7,7 @@ url: "/directory/remove/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "remove: CDR enabling technology, Netherlands | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://remove.global/"
 company_linkedin: "https://www.linkedin.com/company/remove-accelerator/"
 company_country: "Netherlands"
@@ -16,7 +16,7 @@ company_country: "Netherlands"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://remove.global/" target="_blank" rel="noopener">https://remove.global/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/remove-accelerator/" target="_blank" rel="noopener">remove-accelerator</a></td></tr>
@@ -35,6 +35,20 @@ remove is a non-profit accelerator program focused solely on carbon dioxide remo
 
 ## History
 
+- **2026-11-28** — Method set to Research and field building ([source](https://remove.global/))
+- **2026-11-28** — News: https://Puro.earth has certified and issued 280,449 CO2 Removal Certificates (CORCs) for a carbon... ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3n3exo3igy22n))
+- **2026-11-27** — News: Climeworks | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7532064541539749888/))
+- **2026-11-25** — News: Student founded company in dorm room after reading ORNL paper ([source](https://www.oakridger.com/story/business/2026/11/25/dorm-room-startup-sold-to-occidental-petroleum/90078373007/))
+- **2026-11-23** — News: Don’t Bet on It - by Roger Pielke Jr. - The Honest Broker ([source](https://rogerpielkejr.substack.com/p/dont-bet-on-it))
+- **2026-11-23** — News: Apples to Oranges: Perspectives from the Judges of the XPRIZE Carbon Removal ([source](https://doi.org/10.1017/cat.2026.10016))
+- **2026-11-23** — News: COP31 climate summit risks failure as talks go deep into overtime ([source](https://www.cnbc.com/2026/11/21/cop31-climate-summit-risks-failure-as-talks-go-deep-into-overtime.html))
+- **2026-11-22** — News: COP31 climate summit risks failure as talks go deep into overtime | The Straits Times ([source](https://www.straitstimes.com/world/europe/cop31-climate-summit-risks-failure-as-talks-go-deep-into-overtime))
+- **2026-11-22** — News: Fossil fuels omitted from latest climate deal as world faces overshoot of critical temperature... ([source](https://www.dw.com/en/no-mention-of-fossil-fuels-in-latest-cop31-draft-deal/a-79992394))
+- **2026-11-21** — News: COP31 climate talks spill into overtime as nations quarrel over fossil fuels ([source](https://www.rappler.com/world/global-affairs/cop31-overtime-nations-quarrel-fossil-fuels-november-20-2026/))
+- **2026-11-21** — News: Canada sets up national standing offers for carbon removal credits from 19 projects… ([source](https://www.maharlikanews.com/canada-sets-up-national-standing-offers-for-carbon-removal-credits-from-19-projects/))
+- **2026-11-21** — News: ISU Professor Uses Lake Michigan to Advance Marine Carbon Removal Research – Archyde ([source](https://www.archyde.com/isu-professor-uses-lake-michigan-to-advance-marine-carbon-removal-research/))
+- **2026-11-20** — News: 'Gap' in carbon removal: Countries' plans to remove CO2 not enough | ScienceDaily ([source](https://www.sciencedaily.com/releases/2024/05/240503111933.htm))
+- **2026-11-20** — News: We must get serious about carbon removal to bring down global warming, says Tonga PM | The... ([source](https://www.independent.co.uk/climate-change/cop31-tonga-pacific-climate-change-b3086550.html))
 - **2026-11-19** — News: Remove Carbon Today: Remove Carbon Today celebrates its first year with 344 tonnes of CDR retired.... ([source](https://www.linkedin.com/company/remove-carbon-today/#post-05889156d5af))
 - **2026-11-19** — News: Peatland Code Carbon Units UK | ActivoGo ([source](https://www.activogo.com/carbon-offset/carbon-offsets/uk-peatland-carbon-units/))
 - **2026-11-18** — News: Carbon180 Advances Climate Action with Federal Policy Wins, Community Partnerships, and New Carbon... ([source](https://www.financialcontent.com/article/gnwcq-2026-11-18-carbon180-advances-climate-action-with-federal-policy-wins-community-partnerships-and-new-carbon-removal-frameworks))
@@ -51,20 +65,6 @@ remove is a non-profit accelerator program focused solely on carbon dioxide remo
 - **2026-11-16** — News: Frontend Developer (Angular and React) at Mati Carbon in Bengaluru, Karnataka | Dreamwork ([source](https://www.dreamworkhq.com/job/bde8a720-8bce-4f9e-9d19-e2b82ce5757a))
 - **2026-11-15** — News: Metal–organic framework - Wikipedia ([source](https://en.wikipedia.org/wiki/Metal%E2%80%93organic_framework))
 - **2026-11-15** — News: Capture6: Venn Foundation 's October newsletter (link below) spotlights an exciting new PRI... ([source](https://www.linkedin.com/company/capture6/#post-08f48a6a0006))
-- **2026-11-15** — News: CUR8: When it comes to climate action it pays to use portfolios. A new paper in Nature Climate... ([source](https://www.linkedin.com/company/cur8earth/#post-5e123e4c5e4e))
-- **2026-11-12** — News: Could Cement Plants Remove CO2 From the Atmosphere? ([source](https://www.azocleantech.com/article.aspx?ArticleID=2224))
-- **2026-11-11** — News: Remove Carbon Today Celebrates First Year With 344 Tonnes Of Retired CDR Purchased By Individuals ([source](https://carbonherald.com/remove-carbon-today-celebrates-first-year-with-344-tonnes-of-retired-cdr-purchased-by-individuals/?utm_source=rss&utm_medium=rss&utm_campaign=remove-carbon-today-celebrates-first-year-with-344-tonnes-of-retired-cdr-purchased-by-individuals))
-- **2026-11-11** — News: From mineral weathering to alkalinity export: a soil-barrier diagnostic for enhanced rock... ([source](https://doi.org/10.3389/fclim.2026.1979636))
-- **2026-11-11** — News: Location-Specific Design Space Identification In Direct Air Capture Via Adsorption ([source](https://aiche.confex.com/aiche/2026/meetingapp.cgi/Paper/732244))
-- **2026-11-10** — News: 344 Tonnes Retired in Year One as Individuals Turn to Durable Carbon Removal ([source](https://www.einpresswire.com/article/955673300/344-tonnes-retired-in-year-one-as-individuals-turn-to-durable-carbon-removal))
-- **2026-11-10** — News: We know how to remove CO2 from the air. We will use rocks for this – Adrian Podgórny (Green... ([source](https://mamstartup.pl/wiemy-jak-usunac-co2-z-powietrza-wykorzystamy-do-tego-skaly-adrian-podgorny-green-sequest/))
-- **2026-11-10** — News: German Biochar Association: !!Carbon removal has a new route to EU funding!! For the first time... ([source](https://www.linkedin.com/company/fachverband-pflanzenkohle-e-v/#post-bd86d6bc136f))
-- **2026-11-09** — News: U.S. researchers test sunlight-powered technology to capture carbon from air ([source](https://sana.sy/en/miscellaneous/2357417/))
-- **2026-11-09** — News: Why voluntary climate programs should incorporate carbon credits ([source](https://trellis.net/article/sbti-net-zero-carbon-credits/))
-- **2026-11-07** — News: Lithos: Four years ago, it was still an open question whether rocks would weather fast enough to... ([source](https://www.linkedin.com/company/lithoscarbon/#post-9fddbf3aecfa))
-- **2026-11-07** — News: This new concrete is stronger and pulls CO2 from the air | ScienceDaily ([source](https://www.sciencedaily.com/releases/2026/09/260921081105.htm))
-- **2026-11-06** — News: Sunlight-powered technology aims to remove carbon dioxide from the atmosphere - Caribbean... ([source](https://www.cbc.bb/main-stories/sunlight-powered-technology-aims-to-remove-carbon-dioxide-from-the-atmosphere/))
-- **2026-11-06** — News: Enhanced weathering in China’s acidic rice fields offers potential agronomic co-benefits ([source](https://cdrxiv.org/preprint/583))
 
 ---
 

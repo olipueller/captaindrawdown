@@ -7,7 +7,7 @@ url: "/directory/kurovia-gmbh/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "KuroVia GmbH: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://kurovia.de"
 company_linkedin: "https://www.linkedin.com/company/kurovia-gmbh/"
 company_country: "Germany"
@@ -17,7 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://kurovia.de" target="_blank" rel="noopener">https://kurovia.de</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/kurovia-gmbh/" target="_blank" rel="noopener">kurovia-gmbh</a></td></tr>
@@ -36,6 +36,7 @@ KuroVia GmbH is a German climate-tech startup based in Meerbusch that develops, 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://kurovia.de))
 - **2026-11-15** — Status Moderate → Active
 - **2026-05-01** — Status Active → Moderate
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://kurovia.de/))

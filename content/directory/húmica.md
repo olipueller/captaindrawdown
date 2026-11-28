@@ -7,7 +7,7 @@ url: "/directory/húmica/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Húmica: biochar company, Mexico | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://humica.mx/"
 company_linkedin: "https://www.linkedin.com/company/h%C3%BAmica/"
 company_country: "Mexico"
@@ -17,6 +17,7 @@ company_country: "Mexico"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Mexico</td></tr>
   <tr><th>Website</th><td><a href="https://humica.mx/" target="_blank" rel="noopener">https://humica.mx/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/h%C3%BAmica/" target="_blank" rel="noopener">h%C3%BAmica</a></td></tr>
@@ -35,6 +36,7 @@ Húmica is a Mexican soil-biotechnology startup founded in 2020 that works with 
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://humica.mx/))
 - **2026-11-15** — Status Likely Dead → Active ([source](https://thoughtforfood.org/content-hub/meet-humica-a-mexican-startup-on-a-mission-to-solve-climate-change-by-reviving-ancient-soil-tech/))
 - **2026-10-15** — Status Active → Likely Dead ([source](https://thoughtforfood.org/content-hub/meet-humica-a-mexican-startup-on-a-mission-to-solve-climate-change-by-reviving-ancient-soil-tech/))
 - **2026-05-01** — Status Moderate → Active ([source](https://thoughtforfood.org/content-hub/meet-humica-a-mexican-startup-on-a-mission-to-solve-climate-change-by-reviving-ancient-soil-tech/))

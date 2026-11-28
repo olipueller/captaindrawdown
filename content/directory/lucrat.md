@@ -7,7 +7,7 @@ url: "/directory/lucrat/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Lucrat: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.lucrat.de/"
 company_linkedin: "https://www.linkedin.com/company/lucrat/"
 company_country: "Germany"
@@ -16,6 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Turns biochar into products (soil blends, feed, building materials, filters) and does not mainly produce the char.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.lucrat.de/" target="_blank" rel="noopener">https://www.lucrat.de/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/lucrat/" target="_blank" rel="noopener">lucrat</a></td></tr>
@@ -32,6 +33,7 @@ LUCRAT GmbH is a small biochar company in Steinfurt, North Rhine-Westphalia, Ger
 
 ## History
 
+- **2026-11-28** — Method set to Biochar products ([source](https://www.lucrat.de/))
 - **2026-11-16** — Status Moderate → Likely Dead ([source](https://below2.earth/projects/biochar/))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://biochar-zero.com/company/lucrat-gmbh/))
 - **2026-11-16** — Reactivated: website reachable again

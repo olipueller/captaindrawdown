@@ -7,7 +7,7 @@ url: "/directory/terrafixing/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "TerraFixing: direct air capture company, Canada | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.terrafixing.com/"
 company_linkedin: "https://www.linkedin.com/company/terrafixing/"
 company_country: "Canada"
@@ -16,7 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.terrafixing.com/" target="_blank" rel="noopener">https://www.terrafixing.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/terrafixing/" target="_blank" rel="noopener">terrafixing</a></td></tr>
@@ -39,6 +39,7 @@ TerraFixing is an Ottawa-based direct air capture startup founded in 2021 by two
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.terrafixing.com/))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.canada.ca/en/natural-resources-canada/news/2025/08/canada-invests-in-carbon-capture-and-storage-in-ottawa.html))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
 

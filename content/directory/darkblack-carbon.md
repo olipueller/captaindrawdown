@@ -7,7 +7,7 @@ url: "/directory/darkblack-carbon/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "DarkBlack Carbon: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://darkblackcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/dark-black-carbon/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://darkblackcarbon.com/" target="_blank" rel="noopener">https://darkblackcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/dark-black-carbon/" target="_blank" rel="noopener">dark-black-carbon</a></td></tr>
@@ -32,6 +32,7 @@ DarkBlack Carbon is a UK start-up based near Market Harborough, Leicestershire, 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://darkblackcarbon.com/))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://darkblackcarbon.com/))
 - **2026-11-16** — Reactivated: website reachable again
 - **2026-04-19** — Deactivated: website unreachable

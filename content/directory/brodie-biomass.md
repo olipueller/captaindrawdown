@@ -7,7 +7,7 @@ url: "/directory/brodie-biomass/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Brodie Biomass: biochar as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.brodiebiomass.co.uk/"
 company_linkedin: "https://www.linkedin.com/company/brodiebiomass/"
 company_country: "United Kingdom"
@@ -16,6 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.brodiebiomass.co.uk/" target="_blank" rel="noopener">https://www.brodiebiomass.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/brodiebiomass/" target="_blank" rel="noopener">brodiebiomass</a></td></tr>
@@ -37,6 +38,7 @@ Brodie Biomass is a biochar production arm of Brodie Farms, a family-owned Surre
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.brodiebiomass.co.uk/))
 - **2026-11-04** — News: Brodie Biomass: #Woodtek has just completed a major upgrade to Bibi, our C1000 pyrolysis unit.… ([source](https://www.linkedin.com/company/brodiebiomass/#post-348e5b37b061))
 - **2026-10-05** — News: Brodie Biomass: We are delighted to confirm that our European Biochar Certificate (EBC)… ([source](https://www.linkedin.com/company/brodiebiomass/#post-afb99000a5ce))
 - **2026-08-30** — News: Accend AS: Proud to have supported Brodie Biomass along this journey, from early feasibility… ([source](https://www.linkedin.com/company/accend-conusulting/#post-2b823706ecf9))

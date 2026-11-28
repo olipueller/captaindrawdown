@@ -7,7 +7,7 @@ url: "/directory/nordic-carbon/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Nordic Carbon: biochar company, Denmark | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://www.nordiccarbon.dk/"
 company_linkedin: "https://www.linkedin.com/company/nordic-carbon/"
 company_country: "Denmark"
@@ -16,6 +16,7 @@ company_country: "Denmark"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Website</th><td><a href="https://www.nordiccarbon.dk/" target="_blank" rel="noopener">https://www.nordiccarbon.dk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nordic-carbon/" target="_blank" rel="noopener">nordic-carbon</a></td></tr>
@@ -34,6 +35,8 @@ Nordic Carbon is a Danish biochar developer that sources biomass residues and de
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.nordiccarbon.dk/))
+- **2026-11-25** — News: Nordic Carbon Launches Biochar Production In Ghana ([source](https://carbonherald.com/nordic-carbon-launches-biochar-production-in-ghana/?utm_source=rss&utm_medium=rss&utm_campaign=nordic-carbon-launches-biochar-production-in-ghana))
 - **2026-11-19** — News: What’s stopping companies buying more carbon removal? At COP31, buyers told us it’s not just price... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7529173037703671809/))
 - **2026-10-05** — News: Skyrenu: 250 million allowances is not the same as 250 million tonnes removed. In July, the Europe ([source](https://www.linkedin.com/company/skyrenu-technologies/#post-46fd8a853546))
 - **2026-10-03** — News: Policy Summit takeaways: Unlocking corporate demand for carbon removal starts with clear guidance | ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7510998925823172609/))

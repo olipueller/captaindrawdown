@@ -7,7 +7,7 @@ url: "/directory/adsorb-carbon/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Adsorb Carbon: biochar company, South Africa | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://adsorb.co.za/"
 company_linkedin: "https://www.linkedin.com/company/adsorb-technologies-pty-ltd/"
 company_country: "South Africa"
@@ -16,6 +16,7 @@ company_country: "South Africa"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>South Africa</td></tr>
   <tr><th>Website</th><td><a href="https://adsorb.co.za/" target="_blank" rel="noopener">https://adsorb.co.za/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/adsorb-technologies-pty-ltd/" target="_blank" rel="noopener">adsorb-technologies-pty-ltd</a></td></tr>
@@ -34,6 +35,7 @@ Adsorb is a South African manufacturer of activated carbon operating a plant in 
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://adsorb.co.za/))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://adsorb.co.za/))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://adsorb.co.za/))
 - **2026-07-19** — News: Engineered Biochars Enhances Carbon Dioxide Adsorption while Augmenting Soil Carbon Storage and… ([source](https://doi.org/10.21203/rs.3.rs-10082624/v1))

@@ -7,7 +7,7 @@ url: "/directory/international-tie-disposal/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "International Tie Disposal: biochar division, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://tiedisposal.com/"
 company_country: "United States"
 ---
@@ -15,6 +15,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://tiedisposal.com/" target="_blank" rel="noopener">https://tiedisposal.com/</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
@@ -31,6 +32,7 @@ International Tie Disposal (ITD) is a subsidiary of Polivka International, a Nor
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://tiedisposal.com/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://www.wbtv.com/2024/03/27/nc-community-battles-against-controversial-railroad-project/))
 - **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://tiedisposal.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://tiedisposal.com/))

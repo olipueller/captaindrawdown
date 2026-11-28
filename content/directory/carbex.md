@@ -7,7 +7,7 @@ url: "/directory/carbex/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Carbex: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://carbex.one/"
 company_linkedin: "https://www.linkedin.com/company/carbex-gmbh/"
 company_country: "Germany"
@@ -16,6 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://carbex.one/" target="_blank" rel="noopener">https://carbex.one/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbex-gmbh/" target="_blank" rel="noopener">carbex-gmbh</a></td></tr>
@@ -33,6 +34,7 @@ Carbex GmbH is a German biochar producer based in Dischingen, Baden-Württemberg
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://carbex.one/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://carbex.one/side-facts))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbex.one/kontakt))
 - **2026-04-19** — Status Active → Likely Dead ([source](https://carbex.one/side-facts))

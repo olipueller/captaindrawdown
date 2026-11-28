@@ -7,7 +7,7 @@ url: "/directory/riverse/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Riverse: CDR enabling technology, France | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.riverse.io/"
 company_linkedin: "https://www.linkedin.com/company/riversetech/"
 company_country: "France"
@@ -16,7 +16,7 @@ company_country: "France"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.riverse.io/" target="_blank" rel="noopener">https://www.riverse.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/riversetech/" target="_blank" rel="noopener">riversetech</a></td></tr>
@@ -35,6 +35,7 @@ Riverse (rebranded as Rainbow Standard in 2025) is a French carbon credit certif
 
 ## History
 
+- **2026-11-28** — Method set to Registry and standard ([source](https://www.riverse.io/))
 - **2026-09-03** — News: Sanbra Foods: A quick look at the EcoFix Kenya Ltd (EFK) biochar facility as commissioning is… ([source](https://www.linkedin.com/company/sanbrafoods/#post-f788c2bc9d89))
 - **2026-08-28** — News: Terra Preta (Cotierra): Big milestone for the team! We’ve officially delivered our first 1,200… ([source](https://www.linkedin.com/company/terra-preta-carbon/#post-9a60c45d1c2c))
 - **2026-08-22** — News: Climitra: remove continues its streak of CDR deals with a new pre-purchase agreement with… ([source](https://www.linkedin.com/company/climitra/#post-2f59fcf48eac))

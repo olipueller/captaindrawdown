@@ -7,7 +7,7 @@ url: "/directory/dowmann/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "Dowmann: biochar company, Ireland | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.dowmann.com/"
 company_linkedin: "https://www.linkedin.com/company/dowmann/"
 company_country: "Ireland"
@@ -16,6 +16,7 @@ company_country: "Ireland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Ireland</td></tr>
   <tr><th>Website</th><td><a href="https://www.dowmann.com/" target="_blank" rel="noopener">https://www.dowmann.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/dowmann/" target="_blank" rel="noopener">dowmann</a></td></tr>
@@ -34,6 +35,7 @@ Dowmann is an Irish carbon removal company that transforms waste biomass into bi
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.dowmann.com/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://climaccelerator.climate-kic.org/news/carbon-removal-climaccelerator-start-up-spotlight-downmann/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.dowmann.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://www.dowmann.com/))

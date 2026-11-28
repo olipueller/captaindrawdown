@@ -7,7 +7,7 @@ url: "/directory/partanna/"
 pathway: "Mineralization"
 liveliness: "🔴 Likely Dead"
 seo_title: "Partanna: mineralization company, Bahamas | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://partanna.com/"
 company_linkedin: "https://www.linkedin.com/company/partannaglobal/"
 company_country: "Bahamas"
@@ -16,7 +16,7 @@ company_country: "Bahamas"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Mineralization (Other)</td></tr>
+  <tr><th>Method</th><td>CO2 in concrete and building materials<br><small>Binds CO2 as carbonate in concrete, aggregates or other building products.</small></td></tr>
   <tr><th>Country</th><td>Bahamas</td></tr>
   <tr><th>Website</th><td><a href="https://partanna.com/" target="_blank" rel="noopener">https://partanna.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/partannaglobal/" target="_blank" rel="noopener">partannaglobal</a></td></tr>
@@ -38,6 +38,7 @@ Partanna Global is a Bahamian advanced materials company co-founded by former NB
 
 ## History
 
+- **2026-11-28** — Method set to CO2 in concrete and building materials ([source](https://partanna.com/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://industrytoday.com/partanna-makes-senior-hires-as-it-continues-to-scale/))
 - **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://partanna.com/))
 - **2026-04-19** — Status Active → Likely Dead ([source](https://industrytoday.com/partanna-makes-senior-hires-as-it-continues-to-scale/))

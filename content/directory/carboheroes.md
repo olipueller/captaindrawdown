@@ -7,7 +7,7 @@ url: "/directory/carboheroes/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "CarboHeroes: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.carboheroes.com/"
 company_linkedin: "https://www.linkedin.com/company/carboheroes/"
 company_country: "Germany"
@@ -16,6 +16,7 @@ company_country: "Germany"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.carboheroes.com/" target="_blank" rel="noopener">https://www.carboheroes.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carboheroes/" target="_blank" rel="noopener">carboheroes</a></td></tr>
@@ -34,6 +35,7 @@ CarboHeroes GmbH is a Berlin-based biochar project developer running pilot pyrol
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.carboheroes.com/))
 - **2026-05-01** — Status Suspect → Likely Dead ([source](https://carboheroes.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://www.carboheroes.com/blank))
 - **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://www.carboheroes.com/))

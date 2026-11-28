@@ -7,7 +7,7 @@ url: "/directory/underground-forest/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "Underground Forest: biomass burial company, Netherlands | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_url: "https://www.undergroundforest.nl"
 company_linkedin: "https://www.linkedin.com/company/underground-forest-b-v/"
 company_country: "Netherlands"
@@ -16,7 +16,7 @@ company_country: "Netherlands"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://www.undergroundforest.nl" target="_blank" rel="noopener">https://www.undergroundforest.nl</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/underground-forest-b-v/" target="_blank" rel="noopener">underground-forest-b-v</a></td></tr>
@@ -35,6 +35,9 @@ Underground Forest BV is a Rotterdam-based CDR company founded in 2023 by Kees d
 
 ## History
 
+- **2026-11-28** — Method set to Biomass burial on land ([source](https://www.undergroundforest.nl))
+- **2026-11-23** — News: Scature: The Royal Palace in Amsterdam stands on 13,000+ wooden piles. Underground Forest was... ([source](https://www.linkedin.com/company/scature/#post-d708045def65))
+- **2026-11-20** — News: COP 31: Time for Attendee Carbon Credits? - Watts Up With That? ([source](https://wattsupwiththat.com/2026/11/19/cop-31-time-for-attendee-carbon-credits/))
 - **2026-11-17** — News: COP 31: Time for Attendee Carbon Credits? - Master Resource ([source](https://www.masterresource.org/carbon-offsets/cop-31-co2-fest/))
 - **2026-11-10** — News: Underground Forest has issued 3,249 carbon removal credits under Rainbow’s biobased construction... ([source](https://www.linkedin.com/feed/update/urn:li:share:7525844725141020673/))
 - **2026-11-04** — News: Underground Forest: What if one of the most valuable climate assets in a city is the part nobody… ([source](https://www.linkedin.com/company/underground-forest-b-v/#post-78d031c9a57d))

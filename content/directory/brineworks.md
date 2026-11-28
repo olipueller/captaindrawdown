@@ -7,7 +7,7 @@ url: "/directory/brineworks/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Brineworks: direct air capture company, Netherlands | Captain Drawdown"
-lastmod: "2026-11-03"
+lastmod: "2026-11-28"
 company_url: "https://brineworks.tech"
 company_linkedin: "https://www.linkedin.com/company/brine-works/"
 company_country: "Netherlands"
@@ -16,6 +16,7 @@ company_country: "Netherlands"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://brineworks.tech" target="_blank" rel="noopener">https://brineworks.tech</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/brine-works/" target="_blank" rel="noopener">brine-works</a></td></tr>
@@ -34,6 +35,7 @@ Brineworks is an Amsterdam-based climate tech startup founded in 2023 by Gudfinn
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical ([source](https://brineworks.tech))
 - **2026-11-03** — News: Brineworks: What happens when you take a DAC system out of the lab and into the real world? Four… ([source](https://www.linkedin.com/company/brine-works/#post-912654fd5d3e))
 - **2026-10-04** — News: Brineworks: We are very proud to be one of the eight suppliers in Milkywire 's latest round of… ([source](https://www.linkedin.com/company/brine-works/#post-a3b5512cd1af))
 - **2026-10-01** — News: Milkywire: Milkywire has completed eight Salesforce-backed pre-purchases, securing 3,661 tonnes… ([source](https://www.linkedin.com/company/milkywire/#post-08426181283f))

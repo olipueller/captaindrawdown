@@ -7,7 +7,7 @@ url: "/directory/tivano-carbon/"
 pathway: "Biomass Burial"
 liveliness: "🟢 Active"
 seo_title: "Tivano Carbon: biomass burial company, Namibia | Captain Drawdown"
-lastmod: "2026-11-17"
+lastmod: "2026-11-28"
 company_url: "https://www.tivano-carbon.com/"
 company_linkedin: "https://www.linkedin.com/company/tivano-carbon/"
 company_country: "Namibia"
@@ -16,7 +16,7 @@ company_country: "Namibia"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
-  <tr><th>Method</th><td>BiCRS (Other)</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
   <tr><th>Country</th><td>Namibia</td></tr>
   <tr><th>Website</th><td><a href="https://www.tivano-carbon.com/" target="_blank" rel="noopener">https://www.tivano-carbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/tivano-carbon/" target="_blank" rel="noopener">tivano-carbon</a></td></tr>
@@ -35,6 +35,7 @@ Tivano Carbon restores Namibia's savanna rangelands by converting invasive encro
 
 ## History
 
+- **2026-11-28** — Method set to Biomass burial on land ([source](https://www.tivano-carbon.com/))
 - **2026-11-17** — News: Tivano Carbon: Congratulations to Tivano , an UPortunity - the ETH Start-up Accelerator fellow... ([source](https://www.linkedin.com/company/tivano-carbon/#post-9ef682014388))
 - **2026-10-16** — News: Tivano Carbon: Tivano applies Swiss expertise to carbon dioxide removal (CDR) and underground… ([source](https://www.linkedin.com/company/tivano-carbon/#post-68db978754a5))
 - **2026-10-14** — News: Startup & venture capital news | Dealroom.co ([source](https://dealroom.co/news/))

@@ -4,10 +4,10 @@ layout: "single"
 type: "directory"
 description: "Develops onshore geological CO2 storage (saline sandstone and coal formations in South Australia's Arckaringa and Otway basins) sold as a service, and is building the Limestone Creek DACCS hub with…"
 url: "/directory/australian-carbon-vault/"
-pathway: "DAC"
+pathway: "Enabling Tech"
 liveliness: "🟢 Active"
-seo_title: "Australian Carbon Vault: direct air capture company, Australia | Captain Drawdown"
-lastmod: "2026-11-17"
+seo_title: "Australian Carbon Vault: CDR enabling technology, Australia | Captain Drawdown"
+lastmod: "2026-11-28"
 company_url: "https://acvault.au"
 company_linkedin: "https://www.linkedin.com/company/australian-carbon-vault/"
 company_country: "Australia"
@@ -15,8 +15,9 @@ company_country: "Australia"
 
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
+  <tr><th>Pathway</th><td>Enabling Tech</td></tr>
+  <tr><th>Secondary pathways</th><td>DAC</td></tr>
+  <tr><th>Method</th><td>CO2 transport and storage<br><small>Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://acvault.au" target="_blank" rel="noopener">https://acvault.au</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/australian-carbon-vault/" target="_blank" rel="noopener">australian-carbon-vault</a></td></tr>
@@ -35,6 +36,7 @@ Australian Carbon Vault Pty Ltd is an Adelaide-based company, registered in 2023
 
 ## History
 
+- **2026-11-28** — Pathway changed from DAC to Enabling Tech; Method set to CO2 transport and storage ([source](https://acvault.au))
 - **2026-11-17** — News: Australian Carbon Vault: Big news! Australian Carbon Vault (ACV) has been awarded a $10m grant... ([source](https://www.linkedin.com/company/australian-carbon-vault/#post-47715be2577f))
 - **2026-11-16** — Classified as DAC, supplier, 🟢 Active ([source](https://acvault.au/about-us/))
 - **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/carbonnet-limited/))

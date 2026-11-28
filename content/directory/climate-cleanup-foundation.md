@@ -7,7 +7,7 @@ url: "/directory/climate-cleanup-foundation/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Climate Cleanup Foundation: CDR enabling technology, Netherlands | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://climatecleanup.org"
 company_linkedin: "https://www.linkedin.com/company/climatecleanup/"
 company_country: "Netherlands"
@@ -17,7 +17,7 @@ company_country: "Netherlands"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
   <tr><th>Secondary pathways</th><td>Biomass Burial, Ocean CDR, Afforestation</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://climatecleanup.org" target="_blank" rel="noopener">https://climatecleanup.org</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/climatecleanup/" target="_blank" rel="noopener">climatecleanup</a></td></tr>
@@ -36,6 +36,7 @@ Climate Cleanup Foundation is an Amsterdam-based non-profit (founded 2018) that 
 
 ## History
 
+- **2026-11-28** — Method set to Registry and standard ([source](https://climatecleanup.org))
 - **2026-09-18** — News: Climate Cleanup Foundation: Met koolstofcertificaten kunnen overheden effectief beleid voeren. We… ([source](https://www.linkedin.com/company/climatecleanup/#post-f13c00b0b584))
 - **2026-07-23** — News: Climate Cleanup Foundation: New scientific report just dropped: State of Carbon Dioxide Removal… ([source](https://www.linkedin.com/company/climatecleanup/#post-713baa6a40f0))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://climatecleanup.org/))

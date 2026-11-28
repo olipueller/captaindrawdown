@@ -7,7 +7,7 @@ url: "/directory/sydskånes-avfallsaktiebolag-sysav/"
 pathway: "BECCS"
 liveliness: "🟢 Active"
 seo_title: "Sydskånes avfallsaktiebolag (SYSAV): BECCS as a side business, Sweden | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.sysav.se"
 company_linkedin: "https://www.linkedin.com/company/sysav/"
 company_country: "Sweden"
@@ -17,7 +17,7 @@ company_country: "Sweden"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Waste-to-energy with CCS<br><small>Captures CO2 at waste incinerators; the biogenic share counts as removal.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.sysav.se" target="_blank" rel="noopener">https://www.sysav.se</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sysav/" target="_blank" rel="noopener">sysav</a></td></tr>
@@ -36,6 +36,7 @@ Sysav (Sydskånes avfallsaktiebolag) is a waste management utility owned by 14 m
 
 ## History
 
+- **2026-11-28** — Method set to Waste-to-energy with CCS ([source](https://www.sysav.se))
 - **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://www.energimyndigheten.se/en/news/2025/228-million-sek-to-oresundskraft-major-investment-ccs-helsingborg/))
 - **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.mynewsdesk.com/se/sysav/pressreleases/sysav-och-polykemi-tecknar-avsiktsfoerklaring-foer-permanenta-minusutslaepp-3340257))
 - **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/sysav))

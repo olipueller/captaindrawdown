@@ -7,7 +7,7 @@ url: "/directory/pennsaco-technologies/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "PENNSACO TECHNOLOGIES: biochar company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://pennsaco.com/"
 company_country: "United States"
 ---
@@ -16,7 +16,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://pennsaco.com/" target="_blank" rel="noopener">https://pennsaco.com/</a></td></tr>
   <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
@@ -33,6 +33,7 @@ Pennsaco Technologies is a Radnor, Pennsylvania company (founded 2018) developin
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://pennsaco.com/))
 - **2026-05-01** — Status Suspect → Moderate
 - **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://pennsaco.com/))
 - **2026-04-19** — Status Suspect → Moderate

@@ -7,7 +7,7 @@ url: "/directory/down-to-earth/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Down to Earth: biochar company, Norway | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.downcarbon.earth/"
 company_linkedin: "https://www.linkedin.com/company/dte-carbonremoval/"
 company_country: "Norway"
@@ -16,7 +16,7 @@ company_country: "Norway"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: project development, measurement, advisory, credit sales, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Website</th><td><a href="https://www.downcarbon.earth/" target="_blank" rel="noopener">https://www.downcarbon.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/dte-carbonremoval/" target="_blank" rel="noopener">dte-carbonremoval</a></td></tr>
@@ -35,6 +35,7 @@ Down to Earth (formerly Norsk Karbonlagring AS) was founded in spring 2021 by Bj
 
 ## History
 
+- **2026-11-28** — Method set to Services and field building ([source](https://www.downcarbon.earth/))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active

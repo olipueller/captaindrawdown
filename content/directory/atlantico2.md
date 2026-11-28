@@ -7,7 +7,7 @@ url: "/directory/atlantico2/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "AtlantiCO2: biochar company, Brazil | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://atlantico2.com/"
 company_linkedin: "https://www.linkedin.com/company/atlantico2/"
 company_country: "Brazil"
@@ -16,7 +16,7 @@ company_country: "Brazil"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Brazil</td></tr>
   <tr><th>Website</th><td><a href="https://atlantico2.com/" target="_blank" rel="noopener">https://atlantico2.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/atlantico2/" target="_blank" rel="noopener">atlantico2</a></td></tr>
@@ -35,6 +35,7 @@ AtlantiCO2 is a Brazilian carbon removal startup that has built in-house pyrolys
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://atlantico2.com/))
 - **2026-08-15** — Status Moderate → Active
 - **2026-08-10** — News: AtlantiCO2: As we head into the year ahead, we're excited to expand the reach of our Charm Duo. We… ([source](https://www.linkedin.com/company/atlantico2/#post-110d190586ac))
 - **2026-08-03** — News: AtlantiCO2: Welcome Puro Supplier ATLANTICO2 AtlantiCO2’s ProtoChar01 biochar facility has… ([source](https://www.linkedin.com/company/atlantico2/#post-4409cbc2a1a8))

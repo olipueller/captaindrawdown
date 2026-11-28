@@ -7,7 +7,7 @@ url: "/directory/carbonx-sas/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Carbonx SAS: CDR enabling technology, France | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.climefi.com/"
 company_linkedin: "https://www.linkedin.com/company/climefigroup/"
 company_country: "France"
@@ -16,7 +16,7 @@ company_country: "France"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.climefi.com/" target="_blank" rel="noopener">https://www.climefi.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/climefigroup/" target="_blank" rel="noopener">climefigroup</a></td></tr>
@@ -35,6 +35,7 @@ Carbonx SAS (Paris-based, founded 2022 by Paolo Piffaretti and Sébastien Dewarr
 
 ## History
 
+- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.climefi.com/))
 - **2026-11-15** — News: Carbonx SAS: Carbon removal prices are hard to find and harder to compare. Suppliers quote on... ([source](https://www.linkedin.com/company/climefigroup/#post-39fc2e8bafaf))
 - **2026-10-15** — News: Carbonx SAS: ClimeFi is pleased to share that it has published its CDR Market Review for Q3 2026.… ([source](https://www.linkedin.com/company/climefigroup/#post-a29af66abf42))
 - **2026-08-20** — News: Carbonx SAS: In July, the European Commission published its proposal to revise the EU Emissions… ([source](https://www.linkedin.com/company/carbonx-world/#post-7ca337d4d13d))

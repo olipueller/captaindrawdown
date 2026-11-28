@@ -7,7 +7,7 @@ url: "/directory/the-davey-tree-expert-company/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "The Davey Tree Expert Company: biochar as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.davey.com"
 company_country: "United States"
 ---
@@ -15,6 +15,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.davey.com" target="_blank" rel="noopener">https://www.davey.com</a></td></tr>
   <tr><th>Status</th><td>Active (score: 80/100) <small>— in active puro crediting window through 2029-11-30</small></td></tr>
@@ -40,6 +41,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.davey.com))
 - **2026-11-16** — Status Moderate → Active
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://www.davey.com/about/newsroom/davey-makes-strides-towards-greater-sustainability-with-new-biochar-facility/))

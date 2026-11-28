@@ -7,7 +7,7 @@ url: "/directory/carbfix/"
 pathway: "Mineralization"
 liveliness: "🟢 Active"
 seo_title: "Carbfix: mineralization division, Iceland | Captain Drawdown"
-lastmod: "2026-11-19"
+lastmod: "2026-11-28"
 company_url: "https://www.carbfix.com/"
 company_linkedin: "https://www.linkedin.com/company/carbfix/"
 company_country: "Iceland"
@@ -16,7 +16,7 @@ company_country: "Iceland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Carbon Mineralization</td></tr>
+  <tr><th>Method</th><td>In-situ mineralization<br><small>Injects CO2 into reactive rock (basalt, peridotite) where it turns to carbonate.</small></td></tr>
   <tr><th>Country</th><td>Iceland</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbfix.com/" target="_blank" rel="noopener">https://www.carbfix.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbfix/" target="_blank" rel="noopener">carbfix</a></td></tr>
@@ -39,6 +39,11 @@ Carbfix is an Icelandic carbon mineralization company, a subsidiary of Reykjaví
 
 ## History
 
+- **2026-11-28** — Method set to In-situ mineralization ([source](https://www.carbfix.com/))
+- **2026-11-28** — News: Vitinn — Sjálfstætt mat á gæðum íslenskrar blaðamennsku ([source](https://vitinn.news/grein/49c9fa23-015e-440b-b641-9dc21e064f76))
+- **2026-11-22** — News: ヘトリスヘイジ発電所について教えてください。 - 聞いたら書く ([source](https://uselessfellow.hatenablog.com/entry/2026/11/23/010000))
+- **2026-11-21** — News: Climate pathways lean on carbon storage the record disputes ([source](https://streamlinefeed.co.ke/news/climate-pathways-lean-on-carbon-storage-the-record-disputes))
+- **2026-11-21** — News: The Geology of storing carbon deep underground | HS Insider ([source](https://highschool.latimes.com/features/the-geology-of-storing-carbon-deep-underground/))
 - **2026-11-19** — News: Segir ekki unnið að því að skipuleggja uppsagnir hjá Orkuveitunni — Vitinn ([source](https://vitinn.news/grein/b9bdeedd-52fc-48fd-b86e-ca6aeffbb747))
 - **2026-11-19** — News: Hugmyndin um Coda Terminal „ekki praktísk eins og er“ — Vitinn ([source](https://vitinn.news/grein/4ca17b15-cec8-44d0-865b-12be20079b0e))
 - **2026-11-18** — News: Frestur Carbfix til að tryggja 17 milljarða styrk rennur út í desember - Heimildin ([source](https://heimildin.is/q9yhr/frestur-carbfix-til-ad-tryggja-17-milljarda-styrk-rennur-ut-i-desember/))
@@ -64,11 +69,6 @@ Carbfix is an Icelandic carbon mineralization company, a subsidiary of Reykjaví
 - **2026-10-18** — News: Iceland is turning 120,000 tonnes of carbon dioxide into stone. It is locking away the greenhouse… ([source](https://fvbb.com/ns/iceland-is-turning-120-000-tonnes-of-carbon/325376))
 - **2026-10-18** — News: Iceland is turning 120,000 tonnes of carbon dioxide into stone. It is locking away the greenhouse… ([source](https://economictimes.indiatimes.com/magazines/panache/iceland-is-turning-120000-tonnes-of-carbon-dioxide-into-stone-it-is-locking-away-the-greenhouse-gas-underground-to-fight-global-warming/articleshow/135026889.cms?from=mdr))
 - **2026-10-16** — News: Frá viðarkurli til vítissóda. Loftslagið og rétttrúnaðurinn — Vitinn ([source](https://vitinn.news/grein/5c7895b9-0121-4f82-83da-5048cec9a8dd))
-- **2026-10-16** — News: Frá viðarkurli til vítissóda. Loftslagið og rétttrúnaðurinn - Útvarp Saga ([source](https://utvarpsaga.is/fra-vidarkurli-til-vitissoda-loftslagid-og-retttrunadurinn/))
-- **2026-10-16** — News: How Australian Volcanic Rocks Could Permanently Lock Away CO2 as Stone | Impactful Ninja ([source](https://impactful.ninja/how-australian-volcanic-rocks-could-permanently-lock-away-co2-as-stone/))
-- **2026-10-16** — News: Carbfix chce zatrzymać emisje z Grundartangi – ICELAND NEWS ([source](https://icelandnews.is/informacje/carbfix-chce-zatrzymac-emisje-z-grundartangi))
-- **2026-10-09** — News: CCUS Technology | Carbon Capture and Carbon-to-Stone ([source](https://riceias.com/carbon-capture-ccus-carbon-to-stone-technology/))
-- **2026-10-08** — News: Iceland-India Cooperation: Geothermal Energy & CCUS ([source](https://www.nextias.com/ca/current-affairs/08-10-2026/iceland-india-geothermal-ccus))
 
 ---
 

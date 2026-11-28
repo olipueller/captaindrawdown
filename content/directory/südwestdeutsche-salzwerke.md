@@ -7,7 +7,7 @@ url: "/directory/südwestdeutsche-salzwerke/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Südwestdeutsche Salzwerke: biochar as a side business, Germany | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.salzwerke.de/"
 company_linkedin: "https://www.linkedin.com/company/suedwestdeutsche-salzwerke-ag/"
 company_country: "Germany"
@@ -17,6 +17,7 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.salzwerke.de/" target="_blank" rel="noopener">https://www.salzwerke.de/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/suedwestdeutsche-salzwerke-ag/" target="_blank" rel="noopener">suedwestdeutsche-salzwerke-ag</a></td></tr>
@@ -35,6 +36,7 @@ As part of its 2045 climate-neutrality strategy, it commissioned a SYNCRAFT wood
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.salzwerke.de/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.syncraft.at/en/references/heilbronn/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.syncraft.at/news/rueckwaertskraftwerk-in-heilbronn/))
 - **2026-04-19** — Classified as Biochar, buyer excluded, 🟢 Active ([source](https://www.salzwerke.de/de/startseite.html))

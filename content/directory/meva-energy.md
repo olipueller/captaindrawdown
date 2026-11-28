@@ -7,7 +7,7 @@ url: "/directory/meva-energy/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Meva Energy: biochar as a side business, Sweden | Captain Drawdown"
-lastmod: "2026-09-19"
+lastmod: "2026-11-28"
 company_url: "https://mevaenergy.com/"
 company_linkedin: "https://www.linkedin.com/company/meva-energy/"
 company_country: "Sweden"
@@ -17,6 +17,7 @@ company_country: "Sweden"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://mevaenergy.com/" target="_blank" rel="noopener">https://mevaenergy.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/meva-energy/" target="_blank" rel="noopener">meva-energy</a></td></tr>
@@ -35,6 +36,7 @@ Meva Energy is a Swedish cleantech company (founded 2008, HQ Gothenburg) that bu
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://mevaenergy.com/))
 - **2026-09-19** — News: Meva Energy: Meva Energy's biochar verified for carbon credits! Meva Energy’s #biochar has been… ([source](https://www.linkedin.com/company/meva-energy/#post-41d948b61194))
 - **2026-07-30** — News: Meva Energy AB: How IKEA’s furniture waste is becoming biochar At this year’s Biochar Summit… ([source](https://www.linkedin.com/company/meva-energy/#post-edc5b0d7ba7a))
 - **2026-05-01** — Status Moderate → Active ([source](https://mevaenergy.com/))

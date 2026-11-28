@@ -7,7 +7,7 @@ url: "/directory/greencarbonfactory/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "GreenCarbonFactory: biochar company, Netherlands | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.greencarbonfactory.com/"
 company_linkedin: "https://www.linkedin.com/company/osomo/"
 company_country: "Netherlands"
@@ -17,6 +17,7 @@ company_country: "Netherlands"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://www.greencarbonfactory.com/" target="_blank" rel="noopener">https://www.greencarbonfactory.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/osomo/" target="_blank" rel="noopener">osomo</a></td></tr>
@@ -35,6 +36,7 @@ GreenCarbonFactory is an Arnhem-based Dutch startup that installs, owns, and ope
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.greencarbonfactory.com/))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://www.greencarbonfactory.com/contact-us/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://www.greencarbonfactory.com/contact-us/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.greencarbonfactory.com/))

@@ -7,7 +7,7 @@ url: "/directory/ökomaxx-energiewerke/"
 pathway: "Biochar"
 liveliness: "🔴 Likely Dead"
 seo_title: "ÖkoMAXX Energiewerke: biochar as a side business, Austria | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "http://www.purenergy.at/"
 company_country: "Austria"
 ---
@@ -16,6 +16,7 @@ company_country: "Austria"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Website</th><td><a href="http://www.purenergy.at/" target="_blank" rel="noopener">http://www.purenergy.at/</a></td></tr>
   <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
@@ -32,6 +33,7 @@ company_country: "Austria"
 
 ## History
 
+- **2026-11-28** — Method set to Biochar as a co-product ([source](http://www.purenergy.at/))
 - **2026-10-15** — Status Active → Likely Dead ([source](https://www.wirtschaft.at/u/553028b))
 - **2026-07-15** — Status Likely Dead → Active ([source](https://www.wirtschaft.at/u/553028b))
 - **2026-06-26** — News: #carbonremoval #bioenergy #carbonmarkets #renewableenergy #carbonremoval #bioenergy #carbonmarkets… ([source](https://www.linkedin.com/feed/update/urn:li:share:7475442829268484096/))

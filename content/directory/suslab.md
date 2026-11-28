@@ -7,7 +7,7 @@ url: "/directory/suslab/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "sus.lab: CDR enabling technology, Switzerland | Captain Drawdown"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 company_url: "https://www.suslab.ch/"
 company_linkedin: "https://www.linkedin.com/company/sustainability-in-business-lab/"
 company_country: "Switzerland"
@@ -16,7 +16,7 @@ company_country: "Switzerland"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.suslab.ch/" target="_blank" rel="noopener">https://www.suslab.ch/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sustainability-in-business-lab/" target="_blank" rel="noopener">sustainability-in-business-lab</a></td></tr>
@@ -35,6 +35,7 @@ sus.lab (Sustainability in Business Lab) is a "think and do tank" at ETH Zurich,
 
 ## History
 
+- **2026-11-28** — Method set to Research and field building ([source](https://www.suslab.ch/))
 - **2026-09-26** — News: sus.lab: I’m very glad to share our second paper from the nationwide Food Waste Diary study in… ([source](https://www.linkedin.com/company/sustainability-in-business-lab/#post-8e7e994fde7b))
 - **2026-08-15** — Status Moderate → Active
 - **2026-08-14** — News: sus.lab: â ́ï ̧ Project Launch!!!! HyShip ð¢ We are excited to be part of HyShip, a European… ([source](https://www.linkedin.com/company/sustainability-in-business-lab/#post-53d818587da7))

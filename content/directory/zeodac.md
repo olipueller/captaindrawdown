@@ -7,7 +7,7 @@ url: "/directory/zeodac/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "ZeoDAC: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-09-15"
+lastmod: "2026-11-28"
 company_url: "https://www.zeodac.com/"
 company_linkedin: "https://www.linkedin.com/company/zeodac-inc/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Solid Sorbent)</td></tr>
+  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.zeodac.com/" target="_blank" rel="noopener">https://www.zeodac.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/zeodac-inc/" target="_blank" rel="noopener">zeodac-inc</a></td></tr>
@@ -35,6 +35,7 @@ ZeoDAC is a Caltech/Georgia Tech spinout founded in June 2023 by Professors Chri
 
 ## History
 
+- **2026-11-28** — Method set to Solid sorbent ([source](https://www.zeodac.com/))
 - **2026-07-25** — News: ZeoDAC: We are proud to share that ZeoDAC has been issued two new U.S. patents protecting our… ([source](https://www.linkedin.com/company/zeodac-inc/#post-e1d8c3614fd2))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.zeodac.com/))
 - **2026-04-18** — Classified as DAC, supplier, 🟢 Active ([source](https://www.zeodac.com/))

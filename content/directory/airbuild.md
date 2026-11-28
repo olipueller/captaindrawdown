@@ -7,7 +7,7 @@ url: "/directory/airbuild/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
 seo_title: "Airbuild: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-03"
+lastmod: "2026-11-28"
 company_url: "https://www.airbuildinc.com/"
 company_linkedin: "https://www.linkedin.com/company/airbuild/"
 company_country: "United States"
@@ -17,6 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
+  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.airbuildinc.com/" target="_blank" rel="noopener">https://www.airbuildinc.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/airbuild/" target="_blank" rel="noopener">airbuild</a></td></tr>
@@ -35,6 +36,7 @@ Airbuild is a US climate tech startup (San Diego / Troy, NY) developing self-pow
 
 ## History
 
+- **2026-11-28** — Method set to Biochar production ([source](https://www.airbuildinc.com/))
 - **2026-11-03** — News: Airbuild: Airbuild Inc has secured a carbon removal pre-purchase with Terraset . Terraset is one of ([source](https://www.linkedin.com/company/airbuild/#post-ef56a791cb74))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.airbuildinc.com/))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))

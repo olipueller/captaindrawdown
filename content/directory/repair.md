@@ -7,7 +7,7 @@ url: "/directory/repair/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "RepAir: direct air capture company, Israel | Captain Drawdown"
-lastmod: "2026-10-30"
+lastmod: "2026-11-28"
 company_url: "https://www.repair-carbon.com/"
 company_linkedin: "https://www.linkedin.com/company/repair-carbon/"
 company_country: "Israel"
@@ -16,7 +16,7 @@ company_country: "Israel"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>DAC (Membrane)</td></tr>
+  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>Israel</td></tr>
   <tr><th>Website</th><td><a href="https://www.repair-carbon.com/" target="_blank" rel="noopener">https://www.repair-carbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/repair-carbon/" target="_blank" rel="noopener">repair-carbon</a></td></tr>
@@ -35,6 +35,7 @@ Founded in 2020, RepAir Carbon develops an ultra-efficient electrochemical syste
 
 ## History
 
+- **2026-11-28** — Method set to Electrochemical ([source](https://www.repair-carbon.com/))
 - **2026-10-30** — News: Earth Repair Global: A year ago, we commissioned Alithic's demonstration facility in Madison… ([source](https://www.linkedin.com/company/earth-repair/#post-e14b14926baa))
 - **2026-10-01** — News: RepAir: Our technology has been peer-reviewed in Nature Energy, published yesterday with the… ([source](https://www.linkedin.com/company/repair-carbon/#post-4a25ca326399))
 - **2026-09-25** — News: 「ネガティブエミッション技術市場規模、成長と動向分析レポート 2026-2033年」の市場調査レポート出版・販売開始のご案内 | 株式会社SEMABIZのプレスリリース ([source](https://www.dreamnews.jp/press/0000363578))

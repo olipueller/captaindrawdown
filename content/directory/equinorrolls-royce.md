@@ -7,7 +7,7 @@ url: "/directory/equinorrolls-royce/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Equinor/Rolls Royce: direct air capture as a side business, Norway | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.equinor.com/"
 company_linkedin: "https://www.linkedin.com/company/equinor/"
 company_country: "Norway"
@@ -17,7 +17,7 @@ company_country: "Norway"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>DAC (Liquid Solvent)</td></tr>
+  <tr><th>Method</th><td>Liquid solvent<br><small>Air contacts a liquid (hydroxide or amino-acid solution) that binds CO2; heat regenerates the liquid.</small></td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Website</th><td><a href="https://www.equinor.com/" target="_blank" rel="noopener">https://www.equinor.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/equinor/" target="_blank" rel="noopener">equinor</a></td></tr>
@@ -36,6 +36,7 @@ In April 2024 it acquired Rolls-Royce's amine-based liquid-solvent DAC intellect
 
 ## History
 
+- **2026-11-28** — Method set to Liquid solvent ([source](https://www.equinor.com/))
 - **2026-09-01** — News: Equinor/Rolls Royce: More gas for Troll A and Kollsnes Thirty years after the Troll A platform… ([source](https://www.linkedin.com/company/equinor/#post-1a19db08e55e))
 - **2026-05-01** — Status Moderate → Active ([source](https://www.gov.uk/government/publications/direct-air-capture-and-greenhouse-gas-removal-innovation-programme-selected-projects/direct-air-capture-and-greenhouse-gas-removal-innovation-programme-phase-2-projects))
 - **2026-05-01** — Status Active → Moderate ([source](https://www.gov.uk/government/publications/direct-air-capture-and-greenhouse-gas-removal-innovation-programme-selected-projects/direct-air-capture-and-greenhouse-gas-removal-innovation-programme-phase-2-projects))

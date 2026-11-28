@@ -7,7 +7,7 @@ url: "/directory/emissol/"
 pathway: "DAC"
 liveliness: "🟡 Moderate"
 seo_title: "Emissol: direct air capture as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://www.emissol.com/"
 company_linkedin: "https://www.linkedin.com/company/emissol/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Sorbents and components<br><small>Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.emissol.com/" target="_blank" rel="noopener">https://www.emissol.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/emissol/" target="_blank" rel="noopener">emissol</a></td></tr>
@@ -36,6 +36,7 @@ Emissol is a small R&D firm founded in 2013 and headquartered in Bothell (Mill C
 
 ## History
 
+- **2026-11-28** — Method set to Sorbents and components ([source](https://www.emissol.com/))
 - **2026-05-01** — Status Active → Moderate
 - **2026-04-19** — Classified as DAC, side business, 🟢 Active ([source](https://www.emissol.com/))
 - **2026-04-19** — Status Active → Moderate

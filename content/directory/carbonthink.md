@@ -7,7 +7,7 @@ url: "/directory/carbonthink/"
 pathway: "Biochar"
 liveliness: "🟡 Moderate"
 seo_title: "CarbonThink: biochar company, Thailand | Captain Drawdown"
-lastmod: "2026-11-16"
+lastmod: "2026-11-28"
 company_url: "https://www.carbonthink.earth/"
 company_linkedin: "https://www.linkedin.com/company/carbonthinkthailand/"
 company_country: "Thailand"
@@ -16,7 +16,7 @@ company_country: "Thailand"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
   <tr><th>Country</th><td>Thailand</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonthink.earth/" target="_blank" rel="noopener">https://www.carbonthink.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonthinkthailand/" target="_blank" rel="noopener">carbonthinkthailand</a></td></tr>
@@ -32,6 +32,7 @@ CarbonThink is a Thai biochar carbon removal developer that works with local far
 
 ## History
 
+- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://www.carbonthink.earth/))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.carbonthink.earth/))
 - **2026-11-16** — Reactivated: website reachable again
 - **2026-04-19** — Deactivated: website unreachable

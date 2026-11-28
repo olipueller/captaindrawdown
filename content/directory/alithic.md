@@ -7,7 +7,7 @@ url: "/directory/alithic/"
 pathway: "DAC"
 liveliness: "🟢 Active"
 seo_title: "Alithic: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://alithic.com/"
 company_linkedin: "https://www.linkedin.com/company/alithic/"
 company_country: "United States"
@@ -17,7 +17,7 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>DAC (Liquid Solvent)</td></tr>
+  <tr><th>Method</th><td>Liquid solvent<br><small>Air contacts a liquid (hydroxide or amino-acid solution) that binds CO2; heat regenerates the liquid.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://alithic.com/" target="_blank" rel="noopener">https://alithic.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/alithic/" target="_blank" rel="noopener">alithic</a></td></tr>
@@ -40,6 +40,7 @@ Alithic (formerly Earth RepAIR) is a University of Wisconsin–Madison spinout c
 
 ## History
 
+- **2026-11-28** — Method set to Liquid solvent ([source](https://alithic.com/))
 - **2026-10-30** — News: Alithic: A year ago, we commissioned Alithic's demonstration facility in Madison, Wisconsin. That… ([source](https://www.linkedin.com/company/alithic/#post-e14b14926baa))
 - **2026-09-28** — News: Alithic: A year ago, we commissioned Alithic's demonstration facility in Madison, Wisconsin. That… ([source](https://www.linkedin.com/company/alithic/#post-bc447850c901))
 - **2026-09-14** — News: Earth Repair Global: Our one-year-old eats mineral waste, stores COâ, and has a nameplate… ([source](https://www.linkedin.com/company/earth-repair/#post-fa14aaf407b9))

@@ -7,7 +7,7 @@ url: "/directory/rethinking-removal/"
 pathway: "Enabling Tech"
 liveliness: "🟢 Active"
 seo_title: "Rethinking Removal: CDR enabling technology, United Kingdom | Captain Drawdown"
-lastmod: "2026-10-28"
+lastmod: "2026-11-28"
 company_url: "https://rethinkingremovals.org/"
 company_linkedin: "https://www.linkedin.com/company/rethinking-removals/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enabling Tech</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://rethinkingremovals.org/" target="_blank" rel="noopener">https://rethinkingremovals.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/rethinking-removals/" target="_blank" rel="noopener">rethinking-removals</a></td></tr>
@@ -35,6 +35,7 @@ Rethinking Removals is a UK-based collaborative non-profit organisation focused 
 
 ## History
 
+- **2026-11-28** — Method set to Research and field building ([source](https://rethinkingremovals.org/))
 - **2026-10-28** — News: Rethinking Removal: Where next for the ISO net zero standard? The draft ISO 14060 standard failed i ([source](https://www.linkedin.com/company/rethinking-removals/#post-e0e361605761))
 - **2026-08-15** — Status Moderate → Active
 - **2026-07-25** — News: Rethinking Removal: What a week for net zero standards. Theyâre like buses. You wait for years… ([source](https://www.linkedin.com/company/rethinking-removals/#post-8522c1eb1298))

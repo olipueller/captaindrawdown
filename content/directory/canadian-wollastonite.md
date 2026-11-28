@@ -7,7 +7,7 @@ url: "/directory/canadian-wollastonite/"
 pathway: "Enhanced Weathering"
 liveliness: "🟡 Moderate"
 seo_title: "Canadian Wollastonite: enhanced weathering as a side business, Canada | Captain Drawdown"
-lastmod: "2026-11-15"
+lastmod: "2026-11-28"
 company_url: "https://canadianwollastonite.com"
 company_linkedin: "https://www.linkedin.com/company/canadian-wollastonite/"
 company_country: "Canada"
@@ -16,7 +16,7 @@ company_country: "Canada"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Unknown</td></tr>
+  <tr><th>Method</th><td>Rock and input supply<br><small>Quarries, mills, treats or supplies the rock, or products that speed its weathering, and spreads none itself.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://canadianwollastonite.com" target="_blank" rel="noopener">https://canadianwollastonite.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/canadian-wollastonite/" target="_blank" rel="noopener">canadian-wollastonite</a></td></tr>
@@ -35,6 +35,7 @@ Canadian Wollastonite is an Ontario-based industrial minerals mine near Seeley's
 
 ## History
 
+- **2026-11-28** — Method set to Rock and input supply ([source](https://canadianwollastonite.com))
 - **2026-11-15** — Status Active → Moderate
 - **2026-07-26** — News: Canadian Wollastonite: Kingston leads Ontario in climate action The City of Kingston has announced… ([source](https://www.linkedin.com/company/canadian-wollastonite/#post-5a7da33a9d98))
 - **2026-07-26** — News: Canadian Wollastonite: Major Win! Our Canadian Wollastonite Partnership with UNDO won the $5… ([source](https://www.linkedin.com/company/canadian-wollastonite/#post-40da88a85506))
