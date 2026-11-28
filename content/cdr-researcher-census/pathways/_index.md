@@ -8,9 +8,9 @@ How much research there is on each carbon removal pathway, how fast it grows, wh
 
 | Pathway | Works since 2010 | Works 2025 | Factor 2020 to 2025 | Researchers 2025 |
 |---|---:|---:|---:|---:|
-| [<span class="cd-pwchip"><span class="cd-pw cd-pw--dac" aria-hidden="true"></span>DAC</span>](/cdr-researcher-census/pathways/dac/) | 3,045 | 624 | ×5.9 | 2,473 |
+| [<span class="cd-pwchip"><span class="cd-pw cd-pw--dac" aria-hidden="true"></span>DAC</span>](/cdr-researcher-census/pathways/dac/) | 3,045 | 624 | ×5.9 | 2,471 |
 | [<span class="cd-pwchip"><span class="cd-pw cd-pw--biochar" aria-hidden="true"></span>Biochar</span>](/cdr-researcher-census/pathways/biochar/) | 3,224 | 510 | ×3.8 | 2,497 |
-| [<span class="cd-pwchip"><span class="cd-pw cd-pw--ocean-cdr" aria-hidden="true"></span>Ocean CDR</span>](/cdr-researcher-census/pathways/ocean-cdr/) | 1,110 | 251 | ×14.8 | 1,115 |
+| [<span class="cd-pwchip"><span class="cd-pw cd-pw--ocean-cdr" aria-hidden="true"></span>Ocean CDR</span>](/cdr-researcher-census/pathways/ocean-cdr/) | 1,110 | 251 | ×14.8 | 1,052 |
 | [<span class="cd-pwchip"><span class="cd-pw cd-pw--cross-cutting-cdr" aria-hidden="true"></span>CDR in general</span>](/cdr-researcher-census/pathways/cross-cutting-cdr/) | 1,255 | 219 | ×3.4 | 613 |
 | [<span class="cd-pwchip"><span class="cd-pw cd-pw--beccs" aria-hidden="true"></span>BECCS</span>](/cdr-researcher-census/pathways/beccs/) | 1,376 | 174 | ×1.6 | 693 |
 | [<span class="cd-pwchip"><span class="cd-pw cd-pw--enhanced-weathering" aria-hidden="true"></span>Enhanced weathering</span>](/cdr-researcher-census/pathways/enhanced-weathering/) | 752 | 166 | ×9.2 | 708 |

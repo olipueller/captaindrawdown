@@ -1,14 +1,14 @@
 ---
 title: "Research on direct air capture"
-description: "3,045 scientific works on capturing CO2 from ambient air since 2010, by 8,333 researchers: growth per year, kind of work, evidence and funders."
+description: "3,045 scientific works on capturing CO2 from ambient air since 2010, by 8,324 researchers: growth per year, kind of work, evidence and funders."
 url: "/cdr-researcher-census/pathways/dac/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--dac" aria-hidden="true"></span>DAC</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **3,045 scientific works** on capturing CO2 from ambient air published since 2010, written by **8,333 researchers**. 7,466 of them have a work since 2021: that is the number in the row above and the base of the [top lists](/data/researchers/dac/). A work counts when direct air capture is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<span class="cd-pwchip"><span class="cd-pw cd-pw--dac" aria-hidden="true"></span>DAC</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **3,045 scientific works** on capturing CO2 from ambient air published since 2010, written by **8,324 researchers**. 7,466 of them have a work since 2021: that is the number in the row above and the base of the [top lists](/data/researchers/dac/). A work counts when direct air capture is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
 
 - **624** works in 2025, **106** in 2020 ([factor](/cdr-researcher-census/method/#growth-factor) ×5.9)
 - **674** works in 2026 up to 28 Nov
-- **2,473** researchers publishing in 2025, **1,702** of them with their first work in the field
+- **2,471** researchers publishing in 2025, **1,700** of them with their first work in the field
 
 ## Works per year
 
@@ -20,7 +20,7 @@ url: "/cdr-researcher-census/pathways/dac/"
 
 ## Researchers
 
-2,473 researchers published on direct air capture in 2025; 1,702 of them had not published in the field before. In 2020 it was 341 researchers.
+2,471 researchers published on direct air capture in 2025; 1,700 of them had not published in the field before. In 2020 it was 340 researchers.
 
 ![Researchers publishing per year on direct air capture; 2026 is striped because it runs to 28 Nov](/charts/pathways/dac-researchers-per-year.png)
 

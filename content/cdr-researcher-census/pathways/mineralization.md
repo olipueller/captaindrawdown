@@ -1,10 +1,10 @@
 ---
 title: "Research on carbon mineralisation"
-description: "675 scientific works on binding CO2 in rock, tailings, slag and concrete since 2010, by 2,321 researchers: growth per year, kind of work, evidence and funders."
+description: "675 scientific works on binding CO2 in rock, tailings, slag and concrete since 2010, by 2,316 researchers: growth per year, kind of work, evidence and funders."
 url: "/cdr-researcher-census/pathways/mineralization/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--mineralization" aria-hidden="true"></span>Mineralisation</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **675 scientific works** on binding CO2 in rock, tailings, slag and concrete published since 2010, written by **2,321 researchers**. 2,035 of them have a work since 2021: that is the number in the row above and the base of the [top lists](/data/researchers/mineralization/). A work counts when carbon mineralisation is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<span class="cd-pwchip"><span class="cd-pw cd-pw--mineralization" aria-hidden="true"></span>Mineralisation</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **675 scientific works** on binding CO2 in rock, tailings, slag and concrete published since 2010, written by **2,316 researchers**. 2,035 of them have a work since 2021: that is the number in the row above and the base of the [top lists](/data/researchers/mineralization/). A work counts when carbon mineralisation is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
 
 - **107** works in 2025, **16** in 2020 ([factor](/cdr-researcher-census/method/#growth-factor) ×6.7)
 - **182** works in 2026 up to 28 Nov

@@ -1,10 +1,10 @@
 ---
 title: "Research on enhanced rock weathering"
-description: "752 scientific works on spreading rock on land to remove CO2 since 2010, by 2,225 researchers: growth per year, kind of work, evidence and funders."
+description: "752 scientific works on spreading rock on land to remove CO2 since 2010, by 2,205 researchers: growth per year, kind of work, evidence and funders."
 url: "/cdr-researcher-census/pathways/enhanced-weathering/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--enhanced-weathering" aria-hidden="true"></span>Enhanced weathering</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **752 scientific works** on spreading rock on land to remove CO2 published since 2010, written by **2,225 researchers**. 2,064 of them have a work since 2021: that is the number in the row above and the base of the [top lists](/data/researchers/enhanced-weathering/). A work counts when enhanced rock weathering is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<span class="cd-pwchip"><span class="cd-pw cd-pw--enhanced-weathering" aria-hidden="true"></span>Enhanced weathering</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **752 scientific works** on spreading rock on land to remove CO2 published since 2010, written by **2,205 researchers**. 2,064 of them have a work since 2021: that is the number in the row above and the base of the [top lists](/data/researchers/enhanced-weathering/). A work counts when enhanced rock weathering is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
 
 - **166** works in 2025, **18** in 2020 ([factor](/cdr-researcher-census/method/#growth-factor) ×9.2)
 - **215** works in 2026 up to 28 Nov

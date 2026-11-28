@@ -1,10 +1,10 @@
 ---
 title: "Research on biomass burial"
-description: "113 scientific works on storing biomass or bio-oil without burning it since 2010, by 414 researchers: growth per year, kind of work, evidence and funders."
+description: "113 scientific works on storing biomass or bio-oil without burning it since 2010, by 413 researchers: growth per year, kind of work, evidence and funders."
 url: "/cdr-researcher-census/pathways/biomass-burial/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--biomass-burial" aria-hidden="true"></span>Biomass burial</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **113 scientific works** on storing biomass or bio-oil without burning it published since 2010, written by **414 researchers**. 381 of them have a work since 2021: that is the number in the row above and the base of the [top lists](/data/researchers/biomass-burial/). A work counts when biomass burial is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<span class="cd-pwchip"><span class="cd-pw cd-pw--biomass-burial" aria-hidden="true"></span>Biomass burial</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **113 scientific works** on storing biomass or bio-oil without burning it published since 2010, written by **413 researchers**. 381 of them have a work since 2021: that is the number in the row above and the base of the [top lists](/data/researchers/biomass-burial/). A work counts when biomass burial is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
 
 - **26** works in 2025, **0** in 2020
 - **32** works in 2026 up to 28 Nov
@@ -68,8 +68,8 @@ What the 77 works with an abstract are about, by variant of the method.
 | European Commission | 4 |
 | Grantham Foundation for the Protection of the Environment | 4 |
 | National Oceanic and Atmospheric Administration | 3 |
-| National Institute of Standards and Technology | 3 |
 | Climate Program Office | 3 |
+| National Institute of Standards and Technology | 3 |
 
 ## More
 
