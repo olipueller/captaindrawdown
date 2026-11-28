@@ -5,7 +5,7 @@ type: "directory"
 description: "Spreads crushed basalt rock flour on agricultural fields in Germany to accelerate silicate weathering and permanently sequester atmospheric CO2 as bicarbonates."
 url: "/directory/aeroc/"
 pathway: "Enhanced Weathering"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "AEROC: enhanced weathering company, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.aeroc.earth/"
@@ -22,9 +22,9 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://www.aeroc.earth/" target="_blank" rel="noopener">https://www.aeroc.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aerocremotesensing/" target="_blank" rel="noopener">aerocremotesensing</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-07)</small><br><small>Rests on a public mention on 2026-08-07. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDI Portfolio</th><td>yes</td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>CDI portfolio</th><td>yes <small>(a portfolio company of Carbon Drawdown Initiative, which publishes this website)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,13 +37,15 @@ AEROC (Aeroc GmbH) is a Cologne, Germany-based startup founded in 2024 by Felix 
 
 ## History
 
-- **2026-11-28** — Method set to Cropland rock application ([source](https://www.aeroc.earth/))
-- **2026-08-07** — News: Portfolio Spotlight: AEROC — Giving Enhanced Rock Weathering Its Eyes ([source](https://carbondrawdown.substack.com/p/portfolio-spotlight-aeroc-giving))
-- **2026-06-26** — News: A Tour of Our CDR Greenhouse Experiment ([source](https://carbondrawdown.substack.com/p/a-tour-of-our-cdr-greenhouse-experiment))
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://www.aeroc.earth/en))
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://www.aeroc.earth/))
-- **2026-04-18** — Classified as Enhanced Weathering, supplier, 🟡 Moderate ([source](https://www.aeroc.earth/en))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Cropland rock application ([source](https://www.aeroc.earth/))
+- **2026-04-18:** Classified as Enhanced Weathering, supplier ([source](https://www.aeroc.earth/en))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-07:** Portfolio Spotlight: AEROC, Giving Enhanced Rock Weathering Its Eyes ([source](https://carbondrawdown.substack.com/p/portfolio-spotlight-aeroc-giving))
 
 ---
 

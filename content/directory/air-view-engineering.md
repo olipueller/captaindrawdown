@@ -2,10 +2,10 @@
 title: "Air View Engineering"
 layout: "single"
 type: "directory"
-description: "Develops modular solid-sorbent DAC units using 3D-printed carbon-fibre components and regenerative chambers to reduce energy needs for sorbent regeneration."
+description: "Builds and tests modular solid-sorbent direct air capture hardware in the UK, with an integrated pilot built and site demonstration as the next step."
 url: "/directory/air-view-engineering/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Air View Engineering: direct air capture company, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.airviewengineering.co.uk/"
@@ -22,13 +22,13 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://www.airviewengineering.co.uk/" target="_blank" rel="noopener">https://www.airviewengineering.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/air-view-engineering-ltd/" target="_blank" rel="noopener">air-view-engineering-ltd</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08)</small><br><small>Rests on a post dated 2026-08 on its website. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Air View Engineering Ltd is a Swansea, UK-based direct air capture startup founded in 2021, developing smaller, more cost-efficient DAC systems using additive manufacturing (3D printing with carbon-fibre-reinforced filaments). The company was selected for Shell's StartUp Engine UK programme and won an Innovate UK Smart Grant to build its first pilot facility.
+Air View Engineering is a direct air capture developer based in Swansea, UK, founded in 2021, that designs, builds and tests modular solid-sorbent capture hardware with a focus on more energy-efficient sorbent regeneration. Its integrated pilot system has been built with support from two Innovate UK Smart Grants, and the company was selected for Shell's StartUp Engine UK programme. The next stage is site demonstration, for which it is seeking a host site, technical validation partners and a storage or utilisation partner for the captured CO2.
 
 ![Air View Engineering website](/screenshots/air-view-engineering.png)
 
@@ -36,13 +36,12 @@ Air View Engineering Ltd is a Swansea, UK-based direct air capture startup found
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → Active. Rests on a post dated 2026-08 on its website.
-- **2026-11-28** — Method set to Solid sorbent ([source](https://www.airviewengineering.co.uk/))
-- **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.airviewengineering.co.uk/ourapproach))
-- **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.airviewengineering.co.uk/))
-- **2026-04-19** — Status Suspect → Likely Dead ([source](https://www.airviewengineering.co.uk/ourapproach))
-- **2026-04-19** — Classified as DAC, supplier, 🟠 Suspect ([source](https://www.airviewengineering.co.uk/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Solid sorbent ([source](https://www.airviewengineering.co.uk/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as DAC, supplier ([source](https://www.airviewengineering.co.uk/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

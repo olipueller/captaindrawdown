@@ -2,10 +2,10 @@
 title: "Aymium"
 layout: "single"
 type: "directory"
-description: "Aymium uses a proprietary non-combustion pyrolysis process to convert sustainable biomass into high-purity biocarbon (and biohydrogen) used as a drop-in replacement for coal/coke in metals production…"
+description: "Aymium uses a proprietary non-combustion pyrolysis process to convert sustainable biomass into high-purity biocarbon (and biohydrogen) used as a drop-in replacement for coal/coke in metals production and other applications."
 url: "/directory/aymium/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Aymium: biochar as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://aymium.com/"
@@ -24,8 +24,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://aymium.com/" target="_blank" rel="noopener">https://aymium.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aymium/" target="_blank" rel="noopener">aymium</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2025-12-11)</small><br><small>Rests on news about the company of 2025-12-11. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
@@ -38,14 +38,12 @@ Aymium is a U.S. biocarbon producer headquartered in Minnesota with 600+ patents
 
 ## History
 
-- **2026-11-28** — Focus set to side business: Most of Aymium's biocarbon replaces coal and coke in metals and energy production, where the carbon is released… ([source](https://aymium.com/))
-- **2026-11-28** — Method set to Biochar production ([source](https://aymium.com/))
-- **2026-05-17** — News: CREW Carbon Secures $25M To Scale Its Wastewater Treatment Optimization Technology CREW Carbon has ([source](https://x.com/CaptainDrawdown/status/2055903220996714671))
-- **2026-05-17** — News: Canada has the geology to lead global CDR. Surficial mineralization in BC, Quebec, and the Prairies ([source](https://x.com/CaptainDrawdown/status/2055877885995446668))
-- **2026-05-16** — News: Explainer: Biochar is the largest delivered CDR pathway today by tonnes issued on registries like… ([source](https://x.com/CaptainDrawdown/status/2055544229963629021))
-- **2026-05-16** — News: CDR finance split into two opposite plumbing problems this week. On the supplier side, GFI deployed ([source](https://x.com/CaptainDrawdown/status/2055516084795478138))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://investor.weyerhaeuser.com/2025-12-11-Weyerhaeuser-and-Aymium-Enter-Agreement-to-Rapidly-Scale-Biocarbon-Market))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Listed as side business: Most of Aymium's biocarbon replaces coal and coke in metals and energy production, where the carbon is released again, but its website also lists an Agricultural Carbon product for crop … ([source](https://aymium.com/))
+- **2026-11-28:** Method set to Biochar production ([source](https://aymium.com/))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://investor.weyerhaeuser.com/2025-12-11-Weyerhaeuser-and-Aymium-Enter-Agreement-to-Rapidly-Scale-Biocarbon-Market))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

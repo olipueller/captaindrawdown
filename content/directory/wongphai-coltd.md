@@ -5,7 +5,7 @@ type: "directory"
 description: "Produces biochar via Kontiki-kiln pyrolysis of bamboo offcuts in central Thailand, applied to rice paddies and bamboo groves, with Planboo providing digital MRV and credit brokerage."
 url: "/directory/wongphai-coltd/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Wongphai: biochar company, Thailand | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.wongphai.com/"
@@ -23,8 +23,8 @@ aliases: ["/directory/wongphai/"]
   <tr><th>Website</th><td><a href="https://www.wongphai.com/" target="_blank" rel="noopener">https://www.wongphai.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/wongphai/" target="_blank" rel="noopener">wongphai</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-07)</small><br><small>Rests on a public mention on 2026-10-07. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,24 +37,18 @@ Wongphai Co., Ltd. is a community-driven initiative in rural Thailand that promo
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.wongphai.com/))
-- **2026-11-28** — Merged a duplicate entry: the same Thai biochar company under its short and its legal name
-- **2026-11-28** — Method set to Biochar production ([source](https://www.wongphai.com/))
-- **2026-11-28** — Method set to Smallholder kiln projects
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.carbon-standards.com/en/news/from-waste-to-wealth-how-bamboo-residues-are-bringing-degraded-land-back-to-life/))
-- **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://biochar-international.org/news/this-is-biochar-transforming-bamboo-waste-into-community-wealth/))
-- **2026-11-16** — Classified as Biochar, review needed, 🟡 Moderate
-- **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/wongphai/#post-2b42461a2a19))
-- **2026-10-07** — News: Wongphai Co.,Ltd: Third-party carbon ratings help credit buyers decide which projects to fund or… ([source](https://www.linkedin.com/company/wongphai/#post-2b42461a2a19))
-- **2026-09-15** — Status Moderate → Active
-- **2026-08-31** — News: Wongphai Co.,Ltd: Third-party carbon ratings help credit buyers decide which projects to fund or… ([source](https://www.linkedin.com/company/wongphai/#post-48623b1a7665))
-- **2026-06-15** — Status Active → Moderate
-- **2026-05-01** — Status Moderate → Active
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://planboo.eco/project/wongphai-biochar-project/))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.wongphai.com/))
+- **2026-11-28:** Merged with a duplicate entry: Wongphai
+- **2026-11-28:** Method set to Biochar production ([source](https://www.wongphai.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://planboo.eco/project/wongphai-biochar-project/))
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-10-07:** Wongphai Co.,Ltd: Third-party carbon ratings help credit buyers decide which projects to fund or ... ([source](https://www.linkedin.com/company/wongphai/#post-2b42461a2a19))
 
 ---
 

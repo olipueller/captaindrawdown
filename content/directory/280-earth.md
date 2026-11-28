@@ -5,7 +5,7 @@ type: "directory"
 description: "Low-temperature solid-sorbent Direct Air Capture system using waste heat, producing both CO2 removal and fresh water as a co-product."
 url: "/directory/280-earth/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "280 Earth: direct air capture company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://280.earth"
@@ -22,9 +22,9 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://280.earth" target="_blank" rel="noopener">https://280.earth</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/280-earth/" target="_blank" rel="noopener">280-earth</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 4 open roles on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>4 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,15 +37,15 @@ company_country: "United States"
 
 ## History
 
-- **2026-11-28** — Method set to Solid sorbent ([source](https://280.earth))
-- **2026-08-20** — News: Nice detail on the water byproduct: 280 Earth's sorbent process releases H2O as it captures CO2… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mtit7azrnw23))
-- **2026-05-28** — News: 280 Earth Operates Direct Air Capture Facility, Closes $50M Project Funding | Turbomachinery… ([source](https://www.turbomachinerymag.com/view/280-earth-operates-direct-air-capture-facility-closes-50m-project-funding))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://280.earth/stories/))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://280.earth/))
-- **2026-04-18** — Classified as DAC, supplier, 🟢 Active ([source](https://280.earth/))
-- **2026-04-18** — Classified as DAC, supplier, 🟢 Active ([source](https://www.datacenterdynamics.com/en/news/alphabets-dac-spin-out-280-earth-secures-40m-deal-from-consortium-including-google-and-meta/))
-- **2026-04-18** — Classified as DAC, supplier, 🟢 Active ([source](https://280.earth/technology/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Solid sorbent ([source](https://280.earth))
+- **2026-04-18:** Classified as DAC, supplier ([source](https://280.earth/technology/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-05-28:** 280 Earth Operates Direct Air Capture Facility, Closes $50M Project Funding / Turbomachinery ... ([source](https://www.turbomachinerymag.com/view/280-earth-operates-direct-air-capture-facility-closes-50m-project-funding))
 
 ---
 

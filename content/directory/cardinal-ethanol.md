@@ -2,10 +2,10 @@
 title: "Cardinal Ethanol"
 layout: "single"
 type: "directory"
-description: "Corn-ethanol plant whose biogenic fermentation CO2 will be captured and injected into a deep saline formation (Mt."
+description: "Indiana corn ethanol producer developing capture and underground storage of its fermentation CO2 through a joint venture with Vault 44.01."
 url: "/directory/cardinal-ethanol/"
 pathway: "BECCS"
-liveliness: "🟠 Suspect"
+liveliness: "Suspect"
 seo_title: "Cardinal Ethanol: BECCS as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.cardinalethanol.com/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/cardinal-ethanol-llc/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the fermentation CO2 that is captured and injected underground counts as durable carbon removal. The ethanol itself is sold as fuel and burned, so ethanol production is not removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
@@ -22,13 +24,13 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.cardinalethanol.com/" target="_blank" rel="noopener">https://www.cardinalethanol.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cardinal-ethanol-llc/" target="_blank" rel="noopener">cardinal-ethanol-llc</a></td></tr>
   <tr><th>Status</th><td>Suspect <small>(newest dated evidence: 2026-07-04)</small><br><small>Has a public mention on 2026-07-04, but its website shows a parked or abandoned domain (2026-11-28). <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Cardinal Ethanol is an Indiana-based corn ethanol producer (roughly 135-140 million gallons per year) that, through the 50/50 One Carbon Partnership joint venture with Vault 44.01, is developing a BECCS project to capture and permanently sequester biogenic fermentation CO2 at its Union City, Indiana plant. In April 2026 the EPA Region 5 issued a final Class VI UIC permit authorizing injection of up to 450,000 metric tons of CO2 per year (about 13.5 million tonnes over 30 years). Ethanol production — not CDR — is Cardinal's core business; the CCS project is an adjacent decarbonization add-on driven by 45Q, 45Z and low-carbon-fuel economics.
+Cardinal Ethanol produces corn ethanol at its plant in Union City, Indiana, with a capacity of roughly 135 to 140 million gallons per year. Through One Carbon Partnership, a 50/50 joint venture with Vault 44.01, it is developing a project to capture the biogenic CO2 released during fermentation and inject it into a deep saline formation for permanent storage. In April 2026 EPA Region 5 issued a final Class VI permit for the project allowing injection of up to 450,000 tonnes of CO2 per year.
 
 ![Cardinal Ethanol website](/screenshots/cardinal-ethanol.png)
 
@@ -36,13 +38,13 @@ Cardinal Ethanol is an Indiana-based corn ethanol producer (roughly 135-140 mill
 
 ## History
 
-- **2026-11-28** — Status: Active → Suspect. Has a public mention on 2026-07-04, but its website shows a parked or abandoned domain (2026-11-28).
-- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://www.cardinalethanol.com/))
-- **2026-07-04** — News: First Indiana Carbon Capture And Storage Project Approved, 44.01 Begins Development ([source](https://carbonherald.com/first-indiana-carbon-capture-and-storage-project-approved/))
-- **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://www.prnewswire.com/news-releases/vault-44-01-to-construct-first-ccs-project-in-indiana-with-epa-class-vi-permit-approval-302737596.html))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.prnewswire.com/news-releases/vault-44-01-to-construct-first-ccs-project-in-indiana-with-epa-class-vi-permit-approval-302737596.html))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.epa.gov/newsreleases/epa-approves-carbon-storage-permit-randolph-county-indiana))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Fermentation CO2 with storage ([source](https://www.cardinalethanol.com/))
+- **2026-11-28:** Status: Active → Suspect. Has a public mention on 2026-07-04, but its website shows a parked or abandoned domain (2026-11-28) ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.prnewswire.com/news-releases/vault-44-01-to-construct-first-ccs-project-in-indiana-with-epa-class-vi-permit-approval-302737596.html))
+- **2026-04-19:** Classified as BECCS, supplier ([source](https://www.epa.gov/newsreleases/epa-approves-carbon-storage-permit-randolph-county-indiana))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

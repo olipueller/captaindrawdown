@@ -2,10 +2,10 @@
 title: "E-quester"
 layout: "single"
 type: "directory"
-description: "Liquid-solvent DAC using an electrochemical regeneration system that converts dissolved carbonates directly to CO2, aiming to eliminate the high-temperature calcination step of conventional alkaline…"
+description: "Liquid-solvent DAC using an electrochemical regeneration system that converts dissolved carbonates directly to CO2, aiming to eliminate the high-temperature calcination step of conventional alkaline DAC."
 url: "/directory/e-quester/"
 pathway: "DAC"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "E-quester: direct air capture company, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://e-quester.com/"
@@ -22,8 +22,8 @@ company_country: "Canada"
   <tr><th>Website</th><td><a href="https://e-quester.com/" target="_blank" rel="noopener">https://e-quester.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/e-quester/" target="_blank" rel="noopener">e-quester</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,11 +36,12 @@ E-quester is a University of Toronto spinout founded in 2021 that is developing 
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Electrochemical ([source](https://e-quester.com/))
-- **2026-09-15** — Status Suspect → Likely Dead ([source](https://pubs.rsc.org/en/content/articlehtml/2025/su/d5su00227c))
-- **2026-04-19** — Classified as DAC, supplier, 🟠 Suspect ([source](https://e-quester.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Electrochemical ([source](https://e-quester.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as DAC, supplier ([source](https://e-quester.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

@@ -2,10 +2,10 @@
 title: "Carbonauten"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes woody biomass residues (and bamboo in China) in a modular batch retort system into biochar (\"technical biocarbons\"), pyrolysis oils, and renewable heat/power, then compounds the biochar…"
+description: "Carbonauten makes biochar from wood residues by pyrolysis and processes it into carbon-storing plastics, building materials and farm products."
 url: "/directory/carbonauten/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Carbonauten: biochar company, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carbonauten.com/en/"
@@ -22,14 +22,14 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://carbonauten.com/en/" target="_blank" rel="noopener">https://carbonauten.com/en/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonauten-polymers/" target="_blank" rel="noopener">carbonauten-polymers</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/climatecarbon/">ClimateCarbon</a><br><small>Entries that belong together (one plant claimed by two); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/climatecarbon/">ClimateCarbon</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Carbonauten GmbH is a German cleantech company founded in 2017 and headquartered in Giengen an der Brenz, producing biochar and bio-oils via proprietary modular pyrolysis. Its "Minus CO2 Factory 001" in Eberswalde is operational (~3,000 t/yr biochar) and a much larger plant is under construction in Chibi, Hubei Province, China, targeting roughly 30,000 t biochar/yr from waste bamboo. The biochar is embedded into NET Materials® plastic compounds, construction materials, and agricultural substrates, with pilot customers including Deutsche Bahn, VW, Mercedes-Benz, Siemens and Porsche.
+Carbonauten is a German company headquartered in Giengen an der Brenz that turns woody biomass residues into biochar through slow pyrolysis in its own directly heated batch retort process. Its first plant, the "minus CO2 factory 001" in Eberswalde near Berlin, serves as a production and research site. On its website the company reports that construction of a second plant began in Chibi, China, in November 2023. The biochar is processed into what it calls NET Materials for plastics, construction and agriculture, and it reports injection molding seat shells and armrests for ICE trains from plastic with 33% biochar content in 2024.
 
 ![Carbonauten website](/screenshots/carbonauten.png)
 
@@ -37,13 +37,12 @@ Carbonauten GmbH is a German cleantech company founded in 2017 and headquartered
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Biochar production ([source](https://carbonauten.com/en/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://ambivation.com/2024/12/26/fuck-co2-carbonauten-and-arburg-cooperate-in-the-production-of-co2-negative-materials/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://ndion.de/en/carbonauten-biochar/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbonauten.com/en/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://ambivation.com/2024/12/26/fuck-co2-carbonauten-and-arburg-cooperate-in-the-production-of-co2-negative-materials/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://carbonauten.com/en/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://ndion.de/en/carbonauten-biochar/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

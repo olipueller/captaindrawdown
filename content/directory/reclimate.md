@@ -2,10 +2,10 @@
 title: "Reclimate"
 layout: "single"
 type: "directory"
-description: "Biochar project developer that partners with farmers and agricultural operators across Southeast/South Asia to convert agri-waste (rice straw, bamboo, lemon myrtle, coconut residues) into biochar…"
+description: "Biochar project developer that partners with farmers and agricultural operators across Southeast/South Asia to convert agri-waste (rice straw, bamboo, lemon myrtle, coconut residues) into biochar, handling project design, MRV, certification and carbon credit sales."
 url: "/directory/reclimate/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Reclimate: biochar company, Malaysia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.reclimate.earth/"
@@ -22,8 +22,8 @@ company_country: "Malaysia"
   <tr><th>Website</th><td><a href="https://www.reclimate.earth/" target="_blank" rel="noopener">https://www.reclimate.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/reclimateglobal/" target="_blank" rel="noopener">reclimateglobal</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-26)</small><br><small>Rests on a public mention on 2026-10-26 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,13 +36,17 @@ Reclimate has several biochar projects in its portfolio, working with farmers an
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.reclimate.earth/))
-- **2026-10-26** — News: Reclimate: A milestone for Reclimate in Indonesia We’re pleased to announce that the Nusantara… ([source](https://www.linkedin.com/company/reclimateglobal/#post-b340abbc5fa6))
-- **2026-09-20** — News: Reclimate: Reclimate and iPAGE Global Inc., through its Bangladesh-based agricultural intelligence… ([source](https://www.linkedin.com/company/reclimateglobal/#post-0b46db830d5f))
-- **2026-08-15** — News: Reclimate: What was once left behind now has a new purpose. We’re excited to introduce the Blora ([source](https://www.linkedin.com/company/reclimateglobal/#post-2d8f92d498ce))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.reclimate.earth/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.reclimate.earth/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.reclimate.earth/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.reclimate.earth/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-10-26:** Reclimate: A milestone for Reclimate in Indonesia We’re pleased to announce that the Nusantara ... ([source](https://www.linkedin.com/company/reclimateglobal/#post-b340abbc5fa6))
+- **2026-09-20:** Reclimate: Reclimate and iPAGE Global Inc., through its Bangladesh-based agricultural intelligence ... ([source](https://www.linkedin.com/company/reclimateglobal/#post-0b46db830d5f))
+- **2026-08-15:** Reclimate: What was once left behind now has a new purpose. We’re excited to introduce the ... ([source](https://www.linkedin.com/company/reclimateglobal/#post-2d8f92d498ce))
 
 ---
 

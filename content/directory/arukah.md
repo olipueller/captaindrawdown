@@ -2,10 +2,10 @@
 title: "Arukah"
 layout: "single"
 type: "directory"
-description: "Industrial pyrolysis of agricultural residues (primarily rice husk) into biochar for soil application in Cambodia, paired with proprietary digital MRV (IoT sensors, computer vision, API-linked…"
+description: "Industrial pyrolysis of agricultural residues (primarily rice husk) into biochar for soil application in Cambodia, paired with proprietary digital MRV (IoT sensors, computer vision, API-linked payments to farmers); also developing anaerobic digester biogas projects in India."
 url: "/directory/arukah/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Arukah: biochar company, Singapore | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.arukahcapital.com/"
@@ -22,8 +22,8 @@ company_country: "Singapore"
   <tr><th>Website</th><td><a href="https://www.arukahcapital.com/" target="_blank" rel="noopener">https://www.arukahcapital.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/arukah-capital/" target="_blank" rel="noopener">arukah-capital</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2030-09-30 (registry read 2026-11-16) and 3 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2030-09-30)</small></td></tr>
 </table>
 
@@ -45,11 +45,11 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.arukahcapital.com/))
-- **2026-10-07** — News: Foundation 1 - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/foundation-1/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.arukahcapital.com/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.arukahcapital.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.arukahcapital.com/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.arukahcapital.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

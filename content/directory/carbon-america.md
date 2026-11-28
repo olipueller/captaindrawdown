@@ -5,7 +5,7 @@ type: "directory"
 description: "Vertically integrated CCS developer capturing fermentation CO2 from ethanol plants for Class VI geological storage, plus a proprietary cryogenic desublimation capture technology (FrostCC)."
 url: "/directory/carbon-america/"
 pathway: "BECCS"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbon America: BECCS company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonamerica.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.carbonamerica.com/" target="_blank" rel="noopener">https://www.carbonamerica.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonamerica/" target="_blank" rel="noopener">carbonamerica</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-05-22)</small><br><small>Rests on a public mention on 2026-05-22 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,17 +36,12 @@ Carbon America is a Colorado-based vertically integrated CCS developer that fina
 
 ## History
 
-- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://www.carbonamerica.com/))
-- **2026-11-15** — Status Suspect → Active ([source](https://www.climatory.com/company/carbon-america))
-- **2026-10-15** — Status Active → Suspect ([source](https://www.climatory.com/company/carbon-america))
-- **2026-05-22** — News: Carbon America - 2026 Funding Rounds & List of Investors - Tracxn ([source](https://tracxn.com/d/companies/carbonamerica/__TikgzqtJoFKisRM45W8vT_YZTNwpyzOF6JQ-aCbiiIM/funding-and-investors))
-- **2026-05-01** — Status Moderate → Active ([source](https://www.climatory.com/company/carbon-america))
-- **2026-05-01** — Status Active → Moderate ([source](https://www.climatory.com/company/carbon-america))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.carbonamerica.com/))
-- **2026-04-19** — Status Active → Moderate ([source](https://www.climatory.com/company/carbon-america))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.carbonamerica.com/news/carbon-americas-frostcc-technology-demostrates-ultraclean-carbon-capture))
-- **2026-04-19** — Classified as BECCS, supplier, 🟡 Moderate ([source](https://www.carbonamerica.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Fermentation CO2 with storage ([source](https://www.carbonamerica.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as BECCS, supplier ([source](https://www.carbonamerica.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

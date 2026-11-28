@@ -5,7 +5,7 @@ type: "directory"
 description: "Integrates Onnu CarboFlow pyrolysis units into existing UK anaerobic digestion and biomass sites to convert agricultural residues and digestate into biochar for carbon removal credits."
 url: "/directory/regenearth/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "ReGenEarth: biochar company, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://regenearth.co.uk/"
@@ -22,8 +22,8 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://regenearth.co.uk/" target="_blank" rel="noopener">https://regenearth.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/regenearth/" target="_blank" rel="noopener">regenearth</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-23)</small><br><small>Rests on a post dated 2026-11-23 on its website. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,11 +36,11 @@ ReGenEarth is a UK sustainability venture originating from Stephen Lansdown's Ea
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://regenearth.co.uk/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbonherald.com/onnu-and-regenearth-to-launch-a-landmark-pyrolysis-project-in-the-uk/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://regenearth.co.uk/news/regenearth-and-rer-financial-launch-green-bond-biochar-initiative))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://regenearth.co.uk/circularity-products/biochar))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://regenearth.co.uk/))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://regenearth.co.uk/circularity-products/biochar))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

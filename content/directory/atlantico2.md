@@ -5,7 +5,7 @@ type: "directory"
 description: "In-house pyrolysis technology converting biomass into biochar for agricultural soil application in Brazil."
 url: "/directory/atlantico2/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "AtlantiCO2: biochar company, Brazil | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://atlantico2.com/"
@@ -22,8 +22,8 @@ company_country: "Brazil"
   <tr><th>Website</th><td><a href="https://atlantico2.com/" target="_blank" rel="noopener">https://atlantico2.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/atlantico2/" target="_blank" rel="noopener">atlantico2</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-10)</small><br><small>Rests on a public mention on 2026-08-10. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,17 +36,23 @@ AtlantiCO2 is a Brazilian carbon removal startup that has built in-house pyrolys
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://atlantico2.com/))
-- **2026-11-28** — Method set to Biochar production ([source](https://atlantico2.com/))
-- **2026-08-15** — Status Moderate → Active
-- **2026-08-10** — News: AtlantiCO2: As we head into the year ahead, we're excited to expand the reach of our Charm Duo. We… ([source](https://www.linkedin.com/company/atlantico2/#post-110d190586ac))
-- **2026-08-03** — News: AtlantiCO2: Welcome Puro Supplier ATLANTICO2 AtlantiCO2’s ProtoChar01 biochar facility has… ([source](https://www.linkedin.com/company/atlantico2/#post-4409cbc2a1a8))
-- **2026-07-27** — News: AtlantiCO2: We are proud to share that our first facility, ProtoChar01, has been listed by… ([source](https://www.linkedin.com/company/atlantico2/#post-338a79cd6daf))
-- **2026-07-27** — News: AtlantiCO2: We're excited to announce our partnership with Wild Assets . Over the past months… ([source](https://www.linkedin.com/company/atlantico2/#post-2758dc342d38))
-- **2026-07-27** — News: AtlantiCO2: #CDR and #COFFEE in film This week I had the pleasure of accompanying our… ([source](https://www.linkedin.com/company/atlantico2/#post-ec0030b2c940))
-- **2026-07-27** — News: AtlantiCO2: Estamos muito animados com nossa expansão para Minas Gerais. Será nossa primeira planta ([source](https://www.linkedin.com/company/atlantico2/#post-7944b1582af9))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.atlantico2.com/))
-- **2026-04-19** — Added to the directory ([source](https://atlantico2.com/))
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://atlantico2.com/))
+- **2026-11-28:** Method set to Biochar production ([source](https://atlantico2.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.atlantico2.com/))
+- **2026-04-19:** Added to the directory ([source](https://atlantico2.com/))
+
+### News that name the company
+
+- **2026-08-10:** AtlantiCO2: As we head into the year ahead, we're excited to expand the reach of our Charm Duo. We ... ([source](https://www.linkedin.com/company/atlantico2/#post-110d190586ac))
+- **2026-08-03:** AtlantiCO2: Welcome Puro Supplier ATLANTICO2 AtlantiCO2’s ProtoChar01 biochar facility has ... ([source](https://www.linkedin.com/company/atlantico2/#post-4409cbc2a1a8))
+- **2026-07-27:** AtlantiCO2: We are proud to share that our first facility, ProtoChar01, has been listed by ... ([source](https://www.linkedin.com/company/atlantico2/#post-338a79cd6daf))
+- **2026-07-27:** AtlantiCO2: We're excited to announce our partnership with Wild Assets . Over the past months ... ([source](https://www.linkedin.com/company/atlantico2/#post-2758dc342d38))
+- **2026-07-27:** AtlantiCO2: #CDR and #COFFEE in film This week I had the pleasure of accompanying our ... ([source](https://www.linkedin.com/company/atlantico2/#post-ec0030b2c940))
+
+<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-07-27:</strong> AtlantiCO2: Estamos muito animados com nossa expansão para Minas Gerais. Será nossa primeira ... (<a href="https://www.linkedin.com/company/atlantico2/#post-7944b1582af9" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolyzes biomass into biochar and blends it with compost and beneficial microorganisms to sell as regenerative agriculture soil amendments."
 url: "/directory/sirius-regenerative-solutions/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Sirius Regenerative Solutions: biochar company, Colombia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.siriusregenerative.co/"
@@ -20,7 +20,7 @@ company_country: "Colombia"
   <tr><th>Country</th><td>Colombia</td></tr>
   <tr><th>Website</th><td><a href="https://www.siriusregenerative.co/" target="_blank" rel="noopener">https://www.siriusregenerative.co/</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2029-08-28 (registry read 2026-11-16) and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2029-08-28)</small></td></tr>
 </table>
 
@@ -42,14 +42,13 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.siriusregenerative.co/))
-- **2026-11-28** — Method set to Biochar production ([source](https://www.siriusregenerative.co/))
-- **2026-10-06** — News: Guaicaramo - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/guaicaramo/))
-- **2026-05-11** — Status Moderate → Active
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.siriusregenerative.co/))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.siriusregenerative.co/))
+- **2026-11-28:** Method set to Biochar production ([source](https://www.siriusregenerative.co/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.siriusregenerative.co/))
+- **2026-04-19:** Added to the directory
 
 ---
 

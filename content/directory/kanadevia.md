@@ -2,10 +2,10 @@
 title: "Kanadevia"
 layout: "single"
 type: "directory"
-description: "Supplies amine-scrubbing post-combustion carbon capture as EPC contractor for waste-to-energy plants, capturing mixed biogenic/fossil CO2 from flue gas for permanent geological storage (e.g."
+description: "Japanese engineering group that builds amine-based carbon capture systems for waste-to-energy plants through its subsidiary Kanadevia Inova."
 url: "/directory/kanadevia/"
 pathway: "BECCS"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Kanadevia: BECCS equipment and inputs, Japan | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.kanadevia.com/english/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/kanadevia/"
 company_country: "Japan"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Capture at waste-to-energy plants collects both biogenic and fossil CO2, and only the stored biogenic share counts as carbon removal. The group's other businesses, such as machinery, water treatment and methanation, are not carbon removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
@@ -23,14 +25,14 @@ company_country: "Japan"
   <tr><th>Website</th><td><a href="https://www.kanadevia.com/english/" target="_blank" rel="noopener">https://www.kanadevia.com/english/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/kanadevia/" target="_blank" rel="noopener">kanadevia</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-01)</small><br><small>Rests on a public mention on 2026-09-01. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/kanadevia-inova/">Kanadevia Inova</a><br><small>Entries that belong together (parent and subsidiary); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/kanadevia-inova/">Kanadevia Inova</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Works for</th><td>companies on the BECCS pathway</td></tr>
 </table>
 
 ## About
 
-Through its Swiss subsidiary Kanadevia Inova, it supplies amine-scrubbing carbon capture technology as an EPC contractor for waste-to-energy plants — including the UK's first full-scale WtE CCS project at the Protos Energy Recovery Facility (notice-to-proceed October 2025, handover mid-2029). Carbon capture is an adjacent offering bolted onto its core WtE business rather than the company's primary purpose.
+Kanadevia Corporation, formerly Hitachi Zosen, is a Japanese engineering company based in Osaka whose businesses include environmental systems, waste-to-energy plants, energy, water treatment, machinery and carbon neutral solutions. Through its Swiss subsidiary Kanadevia Inova, it supplies amine-scrubbing carbon capture systems as an engineering, procurement and construction contractor for waste-to-energy plants. This includes the carbon capture project at the Protos Energy Recovery Facility in the United Kingdom, which received notice to proceed in October 2025, with the captured CO2 intended for permanent geological storage.
 
 ![Kanadevia website](/screenshots/kanadevia.png)
 
@@ -38,19 +40,20 @@ Through its Swiss subsidiary Kanadevia Inova, it supplies amine-scrubbing carbon
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.kanadevia.com/english/))
-- **2026-11-28** — Method set to Capture technology ([source](https://kanadevia-inova.com/discover/news/encyclis-green-lights-kanadevia-inova-to-build-uks-first-full-scale-carbon-capture-facility-at-protos))
-- **2026-11-28** — Method set to Capture technology and project development ([source](https://www.kanadevia.com/english/))
-- **2026-09-15** — News: Kanadevia Inova strengthens Northern European biogas platform with BioValue acquisition - Europe ([source](https://www.europesays.com/europe/138473/))
-- **2026-09-15** — Status Moderate → Active
-- **2026-09-01** — News: Kanadevia Inova: We competed on a landfill tender with a Waste-to-X solution, and we won on price.… ([source](https://www.linkedin.com/company/kanadevia-inova/#post-8750bb8ab464))
-- **2026-08-15** — Status Active → Moderate
-- **2026-04-23** — News: April CDR Industry Database Update. We track ~970 organisations doing carbon removal. But only 570 ([source](https://x.com/CaptainDrawdown/status/2047201161388687652))
-- **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://kanadevia-inova.com/discover/news/encyclis-green-lights-kanadevia-inova-to-build-uks-first-full-scale-carbon-capture-facility-at-protos))
-- **2026-04-19** — Merged a duplicate entry: Kanadevia Corporation
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://en.wikipedia.org/wiki/Kanadevia))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.kanadevia.com/english/))
+- **2026-11-28:** Method set to Capture technology ([source](https://kanadevia-inova.com/discover/news/encyclis-green-lights-kanadevia-inova-to-build-uks-first-full-scale-carbon-capture-facility-at-protos))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://kanadevia-inova.com/discover/news/encyclis-green-lights-kanadevia-inova-to-build-uks-first-full-scale-carbon-capture-facility-at-protos))
+- **2026-04-19:** Merged with a duplicate entry: Kanadevia Corporation
+- **2026-04-19:** Classified as BECCS, supplier ([source](https://en.wikipedia.org/wiki/Kanadevia))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-09-01:** Kanadevia Inova: We competed on a landfill tender with a Waste-to-X solution, and we won on price. ... ([source](https://www.linkedin.com/company/kanadevia-inova/#post-8750bb8ab464))
 
 ---
 

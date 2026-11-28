@@ -5,7 +5,7 @@ type: "directory"
 description: "Developing conversion of the 73-MW TES Filer City coal plant to biomass fuel with B&W SolveBright post-combustion amine capture for permanent geologic CO2 storage."
 url: "/directory/northstar-clean-energy/"
 pathway: "BECCS"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "NorthStar Clean Energy: BECCS as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://northstarcleanenergy.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://northstarcleanenergy.com/" target="_blank" rel="noopener">https://northstarcleanenergy.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/northstarcleanenergy/" target="_blank" rel="noopener">northstarcleanenergy</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-02-17)</small><br><small>Rests on a registry entry of 2026-02-17. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
@@ -36,16 +36,13 @@ NorthStar Clean Energy is a wholly owned unregulated subsidiary of CMS Energy (N
 
 ## History
 
-- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://northstarcleanenergy.com/))
-- **2026-09-15** — Status Moderate → Active ([source](https://tracxn.com/d/companies/northstarcleanenergy/__21wCHSYa3jZVH7X4S9fEwqmCdanhA4k1DbMbmjF2qQE))
-- **2026-06-15** — Status Active → Moderate ([source](https://tracxn.com/d/companies/northstarcleanenergy/__21wCHSYa3jZVH7X4S9fEwqmCdanhA4k1DbMbmjF2qQE))
-- **2026-05-01** — Status Moderate → Active ([source](https://tracxn.com/d/companies/northstarcleanenergy/__21wCHSYa3jZVH7X4S9fEwqmCdanhA4k1DbMbmjF2qQE))
-- **2026-05-01** — Status Active → Moderate ([source](https://tracxn.com/d/companies/northstarcleanenergy/__21wCHSYa3jZVH7X4S9fEwqmCdanhA4k1DbMbmjF2qQE))
-- **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://northstarcleanenergy.com/))
-- **2026-04-19** — Status Active → Moderate ([source](https://tracxn.com/d/companies/northstarcleanenergy/__21wCHSYa3jZVH7X4S9fEwqmCdanhA4k1DbMbmjF2qQE))
-- **2026-04-19** — Classified as BECCS, division, 🟢 Active ([source](https://www.powermag.com/michigan-coal-plant-eyes-beccs-retrofit-could-become-first-us-facility-with-carbon-negative-power/))
-- **2026-04-18** — Classified as BECCS, division, 🟢 Active ([source](https://northstarcleanenergy.com/solutions/carbon-management-solutions/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biomass power and heat with CCS ([source](https://northstarcleanenergy.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://northstarcleanenergy.com/))
+- **2026-04-18:** Classified as BECCS, division of a larger company ([source](https://northstarcleanenergy.com/solutions/carbon-management-solutions/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

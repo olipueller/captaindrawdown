@@ -5,7 +5,7 @@ type: "directory"
 description: "Uses industrial by-products (rock/mineral residues) and agro-wastes in CDR pathways, mainly enhanced rock weathering on Indian farmland, with soil sampling for MRV, to generate carbon removal credits."
 url: "/directory/prana-climatech/"
 pathway: "Enhanced Weathering"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Prana Climatech: enhanced weathering company, India | Captain Drawdown"
 lastmod: "2026-11-28"
 company_country: "India"
@@ -20,7 +20,7 @@ company_country: "India"
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 3 open roles on the cdrjobs board on 2026-11-28. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -31,12 +31,13 @@ Prana Climatech Private Limited is an Indian climate-tech company and carbon pro
 
 ## History
 
-- **2026-11-28** — Status: No recent evidence → Active. Rests on 3 open roles on the cdrjobs board on 2026-11-28.
-- **2026-11-28** — Method set to Cropland rock application
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://www.linkedin.com/in/dr-ayan-banerjee-031972163/))
-- **2026-11-16** — Classified as Afforestation, review needed, 🟡 Moderate
-- **2026-11-16** — Added to the directory ([source](https://www.cdrjobs.earth/job-board))
+### The entry
+
+- **2026-11-28:** Method set to Cropland rock application
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (No recent evidence → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Pathway changed from Afforestation to Enhanced Weathering, supplier ([source](https://www.linkedin.com/in/dr-ayan-banerjee-031972163/))
+- **2026-11-16:** Classified as Afforestation
+- **2026-11-16:** Added to the directory ([source](https://www.cdrjobs.earth/job-board))
 
 ---
 

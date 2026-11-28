@@ -5,7 +5,7 @@ type: "directory"
 description: "Decentralized village-scale pyrolysis of rice husks and crop residues to produce biochar-blended organic fertilizer (Safi Sarvi) for smallholder farmers, generating biochar carbon credits."
 url: "/directory/safi-organics/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Safi Organics: biochar company, Kenya | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://safiorganics.co.ke/"
@@ -22,8 +22,8 @@ company_country: "Kenya"
   <tr><th>Website</th><td><a href="https://safiorganics.co.ke/" target="_blank" rel="noopener">https://safiorganics.co.ke/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/safi-organics-ltd/" target="_blank" rel="noopener">safi-organics-ltd</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-04)</small><br><small>Rests on a public mention on 2026-10-04. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,12 +36,15 @@ Safi Organics is a Kenyan MIT-spinout (founded 2015) that converts rice husks an
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://safiorganics.co.ke/))
-- **2026-10-04** — News: Safi Organics: We’re pleased to share that Safi Organics Ltd has registered with Isometric . Our… ([source](https://www.linkedin.com/company/safi-organics-ltd/#post-ef5e57b17308))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://techmoran.com/2025/01/17/ilara-health-safi-organics-get-1m-237500-respectfully-to-promote-health-food-security/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://safiorganics.co.ke/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://safiorganics.co.ke/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://safiorganics.co.ke/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://safiorganics.co.ke/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-10-04:** Safi Organics: We’re pleased to share that Safi Organics Ltd has registered with Isometric . Our ... ([source](https://www.linkedin.com/company/safi-organics-ltd/#post-ef5e57b17308))
 
 ---
 

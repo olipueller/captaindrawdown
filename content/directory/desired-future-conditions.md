@@ -5,7 +5,7 @@ type: "directory"
 description: "DFC produces in-woods biochar from forest slash and logging residues using air curtain burners with continuous biochar production, selling physical biochar and associated CDR credits."
 url: "/directory/desired-future-conditions/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Desired Future Conditions: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.dfconditions.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.dfconditions.com/" target="_blank" rel="noopener">https://www.dfconditions.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/desired-future-conditions/" target="_blank" rel="noopener">desired-future-conditions</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-01)</small><br><small>Rests on a public mention on 2026-09-01. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,15 +36,17 @@ Desired Future Conditions, PBC (DFC) is a U.S. public benefit corporation produc
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.dfconditions.com/))
-- **2026-09-01** — News: Desired Future Conditions: BeZero Carbon just published ex ante risk ratings on 14 carbon removal… ([source](https://www.linkedin.com/company/desired-future-conditions/#post-34f936a86852))
-- **2026-08-17** — News: Desired Future Conditions: 5 million tonnes of carbon. Going up in smoke. Every single year. That's ([source](https://www.linkedin.com/company/desired-future-conditions/#post-937bfe40ad59))
-- **2026-08-15** — Status Likely Dead → Active ([source](https://www.dfconditions.com/))
-- **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.dfconditions.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.dfconditions.com/))
-- **2026-04-19** — Status Moderate → Likely Dead ([source](https://www.dfconditions.com/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.dfconditions.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.dfconditions.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.dfconditions.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-09-01:** Desired Future Conditions: BeZero Carbon just published ex ante risk ratings on 14 carbon removal ... ([source](https://www.linkedin.com/company/desired-future-conditions/#post-34f936a86852))
+- **2026-08-17:** Desired Future Conditions: 5 million tonnes of carbon. Going up in smoke. Every single year. ... ([source](https://www.linkedin.com/company/desired-future-conditions/#post-937bfe40ad59))
 
 ---
 

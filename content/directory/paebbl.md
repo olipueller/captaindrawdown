@@ -2,10 +2,10 @@
 title: "Paebbl"
 layout: "single"
 type: "directory"
-description: "Paebbl accelerates natural carbon mineralization by reacting captured CO2 with crushed olivine to produce a silicon-rich magnesium carbonate powder used as a supplementary cementitious material (SCM)."
+description: "Paebbl mineralises captured CO2 into a carbon-storing powder that replaces part of the cement in concrete."
 url: "/directory/paebbl/"
 pathway: "Mineralization"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Paebbl: mineralization company, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://paebbl.com/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/paebbl/"
 company_country: "Netherlands"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The CO2 bound in the mineral powder is stored durably, but it counts as carbon removal only for the share that comes from the atmosphere or biogenic sources. The website says only "captured CO2" and does not name its source.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
@@ -22,14 +24,14 @@ company_country: "Netherlands"
   <tr><th>Website</th><td><a href="https://paebbl.com/" target="_blank" rel="noopener">https://paebbl.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/paebbl/" target="_blank" rel="noopener">paebbl</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 8 open roles on the cdrjobs board on 2026-11-28 and 3 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>8 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
 
-Paebbl is a Dutch-Nordic climate-tech startup that permanently stores CO2 by mineralizing it with olivine rock, producing a powder used as a supplementary cementitious material for concrete. Its continuous demo plant in Rotterdam has been running since late March 2025, and the company is designing a first-of-a-kind commercial facility targeted for 2027.
+Paebbl, based in Rotterdam with offices in Stockholm, Helsinki and London, turns captured CO2 into a stable mineral powder through accelerated mineralisation and sells it as Rebond, a supplementary cementitious material that replaces part of the cement in concrete. It runs a demo plant in Rotterdam, and its Rebond 300 product has an EPD with a net footprint of -149 kg CO2e per tonne. Its material has been used in more than 20 customer projects, including the Prinses Alexia Viaduct in the Port of Rotterdam with BAM and Albeton, an Amazon delivery station in Stockton-on-Tees, an AWS data centre in Aragón and an industrial floor slab in Germany with Holcim and GOLDBECK. The company says it allocates the net negative part of its process to separate carbon removal credits.
 
 ![Paebbl website](/screenshots/paebbl.png)
 
@@ -37,36 +39,21 @@ Paebbl is a Dutch-Nordic climate-tech startup that permanently stores CO2 by min
 
 ## History
 
-- **2026-11-28** — Method set to CO2 in concrete and building materials ([source](https://paebbl.com/))
-- **2026-11-24** — News: BAM, Albeton, Paebbl Deploy CO2-Storing Concrete At Port Of Rotterdam ([source](https://carbonherald.com/bam-albeton-paebbl-deploy-co2-storing-concrete-at-port-of-rotterdam/?utm_source=rss&utm_medium=rss&utm_campaign=bam-albeton-paebbl-deploy-co2-storing-concrete-at-port-of-rotterdam))
-- **2026-11-16** — News: Global CO2 Initiative (University of Michigan): Following the incredible feature shared on our... ([source](https://www.linkedin.com/company/global-co2-initiative/#post-bee69e68c94f))
-- **2026-10-31** — News: Paebbl: Carbon-storing concrete needs an entire value chain to come together for market adoption.… ([source](https://www.linkedin.com/company/paebbl/#post-342ccb305efc))
-- **2026-10-24** — News: CDRjobs: Mineralization had a pretty good week last week Frontier buyers signed an $11.7 million… ([source](https://www.linkedin.com/company/cdrjobs/#post-fa41c9f39f1d))
-- **2026-10-21** — News: SaltX: What if you combine electrified cement production with permanent CO2 mineralization? You… ([source](https://www.linkedin.com/company/saltxtechnology/#post-67cf44d9069a))
-- **2026-09-22** — News: CO2 Mineralization Reactor Market 2026: Key Players, Decarbonization Trends and Business… ([source](https://www.openpr.com/news/4639901/co2-mineralization-reactor-market-2026-key-players))
-- **2026-09-03** — News: Paebbl: Holcim , the global leader in sustainable construction is building an ecosystem of aligned… ([source](https://www.linkedin.com/company/paebbl/#post-275706fbb4c4))
-- **2026-08-27** — News: Paebbl: One of the hardest applications in the industry to decarbonise is now a carbon sink at… ([source](https://www.linkedin.com/company/paebbl/#post-b239190d5570))
-- **2026-08-24** — News: AGILIS And Paebbl Cut Concrete Infrastructure Carbon Footprint By 28% ([source](https://carbonherald.com/agilis-and-paebbl-cut-concrete-infrastructure-carbon-footprint-by-28/?utm_source=rss&utm_medium=rss&utm_campaign=agilis-and-paebbl-cut-concrete-infrastructure-carbon-footprint-by-28))
-- **2026-08-24** — News: Super Biochar: Weekly Carbon Removal Bulletin Here’s your roundup of top #CarbonDioxideRemoval… ([source](https://www.linkedin.com/company/superbiochar/#post-357b843f1897))
-- **2026-08-20** — News: Paebbl: The City of Rotterdam ( Gemeente Rotterdam ) has awarded Paebbl an €805k grant under Kansen ([source](https://www.linkedin.com/company/paebbl/#post-6084b309897f))
-- **2026-08-20** — News: Paebbl: Rebond 200: −14.4 kg CO2e per tonne. Rebond 300: −149 kg CO2e per tonne. Our latest product ([source](https://www.linkedin.com/company/paebbl/#post-b7c20618bc5c))
-- **2026-08-12** — News: Paebbl: Today, weâre excited to announce that the European Innovation Council has selected Paebbl ([source](https://www.linkedin.com/company/paebbl/#post-4137c94c9fbe))
-- **2026-08-11** — News: European Innovation Council and Paebbl Partner to Scale Carbon-Storing Construction Materials ([source](https://biochartoday.com/news/european-innovation-council-and-paebbl-partner-to-scale-carbon-storing-construction-materials/?utm_source=bluesky&utm_medium=jetpack_social))
-- **2026-08-11** — News: European Innovation Council Selects Paebbl for STEP Scale Up Equity Investment to Commercialize… ([source](https://biochartoday.com/news/european-innovation-council-selects-paebbl-for-step-scale-up-equity-investment-to-commercialize-carbon-storing-building-materials/?utm_source=bluesky&utm_medium=jetpack_social))
-- **2026-08-06** — News: CDRjobs: Today, we’re excited to announce that the European Innovation Council has selected Paebbl… ([source](https://www.linkedin.com/company/cdrjobs/#post-4ecf1d949537))
-- **2026-08-06** — News: CDRjobs: Congratulations to Paebbl ! Paebbl has been selected by the European Innovation Council… ([source](https://www.linkedin.com/company/cdrjobs/#post-fce70b881854))
-- **2026-08-05** — News: Paebbl: We looked at more than 100 locations for our first commercial plant, currently being… ([source](https://www.linkedin.com/company/paebbl/#post-141f84d9e4a0))
-- **2026-08-05** — News: Paebbl: From 1 January 2029, EU public infrastructure procurement will require low-carbon… ([source](https://www.linkedin.com/company/paebbl/#post-caf33cc06d1c))
-- **2026-08-05** — News: Paebbl: Today, we’re excited to announce that the European Innovation Council has selected Paebbl… ([source](https://www.linkedin.com/company/paebbl/#post-a47db0515068))
-- **2026-08-05** — News: Paebbl: We're excited to share that we've partnered with Prologis Ventures and JLL Foundation to… ([source](https://www.linkedin.com/company/paebbl/#post-6e5b52a58b90))
-- **2026-07-29** — News: Paebbl: 20 tonnes of CO2 permanently stored in buildings. Earlier this month, we reached a… ([source](https://www.linkedin.com/company/paebbl/#post-233789b228b4))
-- **2026-07-22** — News: SaltX: FURTHER SUPPORT: Further funding has been secured for a European project to demonstrate… ([source](https://www.linkedin.com/company/saltx/#post-1c78b1a27815))
-- **2026-07-22** — News: Paebbl: Halfway through 2026, and looking back... our team is making the impossible possible. A few… ([source](https://www.linkedin.com/company/paebbl/#post-08a2c4acb16a))
-- **2026-07-05** — News: Explainer: Mineralization is the CDR family that turns CO2 into solid carbonate rock. Once bonded… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mpusg7voq42k))
-- **2026-07-05** — News: Good point. The airborne fraction has held near 44% for decades, but recent years show wobble. If… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mpufpr4arw2b))
-- **2026-07-01** — News: Negative Emissions Platform: CDR Momentum, Edition 1 NEP Members are at the heart of this month's ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7477687816446128129/))
-- **2026-06-29** — News: Paebbl Launches The World’s First Carbon-Negative Construction Material ([source](https://carbonherald.com/paebbl-launches-the-worlds-first-carbon-negative-construction-material/?utm_source=rss&utm_medium=rss&utm_campaign=paebbl-launches-the-worlds-first-carbon-negative-construction-material))
-- **2026-05-11** — News: Holcim Deploys Carbon-Storing Concrete Technology In Commercial Project ([source](https://carbonherald.com/holcim-deploys-carbon-storing-concrete-technology-in-commercial-project/?utm_source=rss&utm_medium=rss&utm_campaign=holcim-deploys-carbon-storing-concrete-technology-in-commercial-project))
+### The entry
+
+- **2026-11-28:** Method set to CO2 in concrete and building materials ([source](https://paebbl.com/))
+- **2026-04-18:** Classified as Mineralization, supplier ([source](https://paebbl.com/technology))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-24:** BAM, Albeton, Paebbl Deploy CO2-Storing Concrete At Port Of Rotterdam ([source](https://carbonherald.com/bam-albeton-paebbl-deploy-co2-storing-concrete-at-port-of-rotterdam/))
+- **2026-10-31:** Paebbl: Carbon-storing concrete needs an entire value chain to come together for market adoption. ... ([source](https://www.linkedin.com/company/paebbl/#post-342ccb305efc))
+- **2026-09-03:** Paebbl: Holcim , the global leader in sustainable construction is building an ecosystem of aligned ... ([source](https://www.linkedin.com/company/paebbl/#post-275706fbb4c4))
+- **2026-08-27:** Paebbl: One of the hardest applications in the industry to decarbonise is now a carbon sink at ... ([source](https://www.linkedin.com/company/paebbl/#post-b239190d5570))
+- **2026-08-24:** AGILIS And Paebbl Cut Concrete Infrastructure Carbon Footprint By 28% ([source](https://carbonherald.com/agilis-and-paebbl-cut-concrete-infrastructure-carbon-footprint-by-28/))
+
+<details class="cd-older-news"><summary>Older news (13)</summary><ul><li><strong>2026-08-20:</strong> Paebbl: The City of Rotterdam ( Gemeente Rotterdam ) has awarded Paebbl an €805k grant under ... (<a href="https://www.linkedin.com/company/paebbl/#post-6084b309897f" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-20:</strong> Paebbl: Rebond 200: −14.4 kg CO2e per tonne. Rebond 300: −149 kg CO2e per tonne. Our latest ... (<a href="https://www.linkedin.com/company/paebbl/#post-b7c20618bc5c" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-12:</strong> Paebbl: Today, we’re excited to announce that the European Innovation Council has selected ... (<a href="https://www.linkedin.com/company/paebbl/#post-4137c94c9fbe" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-11:</strong> European Innovation Council and Paebbl Partner to Scale Carbon-Storing Construction ... (<a href="https://biochartoday.com/news/european-innovation-council-and-paebbl-partner-to-scale-carbon-storing-construction-materials/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-11:</strong> European Innovation Council Selects Paebbl for STEP Scale Up Equity Investment to Commercialize ... (<a href="https://biochartoday.com/news/european-innovation-council-selects-paebbl-for-step-scale-up-equity-investment-to-commercialize-carbon-storing-building-materials/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-06:</strong> CDRjobs: Today, we’re excited to announce that the European Innovation Council has selected Paebbl ... (<a href="https://www.linkedin.com/company/cdrjobs/#post-4ecf1d949537" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-06:</strong> CDRjobs: Congratulations to Paebbl ! Paebbl has been selected by the European Innovation Council ... (<a href="https://www.linkedin.com/company/cdrjobs/#post-fce70b881854" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-05:</strong> Paebbl: We looked at more than 100 locations for our first commercial plant, currently being ... (<a href="https://www.linkedin.com/company/paebbl/#post-141f84d9e4a0" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-05:</strong> Paebbl: From 1 January 2029, EU public infrastructure procurement will require low-carbon ... (<a href="https://www.linkedin.com/company/paebbl/#post-caf33cc06d1c" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-05:</strong> Paebbl: We're excited to share that we've partnered with Prologis Ventures and JLL Foundation to ... (<a href="https://www.linkedin.com/company/paebbl/#post-6e5b52a58b90" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-29:</strong> Paebbl: 20 tonnes of CO2 permanently stored in buildings. Earlier this month, we reached a ... (<a href="https://www.linkedin.com/company/paebbl/#post-233789b228b4" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-22:</strong> Paebbl: Halfway through 2026, and looking back... our team is making the impossible possible. A few ... (<a href="https://www.linkedin.com/company/paebbl/#post-08a2c4acb16a" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-29:</strong> Paebbl Launches The World’s First Carbon-Negative Construction Material (<a href="https://carbonherald.com/paebbl-launches-the-worlds-first-carbon-negative-construction-material/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

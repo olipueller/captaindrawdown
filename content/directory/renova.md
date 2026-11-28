@@ -2,10 +2,10 @@
 title: "Renova"
 layout: "single"
 type: "directory"
-description: "Plans post-combustion carbon capture on one of four lines at its Sävenäs waste-to-energy CHP plant (ReStore project, ~100,000 t CO2/yr), with transport to permanent storage; the biogenic share of the…"
+description: "Plans post-combustion carbon capture on one of four lines at its Sävenäs waste-to-energy CHP plant (ReStore project, ~100,000 t CO2/yr), with transport to permanent storage; the biogenic share of the captured CO2 counts as removal."
 url: "/directory/renova/"
 pathway: "BECCS"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Renova: BECCS as a side business, Sweden | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.renova.se"
@@ -20,7 +20,7 @@ company_country: "Sweden"
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.renova.se" target="_blank" rel="noopener">https://www.renova.se</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
@@ -33,10 +33,12 @@ Renova AB is a municipally owned waste-management and recycling company in Gothe
 
 ## History
 
-- **2026-11-28** — Method set to Waste-to-energy with CCS ([source](https://www.renova.se))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://www.energinyheter.se/20261028/35541/renova-far-347-miljoner-euro-fran-eu-ska-fanga-100-000-ton-koldioxid-ar))
-- **2026-11-16** — Added to the directory ([source](https://biochartoday.com/news/swedish-energy-agency-awards-nearly-one-billion-dollars-to-renova-sysav-and-oresundskraft-to-secure-millions-of-tonnes-of-biogenic-carbon-storage/))
+### The entry
+
+- **2026-11-28:** Method set to Waste-to-energy with CCS ([source](https://www.renova.se))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as BECCS, side business ([source](https://www.energinyheter.se/20261028/35541/renova-far-347-miljoner-euro-fran-eu-ska-fanga-100-000-ton-koldioxid-ar))
+- **2026-11-16:** Added to the directory ([source](https://biochartoday.com/news/swedish-energy-agency-awards-nearly-one-billion-dollars-to-renova-sysav-and-oresundskraft-to-secure-millions-of-tonnes-of-biogenic-carbon-storage/))
 
 ---
 

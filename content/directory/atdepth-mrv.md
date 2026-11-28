@@ -5,7 +5,7 @@ type: "directory"
 description: "Develops GPU-based multi-scale ocean and biogeochemical modeling combined with in-situ monitoring to deliver MRV for marine carbon dioxide removal projects."
 url: "/directory/atdepth-mrv/"
 pathway: "Ocean CDR"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "atdepth MRV: ocean CDR services, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.atdepth.org"
@@ -23,8 +23,8 @@ aliases: ["/directory/atdepth/"]
   <tr><th>Website</th><td><a href="https://www.atdepth.org" target="_blank" rel="noopener">https://www.atdepth.org</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/atdepth-mrv/" target="_blank" rel="noopener">atdepth-mrv</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the ocean CDR pathway</td></tr>
 </table>
 
 ## About
@@ -37,18 +37,15 @@ atdepth MRV is an MIT spin-off based in Cambridge, Massachusetts that provides M
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.atdepth.org))
-- **2026-11-28** — Merged a duplicate entry: atdepth
-- **2026-11-28** — Pathway changed from Enabling Tech to Ocean CDR; Method set to Services and field building ([source](https://atdepthmrv.com/))
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.atdepth.org/deepsky-pressrelease))
-- **2026-04-18** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://atdepthmrv.com/))
-- **2026-04-18** — Added to the directory ([source](https://atdepthmrv.com/))
-- **2026-11-28** — Pathway changed from Enabling Tech to Ocean CDR; Method set to Services and field building ([source](https://www.atdepth.org))
-- **2026-05-01** — Status Moderate → Active
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://www.atdepth.org/deepsky-pressrelease))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.atdepth.org))
+- **2026-11-28:** Merged with a duplicate entry: atdepth
+- **2026-11-28:** Pathway changed from Enabling Tech to Ocean CDR; Method set to Services and field building ([source](https://www.atdepth.org))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as Enabling Tech, enabling company ([source](https://atdepthmrv.com/))
+- **2026-04-18:** Added to the directory ([source](https://atdepthmrv.com/))
 
 ---
 

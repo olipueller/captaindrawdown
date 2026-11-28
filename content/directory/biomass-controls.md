@@ -2,10 +2,10 @@
 title: "Biomass Controls"
 layout: "single"
 type: "directory"
-description: "Manufactures containerized pyrolysis refineries that convert high-moisture biogenic waste (manure, biosolids, fecal sludge, food waste) into pathogen-free biochar, heat, and electricity, with an…"
+description: "Manufactures containerized pyrolysis refineries that convert high-moisture biogenic waste (manure, biosolids, fecal sludge, food waste) into pathogen-free biochar, heat, and electricity, with an integrated KELV°N data/MRV platform."
 url: "/directory/biomass-controls/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Biomass Controls: biochar equipment and inputs, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://biomasscontrols.com/"
@@ -17,13 +17,13 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonization plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://biomasscontrols.com/" target="_blank" rel="noopener">https://biomasscontrols.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biomasscontrols/" target="_blank" rel="noopener">biomasscontrols</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 
 ## About
@@ -36,18 +36,15 @@ Biomass Controls PBC is a Connecticut-based manufacturer of the Biogenic Refiner
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://biomasscontrols.com/))
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
-- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://biomasscontrols.com/))
-- **2026-10-15** — Status Moderate → Active
-- **2026-05-11** — Status Active → Moderate
-- **2026-05-11** — Status Moderate → Active
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://biomasscontrols.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://biomasscontrols.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://biomasscontrols.com/))
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Pyrolysis equipment)
+- **2026-11-28:** Method set to Pyrolysis equipment ([source](https://biomasscontrols.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://biomasscontrols.com/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

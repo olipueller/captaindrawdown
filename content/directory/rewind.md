@@ -5,7 +5,7 @@ type: "directory"
 description: "Stores sustainably sourced waste biomass (sawdust, wood offcuts) in naturally anoxic environments — disused deep mines and anoxic marine basins — to preserve plant carbon on geological timescales."
 url: "/directory/rewind/"
 pathway: "Biomass Burial"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Rewind: biomass burial company, Israel | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.rewind.earth/"
@@ -23,8 +23,8 @@ company_country: "Israel"
   <tr><th>Website</th><td><a href="https://www.rewind.earth/" target="_blank" rel="noopener">https://www.rewind.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/rewindearth/" target="_blank" rel="noopener">rewindearth</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-06)</small><br><small>Rests on a public mention on 2026-09-06 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Isometric <small>(last issuance: 2026-05-01)</small></td></tr>
 </table>
 
@@ -46,22 +46,20 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biomass burial on land ([source](https://www.rewind.earth/))
-- **2026-09-06** — News: Rewind.earth: We are excited to be attending Carbon Unbound East Coast in NYC next week! Meet… ([source](https://www.linkedin.com/company/rewindearth/#post-89bfab280b61))
-- **2026-08-22** — News: Rewind.earth: SBTi released V2.0 of their net-zero standard. Most of the conversation has been… ([source](https://www.linkedin.com/company/rewindearth/#post-a8cc88f1b060))
-- **2026-08-17** — News: The feasibility loop is the killer. Deeper overshoot means degraded soils, stressed forests, and… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mtbkvzsmky2u))
-- **2026-07-31** — News: Rewind.earth: Mines need to be reclaimed. Carbon needs to come out of the atmosphere. For most of… ([source](https://www.linkedin.com/company/rewindearth/#post-e2bac283212e))
-- **2026-07-24** — News: Rewind: World's first Deep Mine Storage CDR credits are here! 6 months ago we announced our… ([source](https://www.linkedin.com/company/rewindearth/#post-2323d0d6e9e9))
-- **2026-07-14** — News: You're right on timescales. Novel CDR removes well under 0.01 Gt CO2/yr today vs ~40 Gt emitted.… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mql6p4ky3a2r))
-- **2026-07-14** — News: The 650k-tonne BioCirc deal was signed in May, weeks after the reported pause. The real story: when ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mql2yjswkl2b))
-- **2026-05-13** — News: A deep-ocean climate plan wins rare EPA approval, but is sinking plants in the sea the answer? ([source](https://theconversation.com/a-deep-ocean-climate-plan-wins-rare-epa-approval-but-is-sinking-plants-in-the-sea-the-answer-282361))
-- **2026-04-19** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://www.rewind.earth/))
-- **2026-04-19** — Merged a duplicate entry: Rewind.earth
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://carbonherald.com/rewind-launches-worlds-first-deep-mine-carbon-storage-project-in-georgia/))
-- **2026-04-18** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://carbonherald.com/rewind-launches-worlds-first-deep-mine-carbon-storage-project-in-georgia/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biomass burial on land ([source](https://www.rewind.earth/))
+- **2026-04-19:** Merged with a duplicate entry: Rewind.earth
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as Biomass Burial, supplier ([source](https://carbonherald.com/rewind-launches-worlds-first-deep-mine-carbon-storage-project-in-georgia/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-09-06:** Rewind.earth: We are excited to be attending Carbon Unbound East Coast in NYC next week! Meet ... ([source](https://www.linkedin.com/company/rewindearth/#post-89bfab280b61))
+- **2026-08-22:** Rewind.earth: SBTi released V2.0 of their net-zero standard. Most of the conversation has been ... ([source](https://www.linkedin.com/company/rewindearth/#post-a8cc88f1b060))
+- **2026-07-31:** Rewind.earth: Mines need to be reclaimed. Carbon needs to come out of the atmosphere. For most of ... ([source](https://www.linkedin.com/company/rewindearth/#post-e2bac283212e))
+- **2026-07-24:** Rewind: World's first Deep Mine Storage CDR credits are here! 6 months ago we announced our ... ([source](https://www.linkedin.com/company/rewindearth/#post-2323d0d6e9e9))
 
 ---
 

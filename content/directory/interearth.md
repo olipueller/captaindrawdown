@@ -2,10 +2,10 @@
 title: "InterEarth"
 layout: "single"
 type: "directory"
-description: "Plants native Australian Eucalyptus/Acacia on marginal dryland, harvests above-ground woody biomass via coppicing, and stores it in sealed above-ground \"Dry Stack\" chambers engineered to maintain…"
+description: "InterEarth grows native trees on dry Australian farmland and stores the harvested wood in sealed Dry Stack chambers to keep its carbon out of the atmosphere."
 url: "/directory/interearth/"
 pathway: "Biomass Burial"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "InterEarth: biomass burial company, Australia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.inter.earth/"
@@ -22,14 +22,14 @@ company_country: "Australia"
   <tr><th>Website</th><td><a href="https://www.inter.earth/" target="_blank" rel="noopener">https://www.inter.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/interearth/" target="_blank" rel="noopener">interearth</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2028-12-26 (registry read 2026-11-16). <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2028-12-26)</small></td></tr>
 </table>
 
 ## About
 
-InterEarth is a Western Australian pure-play CDR startup pursuing woody biomass burial via its proprietary "Dry Stack" storage chambers, using plantation-grown native Eucalyptus and Acacia. Selected by Zurich Insurance for a pre-purchase agreement via Puro.earth, the project grows coppicing species on low-rainfall cleared farmland and buries the harvested biomass in engineered subterranean chambers to produce scalable, durable carbon removal. Its "InterEarth Bowgada" facility is listed on Puro.earth as a future supplier having passed preliminary assessment.
+InterEarth, based in White Gum Valley near Perth in Western Australia, grows native Eucalyptus and Acacia trees on marginal low-rainfall farmland, harvests the regrowing above-ground wood and stores the dried biomass in sealed "Dry Stack" chambers kept dry and inert to stop decomposition. Stored carbon is measured from biomass weight and organic carbon content, and the chambers' exhaust gases are monitored continuously. The company has a project registered with Puro.earth under its terrestrial storage of biomass standard. Zurich Insurance, Klarna and Milkywire have pre-purchased future removals, Counteract is its seed investor, and its website reports an $8.25M offtake deal with the German energy company SEFE.
 
 ![InterEarth website](/screenshots/interearth.png)
 
@@ -48,12 +48,12 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biomass burial on land ([source](https://www.inter.earth/))
-- **2026-04-19** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://www.inter.earth/whatwedo))
-- **2026-04-19** — Status Moderate → Active
-- **2026-04-19** — Classified as Biomass Burial, supplier, 🟡 Moderate ([source](https://www.inter.earth/whatwedo))
-- **2026-04-18** — Classified as Biomass Burial, supplier, 🟡 Moderate ([source](https://www.inter.earth/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biomass burial on land ([source](https://www.inter.earth/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biomass Burial, supplier ([source](https://www.inter.earth/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

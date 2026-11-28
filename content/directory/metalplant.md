@@ -5,7 +5,7 @@ type: "directory"
 description: "Grinds olivine and spreads it on serpentine soils in Albania where nickel-hyperaccumulator plants grow, co-producing ERW-based CDR and extracting nickel from plant biomass."
 url: "/directory/metalplant/"
 pathway: "Enhanced Weathering"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Metalplant: enhanced weathering company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://metalplant.com/"
@@ -22,9 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://metalplant.com/" target="_blank" rel="noopener">https://metalplant.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/phytomining/" target="_blank" rel="noopener">phytomining</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 1 open role on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,16 +36,12 @@ Metalplant is a US-domiciled startup with field operations in northern Albania t
 
 ## History
 
-- **2026-11-28** — Status: Suspect → Active. Rests on 1 open role on the cdrjobs board on 2026-11-28 and 2 more dated signs.
-- **2026-11-28** — Method set to Cropland rock application ([source](https://metalplant.com/))
-- **2026-11-15** — Status Active → Suspect ([source](https://metalplant.com/))
-- **2026-09-15** — Status Suspect → Active ([source](https://metalplant.com/))
-- **2026-07-15** — Status Moderate → Suspect ([source](https://metalplant.com/))
-- **2026-05-01** — Status Active → Moderate ([source](https://metalplant.com/))
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://metalplant.com/hyperweathering-enhanced-rock-weathering-for-climate-change-mitigation-meets-phytomining-technology/))
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://metalplant.com/))
-- **2026-04-18** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://metalplant.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Cropland rock application ([source](https://metalplant.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Suspect → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Enhanced Weathering, supplier ([source](https://metalplant.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

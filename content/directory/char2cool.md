@@ -2,10 +2,10 @@
 title: "Char2Cool"
 layout: "single"
 type: "directory"
-description: "Char2Cool supports local entrepreneurs in Africa and Peru in using a low-tech C2C-Kiln to pyrolyze harvested invasive water hyacinths into biochar, which is applied as a soil amendment and sold as…"
+description: "Char2Cool is a German non-profit that turns invasive water hyacinths into biochar for farm soils in Africa and Peru and sells CO2 compensation."
 url: "/directory/char2cool/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Char2Cool: biochar company, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://char2cool.org"
@@ -22,13 +22,13 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://char2cool.org" target="_blank" rel="noopener">https://char2cool.org</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/char2cool-e-v/" target="_blank" rel="noopener">char2cool-e-v</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Char2Cool e.V. is a registered German non-profit association based in Reisbach, Bavaria, that partners with local entrepreneurs in Nigeria, Ghana, Kenya, Uganda, Ethiopia and Peru to convert harvested invasive water hyacinths into biochar using a frugal low-tech kiln. The biochar is sold locally as a soil conditioner, and the organisation sells CO2 compensation certificates based on the resulting carbon sink. It operates on a small scale with a focus on community-level, decentralized production.
+Char2Cool e.V. is a registered non-profit association based in Reisbach, Lower Bavaria, Germany, founded by people from a local biogas plant builder. It works with local partners in Nigeria, Ghana, Kenya, Uganda, Ethiopia and Peru to harvest invasive water hyacinths from lakes and rivers and turn them into biochar in a simple low-tech kiln. The biochar goes into depleted farm soils. The association sells CO2 compensation and takes donations through its website, and it states that the project holds no third-party certification such as Gold Standard.
 
 ![Char2Cool website](/screenshots/char2cool.png)
 
@@ -36,14 +36,12 @@ Char2Cool e.V. is a registered German non-profit association based in Reisbach, 
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://char2cool.org))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://char2cool.org/?lang=en))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://char2cool.org/the-project/?lang=en))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://char2cool.org/?lang=en))
-- **2026-04-19** — Status Moderate → Likely Dead ([source](https://char2cool.org/?lang=en))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://char2cool.org/?lang=en))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Smallholder kiln projects ([source](https://char2cool.org))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://char2cool.org/?lang=en))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

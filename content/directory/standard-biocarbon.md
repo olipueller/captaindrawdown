@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyreg-technology pyrolysis of softwood sawmill residuals into high-carbon biochar for soil, remediation, and advanced-materials applications."
 url: "/directory/standard-biocarbon/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Standard Biocarbon: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.standardbiocarbon.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.standardbiocarbon.com/" target="_blank" rel="noopener">https://www.standardbiocarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/standardbiocarbon/" target="_blank" rel="noopener">standardbiocarbon</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-22)</small><br><small>Rests on a public mention on 2026-08-22. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,11 +36,15 @@ Standard Biocarbon is a Maine-based biochar manufacturer operating a Pyreg-techn
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.standardbiocarbon.com/))
-- **2026-08-22** — News: Standard Biocarbon: Standard Biocarbon and Black Earth Compost are excited to announce our… ([source](https://www.linkedin.com/company/carbonx-llc/#post-5df00497230d))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.standardbiocarbon.com/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.standardbiocarbon.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.standardbiocarbon.com/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.standardbiocarbon.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-22:** Standard Biocarbon: Standard Biocarbon and Black Earth Compost are excited to announce our ... ([source](https://www.linkedin.com/company/carbonx-llc/#post-5df00497230d))
 
 ---
 

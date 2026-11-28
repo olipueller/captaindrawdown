@@ -5,7 +5,7 @@ type: "directory"
 description: "Carbon credit insurance underwriter that pays claims in-kind (replacement carbon credits) to cover reversal, shortfall, and natural-catastrophe risk for buyers and developers of carbon removals."
 url: "/directory/carbonpool/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "CarbonPool: carbon removal services across pathways, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonpool.earth/"
@@ -22,8 +22,8 @@ company_country: "Switzerland"
   <tr><th>Website</th><td><a href="https://www.carbonpool.earth/" target="_blank" rel="noopener">https://www.carbonpool.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonpool/" target="_blank" rel="noopener">carbonpool</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-17)</small><br><small>Rests on a public mention on 2026-11-17 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -36,23 +36,22 @@ CarbonPool is a Zurich-based carbon credit insurance company founded in 2023 by 
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.carbonpool.earth/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Rating and insurance ([source](https://www.carbonpool.earth/))
-- **2026-11-17** — News: CarbonPool: CarbonPool is delighted to announce that we are now backed with underwriting capacity... ([source](https://www.linkedin.com/company/carbonpool/#post-465a751da10c))
-- **2026-10-18** — News: CarbonPool: Big News! CarbonPool and Oka, The Carbon Insurance Company® are announcing today the… ([source](https://www.linkedin.com/company/carbonpool/#post-1d43230a3a81))
-- **2026-10-15** — News: Carbon Insurance Breakthrough Could Free Up Carbon Credits For Sale ([source](https://carbonherald.com/carbon-insurance-breakthrough-could-free-up-carbon-credits-for-sale/?utm_source=rss&utm_medium=rss&utm_campaign=carbon-insurance-breakthrough-could-free-up-carbon-credits-for-sale))
-- **2026-08-28** — News: CarbonPool: We are live! Our Reversal Insurance Policy is officially approved by Verra under the… ([source](https://www.linkedin.com/company/carbonpool/#post-61ec18ed1398))
-- **2026-08-15** — Status Moderate → Active
-- **2026-08-08** — News: Community Climate Solutions: ⏰ There's still time to register! Join us next Tuesday for a panel d ([source](https://www.linkedin.com/company/communityclimatesolutions/#post-77573405bc0e))
-- **2026-07-30** — News: CarbonPool: BIG NEWS: We are Verra approved! CarbonPool is delighted to announce that Verra has… ([source](https://www.linkedin.com/company/carbonpool/#post-e21c4a2a9c8f))
-- **2026-07-23** — News: CarbonPool: We are live! Our Reversal Insurance Policy is officially approved by Verra under the… ([source](https://www.linkedin.com/company/carbonpool/#post-98804e131a26))
-- **2026-06-15** — Status Active → Moderate
-- **2026-05-01** — Status Moderate → Active
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.carbonpool.earth/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.carbonpool.earth/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Rating and insurance ([source](https://www.carbonpool.earth/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.carbonpool.earth/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-11-17:** CarbonPool: CarbonPool is delighted to announce that we are now backed with underwriting capacity ... ([source](https://www.linkedin.com/company/carbonpool/#post-465a751da10c))
+- **2026-10-18:** CarbonPool: Big News! CarbonPool and Oka, The Carbon Insurance Company® are announcing today the ... ([source](https://www.linkedin.com/company/carbonpool/#post-1d43230a3a81))
+- **2026-08-28:** CarbonPool: We are live! Our Reversal Insurance Policy is officially approved by Verra under the ... ([source](https://www.linkedin.com/company/carbonpool/#post-61ec18ed1398))
+- **2026-07-30:** CarbonPool: BIG NEWS: We are Verra approved! CarbonPool is delighted to announce that Verra has ... ([source](https://www.linkedin.com/company/carbonpool/#post-e21c4a2a9c8f))
 
 ---
 

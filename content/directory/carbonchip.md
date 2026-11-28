@@ -2,10 +2,10 @@
 title: "CarbonChip"
 layout: "single"
 type: "directory"
-description: "Mobile pyrolysis unit converts forestry residue hardwood into biochar for agricultural soil amendment and carbon sequestration."
+description: "Brisbane company that turns forestry residues into biochar with a mobile pyrolysis unit and sells it as a soil amendment."
 url: "/directory/carbonchip/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "CarbonChip: biochar company, Australia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonchip.com.au/"
@@ -22,13 +22,13 @@ company_country: "Australia"
   <tr><th>Website</th><td><a href="https://www.carbonchip.com.au/" target="_blank" rel="noopener">https://www.carbonchip.com.au/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonchip-pty-ltd/" target="_blank" rel="noopener">carbonchip-pty-ltd</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-30)</small><br><small>Rests on a public mention on 2026-08-30. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Carbonchip is a small Brisbane-based biochar manufacturer, established in 2020, producing biochar from forestry residues via a mobile pyrolysis unit for Queensland farms and national customers. Its Mobile Carboniser #1 project is listed on Puro.earth with CORC 100+ durability certification and sits at "Early development" status. Fernland) and ongoing CORC issuance activity.
+CarbonChip makes biochar from forestry residues in Australia, heating the wood in a low-oxygen environment, and sells it as a soil amendment for farms and gardens. The company is based in Milton, Brisbane, and was established in 2020. It produces its biochar with a mobile pyrolysis unit and supplies Queensland farms, customers elsewhere in Australia, and retailers such as Fernland. Its Mobile Carboniser #1 project is listed on Puro.earth for CORC carbon removal certificates and is at an early development stage.
 
 ![CarbonChip website](/screenshots/carbonchip.png)
 
@@ -36,14 +36,16 @@ Carbonchip is a small Brisbane-based biochar manufacturer, established in 2020, 
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.carbonchip.com.au/))
-- **2026-08-30** — News: Biocare: At Biocare , we are proud to be working on Project Carbonchip: a pioneering initiative in… ([source](https://www.linkedin.com/company/biocare-projects/#post-1f5c7fc08580))
-- **2026-08-15** — Status Suspect → Active ([source](https://www.biocareprojects.com/post/biocare-biochar-portfolio-turning-waste-into-climate-solutions))
-- **2026-07-25** — News: Biocare: At Biocare , we are proud to be working on Project Carbonchip: a pioneering initiative in… ([source](https://www.linkedin.com/company/biocare-projects/#post-234842437edf))
-- **2026-05-01** — Status Moderate → Suspect ([source](https://www.biocareprojects.com/post/biocare-biochar-portfolio-turning-waste-into-climate-solutions))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.carbonchip.com.au/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.biocareprojects.com/post/biocare-biochar-portfolio-turning-waste-into-climate-solutions))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.carbonchip.com.au/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.biocareprojects.com/post/biocare-biochar-portfolio-turning-waste-into-climate-solutions))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-30:** Biocare: At Biocare , we are proud to be working on Project Carbonchip: a pioneering initiative in ... ([source](https://www.linkedin.com/company/biocare-projects/#post-1f5c7fc08580))
 
 ---
 

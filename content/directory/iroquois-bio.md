@@ -5,7 +5,7 @@ type: "directory"
 description: "Corn ethanol plant (~60M gal/yr, ~180,000 t fermentation CO2 per year) with a proposed project to capture fermentation CO2 and inject it into a Class VI well at the site."
 url: "/directory/iroquois-bio/"
 pathway: "BECCS"
-liveliness: "🟠 Suspect"
+liveliness: "Suspect"
 seo_title: "Iroquois Bio: BECCS as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://ibecethanol.com/"
@@ -20,8 +20,8 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://ibecethanol.com/" target="_blank" rel="noopener">https://ibecethanol.com/</a></td></tr>
   <tr><th>Status</th><td>Suspect<br><small>No dated sign of the removal activity in the last 12 months, and its website returns not found (2026-11-28). <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/harvestone-low-carbon-partners/">Harvestone Low Carbon Partners</a>, <a href="/directory/blue-flint-ethanol/">Blue Flint Ethanol</a><br><small>Entries that belong together (owner and two plants); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/harvestone-low-carbon-partners/">Harvestone Low Carbon Partners</a>, <a href="/directory/blue-flint-ethanol/">Blue Flint Ethanol</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
@@ -32,13 +32,12 @@ Iroquois Bio-Energy Company (IBEC) runs a corn ethanol plant in Rensselaer, Indi
 
 ## History
 
-- **2026-11-28** — Status: No recent evidence → Suspect. No dated sign of the removal activity in the last 12 months, and its website returns not found…
-- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://ibecethanol.com/))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://carbonstorage.io/facilities/ibec-ccs))
-- **2026-11-16** — Classified as BECCS, side business, 🟡 Moderate ([source](https://ibecethanol.com/))
-- **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://www.insideindianabusiness.com/articles/indiana-ethanol-plant-part-of-proposed-915m-acquisition-by-the-andersons))
-- **2026-11-16** — Added to the directory ([source](https://ibecethanol.com/))
+### The entry
+
+- **2026-11-28:** Method set to Fermentation CO2 with storage ([source](https://ibecethanol.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (No recent evidence → Suspect). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as BECCS, side business ([source](https://www.insideindianabusiness.com/articles/indiana-ethanol-plant-part-of-proposed-915m-acquisition-by-the-andersons))
+- **2026-11-16:** Added to the directory ([source](https://ibecethanol.com/))
 
 ---
 

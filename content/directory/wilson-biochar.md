@@ -2,10 +2,10 @@
 title: "Wilson Biochar"
 layout: "single"
 type: "directory"
-description: "Designs and licenses the Ring of Fire flame-cap biochar kiln, which turns forest slash into biochar on site, and offers biochar consulting and training."
+description: "Designs the Ring of Fire flame-cap kiln that turns forest and farm wood waste into biochar, and offers biochar consulting, courses and a handbook."
 url: "/directory/wilson-biochar/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Wilson Biochar: biochar services, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://wilsonbiochar.com"
@@ -20,12 +20,12 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://wilsonbiochar.com" target="_blank" rel="noopener">https://wilsonbiochar.com</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-06)</small><br><small>Rests on a post dated 2026-06 on its website. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 
 ## About
 
-Wilson Biochar, LLC is a small Oregon business led by mechanical engineer and author Kelpie Wilson. It designed the Ring of Fire Biochar Kiln, now made and distributed under license by Tarter USA (deal announced September 2024), and offers biochar consulting, courses and the Biochar in the Woods outreach effort. It does not appear to sell carbon removal credits itself.
+Wilson Biochar is the business of mechanical engineer and author Kelpie Wilson, based in southwest Oregon. She invented the Ring of Fire Biochar Kiln, a portable flame-cap kiln that turns waste wood and forest debris into biochar on site, which Tarter Farm & Ranch makes and sells under license. The company also offers biochar consulting, a self-paced online course and her book The Biochar Handbook, published by Chelsea Green in 2024. Wilson formed the Biochar in the Woods committee, a national network of practitioners who make biochar on site for landowners.
 
 ![Wilson Biochar website](/screenshots/wilson-biochar.png)
 
@@ -33,13 +33,12 @@ Wilson Biochar, LLC is a small Oregon business led by mechanical engineer and au
 
 ## History
 
-- **2026-11-28** — Status: No recent evidence → Active. Rests on a post dated 2026-06 on its website.
-- **2026-11-28** — Method set to Services and field building ([source](https://wilsonbiochar.com))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Biochar, ecosystem, 🟢 Active ([source](https://wilsonbiochar.com/about/))
-- **2026-11-16** — Classified as Biochar, ecosystem, 🟡 Moderate ([source](https://biochar-us.org/kelpie-wilson-outreach-and-education-chair-wilson-biochar))
-- **2026-11-16** — Classified as Biochar, review needed, 🟡 Moderate
-- **2026-11-16** — Added to the directory ([source](https://biochartoday.com/news/wilson-biochar-sponsoring-r-soil-2026-event-to-highlight-practical-biochar-applications-and-cost-reduction-for-farmers/))
+### The entry
+
+- **2026-11-28:** Method set to Services and field building ([source](https://wilsonbiochar.com))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (No recent evidence → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as Biochar
+- **2026-11-16:** Added to the directory ([source](https://biochartoday.com/news/wilson-biochar-sponsoring-r-soil-2026-event-to-highlight-practical-biochar-applications-and-cost-reduction-for-farmers/))
 
 ---
 

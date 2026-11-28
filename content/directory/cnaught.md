@@ -5,7 +5,7 @@ type: "directory"
 description: "Carbon credit marketplace/portfolio platform that bundles third-party CDR and avoidance credits with diligence, API, and reporting software for SME buyers."
 url: "/directory/cnaught/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Cnaught: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.cnaught.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.cnaught.com/" target="_blank" rel="noopener">https://www.cnaught.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cnaught/" target="_blank" rel="noopener">cnaught</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-22)</small><br><small>Rests on a public mention on 2026-08-22 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -36,14 +36,18 @@ CNaught is a US-based carbon credit marketplace and portfolio provider that cura
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.cnaught.com/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.cnaught.com/))
-- **2026-08-22** — News: Cnaught: In May we estimated that AI coding agents emit about 250,000 tonnes of CO2e a year. We’re… ([source](https://www.linkedin.com/company/cnaught/#post-837f490a7838))
-- **2026-08-02** — News: Tau Carbon: Congratulations to Mast Reforestation on selling out MT1 in under six weeks. Bain… ([source](https://www.linkedin.com/company/tau-carbon/#post-1ba07a1544b4))
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.cnaught.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.cnaught.com/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Marketplace and broker ([source](https://www.cnaught.com/))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.cnaught.com/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-08-22:** Cnaught: In May we estimated that AI coding agents emit about 250,000 tonnes of CO2e a year. We’re ... ([source](https://www.linkedin.com/company/cnaught/#post-837f490a7838))
 
 ---
 

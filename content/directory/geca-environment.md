@@ -2,10 +2,10 @@
 title: "GECA Environment"
 layout: "single"
 type: "directory"
-description: "Consulting firm advising biochar/pyrolysis project developers on technology, carbon credit certification (e.g."
+description: "Canadian consultancy that helps companies develop pyrolysis and biochar projects, from technology selection to carbon removal credits and strategy."
 url: "/directory/geca-environment/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "GECA Environment: biochar services, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://gecaenviro.com/"
@@ -22,13 +22,13 @@ company_country: "Canada"
   <tr><th>Website</th><td><a href="https://gecaenviro.com/" target="_blank" rel="noopener">https://gecaenviro.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/geca-environnement/" target="_blank" rel="noopener">geca-environnement</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11)</small><br><small>Rests on a post dated 2026-11 on its website and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 
 ## About
 
-GECA Environnement is a Quebec City-based consulting firm specializing in biochar and pyrolysis project development. They provide services including feedstock/technology selection, project design, life-cycle analysis, carbon credit certification, and brokerage of biochar and carbon credits for producers worldwide. They do not physically produce biochar themselves but support and commercialize projects for biochar producers.
+GECA Environnement is a Canadian consulting firm, founded by Suzanne Allaire, that works on pyrolysis and biochar projects in three areas: project development, carbon removal, and strategy. It advises companies, cities and organizations on turning waste into biochar and other products, including technology selection, market assessment and carbon credit requirements. Its website lists client work for Midori Climate Partner in Cambodia, where GECA evaluated pyrolysis technology suppliers for a project that now produces biochar and sells carbon removal credits, and for Bioway in Namibia and Biocarbon Industries in Belgium. GECA also leads the American Biochar Institute committees developing North American standards for biochar production and safe use.
 
 ![GECA Environment website](/screenshots/geca-environment.png)
 
@@ -36,21 +36,21 @@ GECA Environnement is a Quebec City-based consulting firm specializing in biocha
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://gecaenviro.com/))
-- **2026-11-28** — Method set to Services and field building ([source](https://gecaenviro.com/))
-- **2026-08-15** — Status Moderate → Active
-- **2026-08-13** — News: GECA Environment: Stop venting the surplus pyrolysis syngas from your biochar facility — turn it… ([source](https://www.linkedin.com/company/geca-environnement/#post-84e4aab4a7c5))
-- **2026-08-06** — News: GECA Environment: Canada just put federal money behind biochar infrastructure — and it's coming… ([source](https://www.linkedin.com/company/geca-environnement/#post-c824f2c12283))
-- **2026-07-23** — News: GECA Environment: Carbon Removal Gets You Into the Market. Co-Benefits Command a Premium For years, ([source](https://www.linkedin.com/company/geca-environnement/#post-69880d829e8b))
-- **2026-06-15** — Status Active → Moderate
-- **2026-05-01** — Status Moderate → Active
-- **2026-04-19** — Merged a duplicate entry: GECA Environnement
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, ecosystem, 🟢 Active ([source](https://gecaenviro.com/gecatech/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Classified as Biochar, ecosystem, 🟢 Active ([source](https://gecaenviro.com/))
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Classified as Biochar, ecosystem, 🟢 Active ([source](https://gecaenviro.com/news/))
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://gecaenviro.com/))
+- **2026-11-28:** Method set to Services and field building ([source](https://gecaenviro.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: GECA Environnement
+- **2026-04-19:** Website address added
+- **2026-04-19:** Classified as Biochar, enabling company ([source](https://gecaenviro.com/))
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-08-13:** GECA Environment: Stop venting the surplus pyrolysis syngas from your biochar facility, turn it ... ([source](https://www.linkedin.com/company/geca-environnement/#post-84e4aab4a7c5))
+- **2026-08-06:** GECA Environment: Canada just put federal money behind biochar infrastructure, and it's coming ... ([source](https://www.linkedin.com/company/geca-environnement/#post-c824f2c12283))
+- **2026-07-23:** GECA Environment: Carbon Removal Gets You Into the Market. Co-Benefits Command a Premium For ... ([source](https://www.linkedin.com/company/geca-environnement/#post-69880d829e8b))
 
 ---
 

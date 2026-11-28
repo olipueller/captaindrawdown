@@ -2,10 +2,10 @@
 title: "Carbon Bank"
 layout: "single"
 type: "directory"
-description: "Develops enhanced rock weathering projects spreading basalt dust on UK farmland (Northumberland), verified under the Isometric Standard, alongside nature-based afforestation projects using the…"
+description: "Develops enhanced rock weathering projects spreading basalt dust on UK farmland (Northumberland), verified under the Isometric Standard, alongside nature-based afforestation projects using the Woodland Carbon Code/BSI Flex."
 url: "/directory/carbon-bank/"
 pathway: "Enhanced Weathering"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbon Bank: enhanced weathering division, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonbank.co.uk/"
@@ -22,8 +22,8 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://www.carbonbank.co.uk/" target="_blank" rel="noopener">https://www.carbonbank.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/thecarbonbank/" target="_blank" rel="noopener">thecarbonbank</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-07-29)</small><br><small>Rests on a public mention on 2026-07-29. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>division of a larger company</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a division of a larger company</td></tr>
 </table>
 
 ## About
@@ -36,18 +36,17 @@ Carbon Bank is a UK CDR project developer based in Stroud, Gloucestershire and p
 
 ## History
 
-- **2026-11-28** — Status: Suspect → Active. Rests on a public mention on 2026-07-29.
-- **2026-11-28** — Method set to Cropland rock application ([source](https://www.carbonbank.co.uk/))
-- **2026-11-15** — Status Active → Suspect ([source](https://www.carbonbank.co.uk/))
-- **2026-08-15** — Status Suspect → Active ([source](https://www.carbonbank.co.uk/))
-- **2026-07-29** — News: Our revolving fund as a model for a national carbon bank ([source](https://terraset.substack.com/p/our-revolving-fund-as-a-model-for))
-- **2026-06-15** — Status Moderate → Suspect ([source](https://www.carbonbank.co.uk/))
-- **2026-05-01** — Status Active → Moderate ([source](https://www.carbonbank.co.uk/))
-- **2026-04-19** — Classified as Enhanced Weathering, division, 🟢 Active ([source](https://www.carbonbank.co.uk/about-us/))
-- **2026-04-19** — Status Active → Moderate ([source](https://www.carbonbank.co.uk/))
-- **2026-04-19** — Classified as Enhanced Weathering, division, 🟢 Active ([source](https://www.carbonbank.co.uk/what-we-do/))
-- **2026-04-18** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://www.carbonbank.co.uk/what-we-do/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Cropland rock application ([source](https://www.carbonbank.co.uk/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Suspect → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as division of a larger company ([source](https://www.carbonbank.co.uk/what-we-do/))
+- **2026-04-18:** Classified as Enhanced Weathering, supplier ([source](https://www.carbonbank.co.uk/what-we-do/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-07-29:** Our revolving fund as a model for a national carbon bank ([source](https://terraset.substack.com/p/our-revolving-fund-as-a-model-for))
 
 ---
 

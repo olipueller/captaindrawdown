@@ -2,10 +2,10 @@
 title: "CarbonFields"
 layout: "single"
 type: "directory"
-description: "Converts agricultural/biomass waste into biochar and bioproducts via pyrolysis for agriculture and industry applications."
+description: "Madrid-based company that turns biomass waste into biochar and bioproducts for agriculture and industry."
 url: "/directory/carbonfields/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "CarbonFields: biochar company, Spain | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonfields.earth/"
@@ -22,13 +22,13 @@ company_country: "Spain"
   <tr><th>Website</th><td><a href="https://www.carbonfields.earth/" target="_blank" rel="noopener">https://www.carbonfields.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-fields/" target="_blank" rel="noopener">carbon-fields</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-24)</small><br><small>Rests on a public mention on 2026-08-24. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Carbon Fields is a Madrid-based biochar company that transforms biomass waste into biochar and sustainable bioproducts for agriculture and industry. The company participates in the EU-funded FENIX Project, producing biochar-digestate mixtures at TerraWatt SAS that are being field-tested by Universidad de Granada, INRAE, and the Soil & Water Resources Institute ELGO-DIMITRA.
+Carbon Fields is a Madrid-based biochar company that turns biomass waste into biochar and other bioproducts for agriculture and industry. It takes part in the EU-funded FENIX Project, where biochar-digestate mixtures produced at TerraWatt SAS are field-tested by Universidad de Granada, INRAE and the Soil & Water Resources Institute ELGO-DIMITRA. The company has a project registered with the Rainbow Standard, listed in May 2024.
 
 ![CarbonFields website](/screenshots/carbonfields.png)
 
@@ -36,16 +36,19 @@ Carbon Fields is a Madrid-based biochar company that transforms biomass waste in
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.carbonfields.earth/))
-- **2026-08-24** — News: CarbonFields: Menorca acaba de anunciar un proyecto que, aunque no sea gigantesco, me parece… ([source](https://www.linkedin.com/company/carbon-fields/#post-eec7b76068d3))
-- **2026-07-26** — News: CarbonFields: After years of hard work, we are so proud to announce the launch of CARBON-4-LIFE… ([source](https://www.linkedin.com/company/carbon-fields/#post-b6a8f9aef9ca))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.carbonfields.earth/))
-- **2026-04-19** — Merged a duplicate entry: Carbon Fields on Earth SL
-- **2026-04-19** — Status Moderate → Active
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.carbonfields.earth/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.carbonfields.earth/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Carbon Fields on Earth SL
+- **2026-04-19:** Website address added
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.carbonfields.earth/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-24:** CarbonFields: Menorca acaba de anunciar un proyecto que, aunque no sea gigantesco, me parece ... ([source](https://www.linkedin.com/company/carbon-fields/#post-eec7b76068d3))
+- **2026-07-26:** CarbonFields: After years of hard work, we are so proud to announce the launch of CARBON-4-LIFE ... ([source](https://www.linkedin.com/company/carbon-fields/#post-b6a8f9aef9ca))
 
 ---
 

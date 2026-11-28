@@ -5,7 +5,7 @@ type: "directory"
 description: "Developing a mobile, on-farm unit that pyrolyzes manure, hemp and other agricultural waste into biochar and related soil products."
 url: "/directory/ag-e-gen/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Ag-e-Gen: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.ag-e-gen.com"
@@ -20,7 +20,7 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.ag-e-gen.com" target="_blank" rel="noopener">https://www.ag-e-gen.com</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -33,10 +33,11 @@ Ag-e-Gen is an early-stage agtech startup based in Binghamton, New York. It is b
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.ag-e-gen.com))
-- **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.linkedin.com/company/ag-e-gen))
-- **2026-11-16** — Classified as Biochar, review needed, 🟡 Moderate ([source](https://www.ag-e-gen.com))
-- **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/ag-e-gen))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.ag-e-gen.com))
+- **2026-11-16:** Classified as Biochar ([source](https://www.ag-e-gen.com))
+- **2026-11-16:** Added to the directory ([source](https://www.linkedin.com/company/ag-e-gen))
 
 ---
 

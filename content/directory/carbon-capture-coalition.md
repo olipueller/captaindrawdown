@@ -2,10 +2,10 @@
 title: "Carbon Capture Coalition"
 layout: "single"
 type: "directory"
-description: "A US policy advocacy coalition of companies, unions, and NGOs that lobbies for federal policy and tax-credit support (notably 45Q) for carbon capture, removal, transport, and storage — it does not…"
+description: "A US policy advocacy coalition of companies, unions, and NGOs that lobbies for federal policy and tax-credit support (notably 45Q) for carbon capture, removal, transport, and storage — it does not itself capture or remove CO2."
 url: "/directory/carbon-capture-coalition/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbon Capture Coalition: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carboncapturecoalition.org/"
@@ -25,8 +25,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://carboncapturecoalition.org/" target="_blank" rel="noopener">https://carboncapturecoalition.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-capture-coalition/" target="_blank" rel="noopener">carbon-capture-coalition</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-24)</small><br><small>Rests on a public mention on 2026-11-24 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -39,25 +39,25 @@ The Carbon Capture Coalition is a US nonpartisan policy advocacy coalition conve
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://carboncapturecoalition.org/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Research and field building ([source](https://carboncapturecoalition.org/))
-- **2026-11-24** — News: Carbon Capture Coalition Submits Class VI Permitting Reform Proposals To EPA ([source](https://carbonherald.com/carbon-capture-coalition-submits-class-vi-permitting-reform-proposals-to-epa/?utm_source=rss&utm_medium=rss&utm_campaign=carbon-capture-coalition-submits-class-vi-permitting-reform-proposals-to-epa))
-- **2026-11-10** — News: Carbon Capture Coalition: Class VI Primacy Updates The U.S. EPA's proposed approval of Class VI... ([source](https://www.linkedin.com/company/carbon-capture-coalition/#post-61161a97ab21))
-- **2026-10-29** — News: How to Foster a Direct Air Capture Cost ‘Miracle’: What DAC Can Learn from Solar ([source](https://kleinmanenergy.upenn.edu/research/publications/how-to-foster-a-direct-air-capture-cost-miracle-what-dac-can-learn-from-solar/))
-- **2026-10-10** — News: Carbon Capture Coalition: ADM is preparing to enter the voluntary carbon removal market with a new… ([source](https://www.linkedin.com/company/carbon-capture-coalition/#post-ee7de7609525))
-- **2026-09-04** — News: Carbon Capture Coalition: Project Brighton is now operational. Our largest operating deployment to… ([source](https://www.linkedin.com/company/carbon-capture-coalition/#post-89daccec66c0))
-- **2026-09-04** — News: Carbon Capture Coalition: Congratulations to Carbon Capture Coalition member Avnos on the… ([source](https://www.linkedin.com/company/carbon-capture-coalition/#post-d9919cf71346))
-- **2026-08-21** — News: Carbon Capture Coalition: ICYM the Summer Friday news drop... Treasury and IRS Announce… ([source](https://www.linkedin.com/company/carbon-capture-coalition/#post-59e295048db9))
-- **2026-08-15** — Status Moderate → Active
-- **2026-08-13** — News: Carbon Dioxide Utilization and Removal: Building Circular Carbon Economy ([source](https://doi.org/10.5281/zenodo.21817016))
-- **2026-07-30** — News: Carbon Capture Coalition: Entergy and Mitsubishi Heavy Industries Group companies have signed a… ([source](https://www.linkedin.com/company/carbon-capture-coalition/#post-aeda0ed0ba54))
-- **2026-06-15** — Status Active → Moderate
-- **2026-05-01** — Status Moderate → Active
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://carboncapturecoalition.org/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://carboncapturecoalition.org/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Research and field building ([source](https://carboncapturecoalition.org/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://carboncapturecoalition.org/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-11-24:** Carbon Capture Coalition Submits Class VI Permitting Reform Proposals To EPA ([source](https://carbonherald.com/carbon-capture-coalition-submits-class-vi-permitting-reform-proposals-to-epa/))
+- **2026-11-10:** Carbon Capture Coalition: Class VI Primacy Updates The U.S. EPA's proposed approval of Class VI ... ([source](https://www.linkedin.com/company/carbon-capture-coalition/#post-61161a97ab21))
+- **2026-10-10:** Carbon Capture Coalition: ADM is preparing to enter the voluntary carbon removal market with a new ... ([source](https://www.linkedin.com/company/carbon-capture-coalition/#post-ee7de7609525))
+- **2026-09-04:** Carbon Capture Coalition: Project Brighton is now operational. Our largest operating deployment to ... ([source](https://www.linkedin.com/company/carbon-capture-coalition/#post-89daccec66c0))
+- **2026-09-04:** Carbon Capture Coalition: Congratulations to Carbon Capture Coalition member Avnos on the ... ([source](https://www.linkedin.com/company/carbon-capture-coalition/#post-d9919cf71346))
+
+<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-08-21:</strong> Carbon Capture Coalition: ICYM the Summer Friday news drop... Treasury and IRS Announce ... (<a href="https://www.linkedin.com/company/carbon-capture-coalition/#post-59e295048db9" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-30:</strong> Carbon Capture Coalition: Entergy and Mitsubishi Heavy Industries Group companies have signed a ... (<a href="https://www.linkedin.com/company/carbon-capture-coalition/#post-aeda0ed0ba54" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

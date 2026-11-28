@@ -5,7 +5,7 @@ type: "directory"
 description: "Carbon credit portfolio manager and offtaker that finances and aggregates high-integrity avoidance and removal credits (biochar, DAC, enhanced weathering, nature-based) for enterprise buyers."
 url: "/directory/rubicon-carbon/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Rubicon Carbon: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://rubiconcarbon.com/"
@@ -23,9 +23,9 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://rubiconcarbon.com/" target="_blank" rel="noopener">https://rubiconcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/rubicon-carbon/" target="_blank" rel="noopener">rubicon-carbon</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 1 open role on the cdrjobs board on 2026-11-28 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -38,13 +38,17 @@ Rubicon Carbon is a US-based carbon credit management and investment platform ba
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://rubiconcarbon.com/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Marketplace and broker ([source](https://rubiconcarbon.com/))
-- **2026-10-01** — News: Last week, Isometric brought together over 270 buyers, developers, investors and other leaders for… ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7511081317418180610/))
-- **2026-09-10** — News: Rubicon Carbon: Some organizations need more than a supplier's word on carbon credit quality.… ([source](https://www.linkedin.com/company/rubicon-carbon/#post-4e71ebf208f8))
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://rubiconcarbon.com/))
-- **2026-04-19** — Added to the directory ([source](https://www.cdrjobs.earth/job-board))
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://rubiconcarbon.com/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Marketplace and broker ([source](https://rubiconcarbon.com/))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://rubiconcarbon.com/))
+- **2026-04-19:** Added to the directory ([source](https://www.cdrjobs.earth/job-board))
+
+### News that name the company
+
+- **2026-09-10:** Rubicon Carbon: Some organizations need more than a supplier's word on carbon credit quality. ... ([source](https://www.linkedin.com/company/rubicon-carbon/#post-4e71ebf208f8))
 
 ---
 

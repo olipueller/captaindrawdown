@@ -5,7 +5,7 @@ type: "directory"
 description: "Operates a voluntary carbon market registry platform where new crediting methodologies and projects are developed and approved via independent expert peer-review panels."
 url: "/directory/open-carbon-protocol/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Open Carbon Protocol: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.ocp.earth/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.ocp.earth/" target="_blank" rel="noopener">https://www.ocp.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/open-carbon-protocol/" target="_blank" rel="noopener">open-carbon-protocol</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-02)</small><br><small>Rests on a public mention on 2026-11-02. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -36,15 +36,15 @@ Open Carbon Protocol (OCP) is a collaborative carbon crediting registry and meth
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.ocp.earth/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Registry and standard ([source](https://www.ocp.earth/))
-- **2026-11-15** — Status Moderate → Active
-- **2026-11-02** — News: Carbon Containment Lab: Ready for development and destruction! After a multi-year process, we are… ([source](https://www.linkedin.com/company/carbon-containment-lab/#post-7212b2be185d))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.ocp.earth/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.ocp.earth/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Registry and standard ([source](https://www.ocp.earth/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.ocp.earth/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

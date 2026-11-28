@@ -5,7 +5,7 @@ type: "directory"
 description: "Converts desalination/industrial waste brine into a solvent that captures CO2 from air and mineralizes it, while recovering freshwater as a co-benefit."
 url: "/directory/capture6/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Capture6: direct air capture company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://capture6.org/"
@@ -22,9 +22,9 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://capture6.org/" target="_blank" rel="noopener">https://capture6.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/capture6/" target="_blank" rel="noopener">capture6</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 1 open role on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,17 +37,19 @@ Capture6 is a California- and New Zealand-based direct air capture supplier that
 
 ## History
 
-- **2026-11-28** — Method set to Liquid solvent ([source](https://capture6.org/))
-- **2026-11-15** — News: Capture6: Venn Foundation 's October newsletter (link below) spotlights an exciting new PRI... ([source](https://www.linkedin.com/company/capture6/#post-08f48a6a0006))
-- **2026-10-15** — News: Capture6: Project Tortuga is live in Western Australia. Yesterday, we officially opened our… ([source](https://www.linkedin.com/company/capture6/#post-8c84a9d40edc))
-- **2026-10-14** — News: Groundwork BioAg receives a ‘BBB’ carbon rating from BeZero for its mycorrhizal inoculants program… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mxtxczmlc22e))
-- **2026-10-14** — News: Capture6 Officially Launches Project Tortuga In Western Australia ([source](https://carbonherald.com/capture6-officially-launches-project-tortuga-in-western-australia/?utm_source=rss&utm_medium=rss&utm_campaign=capture6-officially-launches-project-tortuga-in-western-australia))
-- **2026-10-13** — News: Capture6 Launches Project Tortuga in Western Australia, Demonstrating Scalable Water Recovery and… ([source](https://www.prnewswire.com/news-releases/capture6-launches-project-tortuga-in-western-australia-demonstrating-scalable-water-recovery-and-carbon-removal-302906585.html))
-- **2026-04-22** — News: Capture6 Prepares For Phase 2 Of Monarch With Newly Secured Project-Level Financing ([source](https://carbonherald.com/capture6-prepares-for-phase-2-of-monarch-with-newly-secured-project-level-financing/?utm_source=rss&utm_medium=rss&utm_campaign=capture6-prepares-for-phase-2-of-monarch-with-newly-secured-project-level-financing))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://capture6.com/news/capture6-completes-27-5-million-series-a-and-project-funding-round/))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://carbonherald.com/capture6-teams-up-with-isometric-to-issue-dac-carbon-credits/))
-- **2026-04-18** — Classified as DAC, supplier, 🟢 Active ([source](https://carbonherald.com/capture6-teams-up-with-isometric-to-issue-dac-carbon-credits/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Liquid solvent ([source](https://capture6.org/))
+- **2026-04-18:** Classified as DAC, supplier ([source](https://carbonherald.com/capture6-teams-up-with-isometric-to-issue-dac-carbon-credits/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-15:** Capture6: Venn Foundation 's October newsletter (link below) spotlights an exciting new PRI ... ([source](https://www.linkedin.com/company/capture6/#post-08f48a6a0006))
+- **2026-10-15:** Capture6: Project Tortuga is live in Western Australia. Yesterday, we officially opened our ... ([source](https://www.linkedin.com/company/capture6/#post-8c84a9d40edc))
+- **2026-10-14:** Capture6 Officially Launches Project Tortuga In Western Australia ([source](https://carbonherald.com/capture6-officially-launches-project-tortuga-in-western-australia/))
+- **2026-10-13:** Capture6 Launches Project Tortuga in Western Australia, Demonstrating Scalable Water Recovery and ... ([source](https://www.prnewswire.com/news-releases/capture6-launches-project-tortuga-in-western-australia-demonstrating-scalable-water-recovery-and-carbon-removal-302906585.html))
+- **2026-04-22:** Capture6 Prepares For Phase 2 Of Monarch With Newly Secured Project-Level Financing ([source](https://carbonherald.com/capture6-prepares-for-phase-2-of-monarch-with-newly-secured-project-level-financing/))
 
 ---
 

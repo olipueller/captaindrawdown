@@ -2,10 +2,10 @@
 title: "Varhad"
 layout: "single"
 type: "directory"
-description: "Varhad Capital operates artisanal Kon-Tiki kilns and industrial pyrolysis/gasification plants converting cotton and pigeon pea stalks from Indian farmer cooperatives into biochar, and is scaling…"
+description: "Varhad Capital operates artisanal Kon-Tiki kilns and industrial pyrolysis/gasification plants converting cotton and pigeon pea stalks from Indian farmer cooperatives into biochar, and is scaling integrated biochar-and-biomethanol complexes."
 url: "/directory/varhad/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Varhad: biochar company, India | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://varhad.in/"
@@ -24,8 +24,8 @@ company_country: "India"
   <tr><th>Website</th><td><a href="https://varhad.in/" target="_blank" rel="noopener">https://varhad.in/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/the-varhad-group/" target="_blank" rel="noopener">the-varhad-group</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-24)</small><br><small>Rests on a public mention on 2026-11-24 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
   <tr><th>Listed on registries</th><td>Isometric</td></tr>
 </table>
 
@@ -47,24 +47,21 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Focus changed from ecosystem to supplier: the company is a supplier by its method (Biochar production)
-- **2026-11-28** — Method changed from Pyrolysis equipment to Biochar production; Role is now supplier ([source](https://green-carbon.co.jp/en/enindias-largest-biochar-carbon-removal-project/))
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
-- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://varhad.in/))
-- **2026-11-24** — News: Varhad: Biochar is officially recognized under India’s Fertiliser (Control) Order—and Gramkalyan... ([source](https://www.linkedin.com/company/the-varhad-group/#post-3322631ea617))
-- **2026-09-15** — Status Moderate → Active ([source](https://www.argusmedia.com/en/news-and-insights/latest-market-news/2789227-india-s-varhad-advances-multi-pathway-carbon-removal))
-- **2026-08-20** — News: Varhad: Varhad is thrilled to announce a major IP milestone! The Patent Office, Government of… ([source](https://www.linkedin.com/company/the-varhad-group/#post-ae7c110a9934))
-- **2026-06-15** — Status Active → Moderate ([source](https://www.argusmedia.com/en/news-and-insights/latest-market-news/2789227-india-s-varhad-advances-multi-pathway-carbon-removal))
-- **2026-05-01** — Status Moderate → Active ([source](https://www.argusmedia.com/en/news-and-insights/latest-market-news/2789227-india-s-varhad-advances-multi-pathway-carbon-removal))
-- **2026-05-01** — Status Active → Moderate ([source](https://www.argusmedia.com/en/news-and-insights/latest-market-news/2789227-india-s-varhad-advances-multi-pathway-carbon-removal))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://green-carbon.co.jp/en/enindias-largest-biochar-carbon-removal-project/))
-- **2026-04-19** — Merged a duplicate entry: Varhad Capital Pvt Ltd
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://varhad.in/about-us/))
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Status Active → Moderate ([source](https://www.argusmedia.com/en/news-and-insights/latest-market-news/2789227-india-s-varhad-advances-multi-pathway-carbon-removal))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://varhad.in/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Now listed as supplier: the company is a supplier by its method (Biochar production)
+- **2026-11-28:** Method changed from Pyrolysis equipment to Biochar production; Role is now supplier ([source](https://green-carbon.co.jp/en/enindias-largest-biochar-carbon-removal-project/))
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Pyrolysis equipment)
+- **2026-11-28:** Method set to Pyrolysis equipment ([source](https://varhad.in/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Varhad Capital Pvt Ltd
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://varhad.in/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-24:** Varhad: Biochar is officially recognized under India’s Fertiliser (Control) Order, and Gramkalyan ... ([source](https://www.linkedin.com/company/the-varhad-group/#post-3322631ea617))
+- **2026-08-20:** Varhad: Varhad is thrilled to announce a major IP milestone! The Patent Office, Government of ... ([source](https://www.linkedin.com/company/the-varhad-group/#post-ae7c110a9934))
 
 ---
 

@@ -99,7 +99,7 @@ Papers and preprints with carbon removal as their subject, by publication year. 
 
 - The listed count is a lower bound: a researcher whose carbon removal papers OpenAlex does not index, or whose papers the search phrases do not nominate, is missing. The census does not estimate how many those are.
 - Author disambiguation relies on OpenAlex; name collisions occur, above all for common names.
-- A preprint and its journal version count twice when OpenAlex lists both; this inflates paper counts for prolific preprinting groups.
+- A preprint, its journal version and a repository copy count once when OpenAlex has merged them, when they carry the same DOI, or when they have the same title and share an author; a version under a changed title still counts twice.
 - Institutions for a small share of top-list researchers still come from the OpenAlex author profile (marked † on the list pages), which mixes in mis-attributed papers.
 - 2026 runs to 28 Nov, and it and 2025 are incomplete because of indexing lag ([how much is missing](/cdr-researcher-census/method/#how-the-projection-works)).
 - Soil carbon through management and nature-based removal (afforestation, peatland, blue carbon) are classified but not published; the pathways are BECCS, Biochar, Biomass Burial, CDR in general, DAC, Enhanced Weathering, Mineralization, Ocean CDR.

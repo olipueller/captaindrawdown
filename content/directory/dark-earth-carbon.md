@@ -5,7 +5,7 @@ type: "directory"
 description: "Operates a rotary-kiln pyrolysis plant converting forestry and agricultural wood residues into biochar applied to Tanzanian farmland as a soil amendment."
 url: "/directory/dark-earth-carbon/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Dark Earth Carbon: biochar company, Tanzania | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.darkearthcarbon.com/"
@@ -22,9 +22,9 @@ company_country: "Tanzania"
   <tr><th>Website</th><td><a href="https://www.darkearthcarbon.com/" target="_blank" rel="noopener">https://www.darkearthcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/dark-earth-carbon/" target="_blank" rel="noopener">dark-earth-carbon</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-21)</small><br><small>Rests on a public mention on 2026-10-21. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/atmosfair-ggmbh/">atmosfair gGmbH</a><br><small>Entries that belong together (partner and plant); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/atmosfair/">atmosfair</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Isometric</td></tr>
 </table>
 
@@ -46,13 +46,15 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.darkearthcarbon.com/))
-- **2026-10-21** — News: Dark Earth Carbon: Biochar + compost produced maize yields 4.6–6.6× higher than an unamended… ([source](https://www.linkedin.com/company/dark-earth-carbon/#post-18454328f148))
-- **2026-09-06** — News: Dark Earth Carbon: Biochar + compost produced maize yields 4.6â6.6Ã higher than an unamended… ([source](https://www.linkedin.com/company/dark-earth-carbon/#post-65347d628454))
-- **2026-08-01** — News: Dark Earth Carbon: Biochar + compost produced maize yields 4.6–6.6× higher than an unamended… ([source](https://www.linkedin.com/company/dark-earth-carbon/#post-aa48b5fe57e4))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.darkearthcarbon.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.atmosfair.de/en/climate-protection-projects/negative-emissions/tanzania-industrial-production-of-biochar/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.darkearthcarbon.com/))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.atmosfair.de/en/climate-protection-projects/negative-emissions/tanzania-industrial-production-of-biochar/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-10-21:** Dark Earth Carbon: Biochar + compost produced maize yields 4.6–6.6× higher than an unamended ... ([source](https://www.linkedin.com/company/dark-earth-carbon/#post-18454328f148))
 
 ---
 

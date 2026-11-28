@@ -5,7 +5,7 @@ type: "directory"
 description: "Small Australian biochar reseller and consultancy that distributes biochar and wood vinegar products and runs biochar workshops for soil/agriculture applications."
 url: "/directory/byron-biochar/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Byron Biochar: biochar services, Australia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://byronbiochar.com.au/"
@@ -22,7 +22,7 @@ company_country: "Australia"
   <tr><th>Website</th><td><a href="https://byronbiochar.com.au/" target="_blank" rel="noopener">https://byronbiochar.com.au/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/byron-biochar/" target="_blank" rel="noopener">byron-biochar</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-01)</small><br><small>Rests on a public mention on 2026-11-01. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 
 ## About
@@ -35,15 +35,18 @@ Byron Biochar is a small Australian social enterprise founded and operated by ho
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://byronbiochar.com.au/))
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Biochar products)
-- **2026-11-28** — Method set to Biochar products ([source](https://byronbiochar.com.au/))
-- **2026-11-28** — Method set to Services and field building ([source](https://byronbiochar.com.au/))
-- **2026-11-15** — Status Moderate → Active
-- **2026-11-01** — News: Byron Biochar: Pleased to see pecan-shell biochar supplied through Byron Biochar used in new… ([source](https://www.linkedin.com/company/byron-biochar/#post-04fb7b6499d1))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.byronbiochar.com.au/about-us/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://byronbiochar.com.au/))
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://byronbiochar.com.au/))
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Biochar products)
+- **2026-11-28:** Method set to Biochar products ([source](https://byronbiochar.com.au/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://byronbiochar.com.au/))
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-11-01:** Byron Biochar: Pleased to see pecan-shell biochar supplied through Byron Biochar used in new ... ([source](https://www.linkedin.com/company/byron-biochar/#post-04fb7b6499d1))
 
 ---
 

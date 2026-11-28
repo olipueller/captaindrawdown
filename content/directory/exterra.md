@@ -2,10 +2,10 @@
 title: "Exterra"
 layout: "single"
 type: "directory"
-description: "Uses a proprietary hydrometallurgical LOW™ process to extract reactive metal oxides from asbestos mine tailings, and a ROC™ process that reacts those oxides with CO2 to form stable magnesium/calcium…"
+description: "Uses a proprietary hydrometallurgical LOW™ process to extract reactive metal oxides from asbestos mine tailings, and a ROC™ process that reacts those oxides with CO2 to form stable magnesium/calcium carbonates in a single step without separate carbon capture."
 url: "/directory/exterra/"
 pathway: "Mineralization"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Exterra: mineralization as a side business, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://exterratechnologies.com/"
@@ -22,8 +22,8 @@ company_country: "Canada"
   <tr><th>Website</th><td><a href="https://exterratechnologies.com/" target="_blank" rel="noopener">https://exterratechnologies.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/exterratechnologies/" target="_blank" rel="noopener">exterratechnologies</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-05)</small><br><small>Rests on a public mention on 2026-09-05. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
@@ -36,25 +36,22 @@ Exterra Technologies (formerly Exterra Carbon Solutions, rebranded February 2026
 
 ## History
 
-- **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://exterratechnologies.com/))
-- **2026-09-05** — News: Exterra Carbon Solutions: Proud to formalize our strategic collaboration with SGS to accelerate the ([source](https://www.linkedin.com/company/esgnr/#post-6562348b19b4))
-- **2026-08-29** — News: Exterra: We're in. Exterra got picked for the inaugural MaRS Discovery District First-of-a-Kind… ([source](https://www.linkedin.com/company/exterratechnologies/#post-5386da66a545))
-- **2026-08-15** — Status Suspect → Active ([source](https://enkiai.com/exterra-carbon-solutions-dac-initiatives-for-2025-key-projects-strategies-and-partnerships))
-- **2026-08-07** — News: Exterra: Proud to formalize our strategic collaboration with SGS to accelerate the validation and… ([source](https://www.linkedin.com/company/esgnr/#post-3ecdc57c178d))
-- **2026-07-31** — News: Exterra Carbon Solutions: Proud to formalize our strategic collaboration with SGS to accelerate the ([source](https://www.linkedin.com/company/esgnr/#post-36e21f0b6da7))
-- **2026-07-24** — News: Exterra Carbon Solutions: We're in. Exterra got picked for the inaugural MaRS Discovery District… ([source](https://www.linkedin.com/company/esgnr/#post-66e583bb13ac))
-- **2026-06-15** — Status Active → Suspect ([source](https://enkiai.com/exterra-carbon-solutions-dac-initiatives-for-2025-key-projects-strategies-and-partnerships))
-- **2026-05-01** — Status Suspect → Active ([source](https://enkiai.com/exterra-carbon-solutions-dac-initiatives-for-2025-key-projects-strategies-and-partnerships))
-- **2026-05-01** — Status Active → Suspect ([source](https://enkiai.com/exterra-carbon-solutions-dac-initiatives-for-2025-key-projects-strategies-and-partnerships))
-- **2026-04-19** — Classified as Mineralization, side business, 🟢 Active ([source](https://exterratechnologies.com/news/exterra-carbon-solutions-becomes-exterra-technologies))
-- **2026-04-19** — Merged a duplicate entry: Exterra Carbon Solutions
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://exterratechnologies.com/news/exterra-carbon-solutions-becomes-exterra-technologies))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Status Active → Suspect ([source](https://enkiai.com/exterra-carbon-solutions-dac-initiatives-for-2025-key-projects-strategies-and-partnerships))
-- **2026-04-18** — Classified as Mineralization, supplier, 🟢 Active ([source](https://cleanenergyventures.com/clean-energy-venture-capital/exterra-20m-series-a-to-transform-mining-waste-into-low-carbon-critical-minerals/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Carbonation of waste and tailings ([source](https://exterratechnologies.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://exterratechnologies.com/news/exterra-carbon-solutions-becomes-exterra-technologies))
+- **2026-04-19:** Merged with a duplicate entry: Exterra Carbon Solutions
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as Mineralization, supplier ([source](https://cleanenergyventures.com/clean-energy-venture-capital/exterra-20m-series-a-to-transform-mining-waste-into-low-carbon-critical-minerals/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-09-05:** Exterra Carbon Solutions: Proud to formalize our strategic collaboration with SGS to accelerate ... ([source](https://www.linkedin.com/company/esgnr/#post-6562348b19b4))
+- **2026-08-29:** Exterra: We're in. Exterra got picked for the inaugural MaRS Discovery District First-of-a-Kind ... ([source](https://www.linkedin.com/company/exterratechnologies/#post-5386da66a545))
+- **2026-08-07:** Exterra: Proud to formalize our strategic collaboration with SGS to accelerate the validation and ... ([source](https://www.linkedin.com/company/esgnr/#post-3ecdc57c178d))
+- **2026-07-24:** Exterra Carbon Solutions: We're in. Exterra got picked for the inaugural MaRS Discovery District ... ([source](https://www.linkedin.com/company/esgnr/#post-66e583bb13ac))
 
 ---
 

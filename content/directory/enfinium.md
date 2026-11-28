@@ -2,10 +2,10 @@
 title: "enfinium"
 layout: "single"
 type: "directory"
-description: "Energy-from-waste operator retrofitting CCS (amine solvent and MOF/VPSA adsorption pilots) onto waste incineration flue gas to capture the biogenic ~50% share of CO2 as durable removals."
+description: "UK energy-from-waste operator planning carbon capture and storage at its plants to remove the biogenic share of the CO2 they emit."
 url: "/directory/enfinium/"
 pathway: "BECCS"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "enfinium: BECCS as a side business, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://enfinium.co.uk/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/enfiniumuk/"
 company_country: "United Kingdom"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the stored CO2 from the biogenic share of the waste, about half according to the company, counts as durable carbon removal. Capturing fossil CO2 from the plastic and other fossil waste is an emissions reduction, and the core waste treatment and power business is not removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
@@ -22,13 +24,13 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://enfinium.co.uk/" target="_blank" rel="noopener">https://enfinium.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/enfiniumuk/" target="_blank" rel="noopener">enfiniumuk</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-09)</small><br><small>Rests on a public mention on 2026-11-09. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-enfinium is one of the UK's largest energy-from-waste operators, running six facilities across West Yorkshire, Kent and Flintshire that convert unrecyclable waste into power. The company is piloting carbon capture (with Kanadevia Inova at Parc Adfer and Nuada/MOF Technologies at Ferrybridge) and has progressed a Development Consent Order for full-scale CCS at its Ferrybridge site, which would capture the biogenic fraction of flue gas to generate BECCS-style carbon removals. Waste processing and power generation remain the core business; CDR is an adjacent decarbonisation strategy.
+enfinium operates energy-from-waste plants in the UK that burn unrecyclable waste to generate electricity and heat. It runs five facilities, including Ferrybridge 1 and 2 in West Yorkshire and Parc Adfer, with a sixth under construction. The company is adding carbon capture and storage to these plants. Flintshire County Council has approved its planning application for a carbon capture plant at Parc Adfer, and it has opened a public consultation on carbon capture at Ferrybridge 1 and 2. Around half of the waste it receives is biogenic, so storing the captured CO2 from that share would count as carbon removal.
 
 ![enfinium website](/screenshots/enfinium.png)
 
@@ -36,30 +38,24 @@ enfinium is one of the UK's largest energy-from-waste operators, running six fac
 
 ## History
 
-- **2026-11-28** — Method set to Waste-to-energy with CCS ([source](https://enfinium.co.uk/))
-- **2026-11-09** — News: £200m carbon capture facility approved at Parc Adfer energy plant ([source](https://britbrief.co.uk/environment/emissions/200m-carbon-capture-facility-approved-at-parc-adfer.html))
-- **2026-11-09** — News: Go-ahead for major carbon capture facility in North Wales - AOL ([source](https://www.aol.co.uk/articles/ahead-major-carbon-capture-facility-083652000.html))
-- **2026-11-09** — News: Go-ahead for major carbon capture facility in North Wales | Business Live ([source](https://www.business-live.co.uk/enterprise/go-ahead-major-carbon-capture-34882861))
-- **2026-11-07** — News: enfinium: We’re delighted to share that our plans to install a carbon capture plant at our Parc... ([source](https://www.linkedin.com/company/enfiniumuk/#post-0e8f87cfa696))
-- **2026-11-06** — News: Enfinium Secures Approval For Wales’ Largest Carbon Capture Project ([source](https://carbonherald.com/enfinium-secures-approval-for-wales-largest-carbon-capture-project/?utm_source=rss&utm_medium=rss&utm_campaign=enfinium-secures-approval-for-wales-largest-carbon-capture-project))
-- **2026-11-04** — News: Ferrybridge carbon capture project — other-emerging ([source](https://enfinium.co.uk/enfinium-launches-consultation-on-proposal-to-build-carbon-capture-technology-at-ferrybridge))
-- **2026-11-04** — News: Parc Adfer carbon capture — other-emerging ([source](https://enfinium.co.uk/parc-adfer-carbon-capture-planning-application-approved-by-flintshire-county-council))
-- **2026-11-04** — News: Parc Adfer carbon capture plant approved despite doubts over 95% claim | Deeside.com ([source](https://www.deeside.com/parc-adfer-carbon-capture-approved-despite-95-capture-doubts/))
-- **2026-10-06** — News: Enfinium Seeks Planning Approval For $265M Carbon Capture Plant ([source](https://carbonherald.com/enfinium-seeks-planning-approval-for-265m-carbon-capture-plant/?utm_source=rss&utm_medium=rss&utm_campaign=enfinium-seeks-planning-approval-for-265m-carbon-capture-plant))
-- **2026-09-24** — News: enfinium: This time last week, we were in Parliament with UK technology firm Nuada to showcase our… ([source](https://www.linkedin.com/company/enfiniumuk/#post-64f5bb86e9b6))
-- **2026-08-19** — News: enfinium limited: A new partnership to manage residual waste and generate homegrown energy. We’re… ([source](https://www.linkedin.com/company/enfiniumuk/#post-b0fc8e75fa07))
-- **2026-08-19** — News: Ocean pHix: Isometric has signed its 200th project developer, SDI Biocarbon Solutions, a subsidiary ([source](https://www.linkedin.com/company/exponential-hq/#post-c4c4f281fdfa))
-- **2026-08-12** — News: Isometric: Isometric has signed its 200th project developer, SDI Biocarbon Solutions, a subsidiary… ([source](https://www.linkedin.com/company/exponential-hq/#post-b8cba20ea10b))
-- **2026-07-22** — News: enfinium: A major milestone for enfinium Kelvin! This week, our new Kelvin Energy from Waste… ([source](https://www.linkedin.com/company/enfiniumuk/#post-308bdb42d904))
-- **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://enfinium.co.uk/nuadas-next-generation-carbon-capture-technology-goes-live-at-enfiniums-energy-from-waste-plant/))
-- **2026-04-19** — Merged a duplicate entry: enfinium limited
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://enfinium.co.uk/nuadas-next-generation-carbon-capture-technology-goes-live-at-enfiniums-energy-from-waste-plant/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://enfinium.co.uk/))
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.letsrecycle.com/news/enfinium-submits-plan-for-full-scale-carbon-capture-at-parc-adfer-efw/))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://enfinium.co.uk/enfinium-announces-next-phase-of-carbon-capture-technology-programme-trialling-next-generation-british-technology-and-accelerating-carbon-capture-in-wales/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Waste-to-energy with CCS ([source](https://enfinium.co.uk/))
+- **2026-04-19:** Now listed as side business ([source](https://enfinium.co.uk/nuadas-next-generation-carbon-capture-technology-goes-live-at-enfiniums-energy-from-waste-plant/))
+- **2026-04-19:** Merged with a duplicate entry: enfinium limited
+- **2026-04-19:** Website address added
+- **2026-04-19:** Classified as BECCS, supplier ([source](https://enfinium.co.uk/nuadas-next-generation-carbon-capture-technology-goes-live-at-enfiniums-energy-from-waste-plant/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-07:** enfinium: We’re delighted to share that our plans to install a carbon capture plant at our Parc ... ([source](https://www.linkedin.com/company/enfiniumuk/#post-0e8f87cfa696))
+- **2026-11-06:** Enfinium Secures Approval For Wales’ Largest Carbon Capture Project ([source](https://carbonherald.com/enfinium-secures-approval-for-wales-largest-carbon-capture-project/))
+- **2026-11-04:** Ferrybridge carbon capture project, other-emerging ([source](https://enfinium.co.uk/enfinium-launches-consultation-on-proposal-to-build-carbon-capture-technology-at-ferrybridge))
+- **2026-11-04:** Parc Adfer carbon capture, other-emerging ([source](https://enfinium.co.uk/parc-adfer-carbon-capture-planning-application-approved-by-flintshire-county-council))
+- **2026-10-06:** Enfinium Seeks Planning Approval For $265M Carbon Capture Plant ([source](https://carbonherald.com/enfinium-seeks-planning-approval-for-265m-carbon-capture-plant/))
+
+<details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-09-24:</strong> enfinium: This time last week, we were in Parliament with UK technology firm Nuada to showcase our ... (<a href="https://www.linkedin.com/company/enfiniumuk/#post-64f5bb86e9b6" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-19:</strong> enfinium limited: A new partnership to manage residual waste and generate homegrown energy. We’re ... (<a href="https://www.linkedin.com/company/enfiniumuk/#post-b0fc8e75fa07" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-22:</strong> enfinium: A major milestone for enfinium Kelvin! This week, our new Kelvin Energy from Waste ... (<a href="https://www.linkedin.com/company/enfiniumuk/#post-308bdb42d904" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

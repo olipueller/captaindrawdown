@@ -2,10 +2,10 @@
 title: "The Big Biochar Company"
 layout: "single"
 type: "directory"
-description: "Modifies Kon-Tiki flame-curtain kilns to cut methane emissions, runs them as a distributed network to make biochar, and aims for industrial-grade verification of durable carbon removal credits."
+description: "Makes biochar in a distributed network of modified Kon-Tiki kilns designed to cut methane, for durable carbon removal credits."
 url: "/directory/the-big-biochar-company/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "The Big Biochar Company: biochar company | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://thebigbiochar.com/"
@@ -19,12 +19,12 @@ company_url: "https://thebigbiochar.com/"
   <tr><th>Country</th><td>Unknown</td></tr>
   <tr><th>Website</th><td><a href="https://thebigbiochar.com/" target="_blank" rel="noopener">https://thebigbiochar.com/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-The Big Biochar Company produces biochar for carbon removal using distributed, modified Kon-Tiki kilns. It says it wants to sell methane-free, durable carbon credits at artisanal cost and sets a goal of fifty million (presumably tonnes) a year by 2035. It is not the same company as Nigeria's Biochar Industrial Group (BIG).
+The Big Biochar Company makes biochar for carbon removal in modified Kon-Tiki flame-curtain kilns operated as a distributed network. It adapts the kilns to reduce methane emissions during pyrolysis. It aims to sell durable carbon removal credits backed by industrial-grade verification.
 
 ![The Big Biochar Company website](/screenshots/the-big-biochar-company.png)
 
@@ -32,10 +32,12 @@ The Big Biochar Company produces biochar for carbon removal using distributed, m
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://thebigbiochar.com/))
-- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://thebigbiochar.com/))
-- **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://thebigbiochar.com/))
-- **2026-11-16** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://thebigbiochar.com/))
+- **2026-11-28:** Method set to Smallholder kiln projects ([source](https://thebigbiochar.com/))
+- **2026-11-16:** Classified as Biochar, supplier ([source](https://thebigbiochar.com/))
+- **2026-11-16:** Added to the directory
 
 ---
 

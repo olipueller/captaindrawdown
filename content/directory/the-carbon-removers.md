@@ -2,10 +2,10 @@
 title: "The Carbon Removers"
 layout: "single"
 type: "directory"
-description: "Captures biogenic CO₂ from fermentation (whisky distilleries) and biogas/biomethane plants via modular cryogenic capture units, then transports it to mineralisation (recycled limestone → carbonate…"
+description: "Captures biogenic CO₂ from fermentation (whisky distilleries) and biogas/biomethane plants via modular cryogenic capture units, then transports it to mineralisation (recycled limestone → carbonate aggregate) or geological storage beneath the North Sea."
 url: "/directory/the-carbon-removers/"
 pathway: "BECCS"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "The Carbon Removers: BECCS company, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://thecarbonremovers.com/"
@@ -23,8 +23,8 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://thecarbonremovers.com/" target="_blank" rel="noopener">https://thecarbonremovers.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/thecarbonremovers/" target="_blank" rel="noopener">thecarbonremovers</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-07)</small><br><small>Rests on a public mention on 2026-09-07 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,26 +37,20 @@ The Carbon Removers (formerly Carbon Capture Scotland) is a Scottish CDR company
 
 ## History
 
-- **2026-11-28** — Method set to Biogas and biomethane with CCS ([source](https://thecarbonremovers.com/))
-- **2026-11-28** — Method set to Capture technology and project development ([source](https://thecarbonremovers.com/))
-- **2026-09-07** — News: Sunstones: Hos Sunstones er vi glade og stolte over at vÃ¦re en del af LOCASH-projektet som er en… ([source](https://www.linkedin.com/company/sunstones-aps/#post-30168dd4f8eb))
-- **2026-08-15** — News: Sunstones: Hos Sunstones er vi glade og stolte over at være en del af LOCASH-projektet som er en… ([source](https://www.linkedin.com/company/sunstones-aps/#post-d142c2d1bf5f))
-- **2026-08-15** — Status Suspect → Active ([source](https://carbonherald.com/the-carbon-removers-locks-in-nearly-1-3-million-in-support-from-sose/))
-- **2026-08-13** — News: The Carbon Removers: Hos Sunstones er vi glade og stolte over at vÃ¦re en del af LOCASH-projektet… ([source](https://www.linkedin.com/company/thecarbonremovers/#post-30168dd4f8eb))
-- **2026-08-06** — News: The Carbon Removers: Great to see The Carbon Removers featured in The Herald Scotland this week… ([source](https://www.linkedin.com/company/thecarbonremovers/#post-299adcdf6b36))
-- **2026-07-23** — News: The Carbon Removers Limited: Hos Sunstones er vi glade og stolte over at være en del af… ([source](https://www.linkedin.com/company/thecarbonremovers/#post-d142c2d1bf5f))
-- **2026-07-15** — Status Moderate → Suspect ([source](https://carbonherald.com/the-carbon-removers-locks-in-nearly-1-3-million-in-support-from-sose/))
-- **2026-06-15** — Status Active → Moderate ([source](https://carbonherald.com/the-carbon-removers-locks-in-nearly-1-3-million-in-support-from-sose/))
-- **2026-05-01** — Status Moderate → Active ([source](https://carbonherald.com/the-carbon-removers-locks-in-nearly-1-3-million-in-support-from-sose/))
-- **2026-05-01** — Status Active → Moderate ([source](https://carbonherald.com/the-carbon-removers-locks-in-nearly-1-3-million-in-support-from-sose/))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://thecarbonremovers.com/))
-- **2026-04-19** — Merged a duplicate entry: The Carbon Removers Limited
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Status Active → Moderate ([source](https://carbonherald.com/the-carbon-removers-locks-in-nearly-1-3-million-in-support-from-sose/))
-- **2026-04-18** — Classified as BECCS, supplier, 🟢 Active ([source](https://thecarbonremovers.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biogas and biomethane with CCS ([source](https://thecarbonremovers.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: The Carbon Removers Limited
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as BECCS, supplier ([source](https://thecarbonremovers.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-13:** The Carbon Removers: Hos Sunstones er vi glade og stolte over at være en del af LOCASH-projektet ... ([source](https://www.linkedin.com/company/thecarbonremovers/#post-30168dd4f8eb))
+- **2026-08-06:** The Carbon Removers: Great to see The Carbon Removers featured in The Herald Scotland this week ... ([source](https://www.linkedin.com/company/thecarbonremovers/#post-299adcdf6b36))
+- **2026-07-23:** The Carbon Removers Limited: Hos Sunstones er vi glade og stolte over at være en del af ... ([source](https://www.linkedin.com/company/thecarbonremovers/#post-d142c2d1bf5f))
 
 ---
 

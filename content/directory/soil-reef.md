@@ -2,10 +2,10 @@
 title: "Soil Reef"
 layout: "single"
 type: "directory"
-description: "Markets and sells Soil Reef-branded biochar products (pure biochar and blends) in retail bags and bulk totes, sourced from wood waste and forest residue, for gardening, agriculture and land…"
+description: "Sells Soil Reef biochar and biochar-compost blends made from wood waste for gardens, farms and land reclamation, in retail bags and bulk."
 url: "/directory/soil-reef/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Soil Reef: biochar services, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.soilreef.com/"
@@ -23,13 +23,13 @@ aliases: ["/directory/biochar-solutions/"]
   <tr><th>Website</th><td><a href="https://www.soilreef.com/" target="_blank" rel="noopener">https://www.soilreef.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/the-biochar-company/" target="_blank" rel="noopener">the-biochar-company</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 
 ## About
 
-Soil Reef LLC (formerly The Biochar Company) is a Berwyn, Pennsylvania-based biochar product development, marketing and sales firm founded in 2011 that sells pure biochar and biochar-compost blends for gardening, agriculture, and mine/land reclamation. The company merged with Biochar Solutions Inc. in 2014 and distributes products online and through garden retailers.
+Soil Reef LLC, formerly The Biochar Company, is a biochar product development, marketing and sales company based in Berwyn, Pennsylvania. It sells Soil Reef Pure biochar, made in the United States from wood waste and forest residue, and a Gardeners Blend of biochar and compost, in bags online and in bulk. The products are meant for gardening, agriculture and land reclamation, where the biochar is worked into soil as a lasting amendment. The company was founded in 2011 and merged with Biochar Solutions Inc. in 2014.
 
 ![Soil Reef website](/screenshots/soil-reef.png)
 
@@ -37,22 +37,15 @@ Soil Reef LLC (formerly The Biochar Company) is a Berwyn, Pennsylvania-based bio
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Merged a duplicate entry: Biochar Solutions merged into The Biochar Company (Soil Reef) in 2014
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Biochar products)
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
-- **2026-11-28** — Method set to Biochar products ([source](https://www.soilreef.com/))
-- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.biocharsolutions.com/))
-- **2026-11-16** — Status Suspect → Moderate
-- **2026-11-16** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://pitchbook.com/profiles/company/459179-92))
-- **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](http://www.biocharsolutions.com))
-- **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.linkedin.com/company/biochar-solutions-inc))
-- **2026-11-16** — Added to the directory
-- **2026-05-01** — Status Suspect → Likely Dead ([source](https://www.soilreef.com))
-- **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://www.soilreef.com/))
-- **2026-04-19** — Status Suspect → Likely Dead ([source](https://www.soilreef.com))
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.soilreef.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Merged with a duplicate entry: Biochar Solutions
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Biochar products)
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Pyrolysis equipment)
+- **2026-11-28:** Method set to Biochar products ([source](https://www.soilreef.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.soilreef.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

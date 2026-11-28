@@ -34,13 +34,13 @@ Phykos, PBC is an Oakland, California ocean CDR startup founded in 2020 by ex-Go
 
 ## History
 
-- **2026-11-28** — Marked as closed: The company website phykos.co now shows the domain for sale on the Domain Coasters expired-domain marketplace; the last… ([source](https://www.phykos.co/))
-- **2026-11-28** — Method set to Macroalgae cultivation and sinking ([source](https://www.phykos.co/))
-- **2026-05-01** — Status Suspect → Likely Dead ([source](https://newzchain.com/ocean-carbon-removal-a-new-frontier-in-climate-solutions-with-phykos/))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟠 Suspect ([source](https://www.phykos.co/))
-- **2026-04-19** — Status Suspect → Likely Dead ([source](https://newzchain.com/ocean-carbon-removal-a-new-frontier-in-climate-solutions-with-phykos/))
-- **2026-04-18** — Classified as Ocean CDR, supplier, 🟠 Suspect ([source](https://www.phykos.co/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Marked as closed: The company website phykos.co now shows the domain for sale on the Domain Coasters expired-domain marketplace; the last outside mention in the record is a news item from June 2024 ([source](https://www.phykos.co/))
+- **2026-11-28:** Method set to Macroalgae cultivation and sinking ([source](https://www.phykos.co/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Ocean CDR, supplier ([source](https://www.phykos.co/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

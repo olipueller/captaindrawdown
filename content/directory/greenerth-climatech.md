@@ -5,7 +5,7 @@ type: "directory"
 description: "Works with smallholder farmers to turn crop residues that would otherwise be burned in the open into biochar, which is put into soils."
 url: "/directory/greenerth-climatech/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Greenerth Climatech: biochar company, India | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.greenerthsolutions.com/"
@@ -20,7 +20,7 @@ company_country: "India"
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://www.greenerthsolutions.com/" target="_blank" rel="noopener">https://www.greenerthsolutions.com/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -31,12 +31,12 @@ Greenerth ClimaTech and Impact Solutions Pvt. Ltd. (Greenerth Solutions) is a cl
 
 ## History
 
-- **2026-11-28** — Back on the published directory, confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.greenerthsolutions.com/))
-- **2026-11-28** — Taken off the published directory until confirmed: no website of its own that carries its name, no registry entry
-- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://www.greenerthsolutions.com/))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.greenerthsolutions.com/))
-- **2026-11-16** — Added to the directory
+### The entry
+
+- **2026-11-28:** Method set to Smallholder kiln projects ([source](https://www.greenerthsolutions.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as Biochar, supplier ([source](https://www.greenerthsolutions.com/))
+- **2026-11-16:** Added to the directory
 
 ---
 

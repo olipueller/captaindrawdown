@@ -2,10 +2,10 @@
 title: "Northmore Gordon"
 layout: "single"
 type: "directory"
-description: "Energy/carbon consultancy that brokers CORCs and other environmental certificates as a Puro.earth sales channel partner; also registers and manages carbon projects under ACCU, Verra, Gold Standard…"
+description: "Energy/carbon consultancy that brokers CORCs and other environmental certificates as a Puro.earth sales channel partner; also registers and manages carbon projects under ACCU, Verra, Gold Standard and Puro.earth."
 url: "/directory/northmore-gordon/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Northmore Gordon: carbon removal services across pathways, Australia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://northmoregordon.com/"
@@ -22,8 +22,8 @@ company_country: "Australia"
   <tr><th>Website</th><td><a href="https://northmoregordon.com/" target="_blank" rel="noopener">https://northmoregordon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/northmore-gordon-pty-ltd/" target="_blank" rel="noopener">northmore-gordon-pty-ltd</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-12)</small><br><small>Rests on a public mention on 2026-09-12. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -36,12 +36,17 @@ Northmore Gordon is an Australian energy and carbon advisory consultancy (founde
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://northmoregordon.com/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Marketplace and broker ([source](https://northmoregordon.com/))
-- **2026-09-12** — News: Northmore Gordon: CCMAP REPORTING FOR NSW SITES IS COMING SOON New Mandatory Climate Change… ([source](https://www.linkedin.com/company/northmore-gordon-pty-ltd/#post-126fdfe1fa84))
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://northmoregordon.com/))
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://northmoregordon.com/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Marketplace and broker ([source](https://northmoregordon.com/))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://northmoregordon.com/))
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-09-12:** Northmore Gordon: CCMAP REPORTING FOR NSW SITES IS COMING SOON New Mandatory Climate Change ... ([source](https://www.linkedin.com/company/northmore-gordon-pty-ltd/#post-126fdfe1fa84))
 
 ---
 

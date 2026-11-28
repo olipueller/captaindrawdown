@@ -5,7 +5,7 @@ type: "directory"
 description: "Builds an in-situ, IoT-enabled alkalinity sensor using ion-exchange resin to measure cumulative carbonate alkalinity export from ERW fields for real-time MRV."
 url: "/directory/everest-carbon/"
 pathway: "Enhanced Weathering"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Everest Carbon: enhanced weathering services, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.everestcarbon.com/"
@@ -22,9 +22,9 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.everestcarbon.com/" target="_blank" rel="noopener">https://www.everestcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nordran-inc/" target="_blank" rel="noopener">nordran-inc</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-07)</small><br><small>Rests on a public mention on 2026-11-07 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDI Portfolio</th><td>yes</td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>CDI portfolio</th><td>yes <small>(a portfolio company of Carbon Drawdown Initiative, which publishes this website)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the enhanced weathering pathway</td></tr>
 </table>
 
 ## About
@@ -37,15 +37,16 @@ Everest Carbon is a San Francisco- and Linz, Austria-based company that develops
 
 ## History
 
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Services and field building)
-- **2026-11-28** — Pathway changed from Enabling Tech to Enhanced Weathering; Method set to Services and field building ([source](https://www.everestcarbon.com/))
-- **2026-11-07** — News: Everest Carbon: Everest Carbon is now Nordran. We built deep expertise in chemical sensing and are... ([source](https://www.linkedin.com/company/everest-carbon/#post-57026af0ac66))
-- **2026-10-06** — News: Everest Carbon: Everest Carbon is now Nordran. We built deep expertise in chemical sensing and are… ([source](https://www.linkedin.com/company/everest-carbon/#post-d13f1c562b55))
-- **2026-08-03** — News: Everest Carbon: Everest Carbon is now Nordran. We built deep expertise in chemical sensing and are… ([source](https://www.linkedin.com/company/everest-carbon/#post-7231fccaf6c4))
-- **2026-07-21** — News: Direct In Situ Measurement of Alkalinity Export for Real-Time Enhanced Weathering MRV ([source](https://cdrxiv.org/preprint/456))
-- **2026-04-19** — Classified as Enabling Tech, supplier, 🟢 Active ([source](https://www.everestcarbon.com/))
-- **2026-04-18** — Classified as Enabling Tech, supplier, 🟢 Active ([source](https://www.everestcarbon.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Services and field building)
+- **2026-11-28:** Pathway changed from Enabling Tech to Enhanced Weathering; Method set to Services and field building ([source](https://www.everestcarbon.com/))
+- **2026-04-18:** Classified as Enabling Tech, supplier ([source](https://www.everestcarbon.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-07:** Everest Carbon: Everest Carbon is now Nordran. We built deep expertise in chemical sensing and are ... ([source](https://www.linkedin.com/company/everest-carbon/#post-57026af0ac66))
 
 ---
 

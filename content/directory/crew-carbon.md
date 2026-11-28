@@ -5,7 +5,7 @@ type: "directory"
 description: "Engineered enhanced weathering deployed inside municipal wastewater treatment plants: dosing limestone to convert biogenic CO2 into dissolved bicarbonate that is discharged with treated effluent."
 url: "/directory/crew-carbon/"
 pathway: "Enhanced Weathering"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "CREW Carbon: enhanced weathering company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://crewcarbon.com/"
@@ -23,10 +23,10 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://crewcarbon.com/" target="_blank" rel="noopener">https://crewcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/crew-carbon/" target="_blank" rel="noopener">crew-carbon</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 5 open roles on the cdrjobs board on 2026-11-28 and 4 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>5 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>CDI Portfolio</th><td>yes</td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>CDI portfolio</th><td>yes <small>(a portfolio company of Carbon Drawdown Initiative, which publishes this website)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Isometric <small>(last issuance: 2025-12-18)</small></td></tr>
 </table>
 
@@ -51,36 +51,21 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Wastewater alkalinity enhancement ([source](https://crewcarbon.com/))
-- **2026-11-25** — News: CREW Carbon: PARC Pilot Spotlight | CREW Carbon How can we improve wastewater treatment while... ([source](https://www.linkedin.com/company/crew-carbon/#post-efc489f273a8))
-- **2026-11-13** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has... ([source](https://www.linkedin.com/company/nulife-greentech/#post-e66e2e377376))
-- **2026-10-19** — News: CREW Carbon: PARC Spotlight | CREW Carbon How can we improve wastewater treatment while reducing… ([source](https://www.linkedin.com/company/crew-carbon/#post-cab200f52e4f))
-- **2026-10-12** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/nulife-greentech/#post-5e4eb86cc6d0))
-- **2026-09-25** — News: Big CDR Deal Alert! CREW Carbon &lt;&gt; Microsoft
-- **2026-09-25** — News: #weftec2026 #weftec2026 #processintensification #intensification #bnr #decarbonization #wastewater… ([source](https://www.linkedin.com/feed/update/urn:li:share:7508897661589209089/))
-- **2026-09-23** — News: We had a great time at WaterJAM last week! It&amp;#39;s always fantastic to catch up with old… ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7508212029195870208/))
-- **2026-09-18** — News: Ocean Alkalinity Enhancement ([source](https://doi.org/10.17226/29342/8.1.0))
-- **2026-09-14** — News: CREW Carbon: Big news: Whirlpool Corporation has included CREW Carbon as part of its carbon removal ([source](https://www.linkedin.com/company/crew-carbon/#post-4359a6897dc8))
-- **2026-09-12** — News: We&amp;#39;re heading to WaterJAM next week — stop by Booth #400 to meet the CREW team and learn… ([source](https://www.linkedin.com/feed/update/urn:li:share:7504260054372552704/))
-- **2026-09-06** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/nulife-greentech/#post-f4c001caa2fd))
-- **2026-09-06** — News: Frontier Climate: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/frontierclimate/#post-f4c001caa2fd))
-- **2026-08-30** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/nulife-greentech/#post-2acff671adf6))
-- **2026-08-29** — News: Frontier Climate: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/frontierclimate/#post-2acff671adf6))
-- **2026-08-23** — News: Stack Carbon: This week saw some huge developments in durable CDR, as Microsoft bought 23,602… ([source](https://www.linkedin.com/company/stackcarbon/#post-17acd5342eb4))
-- **2026-08-23** — News: 350solutions: ð¥3 Microsoft is excited to share its latest carbon removal purchase agreement with… ([source](https://www.linkedin.com/company/350solutions/#post-d886485cafd6))
-- **2026-08-18** — News: Careers - CREW Carbon ([source](https://crewcarbon.com/careers/))
-- **2026-08-18** — News: ESG News Week In Review: 10 August - 16 August ([source](https://esgnews.com/esg-news-week-in-review-10-august-16-august/))
-- **2026-08-16** — News: Stack Carbon: ð° This week saw some huge developments in durable CDR, as Microsoft bought 23,602… ([source](https://www.linkedin.com/company/stackcarbon/#post-c541c578511b))
-- **2026-08-16** — News: 350solutions: Microsoft is excited to share its latest carbon removal purchase agreement with… ([source](https://www.linkedin.com/company/350solutions/#post-49d2f3038306))
-- **2026-08-13** — News: Graphyte: Midway through the year and happy to report that the Frontier portfolio has removed… ([source](https://www.linkedin.com/company/graphytecarbon/#post-98b280ac61ac))
-- **2026-08-12** — News: Microsoft Signs Carbon Removal Deal With Crew Carbon ([source](https://impakter.com/microsoft-signs-carbon-removal-deal-with-crew-carbon/))
-- **2026-08-12** — News: Microsoft Purchases Carbon Removal Units from Crew Carbon - COINTURK FINANCE ([source](https://finance.coin-turk.com/microsoft-purchases-carbon-removal-units-from-crew-carbon/))
-- **2026-08-11** — News: Microsoft Backs CREW Carbon Wastewater Removal Deal - ESG News ([source](https://esgnews.com/microsoft-backs-crew-carbon-wastewater-removal-deal/))
-- **2026-08-10** — News: CREW Carbon: Frontier just committed an additional $915M to carbon dioxide removal — bringing their ([source](https://www.linkedin.com/company/crew-carbon/#post-0b276c342221))
-- **2026-08-10** — News: CREW Carbon: CREW has signed a long-term CO2 removal offtake agreement with Microsoft ! When some ([source](https://www.linkedin.com/company/crew-carbon/#post-ea42e8b16d24))
-- **2026-08-08** — News: Microsoft Secures 23,602 Carbon Removal Credits from CREW Carbon to Diversify Portfolio &#8211… ([source](https://biochartoday.com/news/microsoft-secures-23602-carbon-removal-credits-from-crew-carbon-to-diversify-portfolio/?utm_source=bluesky&utm_medium=jetpack_social))
-- **2026-08-07** — News: Microsoft inks wastewater carbon removal deal with Crew Carbon | BusinessGreen News ([source](https://www.businessgreen.com/news/4534043/microsoft-inks-wastewater-carbon-removal-deal-crew-carbon))
-- **2026-08-07** — News: Why Wastewater Carbon Removal Matters for Oceans - CREW Carbon ([source](https://crewcarbon.com/why-wastewater-carbon-removal-matters-for-oceans/))
+### The entry
+
+- **2026-11-28:** Method set to Wastewater alkalinity enhancement ([source](https://crewcarbon.com/))
+- **2026-04-18:** Classified as Enhanced Weathering, supplier ([source](https://crewcarbon.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-25:** CREW Carbon: PARC Pilot Spotlight / CREW Carbon How can we improve wastewater treatment while ... ([source](https://www.linkedin.com/company/crew-carbon/#post-efc489f273a8))
+- **2026-10-19:** CREW Carbon: PARC Spotlight / CREW Carbon How can we improve wastewater treatment while reducing ... ([source](https://www.linkedin.com/company/crew-carbon/#post-cab200f52e4f))
+- **2026-09-14:** CREW Carbon: Big news: Whirlpool Corporation has included CREW Carbon as part of its carbon ... ([source](https://www.linkedin.com/company/crew-carbon/#post-4359a6897dc8))
+- **2026-08-12:** Microsoft Signs Carbon Removal Deal With Crew Carbon ([source](https://impakter.com/microsoft-signs-carbon-removal-deal-with-crew-carbon/))
+- **2026-08-12:** Microsoft Purchases Carbon Removal Units from Crew Carbon - COINTURK FINANCE ([source](https://finance.coin-turk.com/microsoft-purchases-carbon-removal-units-from-crew-carbon/))
+
+<details class="cd-older-news"><summary>Older news (13)</summary><ul><li><strong>2026-08-11:</strong> Microsoft Backs CREW Carbon Wastewater Removal Deal - ESG News (<a href="https://esgnews.com/microsoft-backs-crew-carbon-wastewater-removal-deal/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-10:</strong> CREW Carbon: Frontier just committed an additional $915M to carbon dioxide removal, bringing ... (<a href="https://www.linkedin.com/company/crew-carbon/#post-0b276c342221" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-10:</strong> CREW Carbon: CREW has signed a long-term CO2 removal offtake agreement with Microsoft ! When ... (<a href="https://www.linkedin.com/company/crew-carbon/#post-ea42e8b16d24" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-08:</strong> Microsoft Secures 23,602 Carbon Removal Credits from CREW Carbon to Diversify Portfolio ... (<a href="https://biochartoday.com/news/microsoft-secures-23602-carbon-removal-credits-from-crew-carbon-to-diversify-portfolio/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-07:</strong> Microsoft inks wastewater carbon removal deal with Crew Carbon | BusinessGreen News (<a href="https://www.businessgreen.com/news/4534043/microsoft-inks-wastewater-carbon-removal-deal-crew-carbon" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-07:</strong> Why Wastewater Carbon Removal Matters for Oceans - CREW Carbon (<a href="https://crewcarbon.com/why-wastewater-carbon-removal-matters-for-oceans/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-07:</strong> Carbon Drawdown Initiative: Congratulations portfolio company CREW Carbon to their announcement of ... (<a href="https://www.linkedin.com/company/carbon-drawdown-initiative/#post-e67f5c190fdd" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-05:</strong> Microsoft Backs Wastewater Carbon Removal With CREW Carbon Offtake Deal (<a href="https://carbonherald.com/microsoft-backs-wastewater-carbon-removal-with-crew-carbon-offtake-deal/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-27:</strong> CREW Carbon: "The CREW system was recently tested at another HRSD plant nearby. It proved so ... (<a href="https://www.linkedin.com/company/crew-carbon/#post-6d68773da812" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-24:</strong> Frontier Commits $915M to Carbon Removal with CREW Carbon | CREW Carbon posted on the topic | ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7473061590855090177/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-17:</strong> Crew Carbon raised $25M to scale wastewater treatment and CO2 removal tech. ... (<a href="https://x.com/geoengineering1/status/2056116633303912735" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-15:</strong> CREW Carbon Secures $25M To Scale Its Wastewater Treatment Optimization Technology (<a href="https://carbonherald.com/crew-carbon-secures-25m-to-scale-its-wastewater-treatment-optimization-technology/" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-28:</strong> Strategic Finance Intern - CREW Carbon (<a href="https://crewcarbon.com/jobs/commercial-finance-intern" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

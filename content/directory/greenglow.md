@@ -5,7 +5,7 @@ type: "directory"
 description: "Slow pyrolysis of Southeast Asian agricultural waste and forestry residues (e.g. palm oil byproducts, crop residues) into stable biochar for soil application, generating Puro.earth CORCs."
 url: "/directory/greenglow/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "GreenGlow: biochar company, Malaysia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://greenglow.earth/"
@@ -22,8 +22,8 @@ company_country: "Malaysia"
   <tr><th>Website</th><td><a href="https://greenglow.earth/" target="_blank" rel="noopener">https://greenglow.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/greenglowasia/" target="_blank" rel="noopener">greenglowasia</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,10 +36,12 @@ GreenGlow is a Malaysia-based biochar project developer operating carbon hubs ac
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Biochar production ([source](https://greenglow.earth/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.altitudecarbon.com/news/corcs-greenglow))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://greenglow.earth/))
+- **2026-11-28:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.altitudecarbon.com/news/corcs-greenglow))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

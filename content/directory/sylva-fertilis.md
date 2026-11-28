@@ -5,7 +5,7 @@ type: "directory"
 description: "Slow pyrolysis of French wood pellets from sustainably-managed forests to produce high-carbon biochar (>90% C) sold as soil amendment, with Puro.earth CORC credits."
 url: "/directory/sylva-fertilis/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Sylva Fertilis: biochar company, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://terrafertilis.com/"
@@ -22,8 +22,8 @@ company_country: "France"
   <tr><th>Website</th><td><a href="https://terrafertilis.com/" target="_blank" rel="noopener">https://terrafertilis.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/terra-fertilis/" target="_blank" rel="noopener">terra-fertilis</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-18)</small><br><small>Rests on a public mention on 2026-11-18. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -39,25 +39,19 @@ Sylva Fertilis is a French biochar producer based in Argentan, Normandy, operati
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → Active. Rests on a public mention on 2026-11-18.
-- **2026-11-28** — Method set to Biochar production ([source](https://terrafertilis.com/))
-- **2026-11-18** — News: Sylva Fertilis: ’ADEME vient de publier son avis d’experts sur les biochars. Voici ce qu’il faut… ([source](https://www.linkedin.com/company/terra-fertilis/#post-7995b128d3e6))
-- **2026-11-15** — Status Active → Likely Dead ([source](https://terrafertilis.com/qui-sommes-nous/))
-- **2026-08-15** — Status Likely Dead → Active ([source](https://terrafertilis.com/qui-sommes-nous/))
-- **2026-08-13** — News: Sylva Fertilis, Argentan, FR - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/sylva-fertilis-argentan-fr/))
-- **2026-06-15** — Status Active → Likely Dead ([source](https://terrafertilis.com/qui-sommes-nous/))
-- **2026-05-01** — Status Likely Dead → Active ([source](https://terrafertilis.com/qui-sommes-nous/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://terrafertilis.com/qui-sommes-nous/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://terrafertilis.com/qui-sommes-nous/))
-- **2026-04-19** — Merged duplicate entries: Terra fertilis, Terra Fertilis | Sylva Fertilis
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://terrafertilis.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Status Active → Likely Dead ([source](https://terrafertilis.com/produit/biochar-fertilisant-sols-special-pro-5-kg/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://terrafertilis.com/qui-sommes-nous/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://terrafertilis.com/qui-sommes-nous/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://terrafertilis.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Terra fertilis, Terra Fertilis / Sylva Fertilis
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://terrafertilis.com/qui-sommes-nous/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-18:** Sylva Fertilis: ’ADEME vient de publier son avis d’experts sur les biochars. Voici ce qu’il faut en ... ([source](https://www.linkedin.com/company/terra-fertilis/#post-7995b128d3e6))
+- **2026-08-13:** Sylva Fertilis, Argentan, FR - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/sylva-fertilis-argentan-fr/))
 
 ---
 

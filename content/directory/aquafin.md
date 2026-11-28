@@ -2,10 +2,10 @@
 title: "Aquafin"
 layout: "single"
 type: "directory"
-description: "Aquafin operates a wastewater treatment utility and is building a drying+pyrolysis unit at its RWZI Menen site to convert sewage sludge into biochar for carbon removal."
+description: "Aquafin treats wastewater across Flanders and is developing a unit at its Menen plant that pyrolyses sewage sludge into biochar."
 url: "/directory/aquafin/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Aquafin: biochar as a side business, Belgium | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.aquafin.be/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/aquafin/"
 company_country: "Belgium"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar made from sewage sludge at the Menen site counts as durable carbon removal. Aquafin's wastewater treatment, sewer and other sludge activities do not.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -22,13 +24,13 @@ company_country: "Belgium"
   <tr><th>Website</th><td><a href="https://www.aquafin.be/" target="_blank" rel="noopener">https://www.aquafin.be/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aquafin/" target="_blank" rel="noopener">aquafin</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-01-22)</small><br><small>Rests on news about the company of 2026-01-22. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Aquafin is the Flemish wastewater treatment utility, owned by the Flemish Environmental Holding, which operates over 300 wastewater treatment plants and treats ~86% of Flanders' domestic wastewater. Its biochar project at the RWZI Menen site—pyrolyzing sewage sludge in partnership with Ebema and D-CRBN—is an adjacent side activity within its broader sludge valorization strategy, alongside biogas, biomethane, and a BESIX-Indaver mono-incineration plant planned for Ghent. Wastewater treatment, not CDR, is the company's core business.
+Aquafin is the Flemish wastewater treatment company, headquartered in Aartselaar, Belgium, which treats the wastewater of 88% of the inhabitants of Flanders and also builds sewers and rainwater infrastructure. It is developing a drying and pyrolysis unit at its Menen treatment plant that turns sewage sludge into biochar, in partnership with Ebema and D-CRBN, according to a January 2026 news report. Wastewater treatment is its main business, and the biochar unit is one part of its wider work on recovering energy and materials from sludge.
 
 ![Aquafin website](/screenshots/aquafin.png)
 
@@ -36,14 +38,14 @@ Aquafin is the Flemish wastewater treatment utility, owned by the Flemish Enviro
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.aquafin.be/))
-- **2026-05-01** — Status Moderate → Active ([source](https://carbonherald.com/belgian-wastewater-treatment-expert-aquafin-to-develop-a-biochar-project/))
-- **2026-05-01** — Status Active → Moderate ([source](https://carbonherald.com/belgian-wastewater-treatment-expert-aquafin-to-develop-a-biochar-project/))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://carbonherald.com/belgian-wastewater-treatment-expert-aquafin-to-develop-a-biochar-project/))
-- **2026-04-19** — Status Active → Moderate ([source](https://carbonherald.com/belgian-wastewater-treatment-expert-aquafin-to-develop-a-biochar-project/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbonherald.com/belgian-wastewater-treatment-expert-aquafin-to-develop-a-biochar-project/))
-- **2026-04-18** — Classified as Biochar, division, 🟢 Active ([source](https://carbonherald.com/belgian-wastewater-treatment-expert-aquafin-to-develop-a-biochar-project/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.aquafin.be/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://carbonherald.com/belgian-wastewater-treatment-expert-aquafin-to-develop-a-biochar-project/))
+- **2026-04-19:** Now listed as supplier ([source](https://carbonherald.com/belgian-wastewater-treatment-expert-aquafin-to-develop-a-biochar-project/))
+- **2026-04-18:** Classified as Biochar, division of a larger company ([source](https://carbonherald.com/belgian-wastewater-treatment-expert-aquafin-to-develop-a-biochar-project/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

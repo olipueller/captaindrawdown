@@ -5,7 +5,7 @@ type: "directory"
 description: "Spreads crushed basalt from existing German quarries on farmland and quantifies the resulting CO2 drawdown with its own soil-based MRV method, issuing credits on the Isometric registry."
 url: "/directory/zeroex/"
 pathway: "Enhanced Weathering"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "ZeroEx: enhanced weathering company, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://zeroex.com/en"
@@ -22,9 +22,9 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://zeroex.com/en" target="_blank" rel="noopener">https://zeroex.com/en</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/zeroex/" target="_blank" rel="noopener">zeroex</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 1 open role on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Isometric</td></tr>
 </table>
 
@@ -44,15 +44,13 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Cropland rock application ([source](https://zeroex.com/en))
-- **2026-11-19** — News: Rock Flour Company: Europe has taken a concrete step towards certifying enhanced rock weathering... ([source](https://www.linkedin.com/company/rockflourcompany/#post-5eeea27f9697))
-- **2026-11-18** — News: European Commission Presents Draft Rules for Certifying Enhanced Rock Weathering - EIN Presswire ([source](https://www.einnews.com/pr_news/957361293/european-commission-presents-draft-rules-for-certifying-enhanced-rock-weathering))
-- **2026-11-16** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://registry.isometric.com/supplier/spl_1J6CH94Q61S0DFA8))
-- **2026-11-16** — Reactivated: website reachable again
-- **2026-04-19** — Deactivated: website unreachable
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://zeroex.com/about-us/))
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://zeroex.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Cropland rock application ([source](https://zeroex.com/en))
+- **2026-11-16:** Reactivated: website answers again
+- **2026-04-19:** Deactivated: website did not answer
+- **2026-04-19:** Classified as Enhanced Weathering, supplier ([source](https://zeroex.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolysis of green/wood waste produces biochar for soil amendment plus syngas, which is biologically methanated by methanogenic microorganisms into grid-injectable biomethane."
 url: "/directory/terrawatt/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "TerraWatt: biochar company, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://terrawatt.earth/"
@@ -22,8 +22,8 @@ company_country: "France"
   <tr><th>Website</th><td><a href="https://terrawatt.earth/" target="_blank" rel="noopener">https://terrawatt.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/terrawatt-sas/" target="_blank" rel="noopener">terrawatt-sas</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-01)</small><br><small>Rests on a public mention on 2026-09-01. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,17 +36,16 @@ TerraWatt SAS is a French technology startup (founded 2014, based in Meslay-du-M
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://terrawatt.earth/))
-- **2026-09-01** — News: Carbon Fields on Earth SL: After years of hard work, we are so proud to announce the launch of… ([source](https://www.linkedin.com/company/carbon-fields/#post-21015f8bedb3))
-- **2026-07-27** — News: TerraWatt: After years of hard work, we are so proud to announce the launch of CARBON-4-LIFE… ([source](https://www.linkedin.com/company/terrawatt-sas/#post-b6a8f9aef9ca))
-- **2026-07-26** — News: CarbonFields: After years of hard work, we are so proud to announce the launch of CARBON-4-LIFE… ([source](https://www.linkedin.com/company/carbon-fields/#post-b6a8f9aef9ca))
-- **2026-06-15** — Status Likely Dead → Active ([source](https://www.b2e.bzh/membres/transformer-la-biomasse-en-biochar-et-biomethane-terrawatt/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://www.b2e.bzh/membres/transformer-la-biomasse-en-biochar-et-biomethane-terrawatt/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://terrawatt.earth/en/home/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://terrawatt.earth/en/our-technology/))
-- **2026-04-19** — Status Moderate → Likely Dead ([source](https://www.b2e.bzh/membres/transformer-la-biomasse-en-biochar-et-biomethane-terrawatt/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://terrawatt.earth/en/our-technology/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://terrawatt.earth/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://terrawatt.earth/en/our-technology/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-07-27:** TerraWatt: After years of hard work, we are so proud to announce the launch of CARBON-4-LIFE ... ([source](https://www.linkedin.com/company/terrawatt-sas/#post-b6a8f9aef9ca))
 
 ---
 

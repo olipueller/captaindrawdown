@@ -2,10 +2,10 @@
 title: "Biomass Projects"
 layout: "single"
 type: "directory"
-description: "Modular pyrolysis units converting harvested invasive mesquite biomass into durable biochar (and metallurgical MetChar) at the 225,000-hectare Mardie Station in the Pilbara."
+description: "Biomass Projects turns invasive mesquite in the Pilbara, Western Australia, into biochar for carbon removal and metallurgical charcoal for steelmaking."
 url: "/directory/biomass-projects/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Biomass Projects: biochar company, Australia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://biomassprojects.com.au/"
@@ -22,13 +22,13 @@ company_country: "Australia"
   <tr><th>Website</th><td><a href="https://biomassprojects.com.au/" target="_blank" rel="noopener">https://biomassprojects.com.au/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biomass-projects/" target="_blank" rel="noopener">biomass-projects</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-30)</small><br><small>Rests on a public mention on 2026-08-30. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Biomass Projects is an Australian pure-play CDR developer behind the Mardie char project in the Pilbara, Western Australia, which pyrolyzes invasive mesquite (a declared Weed of National Significance) into durable biochar using modular pyrolysis units. The project is expected to reach an annual removal volume of 500,000 tonnes of CO2 by 2028, with Carbonfuture providing MRV+ dMRV services. The company also develops MetChar, a biochar-based metallurgical alternative to coal for steel production.
+Biomass Projects is a Western Australian company that turns invasive mesquite, a declared Weed of National Significance, into biochar by pyrolysis. Its first project covers 225,000 hectares in the Pilbara, where it works with the Wirrawandi Aboriginal Corporation as a strategic partner. The company states on its website that it is an accredited supplier of carbon removal certificates (CORCs) with Puro.earth. It also develops MetChar, a metallurgical biochar meant to replace coal in steelmaking.
 
 ![Biomass Projects website](/screenshots/biomass-projects.png)
 
@@ -36,13 +36,16 @@ Biomass Projects is an Australian pure-play CDR developer behind the Mardie char
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://biomassprojects.com.au/))
-- **2026-09-15** — Status Likely Dead → Active ([source](https://biomassprojects.com.au/))
-- **2026-08-30** — News: Biomass Projects: There is not a lot of talk about Carbon Dioxide Removal #CDR in Australia, until… ([source](https://www.linkedin.com/company/biomass-projects/#post-73e6ea96fc6c))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://biomassprojects.com.au/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://biomassprojects.com.au/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://biomassprojects.com.au/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://biomassprojects.com.au/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://biomassprojects.com.au/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-30:** Biomass Projects: There is not a lot of talk about Carbon Dioxide Removal #CDR in Australia, until ... ([source](https://www.linkedin.com/company/biomass-projects/#post-73e6ea96fc6c))
 
 ---
 

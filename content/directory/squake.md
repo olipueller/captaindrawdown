@@ -2,10 +2,10 @@
 title: "SQUAKE"
 layout: "single"
 type: "directory"
-description: "API-based carbon accounting and credit procurement platform for travel/logistics that calculates emissions and routes customers to reduction and removal projects including DAC and reforestation."
+description: "SQUAKE is a Berlin company whose software calculates travel and freight emissions and lets customers buy carbon reduction and removal credits."
 url: "/directory/squake/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "SQUAKE: carbon removal services across pathways, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.squake.earth"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/squake/"
 company_country: "Germany"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> SQUAKE does not remove carbon itself. Its main business is emissions accounting and credit brokerage for travel and logistics, and only the removal credits it resells, such as direct air capture, relate to durable removal, while reduction credits and sustainable aviation fuel do not.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
@@ -22,13 +24,13 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://www.squake.earth" target="_blank" rel="noopener">https://www.squake.earth</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/squake/" target="_blank" rel="noopener">squake</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-07-24)</small><br><small>Rests on a public mention on 2026-07-24. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
 
-SQUAKE is a Berlin-based climate tech company providing an API-based platform for carbon calculations and automated carbon credit procurement, primarily serving the travel and logistics industries. The platform integrates with booking and expense systems to calculate emissions and enables customers to purchase reduction and removal credits (including DAC, reforestation, and SAF) from a network of 150+ providers.
+SQUAKE is a Berlin company that builds carbon software for travel and logistics, serving travel management companies, corporate travel buyers, carriers and freight forwarders. Its platform calculates the emissions of trips and shipments and lets customers buy carbon credits through a single connection. The credits on offer include emission reduction projects and some carbon removal, such as direct air capture and reforestation.
 
 ![SQUAKE website](/screenshots/squake.png)
 
@@ -36,19 +38,20 @@ SQUAKE is a Berlin-based climate tech company providing an API-based platform fo
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.squake.earth))
-- **2026-11-28** — Focus set to side business
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.squake.earth))
-- **2026-08-15** — Status Moderate → Active
-- **2026-07-24** — News: Rewind: World's first Deep Mine Storage CDR credits are here! 6 months ago we announced our… ([source](https://www.linkedin.com/company/rewindearth/#post-2323d0d6e9e9))
-- **2026-07-23** — News: SQUAKE: #Rail is the most underreported mode in corporate travel. Today, we're changing that. We're ([source](https://www.linkedin.com/company/squake/#post-8a3dc5a72f0d))
-- **2026-06-15** — Status Active → Moderate
-- **2026-05-01** — Status Moderate → Active
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.squake.earth/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.squake.earth))
+- **2026-11-28:** Listed as side business
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Marketplace and broker ([source](https://www.squake.earth))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.squake.earth/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-07-23:** SQUAKE: #Rail is the most underreported mode in corporate travel. Today, we're changing that. ... ([source](https://www.linkedin.com/company/squake/#post-8a3dc5a72f0d))
 
 ---
 

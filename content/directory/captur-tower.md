@@ -2,10 +2,10 @@
 title: "Captur Tower"
 layout: "single"
 type: "directory"
-description: "Develops DAC modules that retrofit onto existing industrial cooling towers, leveraging their airflow and waste heat to reduce DAC cost."
+description: "Develops direct air capture units that retrofit onto industrial cooling towers, using their airflow and waste heat to capture CO2 from the air."
 url: "/directory/captur-tower/"
 pathway: "DAC"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Captur Tower: direct air capture company, Spain | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.capturtower.com/"
@@ -22,13 +22,13 @@ company_country: "Spain"
   <tr><th>Website</th><td><a href="https://www.capturtower.com/" target="_blank" rel="noopener">https://www.capturtower.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/captur-tower/" target="_blank" rel="noopener">captur-tower</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Captur Tower is an early-stage Spanish direct air capture startup founded in 2023 and headquartered in Madrid. The company develops DAC units designed to integrate with existing industrial cooling towers and waste heat systems, aiming to lower capital/operating costs and speed up DAC deployment.
+Captur Tower is a direct air capture company based in Madrid, Spain, founded in 2023. It develops DAC units that retrofit onto existing industrial cooling towers. The units use the towers' airflow to move air through CO2 filters and their waste heat to release the captured CO2, which is meant to lower capital and operating costs. Its website names storage in deep geological formations or as mineral carbonates as the long-term outlet for the captured CO2, and also lists selling CO2 for industrial use and synthetic fuels.
 
 ![Captur Tower website](/screenshots/captur-tower.png)
 
@@ -36,13 +36,12 @@ Captur Tower is an early-stage Spanish direct air capture startup founded in 202
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Not disclosed ([source](https://www.capturtower.com/))
-- **2026-05-01** — Status Moderate → Active ([source](https://www.linkedin.com/posts/thomas-louagie-7773a44_capturlaunch-dac-directaircapture-activity-7114532240641994752-vmdF?trk=public_profile_like_view))
-- **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.capturtower.com/))
-- **2026-04-19** — Status Moderate → Active ([source](https://www.linkedin.com/posts/thomas-louagie-7773a44_capturlaunch-dac-directaircapture-activity-7114532240641994752-vmdF?trk=public_profile_like_view))
-- **2026-04-18** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.capturtower.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Not disclosed ([source](https://www.capturtower.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as DAC, supplier ([source](https://www.capturtower.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

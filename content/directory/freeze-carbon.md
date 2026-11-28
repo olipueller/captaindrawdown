@@ -2,10 +2,10 @@
 title: "Freeze Carbon"
 layout: "single"
 type: "directory"
-description: "Online marketplace that curates, quality-vets and brokers carbon credits (including CDR) between corporate buyers and project developers."
+description: "German online platform and consultancy that screens carbon projects and sells credits from biochar, rock weathering, direct air capture and avoidance projects."
 url: "/directory/freeze-carbon/"
 pathway: "CDR in general"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Freeze Carbon: carbon removal services across pathways, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.freezecarbon.com/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/freeze-carbon/"
 company_country: "Germany"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Freeze Carbon does not remove carbon itself and sells both removal and avoidance credits. Only its biochar, enhanced rock weathering and direct air capture projects count as durable removal here. The biogas and landfill gas projects avoid or destroy methane and do not.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
@@ -22,13 +24,13 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://www.freezecarbon.com/" target="_blank" rel="noopener">https://www.freezecarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/freeze-carbon/" target="_blank" rel="noopener">freeze-carbon</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
 
-Freeze Carbon is a Frankfurt, Germany-based online marketplace for carbon credits, founded in 2023 by Thorsten Ratzlaff and Florian Haubner. The platform curates and quality-screens carbon projects (including CDR pathways) and connects corporate buyers with project developers globally, rather than physically removing CO2 itself.
+Freeze Carbon is a German online platform where companies compare and buy carbon credits from several projects under one contract, with consulting on portfolio choice and climate communication. It screens projects in three steps that go beyond the certification standard and says it approves about 16% of the projects it analyses. Its listed projects include biochar, enhanced rock weathering and direct air capture removal projects as well as biogas and landfill gas projects. DKV Mobility and EnPulse are named as customers on its website.
 
 ![Freeze Carbon website](/screenshots/freeze-carbon.png)
 
@@ -36,11 +38,13 @@ Freeze Carbon is a Frankfurt, Germany-based online marketplace for carbon credit
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.freezecarbon.com/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.freezecarbon.com/))
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://www.freezecarbon.com/))
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.freezecarbon.com/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Marketplace and broker ([source](https://www.freezecarbon.com/))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.freezecarbon.com/))
+- **2026-04-19:** Added to the directory
 
 ---
 

@@ -2,10 +2,10 @@
 title: "Nordiczero"
 layout: "single"
 type: "directory"
-description: "Develops biochar- and bioash-based additives for concrete and building materials to lock biogenic carbon into long-lived construction products."
+description: "Swedish company that supplies certified biochar for soils, remediation and concrete, and sells biochar carbon removal credits."
 url: "/directory/nordiczero/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Nordiczero: biochar company, Sweden | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://nordiczero.com/en/"
@@ -23,13 +23,13 @@ company_country: "Sweden"
   <tr><th>Website</th><td><a href="https://nordiczero.com/en/" target="_blank" rel="noopener">https://nordiczero.com/en/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nordiczero/" target="_blank" rel="noopener">nordiczero</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Nordiczero is an early-stage Swedish venture developing solutions that incorporate biochar and bioash from biogenic residues into concrete and building materials. The company aims to lock biogenic carbon into cementitious products for durable storage in the built environment. It has a very small public footprint (one-person team on LinkedIn) and no registry issuances to date.
+Nordiczero is a Swedish company that supplies certified biochar (EBC Agro and EBC Urban) for soils and landscaping, for stabilising contaminated soil and stormwater filters, and for construction materials such as concrete. It sells Biochar Carbon Removal credits that count only the fraction of carbon expected to persist for more than 1,000 years. Its case studies include biochar in a building foundation in Stockholm in 2025 and a geobarrier in Östersund, and it works with Remichar, The Carbon Labs and Nordicgray. Nordiczero is part of Navigent Group, an industrial group active in bioenergy, biochar and hydrogen.
 
 ![Nordiczero website](/screenshots/nordiczero.png)
 
@@ -37,20 +37,16 @@ Nordiczero is an early-stage Swedish venture developing solutions that incorpora
 
 ## History
 
-- **2026-11-28** — Focus changed from ecosystem to supplier: the company is a supplier by its method (Biochar production)
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method changed from Biochar products to Biochar production; Role is now supplier ([source](https://nordiczero.com/en/carbon-credits/))
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Biochar products)
-- **2026-11-28** — Method set to Biochar products ([source](https://nordiczero.com/en/))
-- **2026-05-01** — Status Moderate → Likely Dead ([source](https://nordiczero.com/en/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://nordiczero.com/en/))
-- **2026-04-19** — Merged a duplicate entry: Nordiczero AB
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://nordiczero.com/en/))
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Status Moderate → Likely Dead ([source](https://nordiczero.com/en/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://nordiczero.com/en/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Now listed as supplier: the company is a supplier by its method (Biochar production)
+- **2026-11-28:** Method changed from Biochar products to Biochar production; Role is now supplier ([source](https://nordiczero.com/en/carbon-credits/))
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Biochar products)
+- **2026-11-28:** Method set to Biochar products ([source](https://nordiczero.com/en/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Nordiczero AB
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://nordiczero.com/en/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

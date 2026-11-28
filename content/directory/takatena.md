@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolyzes organic waste streams (sewage, garbage) into biochar sold for soil amendment with carbon-sequestration claims."
 url: "/directory/takatena/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Takatena: biochar company, Kenya | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://takatena.com/"
@@ -20,7 +20,7 @@ company_country: "Kenya"
   <tr><th>Country</th><td>Kenya</td></tr>
   <tr><th>Website</th><td><a href="https://takatena.com/" target="_blank" rel="noopener">https://takatena.com/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -33,14 +33,12 @@ Takatena Biochar Solutions is a Nanyuki, Kenya-based biochar producer that conve
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Biochar production ([source](https://takatena.com/))
-- **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.takatena.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://takatena.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.takatena.com/))
-- **2026-04-19** — Status Moderate → Likely Dead ([source](https://www.takatena.com/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.takatena.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://takatena.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.takatena.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

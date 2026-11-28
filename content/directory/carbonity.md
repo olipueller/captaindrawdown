@@ -2,10 +2,10 @@
 title: "Carbonity"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes forest residues (~58,000 t/yr) into biochar using Airex Energy's CarbonFX and DryFX pyrolysis technology for carbon sequestration and soil amendment."
+description: "Joint venture that turns sawmill residues into EBC-certified biochar at a plant in Port-Cartier, Québec, and sells carbon removal credits."
 url: "/directory/carbonity/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbonity: biochar company, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carbonity.ca/"
@@ -22,14 +22,14 @@ company_country: "Canada"
   <tr><th>Website</th><td><a href="https://carbonity.ca/" target="_blank" rel="noopener">https://carbonity.ca/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonity/" target="_blank" rel="noopener">carbonity</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-12)</small><br><small>Rests on a public mention on 2026-10-12. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/airex-energy/">Airex Energy</a><br><small>Entries that belong together (co-owner and joint venture); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/airex-energy/">Airex Energy</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Carbonity is a joint venture equally owned by Airex Energy, Groupe Rémabec, and SUEZ, operating Canada's first industrial-scale biochar plant in Port-Cartier, Québec. The facility was inaugurated on May 22, 2025 with an initial capacity of 10,000 tonnes of biochar per year from forest residues, expected to triple by 2026 and sequester ~75,000 tonnes CO2e annually at full capacity. Carbon credits are marketed via First Climate, with Microsoft having pre-purchased 36,000 credits.
+Carbonity (Carbonité) is a joint venture of Airex Energy, Groupe Rémabec and SUEZ that runs a biochar plant in Port-Cartier, Québec. It is the largest biochar plant in North America, according to its website. The plant turns residues from the neighbouring sawmill into biochar with Airex Energy's CarbonFX pyrolysis technology and is to reach 30,000 tonnes of biochar per year. The biochar is certified to the EBC standard and sold for agriculture and urban uses, and the company sells certified carbon credits on the voluntary market, with Microsoft named as a buyer of 36,000 credits.
 
 ![Carbonity website](/screenshots/carbonity.png)
 
@@ -37,15 +37,12 @@ Carbonity is a joint venture equally owned by Airex Energy, Groupe Rémabec, and
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://carbonity.ca/))
-- **2026-10-15** — Status Suspect → Active ([source](https://airex-energy.com/carbonity-plant/))
-- **2026-10-12** — News: Biochar Market Size, Share, Trends, Competitive Landscape, Regional Analysis and Forecast 2026–2035 ([source](https://www.marketbusinessinsights.com/biochar-market))
-- **2026-10-08** — News: Biochar Fertilizer Market to Reach USD 8.9 Billion by 2036, Australia - CAGR 17.0%, UK - CAGR… ([source](https://www.openpr.com/news/4655430/biochar-fertilizer-market-to-reach-usd-8-9-billion-by-2036))
-- **2026-05-22** — Status Moderate → Suspect ([source](https://airex-energy.com/carbonity-plant/))
-- **2026-05-01** — Status Active → Moderate ([source](https://airex-energy.com/carbonity-plant/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://airex-energy.com/inauguration-of-carbonity-canadas-largest-biochar-plant-a-concrete-solution-for-soil-regeneration-and-carbon-sequestration/))
-- **2026-04-19** — Status Active → Moderate ([source](https://airex-energy.com/carbonity-plant/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://carbonity.ca/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://airex-energy.com/inauguration-of-carbonity-canadas-largest-biochar-plant-a-concrete-solution-for-soil-regeneration-and-carbon-sequestration/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

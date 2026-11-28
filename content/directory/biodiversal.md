@@ -2,10 +2,10 @@
 title: "Biodiversal"
 layout: "single"
 type: "directory"
-description: "Trains smallholder Colombian coffee farmers to convert pruning and stumping biomass into biochar via artisanal pyrolysis kilns, applying the biochar as a soil amendment and issuing biochar carbon…"
+description: "Trains smallholder Colombian coffee farmers to convert pruning and stumping biomass into biochar via artisanal pyrolysis kilns, applying the biochar as a soil amendment and issuing biochar carbon removal credits."
 url: "/directory/biodiversal/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Biodiversal: biochar as a side business, Colombia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://biodiversal.com/"
@@ -22,8 +22,8 @@ company_country: "Colombia"
   <tr><th>Website</th><td><a href="https://biodiversal.com/" target="_blank" rel="noopener">https://biodiversal.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biodiversal/" target="_blank" rel="noopener">biodiversal</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-31)</small><br><small>Rests on a public mention on 2026-10-31. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
@@ -36,14 +36,18 @@ Biodiversal is a Colombian regenerative agriculture company founded in 2018 that
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://biodiversal.com/))
-- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://biodiversal.com/))
-- **2026-10-31** — News: Biodiversal: 2026 Q1: 6 clusters. 560 families. 72 production sites. From Pitalito (Huila) to… ([source](https://www.linkedin.com/company/biodiversal/#post-a2497b8e5fe9))
-- **2026-09-28** — News: Biodiversal: 2026 Q1: 6 clusters. 560 families. 72 production sites. From Pitalito (Huila) to… ([source](https://www.linkedin.com/company/biodiversal-biogrowth/#post-adc0b80d9dfe))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.biodiversal.com/en))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://biodiversal.com/en))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://biodiversal.com/))
+- **2026-11-28:** Method set to Smallholder kiln projects ([source](https://biodiversal.com/))
+- **2026-04-19:** Now listed as side business ([source](https://www.biodiversal.com/en))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://biodiversal.com/en))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-10-31:** Biodiversal: 2026 Q1: 6 clusters. 560 families. 72 production sites. From Pitalito (Huila) to ... ([source](https://www.linkedin.com/company/biodiversal/#post-a2497b8e5fe9))
 
 ---
 

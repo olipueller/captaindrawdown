@@ -2,10 +2,10 @@
 title: "GigaDAC"
 layout: "single"
 type: "directory"
-description: "Uses a proprietary liquid-spray airflow approach (instead of filters) that binds CO2 molecules and removes the spray from airflow, designed with aerospace engineering principles for low…"
+description: "Builds filter-less, spray-based direct air capture contactors for DAC developers and sells liquefied food-grade CO2 captured from the air."
 url: "/directory/gigadac/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "GigaDAC: direct air capture company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.gigadac.org/"
@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> GigaDAC's direct air capture contactors supplied to developers for deployments where the captured CO2 is stored durably, and any captured CO2 delivered to verified removal programs, count as carbon removal; its food-grade CO2 sold for beverages and greenhouse enrichment does not, because that carbon is released again.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Contactors used in deployments that store the captured CO2 durably, and captured CO2 delivered to removal programs with durable storage, count as carbon removal. Food-grade CO2 sold for beverages and greenhouses, and CO2 supplied as a feed for fuels, does not, because that carbon is released again.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
@@ -24,13 +24,13 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.gigadac.org/" target="_blank" rel="noopener">https://www.gigadac.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/gigadac/" target="_blank" rel="noopener">gigadac</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-31)</small><br><small>Rests on a public mention on 2026-08-31. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
 
-GigaDAC (legal name Victory Over Carbon Inc.) is a Houston-based direct air capture startup founded in 2022, spun out of Rice University and incubated at Greentown Labs Houston. The company is developing a spray-based DAC process using aerospace engineering principles, targeting costs below $90/ton, and was building a commercial-scale pilot for 2025. Backed by the NSF and Greentown Labs.
+GigaDAC (legal name Victory Over Carbon Inc.) is a Houston-based company that builds filter-less direct air capture contactors, in which air passes through an open chamber and meets a fine spray of liquid solvent. Its Alto contactor works with any liquid sorbent and is rated at 700 to 1,000 tons of CO2 per year per unit. The company also sells liquefied food-grade CO2 captured from the air to beverage and greenhouse buyers. The National Science Foundation funds its work, including a first commercial system that is being built in 2026, and the company plans first contactor deliveries to DAC customers in 2027, according to its website.
 
 ![GigaDAC website](/screenshots/gigadac.png)
 
@@ -38,19 +38,19 @@ GigaDAC (legal name Victory Over Carbon Inc.) is a Houston-based direct air capt
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.gigadac.org/))
-- **2026-11-28** — Method set to Liquid solvent ([source](https://www.gigadac.org/))
-- **2026-09-15** — Status Moderate → Active
-- **2026-08-31** — News: GigaDAC/Victory Over Carbon: 700–1,000 tons of CO2 removal per year, per system. Third-party… ([source](https://www.linkedin.com/company/gigadac/#post-7d69bb9e5d10))
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://greentownlabs.com/gigadac-successfully-operates-airflow-solution-for-direct-air-capture-geared-for-gigaton-scale/))
-- **2026-04-19** — Merged a duplicate entry: GigaDAC/Victory Over Carbon
-- **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://greentownlabs.com/gigadac-successfully-operates-airflow-solution-for-direct-air-capture-geared-for-gigaton-scale/))
-- **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://energycapitalhtx.com/gigadac-nsf-sbir-grant))
-- **2026-04-18** — Classified as DAC, supplier, 🟡 Moderate ([source](https://greentownlabs.com/gigadac-successfully-operates-airflow-solution-for-direct-air-capture-geared-for-gigaton-scale/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.gigadac.org/))
+- **2026-11-28:** Method set to Liquid solvent ([source](https://www.gigadac.org/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: GigaDAC/Victory Over Carbon
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as DAC, supplier ([source](https://greentownlabs.com/gigadac-successfully-operates-airflow-solution-for-direct-air-capture-geared-for-gigaton-scale/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-31:** GigaDAC/Victory Over Carbon: 700–1,000 tons of CO2 removal per year, per system. Third-party ... ([source](https://www.linkedin.com/company/gigadac/#post-7d69bb9e5d10))
 
 ---
 

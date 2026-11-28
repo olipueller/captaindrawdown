@@ -32,13 +32,14 @@ Cambridge Carbon Capture Ltd was a UK startup developing the CO2LOC process, a t
 
 ## History
 
-- **2026-11-28** — Marked as closed: According to a notice in The Gazette, the company entered creditors' voluntary liquidation on 3 June 2025, and KRE… ([source](https://www.thegazette.co.uk/notice/4900649/))
-- **2026-11-28** — Method set to Mineral carbonation process ([source](https://www.co2loc.com/))
-- **2026-05-01** — Status Likely Dead → Moderate
-- **2026-04-19** — Classified as Mineralization, supplier, 🔴 Likely Dead ([source](https://www.thegazette.co.uk/notice/4900649/))
-- **2026-04-19** — Status Likely Dead → Moderate
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Marked as closed: According to a notice in The Gazette, the company entered creditors' voluntary liquidation on 3 June 2025, and KRE Corporate Recovery Limited was appointed as liquidators ([source](https://www.thegazette.co.uk/notice/4900649/))
+- **2026-11-28:** Method set to Mineral carbonation process ([source](https://www.co2loc.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Mineralization, supplier ([source](https://www.thegazette.co.uk/notice/4900649/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

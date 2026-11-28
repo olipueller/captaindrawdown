@@ -2,10 +2,10 @@
 title: "Zero Carbon Systems"
 layout: "single"
 type: "directory"
-description: "Solid-sorbent direct air capture using Global Thermostat's monolith contactor with low-temperature vacuum adsorption, paired with Zero Carbon Systems' continuous-process large-scale engineering…"
+description: "Zero Carbon Systems develops continuous, all-electric direct air capture based on a proprietary solid sorbent from its acquisition of Global Thermostat."
 url: "/directory/zero-carbon-systems/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Zero Carbon Systems: direct air capture company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.zerocarbonsystems.com/"
@@ -22,14 +22,14 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.zerocarbonsystems.com/" target="_blank" rel="noopener">https://www.zerocarbonsystems.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/zero-carbon-systems/" target="_blank" rel="noopener">zero-carbon-systems</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 3 open roles on the cdrjobs board on 2026-11-28. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Zero Carbon Systems is a US-based direct air capture company that acquired Global Thermostat in May 2024, combining Global Thermostat's solid-sorbent DAC core technology with Zero Carbon Systems' engineering design. The company plans to own and operate a 2,500-ton per year demonstration plant in 2025-2026, a 50,000-ton commercial plant two years later, and a million-ton scale plant by around 2030. The firm is funded primarily by founder David Elenowitz's investment vehicle Zero Carbon Partners.
+Zero Carbon Systems is a US company developing direct air capture. Its process uses a proprietary solid sorbent to adsorb CO2 from air in a continuous, all-electric design with heat recovery, built for operation at megaton scale. In May 2024 it acquired Global Thermostat, whose sorbent technology forms the core of the design. The company aims to remove 500 million tons of CO2 per year by 2050, according to its website.
 
 ![Zero Carbon Systems website](/screenshots/zero-carbon-systems.png)
 
@@ -37,17 +37,16 @@ Zero Carbon Systems is a US-based direct air capture company that acquired Globa
 
 ## History
 
-- **2026-11-28** — Method set to Solid sorbent ([source](https://www.zerocarbonsystems.com/))
-- **2026-09-25** — News: 「ネガティブエミッション技術市場規模、成長と動向分析レポート 2026-2033年」の市場調査レポート出版・販売開始のご案内 | 株式会社SEMABIZのプレスリリース ([source](https://www.dreamnews.jp/press/0000363578))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.zerocarbonsystems.com/news))
-- **2026-04-19** — Merged a duplicate entry: Global Thermostat
-- **2026-04-19** — Classified as DAC, division, 🟡 Moderate ([source](https://www.prnewswire.com/news-releases/zero-carbon-systems-acquires-global-thermostat-and-its-best-in-class-technology-to-capture-carbon-dioxide-from-the-air-302153089.html))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Status Moderate → Active ([source](https://www.zerocarbonsystems.com/news))
-- **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.zerocarbonsystems.com/news))
-- **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.zerocarbonsystems.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Solid sorbent ([source](https://www.zerocarbonsystems.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as supplier ([source](https://www.zerocarbonsystems.com/news))
+- **2026-04-19:** Merged with a duplicate entry: Global Thermostat
+- **2026-04-19:** Now listed as division of a larger company ([source](https://www.prnewswire.com/news-releases/zero-carbon-systems-acquires-global-thermostat-and-its-best-in-class-technology-to-capture-carbon-dioxide-from-the-air-302153089.html))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Classified as DAC, supplier ([source](https://www.zerocarbonsystems.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

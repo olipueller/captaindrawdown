@@ -5,7 +5,7 @@ type: "directory"
 description: "Captures fermentation CO2 at its corn-ethanol plants and injects it into the Broom Creek saline formation in North Dakota for permanent geologic storage."
 url: "/directory/harvestone-low-carbon-partners/"
 pathway: "BECCS"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Harvestone Low Carbon Partners: BECCS as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_country: "United States"
@@ -18,8 +18,8 @@ company_country: "United States"
   <tr><th>Method</th><td>Fermentation CO2 with storage<br><small>Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/blue-flint-ethanol/">Blue Flint Ethanol</a>, <a href="/directory/iroquois-bio/">Iroquois Bio</a><br><small>Entries that belong together (owner and two plants); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/blue-flint-ethanol/">Blue Flint Ethanol</a>, <a href="/directory/iroquois-bio/">Iroquois Bio</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
@@ -30,10 +30,12 @@ Harvestone Low Carbon Partners was formed in 2022 by Harvestone Group and Energy
 
 ## History
 
-- **2026-11-28** — Method set to Fermentation CO2 with storage
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://www.agweek.com/agribusiness/as-carbon-pipeline-efforts-stall-company-eyes-trucking-the-gas-through-north-dakota))
-- **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/harvestonelcp/#post-63334eebea2f))
+### The entry
+
+- **2026-11-28:** Method set to Fermentation CO2 with storage
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as BECCS, side business ([source](https://www.agweek.com/agribusiness/as-carbon-pipeline-efforts-stall-company-eyes-trucking-the-gas-through-north-dakota))
+- **2026-11-16:** Added to the directory ([source](https://www.linkedin.com/company/harvestonelcp/#post-63334eebea2f))
 
 ---
 

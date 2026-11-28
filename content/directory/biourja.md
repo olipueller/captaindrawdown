@@ -2,16 +2,18 @@
 title: "BioUrja"
 layout: "single"
 type: "directory"
-description: "BioUrja wants to capture fermentation CO2 from its ethanol plant in Peoria, Illinois and send it to Lapis Carbon Solutions for permanent geologic storage."
+description: "BioUrja is a Houston commodity group that trades biofuels and produces ethanol and beverage and industrial alcohol through BioUrja Renewables."
 url: "/directory/biourja/"
 pathway: "BECCS"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "BioUrja: BECCS as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.biourja.com"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> None of BioUrja's current business is durable carbon removal. Only fermentation CO2 from its ethanol plants that is captured and stored underground would count, and the sources describe no such capture or storage in operation.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
@@ -20,12 +22,12 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.biourja.com" target="_blank" rel="noopener">https://www.biourja.com</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-BioUrja Group is a Houston-based company that trades energy and agricultural commodities. It runs ethanol production through BioUrja Renewables, including a plant in Peoria, Illinois. With Lapis Carbon Solutions, it is exploring a project to capture CO2 from the Peoria plant, truck it to a site nearby and inject it underground.
+BioUrja Group is a Houston, Texas company that supplies and trades physical commodities, including biofuels, industrial and beverage alcohols, grain, animal feed and metal alloy tubing. Its BioUrja Renewables unit distills alcohol for beverages and industrial products and makes fuel ethanol and corn oil used in renewable diesel, including at a plant in Peoria, Illinois. The group also owns and operates ethanol and natural gas liquids terminals in Port Allen and Port Barre, Louisiana.
 
 ![BioUrja website](/screenshots/biourja.png)
 
@@ -33,10 +35,12 @@ BioUrja Group is a Houston-based company that trades energy and agricultural com
 
 ## History
 
-- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://www.biourja.com))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://www.25newsnow.com/2026/10/31/peoria-county-residents-raise-concerns-over-proposed-carbon-storage-project/))
-- **2026-11-16** — Added to the directory ([source](https://www.25newsnow.com/2026/11/02/hundreds-gather-learn-about-proposed-co2-storage-project-peoria-county/))
+### The entry
+
+- **2026-11-28:** Method set to Fermentation CO2 with storage ([source](https://www.biourja.com))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as BECCS, side business ([source](https://www.25newsnow.com/2026/10/31/peoria-county-residents-raise-concerns-over-proposed-carbon-storage-project/))
+- **2026-11-16:** Added to the directory ([source](https://www.25newsnow.com/2026/11/02/hundreds-gather-learn-about-proposed-co2-storage-project-peoria-county/))
 
 ---
 

@@ -2,16 +2,18 @@
 title: "Indaver"
 layout: "single"
 type: "directory"
-description: "Plans to capture CO2 from its waste-to-energy incinerators, where part of the CO2 comes from biomass in the waste, and store it permanently (BECCS/BioCCS on waste)."
+description: "Indaver is a European waste-management company that recycles, incinerates waste for energy and treats hazardous waste across nine countries."
 url: "/directory/indaver/"
 pathway: "BECCS"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Indaver: BECCS as a side business, Belgium | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://indaver.com"
 company_country: "Belgium"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Waste treatment, energy recovery and the sale of liquid CO2 are not durable carbon removal. Only biogenic CO2 from its waste-to-energy plants that is captured and permanently stored would count, and its website describes no such storage.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
@@ -20,22 +22,24 @@ company_country: "Belgium"
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Website</th><td><a href="https://indaver.com" target="_blank" rel="noopener">https://indaver.com</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Indaver is a Belgian waste-management company that treats household and industrial waste in several European countries through recycling, energy recovery and hazardous-waste treatment. It is looking at carbon capture and storage at its waste-to-energy plants in the Antwerp port cluster, and the biogenic share of that CO2 would count as removal. CDR is an add-on to its main waste business.
+Indaver is a waste-management company with facilities and operations in Belgium, Germany, Ireland, the UK, the Netherlands, Italy, France, Spain and Portugal. It treats municipal, industrial and hazardous waste through materials recovery, recycling, waste-to-energy incineration and secure disposal. Its incinerators supply steam, hot water, green gas and electricity to its own processes and to neighbouring businesses and homes. Its products include liquid CO2, bottom ash granulates, compost, precious metals and green gas.
 
 
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://indaver.com))
-- **2026-11-28** — Method set to Waste-to-energy with CCS ([source](https://indaver.com))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://indaver.com/news/single/indaver-launches-groundbreaking-plastics2chemicals-installation-in-antwerp-first-recycled-raw-materials-leave-the-site-and-start-a-new-life))
-- **2026-11-16** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://indaver.com))
+- **2026-11-28:** Method set to Waste-to-energy with CCS ([source](https://indaver.com))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as BECCS, side business ([source](https://indaver.com/news/single/indaver-launches-groundbreaking-plastics2chemicals-installation-in-antwerp-first-recycled-raw-materials-leave-the-site-and-start-a-new-life))
+- **2026-11-16:** Added to the directory
 
 ---
 

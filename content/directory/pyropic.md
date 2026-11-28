@@ -2,10 +2,10 @@
 title: "Pyropic"
 layout: "single"
 type: "directory"
-description: "Pyropic designs and builds turn-key pyrolysis systems that convert agricultural residues (screened, dried, pelletized) into stable biochar, with syngas combusted for renewable energy."
+description: "Pyropic builds turn-key pyrolysis systems that turn agricultural residues into biochar for carbon removal and soil use, with the syngas burned for energy."
 url: "/directory/pyropic/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Pyropic: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://pyropic.com"
@@ -20,12 +20,12 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://pyropic.com" target="_blank" rel="noopener">https://pyropic.com</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Pyropic is a US-based pure-play biochar company that deploys integrated, turn-key pyrolysis systems for agricultural operators, converting crop residues into biochar for durable carbon dioxide removal while generating renewable energy from syngas. The company positions its technology as reducing hauling and spreading costs for farmers while producing CDR-grade biochar.
+Pyropic, Inc. is a US company that designs and builds integrated, turn-key pyrolysis systems for agricultural operations. Plant residues are screened, dried and pelletized, then heated in a nearly oxygen-free reactor to produce biochar and syngas, and the syngas is burned to generate renewable energy. The biochar is cooled and bagged in supersacks and is intended both as a soil amendment and for durable carbon dioxide removal.
 
 ![Pyropic website](/screenshots/pyropic.png)
 
@@ -33,11 +33,13 @@ Pyropic is a US-based pure-play biochar company that deploys integrated, turn-ke
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://pyropic.com))
-- **2026-11-28** — Method set to Biochar production ([source](https://pyropic.com))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://pyropic.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://pyropic.com))
+- **2026-11-28:** Method set to Biochar production ([source](https://pyropic.com))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://pyropic.com/))
+- **2026-04-19:** Added to the directory
 
 ---
 

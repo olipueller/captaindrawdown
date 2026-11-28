@@ -2,10 +2,10 @@
 title: "Limenet"
 layout: "single"
 type: "directory"
-description: "Reacts CO2 with hydrated lime and seawater in a reactor to produce an equilibrated calcium bicarbonate solution released to the ocean for long-duration CO2 storage and alkalinity enhancement."
+description: "Limenet makes carbon-free lime and stores CO2 in the sea as calcium bicarbonate, with a storage plant in Augusta, Sicily."
 url: "/directory/limenet/"
 pathway: "Ocean CDR"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Limenet: ocean CDR company, Italy | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://limenet.tech/en/"
@@ -23,13 +23,13 @@ company_country: "Italy"
   <tr><th>Website</th><td><a href="https://limenet.tech/en/" target="_blank" rel="noopener">https://limenet.tech/en/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/limenet-tech/" target="_blank" rel="noopener">limenet-tech</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-09)</small><br><small>Rests on a public mention on 2026-11-09. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Limenet is an Italian climate tech company operating an ocean alkalinity enhancement facility in Augusta, Sicily, where CO2 from a nearby biogas plant is combined with hydrated lime and seawater to form calcium bicarbonate discharged to the ocean. The plant has been operational since September 2023 (~800 tpa) with plans to scale, and the company received a Frontier prepurchase in 2025 for zero-carbon quicklime development and raised €7M in December 2025.
+Limenet is an Italian benefit company based in Lecco that stores CO2 in the sea as dissolved calcium bicarbonate. It heats limestone with renewable electricity to make lime, then reacts the CO2 released, seawater and half of the slaked lime into a bicarbonate solution with the same pH as seawater. The remaining lime is sold as carbon-free lime that can absorb CO2 from the air or store biogenic CO2 in the ocean. The company runs a storage plant in Augusta, Sicily, with a capacity of 800 tonnes of CO2 per year and a calcination prototype in Lecco, and states that its process is verified by a third party under ISO 14064-2.
 
 ![Limenet website](/screenshots/limenet.png)
 
@@ -37,17 +37,18 @@ Limenet is an Italian climate tech company operating an ocean alkalinity enhance
 
 ## History
 
-- **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://limenet.tech/en/))
-- **2026-11-09** — News: Limenet: On October 6, the OAE Data Commons officially went live, and Limenet is part of it.... ([source](https://www.linkedin.com/company/limenet-tech/#post-9aab59545724))
-- **2026-10-09** — News: Limenet: Limenet takes another step towards full technology validation. We have started the cons ([source](https://www.linkedin.com/company/limenet-tech/#post-d9543ef1e5a9))
-- **2026-09-04** — News: Limenet: How #sustainable are CO2 removal solutions when evaluated across their entire life cycle?… ([source](https://www.linkedin.com/company/limenet-tech/#post-02a4a9269a5e))
-- **2026-08-06** — News: Limenet: Limenet takes another step towards full technology validation. We have started the cons ([source](https://www.linkedin.com/company/limenet-tech/#post-a86e5d09c8a2))
-- **2026-07-30** — News: Limenet: How #sustainable are CO2 removal solutions when evaluated across their entire life cycle?… ([source](https://www.linkedin.com/company/limenet-tech/#post-852e0143900b))
-- **2026-07-23** — News: Limenet: Discover more about Limenet’s #calciner and why Fassa Bortolo decided to partner with us. ([source](https://www.linkedin.com/company/limenet-tech/#post-66d9cf28f433))
-- **2026-07-02** — News: Frontier Climate - Wikipedia ([source](https://en.wikipedia.org/wiki/Frontier_Climate))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://www.finsmes.com/2025/12/limenet-raises-e7m-in-funding.html))
-- **2026-04-18** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://www.finsmes.com/2025/12/limenet-raises-e7m-in-funding.html))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Ocean alkalinity enhancement ([source](https://limenet.tech/en/))
+- **2026-04-18:** Classified as Ocean CDR, supplier ([source](https://www.finsmes.com/2025/12/limenet-raises-e7m-in-funding.html))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-09:** Limenet: On October 6, the OAE Data Commons officially went live, and Limenet is part of it ... ([source](https://www.linkedin.com/company/limenet-tech/#post-9aab59545724))
+- **2026-10-09:** Limenet: Limenet takes another step towards full technology validation. We have started the ... ([source](https://www.linkedin.com/company/limenet-tech/#post-d9543ef1e5a9))
+- **2026-09-04:** Limenet: How #sustainable are CO2 removal solutions when evaluated across their entire life cycle? ... ([source](https://www.linkedin.com/company/limenet-tech/#post-02a4a9269a5e))
+- **2026-07-23:** Limenet: Discover more about Limenet’s #calciner and why Fassa Bortolo decided to partner with us ([source](https://www.linkedin.com/company/limenet-tech/#post-66d9cf28f433))
 
 ---
 

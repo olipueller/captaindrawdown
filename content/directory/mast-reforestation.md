@@ -2,10 +2,10 @@
 title: "Mast Reforestation"
 layout: "single"
 type: "directory"
-description: "Buries wildfire-killed trees in engineered anoxic underground chambers (Terrestrial Storage of Biomass) combined with post-wildfire reforestation, generating durable Puro.earth CORC credits."
+description: "Buries wildfire-killed trees in low-oxygen chambers for Puro.earth-certified carbon removal and uses the proceeds to replant burned forests."
 url: "/directory/mast-reforestation/"
 pathway: "Biomass Burial"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Mast Reforestation: biomass burial company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.mastreforest.com/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/mast-reforest/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biomass burial projects (MT1 and the planned OR1) count as durable carbon removal here. Reforestation, the Silvaseed and Cal Forest nurseries, and forest carbon credits such as those from the Henry Creek project in Oregon do not.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
@@ -22,14 +24,14 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.mastreforest.com/" target="_blank" rel="noopener">https://www.mastreforest.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/mast-reforest/" target="_blank" rel="noopener">mast-reforest</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2030-03-31 (registry read 2026-11-16) and 3 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2030-03-31)</small></td></tr>
 </table>
 
 ## About
 
-Mast Reforestation is a Seattle-based post-wildfire reforestation and CDR company that produces durable carbon removal credits via biomass burial of fire-killed trees. Its MT1 project in Montana delivered 4,277 Puro.earth-certified credits in January 2026 — the largest issuance to date under Puro's Terrestrial Storage of Biomass methodology — and sold out within six weeks to buyers including RBC, Bain, BMO, and CNaught. The company also operates Silvaseed and Cal Forest nurseries and plans to scale to 150,000 tonnes/year by 2030.
+Mast Reforestation is a Seattle-based public benefit corporation that buries fire-killed trees from wildfire sites in low-oxygen chambers on land and uses the carbon credit revenue to replant the burned areas. Its first site, Wood Preserve MT1 in Bighorn County, Montana, delivered 4,277 Puro.earth CORCs in the first quarter of 2026, with buyers including Royal Bank of Canada and CNaught. A second burial project, OR1 in Oregon, targets more than 60,000 tonnes of credits by the second quarter of 2028, according to its website. The company also runs reforestation projects and the Silvaseed and Cal Forest conifer nurseries.
 
 ![Mast Reforestation website](/screenshots/mast-reforestation.png)
 
@@ -48,17 +50,17 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biomass burial on land ([source](https://www.mastreforest.com/))
-- **2026-08-02** — News: Tau Carbon: Congratulations to Mast Reforestation on selling out MT1 in under six weeks. Bain… ([source](https://www.linkedin.com/company/tau-carbon/#post-1ba07a1544b4))
-- **2026-05-29** — News: #tocw #carbonremoval #netzero | Climeworks ([source](https://www.linkedin.com/feed/update/urn:li:share:7465750358603264000/))
-- **2026-05-22** — News: EFM, Anew Climate And Mast Reforestation Issue Verified Credits From Henry Creek Project ([source](https://carbonherald.com/efm-anew-climate-and-mast-reforestation-issue-verified-credits-from-henry-creek-project/?utm_source=rss&utm_medium=rss&utm_campaign=efm-anew-climate-and-mast-reforestation-issue-verified-credits-from-henry-creek-project))
-- **2026-05-15** — News: TOCW Flagship Event - Carbon Solutions: Canada’s Competitive Edge · Luma ([source](https://luma.com/cpz1cjy8?tk=J9B3Hx))
-- **2026-05-01** — Status Moderate → Active ([source](https://www.prnewswire.com/news-releases/mast-reforestation-sells-and-delivers-market-first-biomass-burial-credits-to-royal-bank-of-canada-cnaught-and-others-302673476.html))
-- **2026-05-01** — Status Active → Moderate ([source](https://www.prnewswire.com/news-releases/mast-reforestation-sells-and-delivers-market-first-biomass-burial-credits-to-royal-bank-of-canada-cnaught-and-others-302673476.html))
-- **2026-04-19** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://www.mastreforest.com/insights/mast-sells-and-delivers))
-- **2026-04-19** — Status Active → Moderate ([source](https://www.prnewswire.com/news-releases/mast-reforestation-sells-and-delivers-market-first-biomass-burial-credits-to-royal-bank-of-canada-cnaught-and-others-302673476.html))
-- **2026-04-18** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://www.prnewswire.com/news-releases/mast-reforestation-sells-out-mt1-biomass-burial-credits-with-bain--company-and-bmo-joining-as-buyers-302742040.html))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biomass burial on land ([source](https://www.mastreforest.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biomass Burial, supplier ([source](https://www.prnewswire.com/news-releases/mast-reforestation-sells-out-mt1-biomass-burial-credits-with-bain--company-and-bmo-joining-as-buyers-302742040.html))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-02:** Tau Carbon: Congratulations to Mast Reforestation on selling out MT1 in under six weeks. Bain ... ([source](https://www.linkedin.com/company/tau-carbon/#post-1ba07a1544b4))
+- **2026-05-22:** EFM, Anew Climate And Mast Reforestation Issue Verified Credits From Henry Creek Project ([source](https://carbonherald.com/efm-anew-climate-and-mast-reforestation-issue-verified-credits-from-henry-creek-project/))
 
 ---
 

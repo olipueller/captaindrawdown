@@ -5,7 +5,7 @@ type: "directory"
 description: "VCM consultancy and methodology-development firm that supported carbon-removal project developers with certification, financing and credit trading."
 url: "/directory/zerocertified/"
 pathway: "CDR in general"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "ZEROCertified: carbon removal services across pathways, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://zerocertified.com/"
@@ -20,7 +20,7 @@ company_country: "Netherlands"
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://zerocertified.com/" target="_blank" rel="noopener">https://zerocertified.com/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -33,12 +33,14 @@ ZEROCertified was a Netherlands-based voluntary carbon market consultancy and me
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://zerocertified.com/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Advisory and project development ([source](https://zerocertified.com/))
-- **2026-04-19** — Status Likely Dead → Moderate
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🔴 Likely Dead ([source](https://zerocertified.com/))
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://zerocertified.com/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Advisory and project development ([source](https://zerocertified.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://zerocertified.com/))
+- **2026-04-19:** Added to the directory
 
 ---
 

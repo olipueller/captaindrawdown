@@ -2,10 +2,10 @@
 title: "Pratt Energy"
 layout: "single"
 type: "directory"
-description: "Corn/milo fuel ethanol plant pursuing an EPA Class VI injection well to sequester biogenic fermentation CO2 underground."
+description: "Kansas corn and milo ethanol plant that has applied for an EPA Class VI well to store its fermentation CO2 underground."
 url: "/directory/pratt-energy/"
 pathway: "BECCS"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Pratt Energy: BECCS as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://prattenergy.com/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/pratt-energy-llc/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biogenic fermentation CO2 that is injected and permanently stored would count as carbon removal. The ethanol itself is burned as transportation fuel and is not removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
@@ -22,13 +24,13 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://prattenergy.com/" target="_blank" rel="noopener">https://prattenergy.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/pratt-energy-llc/" target="_blank" rel="noopener">pratt-energy-llc</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-05)</small><br><small>Rests on a public mention on 2026-10-05. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Pratt Energy, LLC operates a corn and milo fuel ethanol plant in Pratt, Kansas. In late 2023 it filed an EPA Class VI application to build a CO2 sequestration well to store biogenic CO2 from ethanol fermentation, though as of late 2025 the first Kansas Class VI permit went to PureField, not Pratt. Ethanol production remains its primary business; CCS is an adjacent add-on tied to 45Q/low-carbon-fuel incentives.
+Pratt Energy is a fuel ethanol producer in Pratt, Kansas, that ferments regionally grown corn and milo into ethanol and sells distillers grains as co-products. The plant has run since 2013, and Calgren in Pixley, California, is its sister facility. In 2023 the company applied to the US EPA for a Class VI permit to inject biogenic CO2 from fermentation into a sequestration well. No CO2 storage is in operation yet.
 
 ![Pratt Energy website](/screenshots/pratt-energy.png)
 
@@ -36,13 +38,17 @@ Pratt Energy, LLC operates a corn and milo fuel ethanol plant in Pratt, Kansas. 
 
 ## History
 
-- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://prattenergy.com/))
-- **2026-10-05** — News: Antora and Pratt Energy announce nearly 6 GWh thermal battery project to deliver affordable energy… ([source](https://ethanolproducer.com/articles/antora-and-pratt-energy-announce-nearly-6-gwh-thermal-battery-project-to-deliver-affordable-energy-and-strengthen-kansas-economy))
-- **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://prattenergy.com/))
-- **2026-04-19** — Status Suspect → Active ([source](https://carbonherald.com/two-ethanol-firms-seek-permission-for-carbon-sequestration-projects-in-kansas/))
-- **2026-04-19** — Classified as BECCS, supplier, 🟠 Suspect ([source](https://www.kcur.org/news/2024-02-20/these-ethanol-plants-want-to-bury-co2-in-kansas-to-cut-their-carbon-footprints))
-- **2026-04-19** — Classified as BECCS, supplier, 🟠 Suspect ([source](https://prattenergy.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Fermentation CO2 with storage ([source](https://prattenergy.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://prattenergy.com/))
+- **2026-04-19:** Classified as BECCS, supplier ([source](https://prattenergy.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-10-05:** Antora and Pratt Energy announce nearly 6 GWh thermal battery project to deliver affordable energy ... ([source](https://ethanolproducer.com/articles/antora-and-pratt-energy-announce-nearly-6-gwh-thermal-battery-project-to-deliver-affordable-energy-and-strengthen-kansas-economy))
 
 ---
 

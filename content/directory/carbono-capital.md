@@ -2,10 +2,10 @@
 title: "Carbono Capital"
 layout: "single"
 type: "directory"
-description: "Operates off-grid pyrolysis kilns at 400–600°C producing high-carbon, low H/C biochar from agricultural biomass for soil application."
+description: "Chilean company that makes biochar from biomass through gasification and applies it to soil to store carbon."
 url: "/directory/carbono-capital/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbono Capital: biochar company, Chile | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbono.capital/"
@@ -20,13 +20,13 @@ company_country: "Chile"
   <tr><th>Country</th><td>Chile</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbono.capital/" target="_blank" rel="noopener">https://www.carbono.capital/</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-01-22)</small><br><small>Rests on a dated post on its website of 2026-01-22. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Isometric</td></tr>
 </table>
 
 ## About
 
-Carbono Capital SpA is a Chile-based biochar producer that uses off-grid kilns to pyrolyze waste biomass into biochar, which is blended with compost and applied to family-owned agricultural land. The project is listed on the Isometric registry, with the first kiln unit launching in 2025 and five more planned for 2026, targeting ~3,110 tonnes of biochar and up to ~8,806 removal credits annually.
+Carbono Capital SpA is a biochar producer in Chile. It uses gasification to turn biomass into a combustible gas and a carbon-rich char, and the char is used as biochar to store carbon in soil. The company has a biochar project listed on the Isometric registry.
 
 ![Carbono Capital website](/screenshots/carbono-capital.png)
 
@@ -42,14 +42,12 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Status: Suspect → Active. Rests on a dated post on its website of 2026-01-22.
-- **2026-11-28** — Method set to Biochar production ([source](https://www.carbono.capital/))
-- **2026-08-15** — Status Moderate → Suspect ([source](https://www.carbono.capital/))
-- **2026-05-01** — Status Active → Moderate ([source](https://www.carbono.capital/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://registry.isometric.com/supplier/spl_1K1T6MQR51S0VENF))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://registry.isometric.com/supplier/spl_1K1T6MQR51S0VENF))
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.carbono.capital/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.carbono.capital/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Suspect → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.carbono.capital/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

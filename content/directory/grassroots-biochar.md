@@ -5,7 +5,7 @@ type: "directory"
 description: "Kon-Tiki flame-curtain pyrolysis of biomass producing EBC-certified biochar for Swedish agriculture, horticulture, and soil management."
 url: "/directory/grassroots-biochar/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Grassroots Biochar: biochar company, Sweden | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://grassrootsbiochar.nu/"
@@ -22,8 +22,8 @@ company_country: "Sweden"
   <tr><th>Website</th><td><a href="https://grassrootsbiochar.nu/" target="_blank" rel="noopener">https://grassrootsbiochar.nu/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/grassroots-biochar-ab/" target="_blank" rel="noopener">grassroots-biochar-ab</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,14 +36,12 @@ Grassroots Biochar AB is a small Swedish biochar producer based on Öland/Kalmar
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Biochar production ([source](https://grassrootsbiochar.nu/))
-- **2026-07-15** — Status Suspect → Likely Dead ([source](https://biochartoday.com/blog/context-is-everything-lessons-from-small-scale-biochar-production/))
-- **2026-05-01** — Status Moderate → Suspect ([source](https://biochartoday.com/blog/context-is-everything-lessons-from-small-scale-biochar-production/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://grassrootsbiochar.nu/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://grassrootsbiochar.nu/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://grassrootsbiochar.nu/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://grassrootsbiochar.nu/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://grassrootsbiochar.nu/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

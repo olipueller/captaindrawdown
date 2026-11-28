@@ -2,10 +2,10 @@
 title: "Carbon Cell"
 layout: "single"
 type: "directory"
-description: "Combines biochar with natural bio-based polymers to make an expandable, compostable rigid foam that replaces expanded polystyrene in packaging and insulation, locking biochar carbon into durable…"
+description: "Combines biochar with natural bio-based polymers to make an expandable, compostable rigid foam that replaces expanded polystyrene in packaging and insulation, locking biochar carbon into durable products."
 url: "/directory/carbon-cell/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbon Cell: biochar company, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carboncell.co/"
@@ -23,8 +23,8 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://www.carboncell.co/" target="_blank" rel="noopener">https://www.carboncell.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-cell/" target="_blank" rel="noopener">carbon-cell</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2025-12-03)</small><br><small>Rests on news about the company of 2025-12-03. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,14 +37,14 @@ Carbon Cell is a London-based materials startup founded in 2023 by Imperial Coll
 
 ## History
 
-- **2026-11-28** — Focus changed from ecosystem to supplier: the company is a supplier by its method (Biochar in materials)
-- **2026-11-28** — Method changed from Biochar products to Biochar in materials; Role is now supplier ([source](https://www.carboncell.co/technology))
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Biochar products)
-- **2026-11-28** — Method set to Biochar products ([source](https://www.carboncell.co/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.imperial.ac.uk/news/263993/carbon-cell-raises-12m-scale-carbon/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.carboncell.co/technology))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.imperial.ac.uk/news/263993/carbon-cell-raises-12m-scale-carbon/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Now listed as supplier: the company is a supplier by its method (Biochar in materials)
+- **2026-11-28:** Method changed from Biochar products to Biochar in materials; Role is now supplier ([source](https://www.carboncell.co/technology))
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Biochar products)
+- **2026-11-28:** Method set to Biochar products ([source](https://www.carboncell.co/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.imperial.ac.uk/news/263993/carbon-cell-raises-12m-scale-carbon/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

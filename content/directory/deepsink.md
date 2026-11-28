@@ -2,10 +2,10 @@
 title: "Deepsink"
 layout: "single"
 type: "directory"
-description: "Fractional commercial/sales service for engineered CDR project developers, acting as an outsourced offtake/business-development function rather than performing removals."
+description: "Deepsink provides outsourced sales and commercialisation services that help engineered carbon removal developers reach buyers."
 url: "/directory/deepsink/"
 pathway: "CDR in general"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Deepsink: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://deepsink.co.uk/"
@@ -22,13 +22,13 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://deepsink.co.uk/" target="_blank" rel="noopener">https://deepsink.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/deepsink/" target="_blank" rel="noopener">deepsink</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
 
-Deepsink is a UK-based fractional sales and commercialization service for engineered carbon dioxide removal projects, helping CDR developers connect with buyers and market makers. The team (co-founder Oliver Erb, partnerships lead Oliver Grogono) was active in 2025, including attending DeCarbon Tokyo 2025. The operating domain is deepsink.co.uk (not deepsink.com).
+Deepsink is a UK-based company that offers commercialisation and fractional sales services to developers of engineered carbon dioxide removal projects. It works as an outsourced sales and business development function, helping project developers connect with credit buyers and market makers. Deepsink does not carry out removals itself.
 
 ![Deepsink website](/screenshots/deepsink.png)
 
@@ -36,12 +36,13 @@ Deepsink is a UK-based fractional sales and commercialization service for engine
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Marketplace and broker ([source](https://deepsink.co.uk/))
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://deepsink.co.uk/about))
-- **2026-04-18** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://deepsink.co.uk/about))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Marketplace and broker ([source](https://deepsink.co.uk/))
+- **2026-11-28:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Enabling Tech, enabling company ([source](https://deepsink.co.uk/about))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

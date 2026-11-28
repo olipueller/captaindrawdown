@@ -2,10 +2,10 @@
 title: "Ceal"
 layout: "single"
 type: "directory"
-description: "Electrochemical cell installed on seawater-cooled power plants that applies a gentle current to crystallize dissolved calcium and carbon as calcium carbonate (PCC), simultaneously preventing scale…"
+description: "Electrochemical cell installed on seawater-cooled power plants that applies a gentle current to crystallize dissolved calcium and carbon as calcium carbonate (PCC), simultaneously preventing scale and sequestering CO2."
 url: "/directory/ceal/"
 pathway: "Mineralization"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Ceal: mineralization company, Israel | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://ceal.earth/"
@@ -23,8 +23,8 @@ company_country: "Israel"
   <tr><th>Website</th><td><a href="https://ceal.earth/" target="_blank" rel="noopener">https://ceal.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ceal-minerals/" target="_blank" rel="noopener">ceal-minerals</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,14 +37,16 @@ Ceal (Ceal Minerals) is an Israeli climate-tech startup founded in April 2024, s
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://ceal.earth/))
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://ceal.earth/))
-- **2026-04-19** — Merged a duplicate entry: Ceal Minerals Ltd
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://ceal.earth/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Carbonation of waste and tailings ([source](https://ceal.earth/))
+- **2026-11-28:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company ([the rule](/data/companies/#status))
+- **2026-04-19:** Pathway changed from Ocean CDR to Mineralization ([source](https://ceal.earth/))
+- **2026-04-19:** Merged with a duplicate entry: Ceal Minerals Ltd
+- **2026-04-19:** Pathway changed from Mineralization to Ocean CDR ([source](https://ceal.earth/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Classified as Mineralization, supplier ([source](https://ceal.earth/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

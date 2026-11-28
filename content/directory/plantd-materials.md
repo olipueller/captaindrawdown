@@ -5,7 +5,7 @@ type: "directory"
 description: "Converts farm-grown Arundo donax grass into durable structural panels that lock biogenic CO2 into the walls and roofs of long-lived buildings as a wood-panel replacement."
 url: "/directory/plantd-materials/"
 pathway: "Biomass Burial"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Plantd Materials: biomass burial company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.plantdmaterials.com/"
@@ -22,9 +22,9 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.plantdmaterials.com/" target="_blank" rel="noopener">https://www.plantdmaterials.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/plantdmaterials/" target="_blank" rel="noopener">plantdmaterials</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 10 open roles on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>10 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,14 +37,18 @@ Plantd is an Oxford, North Carolina-based company founded in 2021 that cultivate
 
 ## History
 
-- **2026-11-28** — Method set to Biomass in building materials ([source](https://www.plantdmaterials.com/))
-- **2026-11-08** — News: Plantd Materials: Plantd is proud to be among the biochar producers partnering with American... ([source](https://www.linkedin.com/company/plantdmaterials/#post-11ec8af4f722))
-- **2026-09-03** — News: Plantd Materials: Today, Plantd is expanding beyond structural building panels with the launch of… ([source](https://www.linkedin.com/company/plantdmaterials/#post-62837e807e09))
-- **2026-08-20** — News: Plantd Materials: Plantd built a fully electric production line that turns fast-growing grass into… ([source](https://www.linkedin.com/company/plantdmaterials/#post-4fac16a1e079))
-- **2026-07-22** — News: Plantd Materials: Eight townhomes in #Charlotte will be a proof point for strategic relationships… ([source](https://www.linkedin.com/company/plantdmaterials/#post-4ad9357a19f9))
-- **2026-04-19** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://www.plantdmaterials.com/))
-- **2026-04-19** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://www.ncbiotech.org/news/plantd-raises-22m-develop-green-building-materials))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biomass in building materials ([source](https://www.plantdmaterials.com/))
+- **2026-04-19:** Classified as Biomass Burial, supplier ([source](https://www.ncbiotech.org/news/plantd-raises-22m-develop-green-building-materials))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-08:** Plantd Materials: Plantd is proud to be among the biochar producers partnering with American ... ([source](https://www.linkedin.com/company/plantdmaterials/#post-11ec8af4f722))
+- **2026-09-03:** Plantd Materials: Today, Plantd is expanding beyond structural building panels with the launch of ... ([source](https://www.linkedin.com/company/plantdmaterials/#post-62837e807e09))
+- **2026-08-20:** Plantd Materials: Plantd built a fully electric production line that turns fast-growing grass into ... ([source](https://www.linkedin.com/company/plantdmaterials/#post-4fac16a1e079))
+- **2026-07-22:** Plantd Materials: Eight townhomes in #Charlotte will be a proof point for strategic relationships ... ([source](https://www.linkedin.com/company/plantdmaterials/#post-4ad9357a19f9))
 
 ---
 

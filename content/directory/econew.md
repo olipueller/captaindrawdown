@@ -2,10 +2,10 @@
 title: "Econew"
 layout: "single"
 type: "directory"
-description: "Continuous slow pyrolysis of FSC/PEFC-certified eucalyptus residues into biochar, alongside the company's core hardwood charcoal briquette manufacturing."
+description: "Brazilian maker of eucalyptus charcoal briquettes that also produces biochar from certified eucalyptus residues for carbon removal credits."
 url: "/directory/econew/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Econew: biochar as a side business, Brazil | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://econew.net"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/econew/"
 company_country: "Brazil"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar that is stored durably counts as carbon removal. The charcoal briquettes, which are the main product, are burned as fuel and do not.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -22,13 +24,13 @@ company_country: "Brazil"
   <tr><th>Website</th><td><a href="https://econew.net" target="_blank" rel="noopener">https://econew.net</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/econew/" target="_blank" rel="noopener">econew</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-01)</small><br><small>Rests on a public mention on 2026-08-01. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Econew is a Brazilian bioenergy company in northern Minas Gerais whose core business is producing hardwood charcoal briquettes from eucalyptus for industrial heating, grilling and steam boilers. In late 2024 it installed a large continuous pyrolysis reactor to add biochar as an adjacent climate-positive product line, and has passed a preliminary Puro.earth assessment toward issuing CORCs. Biochar is a side activity alongside the established briquette business.
+Econew is a bioenergy company in Várzea da Palma, in northern Minas Gerais, Brazil, that makes eucalyptus charcoal briquettes for industrial heating, power generation, drying and barbecue. It also produces biochar by continuous pyrolysis of FSC-certified eucalyptus residues and plans to sell carbon removal credits from it. In October 2025 it completed a preliminary assessment with Puro.earth, according to its website. The company holds FSC certification and has a commercial office in Miami.
 
 ![Econew website](/screenshots/econew.png)
 
@@ -36,13 +38,16 @@ Econew is a Brazilian bioenergy company in northern Minas Gerais whose core busi
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://econew.net))
-- **2026-08-01** — News: Econew: Uma nova era de sustentabilidade começa em Várzea da Palma! Temos o prazer de anunciar… ([source](https://www.linkedin.com/company/econew/#post-fd72061cdec2))
-- **2026-07-25** — News: Econew: Uma nova era de sustentabilidade comeÃ§a em VÃ¡rzea da Palma! ð±ð¥ Temos o prazer de… ([source](https://www.linkedin.com/company/econew/#post-ecb9661121e2))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://econew.net/en/about-us/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://econew.net/en/carbon-credits/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://econew.net/en/carbon-credits/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://econew.net))
+- **2026-04-19:** Now listed as side business ([source](https://econew.net/en/about-us/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://econew.net/en/carbon-credits/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-01:** Econew: Uma nova era de sustentabilidade começa em Várzea da Palma! Temos o prazer de anunciar ... ([source](https://www.linkedin.com/company/econew/#post-fd72061cdec2))
 
 ---
 

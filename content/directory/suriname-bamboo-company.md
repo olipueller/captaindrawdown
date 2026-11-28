@@ -5,7 +5,7 @@ type: "directory"
 description: "Turns residues from growing and processing Guadua bamboo into biochar at a pilot site in Suriname."
 url: "/directory/suriname-bamboo-company/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Suriname Bamboo Company: biochar division, Suriname | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.surinamebamboocompany.com/"
@@ -22,7 +22,7 @@ company_country: "Suriname"
   <tr><th>Country</th><td>Suriname</td></tr>
   <tr><th>Website</th><td><a href="https://www.surinamebamboocompany.com/" target="_blank" rel="noopener">https://www.surinamebamboocompany.com/</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on news about the company of 2026-11-28. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>division of a larger company</td></tr>
+  <tr><th>Carbon removal is</th><td>a division of a larger company</td></tr>
 </table>
 
 ## About
@@ -33,8 +33,9 @@ Suriname Bamboo Company (SUBACO) grows Guadua bamboo on degraded land in Surinam
 
 ## History
 
-- **2026-11-28** — Status: not set → Active. Rests on news about the company of 2026-11-28.
-- **2026-11-28** — Added to the directory: press release of 28 November 2026 on joining Puro.earth (first production facility registered on 23 November 2026… ([source](https://www.surinamebamboocompany.com/press.html))
+### The entry
+
+- **2026-11-28:** Added to the directory: press release of 28 November 2026 on joining Puro.earth (first production facility registered on 23 November 2026, not yet certified); entry confirmed on the company's own website ([source](https://www.surinamebamboocompany.com/press.html))
 
 ---
 

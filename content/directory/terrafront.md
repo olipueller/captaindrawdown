@@ -2,10 +2,10 @@
 title: "Terrafront"
 layout: "single"
 type: "directory"
-description: "Develops biochar production from agricultural residues plus agroforestry/reforestation projects with smallholder farmers in India and Africa, integrating dMRV, IoT and remote sensing."
+description: "Develops biochar projects from crop residues with smallholder farmers in India, plus agroforestry and regenerative farming programs in South Asia and Africa."
 url: "/directory/terrafront/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Terrafront: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://terrafront.com/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/terrafrontventures/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the Terrachar biochar program counts as durable carbon removal here. The Terraroots agroforestry and reforestation projects and the TerraRevive regenerative agriculture program are nature-based and do not count.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -22,13 +24,13 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://terrafront.com/" target="_blank" rel="noopener">https://terrafront.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/terrafrontventures/" target="_blank" rel="noopener">terrafrontventures</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
 
-Terrafront Ventures develops carbon removal infrastructure in South Asia and Africa through three programs: Terrachar (biochar from agricultural residues), Terraroots (agroforestry/reforestation under Verra VM47 and Gold Standard ARR), and TerraRevive (regenerative agriculture). They partner with Carboneers on biochar projects with rice, cotton and maize farmers in Indian regions including Odisha, Assam, and Nagaland, and joined Carbon Standards International's Global Artisan C-Sink as a dMRV provider in 2025.
+Terrafront Ventures develops carbon removal projects with smallholder farmers in South Asia and Africa and lists offices in Dubai, New York, Palo Alto and Delhi. Its Terrachar program makes biochar from agricultural residues, working with Carboneers and with rice, cotton and maize farmers in the Indian states of Odisha, Assam and Nagaland. It also runs Terraroots, an agroforestry and reforestation program under Verra VM47 and Gold Standard ARR, and TerraRevive, a regenerative agriculture program. Projects are monitored with its own TerraConnect platform, and in 2025 it joined Carbon Standards International's Global Artisan C-Sink as a digital monitoring (dMRV) provider.
 
 ![Terrafront website](/screenshots/terrafront.png)
 
@@ -36,19 +38,14 @@ Terrafront Ventures develops carbon removal infrastructure in South Asia and Afr
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://terrafront.com/))
-- **2026-09-15** — Status Likely Dead → Active ([source](https://climateimpactx.com/perspectives/biochar-unlocked-a-buyers-roadmap-to-high-integrity-carbon-removal-credits/))
-- **2026-08-15** — Status Suspect → Likely Dead ([source](https://climateimpactx.com/perspectives/biochar-unlocked-a-buyers-roadmap-to-high-integrity-carbon-removal-credits/))
-- **2026-05-01** — Status Active → Suspect ([source](https://climateimpactx.com/perspectives/biochar-unlocked-a-buyers-roadmap-to-high-integrity-carbon-removal-credits/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://terrafront.com/))
-- **2026-04-19** — Merged a duplicate entry: Terrafront Ventures
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Status Active → Suspect ([source](https://climateimpactx.com/perspectives/biochar-unlocked-a-buyers-roadmap-to-high-integrity-carbon-removal-credits/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://terrafront.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Smallholder kiln projects ([source](https://terrafront.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Terrafront Ventures
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://terrafront.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

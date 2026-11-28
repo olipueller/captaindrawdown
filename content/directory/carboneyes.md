@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolysis of waste sugarcane bagasse into biochar, applied to smallholder farmers' soils for durable carbon storage."
 url: "/directory/carboneyes/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carboneyes: biochar company, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carboneyes.co/"
@@ -22,8 +22,8 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://www.carboneyes.co/" target="_blank" rel="noopener">https://www.carboneyes.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carboneyesltd/" target="_blank" rel="noopener">carboneyesltd</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-07-27)</small><br><small>Rests on a public mention on 2026-07-27 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Isometric</td></tr>
 </table>
 
@@ -45,16 +45,16 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Status: Suspect → Active. Rests on a public mention on 2026-07-27 and 1 more dated sign.
-- **2026-11-28** — Method set to Biochar production ([source](https://www.carboneyes.co/))
-- **2026-11-15** — Status Active → Suspect ([source](https://linkedin.com/posts/isometric-hq_meet-carboneyesa-new-isometric-supplier-activity-7428007228860772352-DNca))
-- **2026-08-15** — Status Moderate → Active ([source](https://linkedin.com/posts/isometric-hq_meet-carboneyesa-new-isometric-supplier-activity-7428007228860772352-DNca))
-- **2026-07-27** — News: Carboneyes: Meet Carboneyes —a new Isometric supplier working to remove over 500,000 tonnes of… ([source](https://www.linkedin.com/company/carboneyesltd/#post-bc54706b80ec))
-- **2026-05-01** — Status Active → Moderate ([source](https://linkedin.com/posts/isometric-hq_meet-carboneyesa-new-isometric-supplier-activity-7428007228860772352-DNca))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.carboneyes.co/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.carboneyes.co/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.carboneyes.co/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.carboneyes.co/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Suspect → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.carboneyes.co/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-07-27:** Carboneyes: Meet Carboneyes , a new Isometric supplier working to remove over 500,000 tonnes of ... ([source](https://www.linkedin.com/company/carboneyesltd/#post-bc54706b80ec))
 
 ---
 

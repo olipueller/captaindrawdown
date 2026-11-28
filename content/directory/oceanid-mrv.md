@@ -5,7 +5,7 @@ type: "directory"
 description: "MRV methodology, verification, and carbon accounting services for marine CDR suppliers (ocean alkalinity enhancement, kelp sink, coastal enhanced weathering)."
 url: "/directory/oceanid-mrv/"
 pathway: "Ocean CDR"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Oceanid MRV: ocean CDR services, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.oceanidmrv.com/"
@@ -20,7 +20,7 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.oceanidmrv.com/" target="_blank" rel="noopener">https://www.oceanidmrv.com/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Works for</th><td>companies on the ocean CDR pathway</td></tr>
 </table>
 
 ## About
@@ -33,12 +33,14 @@ Oceanid MRV (Oceanid Climate and Carbon Solutions) is a US-based public benefit 
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.oceanidmrv.com/))
-- **2026-11-28** — Pathway changed from Enabling Tech to Ocean CDR; Method set to Services and field building ([source](https://www.oceanidmrv.com/))
-- **2026-04-19** — Status Suspect → Moderate
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟠 Suspect ([source](https://www.oceanidmrv.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.oceanidmrv.com/))
+- **2026-11-28:** Pathway changed from Enabling Tech to Ocean CDR; Method set to Services and field building ([source](https://www.oceanidmrv.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.oceanidmrv.com/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

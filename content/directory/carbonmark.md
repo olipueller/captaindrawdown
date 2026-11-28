@@ -2,10 +2,10 @@
 title: "Carbonmark"
 layout: "single"
 type: "directory"
-description: "Blockchain-based open marketplace and API for issuing, buying, selling, and retiring carbon credits, including a Carbonmark Direct on-chain issuance pathway for novel CDR methodologies (DAC, BECCS…"
+description: "Blockchain-based open marketplace and API for issuing, buying, selling, and retiring carbon credits, including a Carbonmark Direct on-chain issuance pathway for novel CDR methodologies (DAC, BECCS, ERW, OAE)."
 url: "/directory/carbonmark/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbonmark: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonmark.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.carbonmark.com/" target="_blank" rel="noopener">https://www.carbonmark.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonmarkcom/" target="_blank" rel="noopener">carbonmarkcom</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-24)</small><br><small>Rests on a post dated 2026-11-24 on its website and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -36,18 +36,22 @@ Carbonmark is a global carbon credits marketplace that connects project develope
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.carbonmark.com/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.carbonmark.com/))
-- **2026-10-19** — News: Carbonmark: Carbonmark and EcoRegistry are now connected. Credits certified under the Cercarbono… ([source](https://www.linkedin.com/company/carbonmarkcom/#post-82e025ba879d))
-- **2026-08-22** — News: Carbonmark: Software tools, and their friendly AI agent counterparts, can now retire carbon credits ([source](https://www.linkedin.com/company/carbonmarkcom/#post-d6b1b7c1c6e8))
-- **2026-07-24** — News: Carbonmark: AI agents just learned how to pay. One of the first real things they can buy? Verified… ([source](https://www.linkedin.com/company/carbonmarkcom/#post-9ebd71bdced4))
-- **2026-05-14** — News: Carbonmark's API for Key Processes Automation ([source](https://www.carbonmark.com/api-and-integrations))
-- **2026-05-01** — Status Moderate → Active
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.carbonmark.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.carbonmark.com/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Marketplace and broker ([source](https://www.carbonmark.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.carbonmark.com/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-10-19:** Carbonmark: Carbonmark and EcoRegistry are now connected. Credits certified under the Cercarbono ... ([source](https://www.linkedin.com/company/carbonmarkcom/#post-82e025ba879d))
+- **2026-08-22:** Carbonmark: Software tools, and their friendly AI agent counterparts, can now retire carbon ... ([source](https://www.linkedin.com/company/carbonmarkcom/#post-d6b1b7c1c6e8))
+- **2026-07-24:** Carbonmark: AI agents just learned how to pay. One of the first real things they can buy? Verified ... ([source](https://www.linkedin.com/company/carbonmarkcom/#post-9ebd71bdced4))
+- **2026-05-14:** Carbonmark's API for Key Processes Automation ([source](https://www.carbonmark.com/api-and-integrations))
 
 ---
 

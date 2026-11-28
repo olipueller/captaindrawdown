@@ -2,10 +2,10 @@
 title: "myclimate"
 layout: "single"
 type: "directory"
-description: "Non-profit carbon offset project developer and retailer; CDR portfolio consists of biochar (coffee cultivation in Colombia), reforestation and peatland rewetting projects certified under Gold…"
+description: "Zürich foundation that advises companies on climate action and finances mostly emission reduction projects, with a few carbon removal projects such as biochar."
 url: "/directory/myclimate/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "myclimate: carbon removal services across pathways, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.myclimate.org/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/myclimate/"
 company_country: "Switzerland"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar project counts as durable carbon removal here. Restoration and reforestation projects store carbon less durably, and the renewable energy and heating projects that make up most of the portfolio avoid or reduce emissions rather than remove carbon.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
@@ -23,13 +25,13 @@ company_country: "Switzerland"
   <tr><th>Website</th><td><a href="https://www.myclimate.org/" target="_blank" rel="noopener">https://www.myclimate.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/myclimate/" target="_blank" rel="noopener">myclimate</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-02)</small><br><small>Rests on a public mention on 2026-09-02. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
 
-myclimate is a Swiss non-profit climate protection foundation, spun out of ETH Zurich in 2002, that develops, finances and advises on voluntary carbon market projects across ~30 countries. Its portfolio spans emissions reductions (cookstoves, biogas, renewables) and carbon removals including biochar in Colombian coffee cultivation, reforestation and peatland rewetting. It operates as a project developer, advisory organisation and offset retailer with offices in Switzerland, Germany, Austria and beyond.
+myclimate is a non-profit climate protection foundation based in Zürich, Switzerland, established in 2002, with offices in Germany and Austria and a local presence in Singapore. It advises companies on calculating and reducing emissions, runs education programmes, offers CO2 calculators and finances climate protection projects worldwide. Most of its projects cut emissions, such as solar power in the Dominican Republic, hydropower in Indonesia and a renewable heating system in Frauenfeld. A smaller set removes carbon, including landscape restoration in Ethiopia and biochar in Colombian coffee cultivation.
 
 ![myclimate website](/screenshots/myclimate.png)
 
@@ -37,21 +39,20 @@ myclimate is a Swiss non-profit climate protection foundation, spun out of ETH Z
 
 ## History
 
-- **2026-11-28** — Focus set to side business ([source](https://www.myclimate.org/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Pathway changed from Biochar to Enabling Tech; Method set to Advisory and project development ([source](https://www.myclimate.org/))
-- **2026-09-02** — News: myclimate: Ab dem 1. Januar 2027 müssen Anbieter von Flugreisen die CO2e-Emissionen für alle Flüge… ([source](https://www.linkedin.com/company/myclimate---the-climate-protection-partnership/#post-6277207a263e))
-- **2026-08-28** — News: Terra Preta (Cotierra): Big milestone for the team! We’ve officially delivered our first 1,200… ([source](https://www.linkedin.com/company/terra-preta-carbon/#post-9a60c45d1c2c))
-- **2026-08-15** — News: Cotierra: Trust is built on delivery. We’re excited to share a major milestone with myclimate : We ([source](https://www.linkedin.com/company/cotierra-ag/#post-93bda950f4de))
-- **2026-08-15** — News: Cotierra: Big milestone for the team! We’ve officially delivered our first 1,200 tCO2e of carbon… ([source](https://www.linkedin.com/company/cotierra-ag/#post-9a60c45d1c2c))
-- **2026-07-23** — News: Terra Preta (Cotierra): Trust is built on delivery. We’re excited to share a major milestone with m ([source](https://www.linkedin.com/company/terra-preta-carbon/#post-93bda950f4de))
-- **2026-07-23** — News: Terra Preta (Cotierra): Big milestone for the team! We’ve officially delivered our first 1,200… ([source](https://www.linkedin.com/company/terra-preta-carbon/#post-85065fb5ae7e))
-- **2026-05-20** — News: The aviation side: Germany's airports handled approximately 200 million passengers in 2024… ([source](https://x.com/dpaessler/status/2057084083210002790))
-- **2026-05-01** — Status Moderate → Active
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, ecosystem, 🟢 Active ([source](https://www.myclimate.org/en/))
-- **2026-04-19** — Classified as Afforestation, ecosystem, 🟢 Active ([source](https://www.myclimate.org/en/))
-- **2026-04-18** — Added to the directory ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7450519880702779392/))
+### The entry
+
+- **2026-11-28:** Listed as side business ([source](https://www.myclimate.org/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Pathway changed from Biochar to Enabling Tech; Method set to Advisory and project development ([source](https://www.myclimate.org/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Pathway changed from Afforestation to Biochar ([source](https://www.myclimate.org/en/))
+- **2026-04-19:** Classified as Afforestation, enabling company ([source](https://www.myclimate.org/en/))
+- **2026-04-18:** Added to the directory ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7450519880702779392/))
+
+### News that name the company
+
+- **2026-09-02:** myclimate: Ab dem 1. Januar 2027 müssen Anbieter von Flugreisen die CO2e-Emissionen für alle Flüge ... ([source](https://www.linkedin.com/company/myclimate---the-climate-protection-partnership/#post-6277207a263e))
+- **2026-08-15:** Cotierra: Trust is built on delivery. We’re excited to share a major milestone with myclimate ... ([source](https://www.linkedin.com/company/cotierra-ag/#post-93bda950f4de))
 
 ---
 

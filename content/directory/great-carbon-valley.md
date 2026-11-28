@@ -2,10 +2,10 @@
 title: "Great Carbon Valley"
 layout: "single"
 type: "directory"
-description: "Project development venture/systems integrator aggregating renewable geothermal power, basalt mineralization storage, land, and third-party DAC technology partners to build DAC+S industrial hubs in…"
+description: "Project development venture/systems integrator aggregating renewable geothermal power, basalt mineralization storage, land, and third-party DAC technology partners to build DAC+S industrial hubs in Kenya's Rift Valley."
 url: "/directory/great-carbon-valley/"
 pathway: "DAC"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Great Carbon Valley: direct air capture company, Kenya | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.greatcarbonvalley.com/"
@@ -23,8 +23,8 @@ company_country: "Kenya"
   <tr><th>Website</th><td><a href="https://www.greatcarbonvalley.com/" target="_blank" rel="noopener">https://www.greatcarbonvalley.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/great-carbon-valley/" target="_blank" rel="noopener">great-carbon-valley</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,14 +37,12 @@ Great Carbon Valley (GCV) is a Kenyan project development venture and systems in
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Project developer ([source](https://www.greatcarbonvalley.com/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://www.third-derivative.org/portfolio/great-carbon-valley))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.greatcarbonvalley.com/news-and-insights))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://www.third-derivative.org/portfolio/great-carbon-valley))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.greatcarbonvalley.com/about-us))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.technologyreview.com/2025/12/22/1130153/geothermal-energy-carbon-capture-kenya-climate-solution/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Project developer ([source](https://www.greatcarbonvalley.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as DAC, supplier ([source](https://www.technologyreview.com/2025/12/22/1130153/geothermal-energy-carbon-capture-kenya-climate-solution/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

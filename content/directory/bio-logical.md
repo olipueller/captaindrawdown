@@ -2,10 +2,10 @@
 title: "Bio-Logical"
 layout: "single"
 type: "directory"
-description: "Operates pyrolysis kilns in Kabati, Kenya that convert eucalyptus, Mathenge and macadamia husk waste into biochar, which is blended into an organic fertilizer (Asili) distributed to smallholder…"
+description: "Operates pyrolysis kilns in Kabati, Kenya that convert eucalyptus, Mathenge and macadamia husk waste into biochar, which is blended into an organic fertilizer (Asili) distributed to smallholder farmers."
 url: "/directory/bio-logical/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Bio-Logical: biochar company, Kenya | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.bio-logical.green/"
@@ -22,8 +22,8 @@ company_country: "Kenya"
   <tr><th>Website</th><td><a href="https://www.bio-logical.green/" target="_blank" rel="noopener">https://www.bio-logical.green/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bio-logical/" target="_blank" rel="noopener">bio-logical</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth</td></tr>
 </table>
 
@@ -48,13 +48,12 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Biochar production ([source](https://www.bio-logical.green/))
-- **2026-05-01** — Status Moderate → Active ([source](https://big3africa.org/2025/11/04/bio-logical-uses-biochar-to-fight-climate-change-and-empower-farmers/))
-- **2026-05-01** — Status Active → Moderate ([source](https://big3africa.org/2025/11/04/bio-logical-uses-biochar-to-fight-climate-change-and-empower-farmers/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://big3africa.org/2025/11/04/bio-logical-uses-biochar-to-fight-climate-change-and-empower-farmers/))
-- **2026-04-19** — Status Active → Moderate ([source](https://big3africa.org/2025/11/04/bio-logical-uses-biochar-to-fight-climate-change-and-empower-farmers/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.bio-logical.green/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://big3africa.org/2025/11/04/bio-logical-uses-biochar-to-fight-climate-change-and-empower-farmers/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

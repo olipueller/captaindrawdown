@@ -5,7 +5,7 @@ type: "directory"
 description: "Solvent-based direct air capture coupled with mineralization of industrial wastes (fly ash, slag, mine tailings) to produce a supplementary cementitious material (SCM) that permanently stores CO2."
 url: "/directory/alithic/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Alithic: direct air capture company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://alithic.com/"
@@ -23,8 +23,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://alithic.com/" target="_blank" rel="noopener">https://alithic.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/alithic/" target="_blank" rel="noopener">alithic</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-30)</small><br><small>Rests on a public mention on 2026-10-30. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,22 +37,21 @@ Alithic (formerly Earth RepAIR) is a University of Wisconsin–Madison spinout c
 
 ## History
 
-- **2026-11-28** — Method set to Liquid solvent ([source](https://alithic.com/))
-- **2026-10-30** — News: Alithic: A year ago, we commissioned Alithic's demonstration facility in Madison, Wisconsin. That… ([source](https://www.linkedin.com/company/alithic/#post-e14b14926baa))
-- **2026-09-28** — News: Alithic: A year ago, we commissioned Alithic's demonstration facility in Madison, Wisconsin. That… ([source](https://www.linkedin.com/company/alithic/#post-bc447850c901))
-- **2026-09-14** — News: Earth Repair Global: Our one-year-old eats mineral waste, stores COâ, and has a nameplate… ([source](https://www.linkedin.com/company/earth-repair/#post-fa14aaf407b9))
-- **2026-08-23** — News: Alithic: Our one-year-old eats mineral waste, stores CO2, and has a nameplate capacity of 50 tonnes ([source](https://www.linkedin.com/company/alithic/#post-68f159b5c647))
-- **2026-08-08** — News: Earth Repair Global: Our one-year-old eats mineral waste, stores CO2, and has a nameplate capacity… ([source](https://www.linkedin.com/company/earth-repair/#post-05c7fec3bb5c))
-- **2026-08-01** — News: Alithic: A year ago, we commissioned Alithic's demonstration facility in Madison, Wisconsin. That… ([source](https://www.linkedin.com/company/earth-repair/#post-e14b14926baa))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://alithic.com/))
-- **2026-04-19** — Merged a duplicate entry: Earth Repair Global
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.cbinsights.com/company/earth-repair))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://alithic.com/our-tech/))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://frontierclimate.com/writing/fall-2024-prepurchases))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Liquid solvent ([source](https://alithic.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Earth Repair Global
+- **2026-04-19:** Pathway changed from Mineralization to DAC ([source](https://alithic.com/our-tech/))
+- **2026-04-19:** Pathway changed from DAC to Mineralization ([source](https://www.cbinsights.com/company/earth-repair))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Classified as DAC, supplier ([source](https://frontierclimate.com/writing/fall-2024-prepurchases))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-10-30:** Alithic: A year ago, we commissioned Alithic's demonstration facility in Madison, Wisconsin. That ... ([source](https://www.linkedin.com/company/alithic/#post-e14b14926baa))
+- **2026-08-23:** Alithic: Our one-year-old eats mineral waste, stores CO2, and has a nameplate capacity of 50 ... ([source](https://www.linkedin.com/company/alithic/#post-68f159b5c647))
 
 ---
 

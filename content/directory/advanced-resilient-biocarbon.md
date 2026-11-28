@@ -5,7 +5,7 @@ type: "directory"
 description: "Uses thermal conversion (pyrolysis/carbonization) to turn organic wastes into char/biochar, with energy as a co-product."
 url: "/directory/advanced-resilient-biocarbon/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Advanced Resilient Biocarbon: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.advancedresilientbiocarbon.com"
@@ -20,7 +20,7 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.advancedresilientbiocarbon.com" target="_blank" rel="noopener">https://www.advancedresilientbiocarbon.com</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -33,14 +33,15 @@ Advanced Resilient Biocarbon (ARB) is a small company in Cold Spring, New York. 
 
 ## History
 
-- **2026-11-28** — Focus changed from ecosystem to supplier: the company is a supplier by its method (Biochar production)
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.advancedresilientbiocarbon.com))
-- **2026-11-28** — Method changed from Pyrolysis equipment to Biochar production; Role is now supplier ([source](https://www.advancedresilientbiocarbon.com/aboutus.html))
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
-- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.advancedresilientbiocarbon.com))
-- **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://biotech-careers.org/company/advanced-resilient-biocarbon))
-- **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.datanyze.com/companies/advanced-resilient-biocarbon/538027318))
-- **2026-11-16** — Added to the directory
+### The entry
+
+- **2026-11-28:** Now listed as supplier: the company is a supplier by its method (Biochar production)
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.advancedresilientbiocarbon.com))
+- **2026-11-28:** Method changed from Pyrolysis equipment to Biochar production; Role is now supplier ([source](https://www.advancedresilientbiocarbon.com/aboutus.html))
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Pyrolysis equipment)
+- **2026-11-28:** Method set to Pyrolysis equipment ([source](https://www.advancedresilientbiocarbon.com))
+- **2026-11-16:** Classified as Biochar, supplier ([source](https://www.datanyze.com/companies/advanced-resilient-biocarbon/538027318))
+- **2026-11-16:** Added to the directory
 
 ---
 

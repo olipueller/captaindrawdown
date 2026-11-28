@@ -2,10 +2,10 @@
 title: "RubiscoBlack"
 layout: "single"
 type: "directory"
-description: "Developing microbial technologies to accelerate olivine rock weathering on agricultural fields by addressing rock powder wastage and passivation-layer formation on mineral grains."
+description: "Hyderabad startup developing microbial technologies that speed up enhanced rock weathering on farmland and urban green spaces."
 url: "/directory/rubiscoblack/"
 pathway: "Enhanced Weathering"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "RubiscoBlack: enhanced weathering company, India | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://rubiscoblack.com/"
@@ -22,13 +22,13 @@ company_country: "India"
   <tr><th>Website</th><td><a href="https://rubiscoblack.com/" target="_blank" rel="noopener">https://rubiscoblack.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/rubiscoblack/" target="_blank" rel="noopener">rubiscoblack</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-RubiscoBlack Environmental Technologies and Services Private Limited was incorporated on May 04, 2023 and is registered with the Registrar of Companies, Hyderabad, with active status. The company is developing microbial technologies to increase the efficiency of CDR via enhanced olivine weathering, with operations in Nacharam, Hyderabad and Madipakkam, Chennai in India.
+RubiscoBlack Environmental Technologies and Services is a startup in Nacharam, Hyderabad, India, that develops bio-enhanced rock weathering, using microbes to speed up the weathering of crushed rock so that it draws carbon dioxide from the air. Its work targets agricultural fields and also urban green spaces, which the company argues may hold as much weathering potential as farmland. It is recognised by India's Department for Promotion of Industry and Internal Trade (DPIIT). Its website invites customers for a hundred-ton pilot called Tempest Gardens in Hyderabad.
 
 ![RubiscoBlack website](/screenshots/rubiscoblack.png)
 
@@ -36,15 +36,12 @@ RubiscoBlack Environmental Technologies and Services Private Limited was incorpo
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Cropland rock application ([source](https://rubiscoblack.com/))
-- **2026-09-15** — Status Likely Dead → Active ([source](https://rubiscoblack.com/))
-- **2026-05-01** — Status Moderate → Likely Dead ([source](https://rubiscoblack.com/))
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟡 Moderate ([source](https://rubiscoblack.com/))
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟠 Suspect ([source](https://rubiscoblack.com/))
-- **2026-04-19** — Status Suspect → Likely Dead ([source](https://rubiscoblack.com/))
-- **2026-04-18** — Classified as Enhanced Weathering, supplier, 🟠 Suspect ([source](https://rubiscoblack.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Cropland rock application ([source](https://rubiscoblack.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Enhanced Weathering, supplier ([source](https://rubiscoblack.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

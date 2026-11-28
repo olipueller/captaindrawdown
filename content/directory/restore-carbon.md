@@ -5,7 +5,7 @@ type: "directory"
 description: "Injects plant cuttings below the groundwater table in peat soils, where anaerobic waterlogged conditions prevent decomposition and lock carbon in place long-term."
 url: "/directory/restore-carbon/"
 pathway: "Biomass Burial"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Restore Carbon: biomass burial company, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://restorecarbon.eu/"
@@ -22,8 +22,8 @@ company_country: "Netherlands"
   <tr><th>Website</th><td><a href="https://restorecarbon.eu/" target="_blank" rel="noopener">https://restorecarbon.eu/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/re-store-carbon/" target="_blank" rel="noopener">re-store-carbon</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-19)</small><br><small>Rests on a post dated 2026-11-19 on its website. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,15 +36,14 @@ Restore Carbon is a Netherlands-based CDR startup developing a patented peatland
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://restorecarbon.eu/))
-- **2026-11-28** — Method set to Biomass burial on land ([source](https://restorecarbon.eu/))
-- **2026-11-15** — Status Moderate → Active
-- **2026-10-18** — News: Weathering-derived calcium supports carbon storage in grassland soils ([source](https://doi.org/10.1038/s43247-026-04142-2))
-- **2026-04-19** — Classified as Biomass Burial, supplier, 🟡 Moderate ([source](https://restorecarbon.eu/))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://restorecarbon.eu/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://restorecarbon.eu/))
+- **2026-11-28:** Method set to Biomass burial on land ([source](https://restorecarbon.eu/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biomass Burial, supplier ([source](https://restorecarbon.eu/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "Carbon credit streaming/royalty finance firm that provides upfront capital to project developers in exchange for rights to future credits, then sells those credits to corporate buyers."
 url: "/directory/carbon-streaming/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbon Streaming: carbon removal services across pathways, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonstreaming.com/"
@@ -23,8 +23,8 @@ company_country: "Canada"
   <tr><th>Website</th><td><a href="https://www.carbonstreaming.com/" target="_blank" rel="noopener">https://www.carbonstreaming.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonstreaming/" target="_blank" rel="noopener">carbonstreaming</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-23)</small><br><small>Rests on a post dated 2026-11-23 on its website and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -37,18 +37,19 @@ Carbon Streaming Corporation is a publicly traded (NETZ/OFSTF) carbon credit str
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.carbonstreaming.com/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Finance and investment ([source](https://www.carbonstreaming.com/))
-- **2026-10-15** — Status Moderate → Active
-- **2026-10-05** — News: For example, Alphabet, Meta, Amazon and Microsoft went from 14,200 permanent-removal carbon credits ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mx532gf3mc2a))
-- **2026-10-02** — News: Carbon Streaming Sells 100% of the Community Carbon Stream and Inventory of Carbon Credits for… ([source](https://www.globenewswire.com/news-release/2026/10/01/3373470/0/en/carbon-streaming-sells-100-of-the-community-carbon-stream-and-inventory-of-carbon-credits-for-us-6-000-000.html))
-- **2026-08-15** — Status Active → Moderate
-- **2026-05-14** — News: Carbon Streaming Announces Financial Results for the Three Months Ended March 31, 2026 | OFSTF… ([source](https://www.stocktitan.net/news/OFSTF/carbon-streaming-announces-financial-results-for-the-three-months-84ask4c20q4n.html))
-- **2026-05-01** — Status Moderate → Active
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://www.carbonstreaming.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.carbonstreaming.com/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Finance and investment ([source](https://www.carbonstreaming.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.carbonstreaming.com/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-05-14:** Carbon Streaming Announces Financial Results for the Three Months Ended March 31, 2026 / OFSTF ... ([source](https://www.stocktitan.net/news/OFSTF/carbon-streaming-announces-financial-results-for-the-three-months-84ask4c20q4n.html))
 
 ---
 

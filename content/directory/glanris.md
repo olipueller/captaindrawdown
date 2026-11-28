@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolyzes rice hulls (and testing nut shells) into silica-rich biocarbon used as water filtration media and soil amendment, with verified carbon removal via Puro.earth CORCs."
 url: "/directory/glanris/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Glanris: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.glanris.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.glanris.com/" target="_blank" rel="noopener">https://www.glanris.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/glanris/" target="_blank" rel="noopener">glanris</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-22)</small><br><small>Rests on a public mention on 2026-09-22. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -39,18 +39,12 @@ Glanris is a US clean-tech company based in Olive Branch, Mississippi that manuf
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.glanris.com/))
-- **2026-09-22** — News: Carbon Char Store: We are excited to share that Brian Reynolds , has joined subcommittee at the… ([source](https://www.linkedin.com/company/carbon-char-store/#post-e62accc79aad))
-- **2026-08-15** — Status Likely Dead → Active ([source](https://www.glanris.com/blog/press-release-april2022))
-- **2026-06-15** — Status Active → Likely Dead ([source](https://www.glanris.com/blog/press-release-april2022))
-- **2026-05-01** — Status Likely Dead → Active ([source](https://www.glanris.com/blog/press-release-april2022))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://www.glanris.com/blog/press-release-april2022))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://launchtn.org/memphis-glanris-biocarbon/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.glanris.com/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://www.glanris.com/blog/press-release-april2022))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.glanris.com/biocarbon))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.glanris.com/biocarbon))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.glanris.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.glanris.com/biocarbon))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

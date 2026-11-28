@@ -2,10 +2,10 @@
 title: "Taranis"
 layout: "single"
 type: "directory"
-description: "Perenco-owned investment firm running a €200M Carbon Ventures VC fund backing CCUS hardware startups and an NBS arm developing forest conservation/afforestation carbon projects."
+description: "Perenco group investment arm that funds carbon capture, recycling and CO2 utilisation startups, African solar plants and forest conservation projects."
 url: "/directory/taranis/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Taranis: carbon removal services across pathways, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://taranis.eu"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/taranis-investment/"
 company_country: "France"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Most of the business is not durable carbon removal. Point-source capture, plastic recycling, CO2 utilisation, solar power and REDD+ forest conservation reduce or avoid emissions. Removal is limited to carbon dioxide removal as a stated focus area of Carbon Ventures and the announced Carraco ARR+ reforestation project.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
@@ -23,13 +25,13 @@ company_country: "France"
   <tr><th>Website</th><td><a href="https://taranis.eu" target="_blank" rel="noopener">https://taranis.eu</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/taranis-investment/" target="_blank" rel="noopener">taranis-investment</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-09)</small><br><small>Rests on a public mention on 2026-11-09. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
 
-Taranis is a France-based investment and asset management company owned by the Perenco Group, operating four funds: Carbon Ventures (CCUS and plastic recycling VC), Energy for Africa (renewables), Decommissioning, and Nature-Based Solutions (forest conservation/afforestation carbon projects). Through Carbon Ventures it provides Series A/B funding to carbon capture hardware startups such as RepAir Carbon, and through its NBS arm it develops tropical forest conservation projects spanning 400,000+ hectares. It participates in the CDR ecosystem as an investor and project developer.
+Taranis is the investment and project development arm of the family-owned Perenco group, with offices in Paris, London, Dakar and Kinshasa. It manages three funds. Carbon Ventures invests in Series A/B hardware startups in plastic recycling, point-source carbon capture, CO2 utilisation, methane abatement and carbon dioxide removal, with portfolio companies such as Pryme, Cool Planet Technologies, Novoloop and Econic. Energy for Africa owns and develops solar plants in Mali, Senegal and Sierra Leone. Nature-Based Solutions manages the Dibetou REDD+ forest conservation project in the DRC with the Shared Wood Company, and in November 2026 it announced Carraco ARR+, a landscape-scale nature-based project.
 
 ![Taranis website](/screenshots/taranis.png)
 
@@ -37,18 +39,19 @@ Taranis is a France-based investment and asset management company owned by the P
 
 ## History
 
-- **2026-11-28** — Focus set to side business ([source](https://taranis.eu/carbon-ventures/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Finance and investment ([source](https://taranis.eu))
-- **2026-11-09** — News: Taranis: Project announcement: Taranis launches Carraco ARR+, a landscape-scale nature-based... ([source](https://www.linkedin.com/company/taranis-investment/#post-14bc99d8a632))
-- **2026-09-15** — News: Climate Tech Market Analysis Highlights Growth To $97.99 Billion By 2030 At 24.9% CAGR ([source](https://www.openpr.com/news/4631745/climate-tech-market-analysis-highlights-growth-to-97-99))
-- **2026-09-04** — News: Taranis: ð£ Energy for Africa: Taranis signs convertible loan agreement for Corbetti Geothermal… ([source](https://www.linkedin.com/company/taranis-investment/#post-f06f4c0f89e5))
-- **2026-08-27** — News: Taranis: Energy for Africa: Taranis signs convertible loan agreement for Corbetti Geothermal… ([source](https://www.linkedin.com/company/taranis-investment/#post-2f09089c5794))
-- **2026-07-23** — News: Taranis: Energy for Africa: Taranis signs convertible loan agreement for Corbetti Geothermal… ([source](https://www.linkedin.com/company/taranis-investment/#post-2aa412da5923))
-- **2026-05-09** — News: Venture capital firm, Taranis, joins NEP ([source](https://www.negative-emissions.org/updates/venture-capital-firm-taranis-joins-nep))
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://taranis.eu/carbon-ventures/))
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://taranis.eu/))
-- **2026-04-18** — Added to the directory ([source](https://www.negative-emissions.org/updates/venture-capital-firm-taranis-joins-nep))
+### The entry
+
+- **2026-11-28:** Listed as side business ([source](https://taranis.eu/carbon-ventures/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Finance and investment ([source](https://taranis.eu))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://taranis.eu/))
+- **2026-04-18:** Added to the directory ([source](https://www.negative-emissions.org/updates/venture-capital-firm-taranis-joins-nep))
+
+### News that name the company
+
+- **2026-11-09:** Taranis: Project announcement: Taranis launches Carraco ARR+, a landscape-scale nature-based ... ([source](https://www.linkedin.com/company/taranis-investment/#post-14bc99d8a632))
+- **2026-09-04:** Taranis: Energy for Africa: Taranis signs convertible loan agreement for Corbetti Geothermal ... ([source](https://www.linkedin.com/company/taranis-investment/#post-f06f4c0f89e5))
+- **2026-05-09:** Venture capital firm, Taranis, joins NEP ([source](https://www.negative-emissions.org/updates/venture-capital-firm-taranis-joins-nep))
 
 ---
 

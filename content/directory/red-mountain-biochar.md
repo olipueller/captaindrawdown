@@ -2,7 +2,7 @@
 title: "Red Mountain Biochar"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes forestry and agricultural biomass residuals (sawdust, wood chips) into biochar, BioCoal, and Carbon Black for concrete, steel and agricultural applications."
+description: "Texas company that pyrolyzed lumber and forestry waste into biochar, BioCoal and carbon black."
 url: "/directory/red-mountain-biochar/"
 closed: "true"
 seo_title: "Red Mountain Biochar: biochar company, United States | Captain Drawdown"
@@ -27,21 +27,19 @@ company_country: "United States"
 
 ## About
 
-Red Mountain Biochar is a Texas-based (Atlanta, TX) biochar producer that converts lumber and forestry waste into biochar, BioCoal, and Carbon Black via pyrolysis. In October 2024 it formed BluMountain Carbon, a 50/50 joint venture with publicly-listed BluSky Carbon Inc. (CSE:BSKY), which subsequently signed binding LOIs for biochar projects in Orlando and Tanzania. The small team (est.
+Red Mountain Biochar was a biochar producer based in Atlanta, Texas, in the United States. It used pyrolysis to turn lumber and forestry waste into biochar, BioCoal and carbon black. In October 2024 it formed BluMountain Carbon, a 50/50 joint venture with BluSky Carbon Inc., which then signed letters of intent for biochar projects in Orlando and Tanzania.
 
 
 
 ## History
 
-- **2026-11-28** — Marked as closed: The company website at redmountainbiochar.com now shows an unrelated Indonesian gambling and retail page, which indicates… ([source](https://redmountainbiochar.com/))
-- **2026-11-28** — Method set to Biochar production ([source](https://redmountainbiochar.com/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://bluskycarbon.com/blusky-carbon-enters-joint-venture-with-red-mountain-biochar/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://bluskycarbon.com/blusky-carbon-enters-joint-venture-with-red-mountain-biochar/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://bluskycarbon.com/blusky-carbon-enters-joint-venture-with-red-mountain-biochar/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://bluskycarbon.com/blusky-carbon-enters-joint-venture-with-red-mountain-biochar/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://redmountainbiochar.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://redmountainbiochar.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Marked as closed: The company website at redmountainbiochar.com now shows an unrelated Indonesian gambling and retail page, which indicates the domain was given up or resold; no activity is recorded after August 2025 ([source](https://redmountainbiochar.com/))
+- **2026-11-28:** Method set to Biochar production ([source](https://redmountainbiochar.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://redmountainbiochar.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

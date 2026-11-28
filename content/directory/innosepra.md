@@ -5,7 +5,7 @@ type: "directory"
 description: "Develops physical-sorbent-based DAC and post-combustion CO2 capture processes targeting sub-4 GJ/tonne energy consumption, demonstrated at bench/pilot scale under multiple DOE SBIR and NETL awards."
 url: "/directory/innosepra/"
 pathway: "DAC"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "InnoSepra: direct air capture company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.innosepra.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.innosepra.com/" target="_blank" rel="noopener">https://www.innosepra.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/innosepra/" target="_blank" rel="noopener">innosepra</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,15 +36,12 @@ InnoSepra LLC is a New Jersey-based R&D company founded by Dr. Ravi Jain that de
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Solid sorbent ([source](https://www.innosepra.com/))
-- **2026-05-01** — Status Moderate → Likely Dead ([source](https://nationalcarboncapturecenter.com/developers-direct-air-capture-technologies/))
-- **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.innosepra.com/))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.innosepra.com/))
-- **2026-04-19** — Status Moderate → Likely Dead ([source](https://nationalcarboncapturecenter.com/developers-direct-air-capture-technologies/))
-- **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.innosepra.com/dac-main))
-- **2026-04-18** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.innosepra.com/dac-main))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Solid sorbent ([source](https://www.innosepra.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as DAC, supplier ([source](https://www.innosepra.com/dac-main))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

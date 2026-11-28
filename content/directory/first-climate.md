@@ -2,10 +2,10 @@
 title: "First Climate"
 layout: "single"
 type: "directory"
-description: "Carbon project developer and credit marketer running a biochar carbon removal program (industrial and artisanal biochar projects) alongside nature-based and peatland projects, selling verified…"
+description: "Carbon project developer and credit marketer running a biochar carbon removal program (industrial and artisanal biochar projects) alongside nature-based and peatland projects, selling verified removal credits to corporate buyers."
 url: "/directory/first-climate/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "First Climate: carbon removal services across pathways, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.firstclimate.com/"
@@ -23,8 +23,8 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://www.firstclimate.com/" target="_blank" rel="noopener">https://www.firstclimate.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/first-climate/" target="_blank" rel="noopener">first-climate</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-21)</small><br><small>Rests on a public mention on 2026-11-21. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -37,20 +37,18 @@ First Climate is a German/Swiss carbon asset manager and climate services firm f
 
 ## History
 
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Pathway changed from Biochar to Enabling Tech; Method set to Advisory and project development ([source](https://www.firstclimate.com/))
-- **2026-11-21** — News: First Climate: #Kenya and #Switzerland grant first-ever Article 6.2 authorisation for landmark... ([source](https://www.linkedin.com/company/first-climate/#post-319bfa58b3d4))
-- **2026-10-18** — News: Negative carbon footprint in kimberlite diamond mining: ALROSA’s case ([source](https://doi.org/10.31242/2618-9712-2026-31-3-398-405))
-- **2026-08-23** — News: Sinkco Labs: I’m incredibly proud to share that Sinkco Labs has been selected as the winner of the… ([source](https://www.linkedin.com/company/sinkco-labs/#post-b9a3192f4355))
-- **2026-05-05** — News: Inkoh, Puro.earth, Cula, and First Climate Demonstrate Scalable Carbon Removal at Climate Week… ([source](https://biochartoday.com/news/inkoh-puro-earth-cula-and-first-climate-demonstrate-scalable-carbon-removal-at-climate-week-zurich/))
-- **2026-05-01** — Status Likely Dead → Active ([source](https://www.firstclimate.com/?lang=en))
-- **2026-05-01** — News: Meet the Carbonfuture team at Climate Week Zurich 2026 | Carbonfuture ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7455555282937532417/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://www.firstclimate.com/?lang=en))
-- **2026-04-19** — Classified as Biochar, ecosystem, 🟢 Active ([source](https://www.firstclimate.com/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://www.firstclimate.com/?lang=en))
-- **2026-04-19** — Classified as Biochar, ecosystem, 🟢 Active ([source](https://www.firstclimate.com/pflanzenkohleprogramm?lang=en))
-- **2026-04-18** — Classified as Biochar, ecosystem, 🟢 Active ([source](https://www.firstclimate.com/carbon-removals?lang=en))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Pathway changed from Biochar to Enabling Tech; Method set to Advisory and project development ([source](https://www.firstclimate.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, enabling company ([source](https://www.firstclimate.com/carbon-removals?lang=en))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-21:** First Climate: #Kenya and #Switzerland grant first-ever Article 6.2 authorisation for landmark ... ([source](https://www.linkedin.com/company/first-climate/#post-319bfa58b3d4))
+- **2026-05-05:** Inkoh, Puro.earth, Cula, and First Climate Demonstrate Scalable Carbon Removal at Climate Week ... ([source](https://biochartoday.com/news/inkoh-puro-earth-cula-and-first-climate-demonstrate-scalable-carbon-removal-at-climate-week-zurich/))
 
 ---
 

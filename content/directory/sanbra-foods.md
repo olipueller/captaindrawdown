@@ -2,10 +2,10 @@
 title: "Sanbra Foods"
 layout: "single"
 type: "directory"
-description: "Prospective biochar production from agricultural residues in Ghana, listed on Puro.earth in early-development/feasibility phase with no CORCs issued to date."
+description: "Ghanaian agriculture company that makes biochar from cocoa pod husks and farm residues for soil and land restoration, alongside rice farming and commodity trade."
 url: "/directory/sanbra-foods/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Sanbra Foods: biochar as a side business, Ghana | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://sanbrafoods-ghana.com/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/sanbrafoods/"
 company_country: "Ghana"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar made from agricultural residues and applied to soils counts as durable carbon removal here. Rice farming, commodity sourcing and farmer training are not removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -22,13 +24,13 @@ company_country: "Ghana"
   <tr><th>Website</th><td><a href="https://sanbrafoods-ghana.com/" target="_blank" rel="noopener">https://sanbrafoods-ghana.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sanbrafoods/" target="_blank" rel="noopener">sanbrafoods</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-13)</small><br><small>Rests on a public mention on 2026-10-13. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Sanbra Foods Ghana is an agricultural services company providing soil testing, precision agriculture, and training to smallholder farmers in Ghana. They are listed as a prospective biochar supplier on Puro.earth but the facility is in early development with a feasibility study ongoing and zero CORCs issued. Biochar CDR is an adjacent activity to their core agricultural consulting business.
+Sanbra Foods and Commodities is a Ghanaian agriculture and trade company with offices in Accra and Kumasi that works with smallholder farmers. It converts cocoa pod husks and other agricultural residues into biochar for soil improvement, biochar-enhanced compost and land restoration. Its restoration work on degraded cocoa land and former mining sites is presented on its website as proposed projects seeking partners. The company also farms rice, sources cashew, shea, cocoa products and dried fruit for buyers, and runs a farmer training academy.
 
 ![Sanbra Foods website](/screenshots/sanbra-foods.png)
 
@@ -36,17 +38,18 @@ Sanbra Foods Ghana is an agricultural services company providing soil testing, p
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://sanbrafoods-ghana.com/))
-- **2026-10-13** — News: Sanbra Foods Biochar - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/sanbra-foods-biochar/))
-- **2026-08-15** — Status Likely Dead → Active ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/sanbra-foods-biochar-161))
-- **2026-07-27** — News: Sanbra Foods: A quick look at the EcoFix Kenya Ltd (EFK) biochar facility as commissioning is… ([source](https://www.linkedin.com/company/sanbrafoods/#post-f788c2bc9d89))
-- **2026-05-01** — Status Moderate → Likely Dead ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/sanbra-foods-biochar-161))
-- **2026-04-19** — Classified as Biochar, side business, 🟡 Moderate ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/sanbra-foods-biochar-161))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://sanbrafoods-ghana.com/))
-- **2026-04-19** — Status Suspect → Likely Dead ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/sanbra-foods-biochar-161))
-- **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/sanbra-foods-biochar-161))
-- **2026-04-18** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/sanbra-foods-biochar-161))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://sanbrafoods-ghana.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/sanbra-foods-biochar-161))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/sanbra-foods-biochar-161))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-10-13:** Sanbra Foods Biochar - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/sanbra-foods-biochar/))
+- **2026-07-27:** Sanbra Foods: A quick look at the EcoFix Kenya Ltd (EFK) biochar facility as commissioning is ... ([source](https://www.linkedin.com/company/sanbrafoods/#post-f788c2bc9d89))
 
 ---
 

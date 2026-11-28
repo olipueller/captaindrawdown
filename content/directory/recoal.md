@@ -5,7 +5,7 @@ type: "directory"
 description: "Uses hydrothermal carbonization (HTC) to convert wet-waste biomass into hydrochar, which is then stored in underground geological formations for durable carbon removal."
 url: "/directory/recoal/"
 pathway: "Biomass Burial"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Recoal: biomass burial company, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://recoal.net/"
@@ -22,8 +22,8 @@ company_country: "Switzerland"
   <tr><th>Website</th><td><a href="https://recoal.net/" target="_blank" rel="noopener">https://recoal.net/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/recoal-net/" target="_blank" rel="noopener">recoal-net</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-13)</small><br><small>Rests on a public mention on 2026-11-13. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,14 +36,15 @@ Recoal AG is a Zurich-based CDR startup founded in 2023 that converts wet-waste 
 
 ## History
 
-- **2026-11-28** — Method set to Biomass processing and storage ([source](https://recoal.net/))
-- **2026-11-13** — News: 7 Climate Tech Startups Share $770,000 to Pilot Clean Solutions in Vietnam | Impactful Ninja ([source](https://impactful.ninja/7-climate-tech-startups-share-770000-to-pilot-clean-solutions-in-vietnam/))
-- **2026-10-30** — News: CDR Momentum, Edition IV NEP members are at the heart of this month’s carbon removal highlights. ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7521873958280011776/))
-- **2026-10-19** — News: Recoal: REACT-2 has arrived! REACT, short for Recoal Advanced Carbonization Technology, is the… ([source](https://www.linkedin.com/company/recoal-net/#post-587cb3373594))
-- **2026-04-19** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://recoal.net/en/recoal-rainbow-standard/))
-- **2026-04-19** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://recoal.net/en/))
-- **2026-04-18** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://recoal.net/en/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biomass processing and storage ([source](https://recoal.net/))
+- **2026-04-18:** Classified as Biomass Burial, supplier ([source](https://recoal.net/en/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-10-19:** Recoal: REACT-2 has arrived! REACT, short for Recoal Advanced Carbonization Technology, is the ... ([source](https://www.linkedin.com/company/recoal-net/#post-587cb3373594))
 
 ---
 

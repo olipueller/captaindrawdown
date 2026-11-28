@@ -5,7 +5,7 @@ type: "directory"
 description: "Solid-sorbent DAC using structured zeolite packing optimized for cold, dry climates, with modular shipping-container-sized units."
 url: "/directory/terrafixing/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "TerraFixing: direct air capture company, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.terrafixing.com/"
@@ -22,8 +22,8 @@ company_country: "Canada"
   <tr><th>Website</th><td><a href="https://www.terrafixing.com/" target="_blank" rel="noopener">https://www.terrafixing.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/terrafixing/" target="_blank" rel="noopener">terrafixing</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-03)</small><br><small>Rests on a post dated 2026-03 on its website. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,9 +36,11 @@ TerraFixing is an Ottawa-based direct air capture startup founded in 2021 by two
 
 ## History
 
-- **2026-11-28** — Method set to Solid sorbent ([source](https://www.terrafixing.com/))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.canada.ca/en/natural-resources-canada/news/2025/08/canada-invests-in-carbon-capture-and-storage-in-ottawa.html))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Solid sorbent ([source](https://www.terrafixing.com/))
+- **2026-04-19:** Classified as DAC, supplier ([source](https://www.canada.ca/en/natural-resources-canada/news/2025/08/canada-invests-in-carbon-capture-and-storage-in-ottawa.html))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

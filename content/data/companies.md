@@ -67,7 +67,7 @@ url: "/data/companies/"
 <div class="cd-split">
 <div class="cd-main">
 
-**1,062 published companies** in release 2026-12 (data as of 2026-11-28; [how a company counts](/cdr-researcher-census/method/#company)), out of 1,685 active companies in the database. Published means: active, and a supplier, a corporate division, an ecosystem company (MRV, brokers, software) or a side business. Buyers, entries under review, academic institutions, companies whose only pathway is afforestation, and companies whose captured carbon goes back into the atmosphere (CO2 for fuels, greenhouses, beverages or food) stay in the database but are not published. 456 of the published companies are based in Europe (EU27 plus UK, Switzerland, Norway, Iceland).
+**1,062 published companies** in release 2026-12 (data as of 2026-11-28; [how a company counts](/cdr-researcher-census/method/#company)), out of 1,685 active companies in the database. Published means: active, and either a supplier of carbon removal (also as a division or side business of a larger company) or an enabling company (equipment, inputs, services). Buyers, entries under review, academic institutions, companies whose only pathway is afforestation, and companies whose captured carbon goes back into the atmosphere (CO2 for fuels, greenhouses, beverages or food) stay in the database but are not published. 456 of the published companies are based in Europe (geographic Europe: the EU27, the UK, Switzerland, Norway, Iceland and the other European countries).
 
 <div class="cd-tables">
 
@@ -111,13 +111,17 @@ All files of release 2026-12 on GitHub: [folder `v1/2026-12/`](https://github.co
 
 ## Fields
 
-- **name, slug, profile_url, url, linkedin_url**: identity and links; the profile page lists the evidence behind every assessment.
+- **name, slug, profile_url, url, linkedin_url**: identity and links; the profile page names the dated evidence the status rests on and shows the history of the entry.
 - **country, country_code, region**: head office; ISO 3166-1 alpha-2; region as used in my EU-versus-world tables.
-- **pathway_primary, pathway_secondary, category, cdr_focus**: what the company does; cdr_focus is supplier, division, ecosystem or side_business.
-- **liveliness_tier, liveliness_score**: the status of the company and, in this release, a 0 to 100 score that the next release drops; see [how the status is set](#status).
-- **size_class**: EU SME staff class (micro under 10, small 10 to 49, medium 50 to 249, large 250 and more), derived from the company's LinkedIn size band and headcount signals.
-- **registries, puro_issued_tco2, offsetsdb_issued_tco2**: registry presence and issued tonnes where I ingest the registry.
-- **last_evidence_date, date_added, date_updated**: when I last saw evidence, when the row entered, when it last changed.
+- **pathway_primary, pathway_secondary**: the pathway the company works on, and further removal pathways it works on; "CDR in general" stands for enabling companies that serve several pathways.
+- **role, role_type**: what the company does. A supplier operates carbon removal and sells, or plans to sell, the certificates; an enabling company supplies equipment and inputs, or services, and removes no carbon itself (role_type says which). An enabling company stands with the pathway it works for.
+- **cdr_focus**: how central carbon removal is for the company: supplier or ecosystem (its core business), division or side_business.
+- **method**: how the company works on its primary pathway, one value from a fixed list per pathway (the lists with their definitions stand on the [pathway lists of the directory](/directory/)).
+- **liveliness_tier, last_evidence_date**: the status and the newest dated evidence it rests on; see [how the status is set](#status).
+- **size_class**: EU SME staff class (micro under 10, small 10 to 49, medium 50 to 249, large 250 and more), the size of the whole company, read from the size band of the company's own LinkedIn page; for a division or side business it describes the larger company, and it is empty when no page of the company itself is matched.
+- **registries, offsetsdb_issued_tco2**: the carbon registries that list projects under the company's name, and the tonnes issued where the registry publishes them (the public Puro.earth list gives no tonnes). Only methodologies for durable removal count.
+- **related_slugs**: other entries that belong to the same group (parent, subsidiary, plant, project company); each is listed and counted on its own.
+- **date_added, date_updated**: the day the entry came into the directory (not the day the company was founded), and the day a published fact of the entry last changed.
 - **description, description_source**: a short description; `ai_generated` means it was written by a model from public web pages and may contain errors.
 
 ## Method
@@ -126,7 +130,7 @@ The directory started from Grant Faber's public list of CDR companies (January 2
 
 ## How the status is set {#status}
 
-The status says something about the company, not about how recently I looked. The rule below is in force on the [directory](/directory/) since 28 November 2026; the files of release 2026-12 still carry the earlier tiers (Active, Moderate, Suspect, Likely Dead) and a score, and the next release brings the files in line.
+The status says something about the company, not about how recently I looked.
 
 - **Active**: a dated sign of activity from the last 12 months that is about the company itself: credits issued on a registry or a registry project whose crediting period is running, a public mention in the news or on the company's own channels, a dated post on its website, or an open role on the cdrjobs board seen in the last 90 days.
 - **No recent evidence**: I hold nothing dated from the last 12 months. That says nothing against the company; many small firms publish little.

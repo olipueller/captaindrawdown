@@ -5,7 +5,7 @@ type: "directory"
 description: "Gasifies woody waste into clean hydrogen while capturing and permanently sequestering the byproduct CO2 in saline aquifers (BiCRS)."
 url: "/directory/mote/"
 pathway: "BECCS"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Mote: BECCS company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.motehydrogen.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.motehydrogen.com/" target="_blank" rel="noopener">https://www.motehydrogen.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/motehydrogen/" target="_blank" rel="noopener">motehydrogen</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,12 +36,12 @@ Mote is a Los Angeles-based BECCS/BiCRS startup spun out of Lawrence Livermore N
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Biomass to hydrogen or fuels with CCS ([source](https://www.motehydrogen.com/))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.businesswire.com/news/home/20250304282371/en/Mote-Secures-$7-Million-Funding-in-First-Close-of-Series-A-Round-to-Advance-Companys-Carbon-Negative-Biomass-to-Energy-Technology))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.motehydrogen.com/news/mote-kicks-off-second-biomass-to-hydrogen-project-in-northern-california))
-- **2026-04-18** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.businesswire.com/news/home/20250304282371/en/Mote-Secures-$7-Million-Funding-in-First-Close-of-Series-A-Round-to-Advance-Companys-Carbon-Negative-Biomass-to-Energy-Technology))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biomass to hydrogen or fuels with CCS ([source](https://www.motehydrogen.com/))
+- **2026-11-28:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as BECCS, supplier ([source](https://www.businesswire.com/news/home/20250304282371/en/Mote-Secures-$7-Million-Funding-in-First-Close-of-Series-A-Round-to-Advance-Companys-Carbon-Negative-Biomass-to-Energy-Technology))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "Non-profit philanthropic initiative that funds scientific research, field trials, MRV protocols, and policy work on ocean alkalinity enhancement, but does not itself remove CO2 or sell credits."
 url: "/directory/carbon-to-sea-initiative/"
 pathway: "Ocean CDR"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbon to Sea Initiative: ocean CDR services, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carbontosea.org/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://carbontosea.org/" target="_blank" rel="noopener">https://carbontosea.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbontosea/" target="_blank" rel="noopener">carbontosea</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a public mention on 2026-11-16. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the ocean CDR pathway</td></tr>
 </table>
 
 ## About
@@ -36,36 +36,21 @@ Carbon to Sea Initiative is a non-profit research and development effort launche
 
 ## History
 
-- **2026-11-28** — Method set to Services and field building ([source](https://carbontosea.org/))
-- **2026-11-17** — News: Is Anthropogenic Climate Change Reversible? Results from CDRMIP on transient Earth system response... ([source](https://doi.org/10.5194/egusphere-2026-5520))
-- **2026-11-16** — News: Submarine Scientific: We’re excited to announce the launch of the OAE Data Commons, developed by... ([source](https://www.linkedin.com/company/submarinescientific/#post-a8135d664b19))
-- **2026-11-11** — News: 154th Edition - by Delaney Demark - Seaking Blue ([source](https://seakingblue.substack.com/p/154th-edition))
-- **2026-11-09** — News: Limenet: On October 6, the OAE Data Commons officially went live, and Limenet is part of it.... ([source](https://www.linkedin.com/company/limenet-tech/#post-9aab59545724))
-- **2026-11-09** — News: Carbon to Sea Initiative: A new report from Carbon Gap outlines a roadmap for advancing novel... ([source](https://www.linkedin.com/company/carbontosea/#post-81cca7de127b))
-- **2026-10-15** — News: Submarine Scientific: We’re excited to announce the launch of the OAE Data Commons, developed by… ([source](https://www.linkedin.com/company/submarinescientific/#post-37620dc0a6cf))
-- **2026-10-12** — News: Impacts of simulated coastal ocean alkalinity enhancement on the seasonal carbon cycle in European… ([source](https://doi.org/10.5194/esd-17-1513-2026))
-- **2026-10-09** — News: Carbon to Sea Initiative: Today, Submarine Scientific and Carbon to Sea are launching the OAE Data… ([source](https://www.linkedin.com/company/carbontosea/#post-574bea020646))
-- **2026-10-06** — News: 151st Edition - by Delaney Demark - Seaking Blue ([source](https://seakingblue.substack.com/p/151st-edition))
-- **2026-10-06** — News: Dataset on the effect of advection and CO2 ingassing on the dissolution of Ca(OH)2 and Mg(OH)2 in… ([source](https://doi.org/10.5281/zenodo.23078830))
-- **2026-09-11** — News: Funding Opportunities - September 11, 2026 ([source](https://www.fundraisingdispatch.com/p/funding-opportunities-september-11))
-- **2026-09-04** — News: Carbon to Sea Initiative: Carbon to Sea, in partnership with PML Applications , has officially… ([source](https://www.linkedin.com/company/carbontosea/#post-08574cf2cf1c))
-- **2026-08-30** — News: Ground Up: ð° This week key developments in durable CDR, as Google launched a $6M R&amp;D funding ([source](https://www.linkedin.com/company/ground-up-in/#post-ad9e2d1f2f43))
-- **2026-08-27** — News: Carbon Business Council: New open calls for carbon removal are currently accepting applications.… ([source](https://www.linkedin.com/company/carbonbusinesscouncil/#post-7cc8111b5ce2))
-- **2026-08-27** — News: Carbon Gap: Big news for ocean alkalinity enhancement (OAE): the Carbon to Sea Initiative has… ([source](https://www.linkedin.com/company/carbon-removal-advocacy-europe/#post-64171bebdfd1))
-- **2026-08-22** — News: The Swiss Carbon Removal Platform: Big news for ocean alkalinity enhancement (OAE): the Carbon to ([source](https://www.linkedin.com/company/swiss-carbon-removal-platform/#post-b3d591bbc5ef))
-- **2026-08-19** — News: Limits on marine carbon dioxide removal potential set by coastal air-sea gas exchange rates ([source](https://doi.org/10.1038/s43247-026-03931-z))
-- **2026-08-15** — News: Ground Up: This week key developments in durable CDR, as Google launched a $6M R&amp;D funding… ([source](https://www.linkedin.com/company/ground-up-in/#post-0640bb086bc2))
-- **2026-08-13** — News: Carbon to Sea Initiative: Today, Carbon to Sea is announcing our 2026 OAE Research Call for… ([source](https://www.linkedin.com/company/carbontosea/#post-b6500fe59d4c))
-- **2026-08-13** — News: 2026 Carbon to Sea OAE Research Call for Proposals - WIOMSA Blog ([source](https://blog.wiomsa.net/2026/08/12/2026-carbon-to-sea-oae-research-call-for-proposals/))
-- **2026-08-13** — News: New open calls for carbon removal are currently accepting applications. Carbon to Sea Initiative op ([source](https://www.linkedin.com/feed/update/urn:li:share:7493335365731176448/))
-- **2026-08-12** — News: 2026 OAE Research Call for Proposals - Carbon to Sea Initiative ([source](https://www.carbontosea.org/2026-oae-research-call-for-proposals/))
-- **2026-08-12** — News: Carbon To Sea Launches Two New OAE Calls For Proposals ([source](https://carbonherald.com/carbon-to-sea-launches-two-new-oae-calls-for-proposals/?utm_source=rss&utm_medium=rss&utm_campaign=carbon-to-sea-launches-two-new-oae-calls-for-proposals))
-- **2026-07-30** — News: Carbon to Sea Initiative: Today, Carbon to Sea — in partnership with DC Water , HRSD , Ocean Sewa ([source](https://www.linkedin.com/company/carbontosea/#post-080a48500a10))
-- **2026-07-23** — News: Carbon to Sea Initiative: A new paper featuring Carbon to Sea co-authors has been published on… ([source](https://www.linkedin.com/company/carbontosea/#post-02ef9501f0cb))
-- **2026-07-23** — News: Carbon to Sea Initiative: Today at the 11th Our Ocean Conference in Kenya, Carbon to Sea… ([source](https://www.linkedin.com/company/carbontosea/#post-3bdae23ae046))
-- **2026-05-06** — News: #mcdr #oae #mrv #carbonremoval #oceanscience #responsibleinnovation | Planeteers ([source](https://www.linkedin.com/feed/update/urn:li:share:7457447545053704192/))
-- **2026-04-19** — Classified as Ocean CDR, ecosystem, 🟢 Active ([source](https://www.carbontosea.org/))
-- **2026-04-18** — Classified as Ocean CDR, ecosystem, 🟢 Active ([source](https://www.carbontosea.org/))
+### The entry
+
+- **2026-11-28:** Method set to Services and field building ([source](https://carbontosea.org/))
+- **2026-04-18:** Classified as Ocean CDR, enabling company ([source](https://www.carbontosea.org/))
+- **2026-04-18:** Added to the directory ([source](https://carbontosea.org/))
+
+### News that name the company
+
+- **2026-11-09:** Carbon to Sea Initiative: A new report from Carbon Gap outlines a roadmap for advancing novel ... ([source](https://www.linkedin.com/company/carbontosea/#post-81cca7de127b))
+- **2026-10-09:** Carbon to Sea Initiative: Today, Submarine Scientific and Carbon to Sea are launching the OAE Data ... ([source](https://www.linkedin.com/company/carbontosea/#post-574bea020646))
+- **2026-09-04:** Carbon to Sea Initiative: Carbon to Sea, in partnership with PML Applications , has officially ... ([source](https://www.linkedin.com/company/carbontosea/#post-08574cf2cf1c))
+- **2026-08-27:** Carbon Gap: Big news for ocean alkalinity enhancement (OAE): the Carbon to Sea Initiative has ... ([source](https://www.linkedin.com/company/carbon-removal-advocacy-europe/#post-64171bebdfd1))
+- **2026-08-13:** Carbon to Sea Initiative: Today, Carbon to Sea is announcing our 2026 OAE Research Call for ... ([source](https://www.linkedin.com/company/carbontosea/#post-b6500fe59d4c))
+
+<details class="cd-older-news"><summary>Older news (5)</summary><ul><li><strong>2026-08-13:</strong> New open calls for carbon removal are currently accepting applications. Carbon to Sea Initiative ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7493335365731176448/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-12:</strong> 2026 OAE Research Call for Proposals - Carbon to Sea Initiative (<a href="https://www.carbontosea.org/2026-oae-research-call-for-proposals/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-30:</strong> Carbon to Sea Initiative: Today, Carbon to Sea, in partnership with DC Water , HRSD , Ocean ... (<a href="https://www.linkedin.com/company/carbontosea/#post-080a48500a10" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-23:</strong> Carbon to Sea Initiative: A new paper featuring Carbon to Sea co-authors has been published on ... (<a href="https://www.linkedin.com/company/carbontosea/#post-02ef9501f0cb" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-23:</strong> Carbon to Sea Initiative: Today at the 11th Our Ocean Conference in Kenya, Carbon to Sea ... (<a href="https://www.linkedin.com/company/carbontosea/#post-3bdae23ae046" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "Tokenizes carbon credits on-chain (Polygon/Base) via bridges to registries like Verra and Puro.earth, and operates liquidity pools such as CHAR for biochar CDR credits."
 url: "/directory/toucan/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Toucan: carbon removal services across pathways, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://toucan.earth"
@@ -23,8 +23,8 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://toucan.earth" target="_blank" rel="noopener">https://toucan.earth</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/toucan-protocol/" target="_blank" rel="noopener">toucan-protocol</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-18)</small><br><small>Rests on a public mention on 2026-11-18. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -37,17 +37,15 @@ Toucan is a blockchain-based carbon market infrastructure provider that tokenize
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://toucan.earth))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Marketplace and broker ([source](https://toucan.earth))
-- **2026-11-18** — News: #carbonremoval #cdr #environmentalattributes #newhires #teampuro #soilcarbon | Puro.earth ([source](https://www.linkedin.com/feed/update/urn:li:share:7528823357031665664/))
-- **2026-10-15** — Status Moderate → Active
-- **2026-06-15** — Status Active → Moderate
-- **2026-05-01** — Status Moderate → Active
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://toucan.earth/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://toucan.earth))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Marketplace and broker ([source](https://toucan.earth))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://toucan.earth/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

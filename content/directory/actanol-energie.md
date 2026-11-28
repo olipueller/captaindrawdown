@@ -5,7 +5,7 @@ type: "directory"
 description: "Operates Carbo-FORCE pyrolysis plants that convert biomass into biochar while generating heat and ORC-based electricity, selling biochar and CO2 sink certificates alongside energy contracting."
 url: "/directory/actanol-energie/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Actanol Energie: biochar company, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://actanol-energie.de/"
@@ -22,8 +22,8 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://actanol-energie.de/" target="_blank" rel="noopener">https://actanol-energie.de/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/actanol-energie-gmbh/" target="_blank" rel="noopener">actanol-energie-gmbh</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,13 +36,12 @@ ACTANOL Energie GmbH (Kempten, Germany) was founded in 2024 as a dedicated renew
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Biochar production ([source](https://actanol-energie.de/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://actanol-energie.de/energiegewinnung/))
-- **2026-04-19** — Status Moderate → Active ([source](https://actanol.de/actanol-energie/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://actanol-energie.de/output/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://actanol-energie.de/energiegewinnung/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://actanol-energie.de/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://actanol-energie.de/energiegewinnung/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

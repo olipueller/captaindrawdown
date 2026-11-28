@@ -2,10 +2,10 @@
 title: "Blue Skies Minerals"
 layout: "single"
 type: "directory"
-description: "Reacts captured CO2 with mine tailings plus additives to produce a cementitious carbonated mixture that permanently stores carbon while stabilizing mining waste against leaching."
+description: "German company that developed a process to store CO2 as carbonate minerals in mine tailings and is currently insolvent, according to its website."
 url: "/directory/blue-skies-minerals/"
 pathway: "Mineralization"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Blue Skies Minerals: mineralization company, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.blueskiesminerals.com/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/blueskiesminerals/"
 company_country: "Germany"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The company stores CO2 supplied by carbon capture companies and does not state where that CO2 comes from. Only CO2 captured from the air or from biogenic sources counts as durable removal here. Stored fossil CO2 does not.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
@@ -22,13 +24,13 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://www.blueskiesminerals.com/" target="_blank" rel="noopener">https://www.blueskiesminerals.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/blueskiesminerals/" target="_blank" rel="noopener">blueskiesminerals</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
 
-Blue Skies Minerals is a Berlin-based startup developing the Carbonated Tailings Process, which reacts CO2 with mine tailings to create a cementitious mixture that stores carbon as carbonate minerals while stabilizing mining waste and preventing toxic metal leaching. The company is pre-revenue, seeking investment, has Letters of Intent from mining partners, and plans its first commercial plant by 2027.
+Blue Skies Minerals GmbH is a German company that developed the Carbonated Tailings Process, which reacts large volumes of CO2 with mine tailings to form carbonate minerals. The resulting cementitious mixture can be disposed of underground or at the surface, and the company says it also stabilizes mining waste and stops toxic metals from leaching. It presents itself as a storage site for carbon capture companies that sell carbon credits. Its website states that the company is currently insolvent.
 
 ![Blue Skies Minerals website](/screenshots/blue-skies-minerals.png)
 
@@ -36,15 +38,14 @@ Blue Skies Minerals is a Berlin-based startup developing the Carbonated Tailings
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.blueskiesminerals.com/))
-- **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://www.blueskiesminerals.com/))
-- **2026-09-18** — News: CO2 Mineralization Market Expected to Grow at 10.1% CAGR During 2026-2032 Amid Rising Net-Zero… ([source](https://www.openpr.com/news/4635752/co2-mineralization-market-expected-to-grow-at-10-1-cagr-during))
-- **2026-05-01** — Status Moderate → Active
-- **2026-04-19** — Classified as Mineralization, supplier, 🟡 Moderate ([source](https://www.blueskiesminerals.com/))
-- **2026-04-19** — Status Moderate → Active
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.blueskiesminerals.com/))
+- **2026-11-28:** Method set to Carbonation of waste and tailings ([source](https://www.blueskiesminerals.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Mineralization, supplier ([source](https://www.blueskiesminerals.com/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

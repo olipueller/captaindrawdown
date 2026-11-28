@@ -5,7 +5,7 @@ type: "directory"
 description: "National industry network/association coordinating Italian CDR stakeholders (startups, researchers, policymakers, investors) — not a technology developer or removal supplier itself."
 url: "/directory/italian-carbon-removal-network/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Italian Carbon Removal Network: carbon removal services across pathways, Italy | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.rirc.it"
@@ -22,8 +22,8 @@ company_country: "Italy"
   <tr><th>Website</th><td><a href="https://www.rirc.it" target="_blank" rel="noopener">https://www.rirc.it</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/rirc/" target="_blank" rel="noopener">rirc</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-07)</small><br><small>Rests on a public mention on 2026-11-07. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -36,19 +36,20 @@ The Italian Carbon Removal Network (Rete Italiana Rimozione Carbonio, RIRC) is I
 
 ## History
 
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Research and field building ([source](https://www.rirc.it))
-- **2026-11-07** — News: Italian Carbon Removal Network: E se, per l’aviazione, stoccare la CO2 catturata dall’aria... ([source](https://www.linkedin.com/company/rirc/#post-40dfe0cc18e4))
-- **2026-10-06** — News: Italian Carbon Removal Network: E se la rimozione di CO2 non fosse un'attività a sé, ma un… ([source](https://www.linkedin.com/company/rirc/#post-6229d7595317))
-- **2026-09-04** — News: Italian Carbon Removal Network: La rimozione del carbonio entra nell'EU ETS: la proposta ora è… ([source](https://www.linkedin.com/company/rirc/#post-f0f21bfdeccd))
-- **2026-08-27** — News: Italian Carbon Removal Network: ðaðo La rimozione del carbonio entra nell'EU ETS: la proposta… ([source](https://www.linkedin.com/company/rirc/#post-ae23002610b9))
-- **2026-07-27** — News: Italian Carbon Removal Network: La rimozione del carbonio entra nell'EU ETS: la proposta ora è… ([source](https://www.linkedin.com/company/rirc/#post-fdeeca569ff5))
-- **2026-05-22** — Status Moderate → Active
-- **2026-05-15** — News: The Italian Carbon Removal Network is live ([source](https://www.negative-emissions.org/updates/the-italian-carbon-removal-network-is-live))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://carbonherald.com/italy-is-launching-its-first-dedicated-carbon-removals-network/))
-- **2026-04-18** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://carbonherald.com/italy-is-launching-its-first-dedicated-carbon-removals-network/))
-- **2026-04-18** — Added to the directory ([source](https://www.negative-emissions.org/updates/the-italian-carbon-removal-network-is-live))
+### The entry
+
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Research and field building ([source](https://www.rirc.it))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Enabling Tech, enabling company ([source](https://carbonherald.com/italy-is-launching-its-first-dedicated-carbon-removals-network/))
+- **2026-04-18:** Added to the directory ([source](https://www.negative-emissions.org/updates/the-italian-carbon-removal-network-is-live))
+
+### News that name the company
+
+- **2026-11-07:** Italian Carbon Removal Network: E se, per l’aviazione, stoccare la CO2 catturata dall’aria ... ([source](https://www.linkedin.com/company/rirc/#post-40dfe0cc18e4))
+- **2026-10-06:** Italian Carbon Removal Network: E se la rimozione di CO2 non fosse un'attività a sé, ma un ... ([source](https://www.linkedin.com/company/rirc/#post-6229d7595317))
+- **2026-09-04:** Italian Carbon Removal Network: La rimozione del carbonio entra nell'EU ETS: la proposta ora è ... ([source](https://www.linkedin.com/company/rirc/#post-f0f21bfdeccd))
+- **2026-05-15:** The Italian Carbon Removal Network is live ([source](https://www.negative-emissions.org/updates/the-italian-carbon-removal-network-is-live))
 
 ---
 

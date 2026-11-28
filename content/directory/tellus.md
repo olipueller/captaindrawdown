@@ -2,10 +2,10 @@
 title: "Tellus"
 layout: "single"
 type: "directory"
-description: "Tellus converts agricultural biomass residues into biochar via pyrolysis for soil amendment and carbon removal."
+description: "Tellus turns agricultural waste into biochar in Brazil to store carbon in soil and issues carbon removal certificates from its production."
 url: "/directory/tellus/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Tellus: biochar company, Brazil | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://tellusbiocarbon.com/"
@@ -22,13 +22,13 @@ company_country: "Brazil"
   <tr><th>Website</th><td><a href="https://tellusbiocarbon.com/" target="_blank" rel="noopener">https://tellusbiocarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/tellusbiocarbon/" target="_blank" rel="noopener">tellusbiocarbon</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-15)</small><br><small>Rests on a public mention on 2026-08-15. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Tellus is a Brazilian climate-tech company transforming biomass residues into biochar, a carbon-negative solution that regenerates soils and removes carbon from the atmosphere, working with local producers to turn biomass waste into long-term value for farming. The company is a member of the CDR30 industry group and operates as a pure-play CDR supplier.
+Tellus is a São Paulo, Brazil based company that converts agricultural waste into biochar, which is applied to soil to store carbon and improve soil structure, water retention and fertility. The company accounts for carbon removal certificates (CORCs) from its biochar production separately from the physical biochar and keeps the right to claim them. Tellus is a member of the CDR30 industry group and announced a partnership with Climeworks in August 2026.
 
 ![Tellus website](/screenshots/tellus.png)
 
@@ -36,17 +36,18 @@ Tellus is a Brazilian climate-tech company transforming biomass residues into bi
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://tellusbiocarbon.com/))
-- **2026-08-15** — News: Tellus: Tellus is pleased to partner with Climeworks, a global leader in high-integrity carbon… ([source](https://www.linkedin.com/company/tellusbiocarbon/#post-d845015f5c01))
-- **2026-08-15** — Status Suspect → Active ([source](https://cdr30.org/member/tellus/))
-- **2026-05-01** — Status Moderate → Suspect ([source](https://cdr30.org/member/tellus/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://cdr30.org/member/tellus/))
-- **2026-04-19** — Merged a duplicate entry: Tellus Biocarbon
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://tellusbiocarbon.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://tellusbiocarbon.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://tellusbiocarbon.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Tellus Biocarbon
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://tellusbiocarbon.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-15:** Tellus: Tellus is pleased to partner with Climeworks, a global leader in high-integrity carbon ... ([source](https://www.linkedin.com/company/tellusbiocarbon/#post-d845015f5c01))
 
 ---
 

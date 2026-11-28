@@ -2,10 +2,10 @@
 title: "Aemetis"
 layout: "single"
 type: "directory"
-description: "Aemetis Carbon Capture subsidiary is developing Class VI CO2 injection wells in California's Central Valley to sequester CO2 from parent Aemetis' ethanol plant, dairy RNG digesters, and planned…"
+description: "Aemetis Carbon Capture subsidiary is developing Class VI CO2 injection wells in California's Central Valley to sequester CO2 from parent Aemetis' ethanol plant, dairy RNG digesters, and planned SAF/renewable diesel facility (BECCS), plus third-party refinery CO2."
 url: "/directory/aemetis/"
 pathway: "BECCS"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Aemetis: BECCS as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.aemetis.com"
@@ -24,8 +24,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.aemetis.com" target="_blank" rel="noopener">https://www.aemetis.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aemetis/" target="_blank" rel="noopener">aemetis</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-25)</small><br><small>Rests on a public mention on 2026-11-25 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
@@ -38,15 +38,18 @@ Aemetis (NASDAQ: AMTX) is a Cupertino, California-based renewable natural gas, e
 
 ## History
 
-- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://www.aemetis.com))
-- **2026-11-25** — News: Aemetis: Aemetis Biogas Receives CARB Approval for Six Dairy RNG Pathways.… ([source](https://www.linkedin.com/company/aemetis/#post-7032f746c967))
-- **2026-09-19** — News: Aemetis: This week, weâre installing six 3,500-horsepower turbofans for the mechanical vapor… ([source](https://www.linkedin.com/company/aemetis/#post-0032a81c842a))
-- **2026-09-03** — News: Avnos’ HDAC technology produces water while capturing CO2. It integrates with data centers… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mummqjtqw22j))
-- **2026-08-13** — News: Aemetis: Progress on our mechanical vapor recompression system at the Keyes, California, ethanol… ([source](https://www.linkedin.com/company/aemetis/#post-599f11e96d6a))
-- **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://www.aemetis.com/products/carbon-capture/))
-- **2026-04-19** — Classified as BECCS, division, 🟢 Active ([source](https://www.aemetis.com/aemetis-awarded-the-first-co2-sequestration-characterization-well-permit-issued-by-the-state-of-california/))
-- **2026-04-18** — Classified as BECCS, division, 🟢 Active ([source](https://www.aemetis.com/products/carbon-capture/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Fermentation CO2 with storage ([source](https://www.aemetis.com))
+- **2026-04-19:** Now listed as side business ([source](https://www.aemetis.com/products/carbon-capture/))
+- **2026-04-18:** Classified as BECCS, division of a larger company ([source](https://www.aemetis.com/products/carbon-capture/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-25:** Aemetis: Aemetis Biogas Receives CARB Approval for Six Dairy RNG Pathways. https://lnkd.in/gp9Hqsaz ... ([source](https://www.linkedin.com/company/aemetis/#post-7032f746c967))
+- **2026-09-19:** Aemetis: This week, we’re installing six 3,500-horsepower turbofans for the mechanical vapor ... ([source](https://www.linkedin.com/company/aemetis/#post-0032a81c842a))
+- **2026-08-13:** Aemetis: Progress on our mechanical vapor recompression system at the Keyes, California, ethanol ... ([source](https://www.linkedin.com/company/aemetis/#post-599f11e96d6a))
 
 ---
 

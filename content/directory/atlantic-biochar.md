@@ -5,7 +5,7 @@ type: "directory"
 description: "Plans to pyrolyze Moroccan agricultural residues, mainly olive pomace and pruning biomass, into biochar, and to sell the result as durable carbon removal credits."
 url: "/directory/atlantic-biochar/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Atlantic Biochar: biochar company, Morocco | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://atlanticbiochar.org/"
@@ -20,7 +20,7 @@ company_country: "Morocco"
   <tr><th>Country</th><td>Morocco</td></tr>
   <tr><th>Website</th><td><a href="https://atlanticbiochar.org/" target="_blank" rel="noopener">https://atlanticbiochar.org/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -31,11 +31,12 @@ Atlantic Biochar SARL AU is an early-stage biochar carbon removal developer base
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://atlanticbiochar.org/))
-- **2026-11-28** — Method set to Biochar production ([source](https://atlanticbiochar.org/))
-- **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://atlanticbiochar.org/))
-- **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://biochar-international.org/about-us/member-directory/))
-- **2026-11-16** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://atlanticbiochar.org/))
+- **2026-11-28:** Method set to Biochar production ([source](https://atlanticbiochar.org/))
+- **2026-11-16:** Classified as Biochar, supplier ([source](https://biochar-international.org/about-us/member-directory/))
+- **2026-11-16:** Added to the directory
 
 ---
 

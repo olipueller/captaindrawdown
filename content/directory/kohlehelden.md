@@ -5,7 +5,7 @@ type: "directory"
 description: "Operates a BIOMACON pyrolysis unit converting regional wood chips into EBC-certified plant charcoal and GMP+-certified feed charcoal, with waste heat feeding a local district-heating network."
 url: "/directory/kohlehelden/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "KohleHelden: biochar company, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://kohlehelden.de/"
@@ -20,7 +20,7 @@ company_country: "Germany"
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://kohlehelden.de/" target="_blank" rel="noopener">https://kohlehelden.de/</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-02-01)</small><br><small>Rests on a dated post on its website of 2026-02-01. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -33,14 +33,12 @@ KohleHelden is a family-run biochar producer in Zierenberg (North Hesse, Germany
 
 ## History
 
-- **2026-11-28** — Status: Suspect → Active. Rests on a dated post on its website of 2026-02-01.
-- **2026-11-28** — Method set to Biochar production ([source](https://kohlehelden.de/))
-- **2026-08-15** — Status Moderate → Suspect ([source](https://www.moebel.de/garten/pflanzen?data-sheet=4b59640ca1afc9d6bd6b8af3adec86ed))
-- **2026-05-01** — Status Active → Moderate ([source](https://www.moebel.de/garten/pflanzen?data-sheet=4b59640ca1afc9d6bd6b8af3adec86ed))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://kohlehelden.de/))
-- **2026-04-19** — Status Active → Moderate ([source](https://www.moebel.de/garten/pflanzen?data-sheet=4b59640ca1afc9d6bd6b8af3adec86ed))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://kohlehelden.de/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://kohlehelden.de/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Suspect → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://kohlehelden.de/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

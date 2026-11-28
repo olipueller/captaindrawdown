@@ -2,16 +2,18 @@
 title: "SIOTUU"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes residual Alpine wood via Syncraft technology to co-produce electricity, heat and biochar sold for barbecue/agricultural/industrial use plus carbon removal credits."
+description: "Austrian company that turns residual Alpine wood into electricity, heat and biochar for construction, plastics, agriculture, metallurgy and barbecue."
 url: "/directory/siotuu/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "SIOTUU: biochar company, Austria | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://siotuu.com/en/home-e/"
 company_country: "Austria"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biochar that ends up in soil, construction materials or plastics counts as durable carbon removal. Charcoal sold for barbecue or used in metallurgy is burned and does not count.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -20,12 +22,12 @@ company_country: "Austria"
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Website</th><td><a href="https://siotuu.com/en/home-e/" target="_blank" rel="noopener">https://siotuu.com/en/home-e/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
 
-SIOTUU GmbH is an Austrian biochar producer based in Fließ/Landeck, Tyrol, that uses Syncraft pyrolysis technology to co-generate electricity, heat and biochar from residual Alpine wood. Biochar is marketed under the Alpenkohle brand for barbecue, agriculture, construction and metallurgy, and carbon removal credits are distributed via partners including Klimate.
+SIOTUU GmbH is based in Fließ near Landeck in Tyrol, Austria, and pyrolyses regional residual wood to produce green electricity, heat and biochar in the same process, using Syncraft technology. It sells the biochar under the Alpenkohle brand for construction, plastics, agriculture, municipal uses, metallurgy and barbecue. It sells carbon removal credits from the biochar through partners including Klimate.
 
 ![SIOTUU website](/screenshots/siotuu.png)
 
@@ -33,15 +35,12 @@ SIOTUU GmbH is an Austrian biochar producer based in Fließ/Landeck, Tyrol, that
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Biochar as a co-product ([source](https://siotuu.com/en/home-e/))
-- **2026-06-15** — Status Suspect → Likely Dead ([source](https://www.klimate.co/project/siotuu-biochar))
-- **2026-05-01** — Status Moderate → Suspect ([source](https://www.klimate.co/project/siotuu-biochar))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://siotuu.com/en/home-e/))
-- **2026-04-19** — Status Active → Suspect ([source](https://www.klimate.co/project/siotuu-biochar))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://siotuu.com/en/home-e/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://siotuu.com/en/home/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar as a co-product ([source](https://siotuu.com/en/home-e/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://siotuu.com/en/home/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

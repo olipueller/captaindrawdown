@@ -1,19 +1,19 @@
 ---
-title: "PENNSACO TECHNOLOGIES"
+title: "Pennsaco Technologies"
 layout: "single"
 type: "directory"
-description: "Patented thermal conversion / gasification of biomass, plastic, and MSW feedstocks to produce \"Ultra Green Hydrogen,\" renewable electricity, and high-purity biochar as a carbon-sequestration…"
+description: "Pennsaco Technologies develops a patented process that turns waste into hydrogen fuel, electricity and biochar for soil application."
 url: "/directory/pennsaco-technologies/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
-seo_title: "PENNSACO TECHNOLOGIES: biochar company, United States | Captain Drawdown"
+liveliness: "No recent evidence"
+seo_title: "Pennsaco Technologies: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://pennsaco.com/"
 company_country: "United States"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar from biogenic waste applied to soil counts as carbon removal; the hydrogen, the electricity and char made from plastics or tires do not.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biochar made from biogenic waste and applied to soil counts as durable carbon removal. The hydrogen and electricity are energy products, and char made from plastics or tires contains fossil carbon, so neither counts as removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -22,24 +22,26 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://pennsaco.com/" target="_blank" rel="noopener">https://pennsaco.com/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
 
-Pennsaco Technologies is a Radnor, Pennsylvania company (founded 2018) developing a waste-to-hydrogen thermal conversion process whose biochar co-product is marketed as permanent carbon removal.
+Pennsaco Technologies is a Radnor, Pennsylvania company developing a patented thermal conversion process, which it calls the Dual Stream Hydrogen Production System, that turns waste into hydrogen fuel, electricity and biochar. Its feedstocks include agricultural and forestry residues, municipal waste, plastics and tires. The company sells the hydrogen as a transport fuel and the biochar for spreading on farmland and damaged land, where it stores carbon in the soil. Its website does not name an operating plant, a customer or issued carbon credits.
 
-![PENNSACO TECHNOLOGIES website](/screenshots/pennsaco-technologies.png)
+![Pennsaco Technologies website](/screenshots/pennsaco-technologies.png)
 
 
 
 ## History
 
-- **2026-11-28** — Method set to Biochar as a co-product ([source](https://pennsaco.com/))
-- **2026-05-01** — Status Suspect → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://pennsaco.com/))
-- **2026-04-19** — Status Suspect → Moderate
-- **2026-04-18** — Added to the directory ([source](https://pennsaco.com/))
+### The entry
+
+- **2026-11-28:** Name changed from "PENNSACO TECHNOLOGIES" to "Pennsaco Technologies"
+- **2026-11-28:** Method set to Biochar as a co-product ([source](https://pennsaco.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://pennsaco.com/))
+- **2026-04-18:** Added to the directory ([source](https://pennsaco.com/))
 
 ---
 

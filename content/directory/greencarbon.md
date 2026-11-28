@@ -2,10 +2,10 @@
 title: "Greencarbon"
 layout: "single"
 type: "directory"
-description: "Broker/marketplace platform selling CO2 removal certificates from Dutch and Belgian nature-based and soil carbon removal projects, certified via ONCRA registry."
+description: "Dutch platform that sells ONCRA-certified CO2 removal certificates from Dutch and Belgian projects to businesses and public bodies."
 url: "/directory/greencarbon/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Greencarbon: carbon removal services across pathways, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.greencarbon.nl"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/greencarbon-bv/"
 company_country: "Netherlands"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Greencarbon removes no CO2 itself and resells certificates from other developers. Most projects store carbon in trees, bamboo or soil, with olivine weathering as the only rock-based method. The ERE's for electric vehicle charging and the footprint advice are emission reduction services, not carbon removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
@@ -23,13 +25,13 @@ company_country: "Netherlands"
   <tr><th>Website</th><td><a href="https://www.greencarbon.nl" target="_blank" rel="noopener">https://www.greencarbon.nl</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/greencarbon-bv/" target="_blank" rel="noopener">greencarbon-bv</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-08)</small><br><small>Rests on a public mention on 2026-09-08. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
 
-Greencarbon is a Dutch broker/marketplace for CO2 removal certificates based in Aalsmeer, Netherlands. The company sells carbon removal credits from Dutch and Belgian projects (farmers and project developers) to SMEs and governments, with credits certified through registries such as ONCRA. They do not physically remove CO2 themselves but act as an intermediary in the CDR ecosystem.
+Greencarbon is a platform in Aalsmeer, Netherlands, that sells CO2 removal certificates to small and medium businesses and public bodies. The certificates come from Dutch and Belgian projects run by farmers and developers, plus one bamboo project in Portugal. These include tree and bamboo planting by BambooLogic and Paulownia Cultures, soil storage by Veenmakers and olivine weathering by greenSand in Enkhuizen. Projects are certified through ONCRA, the certification body of Stichting Climate Cleanup, and the website states that 75% of certificate revenue goes to the project developers. Greencarbon also offers CO2 footprint calculation, offsetting advice and Dutch emission reduction units (ERE's) for electric vehicle charging.
 
 ![Greencarbon website](/screenshots/greencarbon.png)
 
@@ -37,15 +39,15 @@ Greencarbon is a Dutch broker/marketplace for CO2 removal certificates based in 
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.greencarbon.nl))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.greencarbon.nl))
-- **2026-09-15** — Status Moderate → Active
-- **2026-09-08** — News: #industrie #landwirtschaft #regionale #kreislaufwirtschaft #syncraft #tirol #innovation… ([source](https://www.linkedin.com/feed/update/urn:li:share:7502632448141189120/))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://greencarbon.nl/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.greencarbon.nl))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Marketplace and broker ([source](https://www.greencarbon.nl))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://greencarbon.nl/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

@@ -2,10 +2,10 @@
 title: "Carbons Finland"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes willow biomass into porous biochar sold for soil improvement, stormwater filtration, and landscaping applications."
+description: "Produces porous biochar from Finnish wood, mainly willow, for stormwater treatment, landscaping, composting and organic farming."
 url: "/directory/carbons-finland/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Carbons Finland: biochar company, Finland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carbons.fi/en/home/"
@@ -22,13 +22,13 @@ company_country: "Finland"
   <tr><th>Website</th><td><a href="https://carbons.fi/en/home/" target="_blank" rel="noopener">https://carbons.fi/en/home/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbons-finland-oy/" target="_blank" rel="noopener">carbons-finland-oy</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Carbons Finland Oy is a micro-enterprise in Kouvola, Finland, founded in 2014, producing willow-based porous biochar for stormwater treatment, landscaping, composting, nutrient recycling and organic farming. Products are sold under the Carbons brand and the company is listed on the Puro.earth biochar registry. Revenue was approximately €324k in 2023 with roughly one employee.
+Carbons Finland Oy is a company in Kouvola, Finland, founded in 2014, that produces porous biochar from Finnish wood and prefers willow as its raw material. It offers willow farmers production contracts and sells the biochar in bulk bags for stormwater and runoff treatment, landscaping substrates, composting and nutrient recycling, and organic farming. Its products are listed in the Finnish national register of organic production and the national register of fertilizer product operators, and consumer packs are sold through the Viherpeukalot online store.
 
 ![Carbons Finland website](/screenshots/carbons-finland.png)
 
@@ -39,15 +39,12 @@ Carbons Finland Oy is a micro-enterprise in Kouvola, Finland, founded in 2014, p
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Biochar production ([source](https://carbons.fi/en/home/))
-- **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.sitra.fi/en/cases/biochar-enhances-nutrient-recycling-carbon-sequestration/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://carbons.fi/en/the-company/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://carbons.fi/en/home/))
-- **2026-04-19** — Status Suspect → Likely Dead ([source](https://www.sitra.fi/en/cases/biochar-enhances-nutrient-recycling-carbon-sequestration/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://carbons.fi/en/home/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://carbons.fi/en/the-company/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://carbons.fi/en/home/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://carbons.fi/en/the-company/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

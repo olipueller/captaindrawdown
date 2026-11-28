@@ -5,7 +5,7 @@ type: "directory"
 description: "Decentralized smallholder biochar production using low-tech Kon-Tiki flame-curtain kilns on crop residues, with MRV and farmer-revenue-sharing model."
 url: "/directory/kalp-climate-tech/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Kalp Climate Tech: biochar company, India | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.krishecarbon.com/"
@@ -22,8 +22,8 @@ company_country: "India"
   <tr><th>Website</th><td><a href="https://www.krishecarbon.com/" target="_blank" rel="noopener">https://www.krishecarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/krishe-carbon/" target="_blank" rel="noopener">krishe-carbon</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-20)</small><br><small>Rests on a public mention on 2026-09-20. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,14 +36,18 @@ Kalp Climate Tech (operating as KriSHE Carbon) is an India-based biochar CDR sup
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company posts under its name on its own LinkedIn page ([source](https://www.linkedin.com/company/krishe-carbon/))
-- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://www.krishecarbon.com/))
-- **2026-09-20** — News: Kalp Climate Tech: In June we showed up on a global list. AlliedOffsets named us among the top… ([source](https://www.linkedin.com/company/krishe-carbon/#post-a848c547ba0c))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.krishecarbon.com/))
-- **2026-04-19** — Status Moderate → Active
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.krishecarbon.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company posts under its name on its own LinkedIn page ([source](https://www.linkedin.com/company/krishe-carbon/))
+- **2026-11-28:** Method set to Smallholder kiln projects ([source](https://www.krishecarbon.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.krishecarbon.com/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-09-20:** Kalp Climate Tech: In June we showed up on a global list. AlliedOffsets named us among the top ... ([source](https://www.linkedin.com/company/krishe-carbon/#post-a848c547ba0c))
 
 ---
 

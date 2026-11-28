@@ -2,10 +2,10 @@
 title: "Ecoera"
 layout: "single"
 type: "directory"
-description: "Produces biochar via pyrolysis of pelletized agricultural residues using PYREG P500/P1500 systems at a facility in Hammenhög, Sweden, selling CORCs verified under the European Biochar Certificate and…"
+description: "Produces biochar via pyrolysis of pelletized agricultural residues using PYREG P500/P1500 systems at a facility in Hammenhög, Sweden, selling CORCs verified under the European Biochar Certificate and Puro.earth methodology."
 url: "/directory/ecoera/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Ecoera: biochar company, Sweden | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://ecoera.se/"
@@ -22,8 +22,8 @@ company_country: "Sweden"
   <tr><th>Website</th><td><a href="https://ecoera.se/" target="_blank" rel="noopener">https://ecoera.se/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ecoera-ab/" target="_blank" rel="noopener">ecoera-ab</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-27)</small><br><small>Rests on a public mention on 2026-09-27. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth</td></tr>
 </table>
 
@@ -48,18 +48,17 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://ecoera.se/))
-- **2026-09-27** — News: We have over 40 Biomass Carbon Removal and Storage projects in the Rainbow Registry. These include ([source](https://www.linkedin.com/feed/update/urn:li:share:7508797384219361280/))
-- **2026-06-24** — News: In 2009, ECOERA AB started one of Europe&amp;#39;s earliest industrial biochar projects. Their firs ([source](https://www.linkedin.com/feed/update/urn:li:share:7474748029082894336/))
-- **2026-05-11** — Status Moderate → Active ([source](https://puro.earth/marketplace/ecoera))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://ecoera.se/))
-- **2026-04-19** — Merged a duplicate entry: Ecoera AB
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://ecoera.se/))
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Status Active → Moderate ([source](https://puro.earth/marketplace/ecoera))
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://ecoera.se/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://ecoera.se/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Ecoera AB
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://ecoera.se/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-06-24:** In 2009, ECOERA AB started one of Europe's earliest industrial biochar projects. Their ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7474748029082894336/))
 
 ---
 

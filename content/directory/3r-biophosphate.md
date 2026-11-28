@@ -5,7 +5,7 @@ type: "directory"
 description: "High-temperature (up to 850°C) zero-emission pyrolysis of food-grade animal bones and wood biomass producing phosphate biofertilizer, biochar soil amendments, and adsorbents."
 url: "/directory/3r-biophosphate/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "3R-BioPhosphate: biochar as a side business, Hungary | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://biophosphate.net/"
@@ -22,8 +22,8 @@ company_country: "Hungary"
   <tr><th>Website</th><td><a href="https://biophosphate.net/" target="_blank" rel="noopener">https://biophosphate.net/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/terra-humana-clean-technology-development-engineering-and-manufacturing-ltd./" target="_blank" rel="noopener">terra-humana-clean-technology-development-engineering-and-manufacturing-ltd.</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
@@ -36,16 +36,13 @@ company_country: "Hungary"
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The…
-- **2026-11-28** — Method set to Biochar production ([source](https://biophosphate.net/))
-- **2026-09-15** — Status Suspect → Likely Dead ([source](https://circulareconomy.europa.eu/platform/en/good-practices/3r-biophosphate-ltd-pioneering-zero-emission-and-energy-independent-pyrolysis-and-nutrient-recovery))
-- **2026-05-01** — Status Active → Suspect ([source](https://circulareconomy.europa.eu/platform/en/good-practices/3r-biophosphate-ltd-pioneering-zero-emission-and-energy-independent-pyrolysis-and-nutrient-recovery))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://biophosphate.net/))
-- **2026-04-19** — Status Active → Suspect ([source](https://circulareconomy.europa.eu/platform/en/good-practices/3r-biophosphate-ltd-pioneering-zero-emission-and-energy-independent-pyrolysis-and-nutrient-recovery))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://biophosphate.net/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://biophosphate.net/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://biophosphate.net/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://biophosphate.net/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://biophosphate.net/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://biophosphate.net/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

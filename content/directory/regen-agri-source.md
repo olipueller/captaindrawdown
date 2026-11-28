@@ -5,7 +5,7 @@ type: "directory"
 description: "Sells high-grade biochar and biochar/poultry-litter pellets as agricultural soil amendments alongside a microbial/enzyme product line, without issuing verified carbon removal credits."
 url: "/directory/regen-agri-source/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Regen Agri-Source: biochar services, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.ragris.com/"
@@ -20,7 +20,7 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.ragris.com/" target="_blank" rel="noopener">https://www.ragris.com/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 
 ## About
@@ -33,15 +33,13 @@ Regen Agri-Source is a small Missouri-based agricultural retailer in Stover, MO 
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The…
-- **2026-11-28** — Method set to Biochar products ([source](https://www.ragris.com/))
-- **2026-09-15** — Status Suspect → Likely Dead ([source](https://www.ragris.com/))
-- **2026-05-01** — Status Active → Suspect ([source](https://www.ragris.com/))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.ragris.com/))
-- **2026-04-19** — Status Active → Suspect ([source](https://www.ragris.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.ragris.com/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.ragris.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar products ([source](https://www.ragris.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.ragris.com/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.ragris.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

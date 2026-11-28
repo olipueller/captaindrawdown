@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolyzes mixed hardwood sawmill residues into high-carbon biochar (up to ~90% C) sold for agriculture, stormwater management, livestock bedding and soil amendment uses."
 url: "/directory/metzler/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Metzler: biochar as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.metzlerbiochar.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.metzlerbiochar.com/" target="_blank" rel="noopener">https://www.metzlerbiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/metzler-forest-products/" target="_blank" rel="noopener">metzler-forest-products</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
   <tr><th>Listed on registries</th><td>Climate Action Reserve</td></tr>
 </table>
 
@@ -45,16 +45,14 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Method set to Biochar production ([source](https://www.metzlerbiochar.com/))
-- **2026-10-15** — Status Likely Dead → Active ([source](https://www.metzlerbiochar.com/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://www.metzlerbiochar.com/))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.metzlerbiochar.com/))
-- **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://www.metzlerbiochar.com/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://www.metzlerbiochar.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.metzlerbiochar.com/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.metzlerbiochar.com/research))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.metzlerbiochar.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.metzlerbiochar.com/))
+- **2026-04-19:** Now listed as division of a larger company ([source](https://www.metzlerbiochar.com/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.metzlerbiochar.com/research))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

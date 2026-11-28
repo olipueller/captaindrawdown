@@ -2,10 +2,10 @@
 title: "Circle Carbon"
 layout: "single"
 type: "directory"
-description: "Kon-Tiki kiln pyrolysis of organic/garden waste biomass into biochar, composted into a biochar-based soil substrate (\"Terra Llum\") applied on the farm."
+description: "Circle Carbon develops industrial biochar plants in Brazil that turn sawmill residues into biochar for soils and carbon removal credits."
 url: "/directory/circle-carbon/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Circle Carbon: biochar company, Spain | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://circlecarbon.com/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/circlecarbon/"
 company_country: "Spain"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Biochar applied to soil counts as durable removal here. Byproducts such as wood vinegar and bio-oils are not removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -22,13 +24,13 @@ company_country: "Spain"
   <tr><th>Website</th><td><a href="https://circlecarbon.com/" target="_blank" rel="noopener">https://circlecarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/circlecarbon/" target="_blank" rel="noopener">circlecarbon</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-18)</small><br><small>Rests on a public mention on 2026-11-18. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
 
-Circle Carbon Labs is a small social enterprise in Mallorca, Spain producing biochar from organic/garden waste using Kon-Tiki kilns and blending it into a "Terra Llum" soil substrate applied on-site for soil regeneration and organic produce. Following pandemic-era setbacks, the company has pivoted toward education, R&D, and guided farm tours alongside its biochar/compost production, with no registry issuances and only 1 employee on LinkedIn.
+Circle Carbon is a biochar project developer, owner and operator that is developing industrial-scale pyrolysis plants in Brazil, using sawmill residues as feedstock. Its first Brazilian plant is in the development phase, with a secured site and DeCarbo Engineering as engineering partner, and is designed to produce 20,000 tonnes of biochar per year at full capacity. The biochar is to be sold pure or blended with compost into soil substrates and bio-fertilisers, with carbon removal credits as a further revenue stream. The company ran a demonstration site in Mallorca, Spain from 2018 until its planned closure in 2023, and in November 2026 announced a partnership with Aperam BioEnergia.
 
 ![Circle Carbon website](/screenshots/circle-carbon.png)
 
@@ -36,14 +38,17 @@ Circle Carbon Labs is a small social enterprise in Mallorca, Spain producing bio
 
 ## History
 
-- **2026-11-28** — Status: No recent evidence → Active. Rests on a public mention on 2026-11-18.
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://circlecarbon.com/))
-- **2026-11-28** — Method set to Biochar production ([source](https://circlecarbon.com/))
-- **2026-11-18** — News: Circle Carbon: Aperam BioEnergia and Circle Carbon partnering to advance circular innovation and... ([source](https://www.linkedin.com/company/circlecarbon/#post-dea2f83e47a1))
-- **2026-05-01** — Status Suspect → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://circlecarbon.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://circlecarbon.com/))
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://circlecarbon.com/))
+- **2026-11-28:** Method set to Biochar production ([source](https://circlecarbon.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (No recent evidence → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://circlecarbon.com/))
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-11-18:** Circle Carbon: Aperam BioEnergia and Circle Carbon partnering to advance circular innovation and ... ([source](https://www.linkedin.com/company/circlecarbon/#post-dea2f83e47a1))
 
 ---
 

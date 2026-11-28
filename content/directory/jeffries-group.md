@@ -2,10 +2,10 @@
 title: "Jeffries Group"
 layout: "single"
 type: "directory"
-description: "Pyrolysis of oversize woody green-waste feedstock (Pyrocal CCT technology) into biochar that is blended into organic compost/fertiliser and registered on Puro.earth."
+description: "South Australian compost and soil producer that pyrolyses woody green waste into biochar for its CulChar fertiliser and has a Puro.earth-registered project."
 url: "/directory/jeffries-group/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Jeffries Group: biochar as a side business, Australia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://jeffries.com.au/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/jeffries/"
 company_country: "Australia"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar made from woody green waste counts as durable carbon removal here. The main composting, soil and mulch business does not.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -22,14 +24,14 @@ company_country: "Australia"
   <tr><th>Website</th><td><a href="https://jeffries.com.au/" target="_blank" rel="noopener">https://jeffries.com.au/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/jeffries/" target="_blank" rel="noopener">jeffries</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2028-01-31 (registry read 2026-11-16). <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2028-01-31)</small></td></tr>
 </table>
 
 ## About
 
-Jeffries Group is a fourth-generation South Australian family composting and soil products company that recycles over 150,000 tonnes of organic material annually from Adelaide councils into compost, soil and mulch. In 2021 it commissioned a biochar plant (using Pyrocal CCT pyrolysis technology) that processes oversize woody material into biochar, blended into their CulChar organic fertiliser and sold as Puro.earth-listed CORCs. Composting/soil products remains the core business; biochar is an adjacent value-added product stream.
+Jeffries Group is a South Australian family business, founded in 1842, that turns green organics from most of metropolitan Adelaide's council kerbside collections and from commercial sources into compost, soil and mulch at its site in Wingfield. It also runs a biochar plant using Pyrocal pyrolysis technology that converts oversize woody material into biochar. The biochar goes into its certified organic CulChar fertiliser, and the company has a biochar project registered with Puro.earth since 2022.
 
 ![Jeffries Group website](/screenshots/jeffries-group.png)
 
@@ -48,11 +50,12 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://jeffries.com.au/))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://jeffries.com.au/home-gardening/jeffries-culchar/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://registry.puro.earth/projects/114352))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://jeffries.com.au/about-us/corc/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://jeffries.com.au/))
+- **2026-04-19:** Now listed as side business ([source](https://jeffries.com.au/home-gardening/jeffries-culchar/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://jeffries.com.au/about-us/corc/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

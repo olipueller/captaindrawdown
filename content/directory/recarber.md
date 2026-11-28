@@ -5,7 +5,7 @@ type: "directory"
 description: "Software platform and commercial developer that matches biogenic CO2 emitters (CHP, pulp/paper) with CDR buyers and orchestrates financing for BECCS projects in the Nordics."
 url: "/directory/recarber/"
 pathway: "BECCS"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "ReCarber: BECCS company, Sweden | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://recarber.com/"
@@ -22,8 +22,8 @@ company_country: "Sweden"
   <tr><th>Website</th><td><a href="https://recarber.com/" target="_blank" rel="noopener">https://recarber.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/recarber/" target="_blank" rel="noopener">recarber</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-23)</small><br><small>Rests on a public mention on 2026-11-23. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,14 +36,17 @@ ReCarber is a Stockholm-based startup founded in 2024 that operates a platform t
 
 ## History
 
-- **2026-11-28** — Focus changed from ecosystem to supplier: the company is a supplier by its method (Project developer)
-- **2026-11-28** — Method set to Project developer ([source](https://recarber.com/emitters))
-- **2026-11-28** — Method set to Capture technology and project development ([source](https://recarber.com/))
-- **2026-11-23** — News: ReCarber: On Friday the Swedish Energy Agency ( Energimyndigheten ) announced the results of the... ([source](https://www.linkedin.com/company/recarber/#post-12755ff81f76))
-- **2026-10-22** — News: ReCarber: On Friday the Swedish Energy Agency ( Energimyndigheten ) announced the results of the… ([source](https://www.linkedin.com/company/recarber/#post-1841a262140a))
-- **2026-04-19** — Classified as BECCS, ecosystem, 🟢 Active ([source](https://recarber.com/))
-- **2026-04-18** — Classified as BECCS, supplier, 🟢 Active ([source](https://recarber.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Now listed as supplier: the company is a supplier by its method (Project developer)
+- **2026-11-28:** Method set to Project developer ([source](https://recarber.com/emitters))
+- **2026-04-19:** Now listed as enabling company ([source](https://recarber.com/))
+- **2026-04-18:** Classified as BECCS, supplier ([source](https://recarber.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-23:** ReCarber: On Friday the Swedish Energy Agency ( Energimyndigheten ) announced the results of the ... ([source](https://www.linkedin.com/company/recarber/#post-12755ff81f76))
 
 ---
 

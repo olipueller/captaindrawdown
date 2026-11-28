@@ -5,7 +5,7 @@ type: "directory"
 description: "Operates a carbon credit exchange, auction house, and project marketplace for voluntary carbon credits (including carbon removals contracts) and environmental commodities."
 url: "/directory/climate-impact-x/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Climate Impact X: carbon removal services across pathways, Singapore | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.climateimpactx.com/"
@@ -20,7 +20,7 @@ company_country: "Singapore"
   <tr><th>Country</th><td>Singapore</td></tr>
   <tr><th>Website</th><td><a href="https://www.climateimpactx.com/" target="_blank" rel="noopener">https://www.climateimpactx.com/</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-27)</small><br><small>Rests on a public mention on 2026-08-27. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -33,20 +33,20 @@ Climate Impact X (CIX) is a Singapore-headquartered global carbon exchange and m
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.climateimpactx.com/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.climateimpactx.com/))
-- **2026-09-15** — Status Moderate → Active
-- **2026-08-27** — News: Climate Impact X, Carbonplace To Merge As Carbon Markets Seek Greater Scale - Carbon Herald ([source](https://carbonherald.com/climate-impact-x-and-carbonplace-to-merge-as-carbon-markets-seek-greater-scale/))
-- **2026-08-27** — News: Climate Impact X, Carbonplace To Merge As Carbon Markets Seek Greater Scale ([source](https://carbonherald.com/climate-impact-x-and-carbonplace-to-merge-as-carbon-markets-seek-greater-scale/?utm_source=rss&utm_medium=rss&utm_campaign=climate-impact-x-and-carbonplace-to-merge-as-carbon-markets-seek-greater-scale))
-- **2026-08-27** — News: Carbonplace: We announced a significant milestone today. Climate Impact X and Carbonplace… ([source](https://www.linkedin.com/company/carbonplace/#post-ed1b00fcd4ff))
-- **2026-08-27** — News: CarbonMeld: Two of the most institutionally backed platforms in carbon markets are merging: Climate ([source](https://www.linkedin.com/company/carbonmeld/#post-4fbec6196d24))
-- **2026-06-15** — Status Active → Moderate
-- **2026-05-01** — Status Moderate → Active
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://climateimpactx.com/about/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.climateimpactx.com/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Marketplace and broker ([source](https://www.climateimpactx.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://climateimpactx.com/about/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-08-27:** Climate Impact X, Carbonplace To Merge As Carbon Markets Seek Greater Scale - Carbon ... ([source](https://carbonherald.com/climate-impact-x-and-carbonplace-to-merge-as-carbon-markets-seek-greater-scale/))
+- **2026-08-27:** Carbonplace: We announced a significant milestone today. Climate Impact X and Carbonplace ... ([source](https://www.linkedin.com/company/carbonplace/#post-ed1b00fcd4ff))
 
 ---
 

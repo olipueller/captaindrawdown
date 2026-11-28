@@ -33,12 +33,13 @@ Fiora Mara is an early-stage New York–based marine CDR startup founded in 2024
 
 ## History
 
-- **2026-11-28** — Marked as closed: The company website states that Fiora Mara ceased operations as of June 2026. ([source](https://fioramara.com/))
-- **2026-11-28** — Method set to Macroalgae cultivation and sinking ([source](https://fioramara.com/))
-- **2026-08-15** — Status Active → Likely Dead ([source](https://www.1000gretas.org/post/1000-gretas-welcomes-fiora-mara-pioneering-ocean-based-climate-solutions))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://fioramara.com/blog/))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://fioramara.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Marked as closed: The company website states that Fiora Mara ceased operations as of June 2026 ([source](https://fioramara.com/))
+- **2026-11-28:** Method set to Macroalgae cultivation and sinking ([source](https://fioramara.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Ocean CDR, supplier ([source](https://fioramara.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

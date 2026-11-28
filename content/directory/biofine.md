@@ -2,10 +2,10 @@
 title: "Biofine"
 layout: "single"
 type: "directory"
-description: "Acid-catalyzed hydrolysis of cellulosic biomass (forestry slash, waste paper) into levulinic acid and ethyl levulinate biofuel, with biochar produced as a co-product of the Biofine process."
+description: "Maine company converting cellulosic waste into biofuel and renewable chemicals, with biochar as a co-product it plans to use for carbon removal."
 url: "/directory/biofine/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Biofine: biochar as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.biofinedevelopments.com/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/biofine-north-america/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biochar from the process that is put into durable storage counts as carbon removal. The biofuel and chemicals, which are the main products, release their carbon again and do not count.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -22,13 +24,13 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.biofinedevelopments.com/" target="_blank" rel="noopener">https://www.biofinedevelopments.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biofine-north-america/" target="_blank" rel="noopener">biofine-north-america</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-31)</small><br><small>Rests on a public mention on 2026-08-31. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Biofine Developments Northeast (BDNE) is a Maine-based biorefinery developer commercializing patented Biofine Technology to convert cellulosic waste into ethyl levulinate (EL), a drop-in renewable heating-oil substitute, with levulinic acid and biochar as co-products. Its Phase 1 plant at the former Lincoln Pulp & Tissue Mill site is slated to produce ~3–4 million gallons of EL and ~20,000 tons of biochar annually, with Sprague Resources as the offtake partner. Biofuel production is the primary business; biochar is an adjacent co-product.
+Biofine Developments Northeast (BDNE Inc.) is a Maine company that uses a patented acid hydrolysis process to turn waste wood, paper, cardboard and other cellulosic feedstocks into levulinic acid, formic acid, furfural, liquid biofuel and biochar. The technology runs at the B2P2 demonstration plant at the University of Maine's Forest Bioproducts Research Institute. The company is developing an industrial biorefinery in Lincoln, Maine, with fuel distributor Sprague as a partner. Its website says it plans to sell carbon removal credits from storing its biochar, but no issued credits or buyers are named.
 
 ![Biofine website](/screenshots/biofine.png)
 
@@ -36,13 +38,16 @@ Biofine Developments Northeast (BDNE) is a Maine-based biorefinery developer com
 
 ## History
 
-- **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.biofinedevelopments.com/))
-- **2026-08-31** — News: Biofine: Biofine Developments NE is excited to announce that it has entered into a collaboration ag ([source](https://www.linkedin.com/company/biofine-north-america/#post-521a6aa189c2))
-- **2026-07-26** — News: Biofine: Biofine Developments NE is excited to announce that it has entered into a collaboration ag ([source](https://www.linkedin.com/company/biofine-developments-northeast/#post-a34833f5c98c))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.biofinedevelopments.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.biofinedevelopments.com/news))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.biofinedevelopments.com/carbon-removal))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar as a co-product ([source](https://www.biofinedevelopments.com/))
+- **2026-04-19:** Now listed as side business ([source](https://www.biofinedevelopments.com/))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.biofinedevelopments.com/carbon-removal))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-31:** Biofine: Biofine Developments NE is excited to announce that it has entered into a collaboration ... ([source](https://www.linkedin.com/company/biofine-north-america/#post-521a6aa189c2))
 
 ---
 

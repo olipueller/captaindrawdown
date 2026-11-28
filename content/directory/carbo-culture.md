@@ -5,7 +5,7 @@ type: "directory"
 description: "Operates patented Carbolysis™ pyrolysis reactors that convert waste biomass into stable biochar for permanent carbon storage, while producing renewable heat/electricity."
 url: "/directory/carbo-culture/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbo Culture: biochar company, Finland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carboculture.com/"
@@ -22,8 +22,8 @@ company_country: "Finland"
   <tr><th>Website</th><td><a href="https://carboculture.com/" target="_blank" rel="noopener">https://carboculture.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbo-culture/" target="_blank" rel="noopener">carbo-culture</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2029-11-30 (registry read 2026-11-16) and 3 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2029-11-30)</small></td></tr>
 </table>
 
@@ -45,15 +45,16 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://carboculture.com/))
-- **2026-10-23** — News: Carbo Culture: The European Parliament ’s rapporteur on the EU ETS review just told us he wants… ([source](https://www.linkedin.com/company/carbo-culture/#post-efcf74c3984e))
-- **2026-09-17** — News: Carbo Culture: Impact Loop dove into Carbo Culture 's first of a kind 'ARC' in Middenmeer, NL where ([source](https://www.linkedin.com/company/carbo-culture/#post-686817ed0340))
-- **2026-08-22** — News: CDR Supply Showcases, nasdaq, Stockholm | Negative Emissions Platform ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7496548530556366848/))
-- **2026-06-05** — News: Projects - Carbo Culture ([source](https://carboculture.com/technology/arc))
-- **2026-05-22** — News: #crcf | Deutscher Verband für negative Emissionen e.V. (DVNE) ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7463474417994575872/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://carboculture.com/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://carboculture.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://carboculture.com/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://carboculture.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-10-23:** Carbo Culture: The European Parliament ’s rapporteur on the EU ETS review just told us he wants ... ([source](https://www.linkedin.com/company/carbo-culture/#post-efcf74c3984e))
+- **2026-09-17:** Carbo Culture: Impact Loop dove into Carbo Culture 's first of a kind 'ARC' in Middenmeer, NL ... ([source](https://www.linkedin.com/company/carbo-culture/#post-686817ed0340))
 
 ---
 

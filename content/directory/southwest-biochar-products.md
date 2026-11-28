@@ -5,7 +5,7 @@ type: "directory"
 description: "Slow-pyrolysis biochar production from forest-thinning wood waste and sawmill shavings using ARTi reactors, with excess heat used to dry wood products; carbon credits sold via 3Degrees."
 url: "/directory/southwest-biochar-products/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Southwest Biochar Products: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://sowbiochar.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://sowbiochar.com/" target="_blank" rel="noopener">https://sowbiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/southwest-biochar-products/" target="_blank" rel="noopener">southwest-biochar-products</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-22)</small><br><small>Rests on a post dated 2026-08-22 on its website. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,14 +36,12 @@ Southwest Biochar Products (SOWBiochar) is an Arizona-based biochar producer in 
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → Active. Rests on a post dated 2026-08-22 on its website.
-- **2026-11-28** — Method set to Biochar production ([source](https://sowbiochar.com/))
-- **2026-10-15** — Status Suspect → Likely Dead ([source](https://3degreesinc.com/news/3degrees-lists-first-biochar-project-on-the-climate-action-reserve/))
-- **2026-05-01** — Status Active → Suspect ([source](https://3degreesinc.com/news/3degrees-lists-first-biochar-project-on-the-climate-action-reserve/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://sowbiochar.com/about/))
-- **2026-04-19** — Status Active → Suspect ([source](https://3degreesinc.com/news/3degrees-lists-first-biochar-project-on-the-climate-action-reserve/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://sowbiochar.com/about/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://sowbiochar.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://sowbiochar.com/about/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

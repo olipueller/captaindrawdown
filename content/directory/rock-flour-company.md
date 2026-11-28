@@ -2,10 +2,10 @@
 title: "Rock Flour Company"
 layout: "single"
 type: "directory"
-description: "Harvests naturally ultra-fine glacial rock flour from Greenlandic fjord deltas and applies it to croplands in warmer climates, where it weathers rapidly to sequester CO2 as bicarbonate while also…"
+description: "Supplies naturally fine glacial rock flour from Greenland for spreading on farmland, where it weathers to capture CO2 and adds nutrients to the soil."
 url: "/directory/rock-flour-company/"
 pathway: "Enhanced Weathering"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Rock Flour Company: enhanced weathering equipment and inputs, Denmark | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.rockflour.co/"
@@ -22,14 +22,14 @@ company_country: "Denmark"
   <tr><th>Website</th><td><a href="https://www.rockflour.co/" target="_blank" rel="noopener">https://www.rockflour.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/rockflourcompany/" target="_blank" rel="noopener">rockflourcompany</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-26)</small><br><small>Rests on a public mention on 2026-11-26. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>CDI Portfolio</th><td>yes</td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>CDI portfolio</th><td>yes <small>(a portfolio company of Carbon Drawdown Initiative, which publishes this website)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the enhanced weathering pathway</td></tr>
 </table>
 
 ## About
 
-Founded in 2023 by Greenland native and noted geologist Minik Rosing and climate investor 2degrees, Rock Flour Company aims to transform the natural byproduct of glaciation into a tool for climate resilience. The Greenland-based firm raised ~$7.1 million (€6.1 million) in a seed round led by the Export and Investment Fund of Denmark (EIFO) and Novo Holdings, with participation from Greenlandic Nalik Ventures, Greenland's pension fund SISA, the Carbon Drawdown Initiative, and existing investors including 2degrees. The investment is being used to commence commercial deployment of its first GRF project in Greenland, initiate long-term commercial pilots, advance large-scale permitting, and build partnerships; the company is in the process of obtaining an exploitation licence from local government to commercialise the sale of GRF.
+Rock Flour Company supplies Greenlandic Rock Flour (GRF), an ultra-fine glacial rock powder that the Greenland ice sheet grinds from bedrock and meltwater deposits along the shoreline. The company collects this material and supplies it for spreading on croplands in warmer climates, where it weathers and turns CO2 into stable bicarbonate while releasing potassium, phosphorus and other nutrients. Trials in Ghana and Denmark, funded by the Novo Nordisk Foundation, have shown higher crop yields over several growing seasons, according to its website. The company was founded in 2023 by geologist Minik Rosing and the investor 2degrees, and in October 2025 it raised a €6.1 million seed round led by the Export and Investment Fund of Denmark (EIFO) and Novo Holdings.
 
 ![Rock Flour Company website](/screenshots/rock-flour-company.png)
 
@@ -37,36 +37,24 @@ Founded in 2023 by Greenland native and noted geologist Minik Rosing and climate
 
 ## History
 
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Rock and input supply)
-- **2026-11-28** — Method set to Rock and input supply ([source](https://www.rockflour.co/))
-- **2026-11-26** — News: Rock Flour Company | 13 likes · 1 comment | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:share:7531636918963318784/))
-- **2026-11-19** — News: Rock Flour Company: Europe has taken a concrete step towards certifying enhanced rock weathering... ([source](https://www.linkedin.com/company/rockflourcompany/#post-5eeea27f9697))
-- **2026-11-19** — News: #enhancedweathering #carbonremoval #crcf #soilhealth #greenland | Rock Flour Company ([source](https://www.linkedin.com/feed/update/urn:li:share:7528938164049182721/))
-- **2026-10-20** — News: Rock Flour Company in the EBC AgTech Catalogue 2026 | Rock Flour Company ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7518247467411476480/))
-- **2026-10-14** — News: We have the best partners Last week the GreenLandbrug consortium, funded by GUDP - Grønt Udviklin ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7516064537654050816/))
-- **2026-10-08** — News: #cdr #erw #enhancedrockweathering #carbonremoval #soilhealth #agriculture #grf | Rock Flour Company ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7513602709120479232/))
-- **2026-09-26** — News: From rockets to rock flour We&amp;#39;re very happy to welcome Jop Nijenhuis as Head of Enginee ([source](https://www.linkedin.com/feed/update/urn:li:share:7508464906589913089/))
-- **2026-09-22** — News: Terrasols: Data transparency is growing in ERW — and that's worth celebrating! Today we're… ([source](https://www.linkedin.com/company/terrasols/#post-79f5f4af12aa))
-- **2026-09-09** — News: #cdr #ccus #enhancedweathering #carbonremoval #grf | Rock Flour Company ([source](https://www.linkedin.com/feed/update/urn:li:share:7503111531782406145/))
-- **2026-09-02** — News: #soilhealth #agriculture #nitrogen #climatetech #agtech #erw #grf | Rock Flour Company ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7500914886521155585/))
-- **2026-08-26** — News: Come say hello to Eliot Booth and Emma Petri Petersen this afternoon at TechBBQ - we&amp;#39;re h ([source](https://www.linkedin.com/feed/update/urn:li:share:7498300192505380865/))
-- **2026-08-25** — News: #grf #greenland #nuuk #erw #cdr #agriculture #carbonremoval | Rock Flour Company ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7497643557348884481/))
-- **2026-08-01** — News: Terrasols Solutions Private Limited: Data transparency is growing in ERW â and that's worth… ([source](https://www.linkedin.com/company/greenlife-sustainability/#post-e888ec9e7a59))
-- **2026-07-26** — News: Comment on egusphere-2026-2760 ([source](https://doi.org/10.5194/egusphere-2026-2760-rc2))
-- **2026-07-25** — News: Terrasols: Data transparency is growing in ERW — and that's worth celebrating! Today we're… ([source](https://www.linkedin.com/company/greenlife-sustainability/#post-79f5f4af12aa))
-- **2026-07-24** — News: The Rock Flour Company ApS: Finally, we can share some exciting news we got just before Christmas… ([source](https://www.linkedin.com/company/rockflourcompany/#post-183a403ad3a8))
-- **2026-07-24** — News: Rock Flour Company: Finally, we can share some exciting news we got just before Christmas last year ([source](https://www.linkedin.com/company/itinnera-solutions/#post-183a403ad3a8))
-- **2026-06-04** — News: We spent the day in conversation with farmers and advisors about what Glacial Rock Flour (GRF)… ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7468266088091402240/))
-- **2026-05-14** — News: #biosolutions #glacialrockflour #euagriculture #strategicautonomy #climateaction | Rock Flour… ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7460308197099106305/))
-- **2026-05-07** — News: David Oldcorn, our GHG scientist, is just back from EGU26 in Vienna. He shared findings from acros ([source](https://www.linkedin.com/feed/update/urn:li:share:7458077853725708288/))
-- **2026-05-01** — Status Suspect → Active ([source](https://www.cleancluster.dk/en/case/rock-flour-company-receives-6-1-million/))
-- **2026-05-01** — Status Active → Suspect ([source](https://www.cleancluster.dk/en/case/rock-flour-company-receives-6-1-million/))
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://www.rockflour.co/))
-- **2026-04-19** — Merged a duplicate entry: The Rock Flour Company ApS
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Status Active → Suspect ([source](https://www.cleancluster.dk/en/case/rock-flour-company-receives-6-1-million/))
-- **2026-04-18** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://www.rockflour.co/))
+### The entry
+
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Rock and input supply)
+- **2026-11-28:** Method set to Rock and input supply ([source](https://www.rockflour.co/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: The Rock Flour Company ApS
+- **2026-04-18:** Classified as Enhanced Weathering, supplier ([source](https://www.rockflour.co/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-26:** Rock Flour Company / 13 likes · 1 comment / LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:share:7531636918963318784/))
+- **2026-11-19:** Rock Flour Company: Europe has taken a concrete step towards certifying enhanced rock weathering ... ([source](https://www.linkedin.com/company/rockflourcompany/#post-5eeea27f9697))
+- **2026-11-19:** #enhancedweathering #carbonremoval #crcf #soilhealth #greenland / Rock Flour Company ([source](https://www.linkedin.com/feed/update/urn:li:share:7528938164049182721/))
+- **2026-10-20:** Rock Flour Company in the EBC AgTech Catalogue 2026 / Rock Flour Company ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7518247467411476480/))
+- **2026-09-09:** #cdr #ccus #enhancedweathering #carbonremoval #grf / Rock Flour Company ([source](https://www.linkedin.com/feed/update/urn:li:share:7503111531782406145/))
+
+<details class="cd-older-news"><summary>Older news (4)</summary><ul><li><strong>2026-09-02:</strong> #soilhealth #agriculture #nitrogen #climatetech #agtech #erw #grf | Rock Flour Company (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7500914886521155585/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-25:</strong> #grf #greenland #nuuk #erw #cdr #agriculture #carbonremoval | Rock Flour Company (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7497643557348884481/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-24:</strong> The Rock Flour Company ApS: Finally, we can share some exciting news we got just before Christmas ... (<a href="https://www.linkedin.com/company/rockflourcompany/#post-183a403ad3a8" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-24:</strong> Rock Flour Company: Finally, we can share some exciting news we got just before Christmas last ... (<a href="https://www.linkedin.com/company/itinnera-solutions/#post-183a403ad3a8" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

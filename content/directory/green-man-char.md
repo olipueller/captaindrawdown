@@ -5,7 +5,7 @@ type: "directory"
 description: "Continuous pyrolysis of woody waste biomass using Earth Systems' CharMaker technology to produce biochar, wood vinegar and activated charcoal."
 url: "/directory/green-man-char/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Green Man Char: biochar company, Australia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://greenmanchar.com.au/"
@@ -22,8 +22,8 @@ company_country: "Australia"
   <tr><th>Website</th><td><a href="https://greenmanchar.com.au/" target="_blank" rel="noopener">https://greenmanchar.com.au/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/green-man-char/" target="_blank" rel="noopener">green-man-char</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-01-22)</small><br><small>Rests on a registry entry of 2026-01-22. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,14 +36,12 @@ Green Man Char is the product brand of Cyclic Carbon Pty Ltd, an Australian bioc
 
 ## History
 
-- **2026-11-28** — Status: Suspect → Active. Rests on a registry entry of 2026-01-22.
-- **2026-11-28** — Method set to Biochar production ([source](https://greenmanchar.com.au/))
-- **2026-08-15** — Status Moderate → Suspect ([source](https://tracxn.com/d/companies/green-man-char/__ZdJg_3A0SJptNkOg5XdOPUnp86GpP0A5oS7MXMOQ2Ws))
-- **2026-05-01** — Status Active → Moderate ([source](https://tracxn.com/d/companies/green-man-char/__ZdJg_3A0SJptNkOg5XdOPUnp86GpP0A5oS7MXMOQ2Ws))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://greenmanchar.com.au/))
-- **2026-04-19** — Status Active → Moderate ([source](https://tracxn.com/d/companies/green-man-char/__ZdJg_3A0SJptNkOg5XdOPUnp86GpP0A5oS7MXMOQ2Ws))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://greenmanchar.com.au/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://greenmanchar.com.au/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Suspect → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://greenmanchar.com.au/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

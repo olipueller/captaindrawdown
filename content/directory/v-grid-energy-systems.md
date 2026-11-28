@@ -5,7 +5,7 @@ type: "directory"
 description: "Mobile, modular biomass gasification units (\"Bioservers\") convert agricultural waste into renewable electricity plus stable biochar, with CORCs issued via Puro.earth."
 url: "/directory/v-grid-energy-systems/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "V-Grid Energy Systems: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://vgridenergy.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://vgridenergy.com/" target="_blank" rel="noopener">https://vgridenergy.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/vgrid-energy-systems/" target="_blank" rel="noopener">vgrid-energy-systems</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth</td></tr>
 </table>
 
@@ -48,14 +48,12 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Biochar as a co-product ([source](https://vgridenergy.com/))
-- **2026-05-01** — Status Likely Dead → Active ([source](https://tracxn.com/d/companies/vgrid-energy-systems/__20sNMytyR040TanyeM8j9NQOUWvwGtPgzjWBNiFzWZc))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://tracxn.com/d/companies/vgrid-energy-systems/__20sNMytyR040TanyeM8j9NQOUWvwGtPgzjWBNiFzWZc))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://vgridenergy.com/))
-- **2026-04-19** — Status Active → Suspect ([source](https://tracxn.com/d/companies/vgrid-energy-systems/__20sNMytyR040TanyeM8j9NQOUWvwGtPgzjWBNiFzWZc))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://vgridenergy.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar as a co-product ([source](https://vgridenergy.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://vgridenergy.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

@@ -2,10 +2,10 @@
 title: "Sinc.Earth"
 layout: "single"
 type: "directory"
-description: "Spreads finely crushed basalt on smallholder farmland in Ghana to accelerate silicate weathering, converting CO2 into stable bicarbonates while improving soil fertility."
+description: "Spreads crushed local rock on smallholder farmland in Ghana to restore acidic soils and remove CO2, funded by the sale of carbon removal."
 url: "/directory/sincearth/"
 pathway: "Enhanced Weathering"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Sinc.Earth: enhanced weathering company, Ghana | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.sinc.earth/"
@@ -20,12 +20,12 @@ company_country: "Ghana"
   <tr><th>Country</th><td>Ghana</td></tr>
   <tr><th>Website</th><td><a href="https://www.sinc.earth/" target="_blank" rel="noopener">https://www.sinc.earth/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Sinc.Earth (also styled SINC) is an early-stage enhanced rock weathering startup running pilots on smallholder farms around Kumasi, Ghana, and presents itself as Ghana's first agricultural ERW project. It pairs carbon removal with soil restoration and yield co-benefits for farmers. LinkedIn posts name Youp Dumas as the founder/lead and say the team recently added a Head of Science and pilot staff.
+Sinc.Earth works with smallholder farmers in Ghana to restore acidic soils by spreading finely crushed rock from local quarries on their fields, a form of enhanced rock weathering. The application is free for farmers and is meant to be paid for by selling the durable carbon removal, which the company says it measures and verifies. Since April 2026 it runs proof-of-concept trial plots at Kwadaso Agricultural College in Kumasi, with soil, water and crop monitoring, and tests local rock sources against different soils. Its website says first on-farm applications with lead farmers are planned to start in Q2 2027.
 
 ![Sinc.Earth website](/screenshots/sincearth.png)
 
@@ -33,13 +33,12 @@ Sinc.Earth (also styled SINC) is an early-stage enhanced rock weathering startup
 
 ## History
 
-- **2026-11-28** — Back on the published directory, confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.sinc.earth/))
-- **2026-11-28** — Taken off the published directory until confirmed: no website of its own that carries its name, no registry entry
-- **2026-11-28** — Method set to Cropland rock application ([source](https://www.sinc.earth/))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://www.linkedin.com/in/youpdumas/))
-- **2026-11-16** — Classified as Enhanced Weathering, supplier, 🟡 Moderate ([source](https://www.sinc.earth/))
-- **2026-11-16** — Added to the directory
+### The entry
+
+- **2026-11-28:** Method set to Cropland rock application ([source](https://www.sinc.earth/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as Enhanced Weathering, supplier ([source](https://www.sinc.earth/))
+- **2026-11-16:** Added to the directory
 
 ---
 

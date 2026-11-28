@@ -5,7 +5,7 @@ type: "directory"
 description: "Proprietary carbonation reactors that accelerate mineralization of biogenic CO2 into recycled concrete aggregates for durable storage."
 url: "/directory/carborok/"
 pathway: "Mineralization"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carborok: mineralization company, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carborok.com/"
@@ -23,7 +23,7 @@ company_country: "France"
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carborok/" target="_blank" rel="noopener">carborok</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 1 open role on the cdrjobs board on 2026-11-28. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,10 +36,11 @@ Carborok is a Nantes-based French startup, spin-off of engineering firm Voltigit
 
 ## History
 
-- **2026-11-28** — Method set to CO2 in concrete and building materials ([source](https://www.carborok.com/))
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.carborok.com/en))
-- **2026-04-18** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.carborok.com/en))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to CO2 in concrete and building materials ([source](https://www.carborok.com/))
+- **2026-04-18:** Classified as Mineralization, supplier ([source](https://www.carborok.com/en))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

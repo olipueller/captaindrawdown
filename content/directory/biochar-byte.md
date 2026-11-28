@@ -2,10 +2,10 @@
 title: "Biochar Byte"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes agricultural crop residues collected from smallholder farmers into biochar for soil application, displacing open-field burning."
+description: "Buys crop residues from smallholder farmers in Maharashtra and turns them into biochar for soil instead of open-field burning."
 url: "/directory/biochar-byte/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Biochar Byte: biochar company, India | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://biocharbyte.com/"
@@ -22,13 +22,13 @@ company_country: "India"
   <tr><th>Website</th><td><a href="https://biocharbyte.com/" target="_blank" rel="noopener">https://biocharbyte.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biochar-byte-agtech-pvt-ltd/" target="_blank" rel="noopener">biochar-byte-agtech-pvt-ltd</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-07)</small><br><small>Rests on a public mention on 2026-09-07. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Biochar Byte AgTech Pvt Ltd is an early-stage Pune-based Indian startup incorporated in September 2024 by Udaykumar Mathapati and Vinayak Patil. The company collects agricultural residue biomass from farmers' fields using geospatial-imaging-based logistics to prevent open-field burning, then pyrolyzes it into biochar at industrial scale to capture carbon in soil. It is a two-person unfunded company with no registry issuances yet.
+Biochar Byte AgTech is a biochar company based in Pune, Maharashtra, India, founded in 2024 by Udaykumar Mathapati and Vinayak Patil. It buys crop residues such as cotton stalks from smallholder farmers and clears the fields using logistics based on geospatial imaging, so the residue is not burned in the open. Its website describes turning this biomass into biochar for soil application with Kon Tiki kilns and industrial pyrolysis. The company is also building a digital platform for cotton farmers with financial services integration.
 
 ![Biochar Byte website](/screenshots/biochar-byte.png)
 
@@ -36,15 +36,12 @@ Biochar Byte AgTech Pvt Ltd is an early-stage Pune-based Indian startup incorpor
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://biocharbyte.com/))
-- **2026-09-07** — News: Tapovanam Organic Farming Systems: Announcing Cohort 2 of our India CDR Startup #Accelerator… ([source](https://www.linkedin.com/company/tapovanam-organic-farming-systems-sustainable-business-regenerative-agriculture/#post-965deb7d47d8))
-- **2026-09-07** — News: Engrow: Announcing Cohort 2 of our ð®ð3 India CDR Startup #Accelerator Program ð We… ([source](https://www.linkedin.com/company/engrow-group/#post-bca5e13d4f54))
-- **2026-08-15** — Status Suspect → Active ([source](https://tracxn.com/d/companies/biochar-byte/__oGsOjgGJIIi-WRbeNbFFekm8Hs7wmYdLOM02gKb7fAs))
-- **2026-08-02** — News: Engrow: Announcing Cohort 2 of our India CDR Startup #Accelerator Program We continued to be… ([source](https://www.linkedin.com/company/engrow-group/#post-58e84bdaa764))
-- **2026-05-11** — Status Moderate → Suspect ([source](https://tracxn.com/d/companies/biochar-byte/__oGsOjgGJIIi-WRbeNbFFekm8Hs7wmYdLOM02gKb7fAs))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://biocharbyte.com/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://biocharbyte.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://biocharbyte.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://biocharbyte.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

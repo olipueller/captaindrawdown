@@ -5,7 +5,7 @@ type: "directory"
 description: "Nonprofit-style community, education (BootUp) and accelerator (Launchpad) platform supporting early-stage CDR founders across all pathways."
 url: "/directory/airminers/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "AirMiners: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://airminers.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://airminers.com/" target="_blank" rel="noopener">https://airminers.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/airminers/" target="_blank" rel="noopener">airminers</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-05)</small><br><small>Rests on a public mention on 2026-09-05. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -36,20 +36,19 @@ AirMiners is a community, education, and accelerator organization for the carbon
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://airminers.com/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Research and field building ([source](https://airminers.com/))
-- **2026-09-15** — Status Moderate → Active
-- **2026-09-05** — News: AirMiners: How can a standardized purchase contract unlock carbon removal? Join us on Thursday… ([source](https://www.linkedin.com/company/airminers/#post-9a00464d888e))
-- **2026-08-15** — Status Active → Moderate
-- **2026-05-11** — Status Moderate → Active
-- **2026-05-06** — News: So what? Buyers can keep signing bigger offtakes, but contracts do not build workers… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3ml5wp2z3i32v))
-- **2026-05-06** — News: Take: AirMiners: What ([source](https://captaindrawdown.com/posts/yt-take-airminers-what-s-hot-in-carbon-doxide-removal-april-2026-gewnepys/))
-- **2026-05-06** — News: Five numbers from the past week frame CDR's awkward middle age. Deal sizes are climbing into six-fi ([source](https://x.com/CaptainDrawdown/status/2051892029567734183))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://airminers.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://airminers.com/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Research and field building ([source](https://airminers.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://airminers.com/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-09-05:** AirMiners: How can a standardized purchase contract unlock carbon removal? Join us on Thursday ... ([source](https://www.linkedin.com/company/airminers/#post-9a00464d888e))
 
 ---
 

@@ -2,16 +2,18 @@
 title: "FS"
 layout: "single"
 type: "directory"
-description: "Capture of biogenic fermentation CO2 from corn-ethanol production with compression, dehydration and geological injection into deep saline formations."
+description: "Brazilian corn-ethanol producer developing capture and underground storage of the CO2 released during fermentation at its Mato Grosso plants."
 url: "/directory/fs/"
 pathway: "BECCS"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "FS: BECCS as a side business, Brazil | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.fs.agr.br/en/"
 company_country: "Brazil"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biogenic fermentation CO2 that is captured and stored underground counts as durable carbon removal. The ethanol is burned as fuel, and the feed, corn oil and electricity are not removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
@@ -20,13 +22,12 @@ company_country: "Brazil"
   <tr><th>Country</th><td>Brazil</td></tr>
   <tr><th>Website</th><td><a href="https://www.fs.agr.br/en/" target="_blank" rel="noopener">https://www.fs.agr.br/en/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-FS (FS Agrisolutions / FS Bioenergia) is Brazil's fourth-largest ethanol producer, operating three corn-ethanol biorefineries in Mato Grosso with ~2.3 billion liters/year capacity plus animal nutrition (DDG), corn oil and bioelectricity. The company is developing Brazil's first BECCS project at its Lucas do Rio Verde plant, planning to capture fermentation CO2 and inject it ~800m+ underground in the Diamantino/Parecis Basin formation, with startup targeted for mid-2026. BECCS is a bolt-on to their core ethanol business rather than their primary activity.
+FS is a Brazilian producer of ethanol from corn, with three industrial units and a fourth under construction in Mato Grosso and a corporate office in São Paulo. It has an annual capacity of 2.6 billion liters of ethanol and also makes animal feed from distillers grains, technical corn oil and electricity from biomass. The company is developing a BECCS project at its Lucas do Rio Verde plant to capture the CO2 released during fermentation and inject it deep underground in a saline formation.
 
 ![FS website](/screenshots/fs.png)
 
@@ -34,16 +35,15 @@ FS (FS Agrisolutions / FS Bioenergia) is Brazil's fourth-largest ethanol produce
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The…
-- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://www.fs.agr.br/en/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://carbonherald.com/fs-paves-the-way-for-beccs-and-carbon-negative-ethanol-production/))
-- **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://www.fs.agr.br/en/))
-- **2026-04-19** — Merged a duplicate entry: FS Fueling Sustainability
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.fs.agr.br/en/our-business/carbon/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-18** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.theagribiz.com/empresas/bioenergia/bndes-libera-384-milhoes-para-projeto-de-estocagem-de-carbono-da-fs))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Fermentation CO2 with storage ([source](https://www.fs.agr.br/en/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.fs.agr.br/en/))
+- **2026-04-19:** Merged with a duplicate entry: FS Fueling Sustainability
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as BECCS, supplier ([source](https://www.theagribiz.com/empresas/bioenergia/bndes-libera-384-milhoes-para-projeto-de-estocagem-de-carbono-da-fs))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

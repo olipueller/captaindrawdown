@@ -5,7 +5,7 @@ type: "directory"
 description: "Biomass gasification (SunGas S-1000) of forestry residues to produce bio-methanol, with surplus biogenic CO2 captured and permanently stored geologically."
 url: "/directory/c2x/"
 pathway: "BECCS"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "C2X: BECCS as a side business, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.c2xglobal.com/"
@@ -23,9 +23,9 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://www.c2xglobal.com/" target="_blank" rel="noopener">https://www.c2xglobal.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/c2x-solutions-llc/" target="_blank" rel="noopener">c2x-solutions-llc</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/c2xsungas-renewables/">C2X/SunGas Renewables</a><br><small>Entries that belong together (one project, three entries); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/sungas-renewables/">SunGas Renewables</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
@@ -38,13 +38,14 @@ C2X is a green methanol project developer majority-owned by A.P. Moller Holding 
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.c2xglobal.com/))
-- **2026-11-28** — Method set to Biomass to hydrogen or fuels with CCS ([source](https://www.c2xglobal.com/))
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://www.c2xglobal.com/))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://c2xsolutions.com/))
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.c2xglobal.com/))
+- **2026-11-28:** Method set to Biomass to hydrogen or fuels with CCS ([source](https://www.c2xglobal.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.c2xglobal.com/))
+- **2026-04-19:** Classified as BECCS, supplier ([source](https://c2xsolutions.com/))
+- **2026-04-19:** Added to the directory
 
 ---
 

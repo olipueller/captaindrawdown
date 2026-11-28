@@ -5,7 +5,7 @@ type: "directory"
 description: "Operates the CBL spot exchange, Evolution Markets brokerage, and Xpansiv Connect registry integration layer for trading and settling carbon credits, RECs and other environmental commodities."
 url: "/directory/xpansiv/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Xpansiv: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.xpansiv.com/"
@@ -22,9 +22,9 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.xpansiv.com/" target="_blank" rel="noopener">https://www.xpansiv.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/xpansiv-data-systems/" target="_blank" rel="noopener">xpansiv-data-systems</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-24)</small><br><small>Rests on a public mention on 2026-09-24. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/c-capsule/">C-Capsule</a>, <a href="/directory/evident/">Evident</a><br><small>Entries that belong together (product, operator, new parent); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/c-capsule/">C-Capsule</a>, <a href="/directory/evident/">Evident</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -37,24 +37,24 @@ Xpansiv operates market infrastructure for environmental commodities, including 
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.xpansiv.com/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.xpansiv.com/))
-- **2026-09-24** — News: Xpansiv raises $150m in growth capital from Verdane ([source](https://asymmetrixintelligence.substack.com/p/xpansiv-raises-150m-in-growth-capital))
-- **2026-09-02** — News: Xpansiv: SouthStar Energy Services Services has purchased 5 million MiQ - Methane Intelligence… ([source](https://www.linkedin.com/company/xpansiv-data-systems/#post-6368737fbfb7))
-- **2026-08-26** — News: Xpansiv: Nuclear power-based Zero Emission Credits are coming to Xpansiv’s North American… ([source](https://www.linkedin.com/company/xpansiv-data-systems/#post-8d5ae5768a1b))
-- **2026-08-06** — News: Evident: The Xpansiv I-REC Registry has recorded its one billionth I-REC redemption, reflecting… ([source](https://www.linkedin.com/company/international-rec-services/#post-f9a1b8f9b0d2))
-- **2026-07-30** — News: C-Capsule Registry - Xpansiv ([source](https://www.xpansiv.com/registries/c-capsule))
-- **2026-07-22** — News: Xpansiv: BEVerify is now live An important step forward for carbon markets in the built… ([source](https://www.linkedin.com/company/xpansiv-data-systems/#post-6c9087eab2be))
-- **2026-07-22** — News: Xpansiv: Nuclear-power emission-free energy certificates (EFECs) from the New England Power Pool… ([source](https://www.linkedin.com/company/xpansiv-data-systems/#post-ee33587093f5))
-- **2026-07-22** — News: Xpansiv: Xpansiv Power has been approved as a member of PJM, expanding our technology and services… ([source](https://www.linkedin.com/company/xpansiv-data-systems/#post-6e1d7c86ba3a))
-- **2026-07-14** — News: BEClimate and Xpansiv Launch BEVerify Registry To Bring Carbon Credits To Buildings ([source](https://carbonherald.com/beclimate-and-xpansiv-launch-beverify-registry-to-bring-carbon-credits-to-buildings/?utm_source=rss&utm_medium=rss&utm_campaign=beclimate-and-xpansiv-launch-beverify-registry-to-bring-carbon-credits-to-buildings))
-- **2026-05-16** — News: CDR finance split into two opposite plumbing problems this week. On the supplier side, GFI deployed ([source](https://x.com/CaptainDrawdown/status/2055516084795478138))
-- **2026-05-16** — News: CDR finance just split into two opposite plumbing problems in one week. Suppliers of durable… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mlx3fe6pb62i))
-- **2026-05-12** — News: Airlines Get Payment Breathing Room In New Carbon Credit Financing Push ([source](https://carbonherald.com/airlines-get-payment-breathing-room-in-new-carbon-credit-financing-push/?utm_source=rss&utm_medium=rss&utm_campaign=airlines-get-payment-breathing-room-in-new-carbon-credit-financing-push))
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.xpansiv.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.xpansiv.com/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Marketplace and broker ([source](https://www.xpansiv.com/))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.xpansiv.com/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-09-24:** Xpansiv raises $150m in growth capital from Verdane ([source](https://asymmetrixintelligence.substack.com/p/xpansiv-raises-150m-in-growth-capital))
+- **2026-09-02:** Xpansiv: SouthStar Energy Services Services has purchased 5 million MiQ - Methane Intelligence ... ([source](https://www.linkedin.com/company/xpansiv-data-systems/#post-6368737fbfb7))
+- **2026-08-26:** Xpansiv: Nuclear power-based Zero Emission Credits are coming to Xpansiv’s North American ... ([source](https://www.linkedin.com/company/xpansiv-data-systems/#post-8d5ae5768a1b))
+- **2026-08-06:** Evident: The Xpansiv I-REC Registry has recorded its one billionth I-REC redemption, reflecting ... ([source](https://www.linkedin.com/company/international-rec-services/#post-f9a1b8f9b0d2))
+- **2026-07-30:** C-Capsule Registry - Xpansiv ([source](https://www.xpansiv.com/registries/c-capsule))
+
+<details class="cd-older-news"><summary>Older news (4)</summary><ul><li><strong>2026-07-22:</strong> Xpansiv: BEVerify is now live An important step forward for carbon markets in the built environment. (<a href="https://www.linkedin.com/company/xpansiv-data-systems/#post-6c9087eab2be" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-22:</strong> Xpansiv: Nuclear-power emission-free energy certificates (EFECs) from the New England Power Pool ... (<a href="https://www.linkedin.com/company/xpansiv-data-systems/#post-ee33587093f5" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-22:</strong> Xpansiv: Xpansiv Power has been approved as a member of PJM, expanding our technology and services ... (<a href="https://www.linkedin.com/company/xpansiv-data-systems/#post-6e1d7c86ba3a" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-14:</strong> BEClimate and Xpansiv Launch BEVerify Registry To Bring Carbon Credits To Buildings (<a href="https://carbonherald.com/beclimate-and-xpansiv-launch-beverify-registry-to-bring-carbon-credits-to-buildings/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

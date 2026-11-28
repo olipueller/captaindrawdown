@@ -2,10 +2,10 @@
 title: "Circular Carbon Pathways"
 layout: "single"
 type: "directory"
-description: "Develops and operates biochar carbon removal projects using agricultural residues in Zambia/Africa."
+description: "Designs, builds and operates biochar plants that turn agricultural, forestry and invasive-species residues into carbon removal in Sub-Saharan Africa."
 url: "/directory/circular-carbon-pathways/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Circular Carbon Pathways: biochar company, Zambia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://ccp.africa/"
@@ -22,13 +22,13 @@ company_country: "Zambia"
   <tr><th>Website</th><td><a href="https://ccp.africa/" target="_blank" rel="noopener">https://ccp.africa/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ccpafrica/" target="_blank" rel="noopener">ccpafrica</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Circular Carbon Pathways (CCP) is a Zambia-based early-stage biochar project developer producing biochar carbon removal (BCR) credits from agricultural residues. The company is a cohort member of the Carbon Removal Foundation's remove.global accelerator, which lists it as a "project developer and operator of vetted high-integrity biochar carbon removal projects." Public footprint remains minimal — tagline-only website, ~2 LinkedIn employees, no registry issuances yet.
+Circular Carbon Pathways (CCP) is a Zambia-based developer that designs, builds and operates biochar projects in Sub-Saharan Africa, turning crop, mill, forestry and invasive-species residues into biochar through pyrolysis. It works with biomass owners either by buying the feedstock and owning the plant or by running the project jointly, and offers both stationary industrial plants and mobile kiln setups. Corporates that source from the region can co-develop projects through its Njila Carbon route. CCP is a cohort member of the Carbon Removal Foundation's remove.global accelerator.
 
 ![Circular Carbon Pathways website](/screenshots/circular-carbon-pathways.png)
 
@@ -36,14 +36,12 @@ Circular Carbon Pathways (CCP) is a Zambia-based early-stage biochar project dev
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Biochar production ([source](https://ccp.africa/))
-- **2026-08-15** — Status Moderate → Active ([source](https://circular-carbon.com/en/carbon-credits/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://ccp.africa/))
-- **2026-04-19** — Status Suspect → Moderate ([source](https://circular-carbon.com/en/carbon-credits/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://ccp.africa/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://ccp.africa/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://ccp.africa/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://ccp.africa/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

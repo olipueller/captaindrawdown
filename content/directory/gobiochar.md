@@ -2,10 +2,10 @@
 title: "GoBiochar"
 layout: "single"
 type: "directory"
-description: "Converts secondary biomass into biochar via pyrolysis (including mobile in-field kilns) for agricultural, livestock, and land-management use."
+description: "Brokers bulk biochar between producers and buyers in North America and offers consulting to new biochar projects."
 url: "/directory/gobiochar/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "GoBiochar: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://gobiochar.com/"
@@ -22,13 +22,13 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://gobiochar.com/" target="_blank" rel="noopener">https://gobiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/gobiochar/" target="_blank" rel="noopener">gobiochar</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-GoBiochar is a Salt Lake City, Utah-based biochar supply and production company led by John Webster, serving agricultural, livestock, and land-management customers across the Southwestern US. The company converts biomass to biochar via pyrolysis (including mobile in-field units) and collaborates with Circle Forestry on wildfire-mitigation biochar burns. It is a small, owner-led pure-play biochar operation also active in industry education via the US Biochar Initiative.
+GoBiochar is a Salt Lake City, Utah company that sources and delivers bulk biochar across North America. It matches buyers with producers by application, specifications and location, and handles the logistics. It also offers consulting on production methods, equipment, feedstock contracts and markets. Founder John Webster previously owned and operated a commercial pyrolyser and hosts The Biochar Show podcast.
 
 ![GoBiochar website](/screenshots/gobiochar.png)
 
@@ -36,12 +36,12 @@ GoBiochar is a Salt Lake City, Utah-based biochar supply and production company 
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://gobiochar.com/))
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://gobiochar.com/))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://gobiochar.com/about/))
-- **2026-04-18** — Added to the directory ([source](https://gobiochar.com/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://gobiochar.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://gobiochar.com/about/))
+- **2026-04-18:** Added to the directory ([source](https://gobiochar.com/))
 
 ---
 

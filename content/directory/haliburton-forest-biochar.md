@@ -5,7 +5,7 @@ type: "directory"
 description: "Slow pyrolysis of sustainably harvested hardwood sawmill residues (chips, sawdust, bark) producing high-carbon (70-95%) biochar, including a micronized/exfoliated grade for industrial applications."
 url: "/directory/haliburton-forest-biochar/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Haliburton Forest Biochar: biochar division, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.haliburtonforestbiochar.com/"
@@ -20,7 +20,7 @@ company_country: "Canada"
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.haliburtonforestbiochar.com/" target="_blank" rel="noopener">https://www.haliburtonforestbiochar.com/</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2025-12-09)</small><br><small>Rests on a registry entry of 2025-12-09. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>division of a larger company</td></tr>
+  <tr><th>Carbon removal is</th><td>a division of a larger company</td></tr>
 </table>
 
 ## About
@@ -33,14 +33,12 @@ Haliburton Forest Biochar (HFB) is a subsidiary of Haliburton Forest & Wild Life
 
 ## History
 
-- **2026-11-28** — Status: Suspect → Active. Rests on a registry entry of 2025-12-09.
-- **2026-11-28** — Method set to Biochar production ([source](https://www.haliburtonforestbiochar.com/))
-- **2026-06-15** — Status Moderate → Suspect ([source](https://www.ontario.ca/page/2025-interim-report-forest-biomass-action-plan))
-- **2026-05-01** — Status Active → Moderate ([source](https://www.ontario.ca/page/2025-interim-report-forest-biomass-action-plan))
-- **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://www.haliburtonforestbiochar.com/))
-- **2026-04-19** — Status Active → Moderate ([source](https://www.ontario.ca/page/2025-interim-report-forest-biomass-action-plan))
-- **2026-04-18** — Classified as Biochar, division, 🟢 Active ([source](https://www.haliburtonforestbiochar.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.haliburtonforestbiochar.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Suspect → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, division of a larger company ([source](https://www.haliburtonforestbiochar.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

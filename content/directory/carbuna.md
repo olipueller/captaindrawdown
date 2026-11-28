@@ -5,7 +5,7 @@ type: "directory"
 description: "Trades and refines third-party EBC-certified biochar into agricultural, urban-greening, and construction products and sells the associated biochar carbon removal credits via Carbonfuture."
 url: "/directory/carbuna/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbuna: biochar company, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carbuna.com/"
@@ -24,8 +24,8 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://carbuna.com/" target="_blank" rel="noopener">https://carbuna.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbuna/" target="_blank" rel="noopener">carbuna</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2025-12-03)</small><br><small>Rests on a registry entry of 2025-12-03. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
@@ -38,19 +38,15 @@ Carbuna AG is a Memmingen, Germany-based biochar processing and trading company 
 
 ## History
 
-- **2026-11-28** — Focus changed from ecosystem to supplier: the company is a supplier by its method (Biochar in materials)
-- **2026-11-28** — Method changed from Biochar products to Biochar in materials; Role is now supplier ([source](https://carbuna.com/))
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Biochar products)
-- **2026-11-28** — Method set to Biochar products ([source](https://carbuna.com/))
-- **2026-11-15** — Status Suspect → Active ([source](https://www.compensate.com/projects/carbuna-biochar/))
-- **2026-10-15** — Status Active → Suspect ([source](https://www.compensate.com/projects/carbuna-biochar/))
-- **2026-08-15** — Status Suspect → Active ([source](https://www.compensate.com/projects/carbuna-biochar/))
-- **2026-06-15** — Status Active → Suspect ([source](https://www.compensate.com/projects/carbuna-biochar/))
-- **2026-05-01** — Status Moderate → Active ([source](https://www.compensate.com/projects/carbuna-biochar/))
-- **2026-05-01** — Status Active → Moderate ([source](https://www.compensate.com/projects/carbuna-biochar/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbuna.com/))
-- **2026-04-19** — Status Active → Moderate ([source](https://www.compensate.com/projects/carbuna-biochar/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Now listed as supplier: the company is a supplier by its method (Biochar in materials)
+- **2026-11-28:** Method changed from Biochar products to Biochar in materials; Role is now supplier ([source](https://carbuna.com/))
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Biochar products)
+- **2026-11-28:** Method set to Biochar products ([source](https://carbuna.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://carbuna.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

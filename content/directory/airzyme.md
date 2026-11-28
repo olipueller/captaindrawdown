@@ -2,10 +2,10 @@
 title: "AirZyme"
 layout: "single"
 type: "directory"
-description: "Develops enzymatic biocatalysts using Carbonic Anhydrase to accelerate CO2-to-bicarbonate conversion for direct air capture and point-source carbon capture applications."
+description: "Develops enzyme-based biocatalysts that speed up CO₂ capture and cut energy use in point-source capture, direct air capture, ocean capture and weathering."
 url: "/directory/airzyme/"
 pathway: "DAC"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "AirZyme: direct air capture equipment and inputs, Sweden | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://airzy.me/"
@@ -23,13 +23,13 @@ company_country: "Sweden"
   <tr><th>Website</th><td><a href="https://airzy.me/" target="_blank" rel="noopener">https://airzy.me/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/airzyme/" target="_blank" rel="noopener">airzyme</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the DAC pathway</td></tr>
 </table>
 
 ## About
 
-AirZyme is a Stockholm-based climate tech startup (founded 2022) developing a biomimetic "Bio-DAC" system inspired by lung gas exchange, using Carbonic Anhydrase enzymes as biocatalysts to enhance CO2 absorption efficiency.
+AirZyme, based in Solna, Sweden, develops enzyme-based biocatalysts that speed up the conversion of CO₂ and lower the energy demand of carbon capture systems. The company targets point-source capture, direct air capture, direct ocean capture and accelerated weathering. Its BioBoost project, funded by the Swedish Energy Agency, tests the biocatalysts in point-source capture with Capsol Technologies and Stockholm Exergi. Its BioDAC project, funded by CarbonFix and Vinnova, develops a biocatalyst-enabled membrane for direct air capture and low-concentration CO₂ streams.
 
 ![AirZyme website](/screenshots/airzyme.png)
 
@@ -37,18 +37,15 @@ AirZyme is a Stockholm-based climate tech startup (founded 2022) developing a bi
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Sorbents and components)
-- **2026-11-28** — Method set to Sorbents and components ([source](https://airzy.me/))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.f6s.com/company/airzyme))
-- **2026-04-19** — Merged a duplicate entry: AirZyme Sweden AB
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://airzy.me/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Status Moderate → Active ([source](https://o.parsers.vc/startup/airzy.me/))
-- **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://airzy.me/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Sorbents and components)
+- **2026-11-28:** Method set to Sorbents and components ([source](https://airzy.me/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: AirZyme Sweden AB
+- **2026-04-19:** Website address added
+- **2026-04-19:** Classified as DAC, supplier ([source](https://airzy.me/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

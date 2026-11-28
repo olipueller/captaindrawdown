@@ -5,7 +5,7 @@ type: "directory"
 description: "Reacts CO2 (from flue gas or air) with calcium-rich industrial solid wastes and silicate ores via a chemical-looping/ammonia-mediated carbonation process to produce stable CaCO3 particles."
 url: "/directory/yuanchu-technology/"
 pathway: "Mineralization"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Yuanchu Technology: mineralization company, China | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "http://www.yuanchutech.cn/en/"
@@ -21,7 +21,7 @@ company_country: "China"
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Website</th><td><a href="http://www.yuanchutech.cn/en/" target="_blank" rel="noopener">http://www.yuanchutech.cn/en/</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-14)</small><br><small>Rests on a post dated 2026-08-14 on its website. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -34,14 +34,12 @@ Yuanchu Technology (原初科技) is a Beijing-based startup founded in 2014 tha
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → Active. Rests on a post dated 2026-08-14 on its website.
-- **2026-11-28** — Method set to Mineral carbonation process ([source](http://www.yuanchutech.cn/en/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://www.xprize.org/prizes/carbonremoval/articles/20-teams-bring-cutting-edge-solutions-to-xprize-carbon-removal-finals))
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](http://www.yuanchutech.cn/en/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://www.xprize.org/prizes/carbonremoval/articles/20-teams-bring-cutting-edge-solutions-to-xprize-carbon-removal-finals))
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.xprize.org/prizes/carbonremoval/articles/20-teams-bring-cutting-edge-solutions-to-xprize-carbon-removal-finals))
-- **2026-04-18** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.yuanchutech.com/en/sys-nd/67.html))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Mineral carbonation process ([source](http://www.yuanchutech.cn/en/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Mineralization, supplier ([source](https://www.yuanchutech.com/en/sys-nd/67.html))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

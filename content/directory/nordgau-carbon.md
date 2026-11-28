@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolyzes untreated, locally sourced PEFC-certified wood chips into EBC-certified biochar that goes into farm uses (manure, compost, soil)."
 url: "/directory/nordgau-carbon/"
 pathway: "Biochar"
-liveliness: "🔴 Likely Dead"
+liveliness: "Likely dead"
 seo_title: "Nordgau Carbon: biochar company, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.nordgau-carbon.de/"
@@ -20,7 +20,7 @@ company_country: "Germany"
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.nordgau-carbon.de/" target="_blank" rel="noopener">https://www.nordgau-carbon.de/</a></td></tr>
   <tr><th>Status</th><td>Likely dead<br><small>No dated sign of activity in the last 12 months, and its website address no longer resolves (2026-11-28). <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -34,20 +34,16 @@ Nordgau Carbon GmbH & Co. KG is a farm-based biochar producer in Wernberg-Köbli
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.nordgau-carbon.de/))
-- **2026-11-16** — Status Moderate → Likely Dead ([source](https://puro.earth/CORC-co2-removal-certificate/nordgau-carbon-biochar-se-germany-100027))
-- **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://puro.earth/cdr-credit-suppliers/facilities/nordgau-carbon-wernberg-koblitz/))
-- **2026-11-16** — Reactivated: website reachable again
-- **2026-04-19** — Deactivated: website unreachable
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/nordgau-carbon-wernberg-koblitz))
-- **2026-04-19** — Merged a duplicate entry: Nordgau
-- **2026-04-19** — Status Suspect → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](http://nordgau-carbon.de/ueber-uns/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Status Moderate → Likely Dead ([source](https://puro.earth/CORC-co2-removal-certificate/nordgau-carbon-biochar-se-germany-100027))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://puro.earth/CORC-co2-removal-certificate/nordgau-carbon-biochar-se-germany-100027))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.nordgau-carbon.de/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Reactivated: website answers again
+- **2026-04-19:** Deactivated: website did not answer
+- **2026-04-19:** Merged with a duplicate entry: Nordgau
+- **2026-04-19:** Website address added
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://puro.earth/CORC-co2-removal-certificate/nordgau-carbon-biochar-se-germany-100027))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

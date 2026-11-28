@@ -5,7 +5,7 @@ type: "directory"
 description: "Builds Blue Flame™ downdraft biomass gasification systems for energy recovery from agricultural residues (palm kernel shell, bamboo), producing syngas as primary product and biochar as a co-product."
 url: "/directory/renewables-plus/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Renewables Plus: biochar equipment and inputs, Malaysia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.renewablesplus.com/"
@@ -17,13 +17,13 @@ company_country: "Malaysia"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonization plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Malaysia</td></tr>
   <tr><th>Website</th><td><a href="https://www.renewablesplus.com/" target="_blank" rel="noopener">https://www.renewablesplus.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/renewables-plus/" target="_blank" rel="noopener">renewables-plus</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 
 ## About
@@ -36,18 +36,13 @@ Renewables Plus Sdn Bhd (R+) is a Malaysian biomass gasification specialist and 
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.renewablesplus.com/))
-- **2026-09-15** — Status Likely Dead → Active ([source](https://www.greenstories.org.uk/anthology-for-cop27/solutions/biochar/))
-- **2026-06-15** — Status Active → Likely Dead ([source](https://www.greenstories.org.uk/anthology-for-cop27/solutions/biochar/))
-- **2026-05-01** — Status Likely Dead → Active ([source](https://www.greenstories.org.uk/anthology-for-cop27/solutions/biochar/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://www.greenstories.org.uk/anthology-for-cop27/solutions/biochar/))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.renewablesplus.com/gasificationoverview/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.renewablesplus.com/about-us/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://www.greenstories.org.uk/anthology-for-cop27/solutions/biochar/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.renewablesplus.com/about-us/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.renewablesplus.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Pyrolysis equipment ([source](https://www.renewablesplus.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.renewablesplus.com/gasificationoverview/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.renewablesplus.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

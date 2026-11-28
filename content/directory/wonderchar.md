@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolyzes pecan shell (and softwood) waste biomass into graded biochar products for agricultural soil amendment and fertilizer blending."
 url: "/directory/wonderchar/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Wonderchar: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.wonderchar.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.wonderchar.com/" target="_blank" rel="noopener">https://www.wonderchar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/wonderchar-inc/" target="_blank" rel="noopener">wonderchar-inc</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,13 +36,12 @@ Wonderchar Inc. is a Texas-based biochar producer that converts waste pecan shel
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Biochar production ([source](https://www.wonderchar.com/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://www.linkedin.com/posts/tomasz-zukowski-0861b090_wonderchar-activity-7026224377029398528-ceUL))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.wonderchar.com/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://www.linkedin.com/posts/tomasz-zukowski-0861b090_wonderchar-activity-7026224377029398528-ceUL))
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.wonderchar.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.wonderchar.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.wonderchar.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

@@ -2,10 +2,10 @@
 title: "Skyrenu"
 layout: "single"
 type: "directory"
-description: "Designs and manufactures modular solid-sorbent direct air capture units, with captured CO2 either mineralized into asbestos-mine tailings, supplied to CarbiCrete for carbon-negative concrete, or…"
+description: "Designs and manufactures modular solid-sorbent direct air capture units, with captured CO2 either mineralized into asbestos-mine tailings, supplied to CarbiCrete for carbon-negative concrete, or injected into geological storage."
 url: "/directory/skyrenu/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Skyrenu: direct air capture company, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://skyrenu.com/"
@@ -22,8 +22,8 @@ company_country: "Canada"
   <tr><th>Website</th><td><a href="https://skyrenu.com/" target="_blank" rel="noopener">https://skyrenu.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/skyrenu-technologies/" target="_blank" rel="noopener">skyrenu-technologies</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-05)</small><br><small>Rests on a public mention on 2026-11-05 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,15 +36,19 @@ Skyrenu Technologies is a Quebec-based direct air capture company developing com
 
 ## History
 
-- **2026-11-28** — Method set to Solid sorbent ([source](https://skyrenu.com/))
-- **2026-11-05** — News: Skyrenu: Some of this month's most interesting DAC news came from a tire plant. CarpeCarbon and Mi ([source](https://www.linkedin.com/company/skyrenu-technologies/#post-e671e0cd3d56))
-- **2026-10-05** — News: Skyrenu: 250 million allowances is not the same as 250 million tonnes removed. In July, the Europe ([source](https://www.linkedin.com/company/skyrenu-technologies/#post-46fd8a853546))
-- **2026-09-16** — News: Skyrenu Delivers First Batch Of Direct Air Captured CO2 For Utilization By Secant Fuel ([source](https://carbonherald.com/skyrenu-delivers-first-batch-of-direct-air-captured-co2-for-utilization-by-secant-fuel/?utm_source=rss&utm_medium=rss&utm_campaign=skyrenu-delivers-first-batch-of-direct-air-captured-co2-for-utilization-by-secant-fuel))
-- **2026-08-15** — News: Skyrenu: Demand was never the hard part of carbon removal. Supply is. Last week, Frontier… ([source](https://www.linkedin.com/company/skyrenu-technologies/#post-bc59f25c1e41))
-- **2026-07-25** — News: Skyrenu: Build, prove, deliver. Our partner Deep Sky just showed the carbon removal industry what e ([source](https://www.linkedin.com/company/skyrenu-technologies/#post-cd925b4c4b2a))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://skyrenu.com/en/a-propos/histoire/))
-- **2026-04-18** — Classified as DAC, supplier, 🟢 Active ([source](https://skyrenu.com/en/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Solid sorbent ([source](https://skyrenu.com/))
+- **2026-04-18:** Classified as DAC, supplier ([source](https://skyrenu.com/en/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-05:** Skyrenu: Some of this month's most interesting DAC news came from a tire plant. CarpeCarbon and ... ([source](https://www.linkedin.com/company/skyrenu-technologies/#post-e671e0cd3d56))
+- **2026-10-05:** Skyrenu: 250 million allowances is not the same as 250 million tonnes removed. In July, the ... ([source](https://www.linkedin.com/company/skyrenu-technologies/#post-46fd8a853546))
+- **2026-09-16:** Skyrenu Delivers First Batch Of Direct Air Captured CO2 For Utilization By Secant Fuel ([source](https://carbonherald.com/skyrenu-delivers-first-batch-of-direct-air-captured-co2-for-utilization-by-secant-fuel/))
+- **2026-08-15:** Skyrenu: Demand was never the hard part of carbon removal. Supply is. Last week, Frontier ... ([source](https://www.linkedin.com/company/skyrenu-technologies/#post-bc59f25c1e41))
+- **2026-07-25:** Skyrenu: Build, prove, deliver. Our partner Deep Sky just showed the carbon removal industry what ... ([source](https://www.linkedin.com/company/skyrenu-technologies/#post-cd925b4c4b2a))
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "Builds solid-state carbon/alkalinity sensors and eDNA samplers for real-time ocean carbon-system measurement and MRV of ocean CDR projects."
 url: "/directory/aquatic-labs/"
 pathway: "Ocean CDR"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Aquatic Labs: ocean CDR services, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.aquatic-labs.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.aquatic-labs.com/" target="_blank" rel="noopener">https://www.aquatic-labs.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aquatic-labs/" target="_blank" rel="noopener">aquatic-labs</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the ocean CDR pathway</td></tr>
 </table>
 
 ## About
@@ -36,14 +36,16 @@ Aquatic Labs is a Cambridge, Massachusetts-based ocean sensing startup founded i
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.aquatic-labs.com/))
-- **2026-11-28** — Pathway changed from CDR in general to Ocean CDR; Method changed from Measurement and verification to Services and field building ([source](https://www.aquatic-labs.com/technology))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Measurement and verification ([source](https://www.aquatic-labs.com/))
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.aquatic-labs.com/cdr))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.aquatic-labs.com/))
+- **2026-11-28:** Pathway changed from CDR in general to Ocean CDR; Method changed from Measurement and verification to Services and field building ([source](https://www.aquatic-labs.com/technology))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Measurement and verification ([source](https://www.aquatic-labs.com/))
+- **2026-11-28:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.aquatic-labs.com/cdr))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

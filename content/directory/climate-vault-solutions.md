@@ -2,10 +2,10 @@
 title: "Climate Vault Solutions"
 layout: "single"
 type: "directory"
-description: "Climate Vault Solutions is a Chicago-based CDR portfolio manager and reseller that vaults compliance-market allowances and curates a portfolio of vetted CDR credits sourced via its Tech Chamber RFP…"
+description: "Climate Vault Solutions is a Chicago-based CDR portfolio manager and reseller that vaults compliance-market allowances and curates a portfolio of vetted CDR credits sourced via its Tech Chamber RFP program."
 url: "/directory/climate-vault-solutions/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Climate Vault Solutions: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://climatevault.com"
@@ -23,8 +23,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://climatevault.com" target="_blank" rel="noopener">https://climatevault.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/climatevault/" target="_blank" rel="noopener">climatevault</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-12)</small><br><small>Rests on a public mention on 2026-09-12. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -37,18 +37,18 @@ Climate Vault Solutions, Inc. is the commercial/sales arm of the University of C
 
 ## History
 
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Marketplace and broker ([source](https://climatevault.com))
-- **2026-09-12** — News: Climate Vault Solutions: Built by a former Tesla engineer. Factory-assembled DAC units powered by… ([source](https://www.linkedin.com/company/climatevault/#post-fe23a3d53744))
-- **2026-08-15** — Status Moderate → Active
-- **2026-07-31** — News: Climate Vault Solutions: What happens when a Wyoming company turns sugar beet molasses and… ([source](https://www.linkedin.com/company/climatevault/#post-ac281c83884c))
-- **2026-07-31** — News: Climate Vault Solutions: Built by a former Tesla engineer. Factory-assembled DAC units powered by… ([source](https://www.linkedin.com/company/climatevault/#post-7e2940befcf2))
-- **2026-06-15** — Status Active → Moderate
-- **2026-05-01** — Status Moderate → Active
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://climatevault.com/))
-- **2026-04-18** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://climatevault.com/))
-- **2026-04-18** — Added to the directory ([source](https://carbonherald.com/cowboy-clean-fuels-selected-to-join-climate-vault-solutions-premium-cdr-supplier-portfolio/))
+### The entry
+
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Marketplace and broker ([source](https://climatevault.com))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Enabling Tech, enabling company ([source](https://climatevault.com/))
+- **2026-04-18:** Added to the directory ([source](https://carbonherald.com/cowboy-clean-fuels-selected-to-join-climate-vault-solutions-premium-cdr-supplier-portfolio/))
+
+### News that name the company
+
+- **2026-09-12:** Climate Vault Solutions: Built by a former Tesla engineer. Factory-assembled DAC units powered by ... ([source](https://www.linkedin.com/company/climatevault/#post-fe23a3d53744))
+- **2026-07-31:** Climate Vault Solutions: What happens when a Wyoming company turns sugar beet molasses and ... ([source](https://www.linkedin.com/company/climatevault/#post-ac281c83884c))
 
 ---
 

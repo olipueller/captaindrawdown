@@ -2,10 +2,10 @@
 title: "Oregon Biochar Solutions"
 layout: "single"
 type: "directory"
-description: "Operates an industrial-scale pyrolysis facility in White City, Oregon, producing Rogue Biochar from Pacific Northwest wood/logging residuals, sold as a soil amendment and generating Puro.earth…"
+description: "Operates an industrial-scale pyrolysis facility in White City, Oregon, producing Rogue Biochar from Pacific Northwest wood/logging residuals, sold as a soil amendment and generating Puro.earth biochar CORCs."
 url: "/directory/oregon-biochar-solutions/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Oregon Biochar Solutions: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.chardirect.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.chardirect.com/" target="_blank" rel="noopener">https://www.chardirect.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/oregon-biochar-solutions/" target="_blank" rel="noopener">oregon-biochar-solutions</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-23)</small><br><small>Rests on a public mention on 2026-08-23 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth</td></tr>
 </table>
 
@@ -48,13 +48,15 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.chardirect.com/))
-- **2026-09-16** — News: Carbon Dioxide Removal Market - A Global and Regional Analysis: Focus on Technology Type, Carbon… ([source](https://bisresearch.com/industry-report/carbon-dioxide-removal-market.html))
-- **2026-08-23** — News: Verde Resources: Waste Biochar Roads Carbon sinks Verde has finalized a key supply and carbon ([source](https://www.linkedin.com/company/verde-resources-inc-vrdr-/#post-b6ece6dae5b1))
-- **2026-07-25** — News: Oregon Biochar Solutions: Roads that remove carbon? That future is closer. Verde Resources Inc.… ([source](https://www.linkedin.com/company/oregon-biochar-solutions/#post-2f24e6aab591))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.chardirect.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://registry.puro.earth/projects/753518))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.chardirect.com/))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://registry.puro.earth/projects/753518))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-07-25:** Oregon Biochar Solutions: Roads that remove carbon? That future is closer. Verde Resources Inc. ... ([source](https://www.linkedin.com/company/oregon-biochar-solutions/#post-2f24e6aab591))
 
 ---
 

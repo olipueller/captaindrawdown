@@ -2,10 +2,10 @@
 title: "Carbon Drawdown Initiative"
 layout: "single"
 type: "directory"
-description: "Runs Project Carbdown — multi-year ERW field and greenhouse experiments spreading basalt/olivine on croplands with custom-built sensor networks and fluxmeters to quantify CO2 removal rates; also…"
+description: "Runs Project Carbdown — multi-year ERW field and greenhouse experiments spreading basalt/olivine on croplands with custom-built sensor networks and fluxmeters to quantify CO2 removal rates; also invests in and advises CDR startups."
 url: "/directory/carbon-drawdown-initiative/"
 pathway: "Enhanced Weathering"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbon Drawdown Initiative: enhanced weathering services, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbon-drawdown.de"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/carbon-drawdown-initiative/"
 company_country: "Germany"
 ---
 
+
+<div class="cd-notice"><p><strong>The publisher of this website.</strong> Carbon Drawdown Initiative publishes Captain Drawdown's CDR Databases, this directory included.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
@@ -22,8 +24,8 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://www.carbon-drawdown.de" target="_blank" rel="noopener">https://www.carbon-drawdown.de</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-drawdown-initiative/" target="_blank" rel="noopener">carbon-drawdown-initiative</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-25)</small><br><small>Rests on a post dated 2026-11-25 on its website and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the enhanced weathering pathway</td></tr>
 </table>
 
 ## About
@@ -36,36 +38,21 @@ Carbon Drawdown Initiative GmbH is a philanthropically-funded German organizatio
 
 ## History
 
-- **2026-11-28** — Method set to Services and field building ([source](https://www.carbon-drawdown.de))
-- **2026-11-19** — News: Laboratoire de Météorologie Dynamique: Great things come in waves. For months, we've been building... ([source](https://www.linkedin.com/company/laboratoire-des-sciences-du-climat-et-de-l-environnement/#post-ffe2840483dc))
-- **2026-11-19** — News: Carbon Drawdown Initiative: Carbon dioxide removal made it into the draft COP31 deal Huge news... ([source](https://www.linkedin.com/company/carbon-drawdown-initiative/#post-ee9dc01caf9f))
-- **2026-11-09** — News: Cotierra: Big news from Cotierra: we’ve raised USD 3 million to make tropical agriculture more... ([source](https://www.linkedin.com/company/cotierra-ag/#post-93394e764835))
-- **2026-11-05** — News: Systematic comparison of major enhanced rock weathering feedstocks highlights agronomic benefits… ([source](https://doi.org/10.70212/cdrxiv.2026570.v1))
-- **2026-11-01** — News: Carbon Removal Partners: Congrats to the team at Cotierra , especially Thomas Käslin and Lorenz… ([source](https://www.linkedin.com/company/carbon-removal-partners/#post-7c89ca09dee2))
-- **2026-10-30** — News: A soil–feedstock greenhouse mesocosm matrix for screening carbon dioxide removal via enhanced rock… ([source](https://cdrxiv.org/preprint/564))
-- **2026-10-27** — News: Bloomineral: Great things come in waves. For months, we've been building: growing our algae… ([source](https://www.linkedin.com/company/bloomineral/#post-761d5b3df9d4))
-- **2026-10-19** — News: Laboratoire de Météorologie Dynamique: Great things come in waves. For months, we've been building ([source](https://www.linkedin.com/company/laboratoire-des-sciences-du-climat-et-de-l-environnement/#post-761d5b3df9d4))
-- **2026-10-19** — News: Carbon Drawdown Initiative: Big news from Cotierra: we’ve raised USD 3 million to make tropical… ([source](https://www.linkedin.com/company/carbon-drawdown-initiative/#post-1cff52274034))
-- **2026-10-10** — News: Terra Preta (Cotierra): Big news from Cotierra: we’ve raised USD 3 million to make tropical… ([source](https://www.linkedin.com/company/terra-preta-carbon/#post-91b569b34db3))
-- **2026-10-03** — News: Congrats to the team at Cotierra, especially Thomas Käslin and Lorenz Buser, on closing their $3… ([source](https://www.linkedin.com/feed/update/urn:li:share:7511000569419808768/))
-- **2026-10-03** — News: Cotierra: Big news from Cotierra: we’ve raised USD 3 million to make tropical agriculture more… ([source](https://www.linkedin.com/company/cotierra-ag/#post-645941b64157))
-- **2026-10-02** — News: Carbon Removal Partners: Congrats to the team at Cotierra , especially Thomas Käslin and Lorenz… ([source](https://www.linkedin.com/company/carbon-removal-partners/#post-6b6911097c4c))
-- **2026-09-30** — News: CDR-portfolio company Cotierra shows that decentralised biochar production will become a… ([source](https://www.linkedin.com/feed/update/urn:li:share:7510610833857478658/))
-- **2026-09-29** — News: #biochar #carbonremoval #agtech #climatetech #agriculture | Cotierra | 10 comments ([source](https://www.linkedin.com/feed/update/urn:li:share:7510601643688607744/))
-- **2026-09-22** — News: Terrasols: Data transparency is growing in ERW — and that's worth celebrating! Today we're… ([source](https://www.linkedin.com/company/terrasols/#post-79f5f4af12aa))
-- **2026-09-21** — News: Bloomineral: Great things come in waves. For months, we've been building: growing our algae… ([source](https://www.linkedin.com/company/bloomineral/#post-caf7cd3105a5))
-- **2026-09-16** — News: One of our recent CDR portfolio investments, Bloomineral, combines CO2 from the atmosphere or from… ([source](https://www.linkedin.com/feed/update/urn:li:share:7505886170460045312/))
-- **2026-09-05** — News: Carbon Drawdown Initiative: A soil-CO2 sensor sounds like the ultimate shortcut. Weathering… ([source](https://www.linkedin.com/company/carbon-drawdown-initiative/#post-a461532367f2))
-- **2026-09-05** — News: Carbon Drawdown Initiative: This last part of our XXL Lysimeter Experiment is about plumbing, and… ([source](https://www.linkedin.com/company/carbon-drawdown-initiative/#post-5a0bb8ea3b7c))
-- **2026-08-28** — News: This last part of our XXL Lysimeter Experiment is about plumbing, and it&amp;#39;s not glamorous… ([source](https://www.linkedin.com/feed/update/urn:li:share:7498725484290048000/))
-- **2026-08-26** — News: A soil-CO2 sensor sounds like the ultimate shortcut. Weathering consumes CO2, so bury a probe and… ([source](https://www.linkedin.com/feed/update/urn:li:share:7498359893628846080/))
-- **2026-08-26** — News: What the soil tells us when it breathes: reading four years of buried CO2 sensors &mdash; Carbon… ([source](https://www.carbon-drawdown.de/blog/2026-7-19-what-the-soil-tells-us-when-it-breathes-reading-four-years-of-buried-co-sensors))
-- **2026-08-22** — News: Carbon Drawdown Initiative: Now we need to deliver! Three years ago, biomass storage was still a… ([source](https://www.linkedin.com/company/carbon-drawdown-initiative/#post-197d8cb91c25))
-- **2026-08-22** — News: Carbon Drawdown Initiative: Part 2 of our XXL Lysimeter Experiment left the leachate data flat.… ([source](https://www.linkedin.com/company/carbon-drawdown-initiative/#post-f7591e567cec))
-- **2026-08-22** — News: Carbon Drawdown Initiative: Alkalinity is the number we actually care about, and it's slow and… ([source](https://www.linkedin.com/company/carbon-drawdown-initiative/#post-add698a7f645))
-- **2026-08-21** — News: Alkalinity is the number we actually care about, and it&amp;#39;s slow and expensive: pump the… ([source](https://www.linkedin.com/feed/update/urn:li:share:7496189729466572801/))
-- **2026-08-19** — News: Part 2 of our XXL Lysimeter Experiment left the leachate data flat. Part 3 turns to the buried… ([source](https://www.linkedin.com/feed/update/urn:li:share:7495826821377200130/))
-- **2026-08-19** — News: The soil breathes: how temperature and CO2 drive the weathering signal &mdash; Carbon Drawdown… ([source](https://www.carbon-drawdown.de/blog/2026-7-19-the-soil-breathes-how-temperature-and-co-drive-the-weathering-signal))
+### The entry
+
+- **2026-11-28:** Method set to Services and field building ([source](https://www.carbon-drawdown.de))
+- **2026-04-18:** Classified as Enhanced Weathering, enabling company ([source](https://www.carbon-drawdown.de/what-we-do))
+- **2026-04-18:** Added to the directory ([source](https://www.carbon-drawdown.de/blog/2026-4-13-chasing-net-zero-is-futile-for-now-invest-your-ambitions-into-changing-systems-instead))
+
+### News that name the company
+
+- **2026-11-19:** Carbon Drawdown Initiative: Carbon dioxide removal made it into the draft COP31 deal Huge news ... ([source](https://www.linkedin.com/company/carbon-drawdown-initiative/#post-ee9dc01caf9f))
+- **2026-10-19:** Carbon Drawdown Initiative: Big news from Cotierra: we’ve raised USD 3 million to make tropical ... ([source](https://www.linkedin.com/company/carbon-drawdown-initiative/#post-1cff52274034))
+- **2026-09-05:** Carbon Drawdown Initiative: A soil-CO2 sensor sounds like the ultimate shortcut. Weathering ... ([source](https://www.linkedin.com/company/carbon-drawdown-initiative/#post-a461532367f2))
+- **2026-09-05:** Carbon Drawdown Initiative: This last part of our XXL Lysimeter Experiment is about plumbing, and ... ([source](https://www.linkedin.com/company/carbon-drawdown-initiative/#post-5a0bb8ea3b7c))
+- **2026-08-26:** What the soil tells us when it breathes: reading four years of buried CO2 sensors, Carbon ... ([source](https://www.carbon-drawdown.de/blog/2026-7-19-what-the-soil-tells-us-when-it-breathes-reading-four-years-of-buried-co-sensors))
+
+<details class="cd-older-news"><summary>Older news (15)</summary><ul><li><strong>2026-08-22:</strong> Carbon Drawdown Initiative: Now we need to deliver! Three years ago, biomass storage was still a ... (<a href="https://www.linkedin.com/company/carbon-drawdown-initiative/#post-197d8cb91c25" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-22:</strong> Carbon Drawdown Initiative: Part 2 of our XXL Lysimeter Experiment left the leachate data flat. ... (<a href="https://www.linkedin.com/company/carbon-drawdown-initiative/#post-f7591e567cec" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-22:</strong> Carbon Drawdown Initiative: Alkalinity is the number we actually care about, and it's slow and ... (<a href="https://www.linkedin.com/company/carbon-drawdown-initiative/#post-add698a7f645" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-19:</strong> The soil breathes: how temperature and CO2 drive the weathering signal, Carbon Drawdown ... (<a href="https://www.carbon-drawdown.de/blog/2026-7-19-the-soil-breathes-how-temperature-and-co-drive-the-weathering-signal" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-14:</strong> Carbon Drawdown Initiative: 1,400 days. Four winters. Twenty pots of basalt-amended soil. That's ... (<a href="https://www.linkedin.com/company/carbon-drawdown-initiative/#post-c5ca55aba09c" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-14:</strong> Carbon Drawdown Initiative: Does more basalt mean more CO2 removal? Our XXL Lysimeter Experiment ... (<a href="https://www.linkedin.com/company/carbon-drawdown-initiative/#post-b398856601b9" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-07:</strong> Carbon Drawdown Initiative: Congratulations portfolio company CREW Carbon to their announcement of ... (<a href="https://www.linkedin.com/company/carbon-drawdown-initiative/#post-e67f5c190fdd" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-24:</strong> Carbon Drawdown Initiative: Tim Jesper Suhrhoff has led a big effort to write a systematic review ... (<a href="https://www.linkedin.com/company/carbon-drawdown-initiative/#post-5cd3f34c2e5c" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-03:</strong> Two weeks from today, Carbon Drawdown Initiative will open its measurement dataset on enhanced ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7467560946639495168/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-18:</strong> Personal view from a newcomer in CDR about ERW, Carbon Drawdown Initiative (<a href="https://www.carbon-drawdown.de/blog/2026-5-11-personal-view-from-a-newcomer-in-cdr-about-erw" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-11:</strong> Flower power in the greenhouse: Small strips, big impact, Carbon Drawdown ... (<a href="https://www.carbon-drawdown.de/blog/2026-5-11-flower-power-in-the-greenhouse-small-strips-big-impact" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-09:</strong> Creating An Autonomous AI Agent That Acts as Evangelist for Carbon Dioxide Removal - In One Day ... (<a href="https://www.carbon-drawdown.de/blog/2026-2-26-creating-an-ai-agent-that-acts-as-evangelist-for-carbon-dioxide-removal-in-one-day" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-27:</strong> Announcing Carbon Drawdown Symposium 2026, Carbon Drawdown Initiative (<a href="https://www.carbon-drawdown.de/blog/2026-4-24-announcing-carbon-drawdown-symposium-2026" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-27:</strong> Carbon Drawdown Symposium 2026 | Carbon Drawdown Symposium 2026 (<a href="https://events.carbon-drawdown.de/a/carbon-drawdown-symposium-2026" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-23:</strong> At Carbon Drawdown Initiative we've spent years asking one question: is the carbon we ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7452702969524838400/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "Preserves dry, densified non-merchantable wood waste from forest thinning in proprietary aboveground modular containers to prevent decomposition and durably store biogenic carbon."
 url: "/directory/tau-carbon/"
 pathway: "Biomass Burial"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Tau Carbon: biomass burial company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.taucarbon.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.taucarbon.com/" target="_blank" rel="noopener">https://www.taucarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/tau-carbon/" target="_blank" rel="noopener">tau-carbon</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-15)</small><br><small>Rests on a public mention on 2026-10-15. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,22 +36,22 @@ Tau Carbon was founded by John Lin and Dr. Amber Janda, who developed the idea o
 
 ## History
 
-- **2026-11-28** — Method set to Biomass processing and storage ([source](https://www.taucarbon.com/))
-- **2026-10-15** — News: Tau Carbon: The cheapest carbon removal in the West may already be sitting in slash piles.… ([source](https://www.linkedin.com/company/tau-carbon/#post-b28c0c183dac))
-- **2026-09-07** — News: Tau Carbon: Carbon Yards is featured in a recent Quantum Commodity Intelligence interview, where… ([source](https://www.linkedin.com/company/tau-carbon/#post-ca129e94854f))
-- **2026-08-31** — News: Tau Carbon: The cheapest carbon removal in the West may already be sitting in slash piles.… ([source](https://www.linkedin.com/company/tau-carbon/#post-48133ed780b5))
-- **2026-08-24** — News: Tau Carbon: 50,000 tonnes of permanent carbon removal. A major step for biomass storage carbon… ([source](https://www.linkedin.com/company/tau-carbon/#post-58910dc2de57))
-- **2026-08-16** — News: Tau Carbon: Congratulations to Sequest , which has successfully completed the Puro.earth… ([source](https://www.linkedin.com/company/tau-carbon/#post-3ce8e30755ed))
-- **2026-08-15** — Status Likely Dead → Active ([source](https://www.linkedin.com/company/tau-carbon))
-- **2026-08-09** — News: Tau Carbon: Excited to share this report from RMI , the Beyond Alliance , and American Forest… ([source](https://www.linkedin.com/company/tau-carbon/#post-2a09b9c5c4f4))
-- **2026-08-02** — News: Tau Carbon: Congratulations to Mast Reforestation on selling out MT1 in under six weeks. Bain… ([source](https://www.linkedin.com/company/tau-carbon/#post-1ba07a1544b4))
-- **2026-07-25** — News: Tau Carbon: Sumitomo Corporation to Participate in CDR Project Through Joint Venture with Graphyte ([source](https://www.linkedin.com/company/tau-carbon/#post-e5f54f46f2d9))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://www.linkedin.com/company/tau-carbon))
-- **2026-04-19** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://www.taucarbon.com/))
-- **2026-04-19** — Status Moderate → Likely Dead ([source](https://www.linkedin.com/company/tau-carbon))
-- **2026-04-19** — Classified as Biomass Burial, supplier, 🟡 Moderate ([source](https://www.taucarbon.com/what-we-do))
-- **2026-04-19** — Classified as Biomass Burial, supplier, 🟡 Moderate ([source](https://www.taucarbon.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biomass processing and storage ([source](https://www.taucarbon.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biomass Burial, supplier ([source](https://www.taucarbon.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-10-15:** Tau Carbon: The cheapest carbon removal in the West may already be sitting in slash piles. ... ([source](https://www.linkedin.com/company/tau-carbon/#post-b28c0c183dac))
+- **2026-09-07:** Tau Carbon: Carbon Yards is featured in a recent Quantum Commodity Intelligence interview, where ... ([source](https://www.linkedin.com/company/tau-carbon/#post-ca129e94854f))
+- **2026-08-24:** Tau Carbon: 50,000 tonnes of permanent carbon removal. A major step for biomass storage carbon ... ([source](https://www.linkedin.com/company/tau-carbon/#post-58910dc2de57))
+- **2026-08-16:** Tau Carbon: Congratulations to Sequest , which has successfully completed the Puro.earth ... ([source](https://www.linkedin.com/company/tau-carbon/#post-3ce8e30755ed))
+- **2026-08-09:** Tau Carbon: Excited to share this report from RMI , the Beyond Alliance , and American Forest ... ([source](https://www.linkedin.com/company/tau-carbon/#post-2a09b9c5c4f4))
+
+<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-08-02:</strong> Tau Carbon: Congratulations to Mast Reforestation on selling out MT1 in under six weeks. Bain ... (<a href="https://www.linkedin.com/company/tau-carbon/#post-1ba07a1544b4" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-25:</strong> Tau Carbon: Sumitomo Corporation to Participate in CDR Project Through Joint Venture with ... (<a href="https://www.linkedin.com/company/tau-carbon/#post-e5f54f46f2d9" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

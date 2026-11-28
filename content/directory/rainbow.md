@@ -5,7 +5,7 @@ type: "directory"
 description: "Carbon credit standard-setter and public registry certifying engineered CDR and avoidance projects with ISO 14064-2-aligned methodologies, ICROA endorsement and ICVCM CCP-Eligible status."
 url: "/directory/rainbow/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Rainbow: carbon removal services across pathways, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://rainbowstandard.io/"
@@ -23,9 +23,9 @@ aliases: ["/directory/riverse/"]
   <tr><th>Website</th><td><a href="https://rainbowstandard.io/" target="_blank" rel="noopener">https://rainbowstandard.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/rainbowstandard/" target="_blank" rel="noopener">rainbowstandard</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 3 open roles on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -38,36 +38,23 @@ Rainbow (formerly Riverse) is a France-based carbon credit standard and registry
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://rainbowstandard.io/))
-- **2026-11-28** — Merged a duplicate entry: Riverse renamed its standard and company to Rainbow
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Registry and standard ([source](https://www.riverse.io/))
-- **2026-11-28** — Method set to Registry and standard ([source](https://rainbowstandard.io/))
-- **2026-11-26** — News: What does it actually take to get a biochar project from production to issued carbon credits? Our... ([source](https://www.linkedin.com/feed/update/urn:li:share:7531637007408656384/))
-- **2026-11-24** — News: Niloufar (Nilou) Sarvian has joined our team as a Science Expert. Nilou will develop and maintain... ([source](https://www.linkedin.com/feed/update/urn:li:share:7530918159558647810/))
-- **2026-11-23** — News: Scature: The Royal Palace in Amsterdam stands on 13,000+ wooden piles. Underground Forest was... ([source](https://www.linkedin.com/company/scature/#post-d708045def65))
-- **2026-11-19** — News: Open-Kiln Biochar Methodology: Rainbow's dMRV Rules ([source](https://www.citizenclimate.net/post/open-kiln-biochar-methodology-rainbow-dmrv))
-- **2026-11-19** — News: SOLER Group has been producing charcoal in France since 1993. Two generations later, they’re still... ([source](https://www.linkedin.com/feed/update/urn:li:share:7529107331398209536/))
-- **2026-11-17** — News: CDRexperts: How close is mineral carbonation (MC) to commercial-scale carbon removal? We checked... ([source](https://www.linkedin.com/company/cdrexperts/#post-b6a69920a794))
-- **2026-11-16** — News: Rainbow at COP31 | Rainbow ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7527810271915134976/))
-- **2026-11-15** — News: Rainbow: Varaha ’s distributed open-kiln biochar project, Agnisparsh, registered with Rainbow has... ([source](https://www.linkedin.com/company/rainbowstandard/#post-6a4bc7c34af8))
-- **2026-11-13** — News: Our team will be in New Orleans next week for The North American Biochar Conference. On Tuesday… ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7526931891103514624/))
-- **2026-11-13** — News: Varaha Climate AG: Agnisparsh, our community-led biochar project in Western India, has been... ([source](https://www.linkedin.com/company/meta-carbontech/#post-9e7ad31fd479))
-- **2026-11-13** — News: Varaha: Agnisparsh, our community-led biochar project in Western India, has been assigned a BeZero... ([source](https://www.linkedin.com/company/varaha-carbontech/#post-2ca58854f2ab))
-- **2026-11-12** — News: Varaha’s distributed open-kiln biochar project, Agnisparsh, registered with Rainbow has received… ([source](https://www.linkedin.com/feed/update/urn:li:share:7526374404335947776/))
-- **2026-11-10** — News: 2031 sounds far away. For carbon removal, it’s basically tomorrow. That’s the argument from… ([source](https://www.linkedin.com/feed/update/urn:li:share:7525862615030444032/))
-- **2026-11-10** — News: Underground Forest has issued 3,249 carbon removal credits under Rainbow’s biobased construction... ([source](https://www.linkedin.com/feed/update/urn:li:share:7525844725141020673/))
-- **2026-11-10** — News: Timber Carbon: Thank you, Negative Emissions Platform , for filming Frank's announcements at… ([source](https://www.linkedin.com/company/timberfinance/#post-86492eb4da9c))
-- **2026-11-10** — News: Carbonex | Soler Group: 10 000 TONNES DE CO2 STOCKÉES DURABLEMENT ! SOLER Group entreprise... ([source](https://www.linkedin.com/company/carbonex/#post-a3d032e00d10))
-- **2026-11-08** — News: Carbonplace: We just issued 3,249 Rainbow carbon removal credits for CO2 stored in 19 wooden pile... ([source](https://www.linkedin.com/company/carbonplace/#post-2f4b89f4097a))
-- **2026-11-06** — News: SOLER Group: 10 000 TONNES DE CO2 STOCKÉES DURABLEMENT ! SOLER Group entreprise familiale… ([source](https://www.linkedin.com/company/solergroup/#post-a3d032e00d10))
-- **2026-11-02** — News: Mary Teehan: The bioeconomy is having its moment — now it needs to come full circle ([source](https://www.irishexaminer.com/business-columnists/arid-41931669.html))
-- **2026-11-01** — News: Releaf Earth: Congratulations to Releaf Earth (YC W19) , who has delivered their first carbon… ([source](https://www.linkedin.com/company/releaf-earth/#post-a911bfa60a27))
-- **2026-10-28** — News: Ambitious carbon removal operators want a registry partner that’s responsive and efficient. That’s ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7518950549812174848/))
-- **2026-10-26** — News: Substrate Biochar: BIG NEWS - Charworks 01, our first site in South Africa, is now operational. Our ([source](https://www.linkedin.com/company/substrate-biochar/#post-d0966624a72c))
-- **2026-10-22** — News: Swiss start-up Timber Carbon launches AI platform to trade carbon stored in buildings | Panels &… ([source](https://panelsfurnitureasia.com/swiss-start-up-timber-carbon-launches-ai-platform-to-trade-carbon-stored-in-buildings/))
-- **2026-10-21** — News: Timber Carbon Launches AI-Powered Infrastructure for Carbon Removals in Buildings - Akron Beacon… ([source](https://www.beaconjournal.com/press-release/story/251746/timber-carbon-launches-ai-powered-infrastructure-for-carbon-removals-in-buildings/))
-- **2026-10-21** — News: International launch of the world's first AI-powered infrastructure for carbon removals in the… ([source](https://carbonmarketnetwork.com/news/international-launch-of-the-worlds-first-ai-powered-infrastructure-for-carbon-removals-in-the-building-sector/))
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://rainbowstandard.io/))
+- **2026-11-28:** Merged with a duplicate entry: Riverse
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Registry and standard ([source](https://www.riverse.io/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+
+### News that name the company
+
+- **2026-11-19:** Open-Kiln Biochar Methodology: Rainbow's dMRV Rules ([source](https://www.citizenclimate.net/post/open-kiln-biochar-methodology-rainbow-dmrv))
+- **2026-11-15:** Rainbow: Varaha ’s distributed open-kiln biochar project, Agnisparsh, registered with Rainbow has ... ([source](https://www.linkedin.com/company/rainbowstandard/#post-6a4bc7c34af8))
+- **2026-11-12:** Varaha’s distributed open-kiln biochar project, Agnisparsh, registered with Rainbow has received an ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7526374404335947776/))
+- **2026-11-10:** Underground Forest has issued 3,249 carbon removal credits under Rainbow’s biobased construction ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7525844725141020673/))
+- **2026-11-08:** Carbonplace: We just issued 3,249 Rainbow carbon removal credits for CO2 stored in 19 wooden pile ... ([source](https://www.linkedin.com/company/carbonplace/#post-2f4b89f4097a))
+
+<details class="cd-older-news"><summary>Older news (17)</summary><ul><li><strong>2026-10-15:</strong> Rainbow: Our biomass burial module is now published after a full review of feedback from the ... (<a href="https://www.linkedin.com/company/rainbowstandard/#post-f0166027f87c" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-03:</strong> Underground Forest: Underground Forest is working on a Rainbow certification, under the Biobased ... (<a href="https://www.linkedin.com/company/underground-forest-b-v/#post-1b9e564ef7c6" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-27:</strong> We have over 40 Biomass Carbon Removal and Storage projects in the Rainbow Registry. These ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7508797384219361280/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-22:</strong> The Rainbow Partner Program is growing. One of the hardest parts of certifying a carbon removal ... (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7508140994807214080/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-18:</strong> Crystaltrade: Crystalchain is now part of the Rainbow Partner Programme We're proud to join the ... (<a href="https://www.linkedin.com/company/crystalchain/#post-64d9eda6651e" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-26:</strong> Rainbow Starts Public Consultation On Its New Biomass Burial Module (<a href="https://carbonherald.com/rainbow-starts-public-consultation-on-its-new-biomass-burial-module/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-06:</strong> BlueLayer: BlueLayer is now a Rainbow Standard -endorsed dMRV provider. We’ve been selected for ... (<a href="https://www.linkedin.com/company/getbluelayer/#post-3463501a5dc5" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-04:</strong> Rainbow June &amp; July progress | Rainbow Standard (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7490334838089072640/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-04:</strong> Beston: Big News: Beston Group is now a Rainbow Partner for Industrial Pyrolysis Manufacturers! ... (<a href="https://www.linkedin.com/company/beston-henan-machinery-co-ltd-/#post-02e26714b5f4" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-28:</strong> Carbonfuture: Suppliers certified under the Rainbow Standard can now transact CDR credits through ... (<a href="https://www.linkedin.com/company/carbonfuture/#post-27c91bdbf2b9" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-28:</strong> Beston Group: Big News: Beston Group is now a Rainbow Partner for Industrial Pyrolysis ... (<a href="https://www.linkedin.com/company/beston-henan-machinery-co-ltd-/#post-c29792934933" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-23:</strong> Congratulations to CLER VERTS on their first issuance of Rainbow Carbon Credits for biochar carbon ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7485951861796196352/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-23:</strong> Takachar: Excited to introduce the Rainbow Partner Program, the largest ecosystem of dMRV ... (<a href="https://www.linkedin.com/company/takachar/#post-b8359905ff33" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-21:</strong> Introducing the Rainbow Partner Program. Great partners are crucial to many carbon removal ... (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7485242262659076096/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-21:</strong> #carbonremoval #cdr #rainbow #dmrv #netzero #sustainability | Carbonfuture (<a href="https://www.linkedin.com/feed/update/urn:li:share:7485259060120907776/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-17:</strong> Frontier has approved Rainbow's Biogenic Carbon Capture and Storage (BioCCS) methodology ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7483807974143070209/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-06:</strong> Rainbow Updates Its BioCCS Methodology To Align With The EU CRCF Framework (<a href="https://carbonherald.com/rainbow-updates-its-bioccs-methodology-to-align-with-the-eu-crcf-framework/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

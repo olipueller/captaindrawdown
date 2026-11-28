@@ -5,7 +5,7 @@ type: "directory"
 description: "Aggregates concentrated biogenic CO2 streams at CO2 transload hubs and delivers them to Class VI injection wells (e.g. ADM's Decatur site) for permanent geological storage, generating CDR credits."
 url: "/directory/super6-carbon/"
 pathway: "BECCS"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Super6 Carbon: BECCS company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.super6carbon.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.super6carbon.com/" target="_blank" rel="noopener">https://www.super6carbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/super6-carbon-inc/" target="_blank" rel="noopener">super6-carbon-inc</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-01)</small><br><small>Rests on a public mention on 2026-09-01 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,18 +36,17 @@ Super6 Carbon is a U.S. engineered-CDR project developer that aggregates concent
 
 ## History
 
-- **2026-11-28** — Method set to Project developer ([source](https://www.super6carbon.com/))
-- **2026-11-28** — Method set to Capture technology and project development ([source](https://www.super6carbon.com/))
-- **2026-09-01** — News: Super6 Carbon: Excited to share some big news: Super6 Carbon, Inc. and ADM have signed an MOU to… ([source](https://www.linkedin.com/company/super6-carbon-inc/#post-0d3ba0d48e01))
-- **2026-08-15** — Status Suspect → Active ([source](https://carbonherald.com/adm-teams-up-with-super6-carbon-to-monetise-carbon-removal-at-decatur-site/))
-- **2026-08-03** — News: Super6 Carbon: https://lnkd.in/gV-ryxDh ADM Teams Up with Super6 Carbon To Monetise Carbon Removal… ([source](https://www.linkedin.com/company/super6-carbon-inc/#post-29d2fed8ccd4))
-- **2026-07-26** — News: Super6 Carbon: Excited to share some big news: Super6 Carbon, Inc. and ADM have signed an MOU to… ([source](https://www.linkedin.com/company/super6-carbon-inc/#post-c1991121518a))
-- **2026-07-15** — Status Moderate → Suspect ([source](https://carbonherald.com/adm-teams-up-with-super6-carbon-to-monetise-carbon-removal-at-decatur-site/))
-- **2026-05-01** — Status Active → Moderate ([source](https://carbonherald.com/adm-teams-up-with-super6-carbon-to-monetise-carbon-removal-at-decatur-site/))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.super6carbon.com))
-- **2026-04-19** — Status Active → Moderate ([source](https://carbonherald.com/adm-teams-up-with-super6-carbon-to-monetise-carbon-removal-at-decatur-site/))
-- **2026-04-18** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.adm.com/en-us/news/news-releases/2025/10/adm-super6-carbon-announce-plans-to-produce-cdr-credits-in-decatur/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Project developer ([source](https://www.super6carbon.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as BECCS, supplier ([source](https://www.adm.com/en-us/news/news-releases/2025/10/adm-super6-carbon-announce-plans-to-produce-cdr-credits-in-decatur/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-09-01:** Super6 Carbon: Excited to share some big news: Super6 Carbon, Inc. and ADM have signed an MOU to ... ([source](https://www.linkedin.com/company/super6-carbon-inc/#post-0d3ba0d48e01))
+- **2026-08-03:** Super6 Carbon: https://lnkd.in/gV-ryxDh ADM Teams Up with Super6 Carbon To Monetise Carbon Removal ... ([source](https://www.linkedin.com/company/super6-carbon-inc/#post-29d2fed8ccd4))
 
 ---
 

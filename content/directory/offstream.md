@@ -2,10 +2,10 @@
 title: "Offstream"
 layout: "single"
 type: "directory"
-description: "Software + services platform providing LCAs, dMRV, and certification workflow tooling for biochar and other CDR project developers across registries (Puro.earth, Isometric, Verra) and U.S."
+description: "Software + services platform providing LCAs, dMRV, and certification workflow tooling for biochar and other CDR project developers across registries (Puro.earth, Isometric, Verra) and U.S. tax credit (45Q) compliance."
 url: "/directory/offstream/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Offstream: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.useoffstream.com/"
@@ -23,8 +23,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.useoffstream.com/" target="_blank" rel="noopener">https://www.useoffstream.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/useoffstream/" target="_blank" rel="noopener">useoffstream</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-27)</small><br><small>Rests on a public mention on 2026-11-27. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
   <tr><th>Listed on registries</th><td>Climate Action Reserve</td></tr>
 </table>
 
@@ -46,15 +46,18 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.useoffstream.com/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Measurement and verification ([source](https://www.useoffstream.com/))
-- **2026-11-27** — News: Offstream: Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal... ([source](https://www.linkedin.com/company/useoffstream/#post-b19f0a7b7d90))
-- **2026-10-26** — News: Offstream: Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal… ([source](https://www.linkedin.com/company/useoffstream/#post-208cf8b9f2c3))
-- **2026-08-29** — News: Offstream: If you're building a carbon removal project, this is the most useful 5-minute read we've ([source](https://www.linkedin.com/company/useoffstream/#post-7b7bbc606008))
-- **2026-08-10** — News: ecoX: This week eco-x.com unveils its Biochar Production Facility in Minneapolis at USBI and then… ([source](https://www.linkedin.com/company/eco-x-llc/#post-1d74a3c111f2))
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.useoffstream.com/))
-- **2026-04-19** — Added to the directory ([source](https://www.cdrjobs.earth/job-board))
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.useoffstream.com/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Measurement and verification ([source](https://www.useoffstream.com/))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.useoffstream.com/))
+- **2026-04-19:** Added to the directory ([source](https://www.cdrjobs.earth/job-board))
+
+### News that name the company
+
+- **2026-11-27:** Offstream: Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal ... ([source](https://www.linkedin.com/company/useoffstream/#post-b19f0a7b7d90))
+- **2026-08-29:** Offstream: If you're building a carbon removal project, this is the most useful 5-minute read ... ([source](https://www.linkedin.com/company/useoffstream/#post-7b7bbc606008))
 
 ---
 

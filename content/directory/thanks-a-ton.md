@@ -5,7 +5,7 @@ type: "directory"
 description: "Consumer-facing greeting-card gifting platform that resells bundled CDR credits across multiple pathways, with supply sourced from external removal providers."
 url: "/directory/thanks-a-ton/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Thanks-A-Ton: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://thanksaton.earth/"
@@ -23,8 +23,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://thanksaton.earth/" target="_blank" rel="noopener">https://thanksaton.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/thanks-a-ton/" target="_blank" rel="noopener">thanks-a-ton</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-04-28)</small><br><small>Rests on a post dated 2026-04-28 on its website. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -37,16 +37,14 @@ Thanks a Ton is a B2C/B2B platform that pairs custom digital greeting cards with
 
 ## History
 
-- **2026-11-28** — Back on the published directory, confirmed on 2026-11-28: the company's own website carries its name ([source](https://thanksaton.earth/))
-- **2026-11-28** — Taken off the published directory until confirmed: no website of its own that carries its name, no registry entry
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Marketplace and broker ([source](https://thanksaton.earth/))
-- **2026-10-15** — Status Moderate → Active
-- **2026-06-15** — Status Active → Moderate
-- **2026-05-01** — Status Moderate → Active
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://thanksaton.earth/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Marketplace and broker ([source](https://thanksaton.earth/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://thanksaton.earth/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

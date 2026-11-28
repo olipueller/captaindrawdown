@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolysis of biomass into biochar for soil application and carbon removal credits, with MRV via Cula Technologies."
 url: "/directory/waterberg-carbon-co/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Waterberg Carbon Co: biochar company, South Africa | Captain Drawdown"
 lastmod: "2026-11-28"
 company_linkedin: "https://www.linkedin.com/company/waterberg-carbon-co/"
@@ -20,7 +20,7 @@ company_country: "South Africa"
   <tr><th>Country</th><td>South Africa</td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/waterberg-carbon-co/" target="_blank" rel="noopener">waterberg-carbon-co</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -33,22 +33,17 @@ Waterberg Carbon Co is a small South African biochar venture that produces bioch
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Website address removed: linkedin.com is not a website of the company
-- **2026-11-28** — Method set to Biochar production ([source](https://www.linkedin.com/company/waterberg-carbon-co/about/))
-- **2026-11-16** — Status Likely Dead → Active ([source](https://www.linkedin.com/posts/waterberg-carbon-co_biochar-carboncredits-carbonremoval-activity-7382402966462283776-YxmU))
-- **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.linkedin.com/posts/waterberg-carbon-co_biochar-carboncredits-carbonremoval-activity-7382402966462283776-YxmU))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.linkedin.com/posts/waterberg-carbon-co_biochar-carboncredits-carbonremoval-activity-7382402966462283776-YxmU))
-- **2026-04-19** — Merged duplicate entries: Salient DOC, Yggdrasil Trees
-- **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://climatebase.org/job/56880806/chemical-engineer--direct-air-capture-dac-expert))
-- **2026-04-18** — Classified as DAC, supplier, 🟡 Moderate ([source](https://efiling.energy.ca.gov/GetDocument.aspx?tn=261435&DocumentContentId=97818))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
-- **2026-04-19** — Status Suspect → Moderate ([source](https://tracxn.com/d/companies/salientmotion/__nYAIDe8vwGTHX8SVCWMqbYoi1upPZtuzmQLEPmRrMas/funding-and-investors))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟠 Suspect ([source](https://www.linkedin.com/in/arsalana/))
-- **2026-04-18** — Classified as Ocean CDR, supplier, 🟠 Suspect ([source](https://www.linkedin.com/in/arsalana/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.linkedin.com/company/waterberg-carbon-co/about/))
-- **2026-04-19** — Status Moderate → Likely Dead ([source](https://www.linkedin.com/posts/waterberg-carbon-co_biochar-carboncredits-carbonremoval-activity-7382402966462283776-YxmU))
-- **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://www.linkedin.com/company/waterberg-carbon-co/about/))
+### The entry
+
+- **2026-11-28:** Website address removed: linkedin.com is not a website of the company
+- **2026-11-28:** Method set to Biochar production ([source](https://www.linkedin.com/company/waterberg-carbon-co/about/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Salient DOC, Yggdrasil Trees
+- **2026-04-19:** Pathway changed from Ocean CDR to Biochar ([source](https://www.linkedin.com/company/waterberg-carbon-co/about/))
+- **2026-04-19:** Pathway changed from DAC to Ocean CDR ([source](https://www.linkedin.com/in/arsalana/))
+- **2026-04-19:** Pathway changed from Biochar to DAC ([source](https://climatebase.org/job/56880806/chemical-engineer--direct-air-capture-dac-expert))
+- **2026-04-18:** Classified as DAC, supplier ([source](https://efiling.energy.ca.gov/GetDocument.aspx?tn=261435&DocumentContentId=97818))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

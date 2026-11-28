@@ -5,7 +5,7 @@ type: "directory"
 description: "Spreads finely ground basalt sourced from Massif Central quarries onto agricultural fields to accelerate silicate weathering and sequester CO2 as dissolved bicarbonate."
 url: "/directory/climerock/"
 pathway: "Enhanced Weathering"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "ClimeRock: enhanced weathering company, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://climerock.com/"
@@ -22,8 +22,8 @@ company_country: "France"
   <tr><th>Website</th><td><a href="https://climerock.com/" target="_blank" rel="noopener">https://climerock.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/climerock/" target="_blank" rel="noopener">climerock</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-07)</small><br><small>Rests on a public mention on 2026-09-07. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,14 +36,16 @@ ClimeRock is a French startup that spreads basalt rock powder onto farming field
 
 ## History
 
-- **2026-11-28** — Method set to Cropland rock application ([source](https://climerock.com/))
-- **2026-09-07** — News: ClimeRock: Notre projet "Rock net ZÃ©ro" parmi les laurÃ©ats de la Fondation d'entreprise FEREC en… ([source](https://www.linkedin.com/company/climerock/#post-4abb1a620dd2))
-- **2026-08-23** — News: ClimeRock: â ̈ Heureux dâannoncer que le projet RockNetZero, portÃ© par ClimeRock avec notre… ([source](https://www.linkedin.com/company/climerock/#post-5f456fc64ac2))
-- **2026-08-08** — News: ClimeRock: Notre projet "Rock net Zéro" parmi les lauréats de la Fondation d'entreprise FEREC en… ([source](https://www.linkedin.com/company/climerock/#post-77d870d70c3d))
-- **2026-07-25** — News: ClimeRock: Heureux d’annoncer que le projet RockNetZero, porté par ClimeRock avec notre… ([source](https://www.linkedin.com/company/climerock/#post-706fbac71563))
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://climerock.com/))
-- **2026-04-18** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://climerock.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Cropland rock application ([source](https://climerock.com/))
+- **2026-04-18:** Classified as Enhanced Weathering, supplier ([source](https://climerock.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-09-07:** ClimeRock: Notre projet "Rock net Zéro" parmi les lauréats de la Fondation d'entreprise FEREC en ... ([source](https://www.linkedin.com/company/climerock/#post-4abb1a620dd2))
+- **2026-08-23:** ClimeRock: Heureux d’annoncer que le projet RockNetZero, porté par ClimeRock avec notre ... ([source](https://www.linkedin.com/company/climerock/#post-5f456fc64ac2))
 
 ---
 

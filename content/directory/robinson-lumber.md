@@ -2,10 +2,10 @@
 title: "Robinson Lumber"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes waste wood from its lumber milling/processing operations into biochar for voluntary carbon market credits."
+description: "New Orleans lumber wholesaler whose Robinson Carbon unit turns waste wood from its lumber operations into biochar for carbon credits."
 url: "/directory/robinson-lumber/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Robinson Lumber: biochar as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.roblumco.com/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/roblumco/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar made by Robinson Carbon is relevant as carbon removal. The company's main business of lumber wholesale, manufacturing and distribution is not carbon removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -22,15 +24,15 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.roblumco.com/" target="_blank" rel="noopener">https://www.roblumco.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/roblumco/" target="_blank" rel="noopener">roblumco</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-05)</small><br><small>Rests on a public mention on 2026-11-05. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Open roles</th><td>2 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/robinson-carbon/">Robinson Carbon</a><br><small>Entries that belong together (parent and arm); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/robinson-carbon/">Robinson Carbon</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-The company's core business is international hardwood and softwood lumber wholesale, manufacturing and distribution (roughly $100M annual revenue), and in 2025 it launched a biochar initiative converting waste wood from its lumber operations into biochar with the intent to sell carbon credits on the voluntary market.
+Robinson Lumber Company is a family-owned hardwood and softwood lumber wholesaler founded in 1893 and based in New Orleans, Louisiana. Its biochar business, Robinson Carbon, converts waste wood from the company's lumber operations into biochar and aims to sell carbon credits on the voluntary market. Robinson Carbon produced its first batch of biochar in October 2026. In November 2026 news reports said it plans to invest $16.3 million in a new biochar facility in central Louisiana.
 
 ![Robinson Lumber website](/screenshots/robinson-lumber.png)
 
@@ -38,20 +40,19 @@ The company's core business is international hardwood and softwood lumber wholes
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.roblumco.com/))
-- **2026-11-05** — News: Robinson Carbon To Build New $16.3M Biochar Facility In Louisiana ([source](https://carbonherald.com/robinson-carbon-to-build-new-16-3m-biochar-facility-in-louisiana/?utm_source=rss&utm_medium=rss&utm_campaign=robinson-carbon-to-build-new-16-3m-biochar-facility-in-louisiana))
-- **2026-11-05** — News: New Orleans company, Robinson Carbon, to invest $16M in biochar facility in central Louisiana ([source](https://www.nola.com/news/business/new-orleans-company-robinson-carbon-to-invest-16m-in-biochar-facility-in-central-louisiana/article_127295cb-02d1-4119-a23c-d1452bc820f1.html))
-- **2026-10-13** — News: Robinson Lumber: Robinson Carbon produced its first batch of #biochar last week at our Silver Creek ([source](https://www.linkedin.com/company/roblumco/#post-90d95d476026))
-- **2026-08-15** — Status Suspect → Active ([source](https://millerwoodtradepub.com/robinson-lumber-company-five-generations-of-innovation-rooted-in-tradition-2/))
-- **2026-07-24** — News: Robinson Lumber: Robinson Carbon produced its first batch of #biochar last week at our Silver Creek ([source](https://www.linkedin.com/company/robinson-lumber-company-inc-/#post-90d95d476026))
-- **2026-06-15** — Status Active → Suspect ([source](https://millerwoodtradepub.com/robinson-lumber-company-five-generations-of-innovation-rooted-in-tradition-2/))
-- **2026-05-01** — Status Suspect → Active ([source](https://millerwoodtradepub.com/robinson-lumber-company-five-generations-of-innovation-rooted-in-tradition-2/))
-- **2026-05-01** — Status Active → Suspect ([source](https://millerwoodtradepub.com/robinson-lumber-company-five-generations-of-innovation-rooted-in-tradition-2/))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.nola.com/news/business/innovation/this-south-louisiana-family-owned-business-is-going-strong-after-132-years/article_a4757320-2615-4b9b-a845-c432ec0b2f69.html))
-- **2026-04-19** — Status Active → Suspect ([source](https://millerwoodtradepub.com/robinson-lumber-company-five-generations-of-innovation-rooted-in-tradition-2/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.nola.com/news/business/innovation/this-south-louisiana-family-owned-business-is-going-strong-after-132-years/article_a4757320-2615-4b9b-a845-c432ec0b2f69.html))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.nola.com/news/business/innovation/this-south-louisiana-family-owned-business-is-going-strong-after-132-years/article_a4757320-2615-4b9b-a845-c432ec0b2f69.html))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.roblumco.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.nola.com/news/business/innovation/this-south-louisiana-family-owned-business-is-going-strong-after-132-years/article_a4757320-2615-4b9b-a845-c432ec0b2f69.html))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.nola.com/news/business/innovation/this-south-louisiana-family-owned-business-is-going-strong-after-132-years/article_a4757320-2615-4b9b-a845-c432ec0b2f69.html))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-05:** Robinson Carbon To Build New $16.3M Biochar Facility In Louisiana ([source](https://carbonherald.com/robinson-carbon-to-build-new-16-3m-biochar-facility-in-louisiana/))
+- **2026-11-05:** New Orleans company, Robinson Carbon, to invest $16M in biochar facility in central ... ([source](https://www.nola.com/news/business/new-orleans-company-robinson-carbon-to-invest-16m-in-biochar-facility-in-central-louisiana/article_127295cb-02d1-4119-a23c-d1452bc820f1.html))
+- **2026-10-13:** Robinson Lumber: Robinson Carbon produced its first batch of #biochar last week at our Silver ... ([source](https://www.linkedin.com/company/roblumco/#post-90d95d476026))
 
 ---
 

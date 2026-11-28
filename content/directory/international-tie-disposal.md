@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolyzes legacy creosote-treated railroad ties into biochar using Biochar Now kiln technology at a Hamlet, NC facility."
 url: "/directory/international-tie-disposal/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "International Tie Disposal: biochar division, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://tiedisposal.com/"
@@ -22,7 +22,7 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://tiedisposal.com/" target="_blank" rel="noopener">https://tiedisposal.com/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>division of a larger company</td></tr>
+  <tr><th>Carbon removal is</th><td>a division of a larger company</td></tr>
 </table>
 
 ## About
@@ -35,15 +35,13 @@ International Tie Disposal (ITD) is a subsidiary of Polivka International, a Nor
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The…
-- **2026-11-28** — Method set to Biochar production ([source](https://tiedisposal.com/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://www.wbtv.com/2024/03/27/nc-community-battles-against-controversial-railroad-project/))
-- **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://tiedisposal.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://tiedisposal.com/))
-- **2026-04-19** — Status Suspect → Likely Dead ([source](https://www.wbtv.com/2024/03/27/nc-community-battles-against-controversial-railroad-project/))
-- **2026-04-19** — Classified as Biochar, review needed, 🟠 Suspect ([source](https://www.deq.nc.gov/news/press-releases/2021/04/13/release-air-permit-issued-international-tie-disposal-llc-richmond-county))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://tiedisposal.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://tiedisposal.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as division of a larger company ([source](https://tiedisposal.com/))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://tiedisposal.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

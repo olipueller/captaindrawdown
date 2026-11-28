@@ -2,16 +2,18 @@
 title: "EAD"
 layout: "single"
 type: "directory"
-description: "Carbon Technik Schuster (CTS) two-retort pyrolysis of urban green-cuttings producing ~1,000 t/yr EBC-certified biochar, with waste heat recovered via high-temperature gas turbine for on-site power."
+description: "Darmstadt's municipal services enterprise, which also turns the city's green cuttings into EBC-certified biochar in a pyrolysis plant."
 url: "/directory/ead/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "EAD: biochar as a side business, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://ead.darmstadt.de/"
 company_country: "Germany"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar made from green cuttings at the Sensfelderweg plant counts as carbon removal here, where the char is put to durable use. Waste collection, recycling, composting, cleaning and EAD's other municipal services are not carbon removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -20,13 +22,12 @@ company_country: "Germany"
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://ead.darmstadt.de/" target="_blank" rel="noopener">https://ead.darmstadt.de/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Since August 2022 EAD has operated a CTS two-retort carbonization plant at Sensfelderweg that converts ~4,000 t/yr of urban green cuttings into ~1,000 t/yr of EBC-certified biochar, partly funded by a Bloomberg Philanthropies Mayors Challenge grant. Waste management remains the overwhelmingly dominant activity; biochar is an adjacent climate-action project.
+EAD (Eigenbetrieb für kommunale Aufgaben und Dienstleistungen) is the municipal enterprise of the city of Darmstadt, Germany. It handles waste collection, recycling, composting, street cleaning and other city services. Under the name Darmstädter Pflanzenkohle it runs a Carbon Technik Schuster two-retort carbonization plant at Sensfelderweg, in service since August 2022, which turns about 4,000 tonnes a year of urban green cuttings into about 1,000 tonnes of EBC-certified biochar. A Bloomberg Philanthropies Mayors Challenge grant helped fund the plant.
 
 ![EAD website](/screenshots/ead.png)
 
@@ -34,13 +35,13 @@ Since August 2022 EAD has operated a CTS two-retort carbonization plant at Sensf
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The…
-- **2026-11-28** — Method set to Biochar production ([source](https://ead.darmstadt.de/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://www.hortidaily.com/article/9662190/ead-and-icba-forge-new-partnership-to-bolster-abu-dhabi-s-sustainability-goals/))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://ead.darmstadt.de/aktuelles/detail/bodenverbesserer-tierfutter-duengemittel-darmstaedter-pflanzenkohle-erhaelt-internationale-zertifika/))
-- **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://ead.darmstadt.de/aktuelles/detail/bodenverbesserer-tierfutter-duengemittel-darmstaedter-pflanzenkohle-erhaelt-internationale-zertifika/))
-- **2026-04-18** — Classified as Biochar, division, 🟢 Active ([source](https://biochar-zero.com/company/eigenbetrieb-fur-kommunale-aufgaben-und-dienstleistungen-ead/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://ead.darmstadt.de/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://ead.darmstadt.de/aktuelles/detail/bodenverbesserer-tierfutter-duengemittel-darmstaedter-pflanzenkohle-erhaelt-internationale-zertifika/))
+- **2026-04-18:** Classified as Biochar, division of a larger company ([source](https://biochar-zero.com/company/eigenbetrieb-fur-kommunale-aufgaben-und-dienstleistungen-ead/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

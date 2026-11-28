@@ -5,7 +5,7 @@ type: "directory"
 description: "Injects captured CO2 into fresh ready-mix concrete where it instantly mineralizes and becomes permanently embedded, also enabling reduced cement content."
 url: "/directory/carboncure/"
 pathway: "Mineralization"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "CarbonCure: mineralization company, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carboncure.com/"
@@ -24,9 +24,9 @@ company_country: "Canada"
   <tr><th>Website</th><td><a href="https://www.carboncure.com/" target="_blank" rel="noopener">https://www.carboncure.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carboncure-technologies/" target="_blank" rel="noopener">carboncure-technologies</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 1 open role on the cdrjobs board on 2026-11-28 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
@@ -39,36 +39,21 @@ CarbonCure Technologies is a Halifax, Canada-based carbon utilization company th
 
 ## History
 
-- **2026-11-28** — Method set to CO2 in concrete and building materials ([source](https://www.carboncure.com/))
-- **2026-11-27** — News: CarbonCure Eyes New Global Markets Amid A Shifting US Political Landscape ([source](https://carbonherald.com/carboncure-eyes-new-global-markets-amid-a-shifting-us-political-landscape/?utm_source=rss&utm_medium=rss&utm_campaign=carboncure-eyes-new-global-markets-amid-a-shifting-us-political-landscape))
-- **2026-11-23** — News: Global CCU-Derived Carbon Materials Market 2026-2036 | Triple-Revenue Models Unlock Policy-Backed... ([source](https://www.globenewswire.com/news-release/2026/11/23/3408534/28124/en/global-ccu-derived-carbon-materials-market-2026-2036-triple-revenue-models-unlock-policy-backed-growth-in-batteries-construction-and-carbon-markets.html))
-- **2026-11-23** — News: Apples to Oranges: Perspectives from the Judges of the XPRIZE Carbon Removal ([source](https://doi.org/10.1017/cat.2026.10016))
-- **2026-11-13** — News: From the Midwest to the Middle East: CarbonCure Concrete at Airports Worldwide - CarbonCure... ([source](https://www.carboncure.com/blog/concrete-corner/from-the-midwest-to-the-middle-east-carboncure-concrete-at-airports-worldwide/))
-- **2026-11-05** — News: CarbonCure: We recently sat down with Vishnu Chaudhari, M.Eng., P.Eng. , CarbonCure's Sr. Research… ([source](https://www.linkedin.com/company/carboncure-technologies/#post-ce71039e0a68))
-- **2026-10-27** — News: Carbon Capture Market Trends And Forecast Analysis Reveal Strong Long-Term Potential ([source](https://www.einpresswire.com/article/951776681/carbon-capture-market-trends-and-forecast-analysis-reveal-strong-long-term-potential))
-- **2026-10-22** — News: Find a Producer - CarbonCure Technologies Inc. ([source](https://www.carboncure.com/producers/))
-- **2026-10-22** — News: We're got 12M reasons to smile today! Today, our concrete producer partners around th ([source](https://bsky.app/profile/carboncure.bsky.social/post/3myi4hlvpp222))
-- **2026-10-09** — News: Does Tom Cruise drive an EV, have PV on his properties, and offset the emissions from his air… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mxhbvqsxvk2x))
-- **2026-09-28** — News: Carbon Dioxide Removal Market Is Going to Boom |• Climeworks • Carbon Engineering • Global CCS… ([source](https://www.openpr.com/news/4645712/carbon-dioxide-removal-market-is-going-to-boom-climeworks))
-- **2026-09-22** — News: CO2 Mineralization Reactor Market 2026: Key Players, Decarbonization Trends and Business… ([source](https://www.openpr.com/news/4639901/co2-mineralization-reactor-market-2026-key-players))
-- **2026-09-18** — News: Just in time for #ClimateWeekNYC, we welcome Climate Partnerships Lead Jeremy Casebeer to… ([source](https://bsky.app/profile/carboncure.bsky.social/post/3mvt2vx4lxc2c))
-- **2026-09-18** — News: CO2 Mineralization Market Expected to Grow at 10.1% CAGR During 2026-2032 Amid Rising Net-Zero… ([source](https://www.openpr.com/news/4635752/co2-mineralization-market-expected-to-grow-at-10-1-cagr-during))
-- **2026-09-16** — News: Carbon Dioxide Removal Market - A Global and Regional Analysis: Focus on Technology Type, Carbon… ([source](https://bisresearch.com/industry-report/carbon-dioxide-removal-market.html))
-- **2026-08-26** — News: CarbonCure: We're happy to see Tongyang, part of Eugene Group, featured in Korean media for its use ([source](https://www.linkedin.com/company/carboncure-technologies/#post-ad014e0b4bc6))
-- **2026-08-26** — News: CarbonCure: Injecting carbon dioxide into cement is a growing commercial strategy to store CO2 and… ([source](https://www.linkedin.com/company/carboncure-technologies/#post-5bf7728403ba))
-- **2026-08-19** — News: CarbonCure: "The process injects captured CO2 into fresh concrete, where it permanently mineralizes ([source](https://www.linkedin.com/company/carboncure-technologies/#post-fbd2627a66bf))
-- **2026-08-11** — News: CarbonCure: The next phase of King Salman International Airport construction is underway.… ([source](https://www.linkedin.com/company/carboncure-technologies/#post-203f8271fa2d))
-- **2026-08-07** — News: Happy to see that @biochartoday.bsky.social has resumed posting on Bluesky. Please consider… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3msixkei77s2o))
-- **2026-07-14** — News: Every nonvoter is a fossil fool! This analysis found that 223 manufacturing and clean energy projec ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mqmd5gfjck2t))
-- **2026-07-05** — News: Explainer: Mineralization is the CDR family that turns CO2 into solid carbonate rock. Once bonded… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mpusg7voq42k))
-- **2026-07-05** — News: Good point. The airborne fraction has held near 44% for decades, but recent years show wobble. If… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mpufpr4arw2b))
-- **2026-07-02** — News: #Amazon’s 2025 #AmazonSustainability Report features the Elkhart, Indiana Delivery Station—one of… ([source](https://x.com/CarbonCure/status/2072788613432066224))
-- **2026-07-02** — News: In-Depth Examination of Segments, Industry Trends, and Key Competitors in the Carbon Dioxide (CO2)… ([source](https://www.openpr.com/news/4566422/in-depth-examination-of-segments-industry-trends-and-key))
-- **2026-06-30** — News: Thank you for sharing your words Sonny! ([source](https://bsky.app/profile/peter.fairley.ca/post/3mphwspumg22z))
-- **2026-06-26** — News: Check out #CarbonMineralization chemistry in action! We recently shared our peer-reviewed study w ([source](https://x.com/CarbonCure/status/2070556372572271078))
-- **2026-06-09** — News: California just began to impose CO2-neutrality regulations on commercial buildings last year which… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mnucokzco227))
-- **2026-06-04** — News: Careers - CarbonCure Technologies Inc. ([source](https://www.carboncure.com/careers/))
-- **2026-06-04** — News: Ready to do the best work of your career—while literally saving the planet? #CarbonCure is hiring ([source](https://x.com/CarbonCure/status/2062560838926438843))
+### The entry
+
+- **2026-11-28:** Method set to CO2 in concrete and building materials ([source](https://www.carboncure.com/))
+- **2026-04-18:** Classified as Mineralization, supplier ([source](https://www.carboncure.com/news/carboncure-producers-reach-milestone-of-10-million-truckloads/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-27:** CarbonCure Eyes New Global Markets Amid A Shifting US Political Landscape ([source](https://carbonherald.com/carboncure-eyes-new-global-markets-amid-a-shifting-us-political-landscape/))
+- **2026-11-13:** From the Midwest to the Middle East: CarbonCure Concrete at Airports Worldwide - CarbonCure ... ([source](https://www.carboncure.com/blog/concrete-corner/from-the-midwest-to-the-middle-east-carboncure-concrete-at-airports-worldwide/))
+- **2026-11-05:** CarbonCure: We recently sat down with Vishnu Chaudhari, M.Eng., P.Eng. , CarbonCure's Sr. Research ... ([source](https://www.linkedin.com/company/carboncure-technologies/#post-ce71039e0a68))
+- **2026-10-22:** Find a Producer - CarbonCure Technologies Inc ([source](https://www.carboncure.com/producers/))
+- **2026-08-26:** CarbonCure: We're happy to see Tongyang, part of Eugene Group, featured in Korean media for its ... ([source](https://www.linkedin.com/company/carboncure-technologies/#post-ad014e0b4bc6))
+
+<details class="cd-older-news"><summary>Older news (9)</summary><ul><li><strong>2026-08-26:</strong> CarbonCure: Injecting carbon dioxide into cement is a growing commercial strategy to store CO2 and ... (<a href="https://www.linkedin.com/company/carboncure-technologies/#post-5bf7728403ba" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-19:</strong> CarbonCure: "The process injects captured CO2 into fresh concrete, where it permanently ... (<a href="https://www.linkedin.com/company/carboncure-technologies/#post-fbd2627a66bf" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-11:</strong> CarbonCure: The next phase of King Salman International Airport construction is underway. ... (<a href="https://www.linkedin.com/company/carboncure-technologies/#post-203f8271fa2d" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-04:</strong> Careers - CarbonCure Technologies Inc. (<a href="https://www.carboncure.com/careers/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-04:</strong> Ready to do the best work of your career, while literally saving the planet? #CarbonCure is ... (<a href="https://x.com/CarbonCure/status/2062560838926438843" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-22:</strong> Hold on. Before you purchase any nature-based #Offsets, what about certainty? CarbonCure ... (<a href="https://bsky.app/profile/carboncure.bsky.social/post/3mmhfsqfjr22e" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-20:</strong> CarbonCure Carbon Credits - CarbonCure Technologies Inc. (<a href="https://www.carboncure.com/carbon-credits/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-20:</strong> Happy #WorldBeeDay! At #CarbonCure, we bee-lieve small changes build into big results. Over the ... (<a href="https://x.com/CarbonCure/status/2057132812667416624" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-21:</strong> CarbonCure Appoints Yuliya Kravtsov As CEO To Drive Global Growth (<a href="https://carbonherald.com/carboncure-appoints-yuliya-kravtsov-as-ceo-to-drive-global-growth/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

@@ -2,10 +2,10 @@
 title: "Sylvera"
 layout: "single"
 type: "directory"
-description: "Independent carbon credit ratings agency combining satellite remote sensing, machine learning and field measurement to score project quality and deliver MRV, pricing and market intelligence data."
+description: "Sylvera rates carbon credits, including carbon removal credits, and provides carbon market data, pricing and geospatial analytics."
 url: "/directory/sylvera/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Sylvera: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.sylvera.com/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/sylveracarbon/"
 company_country: "United Kingdom"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only Sylvera's ratings and data on carbon removal projects, such as direct air capture and biochar, support durable removal. Its work on avoidance and nature-based credits, energy attribute certificates and lower-carbon commodities is not carbon removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
@@ -22,14 +24,14 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://www.sylvera.com/" target="_blank" rel="noopener">https://www.sylvera.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sylveracarbon/" target="_blank" rel="noopener">sylveracarbon</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a public mention on 2026-11-16 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Open roles</th><td>6 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
 
-Sylvera is a UK-based carbon credit ratings and data platform that independently assesses carbon project quality using geospatial analytics, machine learning and field data. The company offers geospatial analytics, ratings, market data, and carbon intensity assessments for project developers, corporate buyers, investors, and governments, and in 2026 expanded into carbon-differentiated commodity markets for hydrogen, ammonia and cement.
+Sylvera is a UK-based company that rates the quality of carbon credits and sells carbon market data, pricing and geospatial biomass data to project developers, buyers, investors, governments and registries. Its ratings also cover carbon removal projects: in September 2026 Deep Sky announced an AAA-A pre-issuance rating from Sylvera for its Deep Sky One direct air capture project, and in October 2026 Planboo reported a Sylvera A rating for Nara Climate's Community Biochar Project. The company also offers carbon intensity data and assurance for lower-carbon commodities and energy attribute certificates.
 
 ![Sylvera website](/screenshots/sylvera.png)
 
@@ -37,36 +39,23 @@ Sylvera is a UK-based carbon credit ratings and data platform that independently
 
 ## History
 
-- **2026-11-28** — Focus set to side business ([source](https://www.linkedin.com/company/deep-sky-climate/#post-a9c652e34be2))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Rating and insurance ([source](https://www.sylvera.com/))
-- **2026-11-16** — News: Truecoco Ghana: We are pleased to announce that Truecoco Ghana, Tikobo One has been assigned a... ([source](https://www.linkedin.com/company/truecoco-ghana-ltd/#post-7443e0f8705d))
-- **2026-10-22** — News: Cool Effect Inc: Mitti Labs has received an 'A' rating from BeZero Carbon , placing the project in… ([source](https://www.linkedin.com/company/cool-effect-carbon-offset/#post-18ccff9e558e))
-- **2026-10-15** — News: Truecoco Ghana: We are pleased to announce that Truecoco Ghana, Tikobo One has been assigned a… ([source](https://www.linkedin.com/company/truecoco-ghana-ltd/#post-2eba577641a0))
-- **2026-10-14** — News: Ground Up: Project Nandani is rated A by Sylvera . 5/5 for permanence. 5/5 for additionality. 5/5… ([source](https://www.linkedin.com/company/ground-up-in/#post-76f306421da9))
-- **2026-10-07** — News: Sylvera: Our Q3 2026 carbon market data Retirements fell 9% YoY to 30.6M, but market value rose ([source](https://www.linkedin.com/company/sylveracarbon/#post-5c381b2ea635))
-- **2026-10-02** — News: Planboo: Nara Climate’s Community Biochar Project has been assigned a Sylvera A Rating, as of… ([source](https://www.linkedin.com/company/planboo/#post-1ce2eb482d98))
-- **2026-09-25** — News: Equilibrium: Two for two on the A's. Swiftgreen, developed with GreenCollar , has earned a Sylvera… ([source](https://www.linkedin.com/company/equilibrium-earth/#post-bee64d2443f6))
-- **2026-09-09** — News: Deep Sky: Deep Sky has received an AAA-A Pre-Issuance Rating from Sylvera for Deep Sky One, the… ([source](https://www.linkedin.com/company/deep-sky-climate/#post-a9c652e34be2))
-- **2026-09-07** — News: Sylvera’s First Rating ([source](https://a.example/1))
-- **2026-09-06** — News: Alcom Carbon Markets: 1,100+ tonnes of CO2 permanently removed. Every tonne started as rice husk.… ([source](https://www.linkedin.com/company/alcom-pte-ltd/#post-60a3eb69c3a4))
-- **2026-09-04** — News: Deep Sky One Secures AAA-A Rating for DAC Project - ESG News ([source](https://esgnews.com/deep-sky-one-secures-aaa-a-rating-for-dac-project/))
-- **2026-09-03** — News: Deep Sky One Labeled AAA-A In Sylvera&#039;s First-Ever Pre-Issuance DAC Rating ([source](https://carbonherald.com/deep-sky-one-labeled-aaa-a-in-sylveras-first-ever-pre-issuance-dac-rating/))
-- **2026-09-03** — News: Avnos’ HDAC technology produces water while capturing CO2. It integrates with data centers… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mummqjtqw22j))
-- **2026-09-03** — News: Deep Sky One Labeled AAA-A In Sylvera’s First-Ever Pre-Issuance DAC Rating ([source](https://carbonherald.com/deep-sky-one-labeled-aaa-a-in-sylveras-first-ever-pre-issuance-dac-rating/?utm_source=rss&utm_medium=rss&utm_campaign=deep-sky-one-labeled-aaa-a-in-sylveras-first-ever-pre-issuance-dac-rating))
-- **2026-09-02** — News: Sylvera: Market Commentary: Weekly Carbon Update Article 6.2 reporting is maturing - here's… ([source](https://www.linkedin.com/company/sylveracarbon/#post-3a97e2e5aac2))
-- **2026-08-31** — News: Carbon Capital: Credit where credit’s due (literally). Farm Gai Kaisa 159 is now A-rated by… ([source](https://www.linkedin.com/company/carboncapitalnamibia/#post-5bd751b5f8bf))
-- **2026-08-30** — News: Biocare: At Biocare , we are proud to be working on Project Carbonchip: a pioneering initiative in… ([source](https://www.linkedin.com/company/biocare-projects/#post-1f5c7fc08580))
-- **2026-08-28** — News: BlueLayer: Congratulations to Permian Global on a milestone issuance from their Katingan Mentaya… ([source](https://www.linkedin.com/company/getbluelayer/#post-19d3993700e4))
-- **2026-08-16** — News: Carbon Capital: Weâre excited to share that Farm Gai Kaisa 159 in Namibia has earned an A rating… ([source](https://www.linkedin.com/company/carboncapitalnamibia/#post-8f2a1817afd8))
-- **2026-08-16** — News: Carbon Capital: Credit where creditâs due (literally). Farm Gai Kaisa 159 is now A-rated by… ([source](https://www.linkedin.com/company/carboncapitalnamibia/#post-c70ae0875c12))
-- **2026-08-11** — News: Sylvera: As BioCarbon Standard launched BCR0010 (IFM &amp; APFC), they brought in Sylvera to assess ([source](https://www.linkedin.com/company/sylveracarbon/#post-2ad058ba364d))
-- **2026-08-09** — News: Tapovanam: At Tapovanam Biochar, we are proud to announce... a major milestone in our commitment to… ([source](https://www.linkedin.com/company/tapovanam-organic-farming-systems-sustainable-business-regenerative-agriculture/#post-cd8ff1c1ea0e))
-- **2026-08-07** — News: Native, A public benefit corporation: One of the extraordinary things about the carbon market is… ([source](https://www.linkedin.com/company/nativeenergy-inc/#post-1973f96435d6))
-- **2026-08-06** — News: Planboo: What does it take to prove your premium in an emerging CDR category? Planboo is converting ([source](https://www.linkedin.com/company/planboo/#post-78e99cad652e))
-- **2026-08-04** — News: Sylvera: Today is Earth Overshoot Day, the day humanity's used up what nature can regenerate this… ([source](https://www.linkedin.com/company/sylveracarbon/#post-9cf34604b259))
-- **2026-08-04** — News: Sylvera: Alternate Wetting and Drying (AWD) reduces methane emissions and water consumption through ([source](https://www.linkedin.com/company/sylveracarbon/#post-d06eb1d1a2d7))
-- **2026-07-31** — News: Sylvera Launches First-Of-Its-Kind Open Carbon Data Project Backed By The Rockefeller Foundation… ([source](https://carbonherald.com/sylvera-launches-first-of-its-kind-open-carbon-data-project-backed-by-the-rockefeller-foundation-and-meta/?utm_source=rss&utm_medium=rss&utm_campaign=sylvera-launches-first-of-its-kind-open-carbon-data-project-backed-by-the-rockefeller-foundation-and-meta))
+### The entry
+
+- **2026-11-28:** Listed as side business ([source](https://www.linkedin.com/company/deep-sky-climate/#post-a9c652e34be2))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Rating and insurance ([source](https://www.sylvera.com/))
+- **2026-04-18:** Classified as Enabling Tech, enabling company ([source](https://www.sylvera.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-10-14:** Ground Up: Project Nandani is rated A by Sylvera . 5/5 for permanence. 5/5 for additionality. 5/5 ... ([source](https://www.linkedin.com/company/ground-up-in/#post-76f306421da9))
+- **2026-10-07:** Sylvera: Our Q3 2026 carbon market data Retirements fell 9% YoY to 30.6M, but market value ... ([source](https://www.linkedin.com/company/sylveracarbon/#post-5c381b2ea635))
+- **2026-10-02:** Planboo: Nara Climate’s Community Biochar Project has been assigned a Sylvera A Rating, as of ... ([source](https://www.linkedin.com/company/planboo/#post-1ce2eb482d98))
+- **2026-09-25:** Equilibrium: Two for two on the A's. Swiftgreen, developed with GreenCollar , has earned a Sylvera ... ([source](https://www.linkedin.com/company/equilibrium-earth/#post-bee64d2443f6))
+- **2026-09-09:** Deep Sky: Deep Sky has received an AAA-A Pre-Issuance Rating from Sylvera for Deep Sky One, the ... ([source](https://www.linkedin.com/company/deep-sky-climate/#post-a9c652e34be2))
+
+<details class="cd-older-news"><summary>Older news (15)</summary><ul><li><strong>2026-09-07:</strong> Sylvera’s First Rating (<a href="https://a.example/1" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-03:</strong> Deep Sky One Labeled AAA-A In Sylvera's First-Ever Pre-Issuance DAC Rating (<a href="https://carbonherald.com/deep-sky-one-labeled-aaa-a-in-sylveras-first-ever-pre-issuance-dac-rating/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-02:</strong> Sylvera: Market Commentary: Weekly Carbon Update Article 6.2 reporting is maturing - here's ... (<a href="https://www.linkedin.com/company/sylveracarbon/#post-3a97e2e5aac2" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-31:</strong> Carbon Capital: Credit where credit’s due (literally). Farm Gai Kaisa 159 is now A-rated by Sylvera. (<a href="https://www.linkedin.com/company/carboncapitalnamibia/#post-5bd751b5f8bf" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-11:</strong> Sylvera: As BioCarbon Standard launched BCR0010 (IFM &amp; APFC), they brought in Sylvera to ... (<a href="https://www.linkedin.com/company/sylveracarbon/#post-2ad058ba364d" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-04:</strong> Sylvera: Today is Earth Overshoot Day, the day humanity's used up what nature can regenerate this ... (<a href="https://www.linkedin.com/company/sylveracarbon/#post-9cf34604b259" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-04:</strong> Sylvera: Alternate Wetting and Drying (AWD) reduces methane emissions and water consumption ... (<a href="https://www.linkedin.com/company/sylveracarbon/#post-d06eb1d1a2d7" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-31:</strong> Sylvera Launches First-Of-Its-Kind Open Carbon Data Project Backed By The Rockefeller Foundation ... (<a href="https://carbonherald.com/sylvera-launches-first-of-its-kind-open-carbon-data-project-backed-by-the-rockefeller-foundation-and-meta/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-30:</strong> Ruuts: We are pleased to announce that ReMonte has been assigned a Sylvera Pre-Issuance Rating of ... (<a href="https://www.linkedin.com/company/ruutsnetwork/#post-9feb6a0bf41b" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-29:</strong> Cloverly: We are pleased to announce that the US SecondCropTM Project has been assigned a Sylvera ... (<a href="https://www.linkedin.com/company/cloverly/#post-c3d3e540d467" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-28:</strong> Sylvera: Abandoned oil and gas wells leak methane - one of the most potent greenhouse gases on the ... (<a href="https://www.linkedin.com/company/sylveracarbon/#post-57234dbbe5a0" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-28:</strong> Sylvera: Sylvera has notified the European Securities and Markets Authority (ESMA) of its ... (<a href="https://www.linkedin.com/company/sylveracarbon/#post-a2e36b0deb56" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-21:</strong> Sylvera: The European Commission has today published its proposed overhaul of the EU Emissions ... (<a href="https://www.linkedin.com/company/sylveracarbon/#post-4968ef1822f7" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-05:</strong> Billions In CORSIA Compliance Spending Held Up By Missing Govt Approvals, Sylvera Warns (<a href="https://carbonherald.com/billions-in-corsia-compliance-spending-held-up-by-missing-govt-approvals-sylvera-warns/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-13:</strong> Senken And Sylvera Find Major Gaps In Carbon Credit Transparency Among DAX40 Firms (<a href="https://carbonherald.com/senken-and-sylvera-find-major-gaps-in-carbon-credit-transparency-among-dax40-firms/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "Supplies carbon capture plants for biogenic CO2 from pulp mill and other flue gases (e.g. the Metsä Group Rauma pilot), which can feed BECCS storage or CO2-to-fuel routes."
 url: "/directory/andritz/"
 pathway: "BECCS"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "ANDRITZ: BECCS equipment and inputs, Austria | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.andritz.com"
@@ -20,7 +20,7 @@ company_country: "Austria"
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Website</th><td><a href="https://www.andritz.com" target="_blank" rel="noopener">https://www.andritz.com</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Works for</th><td>companies on the BECCS pathway</td></tr>
 </table>
 
 ## About
@@ -33,11 +33,12 @@ ANDRITZ is a listed industrial technology group based in Graz, Austria. It suppl
 
 ## History
 
-- **2026-11-28** — Method set to Capture technology ([source](https://www.metsagroup.com/news-and-publications/news/2025/metsa-groups-carbon-capture-pilot-underway--investigation-of-a-demo-plant-beginning/))
-- **2026-11-28** — Method set to Capture technology and project development ([source](https://www.andritz.com))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://www.metsagroup.com/news-and-publications/news/2025/metsa-groups-carbon-capture-pilot-underway--investigation-of-a-demo-plant-beginning/))
-- **2026-11-16** — Added to the directory ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mzq5k6asfs2q))
+### The entry
+
+- **2026-11-28:** Method set to Capture technology ([source](https://www.metsagroup.com/news-and-publications/news/2025/metsa-groups-carbon-capture-pilot-underway--investigation-of-a-demo-plant-beginning/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as BECCS, side business ([source](https://www.metsagroup.com/news-and-publications/news/2025/metsa-groups-carbon-capture-pilot-underway--investigation-of-a-demo-plant-beginning/))
+- **2026-11-16:** Added to the directory ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mzq5k6asfs2q))
 
 ---
 

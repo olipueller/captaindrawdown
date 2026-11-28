@@ -2,10 +2,10 @@
 title: "Stichting CO2llectief"
 layout: "single"
 type: "directory"
-description: "Consumer-facing non-profit that pools monthly contributions from individuals and organisations to buy durable CO2 removal (initially biochar via the Dutch startup Carboneers) rather than removing…"
+description: "Consumer-facing non-profit that pools monthly contributions from individuals and organisations to buy durable CO2 removal (initially biochar via the Dutch startup Carboneers) rather than removing carbon itself."
 url: "/directory/stichting-co2llectief/"
 pathway: "CDR in general"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Stichting CO2llectief: carbon removal services across pathways, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://co2llectief.nl/"
@@ -21,8 +21,8 @@ company_country: "Netherlands"
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://co2llectief.nl/" target="_blank" rel="noopener">https://co2llectief.nl/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/sinkit/">Sinkit</a><br><small>Entries that belong together (successor and predecessor initiative); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/sinkit/">Sinkit</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -35,13 +35,14 @@ Stichting CO2llectief is a Dutch non-profit foundation with ANBI status. The Dut
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://co2llectief.nl/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Marketplace and broker ([source](https://co2llectief.nl/))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://co2llectief.nl/))
-- **2026-11-16** — Classified as Enabling Tech, review needed, 🟡 Moderate
-- **2026-11-16** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://co2llectief.nl/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Marketplace and broker ([source](https://co2llectief.nl/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as Enabling Tech
+- **2026-11-16:** Added to the directory
 
 ---
 

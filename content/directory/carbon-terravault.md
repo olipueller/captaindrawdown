@@ -5,7 +5,7 @@ type: "directory"
 description: "Develops and operates Class VI geologic CO2 storage sites in California's San Joaquin basin (Elk Hills)."
 url: "/directory/carbon-terravault/"
 pathway: "CDR in general"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Carbon TerraVault: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.crc.com/carbon-terravault"
@@ -21,9 +21,9 @@ company_country: "United States"
   <tr><th>Secondary pathways</th><td>DAC, Mineralization</td></tr>
   <tr><th>Method</th><td>CO2 transport and storage<br><small>Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://www.crc.com/carbon-terravault" target="_blank" rel="noopener">https://www.crc.com/carbon-terravault</a></td></tr>
+  <tr><th>Website</th><td><a href="https://www.crc.com/carbon-terravault" target="_blank" rel="noopener">https://www.crc.com/carbon-terravault</a> <small>(website of the parent company)</small></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>division of a larger company</td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -34,11 +34,13 @@ Carbon TerraVault Holdings (CTV) is the carbon management subsidiary of oil and 
 
 ## History
 
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Pathway changed from Mineralization to Enabling Tech; Method set to CO2 transport and storage ([source](https://www.crc.com/carbon-terravault))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Mineralization, division, 🟢 Active ([source](https://www.crc.com/news-releases/news-release-details/carbon-terravault-provides-2025-update))
-- **2026-11-16** — Added to the directory ([source](https://www.paloaltoonline.com/calmatters/2026/11/05/californias-first-carbon-capture-project-shot-down-in-court-in-setback-for-climate-policy/))
+### The entry
+
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Pathway changed from Mineralization to Enabling Tech; Method set to CO2 transport and storage ([source](https://www.crc.com/carbon-terravault))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as Mineralization, division of a larger company ([source](https://www.crc.com/news-releases/news-release-details/carbon-terravault-provides-2025-update))
+- **2026-11-16:** Added to the directory ([source](https://www.paloaltoonline.com/calmatters/2026/11/05/californias-first-carbon-capture-project-shot-down-in-court-in-setback-for-climate-policy/))
 
 ---
 

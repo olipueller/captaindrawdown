@@ -2,10 +2,10 @@
 title: "Accend"
 layout: "single"
 type: "directory"
-description: "Accend is a Norway-based CDR consultancy and project developer providing ISO-compliant LCA services, Puro.earth CORC certification support, and credit brokerage for biochar and bio-based construction…"
+description: "Accend is a Norway-based CDR consultancy and project developer providing ISO-compliant LCA services, Puro.earth CORC certification support, and credit brokerage for biochar and bio-based construction producers."
 url: "/directory/accend/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Accend: biochar services, Norway | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.accend.earth/"
@@ -22,8 +22,8 @@ company_country: "Norway"
   <tr><th>Website</th><td><a href="https://www.accend.earth/" target="_blank" rel="noopener">https://www.accend.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/accend-conusulting/" target="_blank" rel="noopener">accend-conusulting</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-30)</small><br><small>Rests on a public mention on 2026-08-30. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 
 ## About
@@ -36,21 +36,20 @@ Accend advises companies with carbon-negative products on the CORC markets and o
 
 ## History
 
-- **2026-11-28** — Method set to Services and field building ([source](https://www.accend.earth/))
-- **2026-08-30** — News: Accend AS: Proud to have supported Brodie Biomass along this journey, from early feasibility… ([source](https://www.linkedin.com/company/accend-conusulting/#post-2b823706ecf9))
-- **2026-08-29** — News: Brodie Biomass: Like many others, we are sure, it has been an incredibly busy few months and there… ([source](https://www.linkedin.com/company/brodiebiomass/#post-fbb821afd66f))
-- **2026-08-13** — News: Sylva Fertilis, Argentan, FR - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/sylva-fertilis-argentan-fr/))
-- **2026-05-01** — Status Likely Dead → Active ([source](https://www.crunchbase.com/funding_round/accend-e26c-seed--151cdd0c))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://www.crunchbase.com/funding_round/accend-e26c-seed--151cdd0c))
-- **2026-04-19** — Merged a duplicate entry: Accend AS
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.accend.earth/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Classified as Biochar, ecosystem, 🟢 Active ([source](https://www.accend.earth/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://www.crunchbase.com/funding_round/accend-e26c-seed--151cdd0c))
-- **2026-04-18** — Classified as Biochar, ecosystem, 🟢 Active ([source](https://puro.earth/blog/partners/accend))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Services and field building ([source](https://www.accend.earth/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Accend AS
+- **2026-04-19:** Pathway changed from Enabling Tech to Biochar ([source](https://www.accend.earth/))
+- **2026-04-19:** Pathway changed from Biochar to Enabling Tech ([source](https://www.accend.earth/))
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as Biochar, enabling company ([source](https://puro.earth/blog/partners/accend))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-30:** Accend AS: Proud to have supported Brodie Biomass along this journey, from early feasibility ... ([source](https://www.linkedin.com/company/accend-conusulting/#post-2b823706ecf9))
 
 ---
 

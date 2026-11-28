@@ -2,10 +2,10 @@
 title: "Climeworks"
 layout: "single"
 type: "directory"
-description: "Operates solid-sorbent Direct Air Capture plants (Orca, Mammoth in Iceland) that pull CO2 from ambient air and mineralize it underground with Carbfix, while also offering blended carbon-removal…"
+description: "Operates solid-sorbent Direct Air Capture plants (Orca, Mammoth in Iceland) that pull CO2 from ambient air and mineralize it underground with Carbfix, while also offering blended carbon-removal portfolios to enterprise buyers."
 url: "/directory/climeworks/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Climeworks: direct air capture company, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://climeworks.com/"
@@ -22,10 +22,10 @@ company_country: "Switzerland"
   <tr><th>Website</th><td><a href="https://climeworks.com/" target="_blank" rel="noopener">https://climeworks.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/climeworks/" target="_blank" rel="noopener">climeworks</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 9 open roles on the cdrjobs board on 2026-11-28 and 3 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>9 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>CDI Portfolio</th><td>yes</td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>CDI portfolio</th><td>yes <small>(a portfolio company of Carbon Drawdown Initiative, which publishes this website)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2029-05-31)</small></td></tr>
 </table>
 
@@ -51,36 +51,19 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Solid sorbent ([source](https://climeworks.com/))
-- **2026-11-27** — News: Climeworks | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7532064541539749888/))
-- **2026-11-26** — News: US non-profit, agri-tech company partner to scale African biochar ([source](https://www.qcintel.com/carbon/article/us-non-profit-agri-tech-company-partner-to-scale-african-biochar-78205.html))
-- **2026-11-23** — News: Don’t Bet on It - by Roger Pielke Jr. - The Honest Broker ([source](https://rogerpielkejr.substack.com/p/dont-bet-on-it))
-- **2026-11-18** — News: Explore carbon removal for individuals | Climeworks ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528754606533677057/))
-- **2026-11-17** — News: EXCLUSIVE: Terradot To Bring Its ERW To Europe In A New CRCF-Aligned Partnership With Climeworks... ([source](https://www.europesays.com/europe/183709/))
-- **2026-11-17** — News: EXCLUSIVE: Terradot To Bring Its ERW To Europe In A New CRCF-Aligned Partnership With Climeworks... ([source](https://carbonherald.com/exclusive-terradot-to-bring-its-erw-to-europe-in-a-new-crcf-aligned-partnership-with-climeworks-solutions/?utm_source=rss&utm_medium=rss&utm_campaign=exclusive-terradot-to-bring-its-erw-to-europe-in-a-new-crcf-aligned-partnership-with-climeworks-solutions))
-- **2026-11-16** — News: Entry to Hellisheidi, Iceland | Shots of Climeworks / Carbfi... | Flickr ([source](https://www.flickr.com/photos/159447674@N04/51916488790))
-- **2026-11-16** — News: Efforts to suck carbon directly from atmosphere championed at UN climate talks - AOL ([source](https://www.aol.co.uk/articles/efforts-suck-carbon-directly-atmosphere-060034000.html))
-- **2026-11-16** — News: Microsoft - Wikipedia ([source](https://en.wikipedia.org/wiki/Microsoft))
-- **2026-11-16** — News: Controversial efforts to suck carbon from atmosphere championed at UN climate talks ([source](https://www.inkl.com/news/efforts-to-suck-carbon-directly-from-atmosphere-championed-at-un-climate-talks))
-- **2026-11-11** — News: Food System’s Climate Problem Could Become Its Feedstock ([source](https://foodinnovatorskulmbach.substack.com/p/food-systems-climate-problem-could))
-- **2026-11-11** — News: Climeworks Solutions: 250+ corporate customers. 17,000 retail customers. More than 1 million tons... ([source](https://www.linkedin.com/company/climeworks/#post-63def5dfd9d2))
-- **2026-11-10** — News: CP Daily Newsletter: Monday November 9, 2026 « Carbon Pulse ([source](https://carbon-pulse.com/568791/))
-- **2026-11-08** — News: Buy and Sell Climeworks Stock - Forge ([source](https://forgeglobal.com/climeworks_stock/))
-- **2026-11-06** — News: Meet Climeworks Solutions - The Science Team | Climeworks ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7524376078413590529/))
-- **2026-11-03** — News: Japan Airlines ↔ Climeworks — biochar ([source](https://carbonherald.com/japan-airlines-climeworks-solutions-sign-historic-corsia-compliant-cdr-deal))
-- **2026-11-03** — News: Terraton: Big news: Isometric has issued Terraton’s first carbon removal credits, from our facility ([source](https://www.linkedin.com/company/terraton/#post-7f7eb454f249))
-- **2026-11-03** — News: Orca (carbon capture plant) - Wikipedia ([source](https://en.wikipedia.org/wiki/Orca_(carbon_capture_plant)))
-- **2026-10-30** — News: Cleantech PR Campaigns: 4 Climate Tech Cases Compared ([source](https://virgo-pr.com/cleantech-pr-campaigns))
-- **2026-10-27** — News: Carbon Capture Market Trends And Forecast Analysis Reveal Strong Long-Term Potential ([source](https://www.einpresswire.com/article/951776681/carbon-capture-market-trends-and-forecast-analysis-reveal-strong-long-term-potential))
-- **2026-10-23** — News: US non-profit adds three CDR projects in latest investment round ([source](https://www.qcintel.com/carbon/article/us-non-profit-adds-three-cdr-projects-in-latest-investment-round-75831.html))
-- **2026-10-23** — News: Carbon Removal Technology Market Gains Momentum as Climeworks Secures USD 162 Million to Scale… ([source](https://www.openpr.com/news/4670727/carbon-removal-technology-market-gains-momentum-as-climeworks))
-- **2026-10-23** — News: Europe Direct Air Capture Sorbent Contactors Market Is Going to Boom |• Climeworks • Carbon Clean… ([source](https://www.openpr.com/news/4670529/europe-direct-air-capture-sorbent-contactors-market-is-going))
-- **2026-10-22** — News: Climate Impact Partners: Big news: Isometric has issued Terraton’s first carbon removal credits… ([source](https://www.linkedin.com/company/climate-impact-partners/#post-1aafc5e850aa))
-- **2026-10-21** — News: Terraton Issues First Carbon Removal Credits from Agricultural Waste, Signs Agreements with… ([source](https://www.usatoday.com/press-release/story/51596/terraton-issues-first-carbon-removal-credits-from-agricultural-waste-signs-agreements-with-climeworks-solutions-climate-impact-partners-carbonfuture-cur8-and-terraset/))
-- **2026-10-20** — News: Terraton Issues First Carbon Removal Credits from Agricultural Waste, Signs Agreements with… ([source](https://www.voiceofalexandria.com/news/national_business_news/terraton-issues-first-carbon-removal-credits-from-agricultural-waste-signs-agreements-with-climeworks-solutions-climate/article_d96a7803-8de9-5177-9ccd-3379327b6784.html))
-- **2026-10-20** — News: Terraton Issues First Carbon Removal Credits from Agricultural Waste, Signs Agreements with… ([source](https://www.finanzwire.com/press-release/terraton-issues-first-carbon-removal-credits-from-agricultural-waste-signs-agreements-with-climeworks-solutions-climate-impact-partners-carbonfuture-cur8-and-terraset-PEWExVWMRQY))
-- **2026-10-20** — News: Terraton Issues First Carbon Removal Credits from Agricultural Waste, Signs Agreements with… ([source](https://lifestyle.middletownlifemagazine.com/story/771038/terraton-issues-first-carbon-removal-credits-from-agricultural-waste-signs-agreements-with-climeworks-solutions-climate-impact-partners-carbonfuture-cur8-and-terraset/))
-- **2026-10-20** — News: EXCLUSIVE: Terraton Signs Offtakes With Climeworks And Climate Impact Partners ([source](https://carbonherald.com/exclusive-terraton-signs-offtakes-with-climeworks-climate-impact-partners/?utm_source=rss&utm_medium=rss&utm_campaign=exclusive-terraton-signs-offtakes-with-climeworks-climate-impact-partners))
+### The entry
+
+- **2026-11-28:** Method set to Solid sorbent ([source](https://climeworks.com/))
+
+### News that name the company
+
+- **2026-11-18:** Explore carbon removal for individuals / Climeworks ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528754606533677057/))
+- **2026-11-17:** EXCLUSIVE: Terradot To Bring Its ERW To Europe In A New CRCF-Aligned Partnership With Climeworks ... ([source](https://carbonherald.com/exclusive-terradot-to-bring-its-erw-to-europe-in-a-new-crcf-aligned-partnership-with-climeworks-solutions/))
+- **2026-11-11:** Climeworks Solutions: 250+ corporate customers. 17,000 retail customers. More than 1 million tons ... ([source](https://www.linkedin.com/company/climeworks/#post-63def5dfd9d2))
+- **2026-11-06:** Meet Climeworks Solutions - The Science Team / Climeworks ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7524376078413590529/))
+- **2026-11-03:** Deal reported between Japan Airlines and Climeworks ([source](https://carbonherald.com/japan-airlines-climeworks-solutions-sign-historic-corsia-compliant-cdr-deal))
+
+<details class="cd-older-news"><summary>Older news (20)</summary><ul><li><strong>2026-10-20:</strong> EXCLUSIVE: Terraton Signs Offtakes With Climeworks And Climate Impact Partners (<a href="https://carbonherald.com/exclusive-terraton-signs-offtakes-with-climeworks-climate-impact-partners/" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-20:</strong> EXCLUSIVE: Terraton Signs Offtakes With Climeworks, Coca-Cola, And Climate Impact ... (<a href="https://carbonherald.com/exclusive-terraton-signs-offtakes-with-climeworks-coca-cola-and-climate-impact-partners/" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-09:</strong> UK Govt Invests $1M In Carbon Credits By Climeworks (<a href="https://carbonherald.com/uk-govt-invests-1m-in-carbon-credits-by-climeworks/" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-07:</strong> A Climeworks és a DAC technológia - GREENOLOGY (<a href="https://www.greenology.hu/2026/10/06/a-climeworks-es-a-dac-technologia/" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-02:</strong> Episode 33: Helin Cox (Climeworks) - A CTO's Guide to Scaling First-of-a-Kind Technology | ... (<a href="https://www.adopter.net/podcast/episode-33-helin-cox-a-ctos-guide-to-scaling-first-of-a-kind-technology" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-30:</strong> #climateweeknyc #carbonremoval #netzero #climeworks | Climeworks (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7510668733732986880/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-29:</strong> Climeworks wins £784,000 UK govt. carbon credit tender (<a href="https://www.qcintel.com/carbon/article/climeworks-wins-784-000-uk-govt-carbon-credit-tender-73983.html" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-23:</strong> Climeworks: Today, Climeworks and Japan Airlines announce a landmark agreement to help advance the ... (<a href="https://www.linkedin.com/company/climeworks/#post-3b4367f4578e" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-22:</strong> Climeworks, Japan Airlines (JAL) Sign ‘First’ CORSIA-Compliant Carbon Removal Deal (<a href="https://carboncredits.com/climeworks-jal-corsia-carbon-removal-deal/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-18:</strong> Japan Airlines, Climeworks Solutions Sign Historic CORSIA-Compliant CDR Deal (<a href="https://carbonherald.com/japan-airlines-climeworks-solutions-sign-historic-corsia-compliant-cdr-deal/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-18:</strong> Climeworks Solutions calls for carbon removal in AI buildout (<a href="https://climeworks.com/press-release/climeworks-solutions-calls-for-carbon-removal-in-ai-buildout" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-15:</strong> New Climeworks Report Examines The CDR Market In North America (<a href="https://carbonherald.com/new-climeworks-report-examines-the-cdr-market-in-north-america/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-13:</strong> Climeworks doubles CO2 capture at its Mammoth plant (<a href="https://www.winssolutions.org/climeworks-mammoth-direct-air-capture-upgrade/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-11:</strong> Climeworks Doubles CO2 Capture at Mammoth DAC Plant - ESG News (<a href="https://esgnews.com/climeworks-doubles-co2-capture-at-mammoth-dac-plant/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-11:</strong> Bad news for the anti-CDR activists as direct air capture (DAC) trailblazer Climeworks has ... (<a href="https://bsky.app/profile/kevinleecaster.bsky.social/post/3mvapxmnl3c2n" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-11:</strong> Climeworks Hits New DAC Milestone, Achieving Major CO2 Capture Increase At Lower Costs (<a href="https://carbonherald.com/climeworks-hits-new-dac-milestone-achieving-major-co2-capture-increase-at-lower-costs/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-10:</strong> Carbon removal pioneer climeworks increases CO2 capture sixfold (<a href="https://www.luxtimes.lu/world/carbon-removal-pioneer-climeworks-increases-co2-capture-sixfold/161234563.html" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-09:</strong> #climateweeknyc #climeworks #netzero #carbonremoval | Climeworks (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7503087657711820803/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-26:</strong> In A New Whitepaper, Climeworks Solutions Calls For CDR Integration In AI Infrastructure (<a href="https://carbonherald.com/in-a-new-whitepaper-climeworks-solutions-calls-for-cdr-integration-in-ai-infrastructure/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-25:</strong> Climeworks Highlights Role at Carbon Capture Canada 2026 - TipRanks.com (<a href="https://www.tipranks.com/news/private-companies/climeworks-highlights-role-at-carbon-capture-canada-2026" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

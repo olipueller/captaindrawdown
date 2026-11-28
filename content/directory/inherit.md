@@ -5,7 +5,7 @@ type: "directory"
 description: "Develops BECCS projects capturing biogenic CO2 from biogas/wastewater facilities and permanently storing it in North Sea sub-seabed geological storage via Northern Lights."
 url: "/directory/inherit/"
 pathway: "BECCS"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Inherit: BECCS company, Norway | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.inheritcarbonsolutions.com/"
@@ -20,7 +20,7 @@ company_country: "Norway"
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Website</th><td><a href="https://www.inheritcarbonsolutions.com/" target="_blank" rel="noopener">https://www.inheritcarbonsolutions.com/</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-18)</small><br><small>Rests on a public mention on 2026-11-18. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -33,34 +33,23 @@ Inherit Carbon Solutions is a Norwegian carbon removal company founded in 2021 a
 
 ## History
 
-- **2026-11-28** — LinkedIn link removed: it led to the page of Agero Carbon Solutions; the size class read from it is removed with it
-- **2026-11-28** — Method set to Biogas and biomethane with CCS ([source](https://www.inheritcarbonsolutions.com/))
-- **2026-11-18** — News: VEAS wastewater treatment plant BECCS value chain — BECCS ([source](https://www.inheritcs.com/insight/what-is-a-carbon-removal-credit))
-- **2026-11-06** — News: Inherit: Two projects in operation in two countries! Last week, we started capturing CO2 from a... ([source](https://www.linkedin.com/company/agero-carbon-solutions/#post-62b6ad417f5b))
-- **2026-10-05** — News: Inherit: Two projects in operation in two countries! Last week, we started capturing CO2 from a… ([source](https://www.linkedin.com/company/agero-carbon-solutions/#post-e6ad4b0968a4))
-- **2026-10-01** — News: Denmark's first BECCS project begins operations ([source](https://www.qcintel.com/biofuels/article/denmark-s-first-beccs-project-begins-operations-74092.html))
-- **2026-09-19** — News: Supplier spotlight - How Inherit Carbon Solutions is delivering BECCS at scale through biogas… ([source](https://puro.earth/insights/post/supplier-spotlight-how-inherit-carbon-solutions-is-delivering-beccs-at-scale-through-biogas/))
-- **2026-09-19** — News: Biochar applications can help mitigate climate change, improve soil health and support a circular… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mvvkvwe6rs2c))
-- **2026-09-03** — News: Inherit: Today we issue Europe's first BECCS credits. Among our clients from this project are… ([source](https://www.linkedin.com/company/agero-carbon-solutions/#post-9f7f11b59ecd))
-- **2026-07-28** — News: Bordet: Puro.earth has certified the world's first permanent carbon removal from biogas production. ([source](https://www.linkedin.com/company/puro-co2-removal-marketplace/#post-5254139ed902))
-- **2026-07-28** — News: Puro: Puro.earth has certified the world's first permanent carbon removal from biogas production.… ([source](https://www.linkedin.com/company/puro-co2-removal-marketplace/#post-95f4c6dcebac))
-- **2026-07-28** — News: Puro.earth certifies world's first permanent carbon removal from biogas production, developed by… ([source](https://biomassmagazine.com/articles/puroearth-certifies-worlds-first-permanent-carbon-removal-from-biogas-production-developed-by-inherit-carbon-solutions))
-- **2026-07-27** — News: Puro.earth certifies first European biogas BECCS carbon removal project | Carbon Capture | gasworld ([source](https://www.gasworld.com/story/puro-certifies-first-european-biogas-beccs-carbon-removal-project/2255433.article/))
-- **2026-07-27** — News: Inherit: We have delivered 1,000 tonnes of CO2 to Northern Lights JV for permanent storage under… ([source](https://www.linkedin.com/company/agero-carbon-solutions/#post-95c1548d5aa9))
-- **2026-07-27** — News: Inherit: Today we issue Europe's first BECCS credits. Among our clients from this project are… ([source](https://www.linkedin.com/company/agero-carbon-solutions/#post-e756bfd2d05b))
-- **2026-07-22** — News: Puro.earth Certifies Inherit Carbon Solutions for First Biogas BECCS Carbon Removal in Norway… ([source](https://biochartoday.com/news/puro-earth-certifies-inherit-carbon-solutions-for-first-biogas-beccs-carbon-removal-in-norway/))
-- **2026-06-15** — Status Likely Dead → Active ([source](https://esgnews.com/nordea-signs-multi-year-deal-to-remove-68000-tonnes-of-co2-with-inherit-carbon-solutions/))
-- **2026-05-22** — News: #crcf | Deutscher Verband für negative Emissionen e.V. (DVNE) ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7463474417994575872/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://esgnews.com/nordea-signs-multi-year-deal-to-remove-68000-tonnes-of-co2-with-inherit-carbon-solutions/))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.inheritcarbonsolutions.com/news/inherit-enters-operation-with-worlds-first-carbon-removal-project-from-biogas-in-norway))
-- **2026-04-19** — Merged a duplicate entry: Inherit Carbon Solutions
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.inheritcarbonsolutions.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Status Active → Likely Dead ([source](https://esgnews.com/nordea-signs-multi-year-deal-to-remove-68000-tonnes-of-co2-with-inherit-carbon-solutions/))
-- **2026-04-18** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.inheritcarbonsolutions.com/news/inherit-enters-operation-with-worlds-first-carbon-removal-project-from-biogas-in-norway))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** LinkedIn link removed: it led to the page of Agero Carbon Solutions; the size class read from it is removed with it
+- **2026-11-28:** Method set to Biogas and biomethane with CCS ([source](https://www.inheritcarbonsolutions.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Inherit Carbon Solutions
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as BECCS, supplier ([source](https://www.inheritcarbonsolutions.com/news/inherit-enters-operation-with-worlds-first-carbon-removal-project-from-biogas-in-norway))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-06:** Inherit: Two projects in operation in two countries! Last week, we started capturing CO2 from a ... ([source](https://www.linkedin.com/company/agero-carbon-solutions/#post-62b6ad417f5b))
+- **2026-09-19:** Supplier spotlight - How Inherit Carbon Solutions is delivering BECCS at scale through biogas ... ([source](https://puro.earth/insights/post/supplier-spotlight-how-inherit-carbon-solutions-is-delivering-beccs-at-scale-through-biogas/))
+- **2026-09-03:** Inherit: Today we issue Europe's first BECCS credits. Among our clients from this project are ... ([source](https://www.linkedin.com/company/agero-carbon-solutions/#post-9f7f11b59ecd))
+- **2026-07-27:** Inherit: We have delivered 1,000 tonnes of CO2 to Northern Lights JV for permanent storage under ... ([source](https://www.linkedin.com/company/agero-carbon-solutions/#post-95c1548d5aa9))
+- **2026-07-22:** Puro.earth Certifies Inherit Carbon Solutions for First Biogas BECCS Carbon Removal in Norway ... ([source](https://biochartoday.com/news/puro-earth-certifies-inherit-carbon-solutions-for-first-biogas-beccs-carbon-removal-in-norway/))
 
 ---
 

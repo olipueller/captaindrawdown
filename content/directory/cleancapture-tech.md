@@ -2,10 +2,10 @@
 title: "CleanCapture Tech"
 layout: "single"
 type: "directory"
-description: "Solid-sorbent DAC using a plate-and-heat-exchanger gas/solid reactor design with low-temperature electric regeneration, targeting ~860 kWh/ton and <$85/ton capture cost."
+description: "CleanCapture Tech develops solid-sorbent direct air capture using a plate and heat exchanger reactor with low-temperature electric regeneration."
 url: "/directory/cleancapture-tech/"
 pathway: "DAC"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "CleanCapture Tech: direct air capture company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://cleancapturetech.com/"
@@ -22,13 +22,13 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://cleancapturetech.com/" target="_blank" rel="noopener">https://cleancapturetech.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cleancapturetech/" target="_blank" rel="noopener">cleancapturetech</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-CleanCapture Tech is an early-stage U.S. direct air capture startup founded in 2021 by MIT-trained engineers with prior Corning and Amoco experience. The company has developed a solid-sorbent plate-and-heat-exchanger reactor design and demonstrated a lab-scale prototype with DOE support, targeting costs below $85/ton. The website has not been updated since 2023 and shows the company is still seeking investors and partners to scale beyond lab-scale.
+CleanCapture Tech is a U.S. company, founded in 2021, that develops direct air capture equipment using a solid sorbent in a plate and heat exchanger reactor design. Regeneration runs at low temperature on electricity, without steam and with minimal water, and the company states an energy input of about 860 kWh per ton of CO2. It has tested a first-generation design at lab scale with its own funding and support from the U.S. Department of Energy, and it has taken part in the Creative Destruction Lab and Carbon to Value accelerator programs. The company is seeking investors and industry partners to build a commercial unit module.
 
 ![CleanCapture Tech website](/screenshots/cleancapture-tech.png)
 
@@ -36,14 +36,12 @@ CleanCapture Tech is an early-stage U.S. direct air capture startup founded in 2
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Solid sorbent ([source](https://cleancapturetech.com/))
-- **2026-05-01** — Status Suspect → Likely Dead ([source](https://cleancapturetech.com/))
-- **2026-04-19** — Classified as DAC, supplier, 🟠 Suspect ([source](https://cleancapturetech.com/))
-- **2026-04-19** — Status Suspect → Likely Dead ([source](https://cleancapturetech.com/))
-- **2026-04-19** — Classified as DAC, supplier, 🟠 Suspect ([source](https://cleancapturetech.com/about-us))
-- **2026-04-18** — Classified as DAC, supplier, 🟠 Suspect ([source](https://cleancapturetech.com/about-us))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Solid sorbent ([source](https://cleancapturetech.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as DAC, supplier ([source](https://cleancapturetech.com/about-us))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

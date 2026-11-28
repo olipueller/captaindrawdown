@@ -2,10 +2,10 @@
 title: "Sea-Up"
 layout: "single"
 type: "directory"
-description: "Deploys wave-energy-powered artificial upwelling pumps with 200-600m fabric tubes and one-way valves to bring nutrient-rich deep water to the surface, triggering phytoplankton photosynthesis to drive…"
+description: "Deploys wave-energy-powered artificial upwelling pumps with 200-600m fabric tubes and one-way valves to bring nutrient-rich deep water to the surface, triggering phytoplankton photosynthesis to drive oceanic CO2 uptake."
 url: "/directory/sea-up/"
 pathway: "Ocean CDR"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Sea-Up: ocean CDR company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.sea-up.life/"
@@ -23,8 +23,8 @@ aliases: ["/directory/ocean-based-climate-solutions-inc/"]
   <tr><th>Website</th><td><a href="https://www.sea-up.life/" target="_blank" rel="noopener">https://www.sea-up.life/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/the-sea-upwelling-company/" target="_blank" rel="noopener">the-sea-upwelling-company</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,20 +37,13 @@ Sea-Up (The Sea Upwelling Company Inc, formerly Ocean-Based Climate Solutions) i
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Merged a duplicate entry: Ocean-based Climate Solutions rebranded as The Sea Upwelling Company (Sea-Up)
-- **2026-11-28** — Method set to Artificial upwelling and downwelling ([source](https://www.sea-up.life/))
-- **2026-11-28** — Method set to Artificial upwelling and downwelling ([source](https://ocean-based.com/))
-- **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.climate.gov/news-features/understanding-climate/carbon-dioxide-removal-noaa-state-science-factsheet))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://ocean-based.com/about-us/))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://www.londonclimateactionweek.org/event/real-time-measurements-of-marine-carbon-dioxide-removal-mcdr-triggered-by-wave-driven-artificial-upwelling-pumps/))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://www.sea-up.life/))
-- **2026-04-19** — Status Moderate → Likely Dead ([source](https://www.climate.gov/news-features/understanding-climate/carbon-dioxide-removal-noaa-state-science-factsheet))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://climatebase.org/company/1759/the-sea-upwelling-company-formerly-ocean-based-climate-solutions))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://climatebase.org/company/1141620/the-sea-upwelling-company-inc-dba-sea-up))
-- **2026-04-19** — Added to the directory
-- **2026-04-18** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://www.sea-up.life/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Merged with a duplicate entry: Ocean-based Climate Solutions, Inc
+- **2026-11-28:** Method set to Artificial upwelling and downwelling ([source](https://www.sea-up.life/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Ocean CDR, supplier ([source](https://www.sea-up.life/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

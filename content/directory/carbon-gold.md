@@ -5,7 +5,7 @@ type: "directory"
 description: "Produces enriched biochar from pyrolysis of organic waste biomass, formulated into composts, fertilisers, soil improvers and tree-care products for horticulture and agriculture."
 url: "/directory/carbon-gold/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbon Gold: biochar services, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbongold.com/"
@@ -22,8 +22,8 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://www.carbongold.com/" target="_blank" rel="noopener">https://www.carbongold.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-gold-ltd/" target="_blank" rel="noopener">carbon-gold-ltd</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-01-06)</small><br><small>Rests on a dated post on its website of 2026-01-06. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 
 ## About
@@ -36,19 +36,13 @@ Carbon Gold is a UK-based biochar supplier founded in 2007 and headquartered in 
 
 ## History
 
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Biochar products)
-- **2026-11-28** — Method set to Biochar products ([source](https://www.carbongold.com/))
-- **2026-11-15** — Status Suspect → Active ([source](https://www.carbongold.com/))
-- **2026-10-15** — Status Active → Suspect ([source](https://www.carbongold.com/))
-- **2026-08-15** — Status Suspect → Active ([source](https://www.carbongold.com/))
-- **2026-07-15** — Status Moderate → Suspect ([source](https://www.carbongold.com/))
-- **2026-06-15** — Status Active → Moderate ([source](https://www.carbongold.com/))
-- **2026-05-01** — Status Moderate → Active ([source](https://www.carbongold.com/))
-- **2026-05-01** — Status Active → Moderate ([source](https://www.carbongold.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.carbongold.com/))
-- **2026-04-19** — Status Active → Moderate ([source](https://www.carbongold.com/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.carbongold.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Biochar products)
+- **2026-11-28:** Method set to Biochar products ([source](https://www.carbongold.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.carbongold.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

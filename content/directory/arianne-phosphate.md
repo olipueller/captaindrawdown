@@ -2,16 +2,18 @@
 title: "Arianne Phosphate"
 layout: "single"
 type: "directory"
-description: "Through a joint venture with Travertine Technologies, Arianne plans to process its phosphate concentrate into purified phosphoric acid using recycled sulphuric acid, and to mineralize CO2 into…"
+description: "Arianne Phosphate develops a phosphate mine in Quebec and, with Travertine Technologies, makes phosphoric acid with a CO2-binding calcium carbonate by-product."
 url: "/directory/arianne-phosphate/"
 pathway: "Mineralization"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Arianne Phosphate: mineralization as a side business, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.arianne-inc.com"
 company_country: "Canada"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Phosphate mining and phosphoric acid production are not carbon removal. Only the CO2 mineralized into calcium carbonate through the Travertine Technologies process could count as durable removal, and that process belongs to the partner.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
@@ -20,12 +22,12 @@ company_country: "Canada"
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.arianne-inc.com" target="_blank" rel="noopener">https://www.arianne-inc.com</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Arianne Phosphate is a development-stage phosphate mining company listed on the TSX Venture Exchange (TSXV: DAN). It is advancing the Lac à Paul phosphate project in Quebec's Saguenay region. It has a joint venture framework agreement with Travertine Technologies to make purified phosphoric acid, with a carbonate by-product that stores CO2 and could earn carbon removal credits. Mining and fertilizer feedstock are its main business, so CDR is an adjacent activity.
+Arianne Phosphate is a Canadian mineral company, listed on the TSX Venture Exchange as DAN, that is developing the fully permitted Lac à Paul phosphate project in Saguenay-Lac-Saint-Jean, Quebec. It also plans to turn its phosphate concentrate into purified phosphoric acid for food and LFP batteries. It began producing phosphoric acid continuously in May 2026, according to its website. Through a joint venture framework with Travertine Technologies, the acid process yields a calcium carbonate by-product that binds CO2, and the company reported in October 2026 that the partnership had produced marketable calcium carbonate.
 
 ![Arianne Phosphate website](/screenshots/arianne-phosphate.png)
 
@@ -33,10 +35,12 @@ Arianne Phosphate is a development-stage phosphate mining company listed on the 
 
 ## History
 
-- **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://www.arianne-inc.com))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Mineralization, side business, 🟢 Active ([source](https://finance.yahoo.com/markets/commodities/articles/arianne-phosphate-partnership-produces-marketable-110000333.html))
-- **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/travertine/#post-917e551bd6ec))
+### The entry
+
+- **2026-11-28:** Method set to Carbonation of waste and tailings ([source](https://www.arianne-inc.com))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as Mineralization, side business ([source](https://finance.yahoo.com/markets/commodities/articles/arianne-phosphate-partnership-produces-marketable-110000333.html))
+- **2026-11-16:** Added to the directory ([source](https://www.linkedin.com/company/travertine/#post-917e551bd6ec))
 
 ---
 

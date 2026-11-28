@@ -5,7 +5,7 @@ type: "directory"
 description: "Non-profit multi-stakeholder coalition advocating for and coordinating the Direct Air Capture industry through policy engagement, conferences, and a global DAC deployment map."
 url: "/directory/direct-air-capture-coalition/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Direct Air Capture Coalition: direct air capture services, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://daccoalition.org/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://daccoalition.org/" target="_blank" rel="noopener">https://daccoalition.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/daccoalition/" target="_blank" rel="noopener">daccoalition</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-07-23)</small><br><small>Rests on a public mention on 2026-07-23. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the DAC pathway</td></tr>
 </table>
 
 ## About
@@ -36,16 +36,18 @@ The Direct Air Capture Coalition was founded in 2022 as a non-profit, multi-stak
 
 ## History
 
-- **2026-11-28** — Status: No recent evidence → Active. Rests on a public mention on 2026-07-23.
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://daccoalition.org/))
-- **2026-11-28** — Method set to Services and field building ([source](https://daccoalition.org/))
-- **2026-11-15** — Status Active → Moderate
-- **2026-08-15** — Status Moderate → Active
-- **2026-07-23** — News: Direct Air Capture Coalition: The U.S. Department of Energy is terminating billions in funding for… ([source](https://www.linkedin.com/company/daccoalition/#post-a46320d87b6e))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as DAC, ecosystem, 🟢 Active ([source](https://daccoalition.org/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://daccoalition.org/))
+- **2026-11-28:** Method set to Services and field building ([source](https://daccoalition.org/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (No recent evidence → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as DAC, enabling company ([source](https://daccoalition.org/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-07-23:** Direct Air Capture Coalition: The U.S. Department of Energy is terminating billions in funding for ... ([source](https://www.linkedin.com/company/daccoalition/#post-a46320d87b6e))
 
 ---
 

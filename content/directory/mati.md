@@ -5,7 +5,7 @@ type: "directory"
 description: "Mati spreads crushed basalt on smallholder farmland so that atmospheric CO2 is turned into bicarbonate. It tracks the process with soil sampling, geotagging, transport data and software-based MRV."
 url: "/directory/mati/"
 pathway: "Enhanced Weathering"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Mati: enhanced weathering company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.mati.earth/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.mati.earth/" target="_blank" rel="noopener">https://www.mati.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/maticarbonremovals/" target="_blank" rel="noopener">maticarbonremovals</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-19)</small><br><small>Rests on a public mention on 2026-11-19 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Isometric</td></tr>
 </table>
 
@@ -43,27 +43,23 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Cropland rock application ([source](https://www.mati.earth/))
-- **2026-11-26** — News: Enhanced rock weathering for improved smallholder farmer welfare: An at-scale case study for rice... ([source](https://cdrxiv.org/preprint/483))
-- **2026-11-26** — News: Increased yields for smallholder farmers from enhanced rock weathering ([source](https://cdrxiv.org/preprint/502))
-- **2026-11-19** — News: MATI-Associate – HR Compliance &amp; Payroll | Mati Carbon ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7529116776316551168/))
-- **2026-11-19** — News: MATI-Senior Accountant – Accounts &amp; Finance | Mati Carbon ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7529120241797488640/))
-- **2026-11-19** — News: Rock Flour Company: Europe has taken a concrete step towards certifying enhanced rock weathering... ([source](https://www.linkedin.com/company/rockflourcompany/#post-5eeea27f9697))
-- **2026-11-18** — News: ERW-Joint-Press-Release.pdf | Mati Carbon ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528749904085630978/))
-- **2026-11-16** — News: MATI, from the field - Hiralal Baghel describes the changes in his soil, his harvest and his input... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528076545517793285/))
-- **2026-11-16** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://carbonherald.com/cop31-mati-and-iita-to-generate-erw-performace-evidence-in-africa/))
-- **2026-11-16** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://en.wikipedia.org/wiki/Mati_Carbon))
-- **2026-11-16** — Reactivated: website reachable again
-- **2026-04-19** — Deactivated: website unreachable
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://www.mati.earth/mati-carbon-is-the-grand-prize-winner-of-the-xprize-carbon-removal-competition/))
-- **2026-04-19** — Merged a duplicate entry: MatiMitra Carbon Solutions
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://www.mati.earth/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://www.mati.earth/2025-a-break-out-year-for-mati-carbon/))
-- **2026-04-18** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://www.mati.earth/our-work/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Cropland rock application ([source](https://www.mati.earth/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Reactivated: website answers again
+- **2026-04-19:** Deactivated: website did not answer
+- **2026-04-19:** Merged with a duplicate entry: MatiMitra Carbon Solutions
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as Enhanced Weathering, supplier ([source](https://www.mati.earth/our-work/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-19:** MATI-Associate – HR Compliance & Payroll / Mati Carbon ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7529116776316551168/))
+- **2026-11-19:** MATI-Senior Accountant – Accounts & Finance / Mati Carbon ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7529120241797488640/))
+- **2026-11-18:** ERW-Joint-Press-Release.pdf / Mati Carbon ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528749904085630978/))
+- **2026-11-16:** MATI, from the field - Hiralal Baghel describes the changes in his soil, his harvest and his input ... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528076545517793285/))
 
 ---
 

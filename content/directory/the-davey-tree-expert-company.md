@@ -5,7 +5,7 @@ type: "directory"
 description: "Runs a biochar kiln in East Dundee, Illinois, that pyrolyzes wood waste from tree-care jobs into biochar, which goes onto client properties as a soil amendment and is also sold to the public."
 url: "/directory/the-davey-tree-expert-company/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "The Davey Tree Expert Company: biochar as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.davey.com"
@@ -20,7 +20,7 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.davey.com" target="_blank" rel="noopener">https://www.davey.com</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2029-11-30 (registry read 2026-11-16). <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2029-11-30)</small></td></tr>
 </table>
 
@@ -42,13 +42,13 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.davey.com))
-- **2026-11-28** — Method set to Biochar production ([source](https://www.davey.com))
-- **2026-11-16** — Status Moderate → Active
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://www.davey.com/about/newsroom/davey-makes-strides-towards-greater-sustainability-with-new-biochar-facility/))
-- **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://tcimag.tcia.org/training/plant-health-care-strategies/the-business-of-biochar/))
-- **2026-11-16** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.davey.com))
+- **2026-11-28:** Method set to Biochar production ([source](https://www.davey.com))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as Biochar, side business ([source](https://tcimag.tcia.org/training/plant-health-care-strategies/the-business-of-biochar/))
+- **2026-11-16:** Added to the directory
 
 ---
 

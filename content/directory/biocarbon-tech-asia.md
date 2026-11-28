@@ -2,10 +2,10 @@
 title: "Biocarbon Tech Asia"
 layout: "single"
 type: "directory"
-description: "Plans to pyrolyze biomass (likely agricultural residues) into biochar for permanent carbon sequestration, credited via the Puro.earth CORC 100+ methodology."
+description: "Biocarbon Tech Asia is developing a biochar facility in Malaysia that seeks carbon removal certificates under the Puro.earth standard."
 url: "/directory/biocarbon-tech-asia/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Biocarbon Tech Asia: biochar company, Malaysia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_country: "Malaysia"
@@ -18,24 +18,23 @@ company_country: "Malaysia"
   <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Malaysia</td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-25)</small><br><small>Rests on a public mention on 2026-11-25. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Biocarbon Tech Asia is a biochar carbon removal supplier listed on Puro.earth, targeting CORC 100+ durability credits from a planned facility in Malaysia. According to the Puro.earth listing, the project remains in early development with feasibility work ongoing and construction in progress, with zero CORCs issued to date. The company has no independent website or news footprint beyond the Puro.earth supplier page.
+Biocarbon Tech Asia is developing a biochar facility in Malaysia to produce biochar for long-term carbon storage. The project seeks carbon removal certificates (CORCs) under the Puro.earth standard. As of August 2025 it is in early development, with feasibility work and construction under way and no CORCs issued.
 
 
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → Active. Rests on a public mention on 2026-11-25.
-- **2026-11-28** — Method set to Biochar production
-- **2026-11-25** — News: Oil palm and biochar - Planboo ([source](https://planboo.eco/oil-palm-and-biochar/))
-- **2026-08-15** — Status Suspect → Likely Dead ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/biocarbon-tech-asia-145))
-- **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/biocarbon-tech-asia-145))
-- **2026-04-18** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/biocarbon-tech-asia-145))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/biocarbon-tech-asia-145))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

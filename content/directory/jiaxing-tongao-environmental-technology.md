@@ -5,7 +5,7 @@ type: "directory"
 description: "Manufactures continuous biomass pyrolysis equipment and operates a Puro.earth-listed biochar production facility converting agricultural residues into stable biochar for carbon sequestration."
 url: "/directory/jiaxing-tongao-environmental-technology/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Jiaxing Tongao Environmental Technology: biochar company, China | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "http://www.zjtongao.com/"
@@ -21,7 +21,7 @@ aliases: ["/directory/jiaxing-tongao-technologyclimate-future/"]
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Website</th><td><a href="http://www.zjtongao.com/" target="_blank" rel="noopener">http://www.zjtongao.com/</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-01-06)</small><br><small>Rests on news about the company of 2026-01-06. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -34,25 +34,17 @@ Jiaxing Tongao Environmental Technology is a Chinese biochar producer and contin
 
 ## History
 
-- **2026-11-28** — Focus changed from ecosystem to supplier: the company is a supplier by its method (Biochar production)
-- **2026-11-28** — Status: No recent evidence → Active. Rests on news about the company of 2026-01-06.
-- **2026-11-28** — Back on the published directory, confirmed on 2026-11-28: the company's own website carries its name ([source](http://www.zjtongao.com/))
-- **2026-11-28** — Taken off the published directory until confirmed: no website of its own that carries its name, no registry entry
-- **2026-11-28** — Method changed from Pyrolysis equipment to Biochar production; Role is now supplier ([source](https://carbonherald.com/stack-carbon-to-develop-the-first-large-scale-biochar-facility-in-uganda/))
-- **2026-11-28** — Merged a duplicate entry: two entries for the same Jiaxing Tongao company
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
-- **2026-11-28** — Method set to Pyrolysis equipment
-- **2026-11-28** — Method set to Pyrolysis equipment ([source](http://www.zjtongao.com/))
-- **2026-07-15** — Status Moderate → Suspect ([source](https://carbonherald.com/stack-carbon-to-develop-the-first-large-scale-biochar-facility-in-uganda/))
-- **2026-05-01** — Status Active → Moderate
-- **2026-05-01** — Status Active → Moderate ([source](https://carbonherald.com/stack-carbon-to-develop-the-first-large-scale-biochar-facility-in-uganda/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/jiaxing-tongao-biochar-plant-157))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbonherald.com/stack-carbon-to-develop-the-first-large-scale-biochar-facility-in-uganda/))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Status Active → Moderate ([source](https://carbonherald.com/stack-carbon-to-develop-the-first-large-scale-biochar-facility-in-uganda/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Now listed as supplier: the company is a supplier by its method (Biochar production)
+- **2026-11-28:** Method changed from Pyrolysis equipment to Biochar production; Role is now supplier ([source](https://carbonherald.com/stack-carbon-to-develop-the-first-large-scale-biochar-facility-in-uganda/))
+- **2026-11-28:** Merged with a duplicate entry: Jiaxing Tongao Technology/Climate Future
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Pyrolysis equipment)
+- **2026-11-28:** Method set to Pyrolysis equipment
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (No recent evidence → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://carbonherald.com/stack-carbon-to-develop-the-first-large-scale-biochar-facility-in-uganda/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

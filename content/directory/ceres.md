@@ -2,10 +2,10 @@
 title: "CERES"
 layout: "single"
 type: "directory"
-description: "Third-party certification/verification body auditing biochar, humus/soil carbon and on-farm climate projects against ISO 14064 and related standards, with its own ICROA-endorsed registry."
+description: "German certification body whose Swiss arm validates and verifies biochar C-sinks, soil carbon and other carbon removal projects."
 url: "/directory/ceres/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "CERES: biochar services, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.ceres-cert.de"
@@ -22,13 +22,13 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://www.ceres-cert.de" target="_blank" rel="noopener">https://www.ceres-cert.de</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ceres-certification-of-environmental-standards-gmbh/" target="_blank" rel="noopener">ceres-certification-of-environmental-standards-gmbh</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-31)</small><br><small>Rests on a public mention on 2026-10-31 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 
 ## About
 
-CERES (CERtification of Environmental Standards GmbH) is a German inspection and certification body based in Hersbruck that validates and verifies carbon removal projects, including biochar (EBC), humus/soil carbon (CO2-Land standard), and the World-Climate Farm standard developed with Carbon Standards International. It operates an ICROA-endorsed registry and is part of the EASY-CERT group. CERES is a CDR ecosystem player (auditor/verifier), not a direct CO2 removal supplier.
+CERES (CERtification of Environmental Standards GmbH) is an inspection and certification body based in Hersbruck, Germany, working mainly in organic food, sustainable textiles, GLOBALG.A.P. and food sustainability standards. Its Swiss sister company CERES-CERT AG in Frick is an accredited validation and verification body for carbon removal, climate and environmental standards. These include the European Biochar Certificate (EBC), the Global Biochar, Artisan, Construction and Tree C-Sink standards, CO2-Land and the World-Climate Farm Standard. CERES belongs to the EASY-CERT group, which also includes the standard developer Carbon Standards International AG.
 
 ![CERES website](/screenshots/ceres.png)
 
@@ -36,16 +36,17 @@ CERES (CERtification of Environmental Standards GmbH) is a German inspection and
 
 ## History
 
-- **2026-11-28** — Pathway changed from CDR in general to Biochar; Method changed from Measurement and verification to Services and field building ([source](https://www.ceres-cert.de/en/services))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Measurement and verification ([source](https://www.ceres-cert.de))
-- **2026-10-31** — News: Biodiversal: 2026 Q1: 6 clusters. 560 families. 72 production sites. From Pitalito (Huila) to… ([source](https://www.linkedin.com/company/biodiversal/#post-a2497b8e5fe9))
-- **2026-09-28** — News: Biodiversal: 2026 Q1: 6 clusters. 560 families. 72 production sites. From Pitalito (Huila) to… ([source](https://www.linkedin.com/company/biodiversal-biogrowth/#post-adc0b80d9dfe))
-- **2026-09-17** — News: Reverion: When great partners scale together, exciting things happen! Great to see the partnership… ([source](https://www.linkedin.com/company/reverion/#post-f2028d3cda61))
-- **2026-09-12** — News: CERES: One year ago, we introduced the Rainforest Alliance Regenerative Agriculture Standard!… ([source](https://www.linkedin.com/company/ceres-certification-of-environmental-standards-gmbh/#post-4eed4d5ac375))
-- **2026-08-12** — News: Reverion: When great partners scale together, exciting things happen! Great to see the partnership… ([source](https://www.linkedin.com/company/reverion/#post-50a1145d9f9f))
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.ceres-cert.de/en/home))
-- **2026-04-19** — Added to the directory ([source](https://www.cdrjobs.earth/job-board))
+### The entry
+
+- **2026-11-28:** Pathway changed from CDR in general to Biochar; Method changed from Measurement and verification to Services and field building ([source](https://www.ceres-cert.de/en/services))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Measurement and verification ([source](https://www.ceres-cert.de))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.ceres-cert.de/en/home))
+- **2026-04-19:** Added to the directory ([source](https://www.cdrjobs.earth/job-board))
+
+### News that name the company
+
+- **2026-09-12:** CERES: One year ago, we introduced the Rainforest Alliance Regenerative Agriculture Standard! ... ([source](https://www.linkedin.com/company/ceres-certification-of-environmental-standards-gmbh/#post-4eed4d5ac375))
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "Post-combustion amine-based carbon capture at small- and medium-scale waste-to-energy and bioenergy plants in the Nordics, with CO2 either sold for utilization or sent to permanent geological storage."
 url: "/directory/carbon-centric/"
 pathway: "BECCS"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbon Centric: BECCS company, Norway | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carboncentric.no/en"
@@ -24,8 +24,8 @@ company_country: "Norway"
   <tr><th>Website</th><td><a href="https://www.carboncentric.no/en" target="_blank" rel="noopener">https://www.carboncentric.no/en</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carboncentric/" target="_blank" rel="noopener">carboncentric</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-13)</small><br><small>Rests on a post dated 2026-11-13 on its website and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
@@ -38,21 +38,23 @@ Carbon Centric is a Norwegian carbon-capture developer founded in 2021 that buil
 
 ## History
 
-- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://www.carboncentric.no/en))
-- **2026-11-13** — News: BECCS Kirkenær — Other emerging ([source](https://puro.earth/cdr-credit-suppliers/facilities/beccs-kirkenaer))
-- **2026-11-02** — News: Carbon Centric: A year of operational success in carbon capture at Rakkestad. The first Canopy by ([source](https://www.linkedin.com/company/carboncentric/#post-c33dabafb4c3))
-- **2026-10-03** — News: Carbon Centric: The EU proposes to buy up to 250 million permanent carbon removal units. Overall… ([source](https://www.linkedin.com/company/carboncentric/#post-22534bb1dd0d))
-- **2026-07-23** — News: Carbon Centric AS: The first Canopy by T.ENTM powered by Shell CANSOLV® carbon capture solution is… ([source](https://www.linkedin.com/company/carboncentric/#post-fd60a6c432b3))
-- **2026-07-23** — News: Carbon Centric AS: In collaboration with Technip Energies through our alliance, the first Canopy by ([source](https://www.linkedin.com/company/carboncentric/#post-89db5f237300))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.carboncentric.no/en/rakkestad-ccus))
-- **2026-04-19** — Merged duplicate entries: Carbon Centric AS, Carbon Centric (SOLER Group)
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://carbon-centric.fr/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.carboncentric.no/en))
-- **2026-04-18** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.carboncentric.no/en/post/dnv-og-carbon-centric-enter-into-agreement-on-carbon-removal))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biomass power and heat with CCS ([source](https://www.carboncentric.no/en))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Carbon Centric AS, Carbon Centric (SOLER Group)
+- **2026-04-19:** Pathway changed from Biochar to BECCS, supplier ([source](https://www.carboncentric.no/en/rakkestad-ccus))
+- **2026-04-19:** Pathway changed from BECCS to Biochar, division of a larger company ([source](https://carbon-centric.fr/))
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as BECCS, supplier ([source](https://www.carboncentric.no/en/post/dnv-og-carbon-centric-enter-into-agreement-on-carbon-removal))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-02:** Carbon Centric: A year of operational success in carbon capture at Rakkestad. The first Canopy ... ([source](https://www.linkedin.com/company/carboncentric/#post-c33dabafb4c3))
+- **2026-10-03:** Carbon Centric: The EU proposes to buy up to 250 million permanent carbon removal units. Overall ... ([source](https://www.linkedin.com/company/carboncentric/#post-22534bb1dd0d))
+- **2026-07-23:** Carbon Centric AS: The first Canopy by T.ENTM powered by Shell CANSOLV® carbon capture solution is ... ([source](https://www.linkedin.com/company/carboncentric/#post-fd60a6c432b3))
+- **2026-07-23:** Carbon Centric AS: In collaboration with Technip Energies through our alliance, the first Canopy ... ([source](https://www.linkedin.com/company/carboncentric/#post-89db5f237300))
 
 ---
 

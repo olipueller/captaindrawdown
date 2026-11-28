@@ -5,7 +5,7 @@ type: "directory"
 description: "Captures biogenic CO2 from biogas plants and injects it into demolished concrete aggregate, permanently binding it via accelerated mineralization."
 url: "/directory/neustark/"
 pathway: "Mineralization"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Neustark: mineralization company, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.neustark.com"
@@ -22,8 +22,8 @@ company_country: "Switzerland"
   <tr><th>Website</th><td><a href="https://www.neustark.com" target="_blank" rel="noopener">https://www.neustark.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/neustark/" target="_blank" rel="noopener">neustark</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-23)</small><br><small>Rests on a public mention on 2026-11-23 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2030-09-10)</small></td></tr>
 </table>
 
@@ -45,24 +45,21 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://www.neustark.com))
-- **2026-11-23** — News: Global CCU-Derived Carbon Materials Market 2026-2036 | Triple-Revenue Models Unlock Policy-Backed... ([source](https://www.globenewswire.com/news-release/2026/11/23/3408534/28124/en/global-ccu-derived-carbon-materials-market-2026-2036-triple-revenue-models-unlock-policy-backed-growth-in-batteries-construction-and-carbon-markets.html))
-- **2026-11-20** — News: The Swiss Carbon Removal Platform: Eine weitere CO2-Speicheranlage in Betrieb und dazu ein Novum... ([source](https://www.linkedin.com/company/swiss-carbon-removal-platform/#post-9b15e0c911a0))
-- **2026-11-06** — News: Bordet: Congratulations to Puro.earth supplier Neustark on its first CORC issuance. neustark has... ([source](https://www.linkedin.com/company/puro-co2-removal-marketplace/#post-4fe8899f13fd))
-- **2026-11-06** — News: Neustark: What does it take for a tonne of carbon removal ( #CDR ) to become a credit a buyer can... ([source](https://www.linkedin.com/company/neustark/#post-bdb9a2bc3f58))
-- **2026-11-05** — News: #carbonremoval #cdr #corcs #mineralization #builtenvironment #purostandard #neustark | Puro.earth ([source](https://www.linkedin.com/feed/update/urn:li:share:7524108474306269185/))
-- **2026-10-24** — News: CDRjobs: Mineralization had a pretty good week last week Frontier buyers signed an $11.7 million… ([source](https://www.linkedin.com/company/cdrjobs/#post-fa41c9f39f1d))
-- **2026-09-29** — News: Nicht das Geld , ... nicht die Emissionsrechte , ... nicht einmal die CO2-Tonnen . (1/11) ([source](https://bsky.app/profile/tiefenbacherin.bsky.social/post/3mwnf72m4mc2p))
-- **2026-09-16** — News: Carbon Dioxide Removal Market - A Global and Regional Analysis: Focus on Technology Type, Carbon… ([source](https://bisresearch.com/industry-report/carbon-dioxide-removal-market.html))
-- **2026-09-09** — News: Neustark: Most companies buying #carbonremoval from neustark today are large organizations… ([source](https://www.linkedin.com/company/neustark/#post-44de944dc9c8))
-- **2026-08-16** — News: 350solutions: Why was Puro.earth 's COO at a neustark facility this month? Benno Fuchs recently… ([source](https://www.linkedin.com/company/350solutions/#post-2ff9aa11ae02))
-- **2026-08-03** — News: #carbonremoval #cdr #neustark #vvbs #certification | Puro.earth ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7490028785803722752/))
-- **2026-07-05** — News: Explainer: Mineralization is the CDR family that turns CO2 into solid carbonate rock. Once bonded… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mpusg7voq42k))
-- **2026-07-05** — News: Good point. The airborne fraction has held near 44% for decades, but recent years show wobble. If… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mpufpr4arw2b))
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.neustark.com/en/news/press-release))
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.neustark.com/en/our-solution-mineralization))
-- **2026-04-18** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.neustark.com/en))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Carbonation of waste and tailings ([source](https://www.neustark.com))
+- **2026-04-18:** Classified as Mineralization, supplier ([source](https://www.neustark.com/en))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-06:** Bordet: Congratulations to Puro.earth supplier Neustark on its first CORC issuance. neustark has ... ([source](https://www.linkedin.com/company/puro-co2-removal-marketplace/#post-4fe8899f13fd))
+- **2026-11-06:** Neustark: What does it take for a tonne of carbon removal ( #CDR ) to become a credit a buyer can ... ([source](https://www.linkedin.com/company/neustark/#post-bdb9a2bc3f58))
+- **2026-11-05:** #carbonremoval #cdr #corcs #mineralization #builtenvironment #purostandard #neustark / ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7524108474306269185/))
+- **2026-09-09:** Neustark: Most companies buying #carbonremoval from neustark today are large organizations ... ([source](https://www.linkedin.com/company/neustark/#post-44de944dc9c8))
+- **2026-08-16:** 350solutions: Why was Puro.earth 's COO at a neustark facility this month? Benno Fuchs recently ... ([source](https://www.linkedin.com/company/350solutions/#post-2ff9aa11ae02))
+
+<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-08-03:</strong> #carbonremoval #cdr #neustark #vvbs #certification | Puro.earth (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7490028785803722752/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

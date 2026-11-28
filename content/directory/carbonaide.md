@@ -5,7 +5,7 @@ type: "directory"
 description: "Ex-situ CO₂ curing process that mineralizes biogenic CO₂ into carbonate minerals within precast concrete during production."
 url: "/directory/carbonaide/"
 pathway: "Mineralization"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbonaide: mineralization company, Finland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carbonaide.com/"
@@ -22,8 +22,8 @@ company_country: "Finland"
   <tr><th>Website</th><td><a href="https://carbonaide.com/" target="_blank" rel="noopener">https://carbonaide.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonaide/" target="_blank" rel="noopener">carbonaide</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-24)</small><br><small>Rests on a post dated 2026-11-24 on its website and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,15 +36,18 @@ Carbonaide is a Finnish VTT spin-out (founded 2022) that has developed an ex-sit
 
 ## History
 
-- **2026-11-28** — Method set to CO2 in concrete and building materials ([source](https://carbonaide.com/))
-- **2026-11-23** — News: Vantaan Energia: Carbonaide bags significant funding from EIC Accelerator EIC just announced… ([source](https://www.linkedin.com/company/vantaan-energia-oy/#post-18c8ace2dfd6))
-- **2026-11-17** — News: Carbonaide: What better time to get selected for EIC Accelerator funding than the day before... ([source](https://www.linkedin.com/company/carbonaide/#post-bcbdf8eb8349))
-- **2026-10-17** — News: Carbonaide: Vuonna 2027 kaikki Rakennusbetonin pihakivet ja harkot valmistetaan hyödyntäen… ([source](https://www.linkedin.com/company/carbonaide/#post-3dac8ced84dd))
-- **2026-07-26** — News: Carbonway: [Communiqué de presse FR] - Carbonaide et Carbonway ont conclu un partenariat pour… ([source](https://www.linkedin.com/company/carbonwayorg/#post-588f6dc5efd3))
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://carbonaide.com/news-en/finnish-concrete-producer-lakka-adopts-carbonaides-technology/))
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://carbonaide.com/))
-- **2026-04-18** — Classified as Mineralization, supplier, 🟢 Active ([source](https://businessjoensuu.fi/en/news/carbonaide-raises-37-million-to-accelerate-international-growth-and-lead-the-decarbonisation-of-construction-industry))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to CO2 in concrete and building materials ([source](https://carbonaide.com/))
+- **2026-04-18:** Classified as Mineralization, supplier ([source](https://businessjoensuu.fi/en/news/carbonaide-raises-37-million-to-accelerate-international-growth-and-lead-the-decarbonisation-of-construction-industry))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-23:** Vantaan Energia: Carbonaide bags significant funding from EIC Accelerator EIC just announced up ... ([source](https://www.linkedin.com/company/vantaan-energia-oy/#post-18c8ace2dfd6))
+- **2026-11-17:** Carbonaide: What better time to get selected for EIC Accelerator funding than the day before ... ([source](https://www.linkedin.com/company/carbonaide/#post-bcbdf8eb8349))
+- **2026-10-17:** Carbonaide: Vuonna 2027 kaikki Rakennusbetonin pihakivet ja harkot valmistetaan hyödyntäen ... ([source](https://www.linkedin.com/company/carbonaide/#post-3dac8ced84dd))
+- **2026-07-26:** Carbonway: (Communiqué de presse FR) - Carbonaide et Carbonway ont conclu un partenariat pour ... ([source](https://www.linkedin.com/company/carbonwayorg/#post-588f6dc5efd3))
 
 ---
 

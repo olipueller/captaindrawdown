@@ -5,7 +5,7 @@ type: "directory"
 description: "Biochar advisory/consulting firm guiding clients on biochar quality, agricultural integration, and carbon credit strategies rather than operating pyrolysis facilities directly."
 url: "/directory/the-biochar-impact-company/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "The Biochar Impact Company: biochar services, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://biocharimpact.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://biocharimpact.com/" target="_blank" rel="noopener">https://biocharimpact.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/the-biochar-impact-company/" target="_blank" rel="noopener">the-biochar-impact-company</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 
 ## About
@@ -36,10 +36,12 @@ The Biochar Impact Company is a biochar-focused advisory/consulting firm that he
 
 ## History
 
-- **2026-11-28** — Method set to Services and field building ([source](https://biocharimpact.com/))
-- **2026-04-19** — Status Suspect → Moderate
-- **2026-04-19** — Classified as Biochar, ecosystem, 🟠 Suspect ([source](https://biocharimpact.com/))
-- **2026-04-19** — Added to the directory ([source](https://biocharimpact.com/))
+### The entry
+
+- **2026-11-28:** Method set to Services and field building ([source](https://biocharimpact.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, enabling company ([source](https://biocharimpact.com/))
+- **2026-04-19:** Added to the directory ([source](https://biocharimpact.com/))
 
 ---
 

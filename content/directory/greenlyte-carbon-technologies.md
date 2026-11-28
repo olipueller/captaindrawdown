@@ -2,10 +2,10 @@
 title: "Greenlyte Carbon Technologies"
 layout: "single"
 type: "directory"
-description: "Liquid-sorbent low-temperature DAC process that captures CO2 from air while co-producing green hydrogen via alkaline electrolysis, with outputs used for both carbon removal and e-fuel synthesis…"
+description: "Liquid-sorbent low-temperature DAC process that captures CO2 from air while co-producing green hydrogen via alkaline electrolysis, with outputs used for both carbon removal and e-fuel synthesis (eMethanol, eSAF, SNG)."
 url: "/directory/greenlyte-carbon-technologies/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Greenlyte Carbon Technologies: direct air capture company, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.greenlyte.tech/"
@@ -24,9 +24,9 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://www.greenlyte.tech/" target="_blank" rel="noopener">https://www.greenlyte.tech/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/greenlyte-carbon-technologies/" target="_blank" rel="noopener">greenlyte-carbon-technologies</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 3 open roles on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
@@ -39,14 +39,17 @@ Greenlyte Carbon Technologies is a German DAC startup founded in 2022 and headqu
 
 ## History
 
-- **2026-11-28** — Method set to Liquid solvent ([source](https://www.greenlyte.tech/))
-- **2026-11-08** — review 2026-11-08: stays supplier. Own business is e-fuels (LiquidSolar SNG plant Duisburg, e-SAF and e-methanol offtakes), but its 100 t… ([source](https://www.greenlyte.tech/))
-- **2026-10-08** — News: Greenlyte Carbon Technologies: Our team is making strong progress towards de-risking our… ([source](https://www.linkedin.com/company/greenlyte-carbon-technologies/#post-6ce18673a40a))
-- **2026-09-03** — News: Greenlyte Carbon Technologies: Our team is making strong progress towards de-risking our… ([source](https://www.linkedin.com/company/greenlyte-carbon-technologies/#post-a76640f9153a))
-- **2026-07-22** — News: Greenlyte Carbon Technologies: Scaling LiquidSolarTM from demonstration to a bankable technology… ([source](https://www.linkedin.com/company/greenlyte-carbon-technologies/#post-c250ab3e831a))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.greenlyte.tech/))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.hydrocarbonprocessing.com/news/2025/11/greenlyte-launches-world-s-first-liquidsolar-efuel-plant/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Liquid solvent ([source](https://www.greenlyte.tech/))
+- **2026-11-08:** review 2026-11-08: stays supplier. Own business is e-fuels (LiquidSolar SNG plant Duisburg, e-SAF and e-methanol offtakes), but its 100 t DAC unit at Deep Sky Labs in Quebec (2025) feeds permanent storage ([source](https://www.greenlyte.tech/))
+- **2026-04-19:** Classified as DAC, supplier ([source](https://www.hydrocarbonprocessing.com/news/2025/11/greenlyte-launches-world-s-first-liquidsolar-efuel-plant/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-10-08:** Greenlyte Carbon Technologies: Our team is making strong progress towards de-risking our ... ([source](https://www.linkedin.com/company/greenlyte-carbon-technologies/#post-6ce18673a40a))
+- **2026-07-22:** Greenlyte Carbon Technologies: Scaling LiquidSolarTM from demonstration to a bankable technology ... ([source](https://www.linkedin.com/company/greenlyte-carbon-technologies/#post-c250ab3e831a))
 
 ---
 

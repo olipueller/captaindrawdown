@@ -5,7 +5,7 @@ type: "directory"
 description: "Slow pyrolysis of camphor-tree pruning waste into EBC-certified biochar using a German-made pyrolysis unit, with dMRV data pipeline to EBC."
 url: "/directory/tchar/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "TCHAR: biochar company, Taiwan | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.tchar.com.tw/"
@@ -22,8 +22,8 @@ company_country: "Taiwan"
   <tr><th>Website</th><td><a href="https://www.tchar.com.tw/" target="_blank" rel="noopener">https://www.tchar.com.tw/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/taiwanbiochar/" target="_blank" rel="noopener">taiwanbiochar</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-06-08)</small><br><small>Rests on a post dated 2026-06-08 on its website. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,9 +36,11 @@ TCHAR (Guangtai Environmental Energy) is a Taiwanese biochar producer founded in
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.tchar.com.tw/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.reccessary.com/en/interview/tchar-biochar))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.tchar.com.tw/))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.reccessary.com/en/interview/tchar-biochar))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

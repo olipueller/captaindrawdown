@@ -2,10 +2,10 @@
 title: "North Star CCS"
 layout: "single"
 type: "directory"
-description: "North Star will add a post-combustion carbon capture plant to the existing MLTC Bioenergy Centre biomass power facility in Saskatchewan, with captured biogenic CO2 transported via a new pipeline to…"
+description: "BECCS project in Saskatchewan that plans to capture CO2 from a sawmill-waste bioenergy plant and store it permanently underground."
 url: "/directory/north-star-ccs/"
 pathway: "BECCS"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "North Star CCS: BECCS division, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonalpha.com/northstar"
@@ -18,15 +18,15 @@ company_country: "Canada"
   <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
-  <tr><th>Website</th><td><a href="https://www.carbonalpha.com/northstar" target="_blank" rel="noopener">https://www.carbonalpha.com/northstar</a></td></tr>
+  <tr><th>Website</th><td><a href="https://www.carbonalpha.com/northstar" target="_blank" rel="noopener">https://www.carbonalpha.com/northstar</a> <small>(website of the parent company)</small></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-29)</small><br><small>Rests on a public mention on 2026-08-29. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/svantecarbon-alpha/">Svante/Carbon Alpha</a><br><small>Entries that belong together (company and its joint-venture project); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>division of a larger company</td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/svante/">Svante</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a division of a larger company</td></tr>
 </table>
 
 ## About
 
-North Star Carbon Solutions LP is a dedicated BECCS project joint venture between Svante (via its acquired subsidiary Carbon Alpha Corp.) and the Meadow Lake Tribal Council, described as Canada's first majority Indigenous-owned CDR project. Phase 1 targets up to 140,000 tonnes/year of CO2 capture at the MLTC Bioenergy Centre in Saskatchewan, with roughly 90,000 tonnes/year of CDR credits sold to Microsoft under a 15-year 626,000-tonne offtake announced in April 2026. Final investment decision is expected in Q1 2027.
+North Star is a bioenergy with carbon capture and storage (BECCS) project in Meadow Lake, Saskatchewan, developed by the Meadow Lake Tribal Council and Carbon Alpha, a Svante company. It is designed to capture biogenic CO2 from the existing MLTC Bioenergy Centre and inject it deep underground for permanent storage. The centre burns waste wood from the MLTC-owned NorSask Forest Products sawmill. According to its website, the project aims to generate 90,000 carbon removal credits, is listed on Puro.earth, and is Canada's first majority Indigenous-owned carbon removal project.
 
 ![North Star CCS website](/screenshots/north-star-ccs.png)
 
@@ -34,22 +34,21 @@ North Star Carbon Solutions LP is a dedicated BECCS project joint venture betwee
 
 ## History
 
-- **2026-11-28** — LinkedIn link removed: it led to the page of its partner Carbon Alpha; the size class read from it is removed with it
-- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://www.carbonalpha.com/northstar))
-- **2026-08-29** — News: North Star CCS: ð ð¡ð2ð ððμð®ð1⁄2ðð2ð¿ ð3ð1⁄4ð¿ ðð®ð¿ð… ([source](https://www.linkedin.com/company/carbon-alpha/#post-7d83a9f1a71e))
-- **2026-08-15** — Status Moderate → Active
-- **2026-08-14** — News: North Star CCS: A New Chapter for Carbon Alpha: Joining Forces with Svante! We are thrilled to… ([source](https://www.linkedin.com/company/carbon-alpha/#post-529edf72eeb8))
-- **2026-06-15** — Status Active → Moderate
-- **2026-05-01** — Status Moderate → Active
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as BECCS, division, 🟢 Active ([source](https://www.businesswire.com/news/home/20260406630377/en/Svante-Meadow-Lake-Tribal-Council-Partnership-Agrees-to-Sell-Microsoft-626000-Tonnes-of-Carbon-Removal-Credits))
-- **2026-04-19** — Merged a duplicate entry: Carbon Alpha
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as BECCS, division, 🟢 Active ([source](https://www.businesswire.com/news/home/20260304605629/en/Svante-Acquires-Carbon-Dioxide-Removal-Project-Developer-Carbon-Alpha-Corp.))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.carbonalpha.com/northstar))
-- **2026-04-19** — Added to the directory ([source](https://www.gasworld.com/story/microsoft-signs-15-year-beccs-credit-deal-in-canada/2244832.article/))
+### The entry
+
+- **2026-11-28:** LinkedIn link removed: it led to the page of its partner Carbon Alpha; the size class read from it is removed with it
+- **2026-11-28:** Method set to Biomass power and heat with CCS ([source](https://www.carbonalpha.com/northstar))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Carbon Alpha
+- **2026-04-19:** Now listed as division of a larger company ([source](https://www.businesswire.com/news/home/20260304605629/en/Svante-Acquires-Carbon-Dioxide-Removal-Project-Developer-Carbon-Alpha-Corp.))
+- **2026-04-19:** Classified as BECCS, supplier ([source](https://www.carbonalpha.com/northstar))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory ([source](https://www.gasworld.com/story/microsoft-signs-15-year-beccs-credit-deal-in-canada/2244832.article/))
+
+### News that name the company
+
+- **2026-08-29:** North Star CCS: A New Chapter for Carbon ([source](https://www.linkedin.com/company/carbon-alpha/#post-7d83a9f1a71e))
+- **2026-08-14:** North Star CCS: A New Chapter for Carbon Alpha: Joining Forces with Svante! We are thrilled to ... ([source](https://www.linkedin.com/company/carbon-alpha/#post-529edf72eeb8))
 
 ---
 

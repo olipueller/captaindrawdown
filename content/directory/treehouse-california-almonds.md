@@ -5,7 +5,7 @@ type: "directory"
 description: "Almond shells from Treehouse's hulling and shelling operations go to a Sitos Group pyrolysis plant in Delano, CA, which turns them into biochar that is blended with compost for California farms."
 url: "/directory/treehouse-california-almonds/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Treehouse California Almonds: biochar equipment and inputs, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.treehousealmonds.com"
@@ -20,7 +20,7 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.treehousealmonds.com" target="_blank" rel="noopener">https://www.treehousealmonds.com</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 
 ## About
@@ -33,11 +33,12 @@ Treehouse California Almonds is a California almond grower, processor and suppli
 
 ## History
 
-- **2026-11-28** — Method set to Other ([source](https://www.treehousealmonds.com))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://igrownews.com/sitos-group-latest-news/))
-- **2026-11-16** — Classified as Biochar, side business, 🟡 Moderate ([source](https://igrownews.com/treehouse-california-almonds-sitos-group-partner-on-9m-biochar-production-facility/))
-- **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/sitos-group/))
+### The entry
+
+- **2026-11-28:** Method set to Other ([source](https://www.treehousealmonds.com))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as Biochar, side business ([source](https://igrownews.com/treehouse-california-almonds-sitos-group-partner-on-9m-biochar-production-facility/))
+- **2026-11-16:** Added to the directory ([source](https://www.linkedin.com/company/sitos-group/))
 
 ---
 

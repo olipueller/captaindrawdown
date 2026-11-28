@@ -2,10 +2,10 @@
 title: "Climate Cleanup Foundation"
 layout: "single"
 type: "directory"
-description: "Develops the ONCRA open accounting framework and certification protocols for nature-based carbon removal (construction-stored carbon in biobased building materials, ocean-stored carbon, land/rock)…"
+description: "Amsterdam non-profit that develops measurement methods, certification, markets and policy for nature-based carbon removal, including carbon stored in biobased buildings."
 url: "/directory/climate-cleanup-foundation/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Climate Cleanup Foundation: carbon removal services across pathways, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://climatecleanup.org"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/climatecleanup/"
 company_country: "Netherlands"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Its work on carbon stored in biobased buildings is the part counted here as durable removal. Its soil, agroforestry and coastal ecosystem work is nature-based storage that is not durable in this sense.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
@@ -23,14 +25,14 @@ company_country: "Netherlands"
   <tr><th>Website</th><td><a href="https://climatecleanup.org" target="_blank" rel="noopener">https://climatecleanup.org</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/climatecleanup/" target="_blank" rel="noopener">climatecleanup</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-04)</small><br><small>Rests on a post dated 2026-11-04 on its website and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/oncra/">Oncra</a><br><small>Entries that belong together (foundation and its framework); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/oncra/">Oncra</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
 
-Climate Cleanup Foundation is an Amsterdam-based non-profit (founded 2018) that develops accounting methodologies and certification protocols for nature-based carbon removal, most notably the ONCRA (Open Natural Carbon Removal Accounting) framework covering construction-stored carbon, ocean-stored carbon, and land-based removals. Removal certificates issued under ONCRA are sold via onsets.org, and the foundation partners with actors like ASN Bank, Built by Nature, and Ballast Nedam Development. It is a CDR ecosystem player (methodology/MRV/registry-style) rather than a physical remover.
+Climate Cleanup is an Amsterdam-based non-profit that develops methods, certification, finance and policy for nature-based carbon removal across land, ocean, rock and construction. It developed a method to measure the carbon stored in buildings made from wood, bamboo, hemp or straw, and 24 such buildings are listed in the Oncra registry. Oncra, its accounting and certification system for nature-based removal, began at Climate Cleanup and is now an independent steward-owned company. Climate Cleanup is advisory partner in the ABC Interreg Europe project (2025 to 2029) led by the Province of Gelderland and runs an early-stage Sargassum sinking pilot in Mexico with Oceanus International.
 
 ![Climate Cleanup Foundation website](/screenshots/climate-cleanup-foundation.png)
 
@@ -38,14 +40,19 @@ Climate Cleanup Foundation is an Amsterdam-based non-profit (founded 2018) that 
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://climatecleanup.org))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Registry and standard ([source](https://climatecleanup.org))
-- **2026-09-18** — News: Climate Cleanup Foundation: Met koolstofcertificaten kunnen overheden effectief beleid voeren. We… ([source](https://www.linkedin.com/company/climatecleanup/#post-f13c00b0b584))
-- **2026-07-23** — News: Climate Cleanup Foundation: New scientific report just dropped: State of Carbon Dioxide Removal… ([source](https://www.linkedin.com/company/climatecleanup/#post-713baa6a40f0))
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://climatecleanup.org/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://climatecleanup.org))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Registry and standard ([source](https://climatecleanup.org))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://climatecleanup.org/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-09-18:** Climate Cleanup Foundation: Met koolstofcertificaten kunnen overheden effectief beleid voeren. We ... ([source](https://www.linkedin.com/company/climatecleanup/#post-f13c00b0b584))
+- **2026-07-23:** Climate Cleanup Foundation: New scientific report just dropped: State of Carbon Dioxide Removal ... ([source](https://www.linkedin.com/company/climatecleanup/#post-713baa6a40f0))
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "Advance-market-commitment buyers' club / aggregator that purchases and retires certified durable CDRs on behalf of corporate member buyers across multiple pathways."
 url: "/directory/nextgen-cdr/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "NextGen CDR: carbon removal services across pathways, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://nextgencdr.com/"
@@ -23,8 +23,8 @@ company_country: "Switzerland"
   <tr><th>Website</th><td><a href="https://nextgencdr.com/" target="_blank" rel="noopener">https://nextgencdr.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nextgencdr/" target="_blank" rel="noopener">nextgencdr</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-19)</small><br><small>Rests on a public mention on 2026-09-19. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -37,16 +37,13 @@ NextGen CDR is a buyers' club and advance-market-commitment facility jointly est
 
 ## History
 
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Finance and investment ([source](https://nextgencdr.com/))
-- **2026-09-19** — News: Exomad Green: Agreement secured with Carbonfuture . When we partnered in mid-2023, Carbonfuture… ([source](https://www.linkedin.com/company/exomadgreen/#post-37e0b8c705a7))
-- **2026-08-21** — News: Corporate demand does not translate into project deployment automatically. Companies need credible ([source](https://www.linkedin.com/feed/update/urn:li:share:7496158307972390912/))
-- **2026-07-15** — Status Moderate → Active
-- **2026-07-01** — News: Carbon Business Council: London Climate Action Week 2026 was a marquee event for the global carbon… ([source](https://www.linkedin.com/feed/update/urn:li:share:7477764172060139520/))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.nextgencdr.com/))
-- **2026-04-18** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.nextgencdr.com/))
-- **2026-04-18** — Added to the directory ([source](https://nextgencdr.com/))
+### The entry
+
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Finance and investment ([source](https://nextgencdr.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Enabling Tech, enabling company ([source](https://www.nextgencdr.com/))
+- **2026-04-18:** Added to the directory ([source](https://nextgencdr.com/))
 
 ---
 

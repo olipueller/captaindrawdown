@@ -2,10 +2,10 @@
 title: "Pannonia Bio"
 layout: "single"
 type: "directory"
-description: "Captures biogenic CO2 from grain fermentation and anaerobic digestion at the biorefinery; CO2 will be compressed and piped to onshore saline aquifer wells in the Pannonian Basin via sister company…"
+description: "Hungarian grain biorefinery making bioethanol and feed that is developing capture and saline aquifer storage of the CO2 from its fermentation."
 url: "/directory/pannonia-bio/"
 pathway: "BECCS"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Pannonia Bio: BECCS as a side business, Hungary | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.pannoniabio.com/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/pannonia-bio-zrt/"
 company_country: "Hungary"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the planned capture of biogenic fermentation and digestion CO2 and its geological storage via Danube Carbon Storage would count as durable removal. The bioethanol, biomethane, feed and food products, which make up the main business, are not removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
@@ -22,14 +24,14 @@ company_country: "Hungary"
   <tr><th>Website</th><td><a href="https://www.pannoniabio.com/" target="_blank" rel="noopener">https://www.pannoniabio.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/pannonia-bio-zrt/" target="_blank" rel="noopener">pannonia-bio-zrt</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/danube-carbon-storage/">Danube Carbon Storage</a><br><small>Entries that belong together (sister companies, one project); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/danube-carbon-storage/">Danube Carbon Storage</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Pannonia Bio is Europe's largest single-site grain biorefinery in Dunaföldvár, Hungary, processing grain sourced from Hungarian farmers and employing nearly 400 people, producing bioethanol, biomethane, animal feed, protein concentrates and corn oil. Together with sister company Danube Carbon Storage (backed by parent ClonBio Group and EMOV Limited), it is developing a full-chain BECCS project in Central Hungary that will capture more than 500,000 tonnes of biogenic CO₂ per year from Pannonia Bio's fermentation and anaerobic digestion processes and permanently store it in a saline aquifer in the Pannonian Basin. The biorefinery is the primary business; the CDR activity is an adjacent add-on through a related SPV.
+Pannonia Bio runs a grain biorefinery in Dunaföldvár, Hungary, that turns corn and barley into bioethanol, biomethane, animal feed, food ingredients, corn oil and fertiliser. It is part of the ClonBio Group. Together with sister company Danube Carbon Storage, it is developing a project to capture biogenic CO2 from its fermentation and anaerobic digestion processes and store it in a saline aquifer in the Pannonian Basin. No CO2 is stored yet according to the sources.
 
 ![Pannonia Bio website](/screenshots/pannonia-bio.png)
 
@@ -37,12 +39,13 @@ Pannonia Bio is Europe's largest single-site grain biorefinery in Dunaföldvár,
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://www.pannoniabio.com/))
-- **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://danubecarbon.com/about-us))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://danubeenergy.com/danube-removals/))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://carbon-pulse.com/206719/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Fermentation CO2 with storage ([source](https://www.pannoniabio.com/))
+- **2026-11-28:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://danubecarbon.com/about-us))
+- **2026-04-19:** Classified as BECCS, supplier ([source](https://carbon-pulse.com/206719/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

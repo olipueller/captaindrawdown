@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolyzes agricultural waste into biochar and applies it to soil, with sensor-based MRV tracking H/C and O/C ratios and soil monitoring to validate durable carbon storage."
 url: "/directory/tupana/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Tupana: biochar company, Brazil | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.tupana.earth/"
@@ -22,8 +22,8 @@ company_country: "Brazil"
   <tr><th>Website</th><td><a href="https://www.tupana.earth/" target="_blank" rel="noopener">https://www.tupana.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/tupana-earth/" target="_blank" rel="noopener">tupana-earth</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-15)</small><br><small>Rests on a public mention on 2026-09-15. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,13 +36,18 @@ Tupana (Tupana RGN) is a Brazilian climate-tech startup producing biochar from a
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.tupana.earth/))
-- **2026-11-28** — Method set to Biochar production ([source](https://www.tupana.earth/))
-- **2026-10-15** — Status Moderate → Active
-- **2026-09-15** — News: Tupana: Tupana RGN and BlueLayer are partnering to scale high-integrity industrial biochar carbon… ([source](https://www.linkedin.com/company/tupana-earth/#post-85daa4504bd9))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.tupana.earth/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.tupana.earth/))
+- **2026-11-28:** Method set to Biochar production ([source](https://www.tupana.earth/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.tupana.earth/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-09-15:** Tupana: Tupana RGN and BlueLayer are partnering to scale high-integrity industrial biochar carbon ... ([source](https://www.linkedin.com/company/tupana-earth/#post-85daa4504bd9))
 
 ---
 

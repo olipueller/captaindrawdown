@@ -5,7 +5,7 @@ type: "directory"
 description: "Oraquel builds modular, solar-powered Hi-DAC reactors that capture CO2 via patented replaceable sorbent filters containing a mix of eight natural absorbent/adsorbent substances."
 url: "/directory/oraquel/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Oraquel: direct air capture company, Poland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.oraquel.com/"
@@ -20,7 +20,7 @@ company_country: "Poland"
   <tr><th>Country</th><td>Poland</td></tr>
   <tr><th>Website</th><td><a href="https://www.oraquel.com/" target="_blank" rel="noopener">https://www.oraquel.com/</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-03-01)</small><br><small>Rests on a dated post on its website of 2026-03-01. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -33,15 +33,12 @@ Oraquel S.A. is a Warsaw-based direct air capture developer that designs modular
 
 ## History
 
-- **2026-11-28** — Status: Suspect → Active. Rests on a dated post on its website of 2026-03-01.
-- **2026-11-28** — Method set to Solid sorbent ([source](https://www.oraquel.com/))
-- **2026-09-15** — Status Moderate → Suspect ([source](https://www.oraquel.com/de/how-many-liters-of-water-are-there-in-the-world-de))
-- **2026-05-01** — Status Active → Moderate ([source](https://www.oraquel.com/de/how-many-liters-of-water-are-there-in-the-world-de))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://esgnews.com/poland-to-launch-first-direct-air-capture-facility-in-kielce/))
-- **2026-04-19** — Status Active → Moderate ([source](https://www.oraquel.com/de/how-many-liters-of-water-are-there-in-the-world-de))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://carbonherald.com/poland-to-introduce-its-first-direct-air-capture-pilot/))
-- **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.oraquel.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Solid sorbent ([source](https://www.oraquel.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Suspect → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as DAC, supplier ([source](https://www.oraquel.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

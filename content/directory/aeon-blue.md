@@ -2,10 +2,10 @@
 title: "Aeon Blue"
 layout: "single"
 type: "directory"
-description: "A saltwater electrolyzer makes a capture solution that pulls CO2 from air through a pH swing; some of the CO2 is turned into e-fuel and some is injected into the Horton Group formation for permanent…"
+description: "A saltwater electrolyzer makes a capture solution that pulls CO2 from air through a pH swing; some of the CO2 is turned into e-fuel and some is injected into the Horton Group formation for permanent storage."
 url: "/directory/aeon-blue/"
 pathway: "DAC"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Aeon Blue: direct air capture company, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.aeonbluetechnologies.com/"
@@ -22,7 +22,7 @@ company_country: "Canada"
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.aeonbluetechnologies.com/" target="_blank" rel="noopener">https://www.aeonbluetechnologies.com/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
@@ -33,17 +33,15 @@ Aeon Blue is an early-stage startup in Sydney, Nova Scotia, founded in 2018 by s
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — LinkedIn link removed: it led to the page of a software firm of the same name; the size class read from it is removed with it
-- **2026-11-28** — Method set to Electrochemical ([source](https://www.aeonbluetechnologies.com/))
-- **2026-11-16** — Status Moderate → Active ([source](https://green.simpliflying.com/p/aeon-blue-canadian-sibling-duo-saf-efuels))
-- **2026-11-16** — Classified as DAC, supplier, 🟡 Moderate ([source](https://puro.earth/cdr-credit-suppliers/facilities/aeon-blue-cape-breton-project/))
-- **2026-11-16** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.aeonbluetechnologies.com/))
-- **2026-11-16** — Reactivated: website reachable again
-- **2026-04-19** — Deactivated: website unreachable
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.aeonbluetechnologies.com/))
-- **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.aeonbluetechnologies.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** LinkedIn link removed: it led to the page of a software firm of the same name; the size class read from it is removed with it
+- **2026-11-28:** Method set to Electrochemical ([source](https://www.aeonbluetechnologies.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Reactivated: website answers again
+- **2026-04-19:** Deactivated: website did not answer
+- **2026-04-19:** Classified as DAC, supplier ([source](https://www.aeonbluetechnologies.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

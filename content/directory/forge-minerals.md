@@ -2,10 +2,10 @@
 title: "Forge Minerals"
 layout: "single"
 type: "directory"
-description: "Low-energy continuous reactor that converts waste CO2 into high-purity carbonate minerals (starting with magnesium carbonate) for use in flame retardants, pharmaceuticals, and supplements…"
+description: "Low-energy continuous reactor that converts waste CO2 into high-purity carbonate minerals (starting with magnesium carbonate) for use in flame retardants, pharmaceuticals, and supplements, permanently locking CO2 into stable mineral form."
 url: "/directory/forge-minerals/"
 pathway: "Mineralization"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Forge Minerals: mineralization company, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://forgeminerals.com/"
@@ -24,8 +24,8 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://forgeminerals.com/" target="_blank" rel="noopener">https://forgeminerals.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/forge-minerals/" target="_blank" rel="noopener">forge-minerals</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-30)</small><br><small>Rests on a public mention on 2026-08-30. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
@@ -38,17 +38,18 @@ Forge Minerals is an Edinburgh-based deep-tech startup incorporated in June 2024
 
 ## History
 
-- **2026-11-28** — Method set to Mineral carbonation process ([source](https://forgeminerals.com/))
-- **2026-08-30** — News: Forge Minerals: We’ve closed our pre-seed round and are getting straight back to work. Our focus… ([source](https://www.linkedin.com/company/forge-minerals/#post-65c0087eb0f7))
-- **2026-08-01** — News: Forge Minerals Limited: We’ve just closed a £1m pre-seed round, co-led by Sustainable Ventures and… ([source](https://www.linkedin.com/company/forge-minerals/#post-a5f2647129ee))
-- **2026-07-25** — News: Forge Minerals: We’ve just closed a £1m pre-seed round, co-led by Sustainable Ventures and The… ([source](https://www.linkedin.com/company/forge-minerals/#post-70ae841e146a))
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.scottish-enterprise-mediacentre.com/news/forge-minerals-completes-gbp-1m-pre-seed-funding-round-and-opens-first-laboratory-in-edinburgh))
-- **2026-04-19** — Merged a duplicate entry: Forge Minerals Limited
-- **2026-04-19** — Classified as Mineralization, review needed, 🟢 Active ([source](https://forgeminerals.com))
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://forgeminerals.com))
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://forgeminerals.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Mineral carbonation process ([source](https://forgeminerals.com/))
+- **2026-04-19:** Merged with a duplicate entry: Forge Minerals Limited
+- **2026-04-19:** Classified as Mineralization, supplier ([source](https://forgeminerals.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-30:** Forge Minerals: We’ve closed our pre-seed round and are getting straight back to work. Our focus ... ([source](https://www.linkedin.com/company/forge-minerals/#post-65c0087eb0f7))
+- **2026-08-01:** Forge Minerals Limited: We’ve just closed a £1m pre-seed round, co-led by Sustainable Ventures and ... ([source](https://www.linkedin.com/company/forge-minerals/#post-a5f2647129ee))
+- **2026-07-25:** Forge Minerals: We’ve just closed a £1m pre-seed round, co-led by Sustainable Ventures and The ... ([source](https://www.linkedin.com/company/forge-minerals/#post-70ae841e146a))
 
 ---
 

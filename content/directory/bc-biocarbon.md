@@ -5,7 +5,7 @@ type: "directory"
 description: "Continuous-feed pyrolysis/gasification of forest and wood waste to produce biochar, biocoal, and bio-liquids, issuing Puro.earth-verified biochar CORCs."
 url: "/directory/bc-biocarbon/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "BC Biocarbon: biochar company, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.bcbiocarbon.com/"
@@ -22,8 +22,8 @@ company_country: "Canada"
   <tr><th>Website</th><td><a href="https://www.bcbiocarbon.com/" target="_blank" rel="noopener">https://www.bcbiocarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bc-biocarbon/" target="_blank" rel="noopener">bc-biocarbon</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2029-05-06 (registry read 2026-11-16) and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2029-05-06)</small></td></tr>
 </table>
 
@@ -48,14 +48,16 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.bcbiocarbon.com/))
-- **2026-11-05** — News: BC Biocarbon: We're thrilled to announce BC Biocarbon 's second Puro.earth CORC issuance from our… ([source](https://www.linkedin.com/company/bc-biocarbon/#post-b026aca78ae0))
-- **2026-10-29** — News: 350solutions: We're thrilled to announce BC Biocarbon 's second Puro.earth CORC issuance from our… ([source](https://www.linkedin.com/company/350solutions/#post-29b0bc4c75d4))
-- **2026-10-05** — News: BC Biocarbon: We're thrilled to announce BC Biocarbon 's second Puro.earth CORC issuance from our… ([source](https://www.linkedin.com/company/bc-biocarbon/#post-370bab9aadfa))
-- **2026-09-28** — News: 350solutions: We're thrilled to announce BC Biocarbon 's second Puro.earth CORC issuance from our… ([source](https://www.linkedin.com/company/350solutions/#post-c07f7c45aff0))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.bcbiocarbon.com/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.bcbiocarbon.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.bcbiocarbon.com/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.bcbiocarbon.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-05:** BC Biocarbon: We're thrilled to announce BC Biocarbon 's second Puro.earth CORC issuance from our ... ([source](https://www.linkedin.com/company/bc-biocarbon/#post-b026aca78ae0))
+- **2026-10-29:** 350solutions: We're thrilled to announce BC Biocarbon 's second Puro.earth CORC issuance from our ... ([source](https://www.linkedin.com/company/350solutions/#post-29b0bc4c75d4))
 
 ---
 

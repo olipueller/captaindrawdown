@@ -2,10 +2,10 @@
 title: "GreenChar Climate Solutions"
 layout: "single"
 type: "directory"
-description: "Biochar project developer and aggregator that partners with pyrolysis producers across China and Southeast Asia to convert agricultural/organic waste into biochar and generate certified carbon…"
+description: "Biochar project developer and aggregator that partners with pyrolysis producers across China and Southeast Asia to convert agricultural/organic waste into biochar and generate certified carbon removal credits under Puro.Earth, Verra, Isometric, EBC, and CSI standards."
 url: "/directory/greenchar-climate-solutions/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "GreenChar Climate Solutions: biochar services, Singapore | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.greenchar.co/"
@@ -22,8 +22,8 @@ company_country: "Singapore"
   <tr><th>Website</th><td><a href="https://www.greenchar.co/" target="_blank" rel="noopener">https://www.greenchar.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/greenchar-climate-solutions/" target="_blank" rel="noopener">greenchar-climate-solutions</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-20)</small><br><small>Rests on a public mention on 2026-11-20 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 
 ## About
@@ -36,25 +36,20 @@ GreenChar Climate Solutions is a Singapore-based startup that serves as a link b
 
 ## History
 
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Services and field building)
-- **2026-11-28** — Method changed from Biochar production to Services and field building; Role is now enabling ([source](https://www.greenchar.co/about-us))
-- **2026-11-28** — Method set to Biochar production ([source](https://www.greenchar.co/))
-- **2026-11-20** — News: GreenChar Climate Solutions: Isometric has signed its first project developers in China, providing... ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-304decc0732f))
-- **2026-09-17** — News: GreenChar Climate Solutions: Isometric has signed its first project developers in China, providing… ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-f29efe144e74))
-- **2026-08-25** — News: DeCarbon Technology: Isometric has signed its first project developers in China, providing the… ([source](https://www.linkedin.com/company/decarbon-tech/#post-fb194392fed1))
-- **2026-08-15** — Status Moderate → Active ([source](https://tracxn.com/d/legal-entities/singapore/greenchar-climate-solutions-pte.ltd./__GK5flpzvhSJIfr0oru3OW-MTGMyW3sAXY4w8XaDmvNc))
-- **2026-08-10** — News: GreenChar Climate Solutions: China's first biochar carbon removal project validated under Carbon… ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-b13dd57eebd4))
-- **2026-08-10** — News: GreenChar Climate Solutions: Isometric has signed its first project developers in China, providing… ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-fb194392fed1))
-- **2026-08-10** — News: GreenChar Climate Solutions: We’re proud to see Tongao Greenchar recognised as one of Isometric’s… ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-591466e95fa3))
-- **2026-08-10** — News: DeCarbon Tech: Isometric has signed its first project developers in China, providing the… ([source](https://www.linkedin.com/company/decarbon-tech/#post-647d1f3027df))
-- **2026-08-05** — News: Ocean pHix: Isometric has signed its first project developers in China, providing the high-quality… ([source](https://www.linkedin.com/company/exponential-hq/#post-534c1e6db434))
-- **2026-07-27** — News: GreenChar Climate Solutions: China's first biochar carbon removal project validated under Carbon… ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-51d28db30fe8))
-- **2026-05-01** — Status Active → Moderate ([source](https://tracxn.com/d/legal-entities/singapore/greenchar-climate-solutions-pte.ltd./__GK5flpzvhSJIfr0oru3OW-MTGMyW3sAXY4w8XaDmvNc))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.greenchar.co/about-us))
-- **2026-04-19** — Status Active → Moderate ([source](https://tracxn.com/d/legal-entities/singapore/greenchar-climate-solutions-pte.ltd./__GK5flpzvhSJIfr0oru3OW-MTGMyW3sAXY4w8XaDmvNc))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.greenchar.co/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.greenchar.co/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Services and field building)
+- **2026-11-28:** Method changed from Biochar production to Services and field building; Role is now enabling ([source](https://www.greenchar.co/about-us))
+- **2026-11-28:** Method set to Biochar production ([source](https://www.greenchar.co/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.greenchar.co/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-20:** GreenChar Climate Solutions: Isometric has signed its first project developers in China, providing ... ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-304decc0732f))
+- **2026-08-10:** GreenChar Climate Solutions: China's first biochar carbon removal project validated under Carbon ... ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-b13dd57eebd4))
+- **2026-08-10:** GreenChar Climate Solutions: We’re proud to see Tongao Greenchar recognised as one of Isometric’s ... ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-591466e95fa3))
 
 ---
 

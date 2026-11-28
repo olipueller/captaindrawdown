@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolysis of forestry and industrial wood residues into biocarbon plus renewable energy, using carbonauten's modular carbonization reactors at a single pilot plant in Eberswalde."
 url: "/directory/climatecarbon/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "ClimateCarbon: biochar division, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.climatecarbon.de/"
@@ -20,8 +20,8 @@ company_country: "Germany"
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.climatecarbon.de/" target="_blank" rel="noopener">https://www.climatecarbon.de/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/carbonauten/">Carbonauten</a><br><small>Entries that belong together (one plant claimed by two); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>division of a larger company</td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/carbonauten/">Carbonauten</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a division of a larger company</td></tr>
 </table>
 
 ## About
@@ -34,14 +34,13 @@ ClimateCarbon Eberswalde GmbH & Co. KG is a dedicated biochar subsidiary/SPV of 
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The…
-- **2026-11-28** — Method set to Biochar production ([source](https://www.climatecarbon.de/))
-- **2026-05-01** — Status Suspect → Likely Dead ([source](https://www.climatecarbon.de/))
-- **2026-04-19** — Classified as Biochar, division, 🟠 Suspect ([source](https://www.climatecarbon.de/ueber-uns/))
-- **2026-04-19** — Status Moderate → Likely Dead ([source](https://www.climatecarbon.de/))
-- **2026-04-19** — Classified as Biochar, division, 🟡 Moderate ([source](https://www.climatecarbon.de/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.climatecarbon.de/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.climatecarbon.de/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as division of a larger company ([source](https://www.climatecarbon.de/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.climatecarbon.de/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

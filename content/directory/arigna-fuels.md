@@ -2,10 +2,10 @@
 title: "Arigna Fuels"
 layout: "single"
 type: "directory"
-description: "Operates a ~70,000 tpa pyrolysis plant in Co. Roscommon producing biochar from biomass feedstocks, used both as soil amendment/carbon sequestration and as input to their Harvest Flame renewable solid…"
+description: "Operates a ~70,000 tpa pyrolysis plant in Co."
 url: "/directory/arigna-fuels/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Arigna Fuels: biochar as a side business, Ireland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://arignafuels.ie/"
@@ -22,7 +22,7 @@ company_country: "Ireland"
   <tr><th>Country</th><td>Ireland</td></tr>
   <tr><th>Website</th><td><a href="https://arignafuels.ie/" target="_blank" rel="noopener">https://arignafuels.ie/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
@@ -35,15 +35,13 @@ Arigna Fuels is a fifth-generation Irish family-run solid fuel manufacturer (par
 
 ## History
 
-- **2026-11-28** — Status: Suspect → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Method set to Biochar production ([source](https://arignafuels.ie/))
-- **2026-05-22** — Status Moderate → Suspect ([source](https://www.boyletoday.com/e800k-investment-fuels-green-transition-at-arigna-group/))
-- **2026-05-01** — Status Active → Moderate ([source](https://www.boyletoday.com/e800k-investment-fuels-green-transition-at-arigna-group/))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://arignafuels.ie/biochar/))
-- **2026-04-19** — Status Active → Moderate ([source](https://www.boyletoday.com/e800k-investment-fuels-green-transition-at-arigna-group/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://arigna-group.com/transitioning-from-black-to-green/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://arignafuels.ie/biochar/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://arignafuels.ie/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Suspect → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://arignafuels.ie/biochar/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://arignafuels.ie/biochar/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

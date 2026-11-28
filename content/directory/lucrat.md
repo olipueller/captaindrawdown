@@ -5,7 +5,7 @@ type: "directory"
 description: "Makes and sells EBC-certified biochar products, mainly as additives for biogas plants and for construction materials, and earns carbon sink certificates for the stored biochar."
 url: "/directory/lucrat/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Lucrat: biochar company, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.lucrat.de/"
@@ -22,8 +22,8 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://www.lucrat.de/" target="_blank" rel="noopener">https://www.lucrat.de/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/lucrat/" target="_blank" rel="noopener">lucrat</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -34,19 +34,14 @@ LUCRAT GmbH is a small biochar company in Steinfurt, North Rhine-Westphalia, Ger
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Biochar production ([source](https://biochar-zero.com/company/lucrat-gmbh/))
-- **2026-11-28** — Method set to Biochar products ([source](https://www.lucrat.de/))
-- **2026-11-16** — Status Moderate → Likely Dead ([source](https://below2.earth/projects/biochar/))
-- **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://biochar-zero.com/company/lucrat-gmbh/))
-- **2026-11-16** — Reactivated: website reachable again
-- **2026-04-19** — Deactivated: website unreachable
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.lucrat.de/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.topagrar.com/energie/news/carboferro-fur-biogasanlagen-pflanzenkohle-und-eisen-als-innovation-20015817.html))
-- **2026-04-19** — Status Moderate → Likely Dead ([source](https://below2.earth/projects/biochar/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://de.linkedin.com/company/lucrat))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://biochar-zero.com/company/lucrat-gmbh/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://biochar-zero.com/company/lucrat-gmbh/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Reactivated: website answers again
+- **2026-04-19:** Deactivated: website did not answer
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://biochar-zero.com/company/lucrat-gmbh/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

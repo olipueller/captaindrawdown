@@ -2,10 +2,10 @@
 title: "Heartyculture Natural Products"
 layout: "single"
 type: "directory"
-description: "Operates artisan biochar production sites in Indian villages, pyrolyzing crop residues (e.g."
+description: "Produces biochar from crop residues in artisan kilns in Indian villages and applies it to farmland, selling certified removal credits with partner Circonomy."
 url: "/directory/heartyculture-natural-products/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Heartyculture Natural Products: biochar as a side business, India | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://biochar.heartyculture.com/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/heartyculture-biochar/"
 company_country: "India"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar division counts as durable carbon removal here. The company's wellness products and nursery business are not removal activities.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -22,13 +24,13 @@ company_country: "India"
   <tr><th>Website</th><td><a href="https://biochar.heartyculture.com/" target="_blank" rel="noopener">https://biochar.heartyculture.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/heartyculture-biochar/" target="_blank" rel="noopener">heartyculture-biochar</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Heartyculture Natural Products LLP is an Indian wellness brand offering natural products for everyday health alongside a 100-acre nursery providing horticulture solutions across India. Its biochar arm runs an artisan biochar CDR program in partnership with Circonomy, where Heartyculture handles logistics for biochar production and application while Circonomy manages monitoring and credit monetization, with 5 artisan production sites implemented across 3 states following Global Artisan C-Sinks guidelines from Carbon Standards International AG. CDR is an adjacent activity to its main wellness/nursery business.
+Heartyculture Natural Products is an Indian company with a wellness products and nursery business, and it runs a biochar division that produces biochar from farm residue in small artisan kilns operated by rural entrepreneurs and farmers. The biochar is applied to farmland near where it is made, and production is tracked through digital monitoring and certified by Carbon Standards International under its Global Artisan C-Sink guidelines. Heartyculture handles logistics for production and application at five artisan sites across three Indian states, while its partner Circonomy manages monitoring and credit sales. The website reports field trials with 460 farmers in eight districts and a biochar project at its Kanha Shanti Vanam campus.
 
 ![Heartyculture Natural Products website](/screenshots/heartyculture-natural-products.png)
 
@@ -36,15 +38,14 @@ Heartyculture Natural Products LLP is an Indian wellness brand offering natural 
 
 ## History
 
-- **2026-11-28** — Back on the published directory, confirmed on 2026-11-28: the company's own website carries its name ([source](https://biochar.heartyculture.com/))
-- **2026-11-28** — Taken off the published directory until confirmed: no website of its own that carries its name, no registry entry
-- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://biochar.heartyculture.com/))
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://biochar.heartyculture.com/terms))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://biochar.heartyculture.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Method set to Smallholder kiln projects ([source](https://biochar.heartyculture.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://biochar.heartyculture.com/terms))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://biochar.heartyculture.com/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

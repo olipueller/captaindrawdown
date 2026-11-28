@@ -2,10 +2,10 @@
 title: "Green Sequest"
 layout: "single"
 type: "directory"
-description: "Develops ex-situ Enhanced Rock Weathering using crushed antigorite serpentinite, accelerated via thermoactivation and organic salts, applied on soils as a dual-use mineral fertilizer and CO2 removal…"
+description: "Develops ex-situ Enhanced Rock Weathering using crushed antigorite serpentinite, accelerated via thermoactivation and organic salts, applied on soils as a dual-use mineral fertilizer and CO2 removal product."
 url: "/directory/green-sequest/"
 pathway: "Enhanced Weathering"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Green Sequest: enhanced weathering company, Poland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://greensequest.earth/"
@@ -23,8 +23,8 @@ company_country: "Poland"
   <tr><th>Website</th><td><a href="https://greensequest.earth/" target="_blank" rel="noopener">https://greensequest.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/green-sequest/" target="_blank" rel="noopener">green-sequest</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-08)</small><br><small>Rests on a public mention on 2026-08-08. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,17 +37,17 @@ Green Sequest is a Polish startup founded in 2022 and based in Nasławice that f
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → Active. Rests on a public mention on 2026-08-08.
-- **2026-11-28** — Method set to Cropland rock application ([source](https://greensequest.earth/))
-- **2026-11-15** — Status Active → Likely Dead ([source](https://tracxn.com/d/companies/green-sequest/__j85wWBPUkutZ7oIZFBXnL4ocO8YTwmnBSBG5q9iYZPY))
-- **2026-08-08** — News: Green Sequest: Na placu budowy instalacji do produkcji grysików do chemii budowlanej Fill Green… ([source](https://www.linkedin.com/company/green-sequest/#post-d2f5ceccb502))
-- **2026-07-15** — Status Likely Dead → Active ([source](https://tracxn.com/d/companies/green-sequest/__j85wWBPUkutZ7oIZFBXnL4ocO8YTwmnBSBG5q9iYZPY))
-- **2026-06-26** — News: Wiemy jak usunąć CO2 z powietrza. Wykorzystamy do tego skały – Adrian Podgórny (Green Sequest) ([source](https://mamstartup.pl/wiemy-jak-usunac-co2-z-powietrza-wykorzystamy-do-tego-skaly-adrian-podgorny-green-sequest/))
-- **2026-05-01** — Status Moderate → Likely Dead ([source](https://tracxn.com/d/companies/green-sequest/__j85wWBPUkutZ7oIZFBXnL4ocO8YTwmnBSBG5q9iYZPY))
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟡 Moderate ([source](https://greensequest.earth/))
-- **2026-04-19** — Status Moderate → Likely Dead ([source](https://tracxn.com/d/companies/green-sequest/__j85wWBPUkutZ7oIZFBXnL4ocO8YTwmnBSBG5q9iYZPY))
-- **2026-04-18** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://greensequest.earth/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Cropland rock application ([source](https://greensequest.earth/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Enhanced Weathering, supplier ([source](https://greensequest.earth/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-08:** Green Sequest: Na placu budowy instalacji do produkcji grysików do chemii budowlanej Fill Green ... ([source](https://www.linkedin.com/company/green-sequest/#post-d2f5ceccb502))
+- **2026-06-26:** Wiemy jak usunąć CO2 z powietrza. Wykorzystamy do tego skały – Adrian Podgórny (Green Sequest) ([source](https://mamstartup.pl/wiemy-jak-usunac-co2-z-powietrza-wykorzystamy-do-tego-skaly-adrian-podgorny-green-sequest/))
 
 ---
 

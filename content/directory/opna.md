@@ -33,15 +33,16 @@ Opna is a UK-based climate finance platform founded in 2022 by Shilpika Gautam t
 
 ## History
 
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Marked as closed: Opna broadened its scope in 2025 toward power and data-centre infrastructure; by its June 2026 World Economic Forum… ([source](https://opna.earth))
-- **2026-11-28** — Method set to Finance and investment ([source](https://opna.earth))
-- **2026-10-15** — Status Moderate → Active
-- **2026-04-19** — Merged a duplicate entry: SALT Global Tech
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://opna.earth/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Marked as closed: Opna broadened its scope in 2025 toward power and data-centre infrastructure; by its June 2026 World Economic Forum Technology Pioneer announcement, the company described itself only as market … ([source](https://opna.earth))
+- **2026-11-28:** Method set to Finance and investment ([source](https://opna.earth))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: SALT Global Tech
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://opna.earth/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

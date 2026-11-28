@@ -2,10 +2,10 @@
 title: "Rockburst Technologies"
 layout: "single"
 type: "directory"
-description: "Uses pressurized/transcritical CO₂ to fracture mining ore from within, cutting comminution energy while mineralizing CO₂ into tailings as stable carbonates."
+description: "Develops a patented CO₂-based rock fracturing process that frees critical minerals with less grinding and can mineralize CO₂ in ultramafic ores and tailings."
 url: "/directory/rockburst-technologies/"
 pathway: "Mineralization"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Rockburst Technologies: mineralization company, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.rockburst.tech/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/rockburst-technologies/"
 company_country: "Canada"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only CO₂ that ends up bound as carbonate minerals in reactive ores and tailings would count as durable removal, and the sources give no measured or certified amount or the origin of that CO₂. The core business, mineral liberation using CO₂ as a recycled working fluid, is not carbon removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
@@ -22,13 +24,13 @@ company_country: "Canada"
   <tr><th>Website</th><td><a href="https://www.rockburst.tech/" target="_blank" rel="noopener">https://www.rockburst.tech/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/rockburst-technologies/" target="_blank" rel="noopener">rockburst-technologies</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-07)</small><br><small>Rests on a public mention on 2026-09-07. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
 
-Rockburst Technologies is a Vancouver-based cleantech startup developing CoreBurst™, a transcritical CO₂ pulverization technology for mining comminution that permanently mineralizes CO₂ into mine tailings (~160 kg CO₂/tonne of nickel ore) while cutting grinding energy by ~50%. The company is in prototype/R&D stage, targeting a first industrial pilot in 2027, and received non-dilutive funding from NorthX Climate Tech in November 2025.
+Rockburst Technologies is a Vancouver company developing CoreBurst, a patented process that saturates ore with pressurized CO₂ and then drops the pressure quickly so the rock fractures from inside, freeing more nickel, copper, potash and other minerals with less grinding. The working CO₂ is meant to be captured and reused. In magnesium-rich ultramafic ores and tailings the process can form carbonate minerals, which the company estimates at 26.6 kg of CO₂-equivalent per tonne of reactive ore from laboratory tests and describes as not certified net removal. It holds granted Canadian patents, has run paid evaluation programs on several feedstocks, and names the University of British Columbia, NSERC, Mitacs and the National Research Council among its research partners.
 
 ![Rockburst Technologies website](/screenshots/rockburst-technologies.png)
 
@@ -36,14 +38,16 @@ Rockburst Technologies is a Vancouver-based cleantech startup developing CoreBur
 
 ## History
 
-- **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://www.rockburst.tech/))
-- **2026-09-07** — News: Rockburst Technologies: In a recent Rockburst Technologies webinar, CEO Oscar Malpica shared… ([source](https://www.linkedin.com/company/rockburst-technologies/#post-74bfc32a60ff))
-- **2026-08-15** — Status Likely Dead → Active ([source](https://foresightcac.com/article/rockburst-technologies-spotlight))
-- **2026-07-25** — News: Rockburst Technologies: In a recent Rockburst Technologies webinar, CEO Oscar Malpica shared… ([source](https://www.linkedin.com/company/rockburst-technologies/#post-5e274d72cfe3))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://foresightcac.com/article/rockburst-technologies-spotlight))
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.rockburst.tech/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://foresightcac.com/article/rockburst-technologies-spotlight))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Carbonation of waste and tailings ([source](https://www.rockburst.tech/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Mineralization, supplier ([source](https://www.rockburst.tech/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-09-07:** Rockburst Technologies: In a recent Rockburst Technologies webinar, CEO Oscar Malpica shared ... ([source](https://www.linkedin.com/company/rockburst-technologies/#post-74bfc32a60ff))
 
 ---
 

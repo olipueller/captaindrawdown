@@ -2,10 +2,10 @@
 title: "Airbus"
 layout: "single"
 type: "directory"
-description: "Modular solid amine sorbent DAC unit using temperature-swing desorption with energy-recovery system, derived from ISS life-support technology; 250 t CO2/yr per module."
+description: "Airbus Defence and Space builds modular direct air capture units based on space station life-support technology, with one operating in Alberta."
 url: "/directory/airbus/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Airbus: direct air capture as a side business, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.airbus.com"
@@ -22,13 +22,13 @@ company_country: "Netherlands"
   <tr><th>Website</th><td><a href="https://www.airbus.com" target="_blank" rel="noopener">https://www.airbus.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/airbusgroup/" target="_blank" rel="noopener">airbusgroup</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-01)</small><br><small>Rests on a public mention on 2026-08-01. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-In November 2025, Airbus delivered and launched operations of a 250 t/yr DAC unit at Deep Sky Alpha in Innisfail, Alberta — its first operational field deployment. DAC is an adjacent activity within a company whose primary business is aircraft and defence/space hardware.
+Airbus is an aerospace company whose Defence and Space division builds a modular direct air capture unit derived from life-support systems used on the International Space Station. The unit captures CO2 from air with a solid amine sorbent and releases it by temperature swing, with an energy-recovery system. Airbus brought the unit to market in 2023. In November 2025 it delivered a 250 tonne-per-year unit to the Deep Sky Alpha site in Innisfail, Alberta, Canada, where operations started.
 
 ![Airbus website](/screenshots/airbus.png)
 
@@ -36,14 +36,16 @@ In November 2025, Airbus delivered and launched operations of a 250 t/yr DAC uni
 
 ## History
 
-- **2026-11-28** — Method set to Solid sorbent ([source](https://www.airbus.com))
-- **2026-10-02** — News: Eaton Fuel Cell 2026, 12% Growth, Airbus Partnership ([source](https://enkiai.com/fuel-cells/eaton-fuel-cell-strategy-winning-the-2025-hydrogen-race/))
-- **2026-08-01** — News: Southern Green Gas: After seven years of development, our team has successfully demonstrated our… ([source](https://www.linkedin.com/company/southern-green-gas/#post-59d76eeb45a8))
-- **2026-07-22** — News: Air Canada and Airbus launch joint initiative to scale domestic Canadian SAF and help reduce the… ([source](https://biomassmagazine.com/articles/air-canada-and-airbus-launch-joint-initiative-to-scale-domestic-canadian-saf-and-help-reduce-the-life-cycle-emissions-of-corporate-travel))
-- **2026-04-19** — Classified as DAC, side business, 🟢 Active ([source](https://www.newswire.ca/news-releases/deep-sky-launches-operations-of-airbus-direct-air-capture-technology-at-canadian-facility-824731831.html))
-- **2026-04-19** — Classified as DAC, division, 🟢 Active ([source](https://www.newswire.ca/news-releases/deep-sky-launches-operations-of-airbus-direct-air-capture-technology-at-canadian-facility-824731831.html))
-- **2026-04-18** — Classified as DAC, division, 🟢 Active ([source](https://esgnews.com/deep-sky-deploys-airbus-direct-air-capture-technology-at-flagship-carbon-removal-facility/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Solid sorbent ([source](https://www.airbus.com))
+- **2026-04-19:** Now listed as side business ([source](https://www.newswire.ca/news-releases/deep-sky-launches-operations-of-airbus-direct-air-capture-technology-at-canadian-facility-824731831.html))
+- **2026-04-18:** Classified as DAC, division of a larger company ([source](https://esgnews.com/deep-sky-deploys-airbus-direct-air-capture-technology-at-flagship-carbon-removal-facility/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-07-22:** Air Canada and Airbus launch joint initiative to scale domestic Canadian SAF and help reduce the ... ([source](https://biomassmagazine.com/articles/air-canada-and-airbus-launch-joint-initiative-to-scale-domestic-canadian-saf-and-help-reduce-the-life-cycle-emissions-of-corporate-travel))
 
 ---
 

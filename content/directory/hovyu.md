@@ -5,7 +5,7 @@ type: "directory"
 description: "Develops the ZEUS liquid-solvent carbon capture process for DAC, flue gas, and biogas upgrading, with room-temperature CO2 release that avoids the steam/heat penalty of conventional amine systems."
 url: "/directory/hovyu/"
 pathway: "BECCS"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Hovyu: BECCS equipment and inputs, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://hovyu.com/"
@@ -25,8 +25,8 @@ company_country: "Netherlands"
   <tr><th>Website</th><td><a href="https://hovyu.com/" target="_blank" rel="noopener">https://hovyu.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/hovyu-bv/" target="_blank" rel="noopener">hovyu-bv</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-30)</small><br><small>Rests on a public mention on 2026-08-30 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the BECCS pathway</td></tr>
 </table>
 
 ## About
@@ -39,16 +39,17 @@ Hovyu is a small Netherlands-based carbon capture engineering firm developing th
 
 ## History
 
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Capture technology)
-- **2026-11-28** — Pathway changed from DAC to BECCS; Method set to Capture technology and project development ([source](https://hovyu.com/))
-- **2026-08-30** — News: Hovyu: Looking forward to a nice collaboration in this interesting project where we will… ([source](https://www.linkedin.com/company/hovyu-bv/#post-656b5276f998))
-- **2026-07-25** — News: Hovyu: Looking forward to a nice collaboration in this interesting project where we will… ([source](https://www.linkedin.com/company/hovyu-bv/#post-2dc12836f156))
-- **2026-05-01** — Status Moderate → Active ([source](https://pitchbook.com/profiles/company/501256-54))
-- **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://hovyu.com/))
-- **2026-04-19** — Status Suspect → Active ([source](https://pitchbook.com/profiles/company/501256-54))
-- **2026-04-19** — Classified as DAC, supplier, 🟠 Suspect ([source](https://hovyu.com/zeus-zero-emission-ultra-stripping/))
-- **2026-04-18** — Classified as DAC, supplier, 🟡 Moderate ([source](https://hovyu.com/zeus-zero-emission-ultra-stripping/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Capture technology)
+- **2026-11-28:** Pathway changed from DAC to BECCS; Method set to Capture technology and project development ([source](https://hovyu.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as DAC, supplier ([source](https://hovyu.com/zeus-zero-emission-ultra-stripping/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-30:** Hovyu: Looking forward to a nice collaboration in this interesting project where we will ... ([source](https://www.linkedin.com/company/hovyu-bv/#post-656b5276f998))
 
 ---
 

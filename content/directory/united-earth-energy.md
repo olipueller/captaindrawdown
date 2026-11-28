@@ -5,7 +5,7 @@ type: "directory"
 description: "Sells and deploys the UNI-Box, a mobile pyrolysis reactor that fits in a shipping container and turns biomass, tires, plastics and other waste into syngas, bio-oil and biochar."
 url: "/directory/united-earth-energy/"
 pathway: "Biochar"
-liveliness: "🟠 Suspect"
+liveliness: "Suspect"
 seo_title: "United Earth Energy: biochar equipment and inputs, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://unitedearth.energy/"
@@ -19,13 +19,13 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonization plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://unitedearth.energy/" target="_blank" rel="noopener">https://unitedearth.energy/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ueellc/" target="_blank" rel="noopener">ueellc</a></td></tr>
   <tr><th>Status</th><td>Suspect<br><small>No dated sign of the removal activity in the last 12 months, and its website shows a parked or abandoned domain (2026-11-28). <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 
 ## About
@@ -38,17 +38,15 @@ United Earth Energy LLC is a US waste-to-energy technology company that markets 
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → Suspect. No dated sign of the removal activity in the last 12 months, and its website shows a parked or abandoned…
-- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://unitedearth.energy/))
-- **2026-11-16** — Status Moderate → Likely Dead ([source](https://unitedearth.energy/%E2%99%BB%EF%B8%8F-from-trash-to-treasure-the-hidden-power-of-pyrolysis-technology/))
-- **2026-11-16** — Classified as Biochar, side business, 🟡 Moderate ([source](https://unitedearth.energy/united-earth-energy-turning-tires-into-terawatts-for-ai-data-centers/))
-- **2026-11-16** — Reactivated: website reachable again
-- **2026-04-19** — Deactivated: website unreachable
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://unitedearth.energy/))
-- **2026-04-19** — Status Active → Moderate ([source](https://unitedearth.energy/%E2%99%BB%EF%B8%8F-from-trash-to-treasure-the-hidden-power-of-pyrolysis-technology/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://unitedearth.energy/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://unitedearth.energy/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Pyrolysis equipment ([source](https://unitedearth.energy/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Suspect). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Now listed as side business ([source](https://unitedearth.energy/united-earth-energy-turning-tires-into-terawatts-for-ai-data-centers/))
+- **2026-11-16:** Reactivated: website answers again
+- **2026-04-19:** Deactivated: website did not answer
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://unitedearth.energy/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

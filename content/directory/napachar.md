@@ -5,7 +5,7 @@ type: "directory"
 description: "Runs flame-cap biochar kilns on site to pyrolyze pulled vines and forestry slash that would otherwise be burned in open piles, and returns the biochar to vineyard soils."
 url: "/directory/napachar/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Napachar: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://napachar.com/"
@@ -20,7 +20,7 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://napachar.com/" target="_blank" rel="noopener">https://napachar.com/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Climate Action Reserve</td></tr>
 </table>
 
@@ -40,11 +40,12 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://napachar.com/))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://sustainability-accelerator.stanford.edu/people/eric-mayer))
-- **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://napachar.com/))
-- **2026-11-16** — Added to the directory ([source](https://thereserve2.apx.com/mymodule/reg/prjView.asp?id1=2233))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://napachar.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as Biochar, supplier ([source](https://napachar.com/))
+- **2026-11-16:** Added to the directory ([source](https://thereserve2.apx.com/mymodule/reg/prjView.asp?id1=2233))
 
 ---
 

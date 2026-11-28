@@ -5,7 +5,7 @@ type: "directory"
 description: "Works with smallholder farmers to turn agricultural residues into biochar for soil application, and sells the resulting biochar carbon removal (BCR) credits."
 url: "/directory/triochar/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Triochar: biochar company, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://triochar.io/"
@@ -20,7 +20,7 @@ company_country: "Germany"
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://triochar.io/" target="_blank" rel="noopener">https://triochar.io/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -31,10 +31,12 @@ Triochar is a biochar carbon removal developer. It works with smallholder farmer
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://triochar.io/))
-- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://triochar.io/))
-- **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://triochar.io/))
-- **2026-11-16** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://triochar.io/))
+- **2026-11-28:** Method set to Smallholder kiln projects ([source](https://triochar.io/))
+- **2026-11-16:** Classified as Biochar, supplier ([source](https://triochar.io/))
+- **2026-11-16:** Added to the directory
 
 ---
 

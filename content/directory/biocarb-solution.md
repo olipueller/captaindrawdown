@@ -2,10 +2,10 @@
 title: "BioCarb Solution"
 layout: "single"
 type: "directory"
-description: "Aggregates biogenic CO2 captured at Danish biogas upgrading plants, ships it to offshore depleted oil/gas fields in the North Sea for permanent geological storage, and sells Puro.earth-certified…"
+description: "Aggregates biogenic CO2 captured at Danish biogas upgrading plants, ships it to offshore depleted oil/gas fields in the North Sea for permanent geological storage, and sells Puro.earth-certified BECCS removal credits."
 url: "/directory/biocarb-solution/"
 pathway: "BECCS"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "BioCarb Solution: BECCS company, Denmark | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://biocarb.dk/"
@@ -23,8 +23,8 @@ company_country: "Denmark"
   <tr><th>Website</th><td><a href="https://biocarb.dk/" target="_blank" rel="noopener">https://biocarb.dk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biocarb-solution/" target="_blank" rel="noopener">biocarb-solution</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-24)</small><br><small>Rests on a public mention on 2026-11-24. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,20 +37,17 @@ BioCarb Solution is a Danish BECCS aggregator that collects biogenic CO2 from Da
 
 ## History
 
-- **2026-11-28** — Method set to Biogas and biomethane with CCS ([source](https://biocarb.dk/))
-- **2026-11-24** — News: BioCarb Solution: New ownership – more possibilities and more capital to scale! We are excited to... ([source](https://www.linkedin.com/company/biocarb-solution/#post-1839a22f5746))
-- **2026-10-23** — News: BioCarb Solution: New ownership – more possibilities and more capital to scale! We are excited to… ([source](https://www.linkedin.com/company/biocarb-solution/#post-b57ee030651d))
-- **2026-09-07** — News: BioCarb Solution: New ownership â more possibilities and more capital to scale! We are excited to ([source](https://www.linkedin.com/company/biocarb-solution/#post-a93b8361167e))
-- **2026-08-31** — News: BioCarb Solution: New ownership – more possibilities and more capital to scale! We are excited to… ([source](https://www.linkedin.com/company/biocarb-solution/#post-0b780af0763d))
-- **2026-08-15** — Status Likely Dead → Active ([source](https://biocarb.dk/))
-- **2026-08-09** — News: BioCarb Solution: Det er ingen hemmelighed at vi over det seneste halvandet år aktivt har søgt… ([source](https://www.linkedin.com/company/biocarb-solution/#post-3da1dcf2548f))
-- **2026-07-26** — News: BioCarb Solution: New ownership – more possibilities and more capital to scale! We are excited to… ([source](https://www.linkedin.com/company/biocarb-solution/#post-f36dd166517b))
-- **2026-06-15** — Status Active → Likely Dead ([source](https://biocarb.dk/))
-- **2026-05-01** — Status Likely Dead → Active ([source](https://biocarb.dk/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://biocarb.dk/))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://biocarb.dk/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://biocarb.dk/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biogas and biomethane with CCS ([source](https://biocarb.dk/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as BECCS, supplier ([source](https://biocarb.dk/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-24:** BioCarb Solution: New ownership – more possibilities and more capital to scale! We are excited to ... ([source](https://www.linkedin.com/company/biocarb-solution/#post-1839a22f5746))
+- **2026-08-09:** BioCarb Solution: Det er ingen hemmelighed at vi over det seneste halvandet år aktivt har søgt ... ([source](https://www.linkedin.com/company/biocarb-solution/#post-3da1dcf2548f))
 
 ---
 

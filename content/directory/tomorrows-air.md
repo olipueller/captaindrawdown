@@ -2,10 +2,10 @@
 title: "Tomorrow's Air"
 layout: "single"
 type: "directory"
-description: "Travel-industry CDR marketplace/aggregator that channels traveler and travel-business contributions to DAC, biochar, and enhanced weathering suppliers, with blockchain-backed Digital Product…"
+description: "Travel-industry CDR marketplace/aggregator that channels traveler and travel-business contributions to DAC, biochar, and enhanced weathering suppliers, with blockchain-backed Digital Product Passports for tracking removal orders."
 url: "/directory/tomorrows-air/"
 pathway: "CDR in general"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Tomorrow's Air: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.tomorrowsair.com/"
@@ -23,8 +23,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.tomorrowsair.com/" target="_blank" rel="noopener">https://www.tomorrowsair.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/tomorrows-air/" target="_blank" rel="noopener">tomorrows-air</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -37,14 +37,14 @@ Tomorrow's Air is a carbon removal collective and marketplace for the travel ind
 
 ## History
 
-- **2026-11-28** — Back on the published directory, confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.tomorrowsair.com/))
-- **2026-11-28** — Taken off the published directory until confirmed: no website of its own that carries its name, no registry entry
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.tomorrowsair.com/))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.tomorrowsair.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Marketplace and broker ([source](https://www.tomorrowsair.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.tomorrowsair.com/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

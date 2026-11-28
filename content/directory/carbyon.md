@@ -5,7 +5,7 @@ type: "directory"
 description: "Develops modular \"fast-swing\" sorbent-based Direct Air Capture machines (Carbyon GO) with ultra-short ~90-second capture cycles, selling equipment to operators rather than running capture projects."
 url: "/directory/carbyon/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbyon: direct air capture equipment and inputs, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carbyon.com/"
@@ -22,8 +22,8 @@ company_country: "Netherlands"
   <tr><th>Website</th><td><a href="https://carbyon.com/" target="_blank" rel="noopener">https://carbyon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbyon/" target="_blank" rel="noopener">carbyon</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-01)</small><br><small>Rests on a public mention on 2026-10-01 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the DAC pathway</td></tr>
 </table>
 
 ## About
@@ -36,27 +36,24 @@ Carbyon is a Dutch DAC startup founded in 2019 as a spin-off from research insti
 
 ## History
 
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Capture units)
-- **2026-11-28** — Method changed from Solid sorbent to Capture units; Role is now enabling ([source](https://www.carbyon.com/news/canadas-deep-sky-to-pilot-dac-unit-from-dutch-startup-carbyon))
-- **2026-11-28** — Method set to Solid sorbent ([source](https://carbyon.com/))
-- **2026-10-01** — News: Carbyon: Today marks a significant step for Carbyon: Airhive has acquired Carbyon. Two European… ([source](https://www.linkedin.com/company/carbyon/#post-2c042cfc38ac))
-- **2026-08-29** — News: Airhive: Welcome to the Airhive team, Carbyon ! Building DAC at commercial scale has never been… ([source](https://www.linkedin.com/company/carbonnet-limited/#post-ac68b7f0ced4))
-- **2026-08-27** — News: Carbyon: Today marks a significant step for Carbyon: Airhive has acquired Carbyon. Two European… ([source](https://www.linkedin.com/company/carbyon/#post-199116260e4a))
-- **2026-08-21** — News: Airhive: Following our acquisition of Carbyon (blog link in comments), we were excited to bring the ([source](https://www.linkedin.com/company/carbonnet-limited/#post-4ca21ef4abf7))
-- **2026-07-24** — News: Airhive: Welcome to the Airhive team, Carbyon ! Building DAC at commercial scale has never been… ([source](https://www.linkedin.com/company/carbonnet-limited/#post-f6406cc296b2))
-- **2026-07-22** — News: Carbyon: Today marks a significant step for Carbyon: Airhive has acquired Carbyon. Two European… ([source](https://www.linkedin.com/company/carbyon/#post-89f97823b9a2))
-- **2026-07-15** — News: Airhive acquires Carbyon, creating a European leader in low-cost direct air capture technology… ([source](https://www.carbyon.com/news/airhive-acquires-carbyon))
-- **2026-07-15** — News: London's Airhive acquires Dutch carbon capture competitor Carbyon ([source](https://ioplus.nl/en/posts/londons-airhive-acquires-dutch-carbon-capture-competitor-carbyon))
-- **2026-07-15** — News: Three deals in one week redrew the DAC and CCS map. Hyundai-KNOC locked in cross-border CCS.… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mqnwxdtabs2r))
-- **2026-07-15** — Status Likely Dead → Active ([source](https://www.carbyon.com/news/canadas-deep-sky-to-pilot-dac-unit-from-dutch-startup-carbyon))
-- **2026-07-14** — News: Airhive Acquires Carbyon to Forge European Direct Air Capture Powerhouse ([source](https://carbonherald.com/airhive-acquires-carbyon-to-forge-european-direct-air-capture-powerhouse/?utm_source=rss&utm_medium=rss&utm_campaign=airhive-acquires-carbyon-to-forge-european-direct-air-capture-powerhouse))
-- **2026-06-15** — Status Active → Likely Dead ([source](https://www.carbyon.com/news/canadas-deep-sky-to-pilot-dac-unit-from-dutch-startup-carbyon))
-- **2026-05-01** — Status Likely Dead → Active ([source](https://www.carbyon.com/news/canadas-deep-sky-to-pilot-dac-unit-from-dutch-startup-carbyon))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://www.carbyon.com/news/canadas-deep-sky-to-pilot-dac-unit-from-dutch-startup-carbyon))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.carbyon.com/news/carbyon-unveils-worlds-fastest-direct-air-capture-dac-machine))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://www.carbyon.com/news/canadas-deep-sky-to-pilot-dac-unit-from-dutch-startup-carbyon))
-- **2026-04-18** — Classified as DAC, supplier, 🟢 Active ([source](https://www.carbyon.com/news/carbyon-unveils-worlds-fastest-direct-air-capture-dac-machine))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Capture units)
+- **2026-11-28:** Method changed from Solid sorbent to Capture units; Role is now enabling ([source](https://www.carbyon.com/news/canadas-deep-sky-to-pilot-dac-unit-from-dutch-startup-carbyon))
+- **2026-11-28:** Method set to Solid sorbent ([source](https://carbyon.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as DAC, supplier ([source](https://www.carbyon.com/news/carbyon-unveils-worlds-fastest-direct-air-capture-dac-machine))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-10-01:** Carbyon: Today marks a significant step for Carbyon: Airhive has acquired Carbyon. Two European ... ([source](https://www.linkedin.com/company/carbyon/#post-2c042cfc38ac))
+- **2026-08-29:** Airhive: Welcome to the Airhive team, Carbyon ! Building DAC at commercial scale has never been ... ([source](https://www.linkedin.com/company/carbonnet-limited/#post-ac68b7f0ced4))
+- **2026-08-21:** Airhive: Following our acquisition of Carbyon (blog link in comments), we were excited to bring ... ([source](https://www.linkedin.com/company/carbonnet-limited/#post-4ca21ef4abf7))
+- **2026-07-15:** Airhive acquires Carbyon, creating a European leader in low-cost direct air capture technology ... ([source](https://www.carbyon.com/news/airhive-acquires-carbyon))
+- **2026-07-15:** London's Airhive acquires Dutch carbon capture competitor Carbyon ([source](https://ioplus.nl/en/posts/londons-airhive-acquires-dutch-carbon-capture-competitor-carbyon))
+
+<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-07-14:</strong> Airhive Acquires Carbyon to Forge European Direct Air Capture Powerhouse (<a href="https://carbonherald.com/airhive-acquires-carbyon-to-forge-european-direct-air-capture-powerhouse/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

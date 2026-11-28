@@ -2,10 +2,10 @@
 title: "Marine Permaculture by Climate Foundation"
 layout: "single"
 type: "directory"
-description: "Submersible seaweed cultivation platforms with renewable-powered deep-water upwelling pumps; harvested biomass yields products plus residual carbon-rich pulp sunk to the abyssal seafloor for…"
+description: "Submersible seaweed cultivation platforms with renewable-powered deep-water upwelling pumps; harvested biomass yields products plus residual carbon-rich pulp sunk to the abyssal seafloor for sequestration."
 url: "/directory/marine-permaculture-by-climate-foundation/"
 pathway: "Ocean CDR"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Marine Permaculture by Climate Foundation: ocean CDR company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.climatefoundation.org/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.climatefoundation.org/" target="_blank" rel="noopener">https://www.climatefoundation.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/climate-foundation/" target="_blank" rel="noopener">climate-foundation</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,17 +36,14 @@ The Climate Foundation is a US-based 501(c)(3) nonprofit, founded and led by Dr.
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.climatefoundation.org/))
-- **2026-11-28** — Method set to Macroalgae cultivation and sinking ([source](https://www.climatefoundation.org/))
-- **2026-10-15** — Status Moderate → Active
-- **2026-06-15** — Status Active → Moderate
-- **2026-05-01** — Status Moderate → Active
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://www.climatefoundation.org/marine-permaculture.html))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.climatefoundation.org/))
+- **2026-11-28:** Method set to Macroalgae cultivation and sinking ([source](https://www.climatefoundation.org/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Ocean CDR, supplier ([source](https://www.climatefoundation.org/marine-permaculture.html))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

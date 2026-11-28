@@ -2,10 +2,10 @@
 title: "Tambora"
 layout: "single"
 type: "directory"
-description: "Deploys Enhanced Rock Weathering (crushed silicate rock dust) and biochar across Indonesian and Asia-Pacific agricultural and mining lands to remove CO2 and generate carbon credits."
+description: "Indonesian company applying crushed silicate rock and biochar to farmland across Asia to remove CO2 and sell carbon removal credits."
 url: "/directory/tambora/"
 pathway: "Enhanced Weathering"
-liveliness: "🔴 Likely Dead"
+liveliness: "Likely dead"
 seo_title: "Tambora: enhanced weathering company, Indonesia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.tambora.asia"
@@ -23,13 +23,13 @@ company_country: "Indonesia"
   <tr><th>Website</th><td><a href="https://www.tambora.asia" target="_blank" rel="noopener">https://www.tambora.asia</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/tamboracdr/" target="_blank" rel="noopener">tamboracdr</a></td></tr>
   <tr><th>Status</th><td>Likely dead<br><small>No dated sign of activity in the last 12 months, and its website address no longer resolves (2026-11-28). <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Tambora Carbon Removal (TCR) is an Indonesian CDR startup scaling Enhanced Rock Weathering and biochar in partnership with agribusinesses, mining companies, and smallholder farmers across Asia to generate high-quality carbon credits while improving soil health. In April 2025 the company signed a CDR offtake agreement with a US-based asset management firm for 4,400 removal credits. The company's website is live and actively describes its ERW and biochar operations.
+Tambora Carbon Removal (TCR) is an Indonesian company that spreads crushed silicate rock on farmland to capture CO2 through enhanced rock weathering and also produces biochar. It works with agribusinesses, mining companies and smallholder farmers across Asia and sells carbon removal credits from this work. In April 2025 it signed an offtake agreement with a US-based asset management firm for 4,400 removal credits.
 
 ![Tambora website](/screenshots/tambora.png)
 
@@ -37,15 +37,14 @@ Tambora Carbon Removal (TCR) is an Indonesian CDR startup scaling Enhanced Rock 
 
 ## History
 
-- **2026-11-28** — Method set to Cropland rock application ([source](https://www.tambora.asia))
-- **2026-05-01** — Status Moderate → Likely Dead
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟡 Moderate ([source](https://www.tambora.asia))
-- **2026-04-19** — Merged a duplicate entry: Tambora Carbon Removal
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Status Active → Suspect
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://www.tambora.asia))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Cropland rock application ([source](https://www.tambora.asia))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Tambora Carbon Removal
+- **2026-04-19:** Website address added
+- **2026-04-19:** Classified as Enhanced Weathering, supplier ([source](https://www.tambora.asia))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

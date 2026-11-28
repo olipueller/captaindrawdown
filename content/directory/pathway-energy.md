@@ -5,7 +5,7 @@ type: "directory"
 description: "Integrated biomass gasification + Fischer-Tropsch SAF plant with BECCS capturing and geologically storing CO2 from the biomass power/gasification streams to produce carbon-negative jet fuel."
 url: "/directory/pathway-energy/"
 pathway: "BECCS"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Pathway Energy: BECCS company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://pathwayenergy.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://pathwayenergy.com/" target="_blank" rel="noopener">https://pathwayenergy.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/pathway-energy/" target="_blank" rel="noopener">pathway-energy</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,15 +36,13 @@ Pathway Energy is a Houston-based developer of carbon-negative sustainable aviat
 
 ## History
 
-- **2026-11-28** — Method set to Biomass to hydrogen or fuels with CCS ([source](https://pathwayenergy.com/))
-- **2026-06-15** — Status Active → Moderate
-- **2026-05-01** — Status Moderate → Active
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.prnewswire.com/news-releases/carbon-negative-fuels-pioneer-pathway-energy-debuts-with-ultra-negative-sustainable-aviation-fuel-and-plans-for-new-saf-facility-on-us-gulf-coast-302329556.html))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as BECCS, division, 🟢 Active ([source](https://www.drax.com/press_release/drax-and-pathway-energy-agree-heads-of-terms-on-sustainable-biomass-deal-to-supply-new-us-saf-plant/))
-- **2026-04-18** — Classified as BECCS, division, 🟢 Active ([source](https://pathwayenergy.com/))
-- **2026-04-18** — Added to the directory ([source](https://pathwayenergy.com/))
+### The entry
+
+- **2026-11-28:** Method set to Biomass to hydrogen or fuels with CCS ([source](https://pathwayenergy.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as supplier ([source](https://www.prnewswire.com/news-releases/carbon-negative-fuels-pioneer-pathway-energy-debuts-with-ultra-negative-sustainable-aviation-fuel-and-plans-for-new-saf-facility-on-us-gulf-coast-302329556.html))
+- **2026-04-18:** Classified as BECCS, division of a larger company ([source](https://pathwayenergy.com/))
+- **2026-04-18:** Added to the directory ([source](https://pathwayenergy.com/))
 
 ---
 

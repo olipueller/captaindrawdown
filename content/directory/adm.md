@@ -2,10 +2,10 @@
 title: "ADM"
 layout: "single"
 type: "directory"
-description: "Captures fermentation CO2 from corn-to-ethanol at Decatur, IL and injects it ~1 mile underground into the Mt. Simon Sandstone under EPA Class VI permits."
+description: "US agribusiness company that captures fermentation CO2 from ethanol production in Decatur, Illinois, and injects it deep underground into the Mt. Simon Sandstone."
 url: "/directory/adm/"
 pathway: "BECCS"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "ADM: BECCS as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.adm.com/en-us/standalone-pages/adm-and-carbon-capture-and-storage/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/adm/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biogenic CO2 captured from fermentation and injected underground at Decatur counts as durable removal here. ADM's ethanol, biodiesel, food and feed businesses do not, and the carbon in the ethanol it sells is released again when the fuel is burned.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
@@ -22,13 +24,13 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.adm.com/en-us/standalone-pages/adm-and-carbon-capture-and-storage/" target="_blank" rel="noopener">https://www.adm.com/en-us/standalone-pages/adm-and-carbon-capture-and-storage/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/adm/" target="_blank" rel="noopener">adm</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Its CCS operation at Decatur is one of the few commercial-scale BECCS projects in North America, capturing CO2 from ethanol fermentation and injecting it into the Mt. Simon Sandstone. ADM resumed injections at the Decatur site on August 29, 2025 after operations had been stopped for nearly a year following a leak that released 8,000 metric tons of CO2.
+ADM is a US agribusiness company that processes crops into food ingredients, animal feed, ethanol, biodiesel and other industrial products. At its corn processing site in Decatur, Illinois, it captures CO2 from ethanol fermentation and injects it underground into the Mt. Simon Sandstone. Injections at Decatur stopped for nearly a year after a leak that released 8,000 metric tons of CO2, and they resumed on August 29, 2025.
 
 ![ADM website](/screenshots/adm.png)
 
@@ -36,11 +38,13 @@ Its CCS operation at Decatur is one of the few commercial-scale BECCS projects i
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://www.adm.com/en-us/standalone-pages/adm-and-carbon-capture-and-storage/))
-- **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://www.adm.com/en-us/news/news-releases/2025/10/adm-super6-carbon-announce-plans-to-produce-cdr-credits-in-decatur/))
-- **2026-04-19** — Classified as BECCS, division, 🟢 Active ([source](https://www.adm.com/en-us/news/news-releases/2025/10/adm-super6-carbon-announce-plans-to-produce-cdr-credits-in-decatur/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Fermentation CO2 with storage ([source](https://www.adm.com/en-us/standalone-pages/adm-and-carbon-capture-and-storage/))
+- **2026-11-28:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.adm.com/en-us/news/news-releases/2025/10/adm-super6-carbon-announce-plans-to-produce-cdr-credits-in-decatur/))
+- **2026-04-19:** Classified as BECCS, division of a larger company ([source](https://www.adm.com/en-us/news/news-releases/2025/10/adm-super6-carbon-announce-plans-to-produce-cdr-credits-in-decatur/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

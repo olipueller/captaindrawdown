@@ -2,10 +2,10 @@
 title: "Timber Carbon"
 layout: "single"
 type: "directory"
-description: "Develops Verra/ICROA methodology and issues carbon removal credits for long-term carbon storage in mass timber buildings plus sustainable forest management."
+description: "Turns the carbon stored in the timber structure of buildings in Germany, Austria and Switzerland into verified carbon removal credits."
 url: "/directory/timber-carbon/"
 pathway: "Biomass Burial"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Timber Carbon: biomass burial company, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://timbercarbon.ch/"
@@ -22,25 +22,30 @@ company_country: "Switzerland"
   <tr><th>Website</th><td><a href="https://timbercarbon.ch/" target="_blank" rel="noopener">https://timbercarbon.ch/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/timbercarbon/" target="_blank" rel="noopener">timbercarbon</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-17)</small><br><small>Rests on a public mention on 2026-11-17 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Timber Carbon (Timber Carbon Solutions AG) is a Zurich-based Swiss firm that develops methodologies and issues carbon removal credits for long-term carbon storage in mass timber buildings. It is the carbon arm of the Timber Finance group and partners with real estate developers, timber construction firms and forest managers to certify buildings and sell credits on the voluntary carbon market.
+Timber Carbon is a Swiss company that turns timber buildings into carbon removal credits by measuring the carbon stored in their load-bearing wooden structure. It has worked on its method since 2021 and uses digital measurement, reporting and verification built on building models, material lists and delivery notes. Each credit stands for one tonne of CO₂ net of construction emissions and a concrete-and-steel baseline, and is issued in a registry only after the building is finished and checked by an independent verification body. Its website lists a portfolio of 93 building projects in Germany, Austria and Switzerland with about 80,000 tonnes of CO₂ stored.
 
 
 
 ## History
 
-- **2026-11-28** — Focus changed from ecosystem to supplier: the company is a supplier by its method (Biomass in building materials)
-- **2026-11-28** — Method changed from Services and field building to Biomass in building materials; Role is now supplier ([source](https://timbercarbon.ch/technology))
-- **2026-11-28** — Method set to Services and field building ([source](https://timbercarbon.ch/))
-- **2026-11-17** — News: Timber Carbon: A building made of concrete and steel still contains wood. A credible baseline has... ([source](https://www.linkedin.com/company/timbercarbon/#post-77c4c8a63049))
-- **2026-11-16** — company correction: Timber Carbon is the carbon entity (timbercarbon.ch, linkedin timbercarbon); reactivated, Timber Finance record merged…
-- **2026-04-19** — Classified as Biomass Burial, ecosystem, 🟢 Active ([source](https://timberfinance.ch/en/carbon/))
-- **2026-04-19** — Added to the directory ([source](https://www.cdrjobs.earth/job-board))
+### The entry
+
+- **2026-11-28:** Now listed as supplier: the company is a supplier by its method (Biomass in building materials)
+- **2026-11-28:** Method changed from Services and field building to Biomass in building materials; Role is now supplier ([source](https://timbercarbon.ch/technology))
+- **2026-11-28:** Method set to Services and field building ([source](https://timbercarbon.ch/))
+- **2026-11-16:** company correction: Timber Carbon is the carbon entity (timbercarbon.ch, linkedin timbercarbon); reactivated, Timber Finance record merged into it (e-mail from the company, 2026-11-16)
+- **2026-04-19:** Classified as Biomass Burial, enabling company ([source](https://timberfinance.ch/en/carbon/))
+- **2026-04-19:** Added to the directory ([source](https://www.cdrjobs.earth/job-board))
+
+### News that name the company
+
+- **2026-11-17:** Timber Carbon: A building made of concrete and steel still contains wood. A credible baseline has ... ([source](https://www.linkedin.com/company/timbercarbon/#post-77c4c8a63049))
 
 ---
 

@@ -2,10 +2,10 @@
 title: "Travertine"
 layout: "single"
 type: "directory"
-description: "Electrochemical process that upcycles sulfate waste (e.g. phosphogypsum, mine tailings) while absorbing CO2 from air into stable calcium/magnesium carbonate minerals, co-producing sulfuric acid and…"
+description: "Electrochemical process that upcycles sulfate waste (e.g. phosphogypsum, mine tailings) while absorbing CO2 from air into stable calcium/magnesium carbonate minerals, co-producing sulfuric acid and green hydrogen."
 url: "/directory/travertine/"
 pathway: "Mineralization"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Travertine: mineralization as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://travertinetech.com/"
@@ -24,9 +24,9 @@ aliases: ["/directory/travertine-technologies/"]
   <tr><th>Website</th><td><a href="https://travertinetech.com/" target="_blank" rel="noopener">https://travertinetech.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/travertine/" target="_blank" rel="noopener">travertine</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-06)</small><br><small>Rests on a public mention on 2026-10-06. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
@@ -39,14 +39,16 @@ Travertine Technologies is a Boulder, Colorado-based CDR company that spun out o
 
 ## History
 
-- **2026-11-28** — Focus set to side business: Demonstration Plant, Rochester, New York (company website); Carbon Removal Credits product listing (company… ([source](https://travertinetech.com/))
-- **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://travertinetech.com/))
-- **2026-10-06** — News: Travertine: NEWS RELEASE: Arianne Phosphate has completed the production of purified phosphoric… ([source](https://www.linkedin.com/company/travertine/#post-917e551bd6ec))
-- **2026-07-30** — News: Travertine: NEWS RELEASE: Arianne Phosphate has completed the production of purified phosphoric… ([source](https://www.linkedin.com/company/travertine-tech/#post-917e551bd6ec))
-- **2026-07-05** — News: Explainer: Mineralization is the CDR family that turns CO2 into solid carbonate rock. Once bonded… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mpusg7voq42k))
-- **2026-07-05** — News: Good point. The airborne fraction has held near 44% for decades, but recent years show wobble. If… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mpufpr4arw2b))
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://travertinetech.com/about/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Listed as side business: Demonstration Plant, Rochester, New York (company website); Carbon Removal Credits product listing (company website); Frontier pre-purchase of removal credits (directory record) ([source](https://travertinetech.com/))
+- **2026-11-28:** Method set to Carbonation of waste and tailings ([source](https://travertinetech.com/))
+- **2026-04-19:** Classified as Mineralization, supplier ([source](https://travertinetech.com/about/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-10-06:** Travertine: NEWS RELEASE: Arianne Phosphate has completed the production of purified phosphoric ... ([source](https://www.linkedin.com/company/travertine/#post-917e551bd6ec))
 
 ---
 

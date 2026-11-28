@@ -5,7 +5,7 @@ type: "directory"
 description: "Plans to turn cotton-stalk agricultural residue into biochar through continuous pyrolysis, apply it to degraded land and sell it as verified carbon removal."
 url: "/directory/caesg-platform/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "CAESG Platform: biochar company, Kazakhstan | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://caesg.com"
@@ -20,7 +20,7 @@ company_country: "Kazakhstan"
   <tr><th>Country</th><td>Kazakhstan</td></tr>
   <tr><th>Website</th><td><a href="https://caesg.com" target="_blank" rel="noopener">https://caesg.com</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -33,12 +33,14 @@ CAESG (Central Asia ESG Platform) is an early-stage biochar carbon removal devel
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://caesg.com))
-- **2026-11-28** — Method set to Biochar production ([source](https://caesg.com))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.linkedin.com/in/abzal-ospanov-38858288/))
-- **2026-11-16** — Classified as Enabling Tech, review needed, 🟡 Moderate
-- **2026-11-16** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://caesg.com))
+- **2026-11-28:** Method set to Biochar production ([source](https://caesg.com))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Pathway changed from Enabling Tech to Biochar, supplier ([source](https://www.linkedin.com/in/abzal-ospanov-38858288/))
+- **2026-11-16:** Classified as Enabling Tech
+- **2026-11-16:** Added to the directory
 
 ---
 

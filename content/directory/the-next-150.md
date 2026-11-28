@@ -2,10 +2,10 @@
 title: "The Next 150"
 layout: "single"
 type: "directory"
-description: "Produces biochar via high-temperature pyrolysis of farm-gate agricultural residues (corn, wheat, sorghum) at its GBS facility in Irapuato, Mexico, for soil amendment and quarry rehabilitation with…"
+description: "Produces biochar via high-temperature pyrolysis of farm-gate agricultural residues (corn, wheat, sorghum) at its GBS facility in Irapuato, Mexico, for soil amendment and quarry rehabilitation with credits issued on Puro.Earth."
 url: "/directory/the-next-150/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "The Next 150: biochar company, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://thenext150.com/"
@@ -22,8 +22,8 @@ company_country: "Switzerland"
   <tr><th>Website</th><td><a href="https://thenext150.com/" target="_blank" rel="noopener">https://thenext150.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/thenext150/" target="_blank" rel="noopener">thenext150</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2028-09-20 (registry read 2026-11-16). <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2028-09-20)</small></td></tr>
 </table>
 
@@ -45,14 +45,14 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://thenext150.com/))
-- **2026-11-28** — Method set to Biochar production ([source](https://thenext150.com/))
-- **2026-05-01** — Status Moderate → Active
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://thenext150.com/))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://thenext150.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://thenext150.com/))
+- **2026-11-28:** Method set to Biochar production ([source](https://thenext150.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://thenext150.com/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

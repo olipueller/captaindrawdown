@@ -5,7 +5,7 @@ type: "directory"
 description: "Develops BECCS (biomass power + CO2 capture using sugarcane bagasse and forestry residues) with permanent geological storage, plus operates CO2 storage hubs including Norne in Denmark."
 url: "/directory/fidelis/"
 pathway: "BECCS"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Fidelis: BECCS company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://fidelisinfra.com/"
@@ -22,9 +22,9 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://fidelisinfra.com/" target="_blank" rel="noopener">https://fidelisinfra.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/fidelisenergy/" target="_blank" rel="noopener">fidelisenergy</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-19)</small><br><small>Rests on a public mention on 2026-09-19. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/atmosclear/">AtmosClear</a><br><small>Entries that belong together (parent and project company); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/atmosclear/">AtmosClear</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,11 +37,15 @@ Fidelis New Energy, LLC is a Houston-based energy infrastructure developer focus
 
 ## History
 
-- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://fidelisinfra.com/))
-- **2026-09-19** — News: Fidelis: Weâre thrilled to announce that AtmosClear BR, LLC has partnered with ExxonMobil for CO2 ([source](https://www.linkedin.com/company/fidelisenergy/#post-ffcff4aa994b))
-- **2026-08-15** — News: Fidelis: We’re thrilled to announce that AtmosClear BR, LLC has partnered with ExxonMobil for CO2… ([source](https://www.linkedin.com/company/fidelisenergy/#post-2a044b74c6f7))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://fidelisinfra.com/project/atmosclear/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biomass power and heat with CCS ([source](https://fidelisinfra.com/))
+- **2026-04-19:** Classified as BECCS, supplier ([source](https://fidelisinfra.com/project/atmosclear/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-09-19:** Fidelis: We’re thrilled to announce that AtmosClear BR, LLC has partnered with ExxonMobil for ... ([source](https://www.linkedin.com/company/fidelisenergy/#post-ffcff4aa994b))
 
 ---
 

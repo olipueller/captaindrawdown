@@ -2,10 +2,10 @@
 title: "Green Carbon Solutions"
 layout: "single"
 type: "directory"
-description: "Pyrolysis of eucalyptus short-rotation woody crops in a 110-foot retort to produce biochar, activated carbon, and bio-oil, with process-emission heat recovery for closed-loop electricity."
+description: "Florida company that pyrolyzes wood into biochar for industry, soil and water, plus bio-oil and bio-energy, and offers biochar carbon credits."
 url: "/directory/green-carbon-solutions/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Green Carbon Solutions: biochar as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.greencarbonsolutions.com/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/green-carbon-solutions/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biochar stored durably, for example in soil, counts as carbon removal here. Biochar used as industrial carbon, and bio-oil and bio-energy burned as fuel, release their carbon again and are not removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -23,13 +25,13 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.greencarbonsolutions.com/" target="_blank" rel="noopener">https://www.greencarbonsolutions.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/green-carbon-solutions/" target="_blank" rel="noopener">green-carbon-solutions</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Green Carbon Solutions is an Indiantown, Florida climate-tech company founded by Martin Ellis that pyrolyzes eucalyptus wood into biochar, activated carbon, bio-oil, and bio-energy. The plant was relocated from Poland and retrofitted with a 110-foot retort; primary target markets are high-purity silicon/semiconductor, metallurgical industry (via a Polchar licensing deal), water purification, and soil amendment, with carbon sequestration as one of several product lines.
+Green Carbon Solutions is a company in Indiantown, Florida, that pyrolyzes biomass, preferably purpose-grown wood, into engineered biocarbon (biochar), bio-oil and bio-energy. It burns process heat and syngas to make its own electricity and steam, sells bio-oil as fuel and wood vinegar, and also lists liquid CO2 among its products. Its biochar goes to industrial, soil health, water remediation and animal feed markets. The company also offers carbon credits from biochar-based carbon storage.
 
 ![Green Carbon Solutions website](/screenshots/green-carbon-solutions.png)
 
@@ -37,15 +39,13 @@ Green Carbon Solutions is an Indiantown, Florida climate-tech company founded by
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Method set to Biochar production ([source](https://www.greencarbonsolutions.com/))
-- **2026-10-15** — Status Likely Dead → Active ([source](https://www.greencarbonsolutions.com/blog/biochar-basics---what-is-biochar))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://www.greencarbonsolutions.com/blog/biochar-basics---what-is-biochar))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.theepochtimes.com/us/south-florida-biochar-plant-poised-to-be-key-for-domestic-silicon-chip-makers-5827011))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.theepochtimes.com/us/south-florida-biochar-plant-poised-to-be-key-for-domestic-silicon-chip-makers-5827011))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://www.greencarbonsolutions.com/blog/biochar-basics---what-is-biochar))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.greencarbonsolutions.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.greencarbonsolutions.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.theepochtimes.com/us/south-florida-biochar-plant-poised-to-be-key-for-domestic-silicon-chip-makers-5827011))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.greencarbonsolutions.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

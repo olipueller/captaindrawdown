@@ -5,7 +5,7 @@ type: "directory"
 description: "Runs a membership network with working groups, webinars and policy work on CDR in Switzerland; it does not remove any carbon itself."
 url: "/directory/the-swiss-carbon-removal-platform/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "The Swiss Carbon Removal Platform: carbon removal services across pathways, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbon-removal.ch"
@@ -22,8 +22,8 @@ company_country: "Switzerland"
   <tr><th>Website</th><td><a href="https://www.carbon-removal.ch" target="_blank" rel="noopener">https://www.carbon-removal.ch</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/swiss-carbon-removal-platform/" target="_blank" rel="noopener">swiss-carbon-removal-platform</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-20)</small><br><small>Rests on a public mention on 2026-11-20 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/stiftung-risiko-dialog/">Stiftung Risiko-Dialog</a><br><small>Entries that belong together (host and programme); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/stiftung-risiko-dialog/">Stiftung Risiko-Dialog</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -34,21 +34,21 @@ The Swiss Carbon Removal Platform (CDR Swiss) is a Swiss multi-stakeholder assoc
 
 ## History
 
-- **2026-11-28** — Status: No recent evidence → Active. Rests on a public mention on 2026-11-20 and 1 more dated sign.
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.carbon-removal.ch))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Research and field building ([source](https://www.carbon-removal.ch))
-- **2026-11-20** — News: The Swiss Carbon Removal Platform: Eine weitere CO2-Speicheranlage in Betrieb und dazu ein Novum... ([source](https://www.linkedin.com/company/swiss-carbon-removal-platform/#post-9b15e0c911a0))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.carbon-removal.ch/en/))
-- **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://www.carbon-removal.ch))
-- **2026-11-16** — Reactivated: website reachable again
-- **2026-04-19** — Deactivated: website unreachable
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.carbon-removal.ch/mission/))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.carbon-removal.ch/en/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.carbon-removal.ch))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Research and field building ([source](https://www.carbon-removal.ch))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (No recent evidence → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Reactivated: website answers again
+- **2026-04-19:** Deactivated: website did not answer
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.carbon-removal.ch/en/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-11-20:** The Swiss Carbon Removal Platform: Eine weitere CO2-Speicheranlage in Betrieb und dazu ein Novum ... ([source](https://www.linkedin.com/company/swiss-carbon-removal-platform/#post-9b15e0c911a0))
 
 ---
 

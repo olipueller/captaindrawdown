@@ -2,10 +2,10 @@
 title: "SRCNatura Sure"
 layout: "single"
 type: "directory"
-description: "Smallholder biochar project developer using flame-curtain pyrolysis of farm residues across decentralized Indian farming communities, with biochar applied to agricultural soils for carbon…"
+description: "Smallholder biochar project developer using flame-curtain pyrolysis of farm residues across decentralized Indian farming communities, with biochar applied to agricultural soils for carbon sequestration."
 url: "/directory/srcnatura-sure/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "SRCNatura Sure: biochar company, India | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://srcnaturaproducts.com/"
@@ -20,7 +20,7 @@ company_country: "India"
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://srcnaturaproducts.com/" target="_blank" rel="noopener">https://srcnaturaproducts.com/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Verra (VCS) <small>(last issuance: 2025-06-30)</small></td></tr>
 </table>
 
@@ -42,15 +42,14 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Entry confirmed on 2026-11-28: a carbon registry lists the company
-- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://srcnaturaproducts.com/))
-- **2026-05-11** — Status Moderate → Active
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.green.earth/news/verra-registers-first-biochar-carbon-removal-project))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: a carbon registry lists the company
+- **2026-11-28:** Method set to Smallholder kiln projects ([source](https://srcnaturaproducts.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.green.earth/news/verra-registers-first-biochar-carbon-removal-project))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

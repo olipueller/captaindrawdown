@@ -5,7 +5,7 @@ type: "directory"
 description: "Produces biochar via pyrolysis of regional organic residues (wood-waste from nearby sawmills) and refines it into peat-free Terra Preta potting soils and garden substrates."
 url: "/directory/bionero/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "bionero: biochar company, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.bionero.de/"
@@ -22,8 +22,8 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://www.bionero.de/" target="_blank" rel="noopener">https://www.bionero.de/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bionero-gmbh/" target="_blank" rel="noopener">bionero-gmbh</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-02-23)</small><br><small>Rests on news about the company of 2026-02-23. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,11 +36,11 @@ bionero GmbH, based in Thurnau near Bayreuth in Upper Franconia, was founded in 
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.bionero.de/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.bionero.de/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.bionero.de/pflanzenkohle))
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.bionero.de/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.bionero.de/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.bionero.de/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

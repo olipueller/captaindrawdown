@@ -2,10 +2,10 @@
 title: "AIRSMAT"
 layout: "single"
 type: "directory"
-description: "Converts agricultural waste (corn cob, cocoa pod) into biochar via IoT-instrumented pyrolyzers for soil application, paired with a proprietary satellite/ML-based dMRV platform (AnyFarm) certified by…"
+description: "Converts agricultural waste (corn cob, cocoa pod) into biochar via IoT-instrumented pyrolyzers for soil application, paired with a proprietary satellite/ML-based dMRV platform (AnyFarm) certified by Carbon Standards International."
 url: "/directory/airsmat/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "AIRSMAT: biochar company, Nigeria | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://airsmat.com"
@@ -22,8 +22,8 @@ company_country: "Nigeria"
   <tr><th>Website</th><td><a href="https://airsmat.com" target="_blank" rel="noopener">https://airsmat.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/airsmat/" target="_blank" rel="noopener">airsmat</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-26)</small><br><small>Rests on a public mention on 2026-11-26. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,18 +36,22 @@ AirSmat is a Lagos-based climate-tech company that produces biochar from agricul
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://airsmat.com))
-- **2026-11-28** — Method set to Biochar production ([source](https://airsmat.com))
-- **2026-11-26** — News: AIRSMAT: Agriculture can be part of the climate solution. Through BROWNTM, we're connecting... ([source](https://www.linkedin.com/company/airsmat/#post-7816354c0add))
-- **2026-11-23** — News: AirSmat Secures Carbon Removal Purchase Agreement from VP Capital to Scale Biochar Fertilizer... ([source](https://biochartoday.com/news/airsmat-secures-carbon-removal-purchase-agreement-from-vp-capital-to-scale-biochar-fertilizer-production-in-nigeria/?utm_source=bluesky&utm_medium=jetpack_social))
-- **2026-11-23** — News: How Nigerian Biochar Startup AirSmat Turns Farm Waste Into Carbon Removal | Impactful Ninja ([source](https://impactful.ninja/how-nigerian-biochar-startup-airsmat-turns-farm-waste-carbon-removal/))
-- **2026-11-23** — News: VP Capital Invests In Nigeria-Based Biochar Carbon Removal By AirSmat ([source](https://carbonherald.com/vp-capital-invests-in-nigeria-based-biochar-carbon-removal-by-airsmat/?utm_source=rss&utm_medium=rss&utm_campaign=vp-capital-invests-in-nigeria-based-biochar-carbon-removal-by-airsmat))
-- **2026-11-21** — News: VP Capital ↔ AirSmat Limited — Biochar ([source](https://brandmirrorng.com/2026/11/20/airsmat-secures-landmark-international-biochar-carbon-removal-credit-purchase-from-vp-capital))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.thisdaylive.com/2026/03/30/airsmat-dantata-foods-partner-on-biochar-carbon-removal-project-in-kano/))
-- **2026-04-19** — Status Moderate → Active
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://airsmat.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://airsmat.com))
+- **2026-11-28:** Method set to Biochar production ([source](https://airsmat.com))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://airsmat.com/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-11-26:** AIRSMAT: Agriculture can be part of the climate solution. Through BROWNTM, we're connecting ... ([source](https://www.linkedin.com/company/airsmat/#post-7816354c0add))
+- **2026-11-23:** AirSmat Secures Carbon Removal Purchase Agreement from VP Capital to Scale Biochar Fertilizer ... ([source](https://biochartoday.com/news/airsmat-secures-carbon-removal-purchase-agreement-from-vp-capital-to-scale-biochar-fertilizer-production-in-nigeria/))
+- **2026-11-23:** How Nigerian Biochar Startup AirSmat Turns Farm Waste Into Carbon Removal / Impactful ... ([source](https://impactful.ninja/how-nigerian-biochar-startup-airsmat-turns-farm-waste-carbon-removal/))
+- **2026-11-23:** VP Capital Invests In Nigeria-Based Biochar Carbon Removal By AirSmat ([source](https://carbonherald.com/vp-capital-invests-in-nigeria-based-biochar-carbon-removal-by-airsmat/))
+- **2026-11-21:** Deal reported between VP Capital and AirSmat Limited ([source](https://brandmirrorng.com/2026/11/20/airsmat-secures-landmark-international-biochar-carbon-removal-credit-purchase-from-vp-capital))
 
 ---
 

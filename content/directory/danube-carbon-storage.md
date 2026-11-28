@@ -5,7 +5,7 @@ type: "directory"
 description: "Full-chain BECCS project capturing biogenic CO2 from Pannonia Bio's fermentation/anaerobic digestion processes and injecting it into an onshore saline aquifer in the Pannonian Basin."
 url: "/directory/danube-carbon-storage/"
 pathway: "BECCS"
-liveliness: "🟠 Suspect"
+liveliness: "Suspect"
 seo_title: "Danube Carbon Storage: BECCS company, Hungary | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://danubecarbon.com/"
@@ -22,9 +22,9 @@ company_country: "Hungary"
   <tr><th>Website</th><td><a href="https://danubecarbon.com/" target="_blank" rel="noopener">https://danubecarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/danube-carbon/" target="_blank" rel="noopener">danube-carbon</a></td></tr>
   <tr><th>Status</th><td>Suspect <small>(newest dated evidence: 2026-05-09)</small><br><small>Has a public mention on 2026-05-09, but its website returns not found (2026-11-28). <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/pannonia-bio/">Pannonia Bio</a><br><small>Entries that belong together (sister companies, one project); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/pannonia-bio/">Pannonia Bio</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,17 +37,16 @@ Danube Carbon Storage is a Budapest-based project developer formed to create lar
 
 ## History
 
-- **2026-11-28** — Status: No recent evidence → Suspect. Has a public mention on 2026-05-09, but its website returns not found (2026-11-28).
-- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://danubecarbon.com/))
-- **2026-08-15** — Status Active → Moderate
-- **2026-05-11** — Status Moderate → Active
-- **2026-05-10** — News: Danube Carbon Storage joins the Negative Emissions Platform Danube Carbon Storage has joined the Ne ([source](https://x.com/CaptainDrawdown/status/2053398220026380327))
-- **2026-05-09** — News: Danube Carbon Storage joins the Negative Emissions Platform ([source](https://www.negative-emissions.org/updates/danube-carbon-storage-joins-the-negative-emissions-platform))
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://danubecarbon.com/about-us))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://danubecarbon.com/))
-- **2026-04-18** — Added to the directory ([source](https://www.negative-emissions.org/updates/danube-carbon-storage-joins-the-negative-emissions-platform))
+### The entry
+
+- **2026-11-28:** Method set to Fermentation CO2 with storage ([source](https://danubecarbon.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (No recent evidence → Suspect). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as BECCS, supplier ([source](https://danubecarbon.com/about-us))
+- **2026-04-18:** Added to the directory ([source](https://www.negative-emissions.org/updates/danube-carbon-storage-joins-the-negative-emissions-platform))
+
+### News that name the company
+
+- **2026-05-09:** Danube Carbon Storage joins the Negative Emissions Platform ([source](https://www.negative-emissions.org/updates/danube-carbon-storage-joins-the-negative-emissions-platform))
 
 ---
 

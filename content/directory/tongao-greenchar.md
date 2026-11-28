@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolyzes agricultural and forestry residues into durable biochar, which goes into traceable soil applications and biochar-based fertilizer products."
 url: "/directory/tongao-greenchar/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Tongao Greenchar: biochar company, China | Captain Drawdown"
 lastmod: "2026-11-28"
 company_country: "China"
@@ -18,7 +18,7 @@ company_country: "China"
   <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-20)</small><br><small>Rests on a public mention on 2026-11-20. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -29,13 +29,12 @@ Tongao Greenchar is a biochar carbon removal project developer in China. It was 
 
 ## History
 
-- **2026-11-28** — Status: No recent evidence → Active. Rests on a public mention on 2026-11-20.
-- **2026-11-28** — Method set to Biochar production
-- **2026-11-20** — News: GreenChar Climate Solutions: Isometric has signed its first project developers in China, providing... ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-304decc0732f))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://isometric.com/writing-articles/isometric-signs-its-first-carbon-removal-projects-in-china))
-- **2026-11-16** — Classified as Biochar, review needed, 🟡 Moderate
-- **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/greenchar-climate-solutions/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (No recent evidence → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as Biochar
+- **2026-11-16:** Added to the directory ([source](https://www.linkedin.com/company/greenchar-climate-solutions/))
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "Carbonizes wood and biomass residues into charcoal, biocarbon, biocoal and biochar, and uses the process heat to cogenerate renewable electricity."
 url: "/directory/carbonex/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Carbonex: biochar as a side business, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonex.fr"
@@ -22,8 +22,8 @@ company_country: "France"
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonex.fr" target="_blank" rel="noopener">https://www.carbonex.fr</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/soler-group/">SOLER Group</a><br><small>Entries that belong together (parent and subsidiary); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/soler-group/">SOLER Group</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
@@ -36,10 +36,11 @@ Carbonex is a French charcoal and biocarbon maker founded in 1993 and based in G
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.carbonex.fr))
-- **2026-11-16** — Classified as Biochar, side business, 🟡 Moderate ([source](https://www.cbinsights.com/company/carbonex))
-- **2026-11-16** — Classified as Biochar, review needed, 🟡 Moderate
-- **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/carbonex/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.carbonex.fr))
+- **2026-11-16:** Classified as Biochar
+- **2026-11-16:** Added to the directory ([source](https://www.linkedin.com/company/carbonex/))
 
 ---
 

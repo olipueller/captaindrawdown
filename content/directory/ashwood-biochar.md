@@ -5,7 +5,7 @@ type: "directory"
 description: "Gasification/pyrolysis of woody biomass waste to produce biochar sold as soil amendment with carbon sequestration co-benefit."
 url: "/directory/ashwood-biochar/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Ashwood Biochar: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://ashwoodbiochar.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://ashwoodbiochar.com/" target="_blank" rel="noopener">https://ashwoodbiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ashwood-trinity/" target="_blank" rel="noopener">ashwood-trinity</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,13 +36,12 @@ Ashwood Biochar is a Lexington, Kentucky producer of wood-based biochar made fro
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Biochar production ([source](https://ashwoodbiochar.com/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://ecmc.colorado.gov/sites/ecmc/files/documents/CO_HB_23_1069_Pilot_Study_Recommendation.pdf))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://ashwoodbiochar.com/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://ecmc.colorado.gov/sites/ecmc/files/documents/CO_HB_23_1069_Pilot_Study_Recommendation.pdf))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://ashwoodbiochar.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://ashwoodbiochar.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://ashwoodbiochar.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

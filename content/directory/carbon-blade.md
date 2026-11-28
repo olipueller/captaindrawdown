@@ -33,20 +33,17 @@ Carbon Blade is a San Diego-based startup founded around 2021 that develops modu
 
 ## History
 
-- **2026-11-28** — Marked as closed: According to HGP Auction, Carbon Blade's pilot capture equipment was sold at a liquidation auction in San Diego on 6-7… ([source](https://www.hgpauction.com/auctions/33033/carbon-blade/))
-- **2026-11-28** — Method set to Electrochemical ([source](https://www.carbon-blade.com/))
-- **2026-11-16** — Status Suspect → Moderate
-- **2026-11-16** — Classified as DAC, supplier, 🟠 Suspect ([source](https://www.hgpauction.com/auctions/33033/carbon-blade/))
-- **2026-11-16** — Reactivated: website reachable again
-- **2026-04-19** — Deactivated: website unreachable
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.sdbj.com/technology/clean-tech/carbon-blade-seeking-new-era-of-carbon-capture-tech/))
-- **2026-04-19** — Merged a duplicate entry: Carbon Blade DAC
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-18** — Classified as DAC, supplier, 🟢 Active ([source](https://www.carbon-blade.com/home))
-- **2026-04-18** — Added to the directory ([source](https://carbon-blade.com/))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.carbon-blade.com/home))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Marked as closed: According to HGP Auction, Carbon Blade's pilot capture equipment was sold at a liquidation auction in San Diego on 6-7 November 2025; ([source](https://www.hgpauction.com/auctions/33033/carbon-blade/))
+- **2026-11-28:** Method set to Electrochemical ([source](https://www.carbon-blade.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Reactivated: website answers again
+- **2026-04-19:** Deactivated: website did not answer
+- **2026-04-19:** Merged with a duplicate entry: Carbon Blade DAC
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as DAC, supplier ([source](https://www.carbon-blade.com/home))
+- **2026-04-18:** Added to the directory ([source](https://carbon-blade.com/))
 
 ---
 

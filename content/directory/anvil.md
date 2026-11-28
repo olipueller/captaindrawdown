@@ -5,7 +5,7 @@ type: "directory"
 description: "Direct air mineralization using alkaline-bearing ores in a proprietary low-energy reactor to form durable solid carbonates stored on-site."
 url: "/directory/anvil/"
 pathway: "Mineralization"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Anvil: mineralization company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.anvilcarbon.com"
@@ -23,9 +23,9 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.anvilcarbon.com" target="_blank" rel="noopener">https://www.anvilcarbon.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/anvil-capture-systems/" target="_blank" rel="noopener">anvil-capture-systems</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 1 open role on the cdrjobs board on 2026-11-28 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -38,17 +38,18 @@ Anvil Capture Systems is a CDR company focused on developing and scaling the CO2
 
 ## History
 
-- **2026-11-28** — Method set to Mineral carbonation process ([source](https://www.anvilcarbon.com))
-- **2026-10-23** — News: Anvil: Anvil Capture Systems is thrilled to announce an AmplifyMass award from Massachusetts Clean… ([source](https://www.linkedin.com/company/anvil-capture-systems/#post-d0846f89b6a1))
-- **2026-09-07** — News: Anvil Capture Systems: Anvil Capture Systems is thrilled to announce an AmplifyMass award from… ([source](https://www.linkedin.com/company/anvil-capture-systems/#post-fc165ab049cc))
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://frontierclimate.com/writing/fall-2024-prepurchases))
-- **2026-04-19** — Merged a duplicate entry: Anvil Capture Systems
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.anvilcarbon.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.anvilcarbon.com))
-- **2026-04-18** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.anvilcarbon.com))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Mineral carbonation process ([source](https://www.anvilcarbon.com))
+- **2026-04-19:** Merged with a duplicate entry: Anvil Capture Systems
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as Mineralization, supplier ([source](https://www.anvilcarbon.com))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-10-23:** Anvil: Anvil Capture Systems is thrilled to announce an AmplifyMass award from Massachusetts Clean ... ([source](https://www.linkedin.com/company/anvil-capture-systems/#post-d0846f89b6a1))
+- **2026-09-07:** Anvil Capture Systems: Anvil Capture Systems is thrilled to announce an AmplifyMass award from ... ([source](https://www.linkedin.com/company/anvil-capture-systems/#post-fc165ab049cc))
 
 ---
 

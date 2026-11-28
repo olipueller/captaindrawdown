@@ -2,10 +2,10 @@
 title: "Silver Bullet Biochar"
 layout: "single"
 type: "directory"
-description: "Stated intent to produce biochar via pyrolysis of biomass feedstocks for carbon removal, based in Singapore."
+description: "Silver Bullet Biochar develops biochar pilot projects in Sri Lanka that turn waste and invasive biomass into soil amendment for carbon removal."
 url: "/directory/silver-bullet-biochar/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Silver Bullet Biochar: biochar company, Singapore | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://silverbulletbiochar.com/"
@@ -22,13 +22,13 @@ company_country: "Singapore"
   <tr><th>Website</th><td><a href="https://silverbulletbiochar.com/" target="_blank" rel="noopener">https://silverbulletbiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/silver-bullet-biochar/" target="_blank" rel="noopener">silver-bullet-biochar</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-No press coverage, registry listings, partnerships, or evidence of biochar deliveries or carbon credit issuance were found in web research. Pathway is biochar (pyrolysis of biomass).
+Silver Bullet Biochar works on biochar production in Sri Lanka and lists contacts in Sri Lanka, the UK and the USA. Its website describes pilot work at two Sri Lankan sites. One is a mechanised project in Udukawa that turns waste cinnamon wood into biochar for biofertiliser using its own NOVA-1 pyrolyser. The other is an artisanal project in Gonnoruwa that turns invasive Prosopis juliflora into biochar for local smallholder farms. The company also offers free educational material and workshops on biochar for farmers and gardeners.
 
 ![Silver Bullet Biochar website](/screenshots/silver-bullet-biochar.png)
 
@@ -36,15 +36,12 @@ No press coverage, registry listings, partnerships, or evidence of biochar deliv
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Biochar production ([source](https://silverbulletbiochar.com/))
-- **2026-09-15** — Status Active → Likely Dead ([source](https://www.linkedin.com/company/silver-bullet-biochar))
-- **2026-05-01** — Status Moderate → Active ([source](https://www.linkedin.com/company/silver-bullet-biochar))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://silverbulletbiochar.com/))
-- **2026-04-19** — Status Suspect → Active ([source](https://www.linkedin.com/company/silver-bullet-biochar))
-- **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://silverbulletbiochar.com/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://www.linkedin.com/company/silver-bullet-biochar))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://silverbulletbiochar.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.linkedin.com/company/silver-bullet-biochar))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

@@ -2,10 +2,10 @@
 title: "Bussme Energy"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes wood chips and garden/park waste in modified solid-fuel district heating boilers (PyCCS configuration) to co-produce heat and EBC-certified biochar, selling carbon removal as CORCs on…"
+description: "Pyrolyzes wood chips and garden/park waste in modified solid-fuel district heating boilers (PyCCS configuration) to co-produce heat and EBC-certified biochar, selling carbon removal as CORCs on Puro.earth."
 url: "/directory/bussme-biochar/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Bussme Energy: biochar as a side business, Sweden | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.bussmeenergy.se/biokol/"
@@ -20,11 +20,11 @@ aliases: ["/directory/bussme-energy/"]
   <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
-  <tr><th>Website</th><td><a href="https://www.bussmeenergy.se/biokol/" target="_blank" rel="noopener">https://www.bussmeenergy.se/biokol/</a></td></tr>
+  <tr><th>Website</th><td><a href="https://www.bussmeenergy.se/biokol/" target="_blank" rel="noopener">https://www.bussmeenergy.se/biokol/</a> <small>(website of the parent company)</small></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bussme-energy/" target="_blank" rel="noopener">bussme-energy</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth</td></tr>
 </table>
 
@@ -49,28 +49,18 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Merged a duplicate entry: Bussme Energy and its biochar line are one company
-- **2026-11-28** — Method set to Biochar production ([source](https://www.bussmeenergy.se/))
-- **2026-11-28** — Method set to Biochar production ([source](https://www.bussmeenergy.se/biokol/))
-- **2026-10-15** — Status Moderate → Active
-- **2026-09-16** — News: Carbon Dioxide Removal Market - A Global and Regional Analysis: Focus on Technology Type, Carbon… ([source](https://bisresearch.com/industry-report/carbon-dioxide-removal-market.html))
-- **2026-05-11** — Status Likely Dead → Active ([source](https://www.mynewsdesk.com/se/sysav/news/sysav-och-bussme-biochar-testar-biokol-fraan-traedgaardsavfall-477855))
-- **2026-05-01** — Status Suspect → Likely Dead ([source](https://www.mynewsdesk.com/se/sysav/news/sysav-och-bussme-biochar-testar-biokol-fraan-traedgaardsavfall-477855))
-- **2026-04-19** — Classified as Biochar, side business, 🟠 Suspect ([source](https://www.bussmeenergy.se/biokol/))
-- **2026-04-19** — Classified as Biochar, side business, 🟡 Moderate ([source](https://www.bussmeenergy.se/biokol/))
-- **2026-04-19** — Reactivated: website reachable again
-- **2026-04-19** — Deactivated: website unreachable
-- **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://registry.puro.earth/projects/665890))
-- **2026-04-19** — Classified as Biochar, division, 🟠 Suspect ([source](https://www.bolagsfakta.se/5592766702-Bussme_Biochar_AB))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Status Moderate → Likely Dead ([source](https://www.mynewsdesk.com/se/sysav/news/sysav-och-bussme-biochar-testar-biokol-fraan-traedgaardsavfall-477855))
-- **2026-04-19** — Classified as Biochar, division, 🟡 Moderate ([source](https://puro.earth/services/scaling-biochar-tech-to-fight-climate-change-100020))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.bussmeenergy.se/biokol/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://registry.puro.earth/projects/665890))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Merged with a duplicate entry: Bussme Energy
+- **2026-11-28:** Method set to Biochar production ([source](https://www.bussmeenergy.se/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.bussmeenergy.se/biokol/))
+- **2026-04-19:** Reactivated: website answers again
+- **2026-04-19:** Deactivated: website did not answer
+- **2026-04-19:** Now listed as division of a larger company ([source](https://puro.earth/services/scaling-biochar-tech-to-fight-climate-change-100020))
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://registry.puro.earth/projects/665890))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

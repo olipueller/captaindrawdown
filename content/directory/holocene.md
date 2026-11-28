@@ -33,15 +33,13 @@ Holocene Climate Corporation is a Knoxville, Tennessee DAC startup founded in 20
 
 ## History
 
-- **2026-11-28** — Marked as closed: In April 2025 Holocene was acquired by Oxy Low Carbon Ventures, a subsidiary of Occidental Petroleum, and joined Carbon… ([source](https://cen.acs.org/environment/greenhouse-gases/Oxy-buys-direct-air-capture/103/web/2025/04))
-- **2026-11-28** — Method set to Liquid solvent ([source](https://theholocene.co/))
-- **2026-06-15** — Status Active → Moderate
-- **2026-05-01** — Status Moderate → Active
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as DAC, division, 🟢 Active ([source](https://heatmap.news/climate-tech/occidental-buys-holocene))
-- **2026-04-19** — Classified as DAC, division, 🟡 Moderate ([source](https://heatmap.news/climate-tech/occidental-buys-holocene))
-- **2026-04-18** — Classified as DAC, division, 🟢 Active ([source](https://cen.acs.org/environment/greenhouse-gases/Oxy-buys-direct-air-capture/103/web/2025/04))
-- **2026-04-18** — Added to the directory ([source](https://theholocene.co/))
+### The entry
+
+- **2026-11-28:** Marked as closed: In April 2025 Holocene was acquired by Oxy Low Carbon Ventures, a subsidiary of Occidental Petroleum, and joined Carbon Engineering in Oxy's direct air capture technology portfolio ([source](https://cen.acs.org/environment/greenhouse-gases/Oxy-buys-direct-air-capture/103/web/2025/04))
+- **2026-11-28:** Method set to Liquid solvent ([source](https://theholocene.co/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as DAC, division of a larger company ([source](https://cen.acs.org/environment/greenhouse-gases/Oxy-buys-direct-air-capture/103/web/2025/04))
+- **2026-04-18:** Added to the directory ([source](https://theholocene.co/))
 
 ---
 

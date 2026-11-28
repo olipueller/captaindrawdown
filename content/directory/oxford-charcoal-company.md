@@ -2,10 +2,10 @@
 title: "Oxford Charcoal Company"
 layout: "single"
 type: "directory"
-description: "Operates charcoal kilns that pyrolyze sustainably-sourced British wood, producing lumpwood BBQ charcoal as the main product with biochar as a co-product bagged for gardening and horticultural soil…"
+description: "UK maker of British barbecue charcoal that also sells biochar for use as a garden and horticultural soil additive."
 url: "/directory/oxford-charcoal-company/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Oxford Charcoal Company: biochar as a side business, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.oxfordcharcoal.co.uk/"
@@ -14,7 +14,7 @@ company_country: "United Kingdom"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar the company sells for adding to garden and horticultural soil counts as carbon removal; its main business, barbecue charcoal, is burned and does not count.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar the company sells for mixing into soil can count as carbon removal. Its main business, barbecue charcoal that customers burn, does not.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -24,13 +24,13 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://www.oxfordcharcoal.co.uk/" target="_blank" rel="noopener">https://www.oxfordcharcoal.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/the-oxford-charcoal-company-ltd/" target="_blank" rel="noopener">the-oxford-charcoal-company-ltd</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Oxford Charcoal Company is a UK producer of ethically-sourced lumpwood gourmet charcoal and biochar, grown in British woodlands. Biochar is described on their own site as a bi-product of the charcoal-making process, used for gardening, horticultural and agricultural purposes as a soil enhancer. They sell biochar in retail bags to gardeners rather than issuing carbon removal credits via registries, making CDR a minor adjacent product line to their BBQ charcoal business.
+Oxford Charcoal Company is a UK maker of lumpwood barbecue charcoal, produced by heating wood from British woodlands in a sealed retort and certified under the Grown in Britain standard. It also sells charcoal from partners in Ukraine, along with briquettes, smoking logs and barbecue accessories. Alongside its fuel products, the company sells biochar for adding to garden and horticultural soil.
 
 ![Oxford Charcoal Company website](/screenshots/oxford-charcoal-company.png)
 
@@ -38,15 +38,13 @@ Oxford Charcoal Company is a UK producer of ethically-sourced lumpwood gourmet c
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The…
-- **2026-11-28** — Method set to Biochar production ([source](https://www.oxfordcharcoal.co.uk/))
-- **2026-09-15** — Status Suspect → Likely Dead ([source](https://www.oxfordcharcoal.co.uk/))
-- **2026-05-01** — Status Active → Suspect ([source](https://www.oxfordcharcoal.co.uk/))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.oxfordcharcoal.co.uk/gardening-biochar-grow-lush-vegetables))
-- **2026-04-19** — Status Active → Suspect ([source](https://www.oxfordcharcoal.co.uk/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.oxfordcharcoal.co.uk/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.oxfordcharcoal.co.uk/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.oxfordcharcoal.co.uk/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.oxfordcharcoal.co.uk/gardening-biochar-grow-lush-vegetables))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.oxfordcharcoal.co.uk/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "Converts forestry-waste biochar via a patented process into a liquid concrete admixture (deltaC) that stores biogenic carbon and reduces cement use."
 url: "/directory/alterbiota/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "alterBiota: biochar company, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://alterbiota.com/"
@@ -23,8 +23,8 @@ company_country: "Canada"
   <tr><th>Website</th><td><a href="https://alterbiota.com/" target="_blank" rel="noopener">https://alterbiota.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/alterbiotainc/" target="_blank" rel="noopener">alterbiotainc</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-16)</small><br><small>Rests on a public mention on 2026-08-16 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,18 +37,20 @@ alterBiota is a Nova Scotia-based cleantech startup that makes deltaC (∆C), a 
 
 ## History
 
-- **2026-11-28** — Focus changed from ecosystem to supplier: the company is a supplier by its method (Biochar in materials)
-- **2026-11-28** — Method changed from Biochar products to Biochar in materials; Role is now supplier ([source](https://alterbiota.com/))
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Biochar products)
-- **2026-11-28** — Method set to Biochar products ([source](https://alterbiota.com/))
-- **2026-08-16** — News: alterBiota: Today we issued a press release outlining our push into commercializing deltaC… ([source](https://www.linkedin.com/company/alterbiotainc/#post-0b6563a1ae96))
-- **2026-08-09** — News: alterBiota: alterBiota has entered the commercialization phase with DeltaC, a liquid biochar… ([source](https://www.linkedin.com/company/alterbiotainc/#post-9c3ee051f976))
-- **2026-08-02** — News: alterBiota: Exciting day for alterBiota and ÎC! Our engineered liquid biochar admixture has been… ([source](https://www.linkedin.com/company/alterbiotainc/#post-37c18058f2d5))
-- **2026-07-25** — News: alterBiota: Exciting day for alterBiota and ΔC! Our engineered liquid biochar admixture has been… ([source](https://www.linkedin.com/company/alterbiotainc/#post-6f06a9994a1f))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.newswire.ca/news-releases/alterbiota-enters-commercialization-phase-with-deltac-a-liquid-biochar-admixture-transforming-concrete-832873178.html))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://alterbiota.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://betakit.com/alterbiota-closes-4-million-seed-round-in-mission-to-decarbonize-concrete/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Now listed as supplier: the company is a supplier by its method (Biochar in materials)
+- **2026-11-28:** Method changed from Biochar products to Biochar in materials; Role is now supplier ([source](https://alterbiota.com/))
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Biochar products)
+- **2026-11-28:** Method set to Biochar products ([source](https://alterbiota.com/))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://betakit.com/alterbiota-closes-4-million-seed-round-in-mission-to-decarbonize-concrete/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-16:** alterBiota: Today we issued a press release outlining our push into commercializing deltaC ... ([source](https://www.linkedin.com/company/alterbiotainc/#post-0b6563a1ae96))
+- **2026-08-09:** alterBiota: alterBiota has entered the commercialization phase with DeltaC, a liquid biochar ... ([source](https://www.linkedin.com/company/alterbiotainc/#post-9c3ee051f976))
+- **2026-08-02:** alterBiota: Exciting day for alterBiota and ΔC! Our engineered liquid biochar admixture has been ... ([source](https://www.linkedin.com/company/alterbiotainc/#post-37c18058f2d5))
 
 ---
 

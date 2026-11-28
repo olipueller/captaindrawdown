@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolyzes forestry co-products (sawdust, woodchip) using PYREG and BioMaCon units to produce biochar tailored for dairy manure management on UK farms."
 url: "/directory/black-bull-biochar/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Black Bull Biochar: biochar company, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.blackbullbiochar.com/"
@@ -22,9 +22,9 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://www.blackbullbiochar.com/" target="_blank" rel="noopener">https://www.blackbullbiochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/black-bull-biochar-ltd/" target="_blank" rel="noopener">black-bull-biochar-ltd</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 3 open roles on the cdrjobs board on 2026-11-28 and 3 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2029-09-16)</small></td></tr>
 </table>
 
@@ -46,14 +46,16 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.blackbullbiochar.com/))
-- **2026-11-26** — News: What does it actually take to get a biochar project from production to issued carbon credits? Our... ([source](https://www.linkedin.com/feed/update/urn:li:share:7531637007408656384/))
-- **2026-08-21** — News: Black Bull Biochar: Black Bull Biochar is back at #Groundswell ! Come find us at Stand E9. Daniel ([source](https://www.linkedin.com/company/black-bull-biochar-ltd/#post-962d8f05940e))
-- **2026-08-21** — News: Black Bull Biochar: I'm really thrilled to show you some great validation regarding biochar and its ([source](https://www.linkedin.com/company/black-bull-biochar-ltd/#post-338803ee8a1c))
-- **2026-08-01** — News: Bluefield Renewable Energy: https://lnkd.in/gcAZQQRT We can surely use feed grade biochar for all… ([source](https://www.linkedin.com/company/bluefieldrenewable/#post-d20b1de985da))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.bioenergy-news.com/news/black-bull-biochar-secures-4-million-for-biochar-expansion/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.blackbullbiochar.com/about-us))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.blackbullbiochar.com/))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.blackbullbiochar.com/about-us))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-21:** Black Bull Biochar: Black Bull Biochar is back at #Groundswell ! Come find us at Stand E9. ... ([source](https://www.linkedin.com/company/black-bull-biochar-ltd/#post-962d8f05940e))
+- **2026-08-21:** Black Bull Biochar: I'm really thrilled to show you some great validation regarding biochar and ... ([source](https://www.linkedin.com/company/black-bull-biochar-ltd/#post-338803ee8a1c))
 
 ---
 

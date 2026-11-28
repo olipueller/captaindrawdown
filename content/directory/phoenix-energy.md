@@ -2,10 +2,10 @@
 title: "Phoenix Energy"
 layout: "single"
 type: "directory"
-description: "Develops and operates community-scale biomass gasification plants that convert forestry and agricultural waste into renewable electricity, heat, and biochar, with the solid carbon sequestered as a…"
+description: "Develops and operates community-scale biomass gasification plants that convert forestry and agricultural waste into renewable electricity, heat, and biochar, with the solid carbon sequestered as a durable CDR product."
 url: "/directory/phoenix-energy/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Phoenix Energy: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.phoenixenergy.net/"
@@ -23,8 +23,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.phoenixenergy.net/" target="_blank" rel="noopener">https://www.phoenixenergy.net/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/phoenix-energy-1/" target="_blank" rel="noopener">phoenix-energy-1</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-06)</small><br><small>Rests on a public mention on 2026-09-06. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,15 +37,17 @@ Phoenix Energy develops, owns, and operates community-scale Bioenergy with Carbo
 
 ## History
 
-- **2026-11-28** — Pathway changed from BECCS to Biochar; Method set to Biochar as a co-product ([source](https://www.phoenixenergy.net/))
-- **2026-09-06** — News: Phoenix Energy: Hey look at that! Three cheers to CA Wildfire &amp; Forest Resilience Task Force… ([source](https://www.linkedin.com/company/phoenix-energy-1/#post-3a7f17556ac7))
-- **2026-07-24** — News: Phoenix Energy: ICYMI: USDA allocated $61.24 million to three California companies through its… ([source](https://www.linkedin.com/company/phoenix-energy-1/#post-a4d56a97551f))
-- **2026-04-24** — News: Biochar so strongly adsorbs heavy metals that it would most likely be safe in reality to use it if… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mkaprju2x226))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.phoenixenergy.net/))
-- **2026-04-19** — Status Active → Suspect ([source](https://carbonherald.com/podcast-beccs-is-the-way-forward-greg-stangl-phoenix-energy-ceo/))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.phoenixenergy.net/project-sites))
-- **2026-04-18** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.phoenixenergy.net/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Pathway changed from BECCS to Biochar; Method set to Biochar as a co-product ([source](https://www.phoenixenergy.net/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as BECCS, supplier ([source](https://www.phoenixenergy.net/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-09-06:** Phoenix Energy: Hey look at that! Three cheers to CA Wildfire & Forest Resilience Task Force ... ([source](https://www.linkedin.com/company/phoenix-energy-1/#post-3a7f17556ac7))
+- **2026-07-24:** Phoenix Energy: ICYMI: USDA allocated $61.24 million to three California companies through its ... ([source](https://www.linkedin.com/company/phoenix-energy-1/#post-a4d56a97551f))
 
 ---
 

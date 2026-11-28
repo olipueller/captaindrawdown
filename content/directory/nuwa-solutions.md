@@ -2,10 +2,10 @@
 title: "NuWa Solutions"
 layout: "single"
 type: "directory"
-description: "Develops Ocean Alkalinity Enhancement (OAE) projects for verifiable marine CO2 removal, with MRV, safety guardrails, and community-first project design, alongside blue carbon approaches."
+description: "NuWa Solutions develops coastal ocean alkalinity enhancement projects in Maine, from site screening and monitoring design to pilot readiness."
 url: "/directory/nuwa-solutions/"
 pathway: "Ocean CDR"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "NuWa Solutions: ocean CDR company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.nuwasolutions.org/"
@@ -22,13 +22,13 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.nuwasolutions.org/" target="_blank" rel="noopener">https://www.nuwasolutions.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nuwasolutions/" target="_blank" rel="noopener">nuwasolutions</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-02)</small><br><small>Rests on a public mention on 2026-08-02 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-NuWa Solutions was founded in 2025 and is headquartered in Dover, DE, with 1 total employee. The company develops Ocean Alkalinity Enhancement for verifiable marine CO2 removal, with rigorous MRV, safety guardrails, and community-first project design. It is an early-stage, pre-credit mCDR supplier led by founder Elliott Roberts (previously at Ephemeral Carbon and University of Delaware).
+NuWa Solutions is a Maine-based company that develops coastal ocean alkalinity enhancement projects, which add mineral alkalinity to seawater so the ocean can store more CO2. Its work comes before field deployment: site screening, baseline monitoring, pilot design, permitting alignment, measurement and verification planning, and local partnerships. The company was founded by chemical oceanographer Dr. Elliott Roberts and is seeking funders, future carbon removal buyers and site partners for pilot development.
 
 ![NuWa Solutions website](/screenshots/nuwa-solutions.png)
 
@@ -36,15 +36,16 @@ NuWa Solutions was founded in 2025 and is headquartered in Dover, DE, with 1 tot
 
 ## History
 
-- **2026-11-28** — Status: Suspect → Active. Rests on a public mention on 2026-08-02 and 1 more dated sign.
-- **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://www.nuwasolutions.org/))
-- **2026-11-15** — Status Active → Suspect ([source](https://www.carbontosea.org/2026-hill-day/))
-- **2026-08-15** — Status Moderate → Active ([source](https://www.carbontosea.org/2026-hill-day/))
-- **2026-08-02** — News: NuWa Solutions: Thank you to the ocean community at large for standing up for the Ocean… ([source](https://www.linkedin.com/company/nuwasolutions/#post-717fea37ec08))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://www.nuwasolutions.org/))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://www.nuwasolutions.org/about))
-- **2026-04-18** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://www.nuwasolutions.org/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Ocean alkalinity enhancement ([source](https://www.nuwasolutions.org/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Suspect → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Ocean CDR, supplier ([source](https://www.nuwasolutions.org/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-02:** NuWa Solutions: Thank you to the ocean community at large for standing up for the Ocean ... ([source](https://www.linkedin.com/company/nuwasolutions/#post-717fea37ec08))
 
 ---
 

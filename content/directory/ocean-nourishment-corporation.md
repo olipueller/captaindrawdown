@@ -2,10 +2,10 @@
 title: "Ocean Nourishment Corporation"
 layout: "single"
 type: "directory"
-description: "Develops ocean fertilization technology using a proprietary macronutrient biostimulant (PhytoPlus) deployed from ships/offshore platforms to stimulate phytoplankton growth and sequester CO2 in the…"
+description: "Develops ocean fertilization technology using a proprietary macronutrient biostimulant (PhytoPlus) deployed from ships/offshore platforms to stimulate phytoplankton growth and sequester CO2 in the deep ocean."
 url: "/directory/ocean-nourishment-corporation/"
 pathway: "Ocean CDR"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Ocean Nourishment Corporation: ocean CDR company, Australia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.oceannourishment.com/"
@@ -17,13 +17,13 @@ company_country: "Australia"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Ocean fertilisation<br><small>Adds nutrients such as iron so that plankton growth carries carbon to depth.</small></td></tr>
+  <tr><th>Method</th><td>Ocean fertilization<br><small>Adds nutrients such as iron so that plankton growth carries carbon to depth.</small></td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://www.oceannourishment.com/" target="_blank" rel="noopener">https://www.oceannourishment.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ocean-nourishment-corporation/" target="_blank" rel="noopener">ocean-nourishment-corporation</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-17)</small><br><small>Rests on a public mention on 2026-08-17. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,15 +36,16 @@ Ocean Nourishment Corporation (ONC) is an Australian company incorporated in 200
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → Active. Rests on a public mention on 2026-08-17.
-- **2026-11-28** — Method set to Ocean fertilisation ([source](https://www.oceannourishment.com/))
-- **2026-11-16** — Status Active → Likely Dead ([source](https://hakaimagazine.com/news/iron-fertilization-isnt-going-to-save-us/))
-- **2026-08-17** — News: Ocean Nourishment Corporation: Marine-Carbon Dioxide Removal (Sydney) Important marine research is… ([source](https://www.linkedin.com/company/ocean-nourishment-corporation/#post-a441f069ed3a))
-- **2026-05-01** — Status Moderate → Active ([source](https://hakaimagazine.com/news/iron-fertilization-isnt-going-to-save-us/))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://www.oceannourishment.com/))
-- **2026-04-19** — Status Moderate → Active ([source](https://hakaimagazine.com/news/iron-fertilization-isnt-going-to-save-us/))
-- **2026-04-18** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://www.oceannourishment.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Ocean fertilisation ([source](https://www.oceannourishment.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Ocean CDR, supplier ([source](https://www.oceannourishment.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-17:** Ocean Nourishment Corporation: Marine-Carbon Dioxide Removal (Sydney) Important marine research is ... ([source](https://www.linkedin.com/company/ocean-nourishment-corporation/#post-a441f069ed3a))
 
 ---
 

@@ -2,10 +2,10 @@
 title: "FETZER Rohstoffe + Recycling"
 layout: "single"
 type: "directory"
-description: "Pyrolysis of wood chips and spelt husks at 550–720°C to produce EBC-certified biochar for agricultural and animal-husbandry markets."
+description: "German recycling company that produces EBC-certified Moola biochar from plant biomass for soil, animal feed and stable bedding."
 url: "/directory/fetzer-rohstoffe-recycling/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "FETZER Rohstoffe + Recycling: biochar as a side business, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.moola-pflanzenkohle.de"
@@ -20,12 +20,12 @@ company_country: "Germany"
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.moola-pflanzenkohle.de" target="_blank" rel="noopener">https://www.moola-pflanzenkohle.de</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-FETZER Rohstoffe + Recycling GmbH is a recycling company in Eislingen, Germany, that has produced Moola biochar from wood chips since 2013 using three pyrolysis plants (~1,500 m³/year), with waste heat reused at the recycling facility. Moola products are EBC-AgroBio and EBC-Csink certified and sold via retail (e.g. Dehner) and to farmers as soil amendment, feed additive, and animal bedding. Biochar is an adjacent product line to the core recycling business.
+FETZER Rohstoffe + Recycling GmbH is a recycling company in Eislingen, Germany, that makes biochar under the Moola brand by pyrolysing wood chips and other plant biomass. It has produced biochar since 2013 in three pyrolysis plants with an output of about 1,500 m³ per year, and the waste heat is used at its recycling site. Moola is sold through retailers such as Dehner and directly to farmers as a soil amendment, feed additive and animal bedding, and carries EBC-AgroBio and EBC-Csink certification.
 
 ![FETZER Rohstoffe + Recycling website](/screenshots/fetzer-rohstoffe-recycling.png)
 
@@ -33,21 +33,15 @@ FETZER Rohstoffe + Recycling GmbH is a recycling company in Eislingen, Germany, 
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The…
-- **2026-11-28** — Method set to Biochar production ([source](https://www.moola-pflanzenkohle.de))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://fyi-pk-big.de/fetzer-rohstoffe-recycling-gmbh/))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.moola-pflanzenkohle.de/))
-- **2026-04-19** — Merged duplicate entries: Moola Pflanzenkohle, Fetzer Rohstoffe
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.moola-pflanzenkohle.de/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.moola-pflanzenkohle.de/ueber-uns))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.moola-pflanzenkohle.de/ueber-uns))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://fyi-pk-big.de/fetzer-rohstoffe-recycling-gmbh/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.moola-pflanzenkohle.de/kontakt))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.klimate.co/project/fetzer-rohstoffe-moola-biochar))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.moola-pflanzenkohle.de))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.moola-pflanzenkohle.de/))
+- **2026-04-19:** Merged with a duplicate entry: Moola Pflanzenkohle, Fetzer Rohstoffe
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.klimate.co/project/fetzer-rohstoffe-moola-biochar))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

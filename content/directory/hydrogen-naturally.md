@@ -2,10 +2,10 @@
 title: "Hydrogen Naturally"
 layout: "single"
 type: "directory"
-description: "Gasifies forestry residual wood pellets to produce hydrogen plus a pure CO2 stream that is compressed and injected into onshore saline formations or depleted gas reservoirs."
+description: "Develops hubs in Canada that gasify forestry residuals into hydrogen and store the captured biogenic CO2 in saline formations."
 url: "/directory/hydrogen-naturally/"
 pathway: "BECCS"
-liveliness: "🔴 Likely Dead"
+liveliness: "Likely dead"
 seo_title: "Hydrogen Naturally: BECCS company, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.h2naturally.com/"
@@ -22,13 +22,13 @@ company_country: "Canada"
   <tr><th>Website</th><td><a href="https://www.h2naturally.com/" target="_blank" rel="noopener">https://www.h2naturally.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/hydrogen-naturally/" target="_blank" rel="noopener">hydrogen-naturally</a></td></tr>
   <tr><th>Status</th><td>Likely dead<br><small>No dated sign of activity in the last 12 months, and its website shows a parked or abandoned domain (2026-11-28). <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Hydrogen Naturally (H2N) is a Canadian startup founded by Brian Fehr and Ian MacGregor that plans to build BECCS hubs gasifying forestry residuals into carbon-negative "Bright Green" hydrogen while permanently sequestering the biogenic CO2 in saline formations. The company is backed by Peak Renewables and North West Capital Partners, with a first hub planned for Alberta's Industrial Heartland, and received $3M from Emissions Reduction Alberta in April 2025 for a FEED study.
+Hydrogen Naturally (H2N) is a Canadian company founded by Brian Fehr and Ian MacGregor that develops bioenergy with carbon capture and storage hubs. Its process gasifies forestry residuals to produce hydrogen and captures the biogenic CO2 for permanent storage in saline formations. The company is backed by Peak Renewables and North West Capital Partners and is developing a first hub in Alberta's Industrial Heartland. In April 2025 it received $3M from Emissions Reduction Alberta for a front-end engineering design (FEED) study.
 
 ![Hydrogen Naturally website](/screenshots/hydrogen-naturally.png)
 
@@ -36,13 +36,12 @@ Hydrogen Naturally (H2N) is a Canadian startup founded by Brian Fehr and Ian Mac
 
 ## History
 
-- **2026-11-28** — Method set to Biomass to hydrogen or fuels with CCS ([source](https://www.h2naturally.com/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://www.h2naturally.com/home-2))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.h2naturally.com))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://www.h2naturally.com/home-2))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.eralberta.ca/media-releases/turning-forestry-waste-into-industrial-fuel/))
-- **2026-04-18** — Classified as BECCS, supplier, 🟡 Moderate ([source](https://www.h2naturally.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biomass to hydrogen or fuels with CCS ([source](https://www.h2naturally.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as BECCS, supplier ([source](https://www.h2naturally.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

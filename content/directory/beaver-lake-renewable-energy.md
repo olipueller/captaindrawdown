@@ -33,16 +33,15 @@ Beaver Lake Renewable Energy LLC is a wholly-owned subsidiary of SunGas Renewabl
 
 ## History
 
-- **2026-11-28** — Marked as closed: SunGas Renewables announced on 12 June 2026 that it ceases further development of the Beaver Lake Biofuels project in… ([source](https://sungasrenewables.com/sungas-announces-cessation-of-beaver-lake-biofuels-project/))
-- **2026-11-28** — Back on the published directory, confirmed on 2026-11-28: the company's own website carries its name ([source](https://beaverlakerenewable.com/))
-- **2026-11-28** — Taken off the published directory until confirmed: no website of its own that carries its name, no registry entry
-- **2026-11-28** — Method set to Biomass to hydrogen or fuels with CCS ([source](https://beaverlakerenewable.com/))
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://beaverlakerenewable.com/))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as BECCS, division, 🟢 Active ([source](https://beaverlakerenewable.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Marked as closed: SunGas Renewables announced on 12 June 2026 that it ceases further development of the Beaver Lake Biofuels project in Louisiana ([source](https://sungasrenewables.com/sungas-announces-cessation-of-beaver-lake-biofuels-project/))
+- **2026-11-28:** Method set to Biomass to hydrogen or fuels with CCS ([source](https://beaverlakerenewable.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://beaverlakerenewable.com/))
+- **2026-04-19:** Classified as BECCS, division of a larger company ([source](https://beaverlakerenewable.com/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "It ships liquefied CO2 through a terminal at Port Esbjerg and injects it into the depleted Nini oil field, about 1,800 m below the Danish North Sea seabed."
 url: "/directory/ineos-greensand/"
 pathway: "CDR in general"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "INEOS Greensand: carbon removal services across pathways, Denmark | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.ineos.com/businesses/ineos-energy/"
@@ -22,11 +22,11 @@ company_country: "Denmark"
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
   <tr><th>Method</th><td>CO2 transport and storage<br><small>Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</small></td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
-  <tr><th>Website</th><td><a href="https://www.ineos.com/businesses/ineos-energy/" target="_blank" rel="noopener">https://www.ineos.com/businesses/ineos-energy/</a></td></tr>
+  <tr><th>Website</th><td><a href="https://www.ineos.com/businesses/ineos-energy/" target="_blank" rel="noopener">https://www.ineos.com/businesses/ineos-energy/</a> <small>(website of the parent company)</small></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ineos/" target="_blank" rel="noopener">ineos</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -39,11 +39,13 @@ INEOS Greensand is an offshore CO2 storage project in the Danish North Sea. INEO
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Pathway changed from BECCS to Enabling Tech; Method set to CO2 transport and storage ([source](https://www.ineos.com/businesses/ineos-energy/))
-- **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://www.ineos.com/news/shared-news/ineos-opens-the-first-full-scale-co%E2%82%82-storage-site-in-the-eu/))
-- **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/biocirc/#post-554bbe27b3e1))
+### The entry
+
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Pathway changed from BECCS to Enabling Tech; Method set to CO2 transport and storage ([source](https://www.ineos.com/businesses/ineos-energy/))
+- **2026-11-28:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as BECCS, side business ([source](https://www.ineos.com/news/shared-news/ineos-opens-the-first-full-scale-co%E2%82%82-storage-site-in-the-eu/))
+- **2026-11-16:** Added to the directory ([source](https://www.linkedin.com/company/biocirc/#post-554bbe27b3e1))
 
 ---
 

@@ -2,10 +2,10 @@
 title: "Low Carbon Materials"
 layout: "single"
 type: "directory"
-description: "Manufactures biochar-mineral matrix aggregates (OSTO® for concrete, ACLA® for asphalt) that embed biogenic carbon permanently into construction materials as a drop-in replacement for traditional…"
+description: "Manufactures biochar-mineral matrix aggregates (OSTO® for concrete, ACLA® for asphalt) that embed biogenic carbon permanently into construction materials as a drop-in replacement for traditional aggregates."
 url: "/directory/low-carbon-materials/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Low Carbon Materials: biochar company, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.lowcarbonmaterials.com/"
@@ -23,8 +23,8 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://www.lowcarbonmaterials.com/" target="_blank" rel="noopener">https://www.lowcarbonmaterials.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/lowcarbonmaterials/" target="_blank" rel="noopener">lowcarbonmaterials</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a public mention on 2026-11-16. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,23 +37,21 @@ Low Carbon Materials (LCM) is a Durham University spin-out based in Seaham, UK, 
 
 ## History
 
-- **2026-11-28** — Focus changed from ecosystem to supplier: the company is a supplier by its method (Biochar in materials)
-- **2026-11-28** — Method changed from Biochar products to Biochar in materials; Role is now supplier ([source](https://www.lowcarbonmaterials.com/items))
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Biochar products)
-- **2026-11-28** — Method set to Biochar products ([source](https://www.lowcarbonmaterials.com/))
-- **2026-11-16** — News: Global CO2 Initiative (University of Michigan): Following the incredible feature shared on our... ([source](https://www.linkedin.com/company/global-co2-initiative/#post-bee69e68c94f))
-- **2026-10-29** — News: Low Carbon Materials: ACLA® has been used to enable net zero asphalt to surface the roads of a… ([source](https://www.linkedin.com/company/lowcarbonmaterials/#post-4ce840250044))
-- **2026-09-22** — News: Low Carbon Materials: ð 2 more projects out the door. We sold out in 2025. Every tonne we… ([source](https://www.linkedin.com/company/lowcarbonmaterials/#post-476f30025cd6))
-- **2026-09-15** — Status Suspect → Active ([source](https://tracxn.com/d/companies/low-carbon-materials/__2WVJBc6xiAV9Y3XnRrYTGlrHAqIYfYtYY-z3ZurBvcc/funding-and-investors))
-- **2026-08-16** — News: Carbon To Stone: We are excited to announce the startup cohort for #GoBuild2026 with Amazon and the ([source](https://www.linkedin.com/company/carbon-to-stone/#post-05a4e1a726f1))
-- **2026-06-15** — Status Active → Suspect ([source](https://tracxn.com/d/companies/low-carbon-materials/__2WVJBc6xiAV9Y3XnRrYTGlrHAqIYfYtYY-z3ZurBvcc/funding-and-investors))
-- **2026-05-01** — Status Suspect → Active ([source](https://tracxn.com/d/companies/low-carbon-materials/__2WVJBc6xiAV9Y3XnRrYTGlrHAqIYfYtYY-z3ZurBvcc/funding-and-investors))
-- **2026-05-01** — Status Active → Suspect ([source](https://tracxn.com/d/companies/low-carbon-materials/__2WVJBc6xiAV9Y3XnRrYTGlrHAqIYfYtYY-z3ZurBvcc/funding-and-investors))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.lowcarbonmaterials.com/))
-- **2026-04-19** — Status Active → Suspect ([source](https://tracxn.com/d/companies/low-carbon-materials/__2WVJBc6xiAV9Y3XnRrYTGlrHAqIYfYtYY-z3ZurBvcc/funding-and-investors))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.lowcarbonmaterials.com/acla))
-- **2026-04-18** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://www.lowcarbonmaterials.com/news))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Now listed as supplier: the company is a supplier by its method (Biochar in materials)
+- **2026-11-28:** Method changed from Biochar products to Biochar in materials; Role is now supplier ([source](https://www.lowcarbonmaterials.com/items))
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Biochar products)
+- **2026-11-28:** Method set to Biochar products ([source](https://www.lowcarbonmaterials.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Pathway changed from Biomass Burial to Biochar ([source](https://www.lowcarbonmaterials.com/acla))
+- **2026-04-18:** Classified as Biomass Burial, supplier ([source](https://www.lowcarbonmaterials.com/news))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-10-29:** Low Carbon Materials: ACLA® has been used to enable net zero asphalt to surface the roads of a ... ([source](https://www.linkedin.com/company/lowcarbonmaterials/#post-4ce840250044))
+- **2026-09-22:** Low Carbon Materials: 2 more projects out the door. We sold out in 2025. Every tonne we ... ([source](https://www.linkedin.com/company/lowcarbonmaterials/#post-476f30025cd6))
 
 ---
 

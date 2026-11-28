@@ -2,10 +2,10 @@
 title: "Ecomerit Technologies"
 layout: "single"
 type: "directory"
-description: "Developing the Precipitor, an offshore wind-powered system that electrolyzes seawater and disperses an alkaline mist to react with atmospheric CO2, forming bicarbonate that sinks to the deep ocean."
+description: "Santa Barbara developer of marine energy systems and the Precipitor, a wind-powered unit that sprays an alkaline seawater mist to capture CO2 over the ocean."
 url: "/directory/ecomerit-technologies/"
 pathway: "Ocean CDR"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Ecomerit Technologies: ocean CDR as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.ecomerittech.com/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/ecomerit-technologies/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the Precipitor ocean alkalinity enhancement system is carbon removal. The turbines, wave energy, wind platform and desalination products are not.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
@@ -23,13 +25,13 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.ecomerittech.com/" target="_blank" rel="noopener">https://www.ecomerittech.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ecomerit-technologies/" target="_blank" rel="noopener">ecomerit-technologies</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Ecomerit Technologies is a Santa Barbara, California-based marine renewable energy product design studio founded by Jim and Brent Dehlsen. Its product portfolio spans Aquantis marine current turbines, Anacapa wave energy systems, SeaWell desalination buoys, and the Precipitor ocean alkalinity enhancement/mCDR system, so CDR is one adjacent activity within a broader renewable-energy R&D business.
+Ecomerit Technologies is a Santa Barbara, California company that develops marine renewable energy and ocean-based technologies. Its carbon removal design, the Precipitor, uses wind power and seawater to make an alkaline mist that reacts with CO2 in the air. The resulting bicarbonate droplets fall into the ocean to reduce surface acidity, a form of ocean alkalinity enhancement. The company also develops Aquantis marine current turbines, Anacapa wave energy systems, a floating wind turbine platform and SeaWell desalination buoys.
 
 ![Ecomerit Technologies website](/screenshots/ecomerit-technologies.png)
 
@@ -37,14 +39,13 @@ Ecomerit Technologies is a Santa Barbara, California-based marine renewable ener
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://www.ecomerittech.com/))
-- **2026-11-15** — Status Suspect → Active ([source](https://ecomerittech.com/))
-- **2026-08-15** — Status Moderate → Suspect ([source](https://ecomerittech.com/))
-- **2026-04-19** — Classified as Ocean CDR, side business, 🟡 Moderate ([source](https://www.ecomerittech.com/))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://www.precipitor.com/))
-- **2026-04-18** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://www.precipitor.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Ocean alkalinity enhancement ([source](https://www.ecomerittech.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.ecomerittech.com/))
+- **2026-04-18:** Classified as Ocean CDR, supplier ([source](https://www.precipitor.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

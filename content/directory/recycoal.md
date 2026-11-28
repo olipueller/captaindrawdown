@@ -5,7 +5,7 @@ type: "directory"
 description: "Artisan biochar production from crop residues using Kon-Tiki kilns deployed with smallholder farmers in East and West Africa, with dMRV via PlantVillage for carbon credit issuance."
 url: "/directory/recycoal/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "RecyCoal: biochar company, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://recycoal.earth/"
@@ -22,8 +22,8 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://recycoal.earth/" target="_blank" rel="noopener">https://recycoal.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/recycoal/" target="_blank" rel="noopener">recycoal</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,13 +36,12 @@ RecyCoal GmbH is an Aachen, Germany-based biochar startup incorporated in 2023, 
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://recycoal.earth/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.crunchbase.com/organization/recycoal-4057))
-- **2026-04-19** — Status Moderate → Active ([source](https://www.qcintel.com/carbon/article/feature-biochar-carbon-credit-prices-need-to-rise-not-fall-while-producers-of-the-substance-need-buyers-36047.html))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://de.linkedin.com/company/recycoal))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://recycoal.earth/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Smallholder kiln projects ([source](https://recycoal.earth/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://recycoal.earth/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

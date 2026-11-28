@@ -5,7 +5,7 @@ type: "directory"
 description: "Converts woody biomass residues into biochar (GreenChar) via proprietary pyrolysis and consolidation, used as a drop-in replacement for fossil metallurgical coke in Electric Arc Furnace steelmaking."
 url: "/directory/biocarbon/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "BioCarbon: biochar as a side business, Australia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.biocarbon.com.au/"
@@ -24,8 +24,8 @@ company_country: "Australia"
   <tr><th>Website</th><td><a href="https://www.biocarbon.com.au/" target="_blank" rel="noopener">https://www.biocarbon.com.au/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biocarbon-au/" target="_blank" rel="noopener">biocarbon-au</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-26)</small><br><small>Rests on a public mention on 2026-11-26. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
@@ -38,36 +38,22 @@ BioCarbon is an Australian climate-tech firm that uses proprietary pyrolysis and
 
 ## History
 
-- **2026-11-28** — Focus set to side business ([source](https://www.biocarbon.com.au/))
-- **2026-11-28** — Method set to Biochar production ([source](https://www.biocarbon.com.au/))
-- **2026-11-26** — News: South Pole: The list of programmes that can supply CORSIA units for 2027–2029 has doubled, but it... ([source](https://www.linkedin.com/company/south-pole-/#post-f43e0d4570f5))
-- **2026-11-25** — News: Oil palm and biochar - Planboo ([source](https://planboo.eco/oil-palm-and-biochar/))
-- **2026-11-20** — News: Charm in NABC. This week, Brian Jamieson and Colleene Thomas represented Charm at the North... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7529565910198767616/))
-- **2026-11-17** — News: Biochar Classification and Markets - Forisk ([source](https://forisk.com/biochar-classification-and-markets/))
-- **2026-11-13** — News: Envisgas: We are happy to share that we are taking the next step in our collaboration with... ([source](https://www.linkedin.com/company/envigas-ab/#post-1117a5047ffa))
-- **2026-11-12** — News: WAI Environmental Solutions: WAI Environmental Solutions AS has entered a four-year supply… ([source](https://www.linkedin.com/company/wai-environmental-solutions-as/#post-41b29c6d80f8))
-- **2026-11-10** — News: Carba: Great news to share for the Carba team! Carba earned the largest allocation in Milkywire's... ([source](https://www.linkedin.com/company/carbainc/#post-e128652c81e3))
-- **2026-11-05** — News: BC Biocarbon: We're thrilled to announce BC Biocarbon 's second Puro.earth CORC issuance from our… ([source](https://www.linkedin.com/company/bc-biocarbon/#post-b026aca78ae0))
-- **2026-10-29** — News: 350solutions: We're thrilled to announce BC Biocarbon 's second Puro.earth CORC issuance from our… ([source](https://www.linkedin.com/company/350solutions/#post-29b0bc4c75d4))
-- **2026-10-16** — News: American BioCarbon CT, LLC - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/american-biocarbon-ct-llc/))
-- **2026-10-10** — News: Carba: Great news to share for the Carba team! Carba earned the largest allocation in Milkywire's… ([source](https://www.linkedin.com/company/carbainc/#post-2089ebb73691))
-- **2026-10-10** — News: CHAR Technologies: CHAR Technologies completes Phase 1 at its Thorold Renewable Energy Facility.… ([source](https://www.linkedin.com/company/char-technologies/#post-ac749d0acc2d))
-- **2026-10-05** — News: BC Biocarbon: We're thrilled to announce BC Biocarbon 's second Puro.earth CORC issuance from our… ([source](https://www.linkedin.com/company/bc-biocarbon/#post-370bab9aadfa))
-- **2026-10-05** — News: WAI Environmental Solutions: WAI Environmental Solutions AS has entered a four-year supply contract ([source](https://www.linkedin.com/company/wai-environmental-solutions-as/#post-eb60448de702))
-- **2026-09-28** — News: 350solutions: We're thrilled to announce BC Biocarbon 's second Puro.earth CORC issuance from our… ([source](https://www.linkedin.com/company/350solutions/#post-c07f7c45aff0))
-- **2026-09-14** — News: PyroCCS Secures Funding To Scale Biocarbon And Carbon Removal Supply Chain ([source](https://carbonherald.com/pyroccs-secures-funding-to-scale-biocarbon-and-carbon-removal-supply-chain/?utm_source=rss&utm_medium=rss&utm_campaign=pyroccs-secures-funding-to-scale-biocarbon-and-carbon-removal-supply-chain))
-- **2026-09-04** — News: CHAR Technologies: ICYMI CEO Andrew White walks through CHAR Tech's latest commercial and… ([source](https://www.linkedin.com/company/char-technologies/#post-bc81ff40c841))
-- **2026-09-04** — News: CHAR Technologies: https://lnkd.in/eA48MMbW Our CEO Andrew White breaks down a major milestone for… ([source](https://www.linkedin.com/company/char-technologies/#post-9c005cfb060d))
-- **2026-09-03** — News: Project to restart the shuttered Espanola pulp mill takes step forward | Sault Star ([source](https://www.saultstar.com/news/project-to-restart-the-shuttered-espanola-pulp-mill-takes-a-step-forward))
-- **2026-09-03** — News: Project to restart the shuttered Espanola pulp mill takes step forward | North Bay Nugget ([source](https://www.nugget.ca/news/project-to-restart-the-shuttered-espanola-pulp-mill-takes-a-step-forward))
-- **2026-08-30** — News: WAI Environmental Solutions: Today, we secured the largest contract in our company history. WAI… ([source](https://www.linkedin.com/company/wai-environmental-solutions-as/#post-0b8f5c08a758))
-- **2026-08-29** — News: BBI International and Biomass Magazine Co-Locate the North American Biocarbon Conference to Expand… ([source](https://biochartoday.com/news/bbi-international-and-biomass-magazine-co-locate-the-north-american-biocarbon-conference-to-expand-commercial-synergies/?utm_source=bluesky&utm_medium=jetpack_social))
-- **2026-08-23** — News: SDI Biocarbon Solutions becomes Isometric&#x27;s 200th project developer ([source](https://isometric.com/writing-articles/isometric-signs-200th-project-developer-as-industry-brings-scale-to-carbon-removal))
-- **2026-08-23** — News: SDI Biocarbon Solutions Incident Reveals Critical Safety Gaps, Leading to Plant Damage and… ([source](https://biochartoday.com/news/sdi-biocarbon-solutions-incident-reveals-critical-safety-gaps-leading-to-plant-damage-and-contractor-injuries/))
-- **2026-08-23** — News: Once I determined where that first yellow letter went, the solution was simple to determine on… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mtqqt4vtjc23))
-- **2026-08-22** — News: Envisgas: The green transition is alive — and continues to move forward through industrial projects ([source](https://www.linkedin.com/company/envigas-ab/#post-97699c5cf3e6))
-- **2026-08-22** — News: Standard Biocarbon: Standard Biocarbon and Black Earth Compost are excited to announce our… ([source](https://www.linkedin.com/company/carbonx-llc/#post-5df00497230d))
-- **2026-08-21** — News: CHAR Technologies: CHAR Tech has received a USPTO Notice of Allowance for a patent covering our… ([source](https://www.linkedin.com/company/char-technologies/#post-373fc6f43cac))
+### The entry
+
+- **2026-11-28:** Listed as side business ([source](https://www.biocarbon.com.au/))
+- **2026-11-28:** Method set to Biochar production ([source](https://www.biocarbon.com.au/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.biocarbon.com.au/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-05:** BC Biocarbon: We're thrilled to announce BC Biocarbon 's second Puro.earth CORC issuance from our ... ([source](https://www.linkedin.com/company/bc-biocarbon/#post-b026aca78ae0))
+- **2026-10-29:** 350solutions: We're thrilled to announce BC Biocarbon 's second Puro.earth CORC issuance from our ... ([source](https://www.linkedin.com/company/350solutions/#post-29b0bc4c75d4))
+- **2026-10-16:** American BioCarbon CT, LLC - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/american-biocarbon-ct-llc/))
+- **2026-09-14:** PyroCCS Secures Funding To Scale Biocarbon And Carbon Removal Supply Chain ([source](https://carbonherald.com/pyroccs-secures-funding-to-scale-biocarbon-and-carbon-removal-supply-chain/))
+- **2026-08-29:** BBI International and Biomass Magazine Co-Locate the North American Biocarbon Conference to Expand ... ([source](https://biochartoday.com/news/bbi-international-and-biomass-magazine-co-locate-the-north-american-biocarbon-conference-to-expand-commercial-synergies/))
+
+<details class="cd-older-news"><summary>Older news (9)</summary><ul><li><strong>2026-08-23:</strong> SDI Biocarbon Solutions becomes Isometric's 200th project developer (<a href="https://isometric.com/writing-articles/isometric-signs-200th-project-developer-as-industry-brings-scale-to-carbon-removal" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-23:</strong> SDI Biocarbon Solutions Incident Reveals Critical Safety Gaps, Leading to Plant Damage and ... (<a href="https://biochartoday.com/news/sdi-biocarbon-solutions-incident-reveals-critical-safety-gaps-leading-to-plant-damage-and-contractor-injuries/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-22:</strong> Standard Biocarbon: Standard Biocarbon and Black Earth Compost are excited to announce our ... (<a href="https://www.linkedin.com/company/carbonx-llc/#post-5df00497230d" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-19:</strong> Ocean pHix: Isometric has signed its 200th project developer, SDI Biocarbon Solutions, a ... (<a href="https://www.linkedin.com/company/exponential-hq/#post-c4c4f281fdfa" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-12:</strong> Isometric: Isometric has signed its 200th project developer, SDI Biocarbon Solutions, a subsidiary ... (<a href="https://www.linkedin.com/company/exponential-hq/#post-b8cba20ea10b" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-11:</strong> Sylvera: As BioCarbon Standard launched BCR0010 (IFM &amp; APFC), they brought in Sylvera to ... (<a href="https://www.linkedin.com/company/sylveracarbon/#post-2ad058ba364d" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-04:</strong> ICVCM Clears BioCarbon Standard, Cercarbono, And Plan Vivo, Pushing CCP Coverage Past 95% (<a href="https://carbonherald.com/icvcm-clears-biocarbon-standard-cercarbono-and-plan-vivo-pushing-ccp-coverage-past-95/" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-21:</strong> CHAR Tech Closes Acquisition of Elkem's Biocarbon Assets in Saguenay, Québec, Including 62,500 ... (<a href="https://www.morningstar.com/news/accesswire/1158881msn/char-tech-closes-acquisition-of-elkems-biocarbon-assets-in-saguenay-qubec-including-62500-tonne-offtake-facility-and-ip" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-20:</strong> CHAR Technologies Ltd. (CVE:YES) | CHAR Tech Closes Acquisition of Elkem's Biocarbon Assets in ... (<a href="https://www.webdisclosure.com/press-release/char-technologies-ltd-cve-yes-char-tech-closes-acquisition-of-elkems-biocarbon-assets-in-saguenay-quebec-including-62500-tonne-offtake-facility-and-ip-r0cQJwXsVsi" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

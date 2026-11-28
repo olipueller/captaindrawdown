@@ -5,7 +5,7 @@ type: "directory"
 description: "API and marketplace platform for emissions accounting and procurement of carbon credits (including permanent removal) from a curated project library."
 url: "/directory/lune/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Lune: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://lune.co/"
@@ -22,8 +22,8 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://lune.co/" target="_blank" rel="noopener">https://lune.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/lune-climate/" target="_blank" rel="noopener">lune-climate</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-03-19)</small><br><small>Rests on a post dated 2026-03-19 on its website. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -36,12 +36,14 @@ Lune (Lune Climate Ltd) is a London-based climate API and platform that helps bu
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://lune.co/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Marketplace and broker ([source](https://lune.co/))
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://lune.co/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://lune.co/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Marketplace and broker ([source](https://lune.co/))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://lune.co/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

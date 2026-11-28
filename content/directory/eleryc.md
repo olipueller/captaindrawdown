@@ -5,7 +5,7 @@ type: "directory"
 description: "Electrochemical hydroxide generation (liquid-solvent DAC) using patents acquired from Arelac/Fortera (originally Calera), coupled in some applications with lithium extraction."
 url: "/directory/eleryc/"
 pathway: "DAC"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Eleryc: direct air capture company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_country: "United States"
@@ -19,7 +19,7 @@ company_country: "United States"
   <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -32,19 +32,18 @@ Eleryc, Inc. is a venture-backed, stealth-mode climate-tech startup based in San
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Website address removed: github.com is not a website of the company
-- **2026-11-28** — Method set to Electrochemical ([source](https://github.com/frontierclimate/carbon-removal-source-materials/blob/main/Project%20Applications/2025%20Summer/%5BEleryc%5D%20Prepurchase%20Application%202025.pdf))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://github.com/frontierclimate/carbon-removal-source-materials/blob/main/Project%20Applications/2025%20Summer/%5BEleryc%5D%20Prepurchase%20Application%202025.pdf))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://patents.justia.com/assignee/eleryc-inc))
-- **2026-04-19** — Merged a duplicate entry: Geolocked
-- **2026-04-19** — Classified as Biomass Burial, supplier, 🟡 Moderate ([source](https://github.com/frontierclimate/carbon-removal-source-materials/blob/main/Project%20Applications/2025%20Summer/%5BGeolocked%5D%20Frontier%202025%20Prepurchase%20Application%20vF.pdf))
-- **2026-04-18** — Classified as Biomass Burial, supplier, 🟡 Moderate ([source](https://github.com/frontierclimate/carbon-removal-source-materials))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://github.com/frontierclimate/carbon-removal-source-materials/blob/main/Project%20Applications/2025%20Summer/%5BEleryc%5D%20Prepurchase%20Application%202025.pdf))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://github.com/frontierclimate/carbon-removal-source-materials/blob/main/Project%20Applications/2025%20Summer/%5BEleryc%5D%20Prepurchase%20Application%202025.pdf))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://patents.google.com/patent/US7790012B2/en))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://github.com/frontierclimate/carbon-removal-source-materials/blob/main/Project%20Applications/2025%20Summer/%5BEleryc%5D%20Prepurchase%20Application%202025.pdf))
+### The entry
+
+- **2026-11-28:** Website address removed: github.com is not a website of the company
+- **2026-11-28:** Method set to Electrochemical ([source](https://github.com/frontierclimate/carbon-removal-source-materials/blob/main/Project%20Applications/2025%20Summer/%5BEleryc%5D%20Prepurchase%20Application%202025.pdf))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Geolocked
+- **2026-04-19:** Pathway changed from Biomass Burial to DAC ([source](https://github.com/frontierclimate/carbon-removal-source-materials/blob/main/Project%20Applications/2025%20Summer/%5BEleryc%5D%20Prepurchase%20Application%202025.pdf))
+- **2026-04-19:** Pathway changed from DAC to Biomass Burial ([source](https://github.com/frontierclimate/carbon-removal-source-materials/blob/main/Project%20Applications/2025%20Summer/%5BGeolocked%5D%20Frontier%202025%20Prepurchase%20Application%20vF.pdf))
+- **2026-04-19:** Pathway changed from Ocean CDR to Biomass Burial ([source](https://github.com/frontierclimate/carbon-removal-source-materials/blob/main/Project%20Applications/2025%20Summer/%5BGeolocked%5D%20Frontier%202025%20Prepurchase%20Application%20vF.pdf))
+- **2026-04-19:** Pathway changed from Biomass Burial to Ocean CDR ([source](https://github.com/frontierclimate/carbon-removal-source-materials/blob/main/Project%20Applications/2025%20Summer/%5BEleryc%5D%20Prepurchase%20Application%202025.pdf))
+- **2026-04-18:** Classified as Biomass Burial, supplier ([source](https://github.com/frontierclimate/carbon-removal-source-materials))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

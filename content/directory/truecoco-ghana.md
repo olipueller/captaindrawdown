@@ -2,10 +2,10 @@
 title: "Truecoco Ghana"
 layout: "single"
 type: "directory"
-description: "Operates a 2 MT/hr two-layer rotary drum kiln pyrolysis plant in Ghana's Western Region, converting waste coconut husks sourced from smallholder farmers into Puro.earth-certified biochar used as soil…"
+description: "Operates a 2 MT/hr two-layer rotary drum kiln pyrolysis plant in Ghana's Western Region, converting waste coconut husks sourced from smallholder farmers into Puro.earth-certified biochar used as soil amendment."
 url: "/directory/truecoco-ghana/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Truecoco Ghana: biochar as a side business, Ghana | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.truecococarbon.green/"
@@ -22,8 +22,8 @@ company_country: "Ghana"
   <tr><th>Website</th><td><a href="https://www.truecococarbon.green/" target="_blank" rel="noopener">https://www.truecococarbon.green/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/truecoco-ghana-ltd/" target="_blank" rel="noopener">truecoco-ghana-ltd</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2030-03-31 (registry read 2026-11-16) and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2030-03-31)</small></td></tr>
 </table>
 
@@ -48,20 +48,19 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.truecococarbon.green/))
-- **2026-11-16** — News: Crystaltrade: 10,575 CORCs Issued: Another Milestone for Truecoco Ghana Ltd The seventh monitoring... ([source](https://www.linkedin.com/company/crystalchain/#post-89c2b62f7611))
-- **2026-11-16** — News: Truecoco Ghana: We are pleased to announce that Truecoco Ghana, Tikobo One has been assigned a... ([source](https://www.linkedin.com/company/truecoco-ghana-ltd/#post-7443e0f8705d))
-- **2026-10-15** — News: Truecoco Ghana: We are pleased to announce that Truecoco Ghana, Tikobo One has been assigned a… ([source](https://www.linkedin.com/company/truecoco-ghana-ltd/#post-2eba577641a0))
-- **2026-05-11** — Status Moderate → Active ([source](registry_activity))
-- **2026-05-01** — Status Active → Moderate ([source](registry_activity))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://carbonherald.com/climeworks-embarks-on-a-muli-year-agreement-with-biochar-company-truecoco/))
-- **2026-04-19** — Merged a duplicate entry: Truecoco
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.truecococarbon.green/about-us))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://puro.earth/partners/truecoco))
-- **2026-04-18** — Added to the directory ([source](https://truecoco.com))
-- **2026-04-19** — Status Active → Moderate ([source](registry_activity))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.truecococarbon.green/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://carbonherald.com/climeworks-embarks-on-a-muli-year-agreement-with-biochar-company-truecoco/))
+- **2026-04-19:** Merged with a duplicate entry: Truecoco
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://puro.earth/partners/truecoco))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-16:** Crystaltrade: 10,575 CORCs Issued: Another Milestone for Truecoco Ghana Ltd The seventh monitoring ... ([source](https://www.linkedin.com/company/crystalchain/#post-89c2b62f7611))
+- **2026-11-16:** Truecoco Ghana: We are pleased to announce that Truecoco Ghana, Tikobo One has been assigned a ... ([source](https://www.linkedin.com/company/truecoco-ghana-ltd/#post-7443e0f8705d))
 
 ---
 

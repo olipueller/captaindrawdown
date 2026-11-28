@@ -2,10 +2,10 @@
 title: "Nuxsen"
 layout: "single"
 type: "directory"
-description: "Develops electrochemical direct air capture reactors (CarbonJet, SlipStream) using a patented solid sorbent activated by variable voltage rather than heat."
+description: "Develops electrochemical direct air capture reactors that use a voltage-activated solid sorbent instead of heat to capture CO2 from air."
 url: "/directory/nuxsen/"
 pathway: "DAC"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Nuxsen: direct air capture company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://nuxsen.com/"
@@ -22,13 +22,13 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://nuxsen.com/" target="_blank" rel="noopener">https://nuxsen.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nuxsen/" target="_blank" rel="noopener">nuxsen</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Nūxsen is a New York-based direct air capture startup founded in 2022 developing electrochemical DAC reactors with a voltage-activated sorbent instead of thermal regeneration. It was a Phase 1 semifinalist in the DOE Direct Air Capture Pre-Commercial Technology Prize and tested its sorbent at the NETL DAC Center in Pittsburgh, capturing ~2.6 g CO2 at lab scale.
+Nūxsen is a New York-based company, founded in 2022, that develops electrochemical direct air capture technology. Its CarbonJet and SlipStream reactors use a solid sorbent that captures and releases CO2 when the voltage is cycled, instead of using heat (patents pending). Under an agreement with the National Energy Technology Laboratory, a lab-scale reactor at the NETL Direct Air Capture Center in Pittsburgh captured 2.6 grams of CO2 in November 2024. The company was named a Phase 1 winner of the US Department of Energy's DAC technology prize in December 2023.
 
 ![Nuxsen website](/screenshots/nuxsen.png)
 
@@ -36,20 +36,14 @@ Nūxsen is a New York-based direct air capture startup founded in 2022 developin
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Electrochemical ([source](https://nuxsen.com/))
-- **2026-11-15** — Status Active → Likely Dead ([source](https://nuxsen.com/news/))
-- **2026-09-15** — Status Likely Dead → Active ([source](https://nuxsen.com/news/))
-- **2026-06-15** — Status Active → Likely Dead ([source](https://nuxsen.com/news/))
-- **2026-05-01** — Status Likely Dead → Active ([source](https://nuxsen.com/news/))
-- **2026-05-01** — Status Suspect → Likely Dead ([source](https://nuxsen.com/news/))
-- **2026-04-19** — Classified as DAC, supplier, 🟠 Suspect ([source](https://nuxsen.com/news/))
-- **2026-04-19** — Merged a duplicate entry: Nūxsen
-- **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://nuxsen.com/news/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Status Suspect → Likely Dead ([source](https://nuxsen.com/news/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Electrochemical ([source](https://nuxsen.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Nūxsen
+- **2026-04-19:** Website address added
+- **2026-04-19:** Classified as DAC, supplier ([source](https://nuxsen.com/news/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

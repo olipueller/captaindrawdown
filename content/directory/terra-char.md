@@ -5,7 +5,7 @@ type: "directory"
 description: "Produces and distributes biochar (pyrolyzed virgin hardwood/softwood) for soil amendment, bioremediation, water filtration, and carbon sink applications."
 url: "/directory/terra-char/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Terra Char: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.terra-char.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.terra-char.com/" target="_blank" rel="noopener">https://www.terra-char.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/terra-char/" target="_blank" rel="noopener">terra-char</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-31)</small><br><small>Rests on a public mention on 2026-08-31. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,14 +36,17 @@ Terra Char is the registered brand of BioEnergy Innovations Global, Inc., a Colu
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.terra-char.com/))
-- **2026-09-15** — Status Moderate → Active
-- **2026-08-31** — News: Terra Char: New from our backyard: the University of Missouri just landed a $960,000 USDA grant… ([source](https://www.linkedin.com/company/terra-char/#post-5420bd42e321))
-- **2026-08-15** — News: Terra Char: Peer-reviewed and confirmed: a University of Missouri-led study found biochar… ([source](https://www.linkedin.com/company/terra-char/#post-dcaf1ec9c451))
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.terra-char.com/))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-18** — Added to the directory ([source](https://www.globenewswire.com/news-release/2026/04/13/3272495/0/en/Sustainable-Green-Team-Ltd-OTC-SGTM-Welcomes-Phil-Blom-Founder-of-Terra-Char-as-Strategic-Ambassador-for-Soil-and-Biochar-Verification.html))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.terra-char.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.terra-char.com/))
+- **2026-04-18:** Added to the directory ([source](https://www.globenewswire.com/news-release/2026/04/13/3272495/0/en/Sustainable-Green-Team-Ltd-OTC-SGTM-Welcomes-Phil-Blom-Founder-of-Terra-Char-as-Strategic-Ambassador-for-Soil-and-Biochar-Verification.html))
+
+### News that name the company
+
+- **2026-08-31:** Terra Char: New from our backyard: the University of Missouri just landed a $960,000 USDA grant ... ([source](https://www.linkedin.com/company/terra-char/#post-5420bd42e321))
+- **2026-08-15:** Terra Char: Peer-reviewed and confirmed: a University of Missouri-led study found biochar ... ([source](https://www.linkedin.com/company/terra-char/#post-dcaf1ec9c451))
 
 ---
 

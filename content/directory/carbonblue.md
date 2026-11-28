@@ -2,10 +2,10 @@
 title: "CarbonBlue"
 layout: "single"
 type: "directory"
-description: "Pumps water (sea, brackish, fresh, waste) through a fluidized-bed reactor where dissolved CO2 reacts with calcium hydroxide to precipitate calcium carbonate; decarbonated water is returned to absorb…"
+description: "Pumps water (sea, brackish, fresh, waste) through a fluidized-bed reactor where dissolved CO2 reacts with calcium hydroxide to precipitate calcium carbonate; decarbonated water is returned to absorb more atmospheric CO2."
 url: "/directory/carbonblue/"
 pathway: "Ocean CDR"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "CarbonBlue: ocean CDR company, Israel | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carbonblue.cc/"
@@ -23,8 +23,8 @@ company_country: "Israel"
   <tr><th>Website</th><td><a href="https://carbonblue.cc/" target="_blank" rel="noopener">https://carbonblue.cc/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonblue-cc/" target="_blank" rel="noopener">carbonblue-cc</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-08)</small><br><small>Rests on a public mention on 2026-11-08 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,16 +37,16 @@ CarbonBlue is an Israeli climate-tech startup founded in 2022 by Dr. Dan Deviri 
 
 ## History
 
-- **2026-11-28** — Method set to Direct ocean removal ([source](https://carbonblue.cc/))
-- **2026-11-08** — News: SeaO2: A new chapter for SeaO2 , and for me personally. After an intense period, I'm very happy to... ([source](https://www.linkedin.com/company/seao2-io/#post-07fbe3726f2a))
-- **2026-11-02** — News: CarbonBlue: A new chapter for SeaO2 , and for me personally. After an intense period, I'm very… ([source](https://www.linkedin.com/company/carbonblue-cc/#post-68291396bd61))
-- **2026-10-09** — News: SeaO2: A new chapter for SeaO2 , and for me personally. After an intense period, I'm very happy to… ([source](https://www.linkedin.com/company/seao2-io/#post-eb832fd56eb3))
-- **2026-10-03** — News: CarbonBlue: A new chapter for SeaO2 , and for me personally. After an intense period, I'm very… ([source](https://www.linkedin.com/company/carbonblue-cc/#post-622b051e39ab))
-- **2026-10-02** — News: CarbonBlue And CTRL-S To Carry On SeaO2’s Legacy ([source](https://carbonherald.com/carbonblue-and-ctrl-s-to-carry-on-seao2s-legacy/?utm_source=rss&utm_medium=rss&utm_campaign=carbonblue-and-ctrl-s-to-carry-on-seao2s-legacy))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://finance.yahoo.com/news/carbonblue-launches-world-first-integration-123000206.html))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://carbonblue.cc/project-midway/))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://carbonherald.com/carbonblue-launches-midway-a-pioneering-desalination-incorporated-mcdr-pilot/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Direct ocean removal ([source](https://carbonblue.cc/))
+- **2026-04-19:** Classified as Ocean CDR, supplier ([source](https://carbonherald.com/carbonblue-launches-midway-a-pioneering-desalination-incorporated-mcdr-pilot/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-02:** CarbonBlue: A new chapter for SeaO2 , and for me personally. After an intense period, I'm very ... ([source](https://www.linkedin.com/company/carbonblue-cc/#post-68291396bd61))
+- **2026-10-02:** CarbonBlue And CTRL-S To Carry On SeaO2’s Legacy ([source](https://carbonherald.com/carbonblue-and-ctrl-s-to-carry-on-seao2s-legacy/))
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolysis of agricultural crop residues (cotton stalk, pigeon pea stalk) into biochar for soil amendment, generating durable carbon removal credits under Puro.earth."
 url: "/directory/punarv-resources/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Punarv Resources: biochar company, India | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.punarv.com"
@@ -22,8 +22,8 @@ company_country: "India"
   <tr><th>Website</th><td><a href="https://www.punarv.com" target="_blank" rel="noopener">https://www.punarv.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/punarv-resources-pvt-ltd/" target="_blank" rel="noopener">punarv-resources-pvt-ltd</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,14 +36,13 @@ Punarv Resources Pvt Ltd is an Indian biochar producer based in Raipur, Chhattis
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.punarv.com))
-- **2026-11-28** — Method set to Biochar production ([source](https://www.punarv.com))
-- **2026-10-15** — Status Moderate → Active
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.linkedin.com/in/nitin-agrawal-40068a27/))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.punarv.com))
+- **2026-11-28:** Method set to Biochar production ([source](https://www.punarv.com))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.linkedin.com/in/nitin-agrawal-40068a27/))
+- **2026-04-19:** Added to the directory
 
 ---
 

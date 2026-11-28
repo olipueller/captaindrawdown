@@ -2,10 +2,10 @@
 title: "Verde Resources"
 layout: "single"
 type: "directory"
-description: "Produces BioAsphalt™, a cold-mix asphalt made from 100% reclaimed asphalt pavement blended with engineered biochar, turning roads into durable carbon sinks that generate Puro.earth biochar carbon…"
+description: "Produces BioAsphalt™, a cold-mix asphalt made from 100% reclaimed asphalt pavement blended with engineered biochar, turning roads into durable carbon sinks that generate Puro.earth biochar carbon removal credits."
 url: "/directory/verde-resources/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Verde Resources: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.verderesources.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.verderesources.com/" target="_blank" rel="noopener">https://www.verderesources.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/verde-resources-inc-vrdr-/" target="_blank" rel="noopener">verde-resources-inc-vrdr-</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-27)</small><br><small>Rests on a public mention on 2026-11-27 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,32 +36,24 @@ Verde Resources Inc. (OTCQB: VRDR) is a St. Louis-based sustainable infrastructu
 
 ## History
 
-- **2026-11-28** — Focus changed from ecosystem to supplier: the company is a supplier by its method (Biochar in materials)
-- **2026-11-28** — Method changed from Biochar products to Biochar in materials; Role is now supplier ([source](https://www.verderesources.com/))
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Biochar products)
-- **2026-11-28** — Method set to Biochar products ([source](https://www.verderesources.com/))
-- **2026-11-27** — News: Verde Resources Partners to Scale Engineered Biochar Production ([source](https://biochartoday.com/news/verde-resources-and-lignetics-group-establish-supply-agreement-to-scale-engineered-biochar-manufacturing-for-u-s-road-infrastructure/?utm_source=bluesky&utm_medium=jetpack_social))
-- **2026-10-20** — News: Verde Resources: From innovation to validation. From validation to commercialization. Turning roads ([source](https://www.linkedin.com/company/verde-resources-inc-vrdr-/#post-fe8ed50bec53))
-- **2026-10-19** — News: Verde Resources Pioneering a Novel Approach For Turning Roads Into Carbon Assets | The Manila Times ([source](https://www.manilatimes.net/2026/10/19/tmt-newswire/globenewswire/verde-resources-pioneering-a-novel-approach-for-turning-roads-into-carbon-assets/2448962))
-- **2026-10-19** — News: Verde Resources Pioneering a Novel Approach For Turning Roads Into Carbon Assets ([source](https://www.globenewswire.com/news-release/2026/10/19/3383638/0/en/verde-resources-pioneering-a-novel-approach-for-turning-roads-into-carbon-assets.html))
-- **2026-10-04** — News: Verde Resources Advances Engineered Biochar for Sustainable Infrastructure ([source](https://biochartoday.com/news/verde-resources-and-ergon-asphalt-emulsions-advance-environmental-technology-commercialization-through-strategic-collaboration/?utm_source=bluesky&utm_medium=jetpack_social))
-- **2026-09-06** — News: Verde Resources: Verde Resources Inc. has partnered with HIGHWAY INTERNATIONAL PRIVATE LIMITED… ([source](https://www.linkedin.com/company/verde-resources-inc-vrdr-/#post-818e2dea546f))
-- **2026-09-01** — News: Verde Resources and Highway International Sign Memorandum of Understanding to Advance… ([source](https://biochartoday.com/news/verde-resources-and-highway-international-sign-memorandum-of-understanding-to-advance-carbon-sequestering-road-infrastructure-in-singapore/?utm_source=bluesky&utm_medium=jetpack_social))
-- **2026-09-01** — News: Verde Partners With Highway International To Validate Biochar-Enhanced Asphalt In Singapore ([source](https://carbonherald.com/verde-partners-with-highway-international-to-validate-biochar-enhanced-asphalt-in-singapore/?utm_source=rss&utm_medium=rss&utm_campaign=verde-partners-with-highway-international-to-validate-biochar-enhanced-asphalt-in-singapore))
-- **2026-08-23** — News: Verde Resources: Waste Biochar Roads Carbon sinks Verde has finalized a key supply and carbon ([source](https://www.linkedin.com/company/verde-resources-inc-vrdr-/#post-b6ece6dae5b1))
-- **2026-08-16** — News: Verde Resources: Every mile is a carbon sink. From roads to sequestration, Verde Resources and… ([source](https://www.linkedin.com/company/verde-resources-inc-vrdr-/#post-d1d14b117739))
-- **2026-07-25** — News: Oregon Biochar Solutions: Roads that remove carbon? That future is closer. Verde Resources Inc.… ([source](https://www.linkedin.com/company/oregon-biochar-solutions/#post-2f24e6aab591))
-- **2026-07-25** — News: Verde Resources: Isometric , Verde Resources Inc. Move to Scale Carbon Removal Credits Through… ([source](https://www.linkedin.com/company/verde-resources-inc-vrdr-/#post-9a3d7f6f16be))
-- **2026-07-25** — News: Verde Resources: The road ahead is carbon-smart! Together with Ergon Asphalt &amp; Emulsions, Inc.… ([source](https://www.linkedin.com/company/verde-resources-inc-vrdr-/#post-a57d55990054))
-- **2026-07-24** — News: Onnu: Another positive move for the biochar market. Following an initial collaboration that began ([source](https://www.linkedin.com/company/onnuhq/#post-195fcc91a427))
-- **2026-07-04** — News: Verde Lands 10-Year Biochar Paving Deal With Ergon, Eyes Carbon Credits Verde Resources (OTCQB: VRD ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mpsbpuwbvz26))
-- **2026-07-03** — News: Verde Lands 10-Year Biochar Paving Deal With Ergon, Eyes Carbon Credits ([source](https://carbonherald.com/verde-lands-10-year-biochar-paving-deal-with-ergon-eyes-carbon-credits/?utm_source=rss&utm_medium=rss&utm_campaign=verde-lands-10-year-biochar-paving-deal-with-ergon-eyes-carbon-credits))
-- **2026-04-30** — News: Verde And Isometric To Commercialize A New Category Of Carbon Credits Verde Resources and Isometric ([source](https://x.com/CaptainDrawdown/status/2049715878086742265))
-- **2026-04-30** — News: Verde And Isometric To Commercialize A New Category Of Carbon Credits Verde Resources and Isometric ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mkotifsvp32y))
-- **2026-04-29** — News: Verde And Isometric To Commercialize A New Category Of Carbon Credits ([source](https://carbonherald.com/verde-and-isometric-to-commercialize-a-new-category-of-carbon-credits/?utm_source=rss&utm_medium=rss&utm_campaign=verde-and-isometric-to-commercialize-a-new-category-of-carbon-credits))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.prnewswire.com/news-releases/verde-developing-environmental-product-declaration-epd-for-its-engineered-biochar-in-road-materials-302742596.html))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.prnewswire.com/news-releases/verde-secures-key-engineered-biochar-supply-and-carbon-credit-agreement-with-biochar-solutions-llc-302714164.html))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Now listed as supplier: the company is a supplier by its method (Biochar in materials)
+- **2026-11-28:** Method changed from Biochar products to Biochar in materials; Role is now supplier ([source](https://www.verderesources.com/))
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Biochar products)
+- **2026-11-28:** Method set to Biochar products ([source](https://www.verderesources.com/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.prnewswire.com/news-releases/verde-secures-key-engineered-biochar-supply-and-carbon-credit-agreement-with-biochar-solutions-llc-302714164.html))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-27:** Verde Resources Partners to Scale Engineered Biochar Production ([source](https://biochartoday.com/news/verde-resources-and-lignetics-group-establish-supply-agreement-to-scale-engineered-biochar-manufacturing-for-u-s-road-infrastructure/))
+- **2026-10-20:** Verde Resources: From innovation to validation. From validation to commercialization. Turning ... ([source](https://www.linkedin.com/company/verde-resources-inc-vrdr-/#post-fe8ed50bec53))
+- **2026-10-19:** Verde Resources Pioneering a Novel Approach For Turning Roads Into Carbon Assets / The Manila ... ([source](https://www.manilatimes.net/2026/10/19/tmt-newswire/globenewswire/verde-resources-pioneering-a-novel-approach-for-turning-roads-into-carbon-assets/2448962))
+- **2026-10-04:** Verde Resources Advances Engineered Biochar for Sustainable Infrastructure ([source](https://biochartoday.com/news/verde-resources-and-ergon-asphalt-emulsions-advance-environmental-technology-commercialization-through-strategic-collaboration/))
+- **2026-09-06:** Verde Resources: Verde Resources Inc. has partnered with HIGHWAY INTERNATIONAL PRIVATE LIMITED ... ([source](https://www.linkedin.com/company/verde-resources-inc-vrdr-/#post-818e2dea546f))
+
+<details class="cd-older-news"><summary>Older news (9)</summary><ul><li><strong>2026-09-01:</strong> Verde Resources and Highway International Sign Memorandum of Understanding to Advance ... (<a href="https://biochartoday.com/news/verde-resources-and-highway-international-sign-memorandum-of-understanding-to-advance-carbon-sequestering-road-infrastructure-in-singapore/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-01:</strong> Verde Partners With Highway International To Validate Biochar-Enhanced Asphalt In ... (<a href="https://carbonherald.com/verde-partners-with-highway-international-to-validate-biochar-enhanced-asphalt-in-singapore/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-23:</strong> Verde Resources: Waste Biochar Roads Carbon sinks Verde has finalized a key supply and ... (<a href="https://www.linkedin.com/company/verde-resources-inc-vrdr-/#post-b6ece6dae5b1" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-16:</strong> Verde Resources: Every mile is a carbon sink. From roads to sequestration, Verde Resources and ... (<a href="https://www.linkedin.com/company/verde-resources-inc-vrdr-/#post-d1d14b117739" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-25:</strong> Oregon Biochar Solutions: Roads that remove carbon? That future is closer. Verde Resources Inc. ... (<a href="https://www.linkedin.com/company/oregon-biochar-solutions/#post-2f24e6aab591" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-25:</strong> Verde Resources: Isometric , Verde Resources Inc. Move to Scale Carbon Removal Credits Through ... (<a href="https://www.linkedin.com/company/verde-resources-inc-vrdr-/#post-9a3d7f6f16be" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-25:</strong> Verde Resources: The road ahead is carbon-smart! Together with Ergon Asphalt &amp; Emulsions, Inc. ... (<a href="https://www.linkedin.com/company/verde-resources-inc-vrdr-/#post-a57d55990054" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-03:</strong> Verde Lands 10-Year Biochar Paving Deal With Ergon, Eyes Carbon Credits (<a href="https://carbonherald.com/verde-lands-10-year-biochar-paving-deal-with-ergon-eyes-carbon-credits/" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-29:</strong> Verde And Isometric To Commercialize A New Category Of Carbon Credits (<a href="https://carbonherald.com/verde-and-isometric-to-commercialize-a-new-category-of-carbon-credits/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "Develops an end-to-end ERW process chain — matching silicate rock dust to soil/crop combinations on farmland and using direct measurement MRV to quantify CO2 removal."
 url: "/directory/reverce/"
 pathway: "Enhanced Weathering"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "reverce: enhanced weathering company, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://reverce.com/"
@@ -22,8 +22,8 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://reverce.com/" target="_blank" rel="noopener">https://reverce.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/reverce-carbon/" target="_blank" rel="noopener">reverce-carbon</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,14 +36,12 @@ reverce is a German enhanced rock weathering (ERW) startup that launched in 2023
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Cropland rock application ([source](https://reverce.com/))
-- **2026-05-01** — Status Moderate → Likely Dead ([source](https://carbonherald.com/new-german-startup-reverce-aims-to-tackle-carbon-emissions-with-enhanced-rock-weathering/))
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟡 Moderate ([source](https://reverce.com/))
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟠 Suspect ([source](https://reverce.com/))
-- **2026-04-19** — Status Suspect → Likely Dead ([source](https://carbonherald.com/new-german-startup-reverce-aims-to-tackle-carbon-emissions-with-enhanced-rock-weathering/))
-- **2026-04-18** — Classified as Enhanced Weathering, supplier, 🟠 Suspect ([source](https://reverce.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Cropland rock application ([source](https://reverce.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Enhanced Weathering, supplier ([source](https://reverce.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

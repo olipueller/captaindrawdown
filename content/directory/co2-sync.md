@@ -5,7 +5,7 @@ type: "directory"
 description: "Uses a German Carbo-FORCE pyrolysis unit to turn forest biomass (beetle-kill and pinyon-juniper) into biochar, and uses the process heat to generate electricity."
 url: "/directory/co2-sync/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "CO2-Sync: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_linkedin: "https://www.linkedin.com/company/co2-sync/"
@@ -20,8 +20,8 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/co2-sync/" target="_blank" rel="noopener">co2-sync</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-17)</small><br><small>Rests on a public mention on 2026-11-17. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -32,12 +32,16 @@ CO2-Sync is a biochar producer based in Utah's Wasatch Back and led by CEO Darre
 
 ## History
 
-- **2026-11-28** — Status: No recent evidence → Active. Rests on a public mention on 2026-11-17.
-- **2026-11-28** — Method set to Biochar production
-- **2026-11-17** — News: CO2-Sync: https://lnkd.in/grH_sxNf A major milestone for CO2-Sync, Carbo-FORCE—and what we believe... ([source](https://www.linkedin.com/company/co2-sync/#post-7cdf002df5be))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbonherald.com/co2-sync-officially-launches-new-biochar-clean-energy-plant-in-utah/))
-- **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/carbo-force/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (No recent evidence → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as Biochar, supplier ([source](https://carbonherald.com/co2-sync-officially-launches-new-biochar-clean-energy-plant-in-utah/))
+- **2026-11-16:** Added to the directory ([source](https://www.linkedin.com/company/carbo-force/))
+
+### News that name the company
+
+- **2026-11-17:** CO2-Sync: https://lnkd.in/grH_sxNf A major milestone for CO2-Sync, Carbo-FORCE, and what we believe ... ([source](https://www.linkedin.com/company/co2-sync/#post-7cdf002df5be))
 
 ---
 

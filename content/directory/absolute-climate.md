@@ -5,7 +5,7 @@ type: "directory"
 description: "Develops the Absolute Carbon Standard (ACS), a pathway-agnostic, science-based quality-assurance framework applied by third-party registries to certify CDR and low-carbon product credits."
 url: "/directory/absolute-climate/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Absolute Climate: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.absoluteclimate.com"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.absoluteclimate.com" target="_blank" rel="noopener">https://www.absoluteclimate.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/we-are-absolute-climate/" target="_blank" rel="noopener">we-are-absolute-climate</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-12)</small><br><small>Rests on a public mention on 2026-11-12. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -36,28 +36,25 @@ Absolute Climate is an independent quality-assurance and standards developer for
 
 ## History
 
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Registry and standard ([source](https://www.absoluteclimate.com))
-- **2026-11-12** — News: Absolute Climate: Version 2.3 of the Absolute Carbon Standard (ACS) has been published for… ([source](https://www.linkedin.com/company/we-are-absolute-climate/#post-d28c79478e9b))
-- **2026-10-12** — News: Absolute Climate: Today, Absolute Climate is releasing our first environmental attribute… ([source](https://www.linkedin.com/company/we-are-absolute-climate/#post-2f54b4d57425))
-- **2026-09-07** — News: C-Capsule: Weâre excited to support Cowboy Clean Fuels and Absolute Climate raising the bar for… ([source](https://www.linkedin.com/company/c-capsule/#post-97784a80b61f))
-- **2026-09-06** — News: Absolute Climate: ð£ There is one week left to provide your input on the future of carbon removal ([source](https://www.linkedin.com/company/we-are-absolute-climate/#post-0aba8abffd5a))
-- **2026-08-30** — News: C-Capsule: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership to… ([source](https://www.linkedin.com/company/c-capsule/#post-c510d507effe))
-- **2026-08-08** — News: Absolute Climate: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership ([source](https://www.linkedin.com/company/we-are-absolute-climate/#post-858b925b990d))
-- **2026-08-01** — News: C-Capsule: We’re excited to support Cowboy Clean Fuels and Absolute Climate raising the bar for… ([source](https://www.linkedin.com/company/c-capsule/#post-c458964553b1))
-- **2026-08-01** — News: Absolute Climate: There is one week left to provide your input on the future of carbon removal… ([source](https://www.linkedin.com/company/we-are-absolute-climate/#post-dba4ed5b3f1e))
-- **2026-07-29** — News: Evident: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership to bring ([source](https://www.linkedin.com/company/international-rec-services/#post-72161c507b55))
-- **2026-07-25** — News: C-Capsule: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership to… ([source](https://www.linkedin.com/company/c-capsule/#post-72161c507b55))
-- **2026-07-22** — News: Evident: We’re excited to support Cowboy Clean Fuels and Absolute Climate raising the bar for… ([source](https://www.linkedin.com/company/international-rec-services/#post-7c39e486f22e))
-- **2026-05-01** — Status Moderate → Active
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Reactivated: website reachable again
-- **2026-04-19** — Deactivated: website unreachable
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.globenewswire.com/news-release/2026/02/17/3239352/0/en/Absolute-Climate-Launches-New-Certification-Framework-for-Low-Carbon-Products.html))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://absoluteclimate.org))
-- **2026-04-18** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.absoluteclimate.com/))
-- **2026-04-18** — Added to the directory ([source](https://carbonherald.com/cowboy-clean-fuels-absolute-climate-and-evident-team-up-for-high-integrity-cdr/))
+### The entry
+
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Registry and standard ([source](https://www.absoluteclimate.com))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Reactivated: website answers again
+- **2026-04-19:** Deactivated: website did not answer
+- **2026-04-18:** Classified as Enabling Tech, enabling company ([source](https://www.absoluteclimate.com/))
+- **2026-04-18:** Added to the directory ([source](https://carbonherald.com/cowboy-clean-fuels-absolute-climate-and-evident-team-up-for-high-integrity-cdr/))
+
+### News that name the company
+
+- **2026-11-12:** Absolute Climate: Version 2.3 of the Absolute Carbon Standard (ACS) has been published for public ... ([source](https://www.linkedin.com/company/we-are-absolute-climate/#post-d28c79478e9b))
+- **2026-10-12:** Absolute Climate: Today, Absolute Climate is releasing our first environmental attribute ... ([source](https://www.linkedin.com/company/we-are-absolute-climate/#post-2f54b4d57425))
+- **2026-09-07:** C-Capsule: We’re excited to support Cowboy Clean Fuels and Absolute Climate raising the bar for ... ([source](https://www.linkedin.com/company/c-capsule/#post-97784a80b61f))
+- **2026-09-06:** Absolute Climate: There is one week left to provide your input on the future of carbon ... ([source](https://www.linkedin.com/company/we-are-absolute-climate/#post-0aba8abffd5a))
+- **2026-08-30:** C-Capsule: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership to ... ([source](https://www.linkedin.com/company/c-capsule/#post-c510d507effe))
+
+<details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-08-08:</strong> Absolute Climate: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a ... (<a href="https://www.linkedin.com/company/we-are-absolute-climate/#post-858b925b990d" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-29:</strong> Evident: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership to ... (<a href="https://www.linkedin.com/company/international-rec-services/#post-72161c507b55" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-22:</strong> Evident: We’re excited to support Cowboy Clean Fuels and Absolute Climate raising the bar for ... (<a href="https://www.linkedin.com/company/international-rec-services/#post-7c39e486f22e" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

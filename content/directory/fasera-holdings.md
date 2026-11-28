@@ -5,7 +5,7 @@ type: "directory"
 description: "Steam-distills eucalyptus oil from mallee plantations, then pyrolyzes the spent biomass into biochar and wood vinegar, generating CORCs under Puro.earth and ACCUs from reforestation."
 url: "/directory/fasera-holdings/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Fasera Holdings: biochar as a side business, Australia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://fasera.com/"
@@ -22,8 +22,8 @@ company_country: "Australia"
   <tr><th>Website</th><td><a href="https://fasera.com/" target="_blank" rel="noopener">https://fasera.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/fasera/" target="_blank" rel="noopener">fasera</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2029-02-28 (registry read 2026-11-16) and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2029-02-28)</small></td></tr>
 </table>
 
@@ -49,19 +49,15 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://fasera.com/))
-- **2026-05-11** — Status Moderate → Active ([source](https://fasera.com/products/biochar/))
-- **2026-05-01** — Status Active → Moderate ([source](https://fasera.com/products/biochar/))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://fasera.com/))
-- **2026-04-19** — Merged a duplicate entry: Fasera Holdings Pty Ltd
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://fasera.com/about-us/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Status Active → Moderate ([source](https://fasera.com/products/biochar/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://fasera.com/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://fasera.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://fasera.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://fasera.com/))
+- **2026-04-19:** Merged with a duplicate entry: Fasera Holdings Pty Ltd
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://fasera.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

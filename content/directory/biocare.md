@@ -5,7 +5,7 @@ type: "directory"
 description: "Engineering-focused biochar project developer that converts agricultural and forestry biomass waste into biochar via pyrolysis and markets the resulting CDR credits."
 url: "/directory/biocare/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Biocare: biochar company, Australia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.biocareprojects.com/"
@@ -22,8 +22,8 @@ company_country: "Australia"
   <tr><th>Website</th><td><a href="https://www.biocareprojects.com/" target="_blank" rel="noopener">https://www.biocareprojects.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biocare-projects/" target="_blank" rel="noopener">biocare-projects</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2028-03-31 (registry read 2026-11-16) and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2028-03-31)</small></td></tr>
 </table>
 
@@ -45,16 +45,17 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.biocareprojects.com/))
-- **2026-09-06** — News: Biocare: Iâm proud to share our new publication, Quantifying Inertinite Carbon in Biochar… ([source](https://www.linkedin.com/company/biocare-projects/#post-50041fc3192d))
-- **2026-08-30** — News: Biocare: At Biocare , we are proud to be working on Project Carbonchip: a pioneering initiative in… ([source](https://www.linkedin.com/company/biocare-projects/#post-1f5c7fc08580))
-- **2026-07-25** — News: Biocare: At Biocare , we are proud to be working on Project Carbonchip: a pioneering initiative in… ([source](https://www.linkedin.com/company/biocare-projects/#post-234842437edf))
-- **2026-07-25** — News: Biocare: I’m proud to share our new publication, Quantifying Inertinite Carbon in Biochar… ([source](https://www.linkedin.com/company/biocare-projects/#post-27ff7aa000b7))
-- **2026-07-25** — News: Biocare: Advancing Climate Solutions in Argentina Biocare Projects, in partnership with GMF Natur ([source](https://www.linkedin.com/company/biocare-projects/#post-214ddba4f507))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.biocareprojects.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.biocareprojects.com/post/biocare-launches-flagship-biochar-cdr-initiative-in-vietnam-s-mekong-delta))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.biocareprojects.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.biocareprojects.com/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.biocareprojects.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-09-06:** Biocare: I’m proud to share our new publication, Quantifying Inertinite Carbon in Biochar ... ([source](https://www.linkedin.com/company/biocare-projects/#post-50041fc3192d))
+- **2026-08-30:** Biocare: At Biocare , we are proud to be working on Project Carbonchip: a pioneering initiative in ... ([source](https://www.linkedin.com/company/biocare-projects/#post-1f5c7fc08580))
+- **2026-07-25:** Biocare: Advancing Climate Solutions in Argentina Biocare Projects, in partnership with GMF ... ([source](https://www.linkedin.com/company/biocare-projects/#post-214ddba4f507))
 
 ---
 

@@ -2,10 +2,10 @@
 title: "CO2CO"
 layout: "single"
 type: "directory"
-description: "Grows microalgae in outdoor ponds and converts the biomass via two-step carbonisation (HTC/pyrolysis) into biochar for soil amendment, afforestation, construction aggregate, and a microalgal…"
+description: "Grows microalgae in outdoor ponds and converts the biomass via two-step carbonisation (HTC/pyrolysis) into biochar for soil amendment, afforestation, construction aggregate, and a microalgal bio-bitumen road material."
 url: "/directory/co2co/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "CO2CO: biochar company, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.co2co.earth/"
@@ -18,13 +18,13 @@ company_country: "United Kingdom"
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
-  <tr><th>Method</th><td>Hydrothermal carbonisation<br><small>Converts wet biomass into hydrochar under pressure and heat.</small></td></tr>
+  <tr><th>Method</th><td>Hydrothermal carbonization<br><small>Converts wet biomass into hydrochar under pressure and heat.</small></td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.co2co.earth/" target="_blank" rel="noopener">https://www.co2co.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/co2co-ltd/" target="_blank" rel="noopener">co2co-ltd</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,14 +37,12 @@ CO2CO is a 2021 Imperial College London startup focused on atmospheric carbon di
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Hydrothermal carbonisation ([source](https://www.co2co.earth/))
-- **2026-05-11** — Status Suspect → Likely Dead ([source](https://co2co.earth/))
-- **2026-05-01** — Status Moderate → Suspect ([source](https://co2co.earth/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.co2co.earth/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://www.co2co.earth/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://www.co2co.earth/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Hydrothermal carbonisation ([source](https://www.co2co.earth/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.co2co.earth/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

@@ -2,10 +2,10 @@
 title: "SUEZ"
 layout: "single"
 type: "directory"
-description: "Solvent-based post-combustion CO2 capture retrofits on energy-from-waste flue gas (UK Teesside, targeting North Sea storage via East Coast Cluster) plus biogenic CO2 recovery from anaerobic digestion…"
+description: "French water and waste group developing CO2 capture at UK energy-from-waste plants and recovering biogenic CO2 from biogas in France."
 url: "/directory/suez/"
 pathway: "BECCS"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "SUEZ: BECCS as a side business, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.suez.com/en"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/suez/"
 company_country: "France"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the Teesside energy-from-waste capture project, with geological storage via the East Coast Cluster, would count as durable removal, and only for the biogenic share of the waste. The Terres d'Aquitaine CO2 goes to greenhouses and is released again, so it is not durable removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
@@ -23,13 +25,13 @@ company_country: "France"
   <tr><th>Website</th><td><a href="https://www.suez.com/en" target="_blank" rel="noopener">https://www.suez.com/en</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/suez/" target="_blank" rel="noopener">suez</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-12)</small><br><small>Rests on a public mention on 2026-10-12. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Its UK arm is pursuing BECCS retrofits at Teesside energy-from-waste plants (Haverton Hill and Wilton), with Pre-FEED completed by Fluor and Technip Energies and CO2 destined for permanent storage via the East Coast Cluster, pending government funding. SUEZ also inaugurated a 3,500 t/yr biogenic CO2 recovery unit at Terres d'Aquitaine in Gironde in 2025, though that output is used in greenhouses (CCU rather than durable CDR).
+SUEZ is a French water and waste management group that runs energy-from-waste and anaerobic digestion plants and is developing carbon capture at some of them. In the UK, SUEZ has completed Pre-FEED studies with Fluor and Technip Energies for capturing CO2 from its Haverton Hill and Wilton energy-from-waste plants in Teesside. The captured CO2 would go to permanent geological storage through the East Coast Cluster, and the project depends on government funding. In France, SUEZ inaugurated a unit at Terres d'Aquitaine in Gironde in 2025 that recovers about 3,500 tonnes per year of biogenic CO2 from biogas, and this CO2 is supplied to greenhouses.
 
 ![SUEZ website](/screenshots/suez.png)
 
@@ -37,21 +39,16 @@ Its UK arm is pursuing BECCS retrofits at Teesside energy-from-waste plants (Hav
 
 ## History
 
-- **2026-11-28** — Method set to Waste-to-energy with CCS ([source](https://www.suez.com/en))
-- **2026-10-12** — News: Biochar Market Size, Share, Trends, Competitive Landscape, Regional Analysis and Forecast 2026–2035 ([source](https://www.marketbusinessinsights.com/biochar-market))
-- **2026-07-30** — News: Mini Green Power: https://lnkd.in/e67HQM-k Mini Green Power en liquidation après la rupture d'un… ([source](https://www.linkedin.com/company/mini-green-power/#post-15c069245261))
-- **2026-07-23** — News: Mini Green Power: https://lnkd.in/e67HQM-k Mini Green Power en liquidation aprÃ ̈s la rupture d'un… ([source](https://www.linkedin.com/company/mini-green-power/#post-4d43ec8bd315))
-- **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://www.suez.com/en/news/press-releases/inauguration-biogenic-co2-unit-terres-aquitaine-gironde-suez-biowaste-recovery))
-- **2026-04-19** — Merged duplicate entries: Biochar: a scalable carbon sink solution, SUEZ International
-- **2026-04-19** — Classified as Biochar, review needed, 🟢 Active ([source](https://www.suez.com/en/group/innovation/innovating-reduce-carbon-footprint))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://www.suez.com/en/news/press-releases/inauguration-carbonite-canada-s-largest-biochar-plant))
-- **2026-04-18** — Classified as Biochar, division, 🟢 Active ([source](https://www.suez.com/en/waste/limit-impact/carbon-footprint/biochar))
-- **2026-04-18** — Added to the directory ([source](https://www.suez.com/en/waste/limit-impact/carbon-footprint/biochar))
-- **2026-04-19** — Classified as BECCS, division, 🟢 Active ([source](https://www.suez.co.uk/en-gb/news/press-releases/240813-suez-moves-forward-in-carbon-capture-projects-with-the-support-of-technical-design-contractors))
-- **2026-04-19** — Classified as BECCS, division, 🟢 Active ([source](https://www.suez.com/en/news/carbon-capture-use-storage-ccus))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Waste-to-energy with CCS ([source](https://www.suez.com/en))
+- **2026-04-19:** Pathway changed from Biochar to BECCS, side business ([source](https://www.suez.com/en/news/press-releases/inauguration-biogenic-co2-unit-terres-aquitaine-gironde-suez-biowaste-recovery))
+- **2026-04-19:** Merged with a duplicate entry: Biochar: a scalable carbon sink solution, SUEZ International
+- **2026-04-19:** Pathway changed from BECCS to Biochar ([source](https://www.suez.com/en/group/innovation/innovating-reduce-carbon-footprint))
+- **2026-04-19:** Pathway changed from Biochar to BECCS ([source](https://www.suez.co.uk/en-gb/news/press-releases/240813-suez-moves-forward-in-carbon-capture-projects-with-the-support-of-technical-design-contractors))
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as Biochar, division of a larger company ([source](https://www.suez.com/en/waste/limit-impact/carbon-footprint/biochar))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

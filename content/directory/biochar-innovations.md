@@ -1,0 +1,47 @@
+---
+title: "Biochar Innovations"
+layout: "single"
+type: "directory"
+description: "Turns agricultural residues into biochar and blends it into a carbon-negative fertiliser that stores carbon in soil."
+url: "/directory/biochar-innovations/"
+pathway: "Biochar"
+liveliness: "No recent evidence"
+seo_title: "Biochar Innovations: biochar services, United Kingdom | Captain Drawdown"
+lastmod: "2026-11-28"
+company_url: "https://www.biocharinnovations.co.uk"
+company_country: "United Kingdom"
+aliases: ["/directory/biochar-innovations-limited/"]
+---
+
+
+<table class="company-facts">
+  <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Method</th><td>Biochar products<br><small>Blends, packages or trades biochar made by others (soil blends, feed, filters) and sells no removal itself.</small></td></tr>
+  <tr><th>Country</th><td>United Kingdom</td></tr>
+  <tr><th>Website</th><td><a href="https://www.biocharinnovations.co.uk" target="_blank" rel="noopener">https://www.biocharinnovations.co.uk</a></td></tr>
+  <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
+</table>
+
+## About
+
+Biochar Innovations Limited is a small UK startup founded in 2022 (Companies House no. 14173416, registered in Halifax, England), with ties to North Berwick, Scotland. With Innovate UK support and the University of Edinburgh's School of Geosciences, it has developed a biochar-based, carbon-negative fertiliser. In 2023 it raised about £116k from Apollo investors, matched by a £316k Innovate UK grant.
+
+![Biochar Innovations website](/screenshots/biochar-innovations.png)
+
+
+
+## History
+
+### The entry
+
+- **2026-11-28:** Name changed from "Biochar Innovations Limited" to "Biochar Innovations"
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Biochar products)
+- **2026-11-28:** Method set to Biochar products ([source](https://www.biocharinnovations.co.uk))
+- **2026-11-16:** Classified as Biochar, supplier ([source](https://www.biocharinnovations.co.uk/))
+- **2026-11-16:** Added to the directory ([source](https://www.linkedin.com/company/biochar-innovations-limited))
+
+---
+
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

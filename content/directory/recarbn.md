@@ -33,13 +33,14 @@ ReCarbn was a Dutch direct air capture startup spun out of the University of Twe
 
 ## History
 
-- **2026-11-28** — Marked as closed: According to the directory record and Skytree's announcement, ReCarbn was acquired by Skytree in December 2024 and no… ([source](https://skytree.tech/en-en/news/skytree-acquires-direct-air-capture-startup-recarbn))
-- **2026-11-28** — Method set to Solid sorbent ([source](https://recarbn.eu/))
-- **2026-05-01** — Status Likely Dead → Moderate
-- **2026-04-19** — Classified as DAC, supplier, 🔴 Likely Dead ([source](https://skytree.tech/en-en/news/skytree-acquires-direct-air-capture-startup-recarbn))
-- **2026-04-19** — Status Likely Dead → Moderate
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Marked as closed: According to the directory record and Skytree's announcement, ReCarbn was acquired by Skytree in December 2024 and no longer operates as a standalone company; its website now presents Skytree ([source](https://skytree.tech/en-en/news/skytree-acquires-direct-air-capture-startup-recarbn))
+- **2026-11-28:** Method set to Solid sorbent ([source](https://recarbn.eu/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Classified as DAC, supplier ([source](https://skytree.tech/en-en/news/skytree-acquires-direct-air-capture-startup-recarbn))
+- **2026-04-19:** Added to the directory
 
 ---
 

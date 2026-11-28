@@ -5,7 +5,7 @@ type: "directory"
 description: "Operates an industrial-scale pyrolysis plant at Rudshøgda, Norway, producing biochar from locally-sourced PEFC-certified wood chips, with residual heat feeding a district heating system."
 url: "/directory/obio/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "OBIO: biochar company, Norway | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.obio.no/"
@@ -22,8 +22,8 @@ company_country: "Norway"
   <tr><th>Website</th><td><a href="https://www.obio.no/" target="_blank" rel="noopener">https://www.obio.no/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/obio-norge/" target="_blank" rel="noopener">obio-norge</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-05)</small><br><small>Rests on a public mention on 2026-10-05. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -39,20 +39,19 @@ OBIO AS is a Norwegian biochar company that built and operates the first industr
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.obio.no/))
-- **2026-10-05** — News: OBIO: Det er svært positivt å se at både Bondeorganisasjonene og Statsforvaltere i 5 fylker velger… ([source](https://www.linkedin.com/company/obio-norge/#post-e6d176589867))
-- **2026-09-15** — Status Likely Dead → Active ([source](https://biochartoday.com/news/norwegian-startup-obiochar-uses-biochar-for-healthier-livestock-richer-soil-and-carbon-removal/))
-- **2026-09-03** — News: Oplandske Bioenergi (OBIO): Det er svÃ¦rt positivt Ã¥ se at bÃ¥de Bondeorganisasjonene og… ([source](https://www.linkedin.com/company/obio-norge/#post-79e1921bbc30))
-- **2026-08-15** — Status Suspect → Likely Dead ([source](https://biochartoday.com/news/norwegian-startup-obiochar-uses-biochar-for-healthier-livestock-richer-soil-and-carbon-removal/))
-- **2026-05-01** — Status Active → Suspect ([source](https://biochartoday.com/news/norwegian-startup-obiochar-uses-biochar-for-healthier-livestock-richer-soil-and-carbon-removal/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.obio.no/about-us))
-- **2026-04-19** — Merged a duplicate entry: Oplandske Bioenergi (OBIO)
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Status Active → Suspect ([source](https://biochartoday.com/news/norwegian-startup-obiochar-uses-biochar-for-healthier-livestock-richer-soil-and-carbon-removal/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.obio.no/about-us))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.obio.no/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Oplandske Bioenergi (OBIO)
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.obio.no/about-us))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-10-05:** OBIO: Det er svært positivt å se at både Bondeorganisasjonene og Statsforvaltere i 5 fylker velger ... ([source](https://www.linkedin.com/company/obio-norge/#post-e6d176589867))
+- **2026-09-03:** Oplandske Bioenergi (OBIO): Det er svært positivt å se at både Bondeorganisasjonene og ... ([source](https://www.linkedin.com/company/obio-norge/#post-79e1921bbc30))
 
 ---
 

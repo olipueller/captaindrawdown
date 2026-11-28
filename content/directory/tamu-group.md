@@ -2,10 +2,10 @@
 title: "Tamu group"
 layout: "single"
 type: "directory"
-description: "Holding company with subsidiaries producing biochar from sugarcane bagasse (Tera) and doing basalt-based enhanced rock weathering on Kenyan farmland (Flux), plus biomass fuel (Tamuwa) and a carbon…"
+description: "Holding company with subsidiaries producing biochar from sugarcane bagasse (Tera) and doing basalt-based enhanced rock weathering on Kenyan farmland (Flux), plus biomass fuel (Tamuwa) and a carbon credit trading platform (CYNK)."
 url: "/directory/tamu-group/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Tamu group: biochar company, Kenya | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.tamu-group.com"
@@ -23,9 +23,9 @@ company_country: "Kenya"
   <tr><th>Website</th><td><a href="https://www.tamu-group.com" target="_blank" rel="noopener">https://www.tamu-group.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/tamugroup/" target="_blank" rel="noopener">tamugroup</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on a public mention on 2026-11-28. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/tera/">Tera</a>, <a href="/directory/flux/">Flux</a><br><small>Entries that belong together (holding and two subsidiaries); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/tera/">Tera</a>, <a href="/directory/flux/">Flux</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -38,14 +38,19 @@ Tamu Group is a Kenya-based (Singapore-incorporated) holding company that builds
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.tamu-group.com))
-- **2026-11-28** — Method set to Biochar production ([source](https://www.tamu-group.com))
-- **2026-11-28** — News: Tamu group: One application of rock powder, and three harvests later, maize yields are still... ([source](https://www.linkedin.com/company/tamugroup/#post-f35d6e8a49f3))
-- **2026-08-15** — News: Tamu group: Happy news from our alumni community! During London Climate Action Week, four remove… ([source](https://www.linkedin.com/company/tamugroup/#post-a0bd3a473e47))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.tamu-group.com))
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://www.tamu-group.com/about-us))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.tamu-group.com))
+- **2026-11-28:** Method set to Biochar production ([source](https://www.tamu-group.com))
+- **2026-04-19:** Pathway changed from Enhanced Weathering to Biochar ([source](https://www.tamu-group.com))
+- **2026-04-19:** Classified as Enhanced Weathering, supplier ([source](https://www.tamu-group.com/about-us))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-11-28:** Tamu group: One application of rock powder, and three harvests later, maize yields are still ... ([source](https://www.linkedin.com/company/tamugroup/#post-f35d6e8a49f3))
+- **2026-08-15:** Tamu group: Happy news from our alumni community! During London Climate Action Week, four remove ... ([source](https://www.linkedin.com/company/tamugroup/#post-a0bd3a473e47))
 
 ---
 

@@ -2,10 +2,10 @@
 title: "SCG Cement"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes agricultural residues (rice husks) into biochar at an industrial plant in Saraburi, Thailand, then incorporates the biochar into concrete and road-base products for durable storage."
+description: "Thai cement maker that turns rice husks and other crop residues into biochar at a plant in Saraburi and puts it into concrete and road-base products."
 url: "/directory/scg-cement/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "SCG Cement: biochar as a side business, Thailand | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://scginternational.com/products/scg-construction-technology/scg-low-carbon-cement/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/scg-international/"
 company_country: "Thailand"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar made from crop residues and locked into concrete and road-base products counts as durable carbon removal here. Cement production and the low-carbon cement line reduce emissions but do not remove carbon.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -23,14 +25,14 @@ company_country: "Thailand"
   <tr><th>Website</th><td><a href="https://scginternational.com/products/scg-construction-technology/scg-low-carbon-cement/" target="_blank" rel="noopener">https://scginternational.com/products/scg-construction-technology/scg-low-carbon-cement/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/scg-international/" target="_blank" rel="noopener">scg-international</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2030-05-02 (registry read 2026-11-16) and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2030-05-02)</small></td></tr>
 </table>
 
 ## About
 
-SCG Cement is the cement and building materials arm of Siam Cement Group, Thailand's largest cement producer. Through its internal startup 'Arbon' it operates an industrial-scale pyrolysis plant in Saraburi (3,600 t/yr biochar) and sells biochar-infused concrete, and is listed as a Puro.earth CORC supplier. Cement manufacturing remains the company's primary business; biochar CDR is an adjacent low-carbon product line.
+SCG Cement is the cement and building materials business of Siam Cement Group (SCG) in Thailand. Through its internal venture Arbon it runs a pyrolysis plant in Saraburi that turns agricultural residues such as rice husks into biochar, with a capacity of 3,600 tonnes a year, and uses the biochar in concrete and road-base products. It has a biochar project from 2022 in the Puro.earth registry and has partnered with TOWING Co., Ltd. to produce microbially enriched biochar. Its range also includes a low-carbon structural cement that, according to SCG, cuts CO2 emissions by up to 20% compared with general structural cement.
 
 ![SCG Cement website](/screenshots/scg-cement.png)
 
@@ -46,15 +48,18 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: a carbon registry lists the company
-- **2026-11-28** — Method set to Biochar production ([source](https://scginternational.com/products/scg-construction-technology/scg-low-carbon-cement/))
-- **2026-08-16** — News: Towing: TOWING Co., Ltd. and SCG Cement have partnered to produce microbially enriched biochar in… ([source](https://www.linkedin.com/company/towing-co-ltd/#post-d08c11d37a8b))
-- **2026-05-01** — Status Moderate → Active
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/scg-128))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/scg-128))
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: a carbon registry lists the company
+- **2026-11-28:** Method set to Biochar production ([source](https://scginternational.com/products/scg-construction-technology/scg-low-carbon-cement/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/scg-128))
+- **2026-04-19:** Classified as Biochar, division of a larger company ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/scg-128))
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-08-16:** Towing: TOWING Co., Ltd. and SCG Cement have partnered to produce microbially enriched biochar in ... ([source](https://www.linkedin.com/company/towing-co-ltd/#post-d08c11d37a8b))
 
 ---
 

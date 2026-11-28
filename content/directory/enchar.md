@@ -2,10 +2,10 @@
 title: "Enchar"
 layout: "single"
 type: "directory"
-description: "Commission-based B2B marketplace/broker that matches biochar producers with buyers, supports CO2 certification and logistics, but does not produce biochar itself."
+description: "Enchar brokers biochar and biochar carbon credits between producers and buyers and helps producers with certification and logistics."
 url: "/directory/enchar/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Enchar: biochar services, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://enchar.co/"
@@ -22,13 +22,13 @@ company_country: "Switzerland"
   <tr><th>Website</th><td><a href="https://enchar.co/" target="_blank" rel="noopener">https://enchar.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/enchar/" target="_blank" rel="noopener">enchar</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 
 ## About
 
-Enchar is a B2B biochar market-maker with a biochar supply database and expertise in biochar characterization, providing buyers with suitable biochar and aggregating supply for large offtakes. The company operates a commission-based brokerage platform connecting biochar producers with buyers, and also supports producers with CO2 certification and sales of carbon credits. Founded in 2022, Enchar is headquartered in Switzerland and has 3 total employees.
+Enchar runs a commission-based platform in Switzerland for buying and selling biochar and biochar carbon credits. It does not produce biochar itself. For producers it offers an extra sales channel and help with carbon certification, logistics and post-processing. For buyers it uses its expertise in biochar characterisation to match them with suitable biochar from its network of assessed producers, and it names the project developer BioFlux and the crediting platform Puro.earth as partners.
 
 ![Enchar website](/screenshots/enchar.png)
 
@@ -36,11 +36,13 @@ Enchar is a B2B biochar market-maker with a biochar supply database and expertis
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://enchar.co/))
-- **2026-11-28** — Method set to Services and field building ([source](https://enchar.co/))
-- **2026-04-19** — Classified as Biochar, ecosystem, 🟡 Moderate ([source](https://enchar.co/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://enchar.co/))
+- **2026-11-28:** Method set to Services and field building ([source](https://enchar.co/))
+- **2026-04-19:** Classified as Biochar, enabling company ([source](https://enchar.co/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

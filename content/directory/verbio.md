@@ -2,10 +2,10 @@
 title: "Verbio"
 layout: "single"
 type: "directory"
-description: "Captures biogenic fermentation CO2 at its bioethanol/biomethane biorefineries; current Zörbig capture with Nippon Gases goes to utilization, and geological CCS is planned as upside, notably at its US…"
+description: "Captures biogenic fermentation CO2 at its bioethanol/biomethane biorefineries; current Zörbig capture with Nippon Gases goes to utilization, and geological CCS is planned as upside, notably at its US Nevada, Iowa plant."
 url: "/directory/verbio/"
 pathway: "BECCS"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Verbio: BECCS as a side business, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.verbio.de"
@@ -22,7 +22,7 @@ company_country: "Germany"
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.verbio.de" target="_blank" rel="noopener">https://www.verbio.de</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
@@ -35,10 +35,12 @@ VERBIO SE is a listed German biofuel producer making bioethanol, biodiesel and b
 
 ## History
 
-- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://www.verbio.de))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://biodieselmagazine.com/articles/verbio-reports-increased-ethanol-biodiesel-and-biomethane-production-for-fy-2025-26))
-- **2026-11-16** — Added to the directory ([source](https://ethanolproducer.com/articles/verbio-marks-20-years-since-its-ipo))
+### The entry
+
+- **2026-11-28:** Method set to Fermentation CO2 with storage ([source](https://www.verbio.de))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as BECCS, side business ([source](https://biodieselmagazine.com/articles/verbio-reports-increased-ethanol-biodiesel-and-biomethane-production-for-fy-2025-26))
+- **2026-11-16:** Added to the directory ([source](https://ethanolproducer.com/articles/verbio-marks-20-years-since-its-ipo))
 
 ---
 

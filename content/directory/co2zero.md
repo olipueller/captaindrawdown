@@ -2,10 +2,10 @@
 title: "CO2Zero"
 layout: "single"
 type: "directory"
-description: "Modular, tech-agnostic DAC integrator that combines multiple third-party DAC technologies with in-house process tech, power-to-heat and clean-water co-production, targeting capture at <€150/ton."
+description: "Develops fully electric, water-producing solid sorbent direct air capture units designed for desert sites with cheap solar power."
 url: "/directory/co2zero/"
 pathway: "DAC"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "CO2Zero: direct air capture company, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://co2zero.online/"
@@ -22,13 +22,13 @@ company_country: "Netherlands"
   <tr><th>Website</th><td><a href="https://co2zero.online/" target="_blank" rel="noopener">https://co2zero.online/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/co%E2%82%82zero/" target="_blank" rel="noopener">co%E2%82%82zero</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-CO₂Zero positions itself as the first open-innovation DAC integrator, offering an end-to-end platform that accelerates DAC innovation from TRL 1–9 via a modular, upgradeable design at the component level. The Rotterdam-based startup joined YES!Delft's Spring 2025 accelerator batch and remains an early-stage team (~1 employee on LinkedIn) with no commercial deliveries yet.
+CO2Zero is a Dutch company based in Eindhoven that develops direct air capture units using a solid sorbent heated by electricity alone. The units are designed to run on cheap solar power in deserts and to produce clean water while they capture CO₂. Its modular Oasis unit is built to accept new sorbents and components from other developers, and an international patent is pending. The company built a first prototype in 2025 and a second prototype of its reactor in 2026, and it plans a first Oasis unit capturing 100 tonnes a year in the fourth quarter of 2027, according to its website.
 
 ![CO2Zero website](/screenshots/co2zero.png)
 
@@ -36,15 +36,12 @@ CO₂Zero positions itself as the first open-innovation DAC integrator, offering
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Solid sorbent ([source](https://co2zero.online/))
-- **2026-11-15** — Status Likely Dead → Active ([source](https://yesdelft.com/startups/co%E2%82%82zero/))
-- **2026-05-01** — Status Moderate → Likely Dead ([source](https://yesdelft.com/startups/co%E2%82%82zero/))
-- **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://co2zero.online/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://yesdelft.com/startups/co%E2%82%82zero/))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://co2zero.online/))
-- **2026-04-18** — Classified as DAC, supplier, 🟡 Moderate ([source](https://co2zero.online/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Solid sorbent ([source](https://co2zero.online/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as DAC, supplier ([source](https://co2zero.online/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

@@ -2,10 +2,10 @@
 title: "Pyrogreen"
 layout: "single"
 type: "directory"
-description: "Manufactures slow-pyrolysis biomass carbonization equipment (screw conveyor, rotary kiln, fixed-bed) that converts agricultural/forestry residues into biochar plus syngas, and provides dMRV and…"
+description: "Manufactures slow-pyrolysis biomass carbonization equipment (screw conveyor, rotary kiln, fixed-bed) that converts agricultural/forestry residues into biochar plus syngas, and provides dMRV and carbon-credit registration services."
 url: "/directory/pyrogreen/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Pyrogreen: biochar equipment and inputs, China | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.pyrogreen-energy.com/"
@@ -17,13 +17,13 @@ company_country: "China"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonization plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Website</th><td><a href="https://www.pyrogreen-energy.com/" target="_blank" rel="noopener">https://www.pyrogreen-energy.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/wuxi-pyrogreen-energy-technology-co-ltd/" target="_blank" rel="noopener">wuxi-pyrogreen-energy-technology-co-ltd</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-27)</small><br><small>Rests on a public mention on 2026-08-27 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 
 ## About
@@ -36,21 +36,21 @@ Pyrogreen Energy is the biochar brand of Wuxi Powermax Renewable Energy Technolo
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.pyrogreen-energy.com/))
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
-- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.pyrogreen-energy.com/))
-- **2026-09-15** — Status Moderate → Active
-- **2026-08-27** — News: Pyrogreen Energy: Identity Upgrade! Pyrogreenâs First Self-Developed Carbon Credit Project… ([source](https://www.linkedin.com/company/wuxi-pyrogreen-energy-technology-co-ltd/#post-f7a7b7fae063))
-- **2026-08-27** — News: Pyrogreen: Identity Upgrade! Pyrogreen’s First Self-Developed Carbon Credit Project Officially… ([source](https://www.linkedin.com/company/wuxi-pyrogreen-energy-technology-co-ltd/#post-92df3b3165af))
-- **2026-06-15** — Status Active → Moderate
-- **2026-05-01** — Status Moderate → Active
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.pyrogreen-energy.com/))
-- **2026-04-19** — Merged a duplicate entry: Pyrogreen Energy
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-18** — Added to the directory ([source](https://www.pyrogreen-energy.com/blog/pyrolysis-reactor))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.pyrogreen-energy.com/))
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Pyrolysis equipment)
+- **2026-11-28:** Method set to Pyrolysis equipment ([source](https://www.pyrogreen-energy.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Pyrogreen Energy
+- **2026-04-19:** Website address added
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.pyrogreen-energy.com/))
+- **2026-04-18:** Added to the directory ([source](https://www.pyrogreen-energy.com/blog/pyrolysis-reactor))
+
+### News that name the company
+
+- **2026-08-27:** Pyrogreen Energy: Identity Upgrade! Pyrogreen’s First Self-Developed Carbon Credit Project ... ([source](https://www.linkedin.com/company/wuxi-pyrogreen-energy-technology-co-ltd/#post-f7a7b7fae063))
+- **2026-08-27:** Pyrogreen: Identity Upgrade! Pyrogreen’s First Self-Developed Carbon Credit Project Officially ... ([source](https://www.linkedin.com/company/wuxi-pyrogreen-energy-technology-co-ltd/#post-92df3b3165af))
 
 ---
 

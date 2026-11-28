@@ -5,7 +5,7 @@ type: "directory"
 description: "Develops solid-sorbent DAC with a two-zone cold/hot shuttle process that transports amine sorbent between filter and regenerator to minimize thermal regeneration energy."
 url: "/directory/dacworx/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "DACworx: direct air capture company, Austria | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://dacworx.eu/"
@@ -22,8 +22,8 @@ company_country: "Austria"
   <tr><th>Website</th><td><a href="https://dacworx.eu/" target="_blank" rel="noopener">https://dacworx.eu/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/dacworx/" target="_blank" rel="noopener">dacworx</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a public mention on 2026-11-16. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,21 +36,19 @@ DACworx is an Austrian direct air capture technology developer that co-designed 
 
 ## History
 
-- **2026-11-28** — Method set to Solid sorbent ([source](https://dacworx.eu/))
-- **2026-11-16** — News: DACworx: Exciting milestone for DACLAB . Our first carbon sequestration project is on the horizon.... ([source](https://www.linkedin.com/company/dacworx/#post-0c4824587573))
-- **2026-11-13** — News: DACworx Engineering: Exciting milestone for DACLAB . Our first carbon sequestration project is on... ([source](https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-3298dc86737b))
-- **2026-10-15** — News: DACworx: Exciting milestone for DACLAB . Our first carbon sequestration project is on the horizon.… ([source](https://www.linkedin.com/company/dacworx/#post-415b5a86b4b0))
-- **2026-10-12** — News: DACworx Engineering: Exciting milestone for DACLAB . Our first carbon sequestration project is on… ([source](https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-f90fee4ee134))
-- **2026-09-10** — News: DACworx: Exciting milestone for DACLAB . Our first carbon sequestration project is on the horizon.… ([source](https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-b3f2ff51ed0d))
-- **2026-08-10** — News: DACworx Engineering: Coming soon to Deep Sky Alpha. Deep Sky Alpha is welcoming DACLAB and its… ([source](https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-b68bdbc18fe2))
-- **2026-08-10** — News: DACworx Engineering: Exciting milestone for DACLAB . Our first carbon sequestration project is on… ([source](https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-7a3528ae7b8f))
-- **2026-08-03** — News: DACworx: Coming soon to Deep Sky Alpha. Deep Sky Alpha is welcoming DACLAB and its Kelvin Tower, a… ([source](https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-1bbafa726523))
-- **2026-08-03** — News: DACworx: Exciting milestone for DACLAB . Our first carbon sequestration project is on the horizon.… ([source](https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-a9811209c702))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://dacworx.eu/))
-- **2026-04-19** — Merged a duplicate entry: DACworx Engineering
-- **2026-04-19** — Added to the directory
-- **2026-04-18** — Classified as DAC, supplier, 🟡 Moderate ([source](https://dacworx.eu/))
-- **2026-04-18** — Added to the directory ([source](https://dacworx.eu/))
+### The entry
+
+- **2026-11-28:** Method set to Solid sorbent ([source](https://dacworx.eu/))
+- **2026-04-19:** Merged with a duplicate entry: DACworx Engineering
+- **2026-04-18:** Classified as DAC, supplier ([source](https://dacworx.eu/))
+- **2026-04-18:** Added to the directory ([source](https://dacworx.eu/))
+
+### News that name the company
+
+- **2026-11-16:** DACworx: Exciting milestone for DACLAB . Our first carbon sequestration project is on the horizon ... ([source](https://www.linkedin.com/company/dacworx/#post-0c4824587573))
+- **2026-11-13:** DACworx Engineering: Exciting milestone for DACLAB . Our first carbon sequestration project is on ... ([source](https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-3298dc86737b))
+- **2026-08-10:** DACworx Engineering: Coming soon to Deep Sky Alpha. Deep Sky Alpha is welcoming DACLAB and its ... ([source](https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-b68bdbc18fe2))
+- **2026-08-03:** DACworx: Coming soon to Deep Sky Alpha. Deep Sky Alpha is welcoming DACLAB and its Kelvin Tower, a ... ([source](https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-1bbafa726523))
 
 ---
 

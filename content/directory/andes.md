@@ -5,7 +5,7 @@ type: "directory"
 description: "Applies beneficial microorganisms with crop seeds that accelerate silicate weathering and carbonate precipitation in the root zone, converting atmospheric CO2 into stable soil inorganic carbon."
 url: "/directory/andes/"
 pathway: "Mineralization"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Andes: mineralization company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.andes.bio/"
@@ -23,9 +23,9 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.andes.bio/" target="_blank" rel="noopener">https://www.andes.bio/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/andesbio/" target="_blank" rel="noopener">andesbio</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 1 open role on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -38,27 +38,18 @@ Andes is a climate tech startup headquartered in Alameda, California that uses b
 
 ## History
 
-- **2026-11-28** — Method set to Biological mineralization ([source](https://www.andes.bio/))
-- **2026-11-07** — News: Andes: New carbon dioxide removal methodology published! Gold Standard has released a Microbial... ([source](https://www.linkedin.com/company/andesbio/#post-84deb749fb05))
-- **2026-10-03** — News: Andes: We are proud to share that Andes has been selected as a winner of CarbonX Program 2.0… ([source](https://www.linkedin.com/company/andesbio/#post-e08aaae53a65))
-- **2026-08-29** — News: Andes: We’re excited to share that Gold Standard’s Microbial Carbon Dioxide Mineralisation… ([source](https://www.linkedin.com/company/andesbio/#post-7b4f2165608b))
-- **2026-08-12** — News: Andes: Weâre excited to share that Gold Standardâs Microbial Carbon Dioxide Mineralisation… ([source](https://www.linkedin.com/company/andesag/#post-cfd693e3273f))
-- **2026-08-07** — News: River dissolved inorganic carbon losses from the Andes to lowland Amazon via cryptic sedimentary… ([source](https://doi.org/10.31223/x5wj68))
-- **2026-07-29** — News: Andes: New carbon dioxide removal methodology published! Gold Standard has released a Microbial… ([source](https://www.linkedin.com/company/andesag/#post-b196a23ec4b5))
-- **2026-07-29** — News: Andes: We’re excited to share that Gold Standard’s Microbial Carbon Dioxide Mineralisation… ([source](https://www.linkedin.com/company/andesag/#post-183b4a500557))
-- **2026-07-29** — News: Andes: We are proud to share that Andes has been selected as a winner of CarbonX Program 2.0… ([source](https://www.linkedin.com/company/andesag/#post-f4c5b13f79c5))
-- **2026-07-21** — News: Synergistic Effects of a Microbial Amendment and Crushed Basalt: Soil Geochemical and Microbial… ([source](https://cdrxiv.org/preprint/369))
-- **2026-07-21** — News: Bacillus subtilis-mediated weathering of basalt revealed through sporulation ([source](https://cdrxiv.org/preprint/480))
-- **2026-07-15** — Status Suspect → Active ([source](https://www.andes.bio/carbon-removals))
-- **2026-07-05** — News: Explainer: Mineralization is the CDR family that turns CO2 into solid carbonate rock. Once bonded… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mpusg7voq42k))
-- **2026-07-05** — News: Good point. The airborne fraction has held near 44% for decades, but recent years show wobble. If… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mpufpr4arw2b))
-- **2026-06-15** — Status Active → Suspect ([source](https://www.andes.bio/carbon-removals))
-- **2026-05-01** — Status Moderate → Active ([source](https://www.andes.bio/carbon-removals))
-- **2026-05-01** — Status Active → Moderate ([source](https://www.andes.bio/carbon-removals))
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.andes.bio/carbon-removals))
-- **2026-04-19** — Status Active → Moderate ([source](https://www.andes.bio/carbon-removals))
-- **2026-04-18** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.andes.bio/carbon-removals))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biological mineralization ([source](https://www.andes.bio/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Mineralization, supplier ([source](https://www.andes.bio/carbon-removals))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-07:** Andes: New carbon dioxide removal methodology published! Gold Standard has released a Microbial ... ([source](https://www.linkedin.com/company/andesbio/#post-84deb749fb05))
+- **2026-10-03:** Andes: We are proud to share that Andes has been selected as a winner of CarbonX Program 2.0 ... ([source](https://www.linkedin.com/company/andesbio/#post-e08aaae53a65))
+- **2026-08-29:** Andes: We’re excited to share that Gold Standard’s Microbial Carbon Dioxide Mineralisation ... ([source](https://www.linkedin.com/company/andesbio/#post-7b4f2165608b))
 
 ---
 

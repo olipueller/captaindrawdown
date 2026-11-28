@@ -2,10 +2,10 @@
 title: "Carbon Instead"
 layout: "single"
 type: "directory"
-description: "Biochar-based carbon storage solutions (pyrolysis of biomass into stable carbon), with apparent interest in construction-material applications per sector context."
+description: "German company that functionalizes waste-based biochar so it can be built into construction materials as a long-term carbon store."
 url: "/directory/carbon-instead/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbon Instead: biochar company, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carboninstead.de/"
@@ -23,13 +23,13 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://carboninstead.de/" target="_blank" rel="noopener">https://carboninstead.de/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-instead/" target="_blank" rel="noopener">carbon-instead</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-07-31)</small><br><small>Rests on a public mention on 2026-07-31. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Carbon Instead (Carbon Instead Solutions GmbH) is a Germany-based small company positioning itself around biochar-based carbon storage solutions. Their website (carboninstead.de) is live and the business appears focused on carbon removal via biochar, though public signals about project deliveries or registry issuances are limited.
+Carbon Instead Solutions GmbH is a German company that develops functionalized biochar for construction materials. It works with biochar made by pyrolysis of biogenic waste and treats it so that it can be mixed into building materials, turning them into long-term carbon stores. The company does application-oriented research on biochar functionalization and says it develops its solutions with construction material producers, architects and civil engineers.
 
 ![Carbon Instead website](/screenshots/carbon-instead.png)
 
@@ -37,18 +37,15 @@ Carbon Instead (Carbon Instead Solutions GmbH) is a Germany-based small company 
 
 ## History
 
-- **2026-11-28** — Focus changed from ecosystem to supplier: the company is a supplier by its method (Biochar in materials)
-- **2026-11-28** — Method changed from Biochar products to Biochar in materials; Role is now supplier ([source](https://carboninstead.de/))
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Biochar products)
-- **2026-11-28** — Method set to Biochar products ([source](https://carboninstead.de/))
-- **2026-07-31** — News: Wastewater treatment plants produce CO2 continuously — inside enclosed, monitored reactors — as a… ([source](https://www.linkedin.com/feed/update/urn:li:share:7488578005435314177/))
-- **2026-05-13** — News: ScienceDaily: Your source for the latest research news ([source](https://www.sciencedaily.com/))
-- **2026-05-01** — Status Moderate → Active ([source](https://carboninstead.de/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://carboninstead.de/de/))
-- **2026-04-19** — Status Moderate → Active ([source](https://carboninstead.de/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://carboninstead.de/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://carboninstead.de/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Now listed as supplier: the company is a supplier by its method (Biochar in materials)
+- **2026-11-28:** Method changed from Biochar products to Biochar in materials; Role is now supplier ([source](https://carboninstead.de/))
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Biochar products)
+- **2026-11-28:** Method set to Biochar products ([source](https://carboninstead.de/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://carboninstead.de/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

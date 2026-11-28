@@ -2,10 +2,10 @@
 title: "Blusink"
 layout: "single"
 type: "directory"
-description: "Deploys engineered porous substrates on the seafloor to catalyze ocean alkalinity enhancement and support rhodolith (coralline algae) colonization, driving CO2 conversion into stable carbonate…"
+description: "Blusink places waste-based ceramic pebbles on the seafloor to raise ocean alkalinity and help coralline algae grow, selling carbon offsets and restoration."
 url: "/directory/blusink/"
 pathway: "Ocean CDR"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Blusink: ocean CDR company, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.blusink.com/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/blusink/"
 company_country: "United Kingdom"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the CO2 removed through alkalinity enhancement by the pebbles, and any durable carbonate formation that is measured and verified, counts as removal here. The quantity is not yet established beyond early site results. Habitat restoration and biodiversity services are not carbon removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
@@ -23,13 +25,13 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://www.blusink.com/" target="_blank" rel="noopener">https://www.blusink.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/blusink/" target="_blank" rel="noopener">blusink</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a public mention on 2026-11-16. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
 
-Blusink is a London-based ocean CDR startup founded in 2022 that deploys engineered seafloor substrates ("Blusinkies") to enhance ocean alkalinity and restore rhodolith beds, combining carbon sequestration with marine biodiversity restoration. The company has early deployments in Colombia, the Maldives, Portugal, and Japan, and is running a mesocosm experiment with Plymouth Marine Laboratory to quantify chemical and biological carbon removal effects.
+Blusink is a London company that makes apple-sized ceramic pebbles, called Blusinkies, from more than 95% industrial and agricultural waste and places them on the seafloor. The pebbles react with seawater to raise local alkalinity and pH, and they serve as a base for native coralline algae (rhodoliths) that store carbon as calcium carbonate. The company sells ocean-based carbon offsets, restoration-as-a-service and marine net gain projects to businesses. It reports lower dissolved inorganic carbon and higher pH at early deployment sites, including a case study in Madeira.
 
 ![Blusink website](/screenshots/blusink.png)
 
@@ -37,17 +39,17 @@ Blusink is a London-based ocean CDR startup founded in 2022 that deploys enginee
 
 ## History
 
-- **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://www.blusink.com/))
-- **2026-11-16** — News: Blusink: Environmental standard Cercarbono launched the final version of its biodiversity credit... ([source](https://www.linkedin.com/company/blusink/#post-2445ac90ca78))
-- **2026-10-15** — News: Blusink: A major shift for Colombia’s carbon market. The country’s newly appointed environment ([source](https://www.linkedin.com/company/blusink/#post-8dab68615db9))
-- **2026-10-15** — Status Likely Dead → Active ([source](https://tracxn.com/d/companies/blusink/__KT8yySwuSItcRGccE9bmxa_xgbPyW2Ggi4FCQNkk-p0))
-- **2026-08-15** — Status Suspect → Likely Dead ([source](https://tracxn.com/d/companies/blusink/__KT8yySwuSItcRGccE9bmxa_xgbPyW2Ggi4FCQNkk-p0))
-- **2026-05-01** — Status Active → Suspect ([source](https://tracxn.com/d/companies/blusink/__KT8yySwuSItcRGccE9bmxa_xgbPyW2Ggi4FCQNkk-p0))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://www.blusink.com))
-- **2026-04-19** — Status Active → Suspect ([source](https://tracxn.com/d/companies/blusink/__KT8yySwuSItcRGccE9bmxa_xgbPyW2Ggi4FCQNkk-p0))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://www.blusink.com/))
-- **2026-04-18** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://www.blusink.com))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Ocean alkalinity enhancement ([source](https://www.blusink.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Ocean CDR, supplier ([source](https://www.blusink.com))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-16:** Blusink: Environmental standard Cercarbono launched the final version of its biodiversity credit ... ([source](https://www.linkedin.com/company/blusink/#post-2445ac90ca78))
+- **2026-10-15:** Blusink: A major shift for Colombia’s carbon market. The country’s newly appointed ... ([source](https://www.linkedin.com/company/blusink/#post-8dab68615db9))
 
 ---
 

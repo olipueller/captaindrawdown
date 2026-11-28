@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolyzes residual biomass into biochar at a Centro Experimental de Excelência em Biochar for soil bioinputs and carbon removal credits."
 url: "/directory/carbon-remove/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbon Remove: biochar company, Brazil | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonremove.com.br/en"
@@ -22,8 +22,7 @@ company_country: "Brazil"
   <tr><th>Website</th><td><a href="https://www.carbonremove.com.br/en" target="_blank" rel="noopener">https://www.carbonremove.com.br/en</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-remove-biochar-solutions/" target="_blank" rel="noopener">carbon-remove-biochar-solutions</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-05-21)</small><br><small>Rests on a public mention on 2026-05-21. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,16 +35,12 @@ Carbon Remove is a small Brazilian biochar startup founded in 2022 and based at 
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → Active. Rests on a public mention on 2026-05-21.
-- **2026-11-28** — Method set to Biochar production ([source](https://www.carbonremove.com.br/en))
-- **2026-09-15** — Status Active → Likely Dead ([source](https://www.carbonremove.com.br/post/biochar-a-transformative-tool-for-reforestation-and-sustainable-soil-management))
-- **2026-05-22** — Status Likely Dead → Active ([source](https://www.carbonremove.com.br/post/biochar-a-transformative-tool-for-reforestation-and-sustainable-soil-management))
-- **2026-05-21** — News: In a series we present you our members and their solutions for carbon dioxide removal (CDR). This… ([source](https://www.linkedin.com/feed/update/urn:li:share:7462449426238885889/))
-- **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.carbonremove.com.br/post/biochar-a-transformative-tool-for-reforestation-and-sustainable-soil-management))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.carbonremove.com.br/en))
-- **2026-04-19** — Status Moderate → Likely Dead ([source](https://www.carbonremove.com.br/post/biochar-a-transformative-tool-for-reforestation-and-sustainable-soil-management))
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.carbonremove.com.br/en))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.carbonremove.com.br/en))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.carbonremove.com.br/en))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

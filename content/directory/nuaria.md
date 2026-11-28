@@ -5,7 +5,7 @@ type: "directory"
 description: "Develops a novel solid sorbent for DAC formed into cylindrical wound membrane modules to capture CO2 from ambient air."
 url: "/directory/nuaria/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "NuAria: direct air capture company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.nuaria.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.nuaria.com/" target="_blank" rel="noopener">https://www.nuaria.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nuaria/" target="_blank" rel="noopener">nuaria</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-01-25)</small><br><small>Rests on a dated post on its website of 2026-01-25. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,12 +36,12 @@ NuAria is a US-based early-stage direct air capture startup developing a solid s
 
 ## History
 
-- **2026-11-28** — Status: Suspect → Active. Rests on a dated post on its website of 2026-01-25.
-- **2026-11-28** — Method set to Solid sorbent ([source](https://www.nuaria.com/))
-- **2026-08-15** — Status Moderate → Suspect ([source](https://nuaria.com/))
-- **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.nuaria.com/))
-- **2026-04-18** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.nuaria.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Solid sorbent ([source](https://www.nuaria.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Suspect → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as DAC, supplier ([source](https://www.nuaria.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

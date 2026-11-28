@@ -2,10 +2,10 @@
 title: "Charm Industrial"
 layout: "single"
 type: "directory"
-description: "Fast pyrolysis of agricultural/forestry residues into bio-oil that is injected into EPA-regulated deep wells for permanent geological sequestration; biochar is produced as a secondary co-product."
+description: "Charm Industrial turns crop and forestry residues into bio-oil by fast pyrolysis and injects it into EPA-regulated wells for permanent storage."
 url: "/directory/charm-industrial/"
 pathway: "Biomass Burial"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Charm Industrial: biomass burial company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://charmindustrial.com/"
@@ -23,15 +23,15 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://charmindustrial.com/" target="_blank" rel="noopener">https://charmindustrial.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/charm-industrial/" target="_blank" rel="noopener">charm-industrial</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 11 open roles on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>11 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Isometric <small>(last issuance: 2025-08-04)</small></td></tr>
 </table>
 
 ## About
 
-Charm Industrial is a San Francisco-based pure-play CDR company that uses fast pyrolysis to convert agricultural and forestry residues into bio-oil, which is injected into EPA-regulated wells for permanent geological sequestration. The company also produces biochar as a secondary product and counts Frontier, Google, JPMorgan Chase, and Workday among its major offtake customers.
+Charm Industrial is a United States company that collects plant biomass such as corn stalks and converts it by fast pyrolysis into bio-oil, a carbon-rich liquid. It injects the bio-oil into EPA-regulated injection wells, where it sinks and solidifies for permanent storage. Charm reports each delivery on a public Carbon Ledger, with removals verified by Isometric and credits issued for buyers including JPMorgan Chase, Stripe and Shopify. Frontier buyers have signed $53M in offtake agreements with the company, and its website names Google, Airbus and H&M as partners.
 
 ![Charm Industrial website](/screenshots/charm-industrial.png)
 
@@ -50,36 +50,21 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Bio-oil injection ([source](https://charmindustrial.com/))
-- **2026-11-26** — News: US non-profit, agri-tech company partner to scale African biochar ([source](https://www.qcintel.com/carbon/article/us-non-profit-agri-tech-company-partner-to-scale-african-biochar-78205.html))
-- **2026-11-25** — News: At Charm, we think leftovers go best with BBQ sauce. Why? Glad you asked. The smoky flavor in… ([source](https://www.linkedin.com/feed/update/urn:li:share:7531392710469935106/))
-- **2026-11-22** — News: Charm Industrial: Grinding through industrial scale-up is hard when it’s 2am, everything’s broken... ([source](https://www.linkedin.com/company/charm-industrial/#post-70f2fc83befa))
-- **2026-11-20** — News: Charm in NABC. This week, Brian Jamieson and Colleene Thomas represented Charm at the North... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7529565910198767616/))
-- **2026-11-17** — News: Building carbon removal at scale takes more than what happens inside our facility. It takes strong... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528322547050864641/))
-- **2026-11-13** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has... ([source](https://www.linkedin.com/company/nulife-greentech/#post-e66e2e377376))
-- **2026-11-06** — News: Google ↔ Charm Industrial — biochar ([source](https://www.datacenterdynamics.com/en/news/google-signs-biochar-carbon-removal-deal-with-charm-industrial))
-- **2026-11-06** — News: Good projects start with listening. Last week, members of the Charm team were in Mississippi... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7524482219969564674/))
-- **2026-11-03** — News: Not every well makes the cut. Repurposing an orphaned or idled well for bio-oil injection starts wi ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7523236183200686081/))
-- **2026-10-29** — News: Scaling carbon removal starts long before a single ton goes underground. Scott Litzelman from Fro ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7521372109206626304/))
-- **2026-10-23** — News: US non-profit adds three CDR projects in latest investment round ([source](https://www.qcintel.com/carbon/article/us-non-profit-adds-three-cdr-projects-in-latest-investment-round-75831.html))
-- **2026-10-23** — News: Charm Industrial: More biomass. More bio-oil. More permanent carbon removal. Charm has been awarded ([source](https://www.linkedin.com/company/charm-industrial/#post-603dcf5f7782))
-- **2026-10-15** — News: Isometric lit up the Nasdaq Tower this week as part of the Norrsken100, which recognizes companies… ([source](https://www.linkedin.com/feed/update/urn:li:share:7516082133082324992/))
-- **2026-10-15** — News: Charm is one of 100 early-stage companies named to Norrsken Foundation’s 2026 list. For us, the wor ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7516116347333009409/))
-- **2026-10-13** — News: How Carbon Accounting Can Help Climate Tech Take Off ([source](https://climatecapitalstack.substack.com/p/how-carbon-accounting-can-help-climate))
-- **2026-10-12** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/nulife-greentech/#post-5e4eb86cc6d0))
-- **2026-10-09** — News: A few of us spent Climate Week in NYC talking about the work ahead. Most of Charm was back home… ([source](https://www.linkedin.com/feed/update/urn:li:share:7513831627953905665/))
-- **2026-10-05** — News: Weekly ESG Update 04/2026 (19.01.2026 - 25.01.2026) - Sustainable Finance Daily ([source](https://sustainablefinancedaily.com/esg-news/weekly-esg-update-04-2026-responsability-secures-usd-460-mn-for-asia-climate-tech-investments/))
-- **2026-09-28** — News: Carbon Dioxide Removal Market Is Going to Boom |• Climeworks • Carbon Engineering • Global CCS… ([source](https://www.openpr.com/news/4645712/carbon-dioxide-removal-market-is-going-to-boom-climeworks))
-- **2026-09-25** — News: 「ネガティブエミッション技術市場規模、成長と動向分析レポート 2026-2033年」の市場調査レポート出版・販売開始のご案内 | 株式会社SEMABIZのプレスリリース ([source](https://www.dreamnews.jp/press/0000363578))
-- **2026-09-22** — News: You can’t scale carbon removal without community buy-in. Long before Charm begins operations in a n ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7508162989087375360/))
-- **2026-09-17** — News: Third year in a row. Charm has once again been named to the 50 by 2050 list from Congruent Ventur ([source](https://www.linkedin.com/feed/update/urn:li:share:7505991210139037697/))
-- **2026-09-16** — News: Carbon Dioxide Removal Market - A Global and Regional Analysis: Focus on Technology Type, Carbon… ([source](https://bisresearch.com/industry-report/carbon-dioxide-removal-market.html))
-- **2026-09-06** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/nulife-greentech/#post-f4c001caa2fd))
-- **2026-09-06** — News: Frontier Climate: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/frontierclimate/#post-f4c001caa2fd))
-- **2026-09-04** — News: Iron and steel are responsible for some of the hardest-to-address industrial emissions—and it will… ([source](https://www.linkedin.com/feed/update/urn:li:share:7501306664353054720/))
-- **2026-09-02** — News: Charm Industrial: After 43,265 operating hours (equivalent to nearly 5 years of non-stop… ([source](https://www.linkedin.com/company/charm-industrial/#post-af8bd0e97b93))
-- **2026-08-30** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/nulife-greentech/#post-2acff671adf6))
-- **2026-08-29** — News: Frontier Climate: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/frontierclimate/#post-2acff671adf6))
+### The entry
+
+- **2026-11-28:** Method set to Bio-oil injection ([source](https://charmindustrial.com/))
+- **2026-04-19:** Classified as Biomass Burial, supplier ([source](https://charmindustrial.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-25:** At Charm, we think leftovers go best with BBQ sauce. Why? Glad you asked. The smoky flavor in BBQ ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7531392710469935106/))
+- **2026-11-22:** Charm Industrial: Grinding through industrial scale-up is hard when it’s 2am, everything’s broken ... ([source](https://www.linkedin.com/company/charm-industrial/#post-70f2fc83befa))
+- **2026-11-20:** Charm in NABC. This week, Brian Jamieson and Colleene Thomas represented Charm at the North ... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7529565910198767616/))
+- **2026-11-06:** Deal reported between Google and Charm Industrial ([source](https://www.datacenterdynamics.com/en/news/google-signs-biochar-carbon-removal-deal-with-charm-industrial))
+- **2026-11-06:** Good projects start with listening. Last week, members of the Charm team were in Mississippi ... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7524482219969564674/))
+
+<details class="cd-older-news"><summary>Older news (20)</summary><ul><li><strong>2026-10-23:</strong> Charm Industrial: More biomass. More bio-oil. More permanent carbon removal. Charm has been ... (<a href="https://www.linkedin.com/company/charm-industrial/#post-603dcf5f7782" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-15:</strong> Charm is one of 100 early-stage companies named to Norrsken Foundation’s 2026 list. For us, the ... (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7516116347333009409/" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-09:</strong> A few of us spent Climate Week in NYC talking about the work ahead. Most of Charm was back home ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7513831627953905665/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-22:</strong> You can’t scale carbon removal without community buy-in. Long before Charm begins operations in a ... (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7508162989087375360/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-17:</strong> Third year in a row. Charm has once again been named to the 50 by 2050 list from Congruent ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7505991210139037697/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-02:</strong> Charm Industrial: After 43,265 operating hours (equivalent to nearly 5 years of non-stop ... (<a href="https://www.linkedin.com/company/charm-industrial/#post-af8bd0e97b93" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-21:</strong> 175 measurement types. One Charm tonne. Every tonne of carbon removal we deliver is backed by a ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7496052087542300672/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-06:</strong> Supporting stronger communities takes more than one approach. At Charm, we're working to ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7490269260112510976/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-05:</strong> How can pyrolysis help remove carbon from the atmosphere? Charm's Head of Market ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7490457550149136384/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-22:</strong> Charm Industrial: Midway through the year and happy to report that the Frontier portfolio has ... (<a href="https://www.linkedin.com/company/charm-industrial/#post-3120c3c1e69a" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-22:</strong> What happens once biomass arrives at a Charm facility? Through a process called pyrolysis ... (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7485167422576959488/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-15:</strong> Every Charm Ton is the result of a connected process. From agricultural residues to bio-oil ... (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7482796043080843264/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-09:</strong> What’s it really like to work at Charm? We asked our team one simple question: “What do you love ... (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7480524385112498176/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-03:</strong> Happy 250th Independence Day from the Charm team. From the towering redwoods of the West to the ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7478477576789970944/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-10:</strong> JPMorgan Backs Carbon Removal Growth With New Charm Industrial Deal (<a href="https://carboncredits.com/jpmorgan-backs-carbon-removal-growth-with-new-charm-industrial-deal/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-09:</strong> Below the Surface: Visiting Charm Industrial’s Carbon Dioxide Removal (CDR) Projects (<a href="https://www.climateimpact.com/news-insights/insights/below-the-surface-visiting-charm-industrials-carbon-dioxide-removal-cdr-projects/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-08:</strong> JPMorganChase Deepens Charm Industrial Partnership With A New CDR Deal And Debt Financing (<a href="https://carbonherald.com/jpmorganchase-deepens-charm-industrial-partnership-with-a-new-cdr-deal-and-debt-financing/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-05:</strong> JPMorgan signs carbon offtake and financing deal with Charm Industrial | ESG Dive (<a href="https://www.esgdive.com/news/jpmorgan-signs-carbon-offtake-financing-deal-charm-industrial/822156/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-05:</strong> JPMorgan Signs Carbon Removal, Financing Deal with Charm Industrial - ESG Today (<a href="https://www.esgtoday.com/jpmorgan-signs-carbon-removal-financing-deal-with-charm-industrial/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-05:</strong> Charm Industrial Secures 61,500-Ton Carbon Removal Deal and $20 Million Financing From ... (<a href="https://esgnews.com/charm-industrial-secures-61500-ton-carbon-removal-deal-and-20-million-financing-from-jpmorganchase/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

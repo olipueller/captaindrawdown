@@ -5,7 +5,7 @@ type: "directory"
 description: "Web-based data platform aggregating publicly announced and partner-reported CDR transactions to produce leaderboards, market reports, and subscription analytics."
 url: "/directory/cdrfyi/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "CDR.fyi: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://cdr.fyi"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://cdr.fyi" target="_blank" rel="noopener">https://cdr.fyi</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cdr-fyi/" target="_blank" rel="noopener">cdr-fyi</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-19)</small><br><small>Rests on a public mention on 2026-11-19 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -36,36 +36,20 @@ CDR.fyi is a market intelligence and data platform for the durable carbon dioxid
 
 ## History
 
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Software and data
-- **2026-11-27** — News: Big CDR Deal Alert! Stockholm Exergi&lt;&gt;Granitor
-- **2026-11-26** — News: Big CDR Deal Alert! 44.01&lt;&gt;Frontier
-- **2026-11-26** — News: Mega CDR Deal Alert! Terradot &lt;&gt; Google
-- **2026-11-19** — News: What’s stopping companies buying more carbon removal? At COP31, buyers told us it’s not just price... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7529173037703671809/))
-- **2026-11-16** — News: Durable CDR Market Update: Bridging the Gap to Compliance Demand
-- **2026-11-14** — News: CDR.fyi: This week saw some key developments in durable CDR, as carbon removal was included in... ([source](https://www.linkedin.com/company/cdr-fyi/#post-ae970693ba2c))
-- **2026-11-13** — News: Bioenergie Frauenfeld: More than 70% of all biochar carbon removal delivered worldwide in… ([source](https://www.linkedin.com/company/bioenergie-frauenfeld/#post-542926d6ae99))
-- **2026-11-10** — News: Durable CDR Market Recap: October 2026 — Key Deals &amp; Trends
-- **2026-11-08** — News: Equilibrium: #1 globally in Biochar Carbon Removal deliveries A defining milestone for our... ([source](https://www.linkedin.com/company/equilibrium-earth/#post-ff623d3b2e28))
-- **2026-11-04** — News: Wakefield BioChar: Wakefield BioChar ranks sixth globally on CDR.fyi ’s all-time leaderboard for… ([source](https://www.linkedin.com/company/wakefieldbiochar/#post-aabd27fbf499))
-- **2026-11-01** — News: ClimeFi: Lenders are increasingly willing to provide debt financing to carbon removal projects… ([source](https://www.linkedin.com/company/carbonx-world/#post-a8fe4eb97a13))
-- **2026-10-20** — News: Types of CDR Purchases: A New Section in the CDR.fyi Buyer&#x27;s Guide
-- **2026-10-16** — News: Supercritical: Most companies buying removal this year will find in December that the tonnes they… ([source](https://www.linkedin.com/company/gosupercritical/#post-da98ca0c6040))
-- **2026-10-16** — News: Gevo: A project like Gevo North Dakota (GND) that’s delivering today is a great candidate to trust… ([source](https://www.linkedin.com/company/gevo/#post-dff393af1dae))
-- **2026-10-13** — News: Big CDR Deal Alert! FS Fueling Sustainability &lt;&gt; Freepoint Commodities
-- **2026-10-13** — News: The scarcest thing in carbon removal is now a delivery record | illuminem ([source](https://illuminem.com/illuminemvoices/the-scarcest-thing-in-carbon-removal-is-now-a-delivery-record))
-- **2026-10-08** — News: U.S. wood pellet exports for the first eight months of the year reached 7.42 million metric tons… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mxenyyv3lk2x))
-- **2026-10-08** — News: CDR.fyi: September soars with 1M tonnes contracted Following a relatively slow August (128Kt)… ([source](https://www.linkedin.com/company/cdr-fyi/#post-e181fd75f501))
-- **2026-10-06** — News: Durable CDR Market Recap: September 2026 — Key Deals &amp; Trends
-- **2026-10-03** — News: Pronoe: ### BREAKING NEWS ### PRONOE is thrilled to announce the signing of a catalytic, Salesforce ([source](https://www.linkedin.com/company/pronoe-earth/#post-bd31ecf5a1ed))
-- **2026-09-29** — News: The CDR Ecosystem Exists: Now Policy Must Help It Scale - Kleinman Center for Energy Policy ([source](https://kleinmanenergy.upenn.edu/commentary/blog/the-cdr-ecosystem-exists-now-policy-must-help-it-scale/))
-- **2026-09-25** — News: Big CDR Deal Alert! CREW Carbon &lt;&gt; Microsoft
-- **2026-09-25** — News: Durable CDR Market Recap: July 2026 — Key Deals &amp; Trends
-- **2026-09-25** — News: Huge CDR Deal Alert! Öresundskraft AB &lt;&gt; Höganäs AB
-- **2026-09-25** — News: Durable CDR Market Recap: August 2026 — Key Deals &amp; Trends
-- **2026-09-25** — News: Find What You Need on CDR.fyi
-- **2026-09-25** — News: Carbon Removal India Alliance: ð®ð3 Indiaâs Top Carbon Removal Suppliers ð®ð3 As durable… ([source](https://www.linkedin.com/company/cria-earth/#post-503ebe639179))
-- **2026-09-16** — News: Exomad Green joins the Negative Emissions Platform | Negative Emissions Platform ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7505949087230218241/))
+### The entry
+
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Software and data
+
+### News that name the company
+
+- **2026-11-14:** CDR.fyi: This week saw some key developments in durable CDR, as carbon removal was included in ... ([source](https://www.linkedin.com/company/cdr-fyi/#post-ae970693ba2c))
+- **2026-11-04:** Wakefield BioChar: Wakefield BioChar ranks sixth globally on CDR.fyi ’s all-time leaderboard for ... ([source](https://www.linkedin.com/company/wakefieldbiochar/#post-aabd27fbf499))
+- **2026-10-08:** CDR.fyi: September soars with 1M tonnes contracted Following a relatively slow August (128Kt) ... ([source](https://www.linkedin.com/company/cdr-fyi/#post-e181fd75f501))
+- **2026-09-05:** Flux: From Lab to Scale.....CarbonX 2.0 Winners of $30M are in. We at CDR.fyi are thrilled to ... ([source](https://www.linkedin.com/company/flux-carbon/#post-04a10797fc3a))
+- **2026-09-02:** CDR.fyi: Huge CDR Deal Alert! Höganäs AB , a Swedish advanced ceramic and metal powders ... ([source](https://www.linkedin.com/company/cdr-fyi/#post-61ac825a402f))
+
+<details class="cd-older-news"><summary>Older news (20)</summary><ul><li><strong>2026-09-02:</strong> CDR.fyi: This week saw some key developments in durable CDR, Höganäs signed a 10-year agreement ... (<a href="https://www.linkedin.com/company/cdr-fyi/#post-c875aec5ecec" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-26:</strong> CDR.fyi: Over $12 million in CDR research funding was announced in a single week. Last week ... (<a href="https://www.linkedin.com/company/cdr-fyi/#post-fbf852de8dd5" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-26:</strong> CDR.fyi: This week saw some key developments in durable CDR, Senken and Carbonsate signed a ... (<a href="https://www.linkedin.com/company/cdr-fyi/#post-820fc0e77248" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-26:</strong> CDR.fyi: Carbon to Sea Initiative has opened two new calls for proposals focused on ocean ... (<a href="https://www.linkedin.com/company/cdr-fyi/#post-b5096559d653" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-19:</strong> CDR.fyi: Google opens applications for $6M research funding program If you're working on ... (<a href="https://www.linkedin.com/company/cdr-fyi/#post-2a4cc910e556" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-19:</strong> CDR.fyi: It's August 2026. How confident are you in the durable CDR market right now? July was ... (<a href="https://www.linkedin.com/company/cdr-fyi/#post-a0c497a2cd45" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-19:</strong> CDR.fyi: This week key developments in durable CDR, as Google launched a $6M R&amp;D funding ... (<a href="https://www.linkedin.com/company/cdr-fyi/#post-eb2f00f07a45" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-19:</strong> CDR.fyi: The CDR pavilion is returning to COP31 and applications for session slots are now open. ... (<a href="https://www.linkedin.com/company/cdr-fyi/#post-0afe5a1e2473" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-14:</strong> PyroCCS: From Lab to Scale.....CarbonX 2.0 Winners of $30M are in. We at CDR.fyi are thrilled ... (<a href="https://www.linkedin.com/company/pyroccs/#post-04a10797fc3a" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-12:</strong> CDR.fyi: A slow July with ~22,000 tonnes contracted. Following a step down in June, July saw a ... (<a href="https://www.linkedin.com/company/cdr-fyi/#post-5b25ffb6f69d" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-12:</strong> CDR.fyi: This week saw some huge developments in durable CDR, as Microsoft bought 23,602 tonnes ... (<a href="https://www.linkedin.com/company/cdr-fyi/#post-9bb0bb24022d" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-05:</strong> CDR.fyi: Europe's first certified BECCS credits have been issued. Last week, Inherit announced ... (<a href="https://www.linkedin.com/company/cdr-fyi/#post-a3f0e3c8a69f" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-05:</strong> CDR.fyi: Big CDR Deal Alert! CREW Carbon has signed an offtake agreement with Microsoft for ... (<a href="https://www.linkedin.com/company/cdr-fyi/#post-dbee0e1cdb2d" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-29:</strong> CDR.fyi: Europe’s proposed revision of the EU ETS could create one of the largest ... (<a href="https://www.linkedin.com/company/cdr-fyi/#post-bd5c6d679150" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-29:</strong> CDR.fyi: What could the EU ETS proposal mean for durable carbon removal? The European ... (<a href="https://www.linkedin.com/company/cdr-fyi/#post-2e4d29c5d9fd" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-29:</strong> CDR.fyi: The UK Government has published its response to the Independent Review of ... (<a href="https://www.linkedin.com/company/cdr-fyi/#post-1c7599a34b83" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-25:</strong> CDR.fyi is a database of all known purchases of durable carbon removal. (<a href="https://bsky.app/profile/kevinleecaster.bsky.social/post/3mri7nekxec2p" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-23:</strong> Aircapture: From Lab to Scale.....CarbonX 2.0 Winners of $30M are in. We at CDR.fyi are ... (<a href="https://www.linkedin.com/company/aircapture-llc/#post-cab7b79b16ad" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-23:</strong> Aircapture: CDR.fyi broke down Tencent ’s CarbonX 2.0 program: • 16 winners • 660 applicants • 54 ... (<a href="https://www.linkedin.com/company/aircapture-llc/#post-3c9a31ad6a40" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-22:</strong> CDR.fyi: Applications are open for remove's LATAM CDR Accelerator remove has opened ... (<a href="https://www.linkedin.com/company/cdr-fyi/#post-db5481b9ccb8" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

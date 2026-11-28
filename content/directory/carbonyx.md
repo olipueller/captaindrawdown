@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolyzes unused plantation forestry slash and harvest residues into high-durability biochar for permanent carbon removal."
 url: "/directory/carbonyx/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Carbonyx: biochar company, New Zealand | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonyx.co.nz"
@@ -20,7 +20,7 @@ company_country: "New Zealand"
   <tr><th>Country</th><td>New Zealand</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonyx.co.nz" target="_blank" rel="noopener">https://www.carbonyx.co.nz</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -33,12 +33,13 @@ Carbonyx Limited is a New Zealand carbon removal startup building a biochar proj
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.carbonyx.co.nz))
-- **2026-11-28** — Method set to Biochar production ([source](https://www.carbonyx.co.nz))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.sylvera.com/customer-cases/carbonyx))
-- **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate
-- **2026-11-16** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.carbonyx.co.nz))
+- **2026-11-28:** Method set to Biochar production ([source](https://www.carbonyx.co.nz))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as Biochar, supplier ([source](https://www.sylvera.com/customer-cases/carbonyx))
+- **2026-11-16:** Added to the directory
 
 ---
 

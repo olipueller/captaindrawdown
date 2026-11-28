@@ -2,10 +2,10 @@
 title: "Jord"
 layout: "single"
 type: "directory"
-description: "Cultivates perennial C4 grass on degraded land, harvests it, and pyrolyzes the residues into biochar (stable soil-amendment carbon) while also pressing biomass into fuel pellets."
+description: "Jord grows C4 grass on degraded land in Senegal and the Dominican Republic and turns it into biochar and solid biofuel pellets."
 url: "/directory/jord/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Jord: biochar company, Sweden | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.jord.one/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/jordab/"
 company_country: "Sweden"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar added to soil counts as durable carbon removal here. The fuel pellets and other biofuels are burned, the fuel-switch credits are avoided emissions rather than removal, and the soil carbon credits store carbon less durably.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -22,13 +24,13 @@ company_country: "Sweden"
   <tr><th>Website</th><td><a href="https://www.jord.one/" target="_blank" rel="noopener">https://www.jord.one/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/jordab/" target="_blank" rel="noopener">jordab</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-20)</small><br><small>Rests on a post dated 2026-11-20 on its website and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
 
-Jord AB (formerly Skymining) is a Swedish company founded in 2017 and headquartered in Stockholm that cultivates perennial C4 grass on marginal and degraded land in Senegal and the Dominican Republic, producing solid biofuel pellets and biochar via pyrolysis. The company is listed on Puro.earth's Accelerate program and sells biochar carbon removal credits (CORCs), while also partnering with Votion Biorefineries (SAF), TEXEL (electricity), and Borga Group (construction carbon credits). The company remains actively operational in 2025, with a May 2025 land allocation in Senegal and ongoing financing rounds.
+Jord is a Stockholm-based company that grows perennial C4 grass on marginal and degraded land in northern Senegal, where it started in 2017, and in San Pedro de Macorís, Dominican Republic, where it has farmed 500 hectares since 2020. It processes the harvested grass into solid biofuels such as fuel pellets, black pellets and briquettes, and in Senegal also into biochar that is added to soil. Jord sells carbon credits that combine biochar, soil carbon and fuel-switch projects, and says its methodology is validated by DNV. Its website reports that it joined Puro.earth's Accelerate program in April 2024.
 
 ![Jord website](/screenshots/jord.png)
 
@@ -36,17 +38,13 @@ Jord AB (formerly Skymining) is a Swedish company founded in 2017 and headquarte
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.jord.one/))
-- **2026-10-05** — News: OBIO: Det er svært positivt å se at både Bondeorganisasjonene og Statsforvaltere i 5 fylker velger… ([source](https://www.linkedin.com/company/obio-norge/#post-e6d176589867))
-- **2026-09-03** — News: Oplandske Bioenergi (OBIO): Det er svÃ¦rt positivt Ã¥ se at bÃ¥de Bondeorganisasjonene og… ([source](https://www.linkedin.com/company/obio-norge/#post-79e1921bbc30))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.jord.one/news/jord-secures-300-hectares-for-flagship-biofuel-project-in-senegal))
-- **2026-04-19** — Merged a duplicate entry: Jord. AB
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.jord.one/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.jord.one/biochar))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.jord.one/about))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.jord.one/))
+- **2026-04-19:** Merged with a duplicate entry: Jord. AB
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.jord.one/about))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

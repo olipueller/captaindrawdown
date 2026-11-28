@@ -5,7 +5,7 @@ type: "directory"
 description: "Solid-sorbent DAC using microporous zeolite molecular sieves; CO2 is adsorbed from ambient air then released via heat for compression and permanent geological storage."
 url: "/directory/removr/"
 pathway: "DAC"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Removr: direct air capture company, Norway | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.removr.com/"
@@ -22,9 +22,9 @@ company_country: "Norway"
   <tr><th>Website</th><td><a href="https://www.removr.com/" target="_blank" rel="noopener">https://www.removr.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/removr/" target="_blank" rel="noopener">removr</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/greencap-solutions/">GreenCap Solutions</a><br><small>Entries that belong together (co-owner and operator); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/greencap-solutions/">GreenCap Solutions</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,14 +37,12 @@ Removr is a Norwegian direct air capture company jointly owned by Vanir Green In
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Solid sorbent ([source](https://www.removr.com/))
-- **2026-09-28** — News: Carbon Dioxide Removal Market Is Going to Boom |• Climeworks • Carbon Engineering • Global CCS… ([source](https://www.openpr.com/news/4645712/carbon-dioxide-removal-market-is-going-to-boom-climeworks))
-- **2026-09-15** — Status Suspect → Active ([source](https://cleantech.com/can-sorbent-innovation-make-dac-viable/))
-- **2026-05-01** — Status Active → Suspect ([source](https://cleantech.com/can-sorbent-innovation-make-dac-viable/))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.removr.com/))
-- **2026-04-19** — Status Active → Suspect ([source](https://cleantech.com/can-sorbent-innovation-make-dac-viable/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Solid sorbent ([source](https://www.removr.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as DAC, supplier ([source](https://www.removr.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

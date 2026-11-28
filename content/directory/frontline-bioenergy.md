@@ -2,10 +2,10 @@
 title: "Frontline BioEnergy"
 layout: "single"
 type: "directory"
-description: "Develops and licenses biomass/waste gasification systems producing syngas, RNG and liquid fuels, with CCS (Class VI well) added at the San Joaquin Renewables project and EPC work on a biochar…"
+description: "Develops and licenses biomass/waste gasification systems producing syngas, RNG and liquid fuels, with CCS (Class VI well) added at the San Joaquin Renewables project and EPC work on a biochar pyrolysis demo."
 url: "/directory/frontline-bioenergy/"
 pathway: "BECCS"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Frontline BioEnergy: BECCS as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://frontlinebioenergy.com"
@@ -21,7 +21,7 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://frontlinebioenergy.com" target="_blank" rel="noopener">https://frontlinebioenergy.com</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
@@ -34,13 +34,13 @@ Frontline BioEnergy is a gasification technology developer based in Nevada, Iowa
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://frontlinebioenergy.com))
-- **2026-11-28** — Method set to Biomass to hydrogen or fuels with CCS ([source](https://frontlinebioenergy.com))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://www.renewableenergymagazine.com/biofuels/companies-join-forces-to-transform-the-production-20250123))
-- **2026-11-16** — Classified as BECCS, side business, 🟡 Moderate ([source](https://www.newswire.com/news/frontline-bioenergy-achieves-breakthrough-no-tar-gasification-22145899))
-- **2026-11-16** — Classified as BECCS, side business, 🟡 Moderate ([source](https://bioenergyinternational.com/frontline-bioenergy-completes-extended-pilot-test-campaign/))
-- **2026-11-16** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://frontlinebioenergy.com))
+- **2026-11-28:** Method set to Biomass to hydrogen or fuels with CCS ([source](https://frontlinebioenergy.com))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as BECCS, side business ([source](https://bioenergyinternational.com/frontline-bioenergy-completes-extended-pilot-test-campaign/))
+- **2026-11-16:** Added to the directory
 
 ---
 

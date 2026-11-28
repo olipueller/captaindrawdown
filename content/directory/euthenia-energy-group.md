@@ -2,10 +2,10 @@
 title: "Euthenia Energy Group"
 layout: "single"
 type: "directory"
-description: "Operates a Beston BST-30 pyrolysis plant in Lucena, Andalusia that converts olive-orchard agricultural residues into biochar for soil amendment, with CORCs issued under Puro.earth's biochar…"
+description: "Operates a Beston BST-30 pyrolysis plant in Lucena, Andalusia that converts olive-orchard agricultural residues into biochar for soil amendment, with CORCs issued under Puro.earth's biochar methodology."
 url: "/directory/euthenia-energy-group/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Euthenia Energy Group: biochar company, Spain | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.euthenia-energy.com"
@@ -22,8 +22,8 @@ company_country: "Spain"
   <tr><th>Website</th><td><a href="https://www.euthenia-energy.com" target="_blank" rel="noopener">https://www.euthenia-energy.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/euthenia-energy/" target="_blank" rel="noopener">euthenia-energy</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2029-02-28 (registry read 2026-11-16) and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2029-02-28)</small></td></tr>
 </table>
 
@@ -48,14 +48,17 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.euthenia-energy.com))
-- **2026-08-30** — News: Euthenia Energy Group: Big milestone for Euthenia! We’re proud to announce the successful launch… ([source](https://www.linkedin.com/company/euthenia-energy/#post-316fa6916097))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://registry.puro.earth/projects/272454))
-- **2026-04-19** — Merged a duplicate entry: Euthenia Energy
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://registry.puro.earth/projects/272454))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.euthenia-energy.com))
+- **2026-04-19:** Merged with a duplicate entry: Euthenia Energy
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://registry.puro.earth/projects/272454))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-30:** Euthenia Energy Group: Big milestone for Euthenia! We’re proud to announce the successful launch ... ([source](https://www.linkedin.com/company/euthenia-energy/#post-316fa6916097))
 
 ---
 

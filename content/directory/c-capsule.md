@@ -5,7 +5,7 @@ type: "directory"
 description: "Registry and certification service issuing Carbon Removal Units (CRUs) for durable CDR, operated by Evident and aligned with the Absolute Carbon Standard."
 url: "/directory/c-capsule/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "C-Capsule: carbon removal services across pathways, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://c-capsule.com/"
@@ -22,9 +22,9 @@ company_country: "Netherlands"
   <tr><th>Website</th><td><a href="https://c-capsule.com/" target="_blank" rel="noopener">https://c-capsule.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/c-capsule/" target="_blank" rel="noopener">c-capsule</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-07)</small><br><small>Rests on a public mention on 2026-09-07. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/evident/">Evident</a>, <a href="/directory/xpansiv/">Xpansiv</a><br><small>Entries that belong together (product, operator, new parent); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/evident/">Evident</a>, <a href="/directory/xpansiv/">Xpansiv</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -37,23 +37,20 @@ C-Capsule is a carbon removal certification and registry service operated by Evi
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://c-capsule.com/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Registry and standard ([source](https://c-capsule.com/))
-- **2026-09-07** — News: C-Capsule: Weâre excited to support Cowboy Clean Fuels and Absolute Climate raising the bar for… ([source](https://www.linkedin.com/company/c-capsule/#post-97784a80b61f))
-- **2026-08-30** — News: C-Capsule: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership to… ([source](https://www.linkedin.com/company/c-capsule/#post-c510d507effe))
-- **2026-08-15** — Status Moderate → Active
-- **2026-08-08** — News: Absolute Climate: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership ([source](https://www.linkedin.com/company/we-are-absolute-climate/#post-858b925b990d))
-- **2026-08-01** — News: C-Capsule: We’re excited to support Cowboy Clean Fuels and Absolute Climate raising the bar for… ([source](https://www.linkedin.com/company/c-capsule/#post-c458964553b1))
-- **2026-07-30** — News: C-Capsule Registry - Xpansiv ([source](https://www.xpansiv.com/registries/c-capsule))
-- **2026-07-29** — News: Evident: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership to bring ([source](https://www.linkedin.com/company/international-rec-services/#post-72161c507b55))
-- **2026-07-25** — News: C-Capsule: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership to… ([source](https://www.linkedin.com/company/c-capsule/#post-72161c507b55))
-- **2026-07-22** — News: Evident: We’re excited to support Cowboy Clean Fuels and Absolute Climate raising the bar for… ([source](https://www.linkedin.com/company/international-rec-services/#post-7c39e486f22e))
-- **2026-07-22** — News: Evident: We’re excited to announce the launch of the I-TRACK(G) Registry, a global certification… ([source](https://www.linkedin.com/company/international-rec-services/#post-bc46c849d624))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://c-capsule.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://c-capsule.com/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Registry and standard ([source](https://c-capsule.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://c-capsule.com/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-09-07:** C-Capsule: We’re excited to support Cowboy Clean Fuels and Absolute Climate raising the bar for ... ([source](https://www.linkedin.com/company/c-capsule/#post-97784a80b61f))
+- **2026-08-30:** C-Capsule: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership to ... ([source](https://www.linkedin.com/company/c-capsule/#post-c510d507effe))
 
 ---
 

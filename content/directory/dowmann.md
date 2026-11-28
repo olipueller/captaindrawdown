@@ -2,10 +2,10 @@
 title: "Dowmann"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes waste plant biomass (forestry/landscaping residues) into biochar, bio-oil, and syngas-powered renewable electricity, with biochar as the durable carbon storage product."
+description: "Dowmann pyrolyzes waste plant biomass into biochar for carbon storage, with bio-oil and syngas used for renewable fuel and electricity."
 url: "/directory/dowmann/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Dowmann: biochar company, Ireland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.dowmann.com/"
@@ -22,13 +22,13 @@ company_country: "Ireland"
   <tr><th>Website</th><td><a href="https://www.dowmann.com/" target="_blank" rel="noopener">https://www.dowmann.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/dowmann/" target="_blank" rel="noopener">dowmann</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Dowmann is an Irish carbon removal company that transforms waste biomass into biochar, renewable fuel, and clean electricity via pyrolysis. It is a very lean startup with three full-time team members plus two remote workers, and is positioned to raise investment to establish its first production facility. It has used Puro.earth for carbon removal verification and participated in the EIT Climate-KIC Carbon Removal ClimAccelerator.
+Dowmann is an Irish company that turns waste plant biomass, such as forestry and landscaping residues, into biochar through pyrolysis. The process also produces bio-oil and syngas, which the company uses for renewable fuel and electricity. Dowmann is raising investment to build its first production facility. It took part in the EIT Climate-KIC Carbon Removal ClimAccelerator in 2024.
 
 ![Dowmann website](/screenshots/dowmann.png)
 
@@ -36,13 +36,12 @@ Dowmann is an Irish carbon removal company that transforms waste biomass into bi
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Biochar production ([source](https://www.dowmann.com/))
-- **2026-05-01** — Status Moderate → Likely Dead ([source](https://climaccelerator.climate-kic.org/news/carbon-removal-climaccelerator-start-up-spotlight-downmann/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.dowmann.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://www.dowmann.com/))
-- **2026-04-19** — Status Moderate → Likely Dead ([source](https://climaccelerator.climate-kic.org/news/carbon-removal-climaccelerator-start-up-spotlight-downmann/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.dowmann.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.dowmann.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

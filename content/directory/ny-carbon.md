@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolyzes locally sourced woody biomass waste into biochar for agricultural soil application in the Hudson Valley."
 url: "/directory/ny-carbon/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "NY Carbon: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.nycarbon.co/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.nycarbon.co/" target="_blank" rel="noopener">https://www.nycarbon.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ny-carbon/" target="_blank" rel="noopener">ny-carbon</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-03-11)</small><br><small>Rests on a registry entry of 2026-03-11. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,15 +36,12 @@ NY Carbon is a small Saugerties, NY-based commercial biochar producer using loca
 
 ## History
 
-- **2026-11-28** — Status: Suspect → Active. Rests on a registry entry of 2026-03-11.
-- **2026-11-28** — Method set to Biochar production ([source](https://www.nycarbon.co/))
-- **2026-09-15** — Status Moderate → Suspect ([source](https://biochar-us.org/ny-carbon))
-- **2026-05-01** — Status Active → Moderate ([source](https://biochar-us.org/ny-carbon))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.4cornerscarbon.org/hudson-valley-biochar-pioneers))
-- **2026-04-19** — Status Active → Moderate ([source](https://biochar-us.org/ny-carbon))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.nycarbon.co/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.nycarbon.co/about))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.nycarbon.co/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Suspect → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.nycarbon.co/about))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

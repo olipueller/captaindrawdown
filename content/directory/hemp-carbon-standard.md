@@ -2,10 +2,10 @@
 title: "Hemp Carbon Standard"
 layout: "single"
 type: "directory"
-description: "ISO 14064-2 methodology developer and MRV platform operator that generates carbon removal credits from industrial hemp farming across regenerative soil carbon, biochar, and hemp biomass burial…"
+description: "Hemp Carbon Standard writes methodologies and runs a satellite-based verification platform that turns industrial hemp farming into carbon credits."
 url: "/directory/hemp-carbon-standard/"
 pathway: "CDR in general"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Hemp Carbon Standard: carbon removal services across pathways, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://hempcarbonstandard.org"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/hemp-carbon-standard/"
 company_country: "Canada"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Its main program credits soil carbon from regenerative hemp farming, which is not durable carbon removal. Only the biochar, bio-oil, biomass burial and building materials methodologies describe storage that can last decades or longer.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
@@ -23,13 +25,13 @@ company_country: "Canada"
   <tr><th>Website</th><td><a href="https://hempcarbonstandard.org" target="_blank" rel="noopener">https://hempcarbonstandard.org</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/hemp-carbon-standard/" target="_blank" rel="noopener">hemp-carbon-standard</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
 
-Hemp Carbon Standard (HCS) is a Calgary-based wholly-owned subsidiary of Hempalta Corp (TSXV:HEMP), which has pivoted its strategic focus to nature-based carbon credits through HCS. HCS develops ISO 14064-2 methodologies and operates an AI/satellite-based MRV platform to generate carbon removal credits from industrial hemp cultivation — including regenerative soil carbon, hemp biochar, and biomass burial — running an on-farm program with 13 Alberta farms plus partners in the US and internationally.
+Hemp Carbon Standard is a Canadian company that writes carbon crediting methodologies for industrial hemp and runs a measurement, reporting and verification platform that uses Sentinel-2 satellite data, AI and blockchain records. It works with farmers who grow hemp under regenerative practices, quantifies the CO2 their crops take up, and sells the resulting credits to companies on the voluntary carbon market. Its published methodologies cover regenerative agriculture soil carbon, hemp biochar, bio-oil, hemp biomass burial and hemp building materials. The company describes itself as a division of NextPhase Ventures.
 
 ![Hemp Carbon Standard website](/screenshots/hemp-carbon-standard.png)
 
@@ -37,16 +39,17 @@ Hemp Carbon Standard (HCS) is a Calgary-based wholly-owned subsidiary of Hempalt
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://hempcarbonstandard.org))
-- **2026-11-28** — Method changed from Measurement and verification to Registry and standard ([source](https://hempcarbonstandard.org))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own; Focus…
-- **2026-11-28** — Pathway changed from Biochar to Enabling Tech; Method set to Measurement and verification ([source](https://hempcarbonstandard.org))
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://hempcarbonstandard.org/about-hcs/))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Afforestation, division, 🟢 Active ([source](https://hempcarbonstandard.org/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://hempcarbonstandard.org))
+- **2026-11-28:** Method changed from Measurement and verification to Registry and standard ([source](https://hempcarbonstandard.org))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Pathway changed from Biochar to Enabling Tech; Method set to Measurement and verification ([source](https://hempcarbonstandard.org))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Pathway changed from Afforestation to Biochar, supplier ([source](https://hempcarbonstandard.org/about-hcs/))
+- **2026-04-19:** Classified as Afforestation, division of a larger company ([source](https://hempcarbonstandard.org/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

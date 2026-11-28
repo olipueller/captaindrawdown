@@ -2,7 +2,7 @@
 title: "Restoration Fuels"
 layout: "single"
 type: "directory"
-description: "Operated a torrefaction/pyrolysis plant converting small-diameter forest thinnings and waste wood into torrefied pellets and biochar, with Puro.earth-registered carbon removal credits from biochar…"
+description: "Former Oregon plant that made biochar and torrefied wood pellets from forest thinnings and waste wood, closed in July 2024."
 url: "/directory/restoration-fuels/"
 closed: "true"
 seo_title: "Restoration Fuels: biochar company, United States | Captain Drawdown"
@@ -27,7 +27,7 @@ company_country: "United States"
 
 ## About
 
-Restoration Fuels was a commercial-scale torrefaction and biochar facility in John Day, Oregon, operated as a wholly-owned subsidiary of the U.S. Endowment for Forestry and Communities. The company is defunct.
+Restoration Fuels ran a torrefaction and biochar plant in John Day, Oregon, as a wholly owned subsidiary of the U.S. Endowment for Forestry and Communities. The plant turned small-diameter forest thinnings and waste wood into torrefied wood pellets and biochar. The company had a biochar project registered with Puro.earth in 2022. The plant closed permanently on July 15, 2024, after the endowment decided that sole ownership of a manufacturing subsidiary was outside its mission and no private investors took it over.
 
 ## Registry Activity
 
@@ -44,15 +44,14 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Marked as closed: According to the Blue Mountain Eagle, Restoration Fuels permanently closed its John Day, Oregon plant on July 15, 2024… ([source](https://bluemountaineagle.com/2024/07/31/restoration-fuels-shutters-john-day-torrefaction-plant/))
-- **2026-11-28** — Method set to Biochar production ([source](https://restorationfuels.com/))
-- **2026-05-11** — Status Likely Dead → Active ([source](https://bluemountaineagle.com/2024/07/31/restoration-fuels-shutters-john-day-torrefaction-plant/))
-- **2026-04-19** — Classified as Biochar, supplier, 🔴 Likely Dead ([source](https://bluemountaineagle.com/2024/07/31/restoration-fuels-shutters-john-day-torrefaction-plant/))
-- **2026-04-19** — Merged a duplicate entry: Restoration Fuels, LLC
-- **2026-04-19** — Status Likely Dead → Moderate
-- **2026-04-19** — Added to the directory
-- **2026-04-18** — Classified as Biochar, supplier, 🔴 Likely Dead ([source](https://bluemountaineagle.com/2024/07/31/restoration-fuels-shutters-john-day-torrefaction-plant/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Marked as closed: According to the Blue Mountain Eagle, Restoration Fuels permanently closed its John Day, Oregon plant on July 15, 2024, after its parent, the U.S ([source](https://bluemountaineagle.com/2024/07/31/restoration-fuels-shutters-john-day-torrefaction-plant/))
+- **2026-11-28:** Method set to Biochar production ([source](https://restorationfuels.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Restoration Fuels, LLC
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://bluemountaineagle.com/2024/07/31/restoration-fuels-shutters-john-day-torrefaction-plant/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

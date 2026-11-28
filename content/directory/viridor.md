@@ -2,10 +2,10 @@
 title: "Viridor"
 layout: "single"
 type: "directory"
-description: "Post-combustion amine-based CO2 capture (Shell CANSOLV via Technip Energies' Canopy) retrofitted to Runcorn EfW flue gases, with CO2 sent to HyNet for offshore geological storage in Liverpool Bay."
+description: "UK energy-from-waste operator that aims to add carbon capture and storage to its plants so that captured biogenic CO2 counts as carbon removal."
 url: "/directory/viridor/"
 pathway: "BECCS"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Viridor: BECCS as a side business, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.viridor.co.uk/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/viridor/"
 company_country: "United Kingdom"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only CO2 of biogenic origin captured from its energy-from-waste plants and stored geologically would count as durable removal. Capture of the fossil share of the waste, power and heat generation, and its plastics-to-liquids fuel products are not removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
@@ -22,13 +24,13 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://www.viridor.co.uk/" target="_blank" rel="noopener">https://www.viridor.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/viridor/" target="_blank" rel="noopener">viridor</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-02)</small><br><small>Rests on a public mention on 2026-09-02. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Viridor is a UK resource recovery and recycling company (majority-owned by KKR) operating the country's largest fleet of energy-from-waste facilities plus plastics reprocessing sites. Its Runcorn CCS project, tied into the HyNet cluster, aims to capture ~900,000 tCO2/yr (~450,000 t/yr biogenic, i.e. negative emissions) from an existing EfW plant. Waste management is the core business; CCS/BECCS is an adjacent decarbonisation project.
+Viridor is a UK waste and recycling company that runs 12 energy-from-waste facilities, which process over 3.5 million tonnes of non-recycled waste a year to generate electricity and heat. It aims to add carbon capture and storage to these plants, capturing CO2 from both the fossil and the biogenic share of the waste, and says it intends to be climate positive by 2045. Its registered office is in Ardley, England. Its website announced in June 2026 that it will close its European chemical recycling operations, which turn hard-to-recycle plastics into liquids by pyrolysis in Denmark.
 
 ![Viridor website](/screenshots/viridor.png)
 
@@ -36,17 +38,18 @@ Viridor is a UK resource recovery and recycling company (majority-owned by KKR) 
 
 ## History
 
-- **2026-11-28** — Method set to Waste-to-energy with CCS ([source](https://www.viridor.co.uk/))
-- **2026-09-15** — Status Likely Dead → Active ([source](https://energy-oil-gas.com/news/viridors-vision-is-to-be-the-uks-leading-innovator-of-resource-recovery-and-recycling-transforming-waste-for-a-climate-positive-future/))
-- **2026-09-02** — News: Viridor: The UK ETS Authority has confirmed that the UK Emissions Trading Scheme will not be… ([source](https://www.linkedin.com/company/viridor/#post-f892416384a5))
-- **2026-08-26** — News: Viridor: Data centres need power fast, but a conventional grid connection can take up to 12 years… ([source](https://www.linkedin.com/company/viridor/#post-00453db423f0))
-- **2026-06-15** — Status Active → Likely Dead ([source](https://energy-oil-gas.com/news/viridors-vision-is-to-be-the-uks-leading-innovator-of-resource-recovery-and-recycling-transforming-waste-for-a-climate-positive-future/))
-- **2026-05-01** — Status Likely Dead → Active ([source](https://energy-oil-gas.com/news/viridors-vision-is-to-be-the-uks-leading-innovator-of-resource-recovery-and-recycling-transforming-waste-for-a-climate-positive-future/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://energy-oil-gas.com/news/viridors-vision-is-to-be-the-uks-leading-innovator-of-resource-recovery-and-recycling-transforming-waste-for-a-climate-positive-future/))
-- **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://www.viridor.co.uk/our-ambition/runcorn-ccs-project/))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.viridor.co.uk/our-ambition/runcorn-ccs-project/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://energy-oil-gas.com/news/viridors-vision-is-to-be-the-uks-leading-innovator-of-resource-recovery-and-recycling-transforming-waste-for-a-climate-positive-future/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Waste-to-energy with CCS ([source](https://www.viridor.co.uk/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.viridor.co.uk/our-ambition/runcorn-ccs-project/))
+- **2026-04-19:** Classified as BECCS, supplier ([source](https://www.viridor.co.uk/our-ambition/runcorn-ccs-project/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-09-02:** Viridor: The UK ETS Authority has confirmed that the UK Emissions Trading Scheme will not be ... ([source](https://www.linkedin.com/company/viridor/#post-f892416384a5))
+- **2026-08-26:** Viridor: Data centres need power fast, but a conventional grid connection can take up to 12 years ... ([source](https://www.linkedin.com/company/viridor/#post-00453db423f0))
 
 ---
 

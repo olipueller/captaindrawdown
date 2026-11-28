@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolyzes encroacher bush biomass from Namibian rangelands into biochar, returning it to degraded soils for permanent carbon storage under C-Sink certification."
 url: "/directory/perivoli-climate-trust/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Perivoli Climate Trust: biochar company, Namibia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://perivoliclimate.com/"
@@ -20,7 +20,7 @@ company_country: "Namibia"
   <tr><th>Country</th><td>Namibia</td></tr>
   <tr><th>Website</th><td><a href="https://perivoliclimate.com/" target="_blank" rel="noopener">https://perivoliclimate.com/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -33,13 +33,14 @@ Perivoli Climate Trust is a Namibia-domiciled not-for-profit (company limited by
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://perivoliclimate.com/))
-- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://perivoliclimate.com/))
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://perivoliclimate.com/))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://perivoliclimate.com/))
+- **2026-11-28:** Method set to Smallholder kiln projects ([source](https://perivoliclimate.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://perivoliclimate.com/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

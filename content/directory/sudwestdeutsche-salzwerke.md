@@ -1,0 +1,52 @@
+---
+title: "Südwestdeutsche Salzwerke"
+layout: "single"
+type: "directory"
+description: "German salt producer that runs a wood-gasification plant in Heilbronn making power, heat and biochar sold as a garden substrate."
+url: "/directory/sudwestdeutsche-salzwerke/"
+pathway: "Biochar"
+liveliness: "No recent evidence"
+seo_title: "Südwestdeutsche Salzwerke: biochar as a side business, Germany | Captain Drawdown"
+lastmod: "2026-11-28"
+company_url: "https://www.salzwerke.de/"
+company_linkedin: "https://www.linkedin.com/company/suedwestdeutsche-salzwerke-ag/"
+company_country: "Germany"
+aliases: ["/directory/südwestdeutsche-salzwerke/"]
+---
+
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar produced at the Heilbronn gasification plant and applied to soil counts as carbon removal here. The salt mining and refining business and the electricity and heat from the plant are not removal.</p></div>
+
+<table class="company-facts">
+  <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
+  <tr><th>Country</th><td>Germany</td></tr>
+  <tr><th>Website</th><td><a href="https://www.salzwerke.de/" target="_blank" rel="noopener">https://www.salzwerke.de/</a></td></tr>
+  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/suedwestdeutsche-salzwerke-ag/" target="_blank" rel="noopener">suedwestdeutsche-salzwerke-ag</a></td></tr>
+  <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
+</table>
+
+## About
+
+Südwestdeutsche Salzwerke AG is a salt producer headquartered in Heilbronn, Germany. It mines rock salt at Heilbronn and Berchtesgaden, extracts brine in the Bad Reichenhall basin, and refines evaporated salt at Bad Friedrichshall and Bad Reichenhall. At Heilbronn it operates a SYNCRAFT wood-gasification plant, commissioned in December 2023. The plant turns regional wood chips into electricity and heat and produces about 2.6 tonnes of biochar a day, which the company sells as a garden substrate.
+
+![Südwestdeutsche Salzwerke website](/screenshots/sudwestdeutsche-salzwerke.png)
+
+
+
+## History
+
+### The entry
+
+- **2026-11-28:** Method set to Biochar as a co-product ([source](https://www.salzwerke.de/))
+- **2026-11-28:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.syncraft.at/en/references/heilbronn/))
+- **2026-04-19:** Classified as Biochar ([source](https://www.salzwerke.de/de/startseite.html))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+---
+
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

@@ -5,7 +5,7 @@ type: "directory"
 description: "Develops and operates biomass pyrolysis projects that produce biochar for permanent carbon storage, aligned with EU CRCF certification."
 url: "/directory/recarbono/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Recarbono: biochar company, Portugal | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.recarbono.com"
@@ -20,7 +20,7 @@ company_country: "Portugal"
   <tr><th>Country</th><td>Portugal</td></tr>
   <tr><th>Website</th><td><a href="https://www.recarbono.com" target="_blank" rel="noopener">https://www.recarbono.com</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-07-13)</small><br><small>Rests on a post dated 2026-07-13 on its website. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -33,13 +33,13 @@ Recarbono Next, Lda is a young carbon removal project developer registered in Ca
 
 ## History
 
-- **2026-11-28** — Status: No recent evidence → Active. Rests on a post dated 2026-07-13 on its website.
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.recarbono.com))
-- **2026-11-28** — Method set to Biochar production ([source](https://www.recarbono.com))
-- **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.recarbono.com/insights/eu-crcf-explained))
-- **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.recarbono.com))
-- **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.recarbono.com/insights/eu-crcf-explained))
-- **2026-11-16** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.recarbono.com))
+- **2026-11-28:** Method set to Biochar production ([source](https://www.recarbono.com))
+- **2026-11-28:** Status: No recent evidence → Active. Rests on a post dated 2026-07-13 on its website ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as Biochar, supplier ([source](https://www.recarbono.com/insights/eu-crcf-explained))
+- **2026-11-16:** Added to the directory
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "Uses reversible photoacids activated by sunlight to release CO2 from seawater, enabling the ocean to reabsorb atmospheric CO2 while storing captured CO2 geologically or in products."
 url: "/directory/banyu-carbon/"
 pathway: "Ocean CDR"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Banyu Carbon: ocean CDR company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.banyucarbon.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.banyucarbon.com/" target="_blank" rel="noopener">https://www.banyucarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/banyu-carbon/" target="_blank" rel="noopener">banyu-carbon</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-06)</small><br><small>Rests on a public mention on 2026-11-06. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,29 +36,16 @@ Banyu Carbon is a Seattle-based ocean CDR startup spun out of the University of 
 
 ## History
 
-- **2026-11-28** — Method set to Direct ocean removal ([source](https://www.banyucarbon.com/))
-- **2026-11-15** — Status Likely Dead → Active ([source](https://www.youtube.com/watch?v=eIh_6oiK4U0))
-- **2026-11-06** — News: Sunlight-powered technology aims to remove carbon dioxide from the atmosphere - Caribbean... ([source](https://www.cbc.bb/main-stories/sunlight-powered-technology-aims-to-remove-carbon-dioxide-from-the-atmosphere/))
-- **2026-11-06** — News: How Marlon Brando’s private island inspired a plan to suck carbon pollution from the air - KVIA ([source](https://kvia.com/cnn-other/2026/11/06/how-marlon-brandos-private-island-inspired-a-plan-to-suck-carbon-pollution-from-the-air/))
-- **2026-11-06** — News: Scientists are sucking CO2 from the air with sunlight - United States ([source](https://www.europesays.com/us/1168315/))
-- **2026-11-06** — News: How Marlon Brando’s private island inspired a plan to suck carbon pollution from the air | News... ([source](https://keyt.com/news/national-world/cnn-other/2026/11/05/how-marlon-brandos-private-island-inspired-a-plan-to-suck-carbon-pollution-from-the-air/))
-- **2026-11-06** — News: How Marlon Brando’s private island inspired a plan to suck carbon pollution from the air… ([source](https://abc17news.com/cnn-other/2026/11/06/how-marlon-brandos-private-island-inspired-a-plan-to-suck-carbon-pollution-from-the-air/))
-- **2026-11-06** — News: Scientists are sucking CO2 from the air with sunlight - Australia News Beep | NewsBeep.com ([source](https://www.newsbeep.com/au/954518/))
-- **2026-11-06** — News: How Marlon Brando’s former island helped inspire a carbon-removal technology | Межа ([source](https://mezha.net/eng/news/mezha-a23ccb3249ad0494d87e75ad_how_marlon_brando-s))
-- **2026-11-06** — News: How Marlon Brando’s private island inspired a plan to suck carbon pollution from the air - EUROPE... ([source](https://www.europesays.com/3356067/))
-- **2026-11-06** — News: How Marlon Brando’s private island inspired a plan to suck carbon pollution from the air | KRDO ([source](https://krdo.com/cnn-other/2026/11/06/how-marlon-brandos-private-island-inspired-a-plan-to-suck-carbon-pollution-from-the-air/))
-- **2026-11-06** — News: How Marlon Brando’s private island inspired a plan to suck carbon pollution from the air - KQ2 |... ([source](https://www.kq2.com/cnn/cnn-other/2026/11/05/how-marlon-brandos-private-island-inspired-a-plan-to-suck-carbon-pollution-from-the-air/))
-- **2026-11-06** — News: How Marlon Brando’s private island inspired a plan to suck carbon pollution from the air | CNN ([source](https://www.cnn.com/2026/11/06/climate/carbon-capture-born-on-marlon-brandos-island-intl-hnk))
-- **2026-10-30** — News: Banyu Carbon direct-air-capture prototype trial at CSIRO In-Situ Laboratory — dac ([source](https://www.greatlakesadvocate.com.au/story/9378644/aussie-sun-meets-us-tech-in-carbon-capture-experiment))
-- **2026-10-15** — Status Active → Likely Dead ([source](https://www.youtube.com/watch?v=eIh_6oiK4U0))
-- **2026-08-15** — Status Suspect → Active ([source](https://www.youtube.com/watch?v=eIh_6oiK4U0))
-- **2026-06-15** — Status Active → Suspect ([source](https://www.youtube.com/watch?v=eIh_6oiK4U0))
-- **2026-05-01** — Status Suspect → Active ([source](https://www.youtube.com/watch?v=eIh_6oiK4U0))
-- **2026-05-01** — Status Active → Suspect ([source](https://www.youtube.com/watch?v=eIh_6oiK4U0))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://www.banyucarbon.com/news/))
-- **2026-04-19** — Status Active → Suspect ([source](https://www.youtube.com/watch?v=eIh_6oiK4U0))
-- **2026-04-18** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://www.banyucarbon.com/news/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Direct ocean removal ([source](https://www.banyucarbon.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Ocean CDR, supplier ([source](https://www.banyucarbon.com/news/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-10-30:** Banyu Carbon direct-air-capture prototype trial at CSIRO In-Situ Laboratory, dac ([source](https://www.greatlakesadvocate.com.au/story/9378644/aussie-sun-meets-us-tech-in-carbon-capture-experiment))
 
 ---
 

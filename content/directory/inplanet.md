@@ -5,7 +5,7 @@ type: "directory"
 description: "Spreads finely crushed basalt rock powder on tropical farmland in Brazil to accelerate silicate weathering, permanently sequestering CO2 as bicarbonates while delivering agronomic co-benefits."
 url: "/directory/inplanet/"
 pathway: "Enhanced Weathering"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "InPlanet: enhanced weathering company, Brazil | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://inplanet.earth/"
@@ -22,10 +22,10 @@ company_country: "Brazil"
   <tr><th>Website</th><td><a href="https://inplanet.earth/" target="_blank" rel="noopener">https://inplanet.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/inplanet/" target="_blank" rel="noopener">inplanet</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 3 open roles on the cdrjobs board on 2026-11-28 and 3 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>CDI Portfolio</th><td>yes</td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>CDI portfolio</th><td>yes <small>(a portfolio company of Carbon Drawdown Initiative, which publishes this website)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Isometric <small>(last issuance: 2025-11-04)</small></td></tr>
 </table>
 
@@ -50,36 +50,21 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Cropland rock application ([source](https://inplanet.earth/))
-- **2026-11-26** — News: InPlanet | 12 likes | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7531713231648780288/))
-- **2026-11-24** — News: InPlanet and Idemitsu Americas Holdings Close Non-Recourse Debt Facility, Setting a New Standard... ([source](https://www.financialcontent.com/article/newsfile-2026-11-24-inplanet-and-idemitsu-americas-holdings-close-non-recourse-debt-facility-setting-a-new-standard-for-financing-erw-carbon-removal))
-- **2026-11-19** — News: InPlanet and Idemitsu Americas Holdings Close Non-Recourse Debt Facility, Setting a New Standard... ([source](https://markets.businessinsider.com/news/stocks/inplanet-and-idemitsu-americas-holdings-close-non-recourse-debt-facility-setting-a-new-standard-for-financing-erw-carbon-removal-1036783152))
-- **2026-11-19** — News: Rock Flour Company: Europe has taken a concrete step towards certifying enhanced rock weathering... ([source](https://www.linkedin.com/company/rockflourcompany/#post-5eeea27f9697))
-- **2026-11-13** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has... ([source](https://www.linkedin.com/company/nulife-greentech/#post-e66e2e377376))
-- **2026-11-07** — News: ABREFEN ITMOS | Terradot ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7524529012992397312/))
-- **2026-11-06** — News: Microsoft ↔ InPlanet — erw-ag ([source](https://inplanet.earth/br/press/inplanet-secures-agreement-to-deliver-28500-enhanced-rock-weathering-credits-to-microsoft-providing-durable-carbon-removal-and-regenerative-agriculture-benefits-in-brazil))
-- **2026-11-06** — News: Learnings from InPlanet’s first deployment ([source](https://inplanet.earth/science/learnings-from-inplanets-first-deployment))
-- **2026-11-05** — News: Whirlpool Corporation ↔ InPlanet — erw-ag ([source](https://www.einpresswire.com/article/941459370/inplanet-selected-as-the-brazilian-supplier-in-whirlpool-corporation-s-durable-carbon-removal-portfolio))
-- **2026-11-03** — News: Driving progress, on and off the track. Congratulations to Andrea Kimi Antonelli on becoming th ([source](https://www.linkedin.com/feed/update/urn:li:share:7523324735842181121/))
-- **2026-10-26** — News: Carbon Dioxide Removal (CDR) project revenue financing needs to include bankable offtake… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3myspxsjxh22q))
-- **2026-10-26** — News: New InPlanet White Paper Says Revenue Financing Can Bridge The CDR Financing Gap ([source](https://carbonherald.com/new-inplanet-white-paper-says-revenue-financing-can-bridge-the-cdr-financing-gap/?utm_source=rss&utm_medium=rss&utm_campaign=new-inplanet-white-paper-says-revenue-financing-can-bridge-the-cdr-financing-gap))
-- **2026-10-17** — News: #munichclimateweek #carbonremoval #enhancedrockweathering #cdr #climateaction | InPlanet ([source](https://www.linkedin.com/feed/update/urn:li:share:7516480140579643393/))
-- **2026-10-17** — News: Inovação Climática &amp;amp; Agricultura Regenerativa | InPlanet ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7516517915475648512/))
-- **2026-10-13** — News: #etsneedsremovals #carbonremoval #euets #enhancedrockweathering | InPlanet ([source](https://www.linkedin.com/feed/update/urn:li:share:7515414895379755008/))
-- **2026-10-12** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/nulife-greentech/#post-5e4eb86cc6d0))
-- **2026-09-26** — News: #climateweeknyc #cdr #carbonremoval #durablecdr #latinamerica #climateaction | InPlanet ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7509217155230511104/))
-- **2026-09-22** — News: Terrasols: Data transparency is growing in ERW — and that's worth celebrating! Today we're… ([source](https://www.linkedin.com/company/terrasols/#post-79f5f4af12aa))
-- **2026-09-06** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/nulife-greentech/#post-f4c001caa2fd))
-- **2026-09-06** — News: Frontier Climate: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/frontierclimate/#post-f4c001caa2fd))
-- **2026-09-04** — News: atmosfair gGmbH: A new chapter begins for atmosfair's carbon removal projects: With our Brazilian… ([source](https://www.linkedin.com/company/atmosfair-ggmbh-klimabewusst-reisen/#post-94c103fcc82d))
-- **2026-09-02** — News: Atmosfair X InPlanet | InPlanet ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7500906876700729344/))
-- **2026-08-30** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/nulife-greentech/#post-2acff671adf6))
-- **2026-08-29** — News: Frontier Climate: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/frontierclimate/#post-2acff671adf6))
-- **2026-08-28** — News: Commons And InPlanet Team Up To Expand Access To High-Integrity ERW Credits ([source](https://carbonherald.com/commons-and-inplanet-team-up-to-expand-access-to-high-integrity-erw-credits/?utm_source=rss&utm_medium=rss&utm_campaign=commons-and-inplanet-team-up-to-expand-access-to-high-integrity-erw-credits))
-- **2026-08-28** — News: Commons | InPlanet ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7498737583468924929/))
-- **2026-08-22** — News: COP31 | InPlanet ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7496541259021357056/))
-- **2026-08-15** — News: Ground Up: Boeing has procured 20,000 tonnes of permanent carbon removal through Supercritical. Six ([source](https://www.linkedin.com/company/ground-up-in/#post-24799c8b585b))
-- **2026-08-14** — News: Pol Knops (@polknops.bsky.social) at the Carbon Drawdown Initiative ran basalt-amended plots for… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mszeyqycjk2n))
+### The entry
+
+- **2026-11-28:** Method set to Cropland rock application ([source](https://inplanet.earth/))
+- **2026-04-18:** Classified as Enhanced Weathering, supplier ([source](https://inplanet.earth/press/inplanet-secures-agreement-to-deliver-28500-enhanced-rock-weathering-credits-to-microsoft-providing-durable-carbon-removal-and-regenerative-agriculture-benefits-in-brazil/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-19:** InPlanet and Idemitsu Americas Holdings Close Non-Recourse Debt Facility, Setting a New Standard ... ([source](https://markets.businessinsider.com/news/stocks/inplanet-and-idemitsu-americas-holdings-close-non-recourse-debt-facility-setting-a-new-standard-for-financing-erw-carbon-removal-1036783152))
+- **2026-11-06:** Deal reported between Microsoft and InPlanet ([source](https://inplanet.earth/br/press/inplanet-secures-agreement-to-deliver-28500-enhanced-rock-weathering-credits-to-microsoft-providing-durable-carbon-removal-and-regenerative-agriculture-benefits-in-brazil))
+- **2026-11-06:** Learnings from InPlanet’s first deployment ([source](https://inplanet.earth/science/learnings-from-inplanets-first-deployment))
+- **2026-10-26:** New InPlanet White Paper Says Revenue Financing Can Bridge The CDR Financing Gap ([source](https://carbonherald.com/new-inplanet-white-paper-says-revenue-financing-can-bridge-the-cdr-financing-gap/))
+- **2026-10-17:** #munichclimateweek #carbonremoval #enhancedrockweathering #cdr #climateaction / InPlanet ([source](https://www.linkedin.com/feed/update/urn:li:share:7516480140579643393/))
+
+<details class="cd-older-news"><summary>Older news (19)</summary><ul><li><strong>2026-10-17:</strong> Inovação Climática &amp; Agricultura Regenerativa | InPlanet (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7516517915475648512/" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-13:</strong> #etsneedsremovals #carbonremoval #euets #enhancedrockweathering | InPlanet (<a href="https://www.linkedin.com/feed/update/urn:li:share:7515414895379755008/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-26:</strong> #climateweeknyc #cdr #carbonremoval #durablecdr #latinamerica #climateaction | InPlanet (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7509217155230511104/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-28:</strong> Commons And InPlanet Team Up To Expand Access To High-Integrity ERW Credits (<a href="https://carbonherald.com/commons-and-inplanet-team-up-to-expand-access-to-high-integrity-erw-credits/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-27:</strong> #londonclimateactionweek #carbonremoval #cdr #climatetech | InPlanet (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7487477847247425536/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-21:</strong> InPlanet joins the Negative Emissions Platform (<a href="https://www.negative-emissions.org/updates/inplanet-joins-the-negative-emissions-platform" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-16:</strong> German Federal Foreign Minister's visit to Brazil | InPlanet (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7483476897696387072/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-09:</strong> Meta-analysis of the agronomic Benefits | InPlanet (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7480971203046854657/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-01:</strong> Scaling CDR Summit | InPlanet (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7478075320630394881/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-30:</strong> Carbon Buyers Breakfast at the National Gallery | InPlanet (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7477379256109629440/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-27:</strong> Breakfast and Learn | InPlanet (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7476192017988116481/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-27:</strong> De-risking Carbon Removal | InPlanet (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7476284747636404226/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-26:</strong> Carbon Removal London Event | InPlanet (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7475876915485224960/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-04:</strong> Climeworks Solutions x InPlanet | InPlanet (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7467851045549850624/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-03:</strong> #remineralization #regenerativeagriculture #citrus #agriculture #erw | InPlanet (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7467596025461886977/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-27:</strong> #remineralizacao #agriculturaregenerativa #citros #agro #erw | InPlanet (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7465018493910806528/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-05:</strong> #carbonremoval #cdr #climatetech #sustainability #climatefinance | InPlanet (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7457080773632909312/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-01:</strong> #climateweekzurich #durablecdr #carbonremoval #climatetech #netzero | InPlanet (<a href="https://www.linkedin.com/feed/update/urn:li:share:7455560954865500161/" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-24:</strong> Silicon to Silicate: Understanding the InPlanet-Microsoft Deal (<a href="https://remineralize.org/2026/04/silicon-to-silicate-understanding-the-inplanet-microsoft-deal/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

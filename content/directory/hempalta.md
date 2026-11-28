@@ -2,7 +2,7 @@
 title: "HEMPALTA"
 layout: "single"
 type: "directory"
-description: "Generates carbon removal credits by combining industrial hemp cultivation with biochar application under an ISO 14064-2-certified methodology, operated via wholly-owned subsidiary Hemp Carbon…"
+description: "Generates carbon removal credits by combining industrial hemp cultivation with biochar application under an ISO 14064-2-certified methodology, operated via wholly-owned subsidiary Hemp Carbon Standard."
 url: "/directory/hempalta/"
 closed: "true"
 seo_title: "HEMPALTA: biochar services, Canada | Captain Drawdown"
@@ -34,15 +34,13 @@ Hempalta Corp. (TSXV: HEMP) is a Calgary-based AgTech and climate-technology com
 
 ## History
 
-- **2026-11-28** — Marked as closed: According to its website, Hempalta changed its name to Next Phase Ventures Ltd. and wound down its operating activities… ([source](https://www.hempalta.com/))
-- **2026-11-28** — Method set to Services and field building ([source](https://www.hempalta.com/))
-- **2026-06-15** — Status Active → Suspect ([source](https://investingnews.com/stocks/tsxv-hemp/hempalta/))
-- **2026-05-01** — Status Moderate → Active ([source](https://investingnews.com/stocks/tsxv-hemp/hempalta/))
-- **2026-05-01** — Status Active → Moderate ([source](https://investingnews.com/stocks/tsxv-hemp/hempalta/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.newsfilecorp.com/release/275107/Hempalta-Announces-2-Million-Private-Placement-Proposed-Share-Consolidation-and-Expanding-NatureBased-Carbon-Program))
-- **2026-04-19** — Status Active → Moderate ([source](https://investingnews.com/stocks/tsxv-hemp/hempalta/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.cantechletter.com/newswires/hempalta-announces-2-million-private-placement-proposed-share-consolidation-and-expanding-nature-based-carbon-program/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Marked as closed: According to its website, Hempalta changed its name to Next Phase Ventures Ltd. and wound down its operating activities during a corporate reset completed within the past year; ([source](https://www.hempalta.com/))
+- **2026-11-28:** Method set to Services and field building ([source](https://www.hempalta.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.cantechletter.com/newswires/hempalta-announces-2-million-private-placement-proposed-share-consolidation-and-expanding-nature-based-carbon-program/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

@@ -2,10 +2,10 @@
 title: "Senken"
 layout: "single"
 type: "directory"
-description: "Carbon credit marketplace and procurement platform with a proprietary 600+ data-point quality vetting framework (Sustainability Integrity Index), offering forward purchase agreements via acquired Ivy…"
+description: "Carbon credit marketplace and procurement platform with a proprietary 600+ data-point quality vetting framework (Sustainability Integrity Index), offering forward purchase agreements via acquired Ivy Protocol."
 url: "/directory/senken/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Senken: carbon removal services across pathways, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.senken.io/"
@@ -22,8 +22,8 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://www.senken.io/" target="_blank" rel="noopener">https://www.senken.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/senken/" target="_blank" rel="noopener">senken</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-23)</small><br><small>Rests on a public mention on 2026-11-23 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -36,36 +36,25 @@ Senken is a Berlin-based carbon credit procurement platform and marketplace that
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.senken.io/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.senken.io/))
-- **2026-11-23** — News: Senken: Today Senken publishes Pace of Change 2026, the first edition of our annual Fortune 500... ([source](https://www.linkedin.com/company/senken/#post-411b34186ee1))
-- **2026-11-16** — News: Senken: Net-Zero Carbon Removals Could Cost European Companies €60B a Year ([source](https://onestopesg.com/esg-news/senken-carbon-removal-costs-europe-pace-of-change-2026-report))
-- **2026-11-16** — News: The Price of Zero: Europe’s Corporate Giants Face €60bn Annual Carbon Removal Bill, a Report by... ([source](https://www.emeoutlookmag.com/industry-insights/the-price-of-zero-europes-corporate-giants-face-e60bn-annual-carbon-removal-bill-a-report-by-senken-states))
-- **2026-11-16** — News: New Senken Report: The Largest European Companies Will Need $66B Annual CDR Investments For Net… ([source](https://carbonherald.com/new-senken-report-the-largest-european-companies-will-need-66b-annual-cdr-investments-for-net-zero/?utm_source=rss&utm_medium=rss&utm_campaign=new-senken-report-the-largest-european-companies-will-need-66b-annual-cdr-investments-for-net-zero))
-- **2026-11-16** — News: Net Zero Will Cost Europe's Largest Companies €60bn a Year in Carbon Removal, Senken's Pace of... ([source](https://www.prnewswire.co.uk/news-releases/net-zero-will-cost-europes-largest-companies-60bn-a-year-in-carbon-removal-senkens-pace-of-change-2026-report-finds-302936605.html))
-- **2026-11-12** — News: Parlamentarisches Frühstück im Bundestag | CDRterra ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7526608245356953603/))
-- **2026-10-05** — News: CarStorCon: Neugründung der „Allianz für CO2-Entnahme im Bau“ Am 23.9. haben wir gemeinsam mit… ([source](https://www.linkedin.com/company/carstorcon-technologies/#post-169d556114da))
-- **2026-09-28** — News: Carbonsate: 50,000 tonnes of permanent carbon removal. A major step for biomass storage carbon… ([source](https://www.linkedin.com/company/carbonsate/#post-bcfc42be10c9))
-- **2026-08-24** — News: Carbonsate: 50,000 tonnes of permanent carbon removal. A major step for biomass storage carbon… ([source](https://www.linkedin.com/company/carbonsate/#post-58910dc2de57))
-- **2026-08-24** — News: Tau Carbon: 50,000 tonnes of permanent carbon removal. A major step for biomass storage carbon… ([source](https://www.linkedin.com/company/tau-carbon/#post-58910dc2de57))
-- **2026-08-22** — News: Senken Signs 50,000-Tonne Biomass Carbon Removal Deal with Carbonsate in Namibia ([source](https://carboncredits.com/senken-signs-50000-tonne-biomass-carbon-removal-deal-with-carbonsate-in-namibia/))
-- **2026-08-22** — News: Carbon Drawdown Initiative: Now we need to deliver! Three years ago, biomass storage was still a… ([source](https://www.linkedin.com/company/carbon-drawdown-initiative/#post-197d8cb91c25))
-- **2026-08-21** — News: Senken、Carbonsateと欧州最大規模のバイオマス貯留契約を締結 5万トンの恒久的炭素除去を調達 - ESG Journal ([source](https://esgjournaljapan.com/world-news/55137))
-- **2026-08-21** — News: Protos energy-from-waste facility begins operations with carbon capture - Bioenergy Insight… ([source](https://www.bioenergy-news.com/news/protos-energy-from-waste-facility-begins-operations-with-carbon-capture/))
-- **2026-08-20** — News: Europe's largest biomass burial carbon removal deal signed - Bioenergy Insight Magazine ([source](https://www.bioenergy-news.com/news/europes-largest-biomass-burial-carbon-removal-deal-signed/))
-- **2026-08-20** — News: Senken: Senken and Carbonsate signed Europe's largest biomass storage deal to date The agreement… ([source](https://www.linkedin.com/company/senken/#post-e1d3f04c90d8))
-- **2026-08-19** — News: Senken signs 50,000-tonne carbon removal deal with Carbonsate - BioEnergy Times ([source](https://bioenergytimes.com/senken-signs-50000-tonne-carbon-removal-deal-with-carbonsate/))
-- **2026-08-18** — News: Senken Secures 50,000-Tonne Carbon Removal Deal - ESG News ([source](https://esgnews.com/senken-secures-50000-tonne-carbon-removal-deal/))
-- **2026-08-18** — News: Senken and Carbonsate Sign Europe's Largest Biomass Storage Deal ([source](https://www.renewableenergymagazine.com/biomass/senken-and-carbonsate-sign-europe-s-largest-20260818))
-- **2026-08-18** — News: Senken and Carbonsate Sign 50,000-Tonne Biomass Storage Deal in Namibia ([source](https://igrownews.com/senken-latest-news/))
-- **2026-08-18** — News: 50,000 tonnes of permanent carbon removal. A major step for biomass storage carbon removal. Carbons ([source](https://www.linkedin.com/feed/update/urn:li:share:7495020333285138432/))
-- **2026-08-17** — News: Senken and Carbonsate Sign EU's Largest Biomass Storage Deal: 50,000 Tonnes of Permanent Carbon… ([source](https://uk.advfn.com/stock-market/share-news/Senken-and-Carbonsate-Sign-EUs-Largest-Biomass-Sto/99133239))
-- **2026-08-17** — News: Senken et Carbonsate signent le plus important contrat de stockage de biomasse de l'Union… ([source](https://www.prnewswire.com/news-releases/senken-et-carbonsate-signent-le-plus-important-contrat-de-stockage-de-biomasse-de-lunion-europeenne--50-000-tonnes-de-carbone-eliminees-de-maniere-permanente-302851879.html))
-- **2026-08-17** — News: Senken und Carbonsate unterzeichnen Europas größten Deal für Biomasse-Speicherung: 50.000 Tonnen… ([source](https://www.prnewswire.com/news-releases/senken-und-carbonsate-unterzeichnen-europas-groWten-deal-fur-biomasse-speicherung-50-000-tonnen-permanentes-co2-removal-302851903.html))
-- **2026-08-17** — News: Senken And Carbonsate Ink Europe’s Largest Biomass Storage Deal To Date ([source](https://carbonherald.com/senken-and-carbonsate-ink-europes-largest-biomass-storage-deal-to-date/?utm_source=rss&utm_medium=rss&utm_campaign=senken-and-carbonsate-ink-europes-largest-biomass-storage-deal-to-date))
-- **2026-08-07** — News: Welcome, senken! | Deutscher Verband für negative Emissionen e.V. (DVNE) ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7490262133469986816/))
-- **2026-08-06** — News: Senken: Senken is partnering with Envoria to bring high-quality carbon credits directly to… ([source](https://www.linkedin.com/company/senken/#post-00e8aee51158))
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.senken.io/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Marketplace and broker ([source](https://www.senken.io/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.senken.io/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-11-23:** Senken: Today Senken publishes Pace of Change 2026, the first edition of our annual Fortune 500 ... ([source](https://www.linkedin.com/company/senken/#post-411b34186ee1))
+- **2026-11-16:** New Senken Report: The Largest European Companies Will Need $66B Annual CDR Investments For Net ... ([source](https://carbonherald.com/new-senken-report-the-largest-european-companies-will-need-66b-annual-cdr-investments-for-net-zero/))
+- **2026-11-16:** Net Zero Will Cost Europe's Largest Companies €60bn a Year in Carbon Removal, Senken's Pace of ... ([source](https://www.prnewswire.co.uk/news-releases/net-zero-will-cost-europes-largest-companies-60bn-a-year-in-carbon-removal-senkens-pace-of-change-2026-report-finds-302936605.html))
+- **2026-08-22:** Senken Signs 50,000-Tonne Biomass Carbon Removal Deal with Carbonsate in Namibia ([source](https://carboncredits.com/senken-signs-50000-tonne-biomass-carbon-removal-deal-with-carbonsate-in-namibia/))
+- **2026-08-20:** Senken: Senken and Carbonsate signed Europe's largest biomass storage deal to date The agreement ... ([source](https://www.linkedin.com/company/senken/#post-e1d3f04c90d8))
+
+<details class="cd-older-news"><summary>Older news (15)</summary><ul><li><strong>2026-08-19:</strong> Senken signs 50,000-tonne carbon removal deal with Carbonsate - BioEnergy Times (<a href="https://bioenergytimes.com/senken-signs-50000-tonne-carbon-removal-deal-with-carbonsate/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-18:</strong> Senken Secures 50,000-Tonne Carbon Removal Deal - ESG News (<a href="https://esgnews.com/senken-secures-50000-tonne-carbon-removal-deal/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-18:</strong> Senken and Carbonsate Sign Europe's Largest Biomass Storage Deal (<a href="https://www.renewableenergymagazine.com/biomass/senken-and-carbonsate-sign-europe-s-largest-20260818" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-18:</strong> Senken and Carbonsate Sign 50,000-Tonne Biomass Storage Deal in Namibia (<a href="https://igrownews.com/senken-latest-news/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-17:</strong> Senken and Carbonsate Sign EU's Largest Biomass Storage Deal: 50,000 Tonnes of Permanent Carbon ... (<a href="https://uk.advfn.com/stock-market/share-news/Senken-and-Carbonsate-Sign-EUs-Largest-Biomass-Sto/99133239" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-17:</strong> Senken et Carbonsate signent le plus important contrat de stockage de biomasse de l'Union ... (<a href="https://www.prnewswire.com/news-releases/senken-et-carbonsate-signent-le-plus-important-contrat-de-stockage-de-biomasse-de-lunion-europeenne--50-000-tonnes-de-carbone-eliminees-de-maniere-permanente-302851879.html" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-17:</strong> Senken und Carbonsate unterzeichnen Europas größten Deal für Biomasse-Speicherung: 50.000 Tonnen ... (<a href="https://www.prnewswire.com/news-releases/senken-und-carbonsate-unterzeichnen-europas-groWten-deal-fur-biomasse-speicherung-50-000-tonnen-permanentes-co2-removal-302851903.html" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-17:</strong> Senken And Carbonsate Ink Europe’s Largest Biomass Storage Deal To Date (<a href="https://carbonherald.com/senken-and-carbonsate-ink-europes-largest-biomass-storage-deal-to-date/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-07:</strong> Welcome, senken! | Deutscher Verband für negative Emissionen e.V. (DVNE) (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7490262133469986816/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-06:</strong> Senken: Senken is partnering with Envoria to bring high-quality carbon credits directly to ... (<a href="https://www.linkedin.com/company/senken/#post-00e8aee51158" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-22:</strong> Senken: Most corporate net zero targets are a press release with a date attached, or not? ISO just ... (<a href="https://www.linkedin.com/company/senken/#post-a0a72af1e879" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-22:</strong> Senken: "Can we still afford carbon removals in 2031?" Your board should be asking this question ... (<a href="https://www.linkedin.com/company/senken/#post-a539b38bd296" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-22:</strong> Lufthansa Signs Tech- And Nature-Based Multi-Year CDR Deal With Senken (<a href="https://carbonherald.com/lufthansa-signs-tech-and-nature-based-multi-year-cdr-deal-with-senken/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-22:</strong> Senken | Senken Signs Multi-Year Offtake for Tech- and Nature-Based Carbon Removal with Lufthansa ... (<a href="https://www.finanzwire.com/press-release/senken-etr-senken-signs-multi-year-offtake-for-tech-and-nature-based-carbon-removal-with-lufthansa-group-europes-largest-airline-QwmoFEP258J" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-13:</strong> Senken And Sylvera Find Major Gaps In Carbon Credit Transparency Among DAX40 Firms (<a href="https://carbonherald.com/senken-and-sylvera-find-major-gaps-in-carbon-credit-transparency-among-dax40-firms/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

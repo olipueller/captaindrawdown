@@ -1,0 +1,58 @@
+---
+title: "Standard Gas"
+layout: "single"
+type: "directory"
+description: "Standard Gas turns non-recyclable waste into syngas for energy and into biochar that it sells as carbon removal through Carbon Char Store."
+url: "/directory/standard-gas/"
+pathway: "Biochar"
+liveliness: "Active"
+seo_title: "Standard Gas: biochar as a side business, United Kingdom | Captain Drawdown"
+lastmod: "2026-11-28"
+company_url: "https://standardgas.com/"
+company_linkedin: "https://www.linkedin.com/company/standardgas/"
+company_country: "United Kingdom"
+aliases: ["/directory/carbon-char-store/", "/directory/standard-gascarbon-char-store/"]
+---
+
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar from biogenic waste that is stored in soil or building materials counts as durable removal. The syngas, which is the main product, is burned or used as fuel, and char made from fossil-derived residual waste does not remove carbon from the atmosphere.</p></div>
+
+<table class="company-facts">
+  <tr><th>Pathway</th><td>Biochar</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
+  <tr><th>Country</th><td>United Kingdom</td></tr>
+  <tr><th>Website</th><td><a href="https://standardgas.com/" target="_blank" rel="noopener">https://standardgas.com/</a></td></tr>
+  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/standardgas/" target="_blank" rel="noopener">standardgas</a></td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-22)</small><br><small>Rests on a public mention on 2026-09-22. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
+</table>
+
+## About
+
+Standard Gas Technologies is a London-based company that has developed the SG100, a plant that combines pyrolysis and gas cracking to treat biogenic and residual non-recyclable waste without burning it. Each plant turns waste into syngas, which is used for power, transport fuel, hydrogen or chemicals, and into biochar, which makes up 10 to 15% of the output and is meant for soil applications and for cement and concrete. The company sells this biochar as carbon removal through its Carbon Char Store. Its syngas holds End of Waste certification from the UK Environment Agency, and Munich Re is quoted on its website as having visited its demonstration plant.
+
+![Standard Gas website](/screenshots/standard-gas.png)
+
+
+
+## History
+
+### The entry
+
+- **2026-11-28:** Name changed from "Standard Gas (Carbon Char Store)" to "Standard Gas"
+- **2026-11-28:** Merged with a duplicate entry: Carbon Char Store
+- **2026-11-28:** Method set to Biochar as a co-product ([source](https://standardgas.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as division of a larger company ([source](https://carboncharstore.com/))
+- **2026-04-19:** Now listed as side business ([source](https://standardgas.com/decarbonisation-solutions/))
+- **2026-04-19:** Merged with a duplicate entry: Standard Gas
+- **2026-04-19:** Now listed as supplier ([source](https://standardgas.com/sg100-technology/))
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://standardgas.com/sg100-technology/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+---
+
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

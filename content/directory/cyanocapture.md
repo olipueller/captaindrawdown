@@ -2,10 +2,10 @@
 title: "CyanoCapture"
 layout: "single"
 type: "directory"
-description: "Engineers genetically modified fast-growing cyanobacteria strains that fix CO2 from industrial point-source emissions, with pathways including geological biomass burial, bioprecipitation of calcium…"
+description: "Engineers genetically modified fast-growing cyanobacteria strains that fix CO2 from industrial point-source emissions, with pathways including geological biomass burial, bioprecipitation of calcium carbonates, and CO2-to-biomanufactured products (insulin, graphite, recombinant proteins)."
 url: "/directory/cyanocapture/"
 pathway: "BECCS"
-liveliness: "🟠 Suspect"
+liveliness: "Suspect"
 seo_title: "CyanoCapture: BECCS company, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://cyanocapture.com/"
@@ -25,8 +25,8 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://cyanocapture.com/" target="_blank" rel="noopener">https://cyanocapture.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cyanocapture/" target="_blank" rel="noopener">cyanocapture</a></td></tr>
   <tr><th>Status</th><td>Suspect <small>(newest dated evidence: 2025-12-17)</small><br><small>Has a registry entry of 2025-12-17, but its website returns not found (2026-11-28). <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
@@ -39,12 +39,13 @@ CyanoCapture is a UK biotech founded in January 2021 by David Kim and Samir Chit
 
 ## History
 
-- **2026-11-28** — Status: Active → Suspect. Has a registry entry of 2025-12-17, but its website returns not found (2026-11-28).
-- **2026-11-28** — Method set to Capture technology and project development ([source](https://cyanocapture.com/))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://cyanocapture.com/))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.cyanocapture.com/))
-- **2026-04-18** — Classified as Biomass Burial, review needed, 🟢 Active ([source](https://www.cipa.org.uk/earthshot/capturing-co2-with-supercharged-bacteria/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Capture technology and project development ([source](https://cyanocapture.com/))
+- **2026-11-28:** Status: Active → Suspect. Has a registry entry of 2025-12-17, but its website returns not found (2026-11-28) ([the rule](/data/companies/#status))
+- **2026-04-19:** Pathway changed from Biomass Burial to BECCS, supplier ([source](https://www.cyanocapture.com/))
+- **2026-04-18:** Classified as Biomass Burial ([source](https://www.cipa.org.uk/earthshot/capturing-co2-with-supercharged-bacteria/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

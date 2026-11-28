@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolysis of woody composting residues (sieve residues) into EBC-certified biochar, using a Pyreg-based process and now a new large-scale \"KOHLOSS\" carbonization plant."
 url: "/directory/sonnenerde/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Sonnenerde: biochar as a side business, Austria | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.sonnenerde.at"
@@ -22,9 +22,9 @@ company_country: "Austria"
   <tr><th>Website</th><td><a href="https://www.sonnenerde.at" target="_blank" rel="noopener">https://www.sonnenerde.at</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sonnenerde/" target="_blank" rel="noopener">sonnenerde</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-05)</small><br><small>Rests on a public mention on 2026-10-05. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/charline/">CharLine</a><br><small>Entries that belong together (parent and subsidiary); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/charline/">CharLine</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth</td></tr>
 </table>
 
@@ -49,15 +49,17 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.sonnenerde.at))
-- **2026-10-05** — News: Sonnenerde: 85% efficiency That is what our EU LIFE demonstration plant delivered — day after… ([source](https://www.linkedin.com/company/sonnenerde/#post-b940fee2f909))
-- **2026-05-11** — Status Suspect → Active ([source](https://jumbo-group.de/en/eroffnungsfeier-bei-sonnenerde-biochar/))
-- **2026-05-01** — Status Active → Suspect ([source](https://jumbo-group.de/en/eroffnungsfeier-bei-sonnenerde-biochar/))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.sonnenerde.at/en/climate-protection/sonnenerde-biochar-plant))
-- **2026-04-19** — Status Active → Suspect ([source](https://jumbo-group.de/en/eroffnungsfeier-bei-sonnenerde-biochar/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.sonnenerde.at/en/climate-protection/sonnenerde-biochar-plant))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.sonnenerde.at/en/climate-protection/sonnenerde-biochar-plant))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.sonnenerde.at))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.sonnenerde.at/en/climate-protection/sonnenerde-biochar-plant))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.sonnenerde.at/en/climate-protection/sonnenerde-biochar-plant))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-10-05:** Sonnenerde: 85% efficiency That is what our EU LIFE demonstration plant delivered, day after ... ([source](https://www.linkedin.com/company/sonnenerde/#post-b940fee2f909))
 
 ---
 

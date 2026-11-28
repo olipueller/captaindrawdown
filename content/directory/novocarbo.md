@@ -5,7 +5,7 @@ type: "directory"
 description: "Operates pyrolysis-based Carbon Removal Parks that turn biogenic residues into EBC-certified biochar while feeding excess heat into district heating networks."
 url: "/directory/novocarbo/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Novocarbo: biochar company, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.novocarbo.com/"
@@ -22,9 +22,9 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://www.novocarbo.com/" target="_blank" rel="noopener">https://www.novocarbo.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/novocarbo/" target="_blank" rel="noopener">novocarbo</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2029-02-10 (registry read 2026-11-16) and 3 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/swiss-biochar/">Swiss Biochar</a><br><small>Entries that belong together (parent and subsidiary); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/swiss-biochar/">Swiss Biochar</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2029-02-10)</small></td></tr>
 </table>
 
@@ -49,21 +49,22 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.novocarbo.com/))
-- **2026-09-29** — News: Novocarbo: European cities are counting on carbon removal #CDR to compensate for a fifth of their… ([source](https://www.linkedin.com/company/novocarbo/#post-801575a0833b))
-- **2026-09-16** — News: Carbon Dioxide Removal Market - A Global and Regional Analysis: Focus on Technology Type, Carbon… ([source](https://bisresearch.com/industry-report/carbon-dioxide-removal-market.html))
-- **2026-08-05** — News: Novocarbo: A year ago, we shared insights from our first collaborations testing biochar in asphalt. ([source](https://www.linkedin.com/company/carbo3-gmbh/#post-761801bb416b))
-- **2026-07-29** — News: Novocarbo: Böden rücken als Kohlenstoffspeicher zunehmend in den klimapolitischen Fokus. Je nach… ([source](https://www.linkedin.com/company/carbo3-gmbh/#post-e5cd3168fea1))
-- **2026-07-22** — News: Novocarbo: !! Just a few moments ago, the European Commission took a major step towards a… ([source](https://www.linkedin.com/company/carbo3-gmbh/#post-266cf5372549))
-- **2026-06-10** — News: #cdr #bmukn #lne #germanbiochar #novocarbo #carbonfuture #dvne #klimaschutz | German Biochar e.V.… ([source](https://www.linkedin.com/feed/update/urn:li:share:7470107511908614144/))
-- **2026-06-02** — News: Novocarbo Rhine - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/novocarbo-rhine/))
-- **2026-05-01** — Status Moderate → Active ([source](https://www.novocarbo.com/biochar/green-construction/))
-- **2026-05-01** — Status Active → Moderate ([source](https://www.novocarbo.com/biochar/green-construction/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.novocarbo.com/news/turning-asphalt-into-a-climate-solution/))
-- **2026-04-19** — Status Active → Moderate ([source](https://www.novocarbo.com/biochar/green-construction/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbonherald.com/novocarbo-and-stadtwerke-dessau-sign-new-biochar-and-renewable-heat-partnership/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbonherald.com/novocarbo-and-stadtwerke-dessau-sign-new-biochar-and-renewable-heat-partnership/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.novocarbo.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://carbonherald.com/novocarbo-and-stadtwerke-dessau-sign-new-biochar-and-renewable-heat-partnership/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-09-29:** Novocarbo: European cities are counting on carbon removal #CDR to compensate for a fifth of their ... ([source](https://www.linkedin.com/company/novocarbo/#post-801575a0833b))
+- **2026-08-05:** Novocarbo: A year ago, we shared insights from our first collaborations testing biochar in asphalt ([source](https://www.linkedin.com/company/carbo3-gmbh/#post-761801bb416b))
+- **2026-07-29:** Novocarbo: Böden rücken als Kohlenstoffspeicher zunehmend in den klimapolitischen Fokus. Je nach ... ([source](https://www.linkedin.com/company/carbo3-gmbh/#post-e5cd3168fea1))
+- **2026-07-22:** Novocarbo: !! Just a few moments ago, the European Commission took a major step towards a ... ([source](https://www.linkedin.com/company/carbo3-gmbh/#post-266cf5372549))
+- **2026-06-10:** #cdr #bmukn #lne #germanbiochar #novocarbo #carbonfuture #dvne #klimaschutz / German Biochar e.V. ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7470107511908614144/))
+
+<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-06-02:</strong> Novocarbo Rhine - Puro.earth (<a href="https://puro.earth/cdr-credit-suppliers/facilities/novocarbo-rhine/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

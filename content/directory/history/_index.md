@@ -5,7 +5,7 @@ url: "/directory/history/"
 data_as_of: "2026-11-28"
 ---
 
-_Last refreshed 2026-11-28; updated monthly. Every chart on this page is computed from my [CDR Company Directory](/directory/), the 1,062 published companies across 9 pathways, and carries a 'Created' stamp in its bottom-right corner with the sampling date._
+_Last refreshed 2026-11-28; updated monthly. Every chart on this page is computed from my [CDR Company Directory](/directory/), the 921 published companies across 8 pathways, and carries a 'Created' stamp in its bottom-right corner with the sampling date._
 
 > I maintain this database from public signals (LinkedIn, WHOIS, news, registries, the CDR Researcher Census). Numbers are estimates and the classification is automated; the [Directory](/directory/) has the per-company evidence. Corrections: [info@carbon-drawdown.de](mailto:info@carbon-drawdown.de).
 

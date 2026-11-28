@@ -5,7 +5,7 @@ type: "directory"
 description: "Designs and builds on-site pyrolysis reactors that convert agricultural and forestry waste into biochar for carbon sequestration and soil amendment."
 url: "/directory/nina-energy/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Nina Energy: biochar company, Ecuador | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://nina.energy/en/"
@@ -22,8 +22,8 @@ company_country: "Ecuador"
   <tr><th>Website</th><td><a href="https://nina.energy/en/" target="_blank" rel="noopener">https://nina.energy/en/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nina-energy/" target="_blank" rel="noopener">nina-energy</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-27)</small><br><small>Rests on a post dated 2026-11-27 on its website and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,10 +36,15 @@ Nina Energy Limited is an Ecuadorian startup (founded 2021, formerly Andes Bioen
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://nina.energy/en/))
-- **2026-09-14** — News: Nina Energy: On 3 February 2026, the EU did something no regulator had done before: define by law… ([source](https://www.linkedin.com/company/nina-energy/#post-da39de2c64ec))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://nina.energy/en/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://nina.energy/en/))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://nina.energy/en/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-09-14:** Nina Energy: On 3 February 2026, the EU did something no regulator had done before: define by law ... ([source](https://www.linkedin.com/company/nina-energy/#post-da39de2c64ec))
 
 ---
 

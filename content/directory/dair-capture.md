@@ -2,10 +2,10 @@
 title: "Dair Capture"
 layout: "single"
 type: "directory"
-description: "Sorbent-based direct air capture technology originally developed at Los Alamos National Laboratory, claiming clean water as the only byproduct and a ~10x cost reduction versus incumbent DAC."
+description: "Dair Capture develops modular direct air capture units that use waste heat and off-the-shelf sorbents to supply CO2 and water on site."
 url: "/directory/dair-capture/"
 pathway: "DAC"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Dair Capture: direct air capture company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://daircapture.com/"
@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the air-captured CO2 supplied to concrete and mineralization customers counts as removal; the CO2 sold as feedstock for e-fuels, e-chemicals, greenhouses and similar uses, where it is released again, does not.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only air-captured CO2 delivered to concrete and mineralization customers, where it is stored durably, counts as removal. CO2 sold as feedstock for e-fuels, e-chemicals, greenhouses and similar uses is released again and does not.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
@@ -24,13 +24,13 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://daircapture.com/" target="_blank" rel="noopener">https://daircapture.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/dair-capture/" target="_blank" rel="noopener">dair-capture</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
 
-Dair Capture is a U.S.-based DAC startup commercializing technology developed within Los Alamos National Laboratory, backed by three pending U.S. patents, that produces clean water as a byproduct and claims carbon capture for sequestration, storage, and utilization at rates 10x cheaper than current technologies. The company markets captured CO2 into verticals like cement, healthcare, and beverages, framing its offer as a circular-economy CO2 supply. Public footprint is thin: no registry issuances, no funding announcements in 2024-2025, and 0 tracked LinkedIn employees.
+Dair Capture is a U.S. company developing a direct air capture process based on Concentration Swing Adsorption, which works with commercial off-the-shelf sorbents, runs on low-temperature industrial waste heat at near-ambient pressure, and recovers water from the air alongside CO2. The company designs factory-built modular units meant to sit on customer sites and supply CO2 locally. Target users include data centers, e-fuel and e-chemical producers, concrete and mineralization plants, greenhouses and vertical farms, wastewater plants and steel sites. It is led by co-founder and CEO Harshul Thakkar, a former staff scientist at Los Alamos National Laboratory.
 
 ![Dair Capture website](/screenshots/dair-capture.png)
 
@@ -38,15 +38,13 @@ Dair Capture is a U.S.-based DAC startup commercializing technology developed wi
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Solid sorbent ([source](https://daircapture.com/))
-- **2026-11-15** — Status Likely Dead → Active ([source](https://www.dair.energy/))
-- **2026-11-08** — review 2026-11-08: stays supplier. Sells DAC CO2 to e-fuel producers, greenhouses and data centres, but also to concrete and mineralization… ([source](https://daircapture.com/))
-- **2026-05-01** — Status Suspect → Likely Dead ([source](https://www.dair.energy/))
-- **2026-04-19** — Classified as DAC, supplier, 🟠 Suspect ([source](https://www.dair.energy/))
-- **2026-04-19** — Status Suspect → Likely Dead ([source](https://www.dair.energy/))
-- **2026-04-18** — Classified as DAC, supplier, 🟠 Suspect ([source](https://www.dair.energy/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Solid sorbent ([source](https://daircapture.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-08:** review 2026-11-08: stays supplier. Sells DAC CO2 to e-fuel producers, greenhouses and data centres, but also to concrete and mineralization customers, so part of the carbon is stored ([source](https://daircapture.com/))
+- **2026-04-18:** Classified as DAC, supplier ([source](https://www.dair.energy/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

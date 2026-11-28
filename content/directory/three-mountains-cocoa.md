@@ -2,10 +2,10 @@
 title: "Three Mountains Cocoa"
 layout: "single"
 type: "directory"
-description: "Cocoa cooperative hosting a Terraton-operated biochar facility that pyrolyzes cocoa/agricultural waste into stable carbon for soil amendment and CORC-issued carbon removal credits."
+description: "Ghanaian organic cocoa cooperative that hosts a biochar facility, run with Terraton, turning cocoa waste into stable carbon."
 url: "/directory/three-mountains-cocoa/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Three Mountains Cocoa: biochar as a side business, Ghana | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://threemountainscocoa.com"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/threemountainscocoa/"
 company_country: "Ghana"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar made from cocoa and farm waste and applied to soil counts as durable carbon removal. The cocoa bean trade, which is the main business, does not.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -22,13 +24,13 @@ company_country: "Ghana"
   <tr><th>Website</th><td><a href="https://threemountainscocoa.com" target="_blank" rel="noopener">https://threemountainscocoa.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/threemountainscocoa/" target="_blank" rel="noopener">threemountainscocoa</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Three Mountains Cocoa is a Ghanaian organic cocoa cooperative producing beans from smallholder farmers near the Mirisa Hills forest reserve. In partnership with biochar platform Terraton, the cooperative is hosting a biochar facility that converts cocoa waste into stable carbon, with preliminary Puro.earth approval and a six-figure pre-purchase from Terraset. Cocoa remains the core business; biochar is an adjacent revenue stream enabled by Terraton's financing and technology.
+Three Mountains Cocoa is an organic cocoa cooperative in the Asante Akim region of Ghana that grows and sells traceable, organic-certified cocoa beans from smallholder farms in eight communities. With the biochar company Terraton, the cooperative hosts a biochar facility that turns cocoa and farm waste into stable carbon. The project has preliminary approval from Puro.earth and a pre-purchase from Terraset. Cocoa is the core business.
 
 ![Three Mountains Cocoa website](/screenshots/three-mountains-cocoa.png)
 
@@ -36,18 +38,13 @@ Three Mountains Cocoa is a Ghanaian organic cocoa cooperative producing beans fr
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The…
-- **2026-11-28** — Method set to Biochar production ([source](https://threemountainscocoa.com))
-- **2026-11-15** — Status Active → Likely Dead ([source](https://threemountainscocoa.com/))
-- **2026-09-15** — Status Likely Dead → Active ([source](https://threemountainscocoa.com/))
-- **2026-06-15** — Status Active → Likely Dead ([source](https://threemountainscocoa.com/))
-- **2026-05-01** — Status Likely Dead → Active ([source](https://threemountainscocoa.com/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://threemountainscocoa.com/))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://carbonherald.com/terraton-secures-11-5m-to-scale-biochar-carbon-removal-in-africa/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbonherald.com/terraton-secures-11-5m-to-scale-biochar-carbon-removal-in-africa/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://threemountainscocoa.com/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/three-mountains-biochar-faclity-138))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://threemountainscocoa.com))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://carbonherald.com/terraton-secures-11-5m-to-scale-biochar-carbon-removal-in-africa/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/three-mountains-biochar-faclity-138))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

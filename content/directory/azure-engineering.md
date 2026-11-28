@@ -2,16 +2,18 @@
 title: "Azure Engineering"
 layout: "single"
 type: "directory"
-description: "Engineering consultancy that designs biomass power plants using combustion, gasification and pyrolysis-to-power (P2P) systems; biochar comes out as a co-product of the pyrolysis designs."
+description: "US engineering consultancy that designs biomass energy, pyrolysis and other industrial plants, including systems that can produce biochar."
 url: "/directory/azure-engineering/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Azure Engineering: biochar services, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://azure-eng.com/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only its engineering work on pyrolysis systems that make biochar for long-term storage relates to carbon removal. Most of the business is engineering for biomass and renewable natural gas power, utilities and other industries, which is not carbon removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -20,12 +22,12 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://azure-eng.com/" target="_blank" rel="noopener">https://azure-eng.com/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 
 ## About
 
-Azure Engineering is a US power-generation engineering consultancy founded by Kevin Tangen. It handles biomass energy system design, balance-of-plant engineering, electrical and SCADA work for projects such as Project Azure in Costa Rica and a pyrolysis facility at a Wyoming sawmill. Its main business is engineering services for biomass and renewable natural gas power. Biochar and carbon sequestration are add-ons, not the core business.
+Azure Engineering LLC is a US engineering consultancy that designs and supports projects in the energy, industrial and utility sectors. Its work covers biomass energy systems, combustion, gasification, torrefaction and pyrolysis, as well as electrical, structural, piping, process and SCADA engineering. Its capabilities include pyrolysis and carbon capture and sequestration, which links it to biochar production. Project work listed for the firm includes Project Azure in Costa Rica and a pyrolysis facility at a sawmill in Wyoming.
 
 ![Azure Engineering website](/screenshots/azure-engineering.png)
 
@@ -33,14 +35,15 @@ Azure Engineering is a US power-generation engineering consultancy founded by Ke
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://azure-eng.com/))
-- **2026-11-28** — Method changed from Pyrolysis equipment to Services and field building ([source](https://azure-eng.com/))
-- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://azure-eng.com/))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://azure-eng.com/))
-- **2026-11-16** — Classified as Enabling Tech, review needed, 🟡 Moderate
-- **2026-11-16** — Classified as Enabling Tech, review needed, 🟡 Moderate ([source](https://learn.microsoft.com/en-us/azure/well-architected/sustainability/sustainability-design-methodology))
-- **2026-11-16** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://azure-eng.com/))
+- **2026-11-28:** Method changed from Pyrolysis equipment to Services and field building ([source](https://azure-eng.com/))
+- **2026-11-28:** Method set to Pyrolysis equipment ([source](https://azure-eng.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Pathway changed from Enabling Tech to Biochar, side business ([source](https://azure-eng.com/))
+- **2026-11-16:** Classified as Enabling Tech ([source](https://learn.microsoft.com/en-us/azure/well-architected/sustainability/sustainability-design-methodology))
+- **2026-11-16:** Added to the directory
 
 ---
 

@@ -2,10 +2,10 @@
 title: "Varaha"
 layout: "single"
 type: "directory"
-description: "Develops large-scale biochar projects via industrial gasification reactors processing agricultural biomass (e.g."
+description: "Varaha makes biochar from crop residues with smallholder farmers in South Asia and Africa and also runs rock weathering, soil carbon and agroforestry projects."
 url: "/directory/varaha/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Varaha: biochar company, India | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.varaha.earth/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/varaha-carbontech/"
 company_country: "India"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Biochar and enhanced rock weathering count as durable carbon removal here. Soil carbon, agroforestry and afforestation projects do not.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -23,14 +25,14 @@ company_country: "India"
   <tr><th>Website</th><td><a href="https://www.varaha.earth/" target="_blank" rel="noopener">https://www.varaha.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/varaha-carbontech/" target="_blank" rel="noopener">varaha-carbontech</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-21)</small><br><small>Rests on a public mention on 2026-11-21 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2030-02-07)</small></td></tr>
 </table>
 
 ## About
 
-Varaha is a New Delhi-based carbon removal project developer founded in 2022, operating across India, Nepal, Bangladesh, Bhutan and parts of Africa with ~150,000–175,000 smallholder farmers. Its primary pathway is industrial and artisanal biochar (registered on Puro.earth), with additional projects in soil carbon/regenerative agriculture, agroforestry, enhanced rock weathering, and afforestation. Major offtakes include Google (100,000 t, Jan 2025) and Microsoft (100,000+ t over three years, Jan 2026), and it raised $20M of a planned $45M Series B led by WestBridge Capital in Feb 2026.
+Varaha is a New Delhi-based project developer that makes biochar from agricultural residues with smallholder farmers in India and other countries in South Asia and Africa, using industrial gasification reactors and distributed artisanal kilns. It also runs enhanced rock weathering, soil carbon, agroforestry and afforestation projects. Its biochar and rock weathering projects are registered on Puro.earth, and its open-kiln biochar project Agnisparsh is registered with Rainbow. Google agreed in January 2025 to buy 100,000 tonnes of removals, and Microsoft agreed in January 2026 to buy more than 100,000 tonnes over three years.
 
 ![Varaha website](/screenshots/varaha.png)
 
@@ -50,36 +52,22 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.varaha.earth/))
-- **2026-11-21** — News: District Manager, Andhra Pradesh at Varaha in Andhra Pradesh, India | Dreamwork ([source](https://www.dreamworkhq.com/job/9200371c-b806-4c1e-9e94-26b5bd702475))
-- **2026-11-21** — News: Territory Manager, Andhra Pradesh and Telangana at Varaha in Andhra Pradesh, India | Dreamwork ([source](https://www.dreamworkhq.com/job/70a3578f-23cb-40f4-bbe6-46391c19da65))
-- **2026-11-16** — News: Varaha’s Community Biochar Project Gets BeZero A.pre Rating Ahead of 2027 Credit Issuance • Carbon... ([source](https://carboncredits.com/varahas-community-biochar-project-gets-bezero-a-pre-rating-ahead-of-2027-credit-issuance/))
-- **2026-11-15** — News: Varaha Biochar Project Earns BeZero Carbon A.pre Rating ([source](https://biochartoday.com/news/varaha-and-rainbow-secure-a-pre-bezero-carbon-rating-for-community-led-biochar-project-in-india/?utm_source=bluesky&utm_medium=jetpack_social))
-- **2026-11-15** — News: Rainbow: Varaha ’s distributed open-kiln biochar project, Agnisparsh, registered with Rainbow has... ([source](https://www.linkedin.com/company/rainbowstandard/#post-6a4bc7c34af8))
-- **2026-11-13** — News: Varaha’s Community-Led Biochar Project Is Now Rated As A.pre Ex Ante By BeZero ([source](https://carbonherald.com/varahas-community-led-biochar-project-is-now-rated-as-a-pre-ex-ante-by-bezero/?utm_source=rss&utm_medium=rss&utm_campaign=varahas-community-led-biochar-project-is-now-rated-as-a-pre-ex-ante-by-bezero))
-- **2026-11-13** — News: Varaha’s Community-led Biochar Project Achieves a BeZero Carbon ex ante Rating of A.pre – Daily... ([source](https://www.dailyprabhat.com/varahas-community-led-biochar-project-achieves-a-bezero-carbon-ex-ante-rating-of-a-pre/))
-- **2026-11-13** — News: Varaha's Community-led Biochar Project Achieves a BeZero Carbon ex ante Rating of A.pre - The... ([source](https://www.tribuneindia.com/news/business/varahas-community-led-biochar-project-achieves-a-bezero-carbon-ex-ante-rating-of-a-pre))
-- **2026-11-13** — News: Varaha's Community-led Biochar Project Achieves a BeZero Carbon ex ante Rating of A.pre ([source](https://www.business-standard.com/amp/content/press-releases-ani/varaha-s-community-led-biochar-project-achieves-a-bezero-carbon-ex-ante-rating-of-a-pre-126111300649_1.html))
-- **2026-11-13** — News: Varaha Climate AG: Agnisparsh, our community-led biochar project in Western India, has been... ([source](https://www.linkedin.com/company/meta-carbontech/#post-9e7ad31fd479))
-- **2026-11-13** — News: Varaha: Agnisparsh, our community-led biochar project in Western India, has been assigned a BeZero... ([source](https://www.linkedin.com/company/varaha-carbontech/#post-2ca58854f2ab))
-- **2026-11-12** — News: Varaha’s distributed open-kiln biochar project, Agnisparsh, registered with Rainbow has received… ([source](https://www.linkedin.com/feed/update/urn:li:share:7526374404335947776/))
-- **2026-11-05** — News: Microsoft ↔ Varaha — biochar ([source](https://www.datacenterdynamics.com/en/news/microsoft-to-purchase-100000-tons-of-carbon-removal-credits-from-indian-biochar-firm-varaha))
-- **2026-11-03** — News: GSK ↔ Varaha — soil-carbon ([source](https://carboncredits.com/gsk-varaha-carbon-removal-regenerative-farming-india))
-- **2026-10-06** — News: Project Finance Manager at Varaha in Gurgaon, Haryana | Dreamwork ([source](https://www.dreamworkhq.com/job/eb89b039-ae3e-4640-8712-0cd11a87486b))
-- **2026-10-06** — News: Manager/Senior Manager - Business Development, Biochar at Varaha in Gurgaon, Haryana | Dreamwork ([source](https://www.dreamworkhq.com/job/f62d17b4-4cf9-4190-81e8-1537054e7462))
-- **2026-10-01** — News: Top Environment tech Companies in Tamil Nadu (2026): List of 188 Environment tech Companies by… ([source](https://fliarbi.com/companies/best-environment-tech-companies-in-tamil-nadu-india/))
-- **2026-09-27** — News: We have over 40 Biomass Carbon Removal and Storage projects in the Rainbow Registry. These include ([source](https://www.linkedin.com/feed/update/urn:li:share:7508797384219361280/))
-- **2026-09-25** — News: Carbon Removal India Alliance: ð®ð3 Indiaâs Top Carbon Removal Suppliers ð®ð3 As durable… ([source](https://www.linkedin.com/company/cria-earth/#post-503ebe639179))
-- **2026-09-22** — News: Could Geothermal Be the Next U.S. Power Breakout? DOE Pours $99M Into 21 Projects • Carbon Credits ([source](https://carboncredits.com/could-geothermal-be-the-next-u-s-power-breakout-doe-pours-99m-into-21-projects/))
-- **2026-09-22** — News: GSK Signs 8-Year Carbon Removal Deal With Varaha to Scale Regenerative Farming in India ([source](https://carboncredits.com/gsk-varaha-carbon-removal-regenerative-farming-india/))
-- **2026-09-15** — News: GSK Signs Carbon Removal Deal with Varaha | ESG News.earth ([source](https://www.esgnews.earth/latest-news/gsk-signs-carbon-removal-deal-with-varaha/21927.html?doing_wp_cron=1789457570.1009469032287597656250))
-- **2026-09-15** — News: GSK Signs 500,000-Tonne Carbon Removal Deal in India ([source](https://samcorporate.com/gsk-carbon-removal-regenerative-agriculture-india/))
-- **2026-09-11** — News: GSK Signs 500,000-Tonne Carbon Removal Deal with Varaha - ESG Today ([source](https://www.esgtoday.com/gsk-signs-500000-tonne-carbon-removal-deal-with-varaha/))
-- **2026-09-09** — News: Earthly: For GSK , reducing our environmental impact is fundamental to our business resilience and… ([source](https://www.linkedin.com/company/projectearthly/#post-e2f24c018457))
-- **2026-08-15** — News: Ground Up: Boeing has procured 20,000 tonnes of permanent carbon removal through Supercritical. Six ([source](https://www.linkedin.com/company/ground-up-in/#post-24799c8b585b))
-- **2026-08-10** — News: Flux: Isometric has reached a major milestone—signing our 100th carbon removal supplier, Flux .… ([source](https://www.linkedin.com/company/flux-earth/#post-a3091f3c0857))
-- **2026-08-04** — News: Varaha Climate AG: Google . PayPal . Airbnb . And now, Varaha has been named a 2026 Technology… ([source](https://www.linkedin.com/company/meta-carbontech/#post-ab2dc39d21c7))
-- **2026-08-03** — News: Equilibrium Carbon Capture 2026, $25.2M Altitude Deal - EnkiAI ([source](https://enkiai.com/carbon-capture/equilibrium-biochar-project-india/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.varaha.earth/))
+- **2026-04-19:** Merged with a duplicate entry: Varaha Climate AG
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://techcrunch.com/2026/02/03/indias-varaha-bags-20m-to-scale-carbon-removal-from-the-global-south/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-21:** District Manager, Andhra Pradesh at Varaha in Andhra Pradesh, India / Dreamwork ([source](https://www.dreamworkhq.com/job/9200371c-b806-4c1e-9e94-26b5bd702475))
+- **2026-11-21:** Territory Manager, Andhra Pradesh and Telangana at Varaha in Andhra Pradesh, India / ... ([source](https://www.dreamworkhq.com/job/70a3578f-23cb-40f4-bbe6-46391c19da65))
+- **2026-11-16:** Varaha’s Community Biochar Project Gets BeZero A.pre Rating Ahead of 2027 Credit Issuance • Carbon ... ([source](https://carboncredits.com/varahas-community-biochar-project-gets-bezero-a-pre-rating-ahead-of-2027-credit-issuance/))
+- **2026-11-15:** Varaha Biochar Project Earns BeZero Carbon A.pre Rating ([source](https://biochartoday.com/news/varaha-and-rainbow-secure-a-pre-bezero-carbon-rating-for-community-led-biochar-project-in-india/))
+- **2026-11-15:** Rainbow: Varaha ’s distributed open-kiln biochar project, Agnisparsh, registered with Rainbow has ... ([source](https://www.linkedin.com/company/rainbowstandard/#post-6a4bc7c34af8))
+
+<details class="cd-older-news"><summary>Older news (15)</summary><ul><li><strong>2026-11-13:</strong> Varaha’s Community-Led Biochar Project Is Now Rated As A.pre Ex Ante By BeZero (<a href="https://carbonherald.com/varahas-community-led-biochar-project-is-now-rated-as-a-pre-ex-ante-by-bezero/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-13:</strong> Varaha’s Community-led Biochar Project Achieves a BeZero Carbon ex ante Rating of A.pre – Daily ... (<a href="https://www.dailyprabhat.com/varahas-community-led-biochar-project-achieves-a-bezero-carbon-ex-ante-rating-of-a-pre/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-13:</strong> Varaha Climate AG: Agnisparsh, our community-led biochar project in Western India, has been ... (<a href="https://www.linkedin.com/company/meta-carbontech/#post-9e7ad31fd479" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-13:</strong> Varaha: Agnisparsh, our community-led biochar project in Western India, has been assigned a BeZero ... (<a href="https://www.linkedin.com/company/varaha-carbontech/#post-2ca58854f2ab" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-12:</strong> Varaha’s distributed open-kiln biochar project, Agnisparsh, registered with Rainbow has received an ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7526374404335947776/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-05:</strong> Deal reported between Microsoft and Varaha (<a href="https://www.datacenterdynamics.com/en/news/microsoft-to-purchase-100000-tons-of-carbon-removal-credits-from-indian-biochar-firm-varaha" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-03:</strong> Deal reported between GSK and Varaha (<a href="https://carboncredits.com/gsk-varaha-carbon-removal-regenerative-farming-india" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-06:</strong> Project Finance Manager at Varaha in Gurgaon, Haryana | Dreamwork (<a href="https://www.dreamworkhq.com/job/eb89b039-ae3e-4640-8712-0cd11a87486b" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-06:</strong> Manager/Senior Manager - Business Development, Biochar at Varaha in Gurgaon, Haryana | ... (<a href="https://www.dreamworkhq.com/job/f62d17b4-4cf9-4190-81e8-1537054e7462" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-22:</strong> GSK Signs 8-Year Carbon Removal Deal With Varaha to Scale Regenerative Farming in India (<a href="https://carboncredits.com/gsk-varaha-carbon-removal-regenerative-farming-india/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-15:</strong> GSK Signs Carbon Removal Deal with Varaha | ESG News.earth (<a href="https://www.esgnews.earth/latest-news/gsk-signs-carbon-removal-deal-with-varaha/21927.html?doing_wp_cron=1789457570.1009469032287597656250" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-11:</strong> GSK Signs 500,000-Tonne Carbon Removal Deal with Varaha - ESG Today (<a href="https://www.esgtoday.com/gsk-signs-500000-tonne-carbon-removal-deal-with-varaha/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-04:</strong> Varaha Climate AG: Google . PayPal . Airbnb . And now, Varaha has been named a 2026 Technology ... (<a href="https://www.linkedin.com/company/meta-carbontech/#post-ab2dc39d21c7" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-22:</strong> Supercritical Partners With Varaha To Bring Distributed Biochar Credits To Market (<a href="https://carbonherald.com/supercritical-partners-with-varaha-to-bring-distributed-biochar-credits-to-market/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-18:</strong> Varaha &amp; SAF Bangladesh Mark The Country’s First Agroforestry Credits Issued Under Verra’s ... (<a href="https://carbonherald.com/varaha-saf-bangladesh-mark-the-countrys-first-agroforestry-credits-issued-under-verras-verified-carbon-standard/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

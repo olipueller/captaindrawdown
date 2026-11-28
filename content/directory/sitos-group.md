@@ -5,7 +5,7 @@ type: "directory"
 description: "Slow-pyrolysis biochar production using agricultural residues (almond shells, vineyard waste) for soil application and CDR credits."
 url: "/directory/sitos-group/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Sitos Group: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.sitos.earth/"
@@ -22,9 +22,9 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.sitos.earth/" target="_blank" rel="noopener">https://www.sitos.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sitos-group/" target="_blank" rel="noopener">sitos-group</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 2 open roles on the cdrjobs board on 2026-11-28 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>2 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Isometric</td></tr>
 </table>
 
@@ -46,24 +46,20 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.sitos.earth/))
-- **2026-11-19** — News: Sitos Group: A major milestone for the Sitos–Treehouse biochar project! The Sitos–Treehouse... ([source](https://www.linkedin.com/company/sitos-group/#post-05d668f9f921))
-- **2026-11-02** — News: Applied Gaia: Biochar is a shovel-ready climate solution, but regulatory frameworks were built for… ([source](https://www.linkedin.com/company/appliedgaia-corporation/#post-b467342fc1b5))
-- **2026-10-20** — News: Treehouse California Almonds Partners with Sitos Group to Launch State-of-the-Art Slow Pyrolysis… ([source](https://perishablenews.com/produce/treehouse-california-almonds-partners-with-sitos-group-to-launch-state-of-the-art-slow-pyrolysis-biochar-facility/))
-- **2026-10-19** — News: Sitos Group: Almond shells are being converted into biochar at a new commercial facility in Delano, ([source](https://www.linkedin.com/company/sitos-group/#post-758e6a72039c))
-- **2026-09-15** — Status Likely Dead → Active ([source](https://www.treehousealmonds.com/blog/treehouse-california-almonds-partners-with-sitos-group/))
-- **2026-09-05** — News: US Biochar Coalition (USBC): Commercial-scale biochar production at Sitos Group is almost here! ([source](https://www.linkedin.com/company/u-s-biochar-coalition/#post-df68429b7d0f))
-- **2026-08-27** — News: US Biochar Initiative: Earlier this month, the USDA Forest Service awarded $105.5 million in Wood… ([source](https://www.linkedin.com/company/us-biochar-initiative/#post-adb18dc920e2))
-- **2026-08-21** — News: Sitos Group: Commercial-scale biochar production at Sitos Group is almost here! After more than ([source](https://www.linkedin.com/company/sitos-group/#post-df68429b7d0f))
-- **2026-07-15** — Status Suspect → Likely Dead ([source](https://www.treehousealmonds.com/blog/treehouse-california-almonds-partners-with-sitos-group/))
-- **2026-06-15** — Status Active → Suspect ([source](https://www.treehousealmonds.com/blog/treehouse-california-almonds-partners-with-sitos-group/))
-- **2026-05-01** — Status Suspect → Active ([source](https://www.treehousealmonds.com/blog/treehouse-california-almonds-partners-with-sitos-group/))
-- **2026-05-01** — Status Active → Suspect ([source](https://www.treehousealmonds.com/blog/treehouse-california-almonds-partners-with-sitos-group/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.montereycountynow.com/blogs/news_blog/pilot-biochar-program-ends-its-run-at-regen-monterey-as-company-moves-forward-with-commercial/article_5f1b60d2-9365-4939-9cd6-832094bc1fa8.html))
-- **2026-04-19** — Status Active → Suspect ([source](https://www.treehousealmonds.com/blog/treehouse-california-almonds-partners-with-sitos-group/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.sitos.earth/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.sitos.earth/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.sitos.earth/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.sitos.earth/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-19:** Sitos Group: A major milestone for the Sitos–Treehouse biochar project! The Sitos–Treehouse ... ([source](https://www.linkedin.com/company/sitos-group/#post-05d668f9f921))
+- **2026-10-20:** Treehouse California Almonds Partners with Sitos Group to Launch State-of-the-Art Slow Pyrolysis ... ([source](https://perishablenews.com/produce/treehouse-california-almonds-partners-with-sitos-group-to-launch-state-of-the-art-slow-pyrolysis-biochar-facility/))
+- **2026-10-19:** Sitos Group: Almond shells are being converted into biochar at a new commercial facility in ... ([source](https://www.linkedin.com/company/sitos-group/#post-758e6a72039c))
+- **2026-09-05:** US Biochar Coalition (USBC): Commercial-scale biochar production at Sitos Group is almost here! ([source](https://www.linkedin.com/company/u-s-biochar-coalition/#post-df68429b7d0f))
+- **2026-08-21:** Sitos Group: Commercial-scale biochar production at Sitos Group is almost here! After more ... ([source](https://www.linkedin.com/company/sitos-group/#post-df68429b7d0f))
 
 ---
 

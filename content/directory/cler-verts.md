@@ -5,7 +5,7 @@ type: "directory"
 description: "Operates a pyrolysis unit (installed 2024) that converts woody residues into CHARD'OCC biochar, sold as soil amendment alongside the company's compost, methanization, and biomass activities."
 url: "/directory/cler-verts/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Cler-Verts: biochar as a side business, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.cler-verts.fr"
@@ -22,8 +22,8 @@ company_country: "France"
   <tr><th>Website</th><td><a href="https://www.cler-verts.fr" target="_blank" rel="noopener">https://www.cler-verts.fr</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cler-verts/" target="_blank" rel="noopener">cler-verts</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-14)</small><br><small>Rests on a public mention on 2026-08-14. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
@@ -36,19 +36,19 @@ CLER VERTS is an organic waste valorization group established in Occitanie, Fran
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.cler-verts.fr))
-- **2026-08-15** — Status Suspect → Active ([source](https://lesjourneesterritoriales.fr/portfolio/cler-verts-terre-dantan/))
-- **2026-08-14** — News: Cler-Verts: Une nouvelle avancée pour notre filière biochar ! Notre unité de production de… ([source](https://www.linkedin.com/company/cler-verts/#post-78924112fe52))
-- **2026-08-07** — News: Cler-Verts: ð£ðð§ð ð§ð ̈ð®ð ̄ðð¥ð¥ð ðð ̄ðð§ððÌð… ([source](https://www.linkedin.com/company/cler-verts/#post-59cdd4500e4f))
-- **2026-07-31** — News: Cler-Verts: ðï ̧ ðð§ð ð§ð ̈ð®ð ̄ðð¥ð¥ð ðð ̄ðð§ððÌð… ([source](https://www.linkedin.com/company/cler-verts/#post-c30dbcab7b30))
-- **2026-06-15** — Status Active → Suspect ([source](https://lesjourneesterritoriales.fr/portfolio/cler-verts-terre-dantan/))
-- **2026-05-01** — Status Suspect → Active ([source](https://lesjourneesterritoriales.fr/portfolio/cler-verts-terre-dantan/))
-- **2026-05-01** — Status Active → Suspect ([source](https://lesjourneesterritoriales.fr/portfolio/cler-verts-terre-dantan/))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.cler-verts.fr/))
-- **2026-04-19** — Status Active → Suspect ([source](https://lesjourneesterritoriales.fr/portfolio/cler-verts-terre-dantan/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.cler-verts.fr/actualites-liste/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.cler-verts.fr/actualites-liste/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.cler-verts.fr))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.cler-verts.fr/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.cler-verts.fr/actualites-liste/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-14:** Cler-Verts: Une nouvelle avancée pour notre filière biochar ! Notre unité de production de ... ([source](https://www.linkedin.com/company/cler-verts/#post-78924112fe52))
+- **2026-08-07:** Cler-Verts: Une nouvelle avancée p ([source](https://www.linkedin.com/company/cler-verts/#post-59cdd4500e4f))
+- **2026-07-31:** Cler-Verts: Une nouvelle avancée ([source](https://www.linkedin.com/company/cler-verts/#post-c30dbcab7b30))
 
 ---
 

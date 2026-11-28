@@ -1,0 +1,49 @@
+---
+title: "Växjö Energi"
+layout: "single"
+type: "directory"
+description: "Post-combustion CO2 capture (hot potassium carbonate / HPC) at a biomass-fired combined heat and power plant, with liquefaction, rail-plus-ship transport, and geological storage under the North Sea."
+url: "/directory/vaxjo-energi/"
+pathway: "BECCS"
+liveliness: "Active"
+seo_title: "Växjö Energi: BECCS as a side business, Sweden | Captain Drawdown"
+lastmod: "2026-11-28"
+company_url: "https://www.veab.se/"
+company_linkedin: "https://www.linkedin.com/company/vaxjo-energi-ab/"
+company_country: "Sweden"
+aliases: ["/directory/växjö-energi/"]
+---
+
+
+<table class="company-facts">
+  <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
+  <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
+  <tr><th>Country</th><td>Sweden</td></tr>
+  <tr><th>Website</th><td><a href="https://www.veab.se/" target="_blank" rel="noopener">https://www.veab.se/</a></td></tr>
+  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/vaxjo-energi-ab/" target="_blank" rel="noopener">vaxjo-energi-ab</a></td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-02-10)</small><br><small>Rests on news about the company of 2026-02-10. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
+</table>
+
+## About
+
+Växjö Energi AB (VEAB) is a Swedish municipal energy utility owned by Växjö municipality, providing district heating, district cooling, electricity, and (via subsidiary Wexnet) broadband. It operates the fully biomass-fueled Sandviksverket CHP plant and is developing a BECCS facility (the POSCLIMB project) with Sumitomo SHI FW using hot potassium carbonate capture technology, targeting ~200,000 t CO2/yr starting 2028 with storage in the North Sea.
+
+![Växjö Energi website](/screenshots/vaxjo-energi.png)
+
+
+
+## History
+
+### The entry
+
+- **2026-11-28:** Method set to Biomass power and heat with CCS ([source](https://www.veab.se/))
+- **2026-04-19:** Now listed as side business ([source](https://www.veab.se/en/about/investments-and-projects/beccs/))
+- **2026-04-18:** Classified as BECCS, supplier ([source](https://www.veab.se/en/about/investments-and-projects/beccs/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+---
+
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

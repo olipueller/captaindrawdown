@@ -2,10 +2,10 @@
 title: "TerraNova Energy"
 layout: "single"
 type: "directory"
-description: "Licenses HTC \"wet pyrolysis\" technology that carbonizes dewatered sewage sludge and biowaste at ~180–200°C and 20+ bar into lignite-like hydrochar, storing >90% of feedstock carbon in a form claimed…"
+description: "Licenses HTC \"wet pyrolysis\" technology that carbonizes dewatered sewage sludge and biowaste at ~180–200°C and 20+ bar into lignite-like hydrochar, storing >90% of feedstock carbon in a form claimed to be stable for centuries."
 url: "/directory/terranova-energy/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "TerraNova Energy: biochar equipment and inputs, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.terranova-energy.com/"
@@ -19,13 +19,13 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonisation plants and kilns for biochar producers.</small></td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonization plants and kilns for biochar producers.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.terranova-energy.com/" target="_blank" rel="noopener">https://www.terranova-energy.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/terranova-energy/" target="_blank" rel="noopener">terranova-energy</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-31)</small><br><small>Rests on a public mention on 2026-08-31. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 
 ## About
@@ -38,21 +38,19 @@ TerraNova Energy is a Düsseldorf-based technology provider and licensor that bu
 
 ## History
 
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
-- **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.terranova-energy.com/))
-- **2026-08-31** — News: TerraNova Energy: TerraNovaÂ®ultra HTC plant receives Japanese JS certification ð for sewage… ([source](https://www.linkedin.com/company/terranova-energy/#post-bdce17702e6c))
-- **2026-08-31** — News: TerraNova Energy: Sewage sludge reaches End-of-Waste status in Poland after TerraNovaÂ®ultra… ([source](https://www.linkedin.com/company/terranova-energy/#post-1ef75b2fa217))
-- **2026-08-16** — News: TerraNova Energy: How can we transform the waste from one of the world's largest landfills - from… ([source](https://www.linkedin.com/company/terranova-energy/#post-8f5068c9dabf))
-- **2026-08-15** — Status Suspect → Active ([source](https://www.terranova-energy.com/en/applications/))
-- **2026-08-01** — News: TerraNova Energy: Sewage sludge reaches End-of-Waste status in Poland after TerraNova®ultra process ([source](https://www.linkedin.com/company/terranova-energy/#post-e348192c7e07))
-- **2026-07-25** — News: TerraNova Energy: TerraNova®ultra HTC plant receives Japanese JS certification for sewage sludge… ([source](https://www.linkedin.com/company/terranova-energy/#post-6ab96cc860f8))
-- **2026-05-11** — Status Moderate → Suspect ([source](https://www.terranova-energy.com/en/applications/))
-- **2026-05-01** — Status Active → Moderate ([source](https://www.terranova-energy.com/en/applications/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.terranova-energy.com/en/applications/))
-- **2026-04-19** — Status Active → Moderate ([source](https://www.terranova-energy.com/en/applications/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.terranova-energy.com/en/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.terranova-energy.com/en/applications/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Pyrolysis equipment)
+- **2026-11-28:** Method set to Pyrolysis equipment ([source](https://www.terranova-energy.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.terranova-energy.com/en/applications/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-31:** TerraNova Energy: TerraNova®ultra HTC plant receives Japanese JS certification for sewage ... ([source](https://www.linkedin.com/company/terranova-energy/#post-bdce17702e6c))
+- **2026-08-31:** TerraNova Energy: Sewage sludge reaches End-of-Waste status in Poland after TerraNova®ultra ... ([source](https://www.linkedin.com/company/terranova-energy/#post-1ef75b2fa217))
+- **2026-08-16:** TerraNova Energy: How can we transform the waste from one of the world's largest landfills - from ... ([source](https://www.linkedin.com/company/terranova-energy/#post-8f5068c9dabf))
 
 ---
 

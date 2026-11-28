@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolyzes agricultural residues into biochar in a self-sustaining reactor that uses syngas for heat/power, producing biochar for soil amendment and carbon removal."
 url: "/directory/tapovanam-organic-farming-systems/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Tapovanam Organic Farming Systems: biochar as a side business, India | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.tapovanam.earth/"
@@ -22,8 +22,8 @@ company_country: "India"
   <tr><th>Website</th><td><a href="https://www.tapovanam.earth/" target="_blank" rel="noopener">https://www.tapovanam.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/tapovanam-organic-farming-systems-sustainable-business-regenerative-agriculture/" target="_blank" rel="noopener">tapovanam-organic-farming-systems-sustainable-business-regenerative-agriculture</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-07)</small><br><small>Rests on a public mention on 2026-09-07. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
@@ -36,20 +36,21 @@ Tapovanam is a Bangalore-based regenerative agriculture company founded in 2021,
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.tapovanam.earth/))
-- **2026-11-28** — Method set to Biochar production ([source](https://www.tapovanam.earth/))
-- **2026-09-07** — News: Tapovanam Organic Farming Systems: Tapovanam Biochar —a supplier transforming agricultural residues ([source](https://www.linkedin.com/company/tapovanam-organic-farming-systems-sustainable-business-regenerative-agriculture/#post-c210db083d07))
-- **2026-09-07** — News: Tapovanam Organic Farming Systems: Announcing Cohort 2 of our India CDR Startup #Accelerator… ([source](https://www.linkedin.com/company/tapovanam-organic-farming-systems-sustainable-business-regenerative-agriculture/#post-965deb7d47d8))
-- **2026-05-01** — Status Moderate → Active
-- **2026-04-19** — Classified as Biochar, side business, 🟡 Moderate ([source](https://www.tapovanam.earth/))
-- **2026-04-19** — Merged a duplicate entry: Tapovanam
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.tapovanam.earth/about))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.tapovanam.earth/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
-- **2026-04-19** — Status Moderate → Active
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.tapovanam.earth/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.tapovanam.earth/))
+- **2026-11-28:** Method set to Biochar production ([source](https://www.tapovanam.earth/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.tapovanam.earth/))
+- **2026-04-19:** Merged with a duplicate entry: Tapovanam
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.tapovanam.earth/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-09-07:** Tapovanam Organic Farming Systems: Tapovanam Biochar , a supplier transforming agricultural ... ([source](https://www.linkedin.com/company/tapovanam-organic-farming-systems-sustainable-business-regenerative-agriculture/#post-c210db083d07))
+- **2026-09-07:** Tapovanam Organic Farming Systems: Announcing Cohort 2 of our India CDR Startup #Accelerator ... ([source](https://www.linkedin.com/company/tapovanam-organic-farming-systems-sustainable-business-regenerative-agriculture/#post-965deb7d47d8))
 
 ---
 

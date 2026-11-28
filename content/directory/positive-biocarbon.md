@@ -2,10 +2,10 @@
 title: "Positive Biocarbon"
 layout: "single"
 type: "directory"
-description: "Manufactures and distributes FSC-accredited biochar from virgin waste-stream biomass (including invasive species clearance), graded 0–20mm, for agriculture, horticulture and industrial use."
+description: "Positive BioCarbon is a UK biochar brand that supplies FSC-accredited biochar from waste-stream biomass for agriculture, horticulture and industry."
 url: "/directory/positive-biocarbon/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Positive Biocarbon: biochar as a side business, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://positivebiocarbon.com/gb/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/rectella-international-ltd-p
 company_country: "United Kingdom"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Biochar that ends up in soil or long-lived materials counts as carbon removal here. The parent company's barbecue charcoal is burned and does not count, and neither does any industrial use where the char is burned.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -22,13 +24,13 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://positivebiocarbon.com/gb/" target="_blank" rel="noopener">https://positivebiocarbon.com/gb/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/rectella-international-ltd-positive-biocarbon/" target="_blank" rel="noopener">rectella-international-ltd-positive-biocarbon</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Positive BioCarbon is a biochar brand launched in 2021 by Rectella International Ltd, a Burnley-based family-owned manufacturer best known for the Bar-Be-Quick instant barbecue and lumpwood charcoal brand and historic textile/curtain production. The Positive BioCarbon line supplies FSC-accredited biochar (0–20mm grades) derived from virgin waste-stream biomass for agriculture, horticulture and industrial customers, but represents a small adjacent product line rather than the parent's main business.
+Positive BioCarbon is a biochar brand of Rectella International Ltd, a family-owned manufacturer based in Burnley, England, that is known for the Bar-Be-Quick barbecue and lumpwood charcoal brand. Launched in 2021, Positive BioCarbon supplies FSC-accredited biochar made from virgin waste-stream biomass in grades from 0 to 20 mm. Its customers are in agriculture, horticulture and industry.
 
 ![Positive Biocarbon website](/screenshots/positive-biocarbon.png)
 
@@ -36,15 +38,13 @@ Positive BioCarbon is a biochar brand launched in 2021 by Rectella International
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The…
-- **2026-11-28** — Method set to Biochar production ([source](https://positivebiocarbon.com/gb/))
-- **2026-09-15** — Status Active → Likely Dead ([source](https://positivebiocarbon.com/gb/))
-- **2026-05-01** — Status Moderate → Active ([source](https://positivebiocarbon.com/gb/))
-- **2026-04-19** — Classified as Biochar, side business, 🟡 Moderate ([source](https://positivebiocarbon.com/gb/))
-- **2026-04-19** — Status Moderate → Active ([source](https://positivebiocarbon.com/gb/))
-- **2026-04-19** — Classified as Biochar, division, 🟡 Moderate ([source](https://positivebiocarbon.com/gb/))
-- **2026-04-19** — Classified as Biochar, division, 🟡 Moderate ([source](https://positivebiocarbon.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://positivebiocarbon.com/gb/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://positivebiocarbon.com/gb/))
+- **2026-04-19:** Classified as Biochar, division of a larger company ([source](https://positivebiocarbon.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

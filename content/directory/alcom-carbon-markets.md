@@ -5,7 +5,7 @@ type: "directory"
 description: "Operates rice-husk pyrolysis/gasification plants in the Philippines producing biochar (plus heat and syngas) and issues Puro.earth-certified CDR credits."
 url: "/directory/alcom-carbon-markets/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Alcom Carbon Markets: biochar company, Singapore | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://alcomcm.com"
@@ -20,7 +20,7 @@ company_country: "Singapore"
   <tr><th>Country</th><td>Singapore</td></tr>
   <tr><th>Website</th><td><a href="https://alcomcm.com" target="_blank" rel="noopener">https://alcomcm.com</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-20)</small><br><small>Rests on a public mention on 2026-11-20 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2027-06-09)</small></td></tr>
 </table>
 
@@ -45,22 +45,22 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: a carbon registry lists the company
-- **2026-11-28** — LinkedIn link removed: it led to the page of its parent Alcom; the size class read from it is removed with it
-- **2026-11-28** — Method set to Biochar production ([source](https://alcomcm.com))
-- **2026-11-20** — News: Alcom Carbon Markets: Fertilizers support the hands that feed the world. The next step is making... ([source](https://www.linkedin.com/company/alcom-pte-ltd/#post-0aa69f489b73))
-- **2026-10-12** — News: Alcom Carbon Markets: On 3 October 2026, Alcom inaugurated VitaNim, the Philippines' first… ([source](https://www.linkedin.com/company/alcom-pte-ltd/#post-f12cc4be3039))
-- **2026-09-06** — News: Alcom Carbon Markets: 1,100+ tonnes of CO2 permanently removed. Every tonne started as rice husk.… ([source](https://www.linkedin.com/company/alcom-pte-ltd/#post-60a3eb69c3a4))
-- **2026-05-01** — Status Moderate → Active
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://alcomcm.com/project/nuevachar/))
-- **2026-04-19** — Merged a duplicate entry: Alcom
-- **2026-04-19** — Status Active → Moderate ([source](https://cleantechnica.com/2026/02/09/altitude-partners-with-alcom-for-360-000t-carbon-removals/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.alcomsg.com/carbon-removal))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://alcomcm.com/about/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: a carbon registry lists the company
+- **2026-11-28:** LinkedIn link removed: it led to the page of its parent Alcom; the size class read from it is removed with it
+- **2026-11-28:** Method set to Biochar production ([source](https://alcomcm.com))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Alcom
+- **2026-04-19:** Website address added
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.alcomsg.com/carbon-removal))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-20:** Alcom Carbon Markets: Fertilizers support the hands that feed the world. The next step is making ... ([source](https://www.linkedin.com/company/alcom-pte-ltd/#post-0aa69f489b73))
+- **2026-10-12:** Alcom Carbon Markets: On 3 October 2026, Alcom inaugurated VitaNim, the Philippines' first ... ([source](https://www.linkedin.com/company/alcom-pte-ltd/#post-f12cc4be3039))
+- **2026-09-06:** Alcom Carbon Markets: 1,100+ tonnes of CO2 permanently removed. Every tonne started as rice husk. ... ([source](https://www.linkedin.com/company/alcom-pte-ltd/#post-60a3eb69c3a4))
 
 ---
 

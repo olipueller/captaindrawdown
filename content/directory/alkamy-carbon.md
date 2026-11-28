@@ -2,10 +2,10 @@
 title: "Alkamy Carbon"
 layout: "single"
 type: "directory"
-description: "Adds alkalinity at existing wastewater treatment plants so biogenic CO2 is converted to dissolved bicarbonates, which are discharged to the ocean for durable storage (wastewater-based ocean…"
+description: "Adds alkalinity at existing wastewater treatment plants so biogenic CO2 is converted to dissolved bicarbonates, which are discharged to the ocean for durable storage (wastewater-based ocean alkalinity enhancement)."
 url: "/directory/alkamy-carbon/"
 pathway: "Enhanced Weathering"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Alkamy Carbon: enhanced weathering company, India | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://alkamycarbon.com"
@@ -21,7 +21,7 @@ company_country: "India"
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://alkamycarbon.com" target="_blank" rel="noopener">https://alkamycarbon.com</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -34,12 +34,15 @@ Alkamy Carbon is an early-stage startup in the Mumbai Metropolitan Region, found
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://alkamycarbon.com))
-- **2026-11-28** — Pathway changed from Ocean CDR to Enhanced Weathering; Method set to Wastewater alkalinity enhancement ([source](https://alkamycarbon.com))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://carbonherald.com/milkywire-completes-eight-new-durable-cdr-pre-purchases-backed-by-salesforce/))
-- **2026-11-16** — Classified as Enhanced Weathering, supplier, 🟡 Moderate
-- **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/milkywire/))
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://alkamycarbon.com))
+- **2026-11-28:** Pathway changed from Ocean CDR to Enhanced Weathering; Method set to Wastewater alkalinity enhancement ([source](https://alkamycarbon.com))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Pathway changed from Enhanced Weathering to Ocean CDR ([source](https://carbonherald.com/milkywire-completes-eight-new-durable-cdr-pre-purchases-backed-by-salesforce/))
+- **2026-11-16:** Pathway changed from Ocean CDR to Enhanced Weathering
+- **2026-11-16:** Classified as Ocean CDR, supplier ([source](https://carbonherald.com/milkywire-completes-eight-new-durable-cdr-pre-purchases-backed-by-salesforce/))
+- **2026-11-16:** Added to the directory ([source](https://www.linkedin.com/company/milkywire/))
 
 ---
 

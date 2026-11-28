@@ -2,10 +2,10 @@
 title: "Adaptavate"
 layout: "single"
 type: "directory"
-description: "Manufactures carbon-negative wallboard by combining ligno-cellulosic agricultural waste and biochar with calcium carbonate minerals that cure by absorbing CO2, permanently storing biogenic carbon in…"
+description: "Manufactures carbon-negative wallboard by combining ligno-cellulosic agricultural waste and biochar with calcium carbonate minerals that cure by absorbing CO2, permanently storing biogenic carbon in long-lived building products."
 url: "/directory/adaptavate/"
 pathway: "Mineralization"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Adaptavate: mineralization company, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://adaptavate.com/"
@@ -23,9 +23,9 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://adaptavate.com/" target="_blank" rel="noopener">https://adaptavate.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/adaptavate-limited/" target="_blank" rel="noopener">adaptavate-limited</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 4 open roles on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>4 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -38,12 +38,15 @@ Bristol, UK-based construction materials company developing Breathaboard, a carb
 
 ## History
 
-- **2026-11-28** — Method set to CO2 in concrete and building materials ([source](https://adaptavate.com/))
-- **2026-07-24** — News: Adaptavate: What does it take to bring material innovation into mainstream use? Performance… ([source](https://www.linkedin.com/company/adaptavate-limited/#post-fe36166c6f2a))
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://adaptavate.com/news/adaptavate-secures-2-7-million-in-a-pre-series-a-round-to-accelerate-global-scale-up-of-low-carbon-construction-technology))
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://adaptavate.com/technology))
-- **2026-04-18** — Classified as Mineralization, supplier, 🟢 Active ([source](https://adaptavate.com/technology))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to CO2 in concrete and building materials ([source](https://adaptavate.com/))
+- **2026-04-18:** Classified as Mineralization, supplier ([source](https://adaptavate.com/technology))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-07-24:** Adaptavate: What does it take to bring material innovation into mainstream use? Performance ... ([source](https://www.linkedin.com/company/adaptavate-limited/#post-fe36166c6f2a))
 
 ---
 

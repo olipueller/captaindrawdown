@@ -5,7 +5,7 @@ type: "directory"
 description: "Buries unmerchantable waste woody biomass (wildfire-mitigation residues) in engineered cold, dry, anaerobic underground vaults with in-situ sensor-based MRV."
 url: "/directory/woodcache/"
 pathway: "Biomass Burial"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Woodcache: biomass burial company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.woodcache.org/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.woodcache.org/" target="_blank" rel="noopener">https://www.woodcache.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/wood-cache-pbc/" target="_blank" rel="noopener">wood-cache-pbc</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2029-09-14 (registry read 2026-11-16). <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2029-09-14)</small></td></tr>
 </table>
 
@@ -45,17 +45,14 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biomass burial on land ([source](https://www.woodcache.org/))
-- **2026-05-11** — Status Suspect → Active ([source](https://www.woodcache.org/blog))
-- **2026-05-01** — Status Active → Suspect ([source](https://www.woodcache.org/blog))
-- **2026-04-19** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://www.woodcache.org/))
-- **2026-04-19** — Merged a duplicate entry: Woodcache PBC
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Status Active → Suspect ([source](https://www.woodcache.org/blog))
-- **2026-04-18** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://www.woodcache.org/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biomass burial on land ([source](https://www.woodcache.org/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Woodcache PBC
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as Biomass Burial, supplier ([source](https://www.woodcache.org/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

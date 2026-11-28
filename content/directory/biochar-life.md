@@ -5,7 +5,7 @@ type: "directory"
 description: "Trains smallholder farmers in Thailand, Kenya, Malawi, and Indonesia to convert crop residues into biochar using low-tech Kon-Tiki/Aom kilns, certified under the EBC Global Artisan C-Sink standard."
 url: "/directory/biochar-life/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Biochar Life: biochar company, Thailand | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://biochar.life/"
@@ -22,8 +22,8 @@ company_country: "Thailand"
   <tr><th>Website</th><td><a href="https://biochar.life/" target="_blank" rel="noopener">https://biochar.life/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biochar-life/" target="_blank" rel="noopener">biochar-life</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-02)</small><br><small>Rests on a public mention on 2026-11-02. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,20 +36,18 @@ Biochar Life is a Delaware Public Benefit Corporation and impact venture of the 
 
 ## History
 
-- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://biochar.life/))
-- **2026-11-02** — News: Biochar Life Updates, Team, and Funding Progress | Wefunder, Home of the Community Round ([source](https://wefunder.com/biocharlife))
-- **2026-09-04** — News: Biochar Life: [BREAKING] European Union set to create &gt;€50,000,000,000 compliance market for… ([source](https://www.linkedin.com/company/biochar-life/#post-b8b26e6485af))
-- **2026-08-15** — Status Likely Dead → Active ([source](https://carbonherald.com/biochar-life-is-helping-farmers-double-their-income-while-saving-the-planet/))
-- **2026-08-06** — News: Biochar Life: A new look for Carbon Standards. Today we're introducing our new brand – Carbon Stan ([source](https://www.linkedin.com/company/biochar-life/#post-5c4c9ed61b98))
-- **2026-07-30** — News: Biochar Life: [BREAKING] European Union set to create &gt;€50,000,000,000 compliance market for… ([source](https://www.linkedin.com/company/biochar-life/#post-8f7b6ede8056))
-- **2026-07-23** — News: Biochar Life: ð ̈[BREAKING] European Union set to create &gt;â¬50,000,000,000 compliance market… ([source](https://www.linkedin.com/company/biochar-life/#post-3383fe1a83d9))
-- **2026-06-15** — Status Active → Likely Dead ([source](https://carbonherald.com/biochar-life-is-helping-farmers-double-their-income-while-saving-the-planet/))
-- **2026-05-01** — Status Likely Dead → Active ([source](https://carbonherald.com/biochar-life-is-helping-farmers-double-their-income-while-saving-the-planet/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://carbonherald.com/biochar-life-is-helping-farmers-double-their-income-while-saving-the-planet/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://biochar.life/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://carbonherald.com/biochar-life-is-helping-farmers-double-their-income-while-saving-the-planet/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://biochar.life/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Smallholder kiln projects ([source](https://biochar.life/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://biochar.life/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-02:** Biochar Life Updates, Team, and Funding Progress / Wefunder, Home of the Community Round ([source](https://wefunder.com/biocharlife))
+- **2026-09-04:** Biochar Life: (BREAKING) European Union set to create >€50,000,000,000 compliance market for ... ([source](https://www.linkedin.com/company/biochar-life/#post-b8b26e6485af))
+- **2026-08-06:** Biochar Life: A new look for Carbon Standards. Today we're introducing our new brand – Carbon ... ([source](https://www.linkedin.com/company/biochar-life/#post-5c4c9ed61b98))
 
 ---
 

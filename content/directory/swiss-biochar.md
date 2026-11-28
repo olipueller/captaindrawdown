@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolyzes biogenic residues (wood, grape pomace, miscanthus, urban lop) at ~400-700°C to produce EBC-certified biochar for soil applications and CDR credits."
 url: "/directory/swiss-biochar/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Swiss Biochar: biochar company, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.swiss-biochar.com/"
@@ -22,9 +22,9 @@ company_country: "Switzerland"
   <tr><th>Website</th><td><a href="https://www.swiss-biochar.com/" target="_blank" rel="noopener">https://www.swiss-biochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/swissbiochar/" target="_blank" rel="noopener">swissbiochar</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-23)</small><br><small>Rests on a public mention on 2026-11-23. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/novocarbo/">Novocarbo</a><br><small>Entries that belong together (parent and subsidiary); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/novocarbo/">Novocarbo</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,18 +37,18 @@ Swiss Biochar is a Swiss producer of EBC-certified biochar and soil substrates b
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → Active. Rests on a public mention on 2026-11-23.
-- **2026-11-28** — Method set to Biochar production ([source](https://www.swiss-biochar.com/))
-- **2026-11-23** — News: Swiss Biochar Study Finds Variable Carbon Gains, Less Nitrogen ([source](https://biochartoday.com/news/agroscope-and-university-of-peradeniya-five-year-swiss-trial-finds-biochar-reduces-nitrogen-demand-per-unit-of-soil-carbon-gained/?utm_source=bluesky&utm_medium=jetpack_social))
-- **2026-11-15** — Status Active → Likely Dead ([source](https://www.swiss-biochar.com/?lang=en))
-- **2026-08-15** — Status Suspect → Active ([source](https://www.swiss-biochar.com/?lang=en))
-- **2026-08-06** — News: Isometric Issues First Swiss Biochar Certificates to Bioenergie Frauenfeld AG – Biochar Today ([source](https://biochartoday.com/news/isometric-issues-first-swiss-biochar-certificates-to-bioenergie-frauenfeld-ag/))
-- **2026-05-01** — Status Active → Suspect ([source](https://www.swiss-biochar.com/?lang=en))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.swiss-biochar.com/?lang=en))
-- **2026-04-19** — Status Active → Suspect ([source](https://www.swiss-biochar.com/?lang=en))
-- **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://novocarbo-biochar.com/de/))
-- **2026-04-18** — Classified as Biochar, division, 🟢 Active ([source](https://www.swiss-biochar.com/?lang=en))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.swiss-biochar.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as supplier ([source](https://www.swiss-biochar.com/?lang=en))
+- **2026-04-18:** Classified as Biochar, division of a larger company ([source](https://www.swiss-biochar.com/?lang=en))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-23:** Swiss Biochar Study Finds Variable Carbon Gains, Less Nitrogen ([source](https://biochartoday.com/news/agroscope-and-university-of-peradeniya-five-year-swiss-trial-finds-biochar-reduces-nitrogen-demand-per-unit-of-soil-carbon-gained/))
+- **2026-08-06:** Isometric Issues First Swiss Biochar Certificates to Bioenergie Frauenfeld AG – Biochar ... ([source](https://biochartoday.com/news/isometric-issues-first-swiss-biochar-certificates-to-bioenergie-frauenfeld-ag/))
 
 ---
 

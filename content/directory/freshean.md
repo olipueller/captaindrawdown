@@ -2,10 +2,10 @@
 title: "Freshean"
 layout: "single"
 type: "directory"
-description: "Develops a solid-sorbent DAC material using a proprietary nano-engineered \"Nano-in-Nano\" platform aimed at sharply reducing capture cost and energy intensity."
+description: "Freshean develops a patented nano-engineered solid sorbent for direct air capture of carbon dioxide."
 url: "/directory/freshean/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Freshean: direct air capture equipment and inputs, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.freshean.com/"
@@ -23,13 +23,13 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.freshean.com/" target="_blank" rel="noopener">https://www.freshean.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/freshean-corp/" target="_blank" rel="noopener">freshean-corp</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-03-03)</small><br><small>Rests on a dated post of 2026-03-03. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the DAC pathway</td></tr>
 </table>
 
 ## About
 
-Freshean Corp. is a Scottsdale, Arizona nanotechnology startup founded in 2017 by Dr. Xiwang (Michael) Qi, developing a patent-protected solid-sorbent Direct Air Capture technology based on a proprietary "Nano-in-Nano" platform. The company claims order-of-magnitude improvements in CO2 capture efficiency and cost versus incumbent DAC technologies, and was selected into the 2024 Venture For ClimateTech Cohort 4 accelerator. It remains very small (roughly one employee on record) and appears to still be at the R&D/early-pilot stage.
+Freshean is a nanotechnology company in Scottsdale, Arizona that develops a patented solid-sorbent material for direct air capture of carbon dioxide, built on its proprietary "Nano-in-Nano" platform. It also works on indoor air pollution and on ethylene removal to reduce food spoilage. Co-founder and CEO Dr. Xiwang (Michael) Qi leads the company, which develops all of its technology in-house. Freshean was selected for Cohort 4 of the Venture for ClimateTech program sponsored by the State of New York and for the first DAC Academy run by Cleantech Open and NECEC.
 
 ![Freshean website](/screenshots/freshean.png)
 
@@ -37,15 +37,13 @@ Freshean Corp. is a Scottsdale, Arizona nanotechnology startup founded in 2017 b
 
 ## History
 
-- **2026-11-28** — Status: Suspect → Active. Rests on a dated post of 2026-03-03.
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Sorbents and components)
-- **2026-11-28** — Method set to Sorbents and components ([source](https://www.freshean.com/))
-- **2026-09-15** — Status Moderate → Suspect ([source](https://fundraiseinsider.com/blog/pre-seed-startups/))
-- **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://forclimatetech.org/freshean-corp/))
-- **2026-04-19** — Status Suspect → Moderate ([source](https://fundraiseinsider.com/blog/pre-seed-startups/))
-- **2026-04-19** — Classified as DAC, supplier, 🟠 Suspect ([source](https://forclimatetech.org/freshean-corp/))
-- **2026-04-18** — Classified as DAC, supplier, 🟠 Suspect ([source](https://forclimatetech.org/freshean-corp/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Sorbents and components)
+- **2026-11-28:** Method set to Sorbents and components ([source](https://www.freshean.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Suspect → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as DAC, supplier ([source](https://forclimatetech.org/freshean-corp/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolyzes crop residue, dung, and invasive Prosopis juliflora biomass into biochar applied to degraded arid soils in Rajasthan."
 url: "/directory/nurist-biocarbon/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Nurist Biocarbon: biochar company, India | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://nuristbiocarbon.com/"
@@ -22,8 +22,8 @@ company_country: "India"
   <tr><th>Website</th><td><a href="https://nuristbiocarbon.com/" target="_blank" rel="noopener">https://nuristbiocarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nurist-biocarbon/" target="_blank" rel="noopener">nurist-biocarbon</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,13 +36,14 @@ Nurist Biocarbon Private Limited is an early-stage Indian biochar producer based
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://nuristbiocarbon.com/))
-- **2026-11-28** — Method set to Biochar production ([source](https://nuristbiocarbon.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://nuristbiocarbon.com/))
-- **2026-04-19** — Status Suspect → Moderate
-- **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://nuristbiocarbon.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://nuristbiocarbon.com/))
+- **2026-11-28:** Method set to Biochar production ([source](https://nuristbiocarbon.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://nuristbiocarbon.com/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

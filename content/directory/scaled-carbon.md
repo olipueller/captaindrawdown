@@ -2,10 +2,10 @@
 title: "Scaled Carbon"
 layout: "single"
 type: "directory"
-description: "Grinds silicate rock into sand and adds it to the ocean (oceanic enhanced weathering / OAE) with a proprietary tracer-based MRV method to quantify CO2 removal."
+description: "Scaled Carbon develops ocean alkalinity enhancement by adding ground rock to the sea, with a tracer-based method to measure the CO2 removed."
 url: "/directory/scaled-carbon/"
 pathway: "Ocean CDR"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Scaled Carbon: ocean CDR company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://scaledcarbon.com/"
@@ -23,13 +23,13 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://scaledcarbon.com/" target="_blank" rel="noopener">https://scaledcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/scaled-carbon/" target="_blank" rel="noopener">scaled-carbon</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Scaled Carbon is an early-stage US-based marine CDR developer focused on oceanic enhanced weathering (a form of ocean alkalinity enhancement) using a novel tracer-based MRV approach. The company states it is actively fundraising and working toward an in-ocean pilot, and appears to be a solo-founder-scale outfit with no registry-issued credits to date.
+Scaled Carbon is a United States company developing oceanic enhanced weathering, a form of ocean alkalinity enhancement in which rock is ground into sand and added to the ocean to speed up natural weathering and the uptake of CO2. It has developed a tracer-based method for monitoring, reporting and verification that is meant to quantify the removal and track environmental effects without adding much cost or complexity, and it offers a white paper on request. According to its website, the company is fundraising and working toward an in-ocean pilot deployment.
 
 ![Scaled Carbon website](/screenshots/scaled-carbon.png)
 
@@ -37,14 +37,12 @@ Scaled Carbon is an early-stage US-based marine CDR developer focused on oceanic
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://scaledcarbon.com/))
-- **2026-05-01** — Status Moderate → Likely Dead ([source](https://scaledcarbon.com/))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://scaledcarbon.com/))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟠 Suspect ([source](https://scaledcarbon.com/))
-- **2026-04-19** — Status Suspect → Likely Dead ([source](https://scaledcarbon.com/))
-- **2026-04-18** — Classified as Ocean CDR, supplier, 🟠 Suspect ([source](https://scaledcarbon.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Ocean alkalinity enhancement ([source](https://scaledcarbon.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Ocean CDR, supplier ([source](https://scaledcarbon.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

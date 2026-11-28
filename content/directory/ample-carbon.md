@@ -2,10 +2,10 @@
 title: "Ample Carbon"
 layout: "single"
 type: "directory"
-description: "Develops retrofits of retiring U.S. coal power plants into bioenergy-with-carbon-capture-and-storage (BECCS/BiCRS) facilities fueled by purpose-grown herbaceous crops, with the captured CO2 stored…"
+description: "Develops retrofits of retiring U.S. coal power plants into bioenergy-with-carbon-capture-and-storage (BECCS/BiCRS) facilities fueled by purpose-grown herbaceous crops, with the captured CO2 stored geologically."
 url: "/directory/ample-carbon/"
 pathway: "BECCS"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Ample Carbon: BECCS company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://amplecarbon.com/"
@@ -20,7 +20,7 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://amplecarbon.com/" target="_blank" rel="noopener">https://amplecarbon.com/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -31,14 +31,15 @@ Ample Carbon is a California-based startup founded in 2023 to turn retiring U.S.
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://amplecarbon.com/))
-- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://amplecarbon.com/))
-- **2026-11-16** — Classified as BECCS, supplier, 🟡 Moderate ([source](https://www.theadhocgroup.com/ample-carbon-lessons-learned-from-the-shifting-u-s-beccs-landscape-from-2023-2026/))
-- **2026-11-16** — Reactivated: website reachable again
-- **2026-04-19** — Deactivated: website unreachable
-- **2026-04-19** — Classified as BECCS, supplier, 🟡 Moderate ([source](https://amplecarbon.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://amplecarbon.com/))
+- **2026-11-28:** Method set to Biomass power and heat with CCS ([source](https://amplecarbon.com/))
+- **2026-11-16:** Reactivated: website answers again
+- **2026-04-19:** Deactivated: website did not answer
+- **2026-04-19:** Classified as BECCS, supplier ([source](https://amplecarbon.com/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

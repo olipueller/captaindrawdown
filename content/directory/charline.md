@@ -2,10 +2,10 @@
 title: "CharLine"
 layout: "single"
 type: "directory"
-description: "Produces EBC-certified biochar-based products (feed charcoal, manure char, plant biochar) via pyrolysis of woody residues and grain husks, using pyrolysis technology at the parent Sonnenerde…"
+description: "Produces EBC-certified biochar-based products (feed charcoal, manure char, plant biochar) via pyrolysis of woody residues and grain husks, using pyrolysis technology at the parent Sonnenerde composting site in Riedlingsdorf, Austria."
 url: "/directory/charline/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "CharLine: biochar division, Austria | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.char-line.com/"
@@ -22,9 +22,9 @@ company_country: "Austria"
   <tr><th>Website</th><td><a href="https://www.char-line.com/" target="_blank" rel="noopener">https://www.char-line.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/charlinegmbh/" target="_blank" rel="noopener">charlinegmbh</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-03-11)</small><br><small>Rests on a registry entry of 2026-03-11. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/sonnenerde/">Sonnenerde</a><br><small>Entries that belong together (parent and subsidiary); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>division of a larger company</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/sonnenerde/">Sonnenerde</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a division of a larger company</td></tr>
 </table>
 
 ## About
@@ -37,19 +37,13 @@ CharLine GmbH is an Austrian biochar-products subsidiary of composting company S
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.char-line.com/))
-- **2026-11-28** — Method set to Biochar products ([source](https://www.char-line.com/))
-- **2026-11-02** — News: Soil and crop responses to basalt, tephrite and lime amendments in a 16-month maize field trial ([source](https://cdrxiv.org/preprint/577))
-- **2026-08-15** — Status Moderate → Active ([source](registry_activity))
-- **2026-07-21** — News: Integrating experiments and models to unravel interactions between soil organic matter and enhanced ([source](https://cdrxiv.org/preprint/473))
-- **2026-06-15** — Status Active → Moderate ([source](registry_activity))
-- **2026-05-01** — Status Moderate → Active ([source](registry_activity))
-- **2026-05-01** — Status Active → Moderate ([source](registry_activity))
-- **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://www.sonnenerde.at/en/about-us/erdnews/detail/biochar-life-eu))
-- **2026-04-19** — Status Active → Moderate ([source](registry_activity))
-- **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://www.char-line.com/at-en/ueber-uns/pflanzenkohle/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.char-line.com/de-de/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.char-line.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as division of a larger company ([source](https://www.char-line.com/at-en/ueber-uns/pflanzenkohle/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.char-line.com/de-de/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

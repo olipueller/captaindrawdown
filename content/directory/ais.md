@@ -2,10 +2,10 @@
 title: "AiS"
 layout: "single"
 type: "directory"
-description: "Pyrolysis of orchard prunings, landscaping biomass and forest residues into biochar, with the heat feeding a local heating network at the Kastanienhof site."
+description: "German non-profit inclusion enterprise that runs a pyrolysis and heating plant making biochar and biochar soil products at its Kastanienhof farm."
 url: "/directory/ais/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "AiS: biochar as a side business, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://arbeit-in-selbsthilfe.de/"
@@ -22,13 +22,13 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://arbeit-in-selbsthilfe.de/" target="_blank" rel="noopener">https://arbeit-in-selbsthilfe.de/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/arbeit-in-selbsthilfe-ais-ggmbh/" target="_blank" rel="noopener">arbeit-in-selbsthilfe-ais-ggmbh</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-AiS (Arbeit in Selbsthilfe gGmbH) is a German non-profit inclusion enterprise in Mössingen/Bodelshausen whose core business is employing people with and without disabilities across agriculture, gastronomy, retail, gardening, a print shop, sewing workshop and manufactory. In 2025 it commissioned a pyrolysis and heating plant at its Kastanienhof site, operated as a "Reallabor" with the University of Tübingen, which converts orchard and landscaping biomass into biochar while heating buildings and greenhouses. Biochar is an adjacent activity layered onto the inclusion business, not the company's raison d'être.
+AiS (Arbeit in Selbsthilfe gGmbH) is a non-profit inclusion enterprise based in Mössingen and Bodelshausen, Germany, that offers work to people with and without disabilities in farming, cafés, a print shop, a sewing workshop, a manufactory, a wheelchair workshop and orchard and nature conservation. At its Kastanienhof site in Bodelshausen it runs a pyrolysis plant combined with a heating centre that turns biomass into biochar while supplying heat. The biochar is sold on its own and in garden mulch and potting soil through the farm shop at the Kastanienhof.
 
 ![AiS website](/screenshots/ais.png)
 
@@ -36,19 +36,13 @@ AiS (Arbeit in Selbsthilfe gGmbH) is a German non-profit inclusion enterprise in
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Method set to Biochar production ([source](https://arbeit-in-selbsthilfe.de/))
-- **2026-11-15** — Status Likely Dead → Active ([source](https://arbeit-in-selbsthilfe.de/))
-- **2026-10-15** — Status Active → Likely Dead ([source](https://arbeit-in-selbsthilfe.de/))
-- **2026-08-15** — Status Likely Dead → Active ([source](https://arbeit-in-selbsthilfe.de/))
-- **2026-06-15** — Status Active → Likely Dead ([source](https://arbeit-in-selbsthilfe.de/))
-- **2026-05-01** — Status Likely Dead → Active ([source](https://arbeit-in-selbsthilfe.de/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://arbeit-in-selbsthilfe.de/))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://arbeit-in-selbsthilfe.de/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://arbeit-in-selbsthilfe.de/pyrolyse-und-heizzentrale/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://arbeit-in-selbsthilfe.de/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://arbeit-in-selbsthilfe.de/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://arbeit-in-selbsthilfe.de/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://arbeit-in-selbsthilfe.de/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://arbeit-in-selbsthilfe.de/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

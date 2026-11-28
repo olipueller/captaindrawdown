@@ -2,10 +2,10 @@
 title: "Stathmos"
 layout: "single"
 type: "directory"
-description: "Develops MOF-based solid sorbent Direct Air Capture in modular container-sized \"Statbox\" units designed to capture ~1,000 tCO2/year each, with geological storage or reuse as end-points, and…"
+description: "Stathmos develops modular direct air capture units that pull CO2 and water from the air, with the CO2 going to geological storage or industrial use."
 url: "/directory/stathmos/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Stathmos: direct air capture company, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://stathmos.earth/"
@@ -22,13 +22,13 @@ company_country: "France"
   <tr><th>Website</th><td><a href="https://stathmos.earth/" target="_blank" rel="noopener">https://stathmos.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/stathmos-balance-the-climate/" target="_blank" rel="noopener">stathmos-balance-the-climate</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-02-20)</small><br><small>Rests on a registry entry of 2026-02-20. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Stathmos is a French DAC startup founded in 2023 in Le Mans by Dr. Amandine Cadiau, spun out of academic research on amine-free MOF sorbents. Its modular Statbox units aim to capture up to 1,000 tonnes of CO2 per year each, with a first module targeted for 2026 and a 2.5 Mt/year ambition by 2030.
+Stathmos is a French startup based in Le Mans that develops direct air capture using solid sorbents, which the company describes as metal-organic frameworks (MOFs). Its modular Statbox units are designed to capture up to 1,000 tonnes of CO2 a year each while also extracting water from the air for arid regions. Captured CO2 is meant either for long-term storage in geological formations to generate carbon credits or for sale as a raw material for industry. The company aims to capture 2.5 million tonnes of CO2 a year by 2030, according to its website.
 
 ![Stathmos website](/screenshots/stathmos.png)
 
@@ -36,14 +36,12 @@ Stathmos is a French DAC startup founded in 2023 in Le Mans by Dr. Amandine Cadi
 
 ## History
 
-- **2026-11-28** — Status: Suspect → Active. Rests on a registry entry of 2026-02-20.
-- **2026-11-28** — Method set to Solid sorbent ([source](https://stathmos.earth/))
-- **2026-09-15** — Status Moderate → Suspect ([source](https://tracxn.com/d/companies/stathmos/__wuTY1uaXRBSwNi_qZvZFpDTqy4NtXGRpMmDA))
-- **2026-05-01** — Status Active → Moderate ([source](https://tracxn.com/d/companies/stathmos/__wuTY1uaXRBSwNi_qZvZFpDTqy4NtXGRpMmDA))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://stathmos.earth/))
-- **2026-04-19** — Status Active → Moderate ([source](https://tracxn.com/d/companies/stathmos/__wuTY1uaXRBSwNi_qZvZFpDTqy4NtXGRpMmDA))
-- **2026-04-18** — Classified as DAC, supplier, 🟢 Active ([source](https://stathmos.earth/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Solid sorbent ([source](https://stathmos.earth/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Suspect → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as DAC, supplier ([source](https://stathmos.earth/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

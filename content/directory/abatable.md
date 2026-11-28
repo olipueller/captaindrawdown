@@ -2,10 +2,10 @@
 title: "Abatable"
 layout: "single"
 type: "directory"
-description: "Procurement and market intelligence platform for the voluntary carbon market — RFP/RFQ tooling, pricing benchmarks across 10,000+ projects, portfolio monitoring, and advisory for corporate buyers."
+description: "Abatable runs carbon credit procurement, market intelligence and advisory for corporate buyers, including requests for proposals for carbon removal credits."
 url: "/directory/abatable/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Abatable: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.abatable.com/"
@@ -22,13 +22,13 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://www.abatable.com/" target="_blank" rel="noopener">https://www.abatable.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/abatable/" target="_blank" rel="noopener">abatable</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-09)</small><br><small>Rests on a post dated 2026-11-09 on its website and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
 
-Abatable is a London-based carbon intelligence and procurement platform for the voluntary carbon market, providing RFP/RFQ tooling, pricing benchmarks across 10,000+ projects, and advisory services to corporate buyers. It is not a physical CDR supplier; it sits in the ecosystem as a broker/marketplace/intelligence provider spanning the VCM including engineered removals. Abatable has supported more than 200 corporate buyers on their carbon credit journeys, sourcing over one billion tonnes of CO2 and transacting 55 million tonnes of high-quality carbon credits.
+Abatable is a UK-based procurement, market intelligence and advisory platform for environmental markets, including the voluntary carbon market and CORSIA. It runs structured requests for proposals for corporate buyers across a network of more than 5,000 project developers, and it offers price benchmarks, due diligence and portfolio monitoring. It does not hold inventory or take positions in projects. The company reports 55 million tonnes of credits transacted and more than 200 companies supported, names Howden, Autotrader and A.P. Moller Capital as clients, and in August 2026 ran a carbon removal RFP with VodafoneThree seeking 24,000 tonnes of UK technology-based and nature-based removals.
 
 ![Abatable website](/screenshots/abatable.png)
 
@@ -36,27 +36,23 @@ Abatable is a London-based carbon intelligence and procurement platform for the 
 
 ## History
 
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.abatable.com/))
-- **2026-11-07** — News: Abatable: Total retirements in the voluntary carbon market have held at around 180mn tonnes a year... ([source](https://www.linkedin.com/company/abatable/#post-fec846b3fe5e))
-- **2026-10-01** — News: Abatable: The EU's Empowering Consumers for the Green Transition Directive came into force over… ([source](https://www.linkedin.com/company/abatable/#post-7381730c31e5))
-- **2026-09-21** — News: The carbon credits debate is finally shifting from 'whether' to invest to 'how' | BusinessGreen… ([source](https://www.businessgreen.com/opinion/4535998/carbon-credits-debate-finally-shifting-invest))
-- **2026-09-18** — News: Google inks its 'largest ever' carbon and methane removal deal | BusinessGreen News ([source](https://www.businessgreen.com/news/4535889/google-inks-largest-carbon-methane-removal-deal))
-- **2026-08-30** — News: Ground Up: ð° This week key developments in durable CDR, as Google launched a $6M R&amp;D funding ([source](https://www.linkedin.com/company/ground-up-in/#post-ad9e2d1f2f43))
-- **2026-08-30** — News: Accend AS: Proud to have supported Brodie Biomass along this journey, from early feasibility… ([source](https://www.linkedin.com/company/accend-conusulting/#post-2b823706ecf9))
-- **2026-08-27** — News: Carbon Business Council: New open calls for carbon removal are currently accepting applications.… ([source](https://www.linkedin.com/company/carbonbusinesscouncil/#post-7cc8111b5ce2))
-- **2026-08-15** — News: VodafoneThree Partners with Abatable to Launch Carbon Removal RFP Sourcing 24,000 Tonnes &#8211… ([source](https://biochartoday.com/news/vodafonethree-partners-with-abatable-to-launch-carbon-removal-rfp-sourcing-24000-tonnes/))
-- **2026-08-15** — News: Ground Up: This week key developments in durable CDR, as Google launched a $6M R&amp;D funding… ([source](https://www.linkedin.com/company/ground-up-in/#post-0640bb086bc2))
-- **2026-08-13** — News: In A New RFP, VodafoneThree Is Seeking UK Tech And Nature-Based Removals Via Abatable ([source](https://carbonherald.com/in-a-new-rfp-vodafonethree-is-seeking-uk-tech-and-nature-based-removals-via-abatable/?utm_source=rss&utm_medium=rss&utm_campaign=in-a-new-rfp-vodafonethree-is-seeking-uk-tech-and-nature-based-removals-via-abatable))
-- **2026-08-13** — News: New open calls for carbon removal are currently accepting applications. Carbon to Sea Initiative op ([source](https://www.linkedin.com/feed/update/urn:li:share:7493335365731176448/))
-- **2026-08-12** — News: Blog | VodafoneThree launches UK carbon removals RFP with Abatable | Abatable ([source](https://abatable.com/blog/vodafonethree-partners-with-abatable))
-- **2026-08-12** — News: Zero Imprint Limited: The Science Based Targets initiative just quietly created a guaranteed carbon ([source](https://www.linkedin.com/company/abatable/#post-9a007cb6e0ea))
-- **2026-07-29** — News: Blog | EU ETS reform: carbon removals and Article 6 credits | Abatable ([source](https://abatable.com/blog/what-do-the-eu-ets-reforms-mean-for-carbon-credit-markets))
-- **2026-07-10** — News: Greenhouses in hot-desert climates deliver high yields with minimal water and land footprint but… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mqchlbizt22k))
-- **2026-04-19** — Merged a duplicate entry: Zero Imprint Limited
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://abatable.com/))
-- **2026-04-19** — Added to the directory
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Marketplace and broker ([source](https://www.abatable.com/))
+- **2026-04-19:** Merged with a duplicate entry: Zero Imprint Limited
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://abatable.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-07:** Abatable: Total retirements in the voluntary carbon market have held at around 180mn tonnes a year ... ([source](https://www.linkedin.com/company/abatable/#post-fec846b3fe5e))
+- **2026-10-01:** Abatable: The EU's Empowering Consumers for the Green Transition Directive came into force over ... ([source](https://www.linkedin.com/company/abatable/#post-7381730c31e5))
+- **2026-08-15:** VodafoneThree Partners with Abatable to Launch Carbon Removal RFP Sourcing 24,000 Tonnes ... ([source](https://biochartoday.com/news/vodafonethree-partners-with-abatable-to-launch-carbon-removal-rfp-sourcing-24000-tonnes/))
+- **2026-08-13:** In A New RFP, VodafoneThree Is Seeking UK Tech And Nature-Based Removals Via Abatable ([source](https://carbonherald.com/in-a-new-rfp-vodafonethree-is-seeking-uk-tech-and-nature-based-removals-via-abatable/))
+- **2026-08-12:** Blog / VodafoneThree launches UK carbon removals RFP with Abatable / Abatable ([source](https://abatable.com/blog/vodafonethree-partners-with-abatable))
+
+<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-08-12:</strong> Zero Imprint Limited: The Science Based Targets initiative just quietly created a guaranteed ... (<a href="https://www.linkedin.com/company/abatable/#post-9a007cb6e0ea" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-29:</strong> Blog | EU ETS reform: carbon removals and Article 6 credits | Abatable (<a href="https://abatable.com/blog/what-do-the-eu-ets-reforms-mean-for-carbon-credit-markets" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

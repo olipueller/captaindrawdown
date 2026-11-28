@@ -5,7 +5,7 @@ type: "directory"
 description: "Buries sustainably-sourced coarse woody biomass in engineered underground \"Wood Vaults\" sealed with low-permeability clay soil to create anoxic conditions that prevent decomposition for 1,000+ years."
 url: "/directory/carbon-lockdown/"
 pathway: "Biomass Burial"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbon Lockdown: biomass burial company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carbonlockdown.net/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://carbonlockdown.net/" target="_blank" rel="noopener">https://carbonlockdown.net/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-lockdown/" target="_blank" rel="noopener">carbon-lockdown</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2031-05-10 (registry read 2026-11-16) and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2031-05-10)</small></td></tr>
 </table>
 
@@ -45,11 +45,15 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biomass burial on land ([source](https://carbonlockdown.net/))
-- **2026-09-21** — News: Carbon Lockdown: Tour of Europe, July 2, near Rotterdam, the Netherlands 26% of the Netherlands… ([source](https://www.linkedin.com/company/carbon-lockdown/#post-4f2376789ae5))
-- **2026-04-19** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://carbonlockdown.net/))
-- **2026-04-18** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://carbonlockdown.net/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biomass burial on land ([source](https://carbonlockdown.net/))
+- **2026-04-18:** Classified as Biomass Burial, supplier ([source](https://carbonlockdown.net/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-09-21:** Carbon Lockdown: Tour of Europe, July 2, near Rotterdam, the Netherlands 26% of the Netherlands ... ([source](https://www.linkedin.com/company/carbon-lockdown/#post-4f2376789ae5))
 
 ---
 

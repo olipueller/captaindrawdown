@@ -5,7 +5,7 @@ type: "directory"
 description: "Industrial pyrolysis of wood residues into biochar at a planned facility at England Airpark, Alexandria, Louisiana."
 url: "/directory/robinson-carbon/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Robinson Carbon: biochar division, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_linkedin: "https://www.linkedin.com/company/robinsoncarbon/"
@@ -20,9 +20,9 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/robinsoncarbon/" target="_blank" rel="noopener">robinsoncarbon</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/robinson-lumber/">Robinson Lumber</a><br><small>Entries that belong together (parent and arm); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>division of a larger company</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/robinson-lumber/">Robinson Lumber</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a division of a larger company</td></tr>
 </table>
 
 ## About
@@ -33,10 +33,12 @@ Robinson Carbon is an industrial biochar maker based in New Orleans. It is the c
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Method set to Biochar production
-- **2026-11-16** — Classified as Biochar, division, 🟢 Active ([source](https://www.opportunitylouisiana.gov/news/robinson-carbon-takes-biochar-production-to-industrial-scale-in-central-louisiana))
-- **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/roblumco/#post-90d95d476026))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production
+- **2026-11-28:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as Biochar, division of a larger company ([source](https://www.opportunitylouisiana.gov/news/robinson-carbon-takes-biochar-production-to-industrial-scale-in-central-louisiana))
+- **2026-11-16:** Added to the directory ([source](https://www.linkedin.com/company/roblumco/#post-90d95d476026))
 
 ---
 

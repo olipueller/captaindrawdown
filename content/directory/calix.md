@@ -2,10 +2,10 @@
 title: "Calix"
 layout: "single"
 type: "directory"
-description: "Calix sells its electrically heated flash-calcination kiln. Its Leilac subsidiary uses the kiln to capture process CO2 from cement and lime plants, and Calix licenses it to Heirloom to regenerate…"
+description: "Calix sells its electrically heated flash-calcination kiln."
 url: "/directory/calix/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Calix: direct air capture equipment and inputs, Australia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://calix.global"
@@ -20,8 +20,8 @@ company_country: "Australia"
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://calix.global" target="_blank" rel="noopener">https://calix.global</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-18)</small><br><small>Rests on a public mention on 2026-11-18. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/leilaccalix/">Leilac/Calix</a><br><small>Entries that belong together (parent and subsidiary); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/leilac/">Leilac</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Works for</th><td>companies on the DAC pathway</td></tr>
 </table>
 
 ## About
@@ -34,12 +34,16 @@ Calix Limited is an Australian industrial technology company listed on the ASX a
 
 ## History
 
-- **2026-11-28** — Status: No recent evidence → Active. Rests on a public mention on 2026-11-18.
-- **2026-11-28** — Method set to Sorbents and components ([source](https://calix.global))
-- **2026-11-18** — News: Leilac/Calix: A major step forward for low-carbon cement production. Leilac and Adani Cement 's... ([source](https://www.linkedin.com/company/leilac/#post-a20ba15e3da1))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as DAC, side business, 🟢 Active ([source](https://calix.global/direct-air-capture/))
-- **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/leilac/))
+### The entry
+
+- **2026-11-28:** Method set to Sorbents and components ([source](https://calix.global))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (No recent evidence → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as DAC, side business ([source](https://calix.global/direct-air-capture/))
+- **2026-11-16:** Added to the directory ([source](https://www.linkedin.com/company/leilac/))
+
+### News that name the company
+
+- **2026-11-18:** Leilac/Calix: A major step forward for low-carbon cement production. Leilac and Adani Cement 's ... ([source](https://www.linkedin.com/company/leilac/#post-a20ba15e3da1))
 
 ---
 

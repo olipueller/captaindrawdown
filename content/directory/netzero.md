@@ -5,7 +5,7 @@ type: "directory"
 description: "Decentralized mid-size pyrolysis plants (>600°C) processing tropical crop residues into biochar applied as soil amendment on nearby farms."
 url: "/directory/netzero/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "NetZero: biochar company, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://netzero.green/en/"
@@ -22,8 +22,8 @@ company_country: "France"
   <tr><th>Website</th><td><a href="https://netzero.green/en/" target="_blank" rel="noopener">https://netzero.green/en/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/netzero/" target="_blank" rel="noopener">netzero</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-25)</small><br><small>Rests on a public mention on 2026-11-25 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2029-07-28)</small></td></tr>
 </table>
 
@@ -48,36 +48,21 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://netzero.green/en/))
-- **2026-11-25** — News: Einer der IPCC-Hauptautoren für CO2-Entnahme vergleicht #CDR Methoden mit Kernfusion und rät von... ([source](https://bsky.app/profile/twixscherer.bsky.social/post/3n34nfodnrs26))
-- **2026-11-18** — News: Circle Carbon: Aperam BioEnergia and Circle Carbon partnering to advance circular innovation and... ([source](https://www.linkedin.com/company/circlecarbon/#post-dea2f83e47a1))
-- **2026-10-27** — News: Onnu: We’re pleased to announce that, following a rigorous validation of our CarboFlow technology… ([source](https://www.linkedin.com/company/onnuhq/#post-21cbe8dd2c30))
-- **2026-10-22** — News: Southern Green Gas: Capturing CO2 directly from the atmosphere is a vital step for decarbonising… ([source](https://www.linkedin.com/company/southern-green-gas/#post-dc61a5d1dd94))
-- **2026-10-21** — News: NetZero: Last Friday, NetZero inaugurated its fourth biochar factory. Located in Brazil's largest… ([source](https://www.linkedin.com/company/netzero/#post-41ca1b9d5ca5))
-- **2026-10-16** — News: Supercritical: Most companies buying removal this year will find in December that the tonnes they… ([source](https://www.linkedin.com/company/gosupercritical/#post-da98ca0c6040))
-- **2026-09-30** — News: #climateweeknyc #carbonremoval #netzero #climeworks | Climeworks ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7510668733732986880/))
-- **2026-09-23** — News: Carbon Plant: CNC Recycling runs a nationwide uPVC recovery network, with processing at its… ([source](https://www.linkedin.com/company/carbon-plant/#post-d3570bb921be))
-- **2026-09-16** — News: #climateweeknyc #cdr #climateaction #carbonremoval #netzero #climatetech | Carbonfuture ([source](https://www.linkedin.com/feed/update/urn:li:share:7505616459339825152/))
-- **2026-09-15** — News: NetZero: We are thrilled to announce the expansion of our operations to sugarcane â a major… ([source](https://www.linkedin.com/company/netzero/#post-520589f70c38))
-- **2026-09-13** — News: Onnu: Another household name is backing biochar PayPal is continuing to build a diversified carbo ([source](https://www.linkedin.com/company/onnuhq/#post-cfca6d15d35a))
-- **2026-09-09** — News: Supercritical: Most companies buying removal this year will find in December that the tonnes they… ([source](https://www.linkedin.com/company/gosupercritical/#post-3d46bc919598))
-- **2026-09-09** — News: #climateweeknyc #climeworks #netzero #carbonremoval | Climeworks ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7503087657711820803/))
-- **2026-08-30** — News: PureField Ingredients: The results are in: injection is successful, and carbon is now being safely… ([source](https://www.linkedin.com/company/purefield-ingredients/#post-756b0031b472))
-- **2026-08-26** — News: NetZero: We are proud to announce the signature of a MOU with Atvos , one of the largest biofuel… ([source](https://www.linkedin.com/company/netzerogreen/#post-25020cb08c64))
-- **2026-08-26** — News: NetZero: Last Friday, NetZero inaugurated its fourth biochar factory. Located in Brazil's largest… ([source](https://www.linkedin.com/company/netzerogreen/#post-bab173c52841))
-- **2026-08-23** — News: Southern Green Gas: Capturing COâ directly from the atmosphere is a vital step for decarbonising… ([source](https://www.linkedin.com/company/southern-green-gas/#post-327a694ce7d9))
-- **2026-08-17** — News: Carbon Plant: CNC Recycling runs a nationwide uPVC recovery network, with processing at its… ([source](https://www.linkedin.com/company/carbon-plant/#post-83c659d48f80))
-- **2026-08-15** — News: Ground Up: Boeing has procured 20,000 tonnes of permanent carbon removal through Supercritical. Six ([source](https://www.linkedin.com/company/ground-up-in/#post-24799c8b585b))
-- **2026-08-11** — News: Ecologi Action Ltd: ISO 14060 is the new draft ISO standard for organisational net-zero. It sets… ([source](https://www.linkedin.com/company/offset-earth/#post-461f4ea6be4a))
-- **2026-08-01** — News: Southern Green Gas: After seven years of development, our team has successfully demonstrated our… ([source](https://www.linkedin.com/company/southern-green-gas/#post-59d76eeb45a8))
-- **2026-08-01** — News: PureField Carbon: The results are in: injection is successful, and carbon is now being safely… ([source](https://www.linkedin.com/company/purefield-ingredients/#post-88e1ca766755))
-- **2026-07-30** — News: Bigadan A/S: THIS IS MORE THAN A TRANSACTION The Economist has chosen our BECCS project — bioenergy ([source](https://www.linkedin.com/company/bigadan-a-s/#post-62c2d51f44f2))
-- **2026-07-28** — News: EcoAct SAS: ð¤ SE Advisory Services et Evolution Markets Inc. unissent leurs expertises pour… ([source](https://www.linkedin.com/company/ecoact/#post-eda01832eea6))
-- **2026-07-25** — News: PureField Ingredients: As the first Class VI well in Kansas, and one of only a few in the nation… ([source](https://www.linkedin.com/company/purefield-ingredients/#post-25e34a83cf30))
-- **2026-07-25** — News: PureField Ingredients: The results are in: injection is successful, and carbon is now being safely… ([source](https://www.linkedin.com/company/purefield-ingredients/#post-d8353ca5889d))
-- **2026-07-24** — News: Onnu: Another positive move for the biochar market. Following an initial collaboration that began ([source](https://www.linkedin.com/company/onnuhq/#post-195fcc91a427))
-- **2026-07-23** — News: Bigadan A/S: THIS IS MORE THAN A TRANSACTION The Economist has chosen our BECCS project â… ([source](https://www.linkedin.com/company/bigadan-a-s/#post-3b6c8dd59f0c))
-- **2026-07-22** — News: NetZero: We are thrilled to announce the expansion of our operations to sugarcane – a major… ([source](https://www.linkedin.com/company/netzerogreen/#post-414f7da1e205))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://netzero.green/en/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.stoainfraenergy.com/en/climate-netzero-raises-18-million-from-impact-fund-stoa/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-10-21:** NetZero: Last Friday, NetZero inaugurated its fourth biochar factory. Located in Brazil's largest ... ([source](https://www.linkedin.com/company/netzero/#post-41ca1b9d5ca5))
+- **2026-09-30:** #climateweeknyc #carbonremoval #netzero #climeworks / Climeworks ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7510668733732986880/))
+- **2026-09-16:** #climateweeknyc #cdr #climateaction #carbonremoval #netzero #climatetech / Carbonfuture ([source](https://www.linkedin.com/feed/update/urn:li:share:7505616459339825152/))
+- **2026-09-15:** NetZero: We are thrilled to announce the expansion of our operations to sugarcane – a major ... ([source](https://www.linkedin.com/company/netzero/#post-520589f70c38))
+- **2026-09-09:** #climateweeknyc #climeworks #netzero #carbonremoval / Climeworks ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7503087657711820803/))
+
+<details class="cd-older-news"><summary>Older news (16)</summary><ul><li><strong>2026-08-26:</strong> NetZero: We are proud to announce the signature of a MOU with Atvos , one of the largest biofuel ... (<a href="https://www.linkedin.com/company/netzerogreen/#post-25020cb08c64" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-21:</strong> #carbonremoval #cdr #rainbow #dmrv #netzero #sustainability | Carbonfuture (<a href="https://www.linkedin.com/feed/update/urn:li:share:7485259060120907776/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-01:</strong> #canadaday #carbonremoval #enhancedrockweathering #climatesolutions #netzero #undocarbon #cdr ... (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7477740297943441409/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-29:</strong> #londonclimateactionweek #climateaction #netzero #carbonremoval | Climeworks (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7477266874024620032/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-27:</strong> #carbonremoval #netzero #climateaction #lcaw26 | Climeworks (<a href="https://www.linkedin.com/feed/update/urn:li:share:7476251313849311232/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-24:</strong> #carbondioxideremoval #cdrterra #carbondioxideremoval #cdr #climateresearch #netzero #beccs #daccs ... (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7475555039118417921/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-24:</strong> #cdrexperiencetour #carbondioxieremoval #cdr #netzero #climateaction | Deutscher Verband für ... (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7473732709928984576/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-24:</strong> #sbti #netzero #corporateclimate #decarbonization #industrialdecarbonization | Carbon ... (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7474902750884188160/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-10:</strong> #carbonremoval #netzero #canada #event | Climeworks (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7470375845363331072/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-08:</strong> #biochar #carbonremoval #cdr #biocharsummit #netzero | Carbonfuture (<a href="https://www.linkedin.com/feed/update/urn:li:share:7469730049823244288/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-29:</strong> #tocw #carbonremoval #netzero | Climeworks (<a href="https://www.linkedin.com/feed/update/urn:li:share:7465750358603264000/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-20:</strong> #carbonunboundeastcoast #carbonunbound #carbonremoval #climateaction #netzero #decarbonization ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7462573132252459009/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-18:</strong> #climateaction #carbonremoval #climatesolutions #netzero #event #italy | Climeworks (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7462050202669977600/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-08:</strong> #carbonremoval #cdr #climateweekzurich #cwz2026 #netzero #sustainability | Carbonfuture (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7458165340045230080/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-01:</strong> #climateweekzurich #durablecdr #carbonremoval #climatetech #netzero | InPlanet (<a href="https://www.linkedin.com/feed/update/urn:li:share:7455560954865500161/" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-22:</strong> #sfcw2026 #carbonremoval #cdr #climateaction #netzero | Carbonfuture (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7452232565496836096/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

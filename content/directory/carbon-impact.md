@@ -5,7 +5,7 @@ type: "directory"
 description: "Develops BECCS projects that capture biogenic CO2 from biomethane production units and store it geologically."
 url: "/directory/carbon-impact/"
 pathway: "BECCS"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbon Impact: BECCS company, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbon-impact.net/"
@@ -22,8 +22,8 @@ company_country: "France"
   <tr><th>Website</th><td><a href="https://www.carbon-impact.net/" target="_blank" rel="noopener">https://www.carbon-impact.net/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-impact-france/" target="_blank" rel="noopener">carbon-impact-france</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a public mention on 2026-11-16 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,36 +36,24 @@ Carbon Impact is a French carbon removal project developer, co-founded by energy
 
 ## History
 
-- **2026-11-28** — Method set to Project developer ([source](https://www.carbon-impact.net/credits-carbone/))
-- **2026-11-28** — Method set to Capture technology and project development ([source](https://www.carbon-impact.net/))
-- **2026-11-16** — News: Truecoco Ghana: We are pleased to announce that Truecoco Ghana, Tikobo One has been assigned a... ([source](https://www.linkedin.com/company/truecoco-ghana-ltd/#post-7443e0f8705d))
-- **2026-10-15** — News: Truecoco Ghana: We are pleased to announce that Truecoco Ghana, Tikobo One has been assigned a… ([source](https://www.linkedin.com/company/truecoco-ghana-ltd/#post-2eba577641a0))
-- **2026-09-15** — News: BELOW2 Inc.: BELOW2 has published version 2.0 of the BELOW2 Standard and opened it for public… ([source](https://www.linkedin.com/company/below2/#post-69959f977fd5))
-- **2026-09-06** — News: Carbon Impact SAS: Les Ã©missions nÃ©gatives et en particulier le BioCCS progressent en Europe ! â ([source](https://www.linkedin.com/company/carbon-impact-france/#post-563bb58451de))
-- **2026-09-06** — News: Carbon Impact: Ein entscheidender Meilenstein fÃ1⁄4r unser BECCS-Projekt: Die gesamte Prozesskette… ([source](https://www.linkedin.com/company/carbon-impact-france/#post-734a9121c854))
-- **2026-09-06** — News: Carbon Impact: Les Ã©missions nÃ©gatives et en particulier le BioCCS progressent en Europe ! â… ([source](https://www.linkedin.com/company/carbon-impact-france/#post-9803a6bd555a))
-- **2026-09-03** — News: Namibia's Newest Carbon Removal Idea - allAfrica.com ([source](https://allafrica.com/stories/202609030347.html))
-- **2026-09-03** — News: Swiss CO2 Capture Chain Targets Danish North Sea - ESG News ([source](https://esgnews.com/swiss-co2-capture-chain-targets-danish-north-sea/))
-- **2026-08-23** — News: Carbon Impact SAS: âLe pipeline, ce sera peut-Ãatre dans dix ans. Mais nous, on peut faire des… ([source](https://www.linkedin.com/company/carbon-impact-france/#post-ddf7d4961605))
-- **2026-08-23** — News: Carbon Impact SAS: Un nouveau levier climatique pour les municipalitÃ©s franÃ§aises ? Le 25 mai… ([source](https://www.linkedin.com/company/carbon-impact-france/#post-70f43983599f))
-- **2026-08-16** — News: Carbon Impact: “Le pipeline, ce sera peut-être dans dix ans. Mais nous, on peut faire des projets… ([source](https://www.linkedin.com/company/carbon-impact-france/#post-89cacd4a6cf2))
-- **2026-08-15** — Status Likely Dead → Active ([source](https://www.carbon-impact.net/))
-- **2026-08-01** — News: Carbon Impact: Les 16 et 17 juillet, deux textes ont rapproché le BioCCS de son déploiement à… ([source](https://www.linkedin.com/company/carbon-impact-france/#post-764911e3fcde))
-- **2026-07-30** — News: Ruuts: We are pleased to announce that ReMonte has been assigned a Sylvera Pre-Issuance Rating of… ([source](https://www.linkedin.com/company/ruutsnetwork/#post-9feb6a0bf41b))
-- **2026-07-26** — News: EOSYS: Et si le Grand Est devenait le premier territoire français à structurer une filière BioCCS… ([source](https://www.linkedin.com/company/eosys/#post-f41a00aeaff8))
-- **2026-07-25** — News: Carbon Impact SAS: “Le pipeline, ce sera peut-être dans dix ans. Mais nous, on peut faire des… ([source](https://www.linkedin.com/company/carbon-impact-france/#post-2455e62043c8))
-- **2026-07-25** — News: Carbon Impact SAS: Un nouveau levier climatique pour les municipalités françaises ? Le 25 mai 2026, ([source](https://www.linkedin.com/company/carbon-impact-france/#post-5e771569320c))
-- **2026-07-25** — News: Carbon Impact: Et si le Grand Est devenait le premier territoire français à structurer une filière… ([source](https://www.linkedin.com/company/carbon-impact-france/#post-9ab28330edb1))
-- **2026-07-24** — News: Airfix: “Le pipeline, ce sera peut-être dans dix ans. Mais nous, on peut faire des projets… ([source](https://www.linkedin.com/company/airfixcarbon/#post-2455e62043c8))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://www.carbon-impact.net/))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.carbon-impact.net/notre-approche/?lang=fr))
-- **2026-04-19** — Merged a duplicate entry: Carbon Impact SAS
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.carbon-impact.net/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.carbon-impact.net/monetise-co2/))
-- **2026-04-19** — Status Moderate → Likely Dead ([source](https://www.carbon-impact.net/))
+### The entry
+
+- **2026-11-28:** Method set to Project developer ([source](https://www.carbon-impact.net/credits-carbone/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Carbon Impact SAS
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as BECCS, supplier ([source](https://www.carbon-impact.net/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-09-06:** Carbon Impact SAS: Les émissions négatives et en particulier le BioCCS progressent en Europe ! ([source](https://www.linkedin.com/company/carbon-impact-france/#post-563bb58451de))
+- **2026-09-06:** Carbon Impact: Ein entscheidender Meilenstein für unser BECCS-Projekt: Die gesamte Prozesskette ... ([source](https://www.linkedin.com/company/carbon-impact-france/#post-734a9121c854))
+- **2026-09-06:** Carbon Impact: Les émissions négatives et en particulier le BioCCS progressent en Europe ! ... ([source](https://www.linkedin.com/company/carbon-impact-france/#post-9803a6bd555a))
+- **2026-08-23:** Carbon Impact SAS: “Le pipeline, ce sera peut-être dans dix ans. Mais nous, on peut faire des ... ([source](https://www.linkedin.com/company/carbon-impact-france/#post-ddf7d4961605))
+- **2026-08-23:** Carbon Impact SAS: Un nouveau levier climatique pour les municipalités françaises ? Le 25 mai ... ([source](https://www.linkedin.com/company/carbon-impact-france/#post-70f43983599f))
+
+<details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-08-16:</strong> Carbon Impact: “Le pipeline, ce sera peut-être dans dix ans. Mais nous, on peut faire des projets ... (<a href="https://www.linkedin.com/company/carbon-impact-france/#post-89cacd4a6cf2" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-01:</strong> Carbon Impact: Les 16 et 17 juillet, deux textes ont rapproché le BioCCS de son déploiement à ... (<a href="https://www.linkedin.com/company/carbon-impact-france/#post-764911e3fcde" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-25:</strong> Carbon Impact: Et si le Grand Est devenait le premier territoire français à structurer une filière ... (<a href="https://www.linkedin.com/company/carbon-impact-france/#post-9ab28330edb1" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

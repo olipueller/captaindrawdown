@@ -5,7 +5,7 @@ type: "directory"
 description: "Gasification of forestry/mill residue at a 39 MW biomass power plant, with a portion of fuel diverted to produce stable biochar (>80% carbon content) that is captured and conveyed for storage/sale."
 url: "/directory/regenerate-livermore-falls/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "ReGenerate Livermore Falls: biochar as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.regenerate-energy.com/"
@@ -23,8 +23,8 @@ aliases: ["/directory/regenerate/"]
   <tr><th>Website</th><td><a href="https://www.regenerate-energy.com/" target="_blank" rel="noopener">https://www.regenerate-energy.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/regenerate-energy/" target="_blank" rel="noopener">regenerate-energy</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2029-02-08 (registry read 2026-11-16). <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2029-02-08)</small></td></tr>
 </table>
 
@@ -46,17 +46,15 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Merged a duplicate entry: one biomass plant in Livermore Falls, Maine, listed twice
-- **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.regenerate-energy.com/))
-- **2026-11-28** — Method set to Biochar as a co-product
-- **2026-11-16** — Status Moderate → Active
-- **2026-11-16** — Classified as Biochar, side business, 🟡 Moderate ([source](https://puro.earth/cdr-credit-suppliers/facilities/regenerate-livermore-falls-llc/))
-- **2026-11-16** — Classified as Biochar, review needed, 🟡 Moderate
-- **2026-11-16** — Added to the directory ([source](https://carbonherald.com/in-a-new-deal-kpmg-secures-biochar-carbon-removal-credits-from-regenerate/))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.regenerate-energy.com/portfolio/regenerate-livermore-falls/))
-- **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/regenerate-livermore-falls-llc-151))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/regenerate-livermore-falls-llc-151))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Merged with a duplicate entry: ReGenerate
+- **2026-11-28:** Method set to Biochar as a co-product ([source](https://www.regenerate-energy.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.regenerate-energy.com/portfolio/regenerate-livermore-falls/))
+- **2026-04-19:** Now listed as division of a larger company ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/regenerate-livermore-falls-llc-151))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/regenerate-livermore-falls-llc-151))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

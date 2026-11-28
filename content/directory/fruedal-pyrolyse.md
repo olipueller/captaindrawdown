@@ -5,7 +5,7 @@ type: "directory"
 description: "Runs containerized pyrolysis plants that turn wood residues and organic waste into biochar and sell the process heat to district heating systems."
 url: "/directory/fruedal-pyrolyse/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Fruedal Pyrolyse: biochar company, Denmark | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.fruedalenergy.dk/pyrolyse"
@@ -20,7 +20,7 @@ company_country: "Denmark"
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Website</th><td><a href="https://www.fruedalenergy.dk/pyrolyse" target="_blank" rel="noopener">https://www.fruedalenergy.dk/pyrolyse</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -31,11 +31,13 @@ Fruedal Pyrolyse ApS is a Danish company that develops and runs pyrolysis projec
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.fruedalenergy.dk/pyrolyse))
-- **2026-11-28** — Method set to Biochar production ([source](https://www.fruedalenergy.dk/pyrolyse))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.fruedalenergy.dk/pyrolyse))
-- **2026-11-16** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.fruedalenergy.dk/pyrolyse))
+- **2026-11-28:** Method set to Biochar production ([source](https://www.fruedalenergy.dk/pyrolyse))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as Biochar, supplier ([source](https://www.fruedalenergy.dk/pyrolyse))
+- **2026-11-16:** Added to the directory
 
 ---
 

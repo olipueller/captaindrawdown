@@ -5,7 +5,7 @@ type: "directory"
 description: "Electrochemical direct air capture integrated with water electrolysis, using mineral (limestone-derived) sorbents to co-produce captured CO2 (for geological storage) and carbon-negative hydrogen."
 url: "/directory/parallel-carbon/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Parallel Carbon: direct air capture company, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.parallelcarbon.com/"
@@ -22,8 +22,8 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://www.parallelcarbon.com/" target="_blank" rel="noopener">https://www.parallelcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/parallel-carbon/" target="_blank" rel="noopener">parallel-carbon</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-10)</small><br><small>Rests on a public mention on 2026-10-10. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,27 +36,16 @@ Parallel Carbon is a Manchester, UK-based company founded in 2021 that develops 
 
 ## History
 
-- **2026-11-28** — Method set to Electrochemical ([source](https://www.parallelcarbon.com/))
-- **2026-10-10** — News: Flux: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of its… ([source](https://www.linkedin.com/company/flux-carbon/#post-275de1ef31e9))
-- **2026-10-05** — News: Flux Carbon: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners… ([source](https://www.linkedin.com/company/flux-earth/#post-275de1ef31e9))
-- **2026-09-05** — News: PyroCCS: Happy news from our alumni community! During London Climate Action Week, four remove… ([source](https://www.linkedin.com/company/pyroccs/#post-9c412fcfa15e))
-- **2026-08-29** — News: Flux: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of its… ([source](https://www.linkedin.com/company/flux-carbon/#post-8e9257525ee9))
-- **2026-08-15** — News: Tamu group: Happy news from our alumni community! During London Climate Action Week, four remove… ([source](https://www.linkedin.com/company/tamugroup/#post-a0bd3a473e47))
-- **2026-08-15** — Status Likely Dead → Active ([source](https://www.parallelcarbon.com/post/parallel-carbon-unlocking-cost-effective-carbon-removal-and-hydrogen-co-production))
-- **2026-08-07** — News: Parallel Carbon: Great to see Tencent supporting innovative UK startups tackling global challenges. ([source](https://www.linkedin.com/company/parallel-carbon/#post-390eda6afae8))
-- **2026-07-31** — News: PyroCCS: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of… ([source](https://www.linkedin.com/company/pyroccs/#post-8e9257525ee9))
-- **2026-07-31** — News: PyroCCS: Happy news from our alumni community! During London Climate Action Week, four remove… ([source](https://www.linkedin.com/company/pyroccs/#post-1fe05f862376))
-- **2026-07-27** — News: Flux: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of its… ([source](https://www.linkedin.com/company/flux-earth/#post-8e9257525ee9))
-- **2026-07-24** — News: PyroCCS: Direct Air Capture (DAC) wins big for ð°ða Kenya!! ð¢ Tencent has announced the… ([source](https://www.linkedin.com/company/pyroccs/#post-94e66063f6cb))
-- **2026-07-24** — News: PyroCCS: ð£ Happy news from our alumni community! During London Climate Action Week, four remove… ([source](https://www.linkedin.com/company/pyroccs/#post-8615e7d82657))
-- **2026-06-15** — Status Active → Likely Dead ([source](https://www.parallelcarbon.com/post/parallel-carbon-unlocking-cost-effective-carbon-removal-and-hydrogen-co-production))
-- **2026-05-01** — Status Likely Dead → Active ([source](https://www.parallelcarbon.com/post/parallel-carbon-unlocking-cost-effective-carbon-removal-and-hydrogen-co-production))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://www.parallelcarbon.com/post/parallel-carbon-unlocking-cost-effective-carbon-removal-and-hydrogen-co-production))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.parallelcarbon.com/post/parallel-carbon-to-supply-1-200-tons-of-cdr-to-zurich-insurance-group-using-carbon-negative-hydrogen))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://www.parallelcarbon.com/post/parallel-carbon-unlocking-cost-effective-carbon-removal-and-hydrogen-co-production))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.parallelcarbon.com/))
-- **2026-04-18** — Classified as DAC, supplier, 🟢 Active ([source](https://www.parallelcarbon.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Electrochemical ([source](https://www.parallelcarbon.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as DAC, supplier ([source](https://www.parallelcarbon.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-07:** Parallel Carbon: Great to see Tencent supporting innovative UK startups tackling global challenges ([source](https://www.linkedin.com/company/parallel-carbon/#post-390eda6afae8))
 
 ---
 

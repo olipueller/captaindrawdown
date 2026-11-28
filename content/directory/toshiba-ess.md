@@ -2,10 +2,10 @@
 title: "Toshiba ESS"
 layout: "single"
 type: "directory"
-description: "Post-combustion amine-based CO2 capture retrofitted onto the 50 MW PKS-fired Mikawa biomass power plant, paired with CO2 liquefaction for ship transport to storage."
+description: "Japanese power equipment maker that developed amine-based CO2 capture and applied it at the Mikawa biomass power plant as a BECCS demonstration."
 url: "/directory/toshiba-ess/"
 pathway: "BECCS"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Toshiba ESS: BECCS equipment and inputs, Japan | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.global.toshiba/ww/products-solutions/energy.html"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/toshiba-corporation/"
 company_country: "Japan"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the CO2 capture technology applied to biomass power, as at Mikawa, relates to carbon removal. The rest of Toshiba ESS's power generation and grid equipment business does not.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
@@ -22,13 +24,13 @@ company_country: "Japan"
   <tr><th>Website</th><td><a href="https://www.global.toshiba/ww/products-solutions/energy.html" target="_blank" rel="noopener">https://www.global.toshiba/ww/products-solutions/energy.html</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/toshiba-corporation/" target="_blank" rel="noopener">toshiba-corporation</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the BECCS pathway</td></tr>
 </table>
 
 ## About
 
-Toshiba Energy Systems & Solutions (Toshiba ESS) is the energy-systems arm of Toshiba Corporation, supplying turbines, generators and thermal/nuclear/hydro/renewable power plant equipment. Within its thermal-power business it developed a post-combustion amine CO2 capture technology and retrofitted it to the 50 MW Mikawa biomass power plant (operated by subsidiary SIGMA POWER Ariake) to create what it describes as the world's first large-scale BECCS demonstration facility, under Japan's Ministry of the Environment "Demonstration of Sustainable CCS Technology Project." BECCS is a small adjacent activity within a much larger energy-equipment business.
+Toshiba Energy Systems & Solutions (Toshiba ESS) is the energy business of Japan's Toshiba Corporation and supplies equipment for thermal, nuclear, hydro, geothermal, wind and hydrogen power, along with transmission and distribution systems. Within its thermal power business it developed a post-combustion amine CO2 capture technology. It fitted this technology to the 50 MW Mikawa biomass power plant in Japan, run by its subsidiary SIGMA POWER Ariake, as a BECCS demonstration under the Ministry of the Environment's Demonstration of Sustainable CCS Technology Project.
 
 ![Toshiba ESS website](/screenshots/toshiba-ess.png)
 
@@ -36,13 +38,13 @@ Toshiba Energy Systems & Solutions (Toshiba ESS) is the energy-systems arm of To
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Method set to Capture technology ([source](https://www.global.toshiba/ww/news/energy/2020/10/news-20201031-01.html))
-- **2026-11-28** — Method set to Capture technology and project development ([source](https://www.global.toshiba/ww/products-solutions/energy.html))
-- **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://www.global.toshiba/ww/news/energy/2020/10/news-20201031-01.html))
-- **2026-04-19** — Classified as BECCS, division, 🟢 Active ([source](https://www.global.toshiba/ww/news/energy/2020/10/news-20201031-01.html))
-- **2026-04-18** — Classified as BECCS, division, 🟡 Moderate ([source](https://www.global.toshiba/ww/news/energy/2020/10/news-20201031-01.html))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Capture technology ([source](https://www.global.toshiba/ww/news/energy/2020/10/news-20201031-01.html))
+- **2026-11-28:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.global.toshiba/ww/news/energy/2020/10/news-20201031-01.html))
+- **2026-04-18:** Classified as BECCS, division of a larger company ([source](https://www.global.toshiba/ww/news/energy/2020/10/news-20201031-01.html))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

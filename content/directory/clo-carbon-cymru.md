@@ -2,10 +2,10 @@
 title: "Clo Carbon Cymru"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes agroforestry/hedgerow biomass grown by Welsh farmers into biochar and issues CLOC carbon removal certificates, coupled with soil carbon sequestration methods."
+description: "Makes biochar from Welsh farm agroforestry biomass, places it in soil and issues its own CLOC certificates for the carbon stored in the biochar."
 url: "/directory/clo-carbon-cymru/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Clo Carbon Cymru: biochar company, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://clocarbon.cymru/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/clo-carbon-cymru/"
 company_country: "United Kingdom"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Carbon stored in biochar counts as durable removal here. Soil organic carbon built up through its deep soil carbon method and carbon held in the agroforestry trees themselves do not.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -22,13 +24,13 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://clocarbon.cymru/" target="_blank" rel="noopener">https://clocarbon.cymru/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/clo-carbon-cymru/" target="_blank" rel="noopener">clo-carbon-cymru</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
 
-Clo Carbon Cymru Ltd is a Welsh CDR startup (incorporated 2021, based in Llandeilo) developing a farmer-facing carbon removal framework called CLOCs that combines agroforestry biomass, biochar pyrolysis, and deep soil carbon sequestration as an alternative to the Welsh Sustainable Farming Scheme. The company has developed proprietary IP including a Thermal Aerobic Carbon Production (TACP) process and issues certificates backed by laboratory-verified biochar with chain-of-custody tracking.
+Clo Carbon Cymru is a Welsh company that works with farmers to turn biomass from agroforestry into biochar and store it in farm soils. It issues Carbon Lock Origin Certificates (CLOCs), each representing one tonne of CO₂e stored in laboratory-verified biochar, with chain-of-custody tracking and required biodiversity measures on participating farms. Its framework also covers planting silvoarable and silvopastoral agroforestry and deep soil carbon sequestration, which places biochar mixed with microbial inoculants 30 cm to 1 m below ground. The company targets at least 350,000 tonnes of removals a year by 2032, according to its website.
 
 ![Clo Carbon Cymru website](/screenshots/clo-carbon-cymru.png)
 
@@ -36,9 +38,11 @@ Clo Carbon Cymru Ltd is a Welsh CDR startup (incorporated 2021, based in Llandei
 
 ## History
 
-- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://clocarbon.cymru/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://clocarbon.cymru/))
-- **2026-04-18** — Added to the directory ([source](https://clocarbon.cymru/))
+### The entry
+
+- **2026-11-28:** Method set to Smallholder kiln projects ([source](https://clocarbon.cymru/))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://clocarbon.cymru/))
+- **2026-04-18:** Added to the directory ([source](https://clocarbon.cymru/))
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "CORMETECH extrudes ceramic honeycomb substrates loaded with amine sorbents to produce custom CO2 adsorber \"contactors\" that are supplied to DAC and point-source-capture developers."
 url: "/directory/cormetech/"
 pathway: "DAC"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "CORMETECH: direct air capture equipment and inputs, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.cormetech.com/"
@@ -22,9 +22,9 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.cormetech.com/" target="_blank" rel="noopener">https://www.cormetech.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cormetech/" target="_blank" rel="noopener">cormetech</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Open roles</th><td>12 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Works for</th><td>companies on the DAC pathway</td></tr>
 </table>
 
 ## About
@@ -37,12 +37,13 @@ CORMETECH is a North Carolina-based manufacturer of Selective Catalytic Reductio
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Pathway changed from Enabling Tech to DAC; Method set to Sorbents and components ([source](https://www.cormetech.com/))
-- **2026-04-19** — Classified as Enabling Tech, side business, 🟢 Active ([source](https://www.cormetech.com/))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.cormetech.com/carbon-capture/))
-- **2026-04-18** — Classified as DAC, supplier, 🟢 Active ([source](https://www.cormetech.com/direct-air-capture/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Pathway changed from Enabling Tech to DAC; Method set to Sorbents and components ([source](https://www.cormetech.com/))
+- **2026-11-28:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed ([the rule](/data/companies/#status))
+- **2026-04-19:** Pathway changed from DAC to Enabling Tech, side business ([source](https://www.cormetech.com/))
+- **2026-04-18:** Classified as DAC, supplier ([source](https://www.cormetech.com/direct-air-capture/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

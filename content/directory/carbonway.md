@@ -5,7 +5,7 @@ type: "directory"
 description: "Tech-agnostic project developer that captures biogenic CO2 from biomethanization plants and mineralizes it in construction/backfill materials like bottom ash and construction debris."
 url: "/directory/carbonway/"
 pathway: "Mineralization"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbonway: mineralization company, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonway.org/"
@@ -23,8 +23,8 @@ company_country: "France"
   <tr><th>Website</th><td><a href="https://www.carbonway.org/" target="_blank" rel="noopener">https://www.carbonway.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonwayorg/" target="_blank" rel="noopener">carbonwayorg</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-08)</small><br><small>Rests on a post dated 2026-09-08 on its website and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,20 +37,20 @@ Carbonway is a France-based CDR project developer focused on mineralizing biogen
 
 ## History
 
-- **2026-11-28** — Method set to CO2 in concrete and building materials ([source](https://www.carbonway.org/))
-- **2026-08-23** — News: Stack Carbon: This week saw some huge developments in durable CDR, as Microsoft bought 23,602… ([source](https://www.linkedin.com/company/stackcarbon/#post-17acd5342eb4))
-- **2026-08-16** — News: Stack Carbon: ð° This week saw some huge developments in durable CDR, as Microsoft bought 23,602… ([source](https://www.linkedin.com/company/stackcarbon/#post-c541c578511b))
-- **2026-08-15** — Status Likely Dead → Active ([source](https://www.carbonway.org/news))
-- **2026-08-13** — News: remove: Pre-purchase announcement: remove has signed a pre-purchase agreement with Carbonway . At… ([source](https://www.linkedin.com/company/cdr-accelerator/#post-818d569495e0))
-- **2026-08-09** — News: Carbonway: Pre-purchase announcement: remove has signed a pre-purchase agreement with Carbonway .… ([source](https://www.linkedin.com/company/carbonwayorg/#post-9feebbc7ae67))
-- **2026-08-09** — News: Carbonway: Thrilled to share that remove has signed a pre-purchase agreement for Carbonway’s carbon ([source](https://www.linkedin.com/company/carbonwayorg/#post-06f39b1cf783))
-- **2026-07-26** — News: Carbonway: [Communiqué de presse FR] - Carbonaide et Carbonway ont conclu un partenariat pour… ([source](https://www.linkedin.com/company/carbonwayorg/#post-588f6dc5efd3))
-- **2026-07-26** — News: Carbonway: [Industrie] Le rennais Carbonway veut aider les industriels à piéger leurs émissions de… ([source](https://www.linkedin.com/company/carbonwayorg/#post-ba56b6dfaf36))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://www.carbonway.org/news))
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.carbonway.org/what-we-do))
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.carbonway.org/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://www.carbonway.org/news))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to CO2 in concrete and building materials ([source](https://www.carbonway.org/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Mineralization, supplier ([source](https://www.carbonway.org/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-13:** remove: Pre-purchase announcement: remove has signed a pre-purchase agreement with Carbonway . At ... ([source](https://www.linkedin.com/company/cdr-accelerator/#post-818d569495e0))
+- **2026-08-09:** Carbonway: Pre-purchase announcement: remove has signed a pre-purchase agreement with Carbonway . ... ([source](https://www.linkedin.com/company/carbonwayorg/#post-9feebbc7ae67))
+- **2026-08-09:** Carbonway: Thrilled to share that remove has signed a pre-purchase agreement for Carbonway’s ... ([source](https://www.linkedin.com/company/carbonwayorg/#post-06f39b1cf783))
+- **2026-07-26:** Carbonway: (Communiqué de presse FR) - Carbonaide et Carbonway ont conclu un partenariat pour ... ([source](https://www.linkedin.com/company/carbonwayorg/#post-588f6dc5efd3))
+- **2026-07-26:** Carbonway: (Industrie) Le rennais Carbonway veut aider les industriels à piéger leurs émissions de ... ([source](https://www.linkedin.com/company/carbonwayorg/#post-ba56b6dfaf36))
 
 ---
 

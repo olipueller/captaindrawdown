@@ -2,10 +2,10 @@
 title: "Gold Standard"
 layout: "single"
 type: "directory"
-description: "Carbon credit standard-setter and registry that certifies emission reduction and removal projects (including afforestation/reforestation and soil carbon) and operates a public Impact Registry and…"
+description: "Geneva-based NGO that sets carbon crediting standards, runs a public registry and has a methodology for durable biochar carbon removal."
 url: "/directory/gold-standard/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Gold Standard: carbon removal services across pathways, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.goldstandard.org/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/gold-standard/"
 company_country: "Switzerland"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Most projects certified under Gold Standard are emission reductions and do not count as removal. The durable removal part is its biochar carbon removal methodology.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
@@ -22,13 +24,13 @@ company_country: "Switzerland"
   <tr><th>Website</th><td><a href="https://www.goldstandard.org/" target="_blank" rel="noopener">https://www.goldstandard.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/gold-standard/" target="_blank" rel="noopener">gold-standard</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-22)</small><br><small>Rests on a public mention on 2026-11-22. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
 
-Gold Standard is a non-profit carbon credit certification standard and registry founded in 2003 by WWF and other NGOs, headquartered in Geneva, Switzerland. It develops methodologies, certifies climate and sustainable development projects, operates the Impact Registry, and runs a marketplace for Gold Standard-certified carbon credits. It is a standards-body/registry in the CDR ecosystem rather than a CO2 removal supplier.
+Gold Standard is an independent NGO based in Châtelaine, Geneva, Switzerland. It sets standards and methodologies for certifying climate and sustainable development projects, covering both emission reductions and carbon removals. It operates the Impact Registry, a public record of certified projects and issued credits, and a marketplace that connects buyers with projects. In November 2026 it published a biochar methodology for durable carbon removal at distributed and industrial scales, which news reports describe as including a 200-year storage test.
 
 ![Gold Standard website](/screenshots/gold-standard.png)
 
@@ -36,36 +38,25 @@ Gold Standard is a non-profit carbon credit certification standard and registry 
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.goldstandard.org/))
-- **2026-11-28** — Focus set to side business ([source](https://www.goldstandard.org/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Registry and standard ([source](https://www.goldstandard.org/))
-- **2026-11-22** — News: Removall Carbon: A new partnership to advance agroforestry in Rwanda! We’re pleased to… ([source](https://www.linkedin.com/company/removall-carbon/#post-f0765e80a291))
-- **2026-11-20** — News: Gold Standard: Chile has recognised Gold Standard as an eligible programme under its Article 6... ([source](https://www.linkedin.com/company/gold-standard/#post-ec54238503ec))
-- **2026-11-10** — News: We know how to remove CO2 from the air. We will use rocks for this – Adrian Podgórny (Green... ([source](https://mamstartup.pl/wiemy-jak-usunac-co2-z-powietrza-wykorzystamy-do-tego-skaly-adrian-podgorny-green-sequest/))
-- **2026-11-09** — News: Gold Standard Launches Biochar Methodology for 200-Year Carbon Removal ([source](https://onestopesg.com/esg-news/gold-standard-biochar-removal-methodology))
-- **2026-11-09** — News: Gold Standard releases PARC methodology for biochar carbon removal projects ([source](https://www.carbon.fyi/news/89c0d466))
-- **2026-11-09** — News: Agasco: Agasco is pleased to announce that we have received a Letter of Authorization (LoA) from... ([source](https://www.linkedin.com/company/agasco/#post-4aee65ea06b6))
-- **2026-11-09** — News: Taranis: Project announcement: Taranis launches Carraco ARR+, a landscape-scale nature-based... ([source](https://www.linkedin.com/company/taranis-investment/#post-14bc99d8a632))
-- **2026-11-07** — News: Andes: New carbon dioxide removal methodology published! Gold Standard has released a Microbial... ([source](https://www.linkedin.com/company/andesbio/#post-84deb749fb05))
-- **2026-11-07** — News: Abatable: Total retirements in the voluntary carbon market have held at around 180mn tonnes a year... ([source](https://www.linkedin.com/company/abatable/#post-fec846b3fe5e))
-- **2026-11-06** — News: Gold Standard Sets 200-Year Storage Test and Three Monitoring Tracks for Biochar Credits ([source](https://esgnews.com/gold-standard-biochar-methodology-parc/))
-- **2026-11-04** — News: Gold Standard Establishes Verified Carbon Removal Pathways for Distributed and Industrial Biochar… ([source](https://biochartoday.com/news/gold-standard-establishes-verified-carbon-removal-pathways-for-distributed-and-industrial-biochar-operators/?utm_source=bluesky&utm_medium=jetpack_social))
-- **2026-11-03** — News: Gold Standard Unveils First Biochar Methodology For Projects Of All Scales ([source](https://carbonherald.com/gold-standard-unveils-first-biochar-methodology-for-projects-of-all-scales/?utm_source=rss&utm_medium=rss&utm_campaign=gold-standard-unveils-first-biochar-methodology-for-projects-of-all-scales))
-- **2026-10-15** — News: CP Daily Newsletter: Wednesday October 14, 2026 « Carbon Pulse ([source](https://carbon-pulse.com/560337/))
-- **2026-10-15** — News: Combined Verra, Gold Standard carbon credit retirements down 9% in H1 2026 -report « Carbon Pulse ([source](https://carbon-pulse.com/560555/))
-- **2026-10-14** — News: CarbonMeld: Gold Standard has revised Paris alignment rules for 2026 vintages, easing the… ([source](https://www.linkedin.com/company/carbonmeld/#post-c778bdeb3c7d))
-- **2026-10-13** — News: South Pole: Verified carbon removals generated in Europe have always been hard for corporate buyers ([source](https://www.linkedin.com/company/south-pole-/#post-e056fedf97e7))
-- **2026-10-12** — News: Carbon Farming Market Size, Trends & Forecast, 2026-2033 ([source](https://www.coherentmarketinsights.com/industry-reports/carbon-farming-market))
-- **2026-10-09** — News: Europe Issues First Gold Standard Soil Carbon Credits ([source](https://serrarigroup.com/europe-issues-first-gold-standard-soil-carbon-credits/))
-- **2026-10-08** — News: Europe’s Soil Carbon Market Gets a First: Gold Standard Credits Issued in France and Belgium ([source](https://carboncredits.com/europe-soil-carbon-market-gold-standard-credits/))
-- **2026-10-08** — News: First European Credits Under Gold Standard’s Soil Organic CO2 Framework Methodology Now Available… ([source](https://carbonherald.com/first-european-credits-under-gold-standards-soil-organic-co2-framework-methodology-now-available-on-the-market/?utm_source=rss&utm_medium=rss&utm_campaign=first-european-credits-under-gold-standards-soil-organic-co2-framework-methodology-now-available-on-the-market))
-- **2026-10-08** — News: Agasco: Agasco's Improved Cookstove Project in Nigeria has received official CORSIA-tagged credits… ([source](https://www.linkedin.com/company/agasco/#post-12b792547fa7))
-- **2026-10-07** — News: South Pole, Gaïago Issue Europe’s First Gold Standard Soil Carbon Credits - ESG News ([source](https://esgnews.com/south-pole-gaiago-issue-europes-first-gold-standard-soil-carbon-credits/))
-- **2026-10-07** — News: Sylvera: Our Q3 2026 carbon market data Retirements fell 9% YoY to 30.6M, but market value rose ([source](https://www.linkedin.com/company/sylveracarbon/#post-5c381b2ea635))
-- **2026-10-07** — News: Gold Standard: Without healthy soil, life on our planet cannot thrive. It is not only a critical… ([source](https://www.linkedin.com/company/gold-standard/#post-1d2a7c299ecb))
-- **2026-09-21** — News: Columbia University: Carbon Markets Are Entering a New Regulatory Era ([source](https://carbonherald.com/columbia-university-carbon-markets-are-entering-a-new-regulatory-era/))
-- **2026-09-08** — News: South Pole: ð Carbon Check (India) Private Limited is proud to announce the successful… ([source](https://www.linkedin.com/company/south-pole-/#post-1f1164ba99f7))
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.goldstandard.org/))
+- **2026-11-28:** Listed as side business ([source](https://www.goldstandard.org/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Registry and standard ([source](https://www.goldstandard.org/))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.goldstandard.org/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-11-20:** Gold Standard: Chile has recognised Gold Standard as an eligible programme under its Article 6 ... ([source](https://www.linkedin.com/company/gold-standard/#post-ec54238503ec))
+- **2026-11-09:** Gold Standard releases PARC methodology for biochar carbon removal projects ([source](https://www.carbon.fyi/news/89c0d466))
+- **2026-11-07:** Andes: New carbon dioxide removal methodology published! Gold Standard has released a Microbial ... ([source](https://www.linkedin.com/company/andesbio/#post-84deb749fb05))
+- **2026-11-06:** Gold Standard Sets 200-Year Storage Test and Three Monitoring Tracks for Biochar Credits ([source](https://esgnews.com/gold-standard-biochar-methodology-parc/))
+- **2026-11-04:** Gold Standard Establishes Verified Carbon Removal Pathways for Distributed and Industrial Biochar ... ([source](https://biochartoday.com/news/gold-standard-establishes-verified-carbon-removal-pathways-for-distributed-and-industrial-biochar-operators/))
+
+<details class="cd-older-news"><summary>Older news (20)</summary><ul><li><strong>2026-11-03:</strong> Gold Standard Unveils First Biochar Methodology For Projects Of All Scales (<a href="https://carbonherald.com/gold-standard-unveils-first-biochar-methodology-for-projects-of-all-scales/" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-15:</strong> Combined Verra, Gold Standard carbon credit retirements down 9% in H1 2026 -report « Carbon ... (<a href="https://carbon-pulse.com/560555/" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-14:</strong> CarbonMeld: Gold Standard has revised Paris alignment rules for 2026 vintages, easing the ... (<a href="https://www.linkedin.com/company/carbonmeld/#post-c778bdeb3c7d" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-09:</strong> Europe Issues First Gold Standard Soil Carbon Credits (<a href="https://serrarigroup.com/europe-issues-first-gold-standard-soil-carbon-credits/" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-08:</strong> Europe’s Soil Carbon Market Gets a First: Gold Standard Credits Issued in France and ... (<a href="https://carboncredits.com/europe-soil-carbon-market-gold-standard-credits/" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-08:</strong> First European Credits Under Gold Standard’s Soil Organic CO2 Framework Methodology Now Available ... (<a href="https://carbonherald.com/first-european-credits-under-gold-standards-soil-organic-co2-framework-methodology-now-available-on-the-market/" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-07:</strong> South Pole, Gaïago Issue Europe’s First Gold Standard Soil Carbon Credits - ESG News (<a href="https://esgnews.com/south-pole-gaiago-issue-europes-first-gold-standard-soil-carbon-credits/" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-07:</strong> Gold Standard: Without healthy soil, life on our planet cannot thrive. It is not only a critical ... (<a href="https://www.linkedin.com/company/gold-standard/#post-1d2a7c299ecb" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-02:</strong> Gold Standard: Hard-to-abate sectors need real action today, not just 2050 targets We are seeing ... (<a href="https://www.linkedin.com/company/gold-standard/#post-981c9cca2bfb" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-02:</strong> Gold Standard: Carbon markets are evolving quickly, with rising integrity expectations. Here are ... (<a href="https://www.linkedin.com/company/gold-standard/#post-e25e47dea997" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-29:</strong> Andes: We’re excited to share that Gold Standard’s Microbial Carbon Dioxide Mineralisation ... (<a href="https://www.linkedin.com/company/andesbio/#post-7b4f2165608b" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-26:</strong> Gold Standard: New Gold Standard tool strengthens requirements to demonstrate that climate ... (<a href="https://www.linkedin.com/company/gold-standard/#post-cb6406cb6d93" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-25:</strong> Verra: Gold Standard and Verra have launched a new tool to help host countries report ... (<a href="https://www.linkedin.com/company/verrastandards/#post-009dc314f731" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-20:</strong> Gold Standard And Verra Launch Tool To Simplify Article 6.2 Carbon Reporting (<a href="https://carbonherald.com/gold-standard-and-verra-launch-tool-to-simplify-article-6-2-carbon-reporting/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-06:</strong> Phlair: Interview: EU should reform #ETS to include direct air capture, the “gold standard” for ... (<a href="https://www.linkedin.com/company/phlair/#post-9e960680a651" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-04:</strong> Gold Standard: July technical round-up Carbon markets are evolving quickly, with rising ... (<a href="https://www.linkedin.com/company/gold-standard/#post-a76823a92e29" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-25:</strong> Agasco: Agasco’s Nigerian Cookstove Project Awarded Gold Standard’s CCP Label! Agasco is proud to ... (<a href="https://www.linkedin.com/company/agasco/#post-a207691b9e1d" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-25:</strong> Agasco: Gold Standard is pleased to announce that we have labelled the first ICVCM Core Carbon ... (<a href="https://www.linkedin.com/company/agasco/#post-10c27d58b1ad" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-07:</strong> Gold Standard Adds First Traditional Political Risk Insurer To CORSIA-Approved List (<a href="https://carbonherald.com/gold-standard-adds-first-traditional-political-risk-insurer-to-corsia-approved-list/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-03:</strong> EU should reform carbon market to include direct air capture, the “gold standard” for removals ... (<a href="https://www.cleanenergywire.org/news/eu-should-reform-carbon-market-include-direct-air-capture-gold-standard-removals-start-ceo" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

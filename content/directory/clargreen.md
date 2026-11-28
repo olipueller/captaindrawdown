@@ -2,10 +2,10 @@
 title: "Clargreen"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes palm kernel shells and black soldier fly frass into a biochar-based organic fertilizer (CO₂ Savior) sold to African smallholder farmers, with carbon credits to be issued under Verra and…"
+description: "Pyrolyzes palm kernel shells and black soldier fly frass into a biochar-based organic fertilizer (CO₂ Savior) sold to African smallholder farmers, with carbon credits to be issued under Verra and Puro.earth standards."
 url: "/directory/clargreen/"
 pathway: "Biochar"
-liveliness: "🔴 Likely Dead"
+liveliness: "Likely dead"
 seo_title: "Clargreen: biochar company, Nigeria | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://clargreen.earth/"
@@ -22,8 +22,8 @@ company_country: "Nigeria"
   <tr><th>Website</th><td><a href="https://clargreen.earth/" target="_blank" rel="noopener">https://clargreen.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/clargreen-technologies/" target="_blank" rel="noopener">clargreen-technologies</a></td></tr>
   <tr><th>Status</th><td>Likely dead<br><small>No dated sign of activity in the last 12 months, and its website shows a parked or abandoned domain (2026-11-28). <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,14 +36,12 @@ Clargreen converts agricultural waste, specifically palm kernel shells, into hig
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://clargreen.earth/))
-- **2026-11-15** — Status Suspect → Likely Dead ([source](https://www.linkedin.com/in/tobechukwu-obi-1ab751263/))
-- **2026-05-01** — Status Active → Suspect ([source](https://www.linkedin.com/in/tobechukwu-obi-1ab751263/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://clargreen.earth/))
-- **2026-04-19** — Status Active → Moderate ([source](https://www.linkedin.com/in/tobechukwu-obi-1ab751263/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://clargreen.earth/about/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.linkedin.com/in/tobechukwu-obi-1ab751263/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://clargreen.earth/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.linkedin.com/in/tobechukwu-obi-1ab751263/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

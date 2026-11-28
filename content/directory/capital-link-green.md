@@ -2,10 +2,10 @@
 title: "Capital Link Green"
 layout: "single"
 type: "directory"
-description: "Pyrolysis of waste biomass into biochar, with credits verified via Isometric and insured via Oka/Lloyd's of London."
+description: "Capital Link Green makes biochar from waste biomass by pyrolysis and sells carbon removal credits registered with Isometric."
 url: "/directory/capital-link-green/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Capital Link Green: biochar company | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.capital.link/"
@@ -19,13 +19,13 @@ company_url: "https://www.capital.link/"
   <tr><th>Country</th><td>Unknown</td></tr>
   <tr><th>Website</th><td><a href="https://www.capital.link/" target="_blank" rel="noopener">https://www.capital.link/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Isometric</td></tr>
 </table>
 
 ## About
 
-Capital Link Green (CLG) produces biochar via pyrolysis of waste biomass and issues carbon removal credits. The company markets credits verified under Isometric methodology and insured against reversal via Oka/Lloyd's of London. Biochar products target applications including agriculture, water filtration, cement blending, and mine remediation.
+Capital Link Green (CLG) turns forest residue, agricultural byproducts and textile waste into biochar by high-temperature pyrolysis and sells carbon removal credits from it. It was founded in 2024 as part of Capital Link Group and works with kiln and biochar partner Biochar Now LLC. Its biochar project is registered with Isometric, data checks run through Offstream, and buyers can insure credits against reversal through Oka, backed by Lloyd's of London. The biochar is also sold for agriculture, water filtration, mine remediation and cement blending.
 
 ![Capital Link Green website](/screenshots/capital-link-green.png)
 
@@ -41,14 +41,14 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.capital.link/))
-- **2026-11-28** — Method set to Biochar production ([source](https://www.capital.link/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.capital.link/))
-- **2026-04-19** — Merged a duplicate entry: Capital Link
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.capital.link/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.capital.link/))
+- **2026-11-28:** Method set to Biochar production ([source](https://www.capital.link/))
+- **2026-04-19:** Merged with a duplicate entry: Capital Link
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.capital.link/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

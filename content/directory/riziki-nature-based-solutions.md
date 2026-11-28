@@ -2,10 +2,10 @@
 title: "Riziki Nature Based Solutions"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes invasive Prosopis juliflora biomass into biochar for soil application and carbon sequestration, alongside biofuel for industrial boilers."
+description: "Turns invasive mesquite cleared in Kenya into biochar in mobile kilns and sells biochar, carbon removal credits and kiln licences."
 url: "/directory/riziki-nature-based-solutions/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Riziki Nature Based Solutions: biochar company, Kenya | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.nbs-ea.com/"
@@ -22,13 +22,13 @@ company_country: "Kenya"
   <tr><th>Website</th><td><a href="https://www.nbs-ea.com/" target="_blank" rel="noopener">https://www.nbs-ea.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/riziki-nature-based-solutions/" target="_blank" rel="noopener">riziki-nature-based-solutions</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Riziki Nature Based Solutions is a Kenya-based startup that harvests invasive Prosopis juliflora (mesquite) biomass and converts it into industrial biofuel and biochar. The biochar line pyrolyzes invasive woody biomass to sequester carbon and amend degraded rangeland soils, while also providing a lower-emission fuel alternative for Kenyan industry.
+Riziki Nature Based Solutions is a Nairobi-based company that clears invasive mesquite (Prosopis juliflora) from farm and conservation land in Kenya with local communities and turns it into biochar in its own mobile Nomad Pyro System kilns. Its operation in Baringo County has run since 2022 with 25 mobile kilns, according to its website, and has land agreements with the Kibogoch and Shompole conservancies, a partnership with Baringo County Government and scientific oversight from KEFRI. The company sells the biochar as a soil amendment, offers carbon removal credits, including forward credits, made under Puro.earth's biochar methodology, and sells and licenses its kiln to other producers.
 
 ![Riziki Nature Based Solutions website](/screenshots/riziki-nature-based-solutions.png)
 
@@ -36,13 +36,12 @@ Riziki Nature Based Solutions is a Kenya-based startup that harvests invasive Pr
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Biochar production ([source](https://www.nbs-ea.com/))
-- **2026-09-15** — Status Active → Likely Dead ([source](https://www.nbs-ea.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.nbs-ea.com/))
-- **2026-04-19** — Status Moderate → Active ([source](https://www.nbs-ea.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.nbs-ea.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.nbs-ea.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.nbs-ea.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

@@ -2,16 +2,18 @@
 title: "Erda Illumine"
 layout: "single"
 type: "directory"
-description: "Develops carbon projects, including a biochar initiative that pyrolyzes crop and forestry residues into biochar for soil application, registered with Carbon Standards International (Global Artisan…"
+description: "Kolkata-based developer of carbon credit projects, mostly emission reductions, with one biochar carbon-removal initiative."
 url: "/directory/erda-illumine/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Erda Illumine: biochar as a side business, India | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://erdaillumine.com/"
 company_country: "India"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar initiative counts as durable carbon removal here. The renewable energy, energy efficiency, biomass pellet, bioethanol and agriculture projects produce emission-reduction credits, not removals.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -20,23 +22,24 @@ company_country: "India"
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://erdaillumine.com/" target="_blank" rel="noopener">https://erdaillumine.com/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Erda Illumine Low Carbon Solutions Pvt. Ltd. is a small climate project developer in Kolkata, founded by Etti Khanna and Gagandeep Arya. Its portfolio is mostly emission-reduction projects under voluntary and Article 6 mechanisms, such as cookstoves, biomass pellets and regenerative agriculture. It also runs one carbon-removal line: a biochar project that uses agricultural and forestry residues.
+Erda Illumine Low Carbon Solutions is a climate project developer and carbon advisory firm based in Kolkata, India, founded by Etti Khanna and Gagandeep Arya. It develops projects under voluntary and Article 6 mechanisms in South Asia, Africa and Georgia. Most of these projects are emission reductions such as wind, solar, hydro, energy efficiency in buildings, biomass pellets and bioethanol, alongside afforestation, mangrove restoration and agriculture projects. Its carbon-removal line is a biochar initiative listed on its website.
 
 
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://erdaillumine.com/))
-- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://erdaillumine.com/))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://erdaillumine.com/carbon-removal-through-biochar-initiative/))
-- **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://erdaillumine.com/))
-- **2026-11-16** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://erdaillumine.com/))
+- **2026-11-28:** Method set to Smallholder kiln projects ([source](https://erdaillumine.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as Biochar, side business ([source](https://erdaillumine.com/))
+- **2026-11-16:** Added to the directory
 
 ---
 

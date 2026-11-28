@@ -5,7 +5,7 @@ type: "directory"
 description: "Applies crushed volcanic rock to nutrient-poor smallholder farmland in Indonesia to speed up rock weathering, which removes CO2 permanently, and measures removal with its own solid-phase MRV method."
 url: "/directory/renual/"
 pathway: "Enhanced Weathering"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Renual: enhanced weathering company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://renual.earth/"
@@ -20,7 +20,7 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://renual.earth/" target="_blank" rel="noopener">https://renual.earth/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -33,10 +33,11 @@ Renual, Inc. is a startup based in San Francisco that does enhanced rock weather
 
 ## History
 
-- **2026-11-28** — Method set to Cropland rock application ([source](https://renual.earth/))
-- **2026-11-16** — Classified as Enhanced Weathering, supplier, 🟡 Moderate ([source](https://renual.earth/))
-- **2026-11-16** — Classified as Enhanced Weathering, supplier, 🟡 Moderate ([source](https://climatebase.org/company/1142959/renual))
-- **2026-11-16** — Added to the directory ([source](https://renual.earth/))
+### The entry
+
+- **2026-11-28:** Method set to Cropland rock application ([source](https://renual.earth/))
+- **2026-11-16:** Classified as Enhanced Weathering, supplier ([source](https://climatebase.org/company/1142959/renual))
+- **2026-11-16:** Added to the directory ([source](https://renual.earth/))
 
 ---
 

@@ -2,10 +2,10 @@
 title: "American BioCarbon"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes sugarcane bagasse (a sugar-mill byproduct) into biochar and fuel pellets, generating Puro.earth CORCs at a co-located facility with Cora Texas Sugar Mill in White Castle, Louisiana."
+description: "Makes biochar from sugarcane bagasse at a sugar mill in Louisiana and sells Puro.earth-certified carbon removal, along with fuel pellets and energy."
 url: "/directory/american-biocarbon/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "American BioCarbon: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://americanbiocarbon.com/"
@@ -22,14 +22,14 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://americanbiocarbon.com/" target="_blank" rel="noopener">https://americanbiocarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/americanbiocarbon/" target="_blank" rel="noopener">americanbiocarbon</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2027-07-04 (registry read 2026-11-16) and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2027-07-04)</small></td></tr>
 </table>
 
 ## About
 
-American BioCarbon produces biochar, renewable energy, and carbon removal credits at its facility in Louisiana, USA, and is currently constructing one of the largest industrial biochar plants in the country, set to go live in 2026 as a self-powered facility. The company uses its patented Biomass Separation Unit combined with a proprietary pyrolysis process to transform bagasse, a byproduct of sugar cane processing, into biochar. Its CORCs are certified via Puro.earth and its biochar earned OMRI listing for organic agriculture use in January 2025.
+American BioCarbon turns sugarcane bagasse, a byproduct of sugar milling, into biochar at a facility co-located with the Cora Texas Sugar Mill in White Castle, Louisiana. It uses a Biomass Separation Unit and a pyrolysis process, and it also produces fuel pellets and renewable energy. Its biochar project is registered with Puro.earth, which issues CO2 Removal Certificates (CORCs) for it. In January 2025 its biochar received an OMRI listing for use in organic agriculture.
 
 ![American BioCarbon website](/screenshots/american-biocarbon.png)
 
@@ -48,13 +48,16 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://americanbiocarbon.com/))
-- **2026-10-16** — News: American BioCarbon CT, LLC - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/american-biocarbon-ct-llc/))
-- **2026-08-29** — News: BBI International and Biomass Magazine Co-Locate the North American Biocarbon Conference to Expand… ([source](https://biochartoday.com/news/bbi-international-and-biomass-magazine-co-locate-the-north-american-biocarbon-conference-to-expand-commercial-synergies/?utm_source=bluesky&utm_medium=jetpack_social))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://americanbiocarbon.com/pages/about-us))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://americanbiocarbon.com/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.businesswire.com/news/home/20250117713162/en/American-BioCarbon-Biochar-Achieves-OMRI-Listing-for-Organic-Crop-Fertilizer-and-Soil-Amendments))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://americanbiocarbon.com/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.businesswire.com/news/home/20250117713162/en/American-BioCarbon-Biochar-Achieves-OMRI-Listing-for-Organic-Crop-Fertilizer-and-Soil-Amendments))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-10-16:** American BioCarbon CT, LLC - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/american-biocarbon-ct-llc/))
+- **2026-08-29:** BBI International and Biomass Magazine Co-Locate the North American Biocarbon Conference to Expand ... ([source](https://biochartoday.com/news/bbi-international-and-biomass-magazine-co-locate-the-north-american-biocarbon-conference-to-expand-commercial-synergies/))
 
 ---
 

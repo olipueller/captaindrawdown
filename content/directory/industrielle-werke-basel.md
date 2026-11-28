@@ -5,7 +5,7 @@ type: "directory"
 description: "Operates PYREG and BIOMACON biomass pyrolysis plants that carbonise regional wood/green waste at 500-700°C, producing EBC-AgroBio biochar and feeding waste heat into Basel's district heating network."
 url: "/directory/industrielle-werke-basel/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Industrielle Werke Basel: biochar as a side business, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.iwb.ch/"
@@ -22,8 +22,8 @@ company_country: "Switzerland"
   <tr><th>Website</th><td><a href="https://www.iwb.ch/" target="_blank" rel="noopener">https://www.iwb.ch/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/iwb-industrielle-werke-basel/" target="_blank" rel="noopener">iwb-industrielle-werke-basel</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
@@ -36,16 +36,15 @@ IWB (Industrielle Werke Basel) is the municipal utility of Basel-City providing 
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Method set to Biochar production ([source](https://www.iwb.ch/))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.biomacon.com/post/participation-of-biomacon-in-the-maispracher-w%C3%A4rmeverbund-project-switzerland))
-- **2026-04-19** — Merged a duplicate entry: Industrielle Werke Basel IWB
-- **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://www.iwb.ch/angebote/produkte/pflanzenkohle))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://www.biomacon.com/post/participation-of-biomacon-in-the-maispracher-w%C3%A4rmeverbund-project-switzerland?lang=en))
-- **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://pyreg.com/flagship-project-climate-neutral-district-heating-in-basel/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.iwb.ch/))
+- **2026-11-28:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.biomacon.com/post/participation-of-biomacon-in-the-maispracher-w%C3%A4rmeverbund-project-switzerland))
+- **2026-04-19:** Merged with a duplicate entry: Industrielle Werke Basel IWB
+- **2026-04-19:** Website address added
+- **2026-04-19:** Classified as Biochar, division of a larger company ([source](https://pyreg.com/flagship-project-climate-neutral-district-heating-in-basel/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

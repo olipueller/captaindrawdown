@@ -2,10 +2,10 @@
 title: "Oncra"
 layout: "single"
 type: "directory"
-description: "Open-source MRV, certification standard, and registry framework for nature-based carbon removal credits, with associated Onsets.org marketplace."
+description: "Dutch certification scheme and public registry that issues carbon removal certificates for projects storing carbon in land, oceans, rocks and biobased materials."
 url: "/directory/oncra/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Oncra: carbon removal services across pathways, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://oncra.org"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/oncra/"
 company_country: "Netherlands"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Certification of biochar, enhanced rock weathering and biobased construction materials covers storage that can last decades or longer. Certificates for soil carbon, agroforestry, seaweed and coastal ecosystems cover reversible, shorter-lived storage and do not count as durable removal here.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
@@ -23,14 +25,14 @@ company_country: "Netherlands"
   <tr><th>Website</th><td><a href="https://oncra.org" target="_blank" rel="noopener">https://oncra.org</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/oncra/" target="_blank" rel="noopener">oncra</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-07)</small><br><small>Rests on a public mention on 2026-11-07. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/climate-cleanup-foundation/">Climate Cleanup Foundation</a><br><small>Entries that belong together (foundation and its framework); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/climate-cleanup-foundation/">Climate Cleanup Foundation</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
 
-Oncra (Open Natural Carbon Removal Accounting) is a carbon-removal certification framework developed by the Netherlands-based Climate Cleanup Foundation. It quantifies, verifies, and certifies nature-based CDR projects across land, oceans, rocks, and constructions, issuing measurement-based removal credits that are sold via the affiliated Onsets.org platform.
+Oncra is a carbon removal certification scheme steward-owned by the Climate Cleanup Foundation, a non-profit foundation in Amsterdam. It sets methods, assesses projects and issues certificates for carbon stored in land, oceans, rocks and biobased construction materials, and keeps a public registry and ledger of issued, transferred and retired certificates. Its registry lists 176 projects, including farms and agroforestry sites in the Netherlands and Portugal. Oncra does not sell certificates itself, and in May 2026 it applied to the EU CRCF framework for its biochar methodology and is being assessed against the ICVCM Core Carbon Principles.
 
 ![Oncra website](/screenshots/oncra.png)
 
@@ -38,17 +40,19 @@ Oncra (Open Natural Carbon Removal Accounting) is a carbon-removal certification
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://oncra.org))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Registry and standard ([source](https://oncra.org))
-- **2026-11-07** — News: Oncra: New Horizon Europe calls for proposals are now final and public, with strong synergies to... ([source](https://www.linkedin.com/company/oncra/#post-c59cc32b57a7))
-- **2026-08-30** — News: Scature: Q2 2026 just became the biggest quarter carbon removal has ever seen. 2.1 million tonnes… ([source](https://www.linkedin.com/company/scature/#post-9b16d4fa6d95))
-- **2026-08-16** — News: Oncra: 466 tonnes of COâ sequestered in Dutch soil. ð¦ Arlande , together with Coppa… ([source](https://www.linkedin.com/company/oncra/#post-cb798760feba))
-- **2026-07-25** — News: Oncra: 466 tonnes of CO2 sequestered in Dutch soil. Arlande , together with Coppa , Hospitality… ([source](https://www.linkedin.com/company/oncra/#post-fc3522cbed2c))
-- **2026-07-25** — News: Scature: A CO2 offset isn't a receipt. It's a farm you can walk through. This year, Coppa Group and ([source](https://www.linkedin.com/company/scature/#post-baf58356f492))
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://oncra.org/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://oncra.org))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Registry and standard ([source](https://oncra.org))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://oncra.org/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-11-07:** Oncra: New Horizon Europe calls for proposals are now final and public, with strong synergies to ... ([source](https://www.linkedin.com/company/oncra/#post-c59cc32b57a7))
+- **2026-08-16:** Oncra: 466 tonnes of CO2 sequestered in Dutch soil. Arlande , together with Coppa ... ([source](https://www.linkedin.com/company/oncra/#post-cb798760feba))
 
 ---
 

@@ -2,10 +2,10 @@
 title: "Preol"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes post-harvest rapeseed chaff in a PX1500 unit to produce biochar used as a soil amendment and long-term carbon store."
+description: "Czech rapeseed processor that makes biodiesel, edible oil and feed, and pyrolyzes rapeseed chaff into biochar for soils."
 url: "/directory/preol/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Preol: biochar as a side business, Czech Republic | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.preol.cz/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/aspreol/"
 company_country: "Czech Republic"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar made from rapeseed chaff and applied to soil or substrates counts as durable carbon removal. The biodiesel, edible oil, glycerine and feed business is not removal, and the biodiesel is burned as fuel.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -22,13 +24,13 @@ company_country: "Czech Republic"
   <tr><th>Website</th><td><a href="https://www.preol.cz/" target="_blank" rel="noopener">https://www.preol.cz/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aspreol/" target="_blank" rel="noopener">aspreol</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-PREOL, a.s. is the largest Czech rapeseed processor and a member of the AGROFERT Group, operating a large biodiesel, edible oil, glycerine and animal-feed plant in Lovosice that processes about 460,000 tons of rapeseed per year. In November 2024 PREOL commissioned a PX1500 pyrolysis unit that converts rapeseed chaff (~2,350 t/yr input) into roughly 715 t/yr of biochar, which is sold as a soil amendment and carbon-storage product. Biochar is a small adjacent activity within a core biofuels/food-oil business that would continue to exist without it.
+PREOL, a.s. is a rapeseed processor in Lovosice, Czech Republic, and part of the AGROFERT group. Its plant processes up to 460,000 tonnes of rapeseed a year into biodiesel (FAME), edible rapeseed oil, glycerine and animal feed. Since November 2024 it also runs a PX1500 pyrolysis unit that turns rapeseed chaff into about 715 tonnes of biochar a year. The biochar is sold as a soil amendment and for substrates such as green roofs.
 
 ![Preol website](/screenshots/preol.png)
 
@@ -36,21 +38,16 @@ PREOL, a.s. is the largest Czech rapeseed processor and a member of the AGROFERT
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Method set to Biochar production ([source](https://www.preol.cz/))
-- **2026-09-15** — Status Likely Dead → Active ([source](https://uroda.cz/zaostreno-na-snizeni-emisi-z-repky/))
-- **2026-06-15** — Status Active → Likely Dead ([source](https://uroda.cz/zaostreno-na-snizeni-emisi-z-repky/))
-- **2026-05-01** — Status Likely Dead → Active ([source](https://uroda.cz/zaostreno-na-snizeni-emisi-z-repky/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://uroda.cz/zaostreno-na-snizeni-emisi-z-repky/))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://preol.cz/en/))
-- **2026-04-19** — Merged a duplicate entry: PREOL Biochar
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://preol.cz/en/trade/biochar/))
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Status Active → Likely Dead ([source](https://uroda.cz/zaostreno-na-snizeni-emisi-z-repky/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://preol.cz/en/trade/biochar/))
-- **2026-04-18** — Classified as Biochar, division, 🟢 Active ([source](https://preol.cz/en/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.preol.cz/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://preol.cz/en/))
+- **2026-04-19:** Merged with a duplicate entry: PREOL Biochar
+- **2026-04-19:** Now listed as division of a larger company ([source](https://preol.cz/en/trade/biochar/))
+- **2026-04-19:** Now listed as supplier ([source](https://preol.cz/en/trade/biochar/))
+- **2026-04-18:** Classified as Biochar, division of a larger company ([source](https://preol.cz/en/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

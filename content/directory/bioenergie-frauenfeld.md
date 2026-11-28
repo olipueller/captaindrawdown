@@ -2,10 +2,10 @@
 title: "Bioenergie Frauenfeld"
 layout: "single"
 type: "directory"
-description: "Operates a 4 MW SynCraft wood-gas CHP plant that pyrolyzes residual forestry wood to co-produce electricity, district/process heat, and EBC-certified biochar (~3,500 t/yr, ~12,000 t CO2 removed…"
+description: "Turns regional residual wood into biochar by pyrolysis in Frauenfeld, Switzerland, and uses the process gas for electricity and heat."
 url: "/directory/bioenergie-frauenfeld/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Bioenergie Frauenfeld: biochar as a side business, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.bioenergie-frauenfeld.ch/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/bioenergie-frauenfeld/"
 company_country: "Switzerland"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar placed in soils, substrates and building materials counts as durable carbon removal here. The electricity and heat the plant produces are renewable energy, not removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -22,15 +24,15 @@ company_country: "Switzerland"
   <tr><th>Website</th><td><a href="https://www.bioenergie-frauenfeld.ch/" target="_blank" rel="noopener">https://www.bioenergie-frauenfeld.ch/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bioenergie-frauenfeld/" target="_blank" rel="noopener">bioenergie-frauenfeld</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-13)</small><br><small>Rests on a public mention on 2026-11-13. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Also listed</th><td><a href="/directory/energie-360/">Energie 360°</a><br><small>Entries that belong together (shareholder and plant company); each is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/energie-360/">Energie 360°</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Bioenergie Frauenfeld AG is a Swiss wood CHP plant operator jointly owned by Energie 360° AG and Schweizer Zucker AG, operating one of the world's largest SynCraft pyrolysis-based wood gasification plants in Frauenfeld, Thurgau. The 4 MW plant processes ~25,000 tonnes of residual wood annually into electricity for ~8,000 households, heat for the adjacent sugar factory and district heating, plus biochar as a third product. Biochar/CDR is an adjacent revenue stream to the core energy generation business.
+Bioenergie Frauenfeld AG runs a wood-fired combined heat and power plant in Frauenfeld, Switzerland, founded jointly by Energie 360° AG and Schweizer Zucker AG and in operation since spring 2022. The plant pyrolyses regional residual wood from forest and landscape care, storm damage and pest-infested trees into wood biochar. The gas from the process is turned into electricity for the grid and heat for the Schweizer Zucker sugar factory and the Thurplus district heating network. The biochar goes to agriculture, horticulture, growing substrates and construction, and in August 2026 the company issued its first carbon removal credits in the Isometric registry.
 
 ![Bioenergie Frauenfeld website](/screenshots/bioenergie-frauenfeld.png)
 
@@ -38,19 +40,22 @@ Bioenergie Frauenfeld AG is a Swiss wood CHP plant operator jointly owned by Ene
 
 ## History
 
-- **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.bioenergie-frauenfeld.ch/))
-- **2026-11-13** — News: Bioenergie Frauenfeld: More than 70% of all biochar carbon removal delivered worldwide in… ([source](https://www.linkedin.com/company/bioenergie-frauenfeld/#post-542926d6ae99))
-- **2026-10-12** — News: Bioenergie Frauenfeld: Bioenergie Frauenfeld AG issues first Credits into Isometric registry We… ([source](https://www.linkedin.com/company/bioenergie-frauenfeld/#post-d3b934415a1f))
-- **2026-09-06** — News: Bioenergie Frauenfeld: ð± Bioenergie Frauenfeld AG issues first Credits into Isometric… ([source](https://www.linkedin.com/company/bioenergie-frauenfeld/#post-03ca7a7db669))
-- **2026-08-12** — News: Isometric: Isometric has certified its first carbon removal project in Switzerland. Bioenergie… ([source](https://www.linkedin.com/company/exponential-hq/#post-7fb5e90ba3e3))
-- **2026-08-08** — News: Bioenergie Frauenfeld: Bioenergie Frauenfeld AG issues first Credits into Isometric registry We… ([source](https://www.linkedin.com/company/bioenergie-frauenfeld/#post-2850ac662ad0))
-- **2026-08-06** — News: Syncraft: Bioenergie Frauenfeld AG issues first Credits into Isometric registry We are proud to… ([source](https://www.linkedin.com/company/syncraft/#post-4dc6624172c8))
-- **2026-08-06** — News: Isometric Issues First Swiss Biochar Certificates to Bioenergie Frauenfeld AG – Biochar Today ([source](https://biochartoday.com/news/isometric-issues-first-swiss-biochar-certificates-to-bioenergie-frauenfeld-ag/))
-- **2026-05-06** — News: #climateweekzurich #bioenergie #carbonremoval #cdr #klimapositiveenergie… ([source](https://www.linkedin.com/feed/update/urn:li:share:7457433884553576448/))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.syncraft.at/en/references/frauenfeld/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.jenbacher.com/en/case-studies/syncraft-frauenfeld))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.bioenergie-frauenfeld.ch/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar as a co-product ([source](https://www.bioenergie-frauenfeld.ch/))
+- **2026-04-19:** Now listed as side business ([source](https://www.syncraft.at/en/references/frauenfeld/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.bioenergie-frauenfeld.ch/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-13:** Bioenergie Frauenfeld: More than 70% of all biochar carbon removal delivered worldwide in October ... ([source](https://www.linkedin.com/company/bioenergie-frauenfeld/#post-542926d6ae99))
+- **2026-10-12:** Bioenergie Frauenfeld: Bioenergie Frauenfeld AG issues first Credits into Isometric registry We ... ([source](https://www.linkedin.com/company/bioenergie-frauenfeld/#post-d3b934415a1f))
+- **2026-08-12:** Isometric: Isometric has certified its first carbon removal project in Switzerland. Bioenergie ... ([source](https://www.linkedin.com/company/exponential-hq/#post-7fb5e90ba3e3))
+- **2026-08-06:** Syncraft: Bioenergie Frauenfeld AG issues first Credits into Isometric registry We are proud to ... ([source](https://www.linkedin.com/company/syncraft/#post-4dc6624172c8))
+- **2026-08-06:** Isometric Issues First Swiss Biochar Certificates to Bioenergie Frauenfeld AG – Biochar ... ([source](https://biochartoday.com/news/isometric-issues-first-swiss-biochar-certificates-to-bioenergie-frauenfeld-ag/))
+
+<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-05-06:</strong> #climateweekzurich #bioenergie #carbonremoval #cdr #klimapositiveenergie ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7457433884553576448/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

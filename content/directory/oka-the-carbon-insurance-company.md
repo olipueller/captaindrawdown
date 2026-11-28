@@ -2,10 +2,10 @@
 title: "Oka, The Carbon Insurance Company"
 layout: "single"
 type: "directory"
-description: "Writes insurance products (invalidation, delivery and Article 6 corresponding-adjustment cover) for carbon credits, including CDR credits such as biochar, through a Lloyd's service company and…"
+description: "Writes insurance products (invalidation, delivery and Article 6 corresponding-adjustment cover) for carbon credits, including CDR credits such as biochar, through a Lloyd's service company and syndicate structure."
 url: "/directory/oka-the-carbon-insurance-company/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Oka, The Carbon Insurance Company: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carboninsurance.co"
@@ -20,7 +20,7 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://carboninsurance.co" target="_blank" rel="noopener">https://carboninsurance.co</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-17)</small><br><small>Rests on a post dated 2026-11-17 on its website. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -33,12 +33,13 @@ Oka, The Carbon Insurance Company is a carbon-credit insurer that sells cover to
 
 ## History
 
-- **2026-11-28** — Status: No recent evidence → Active. Rests on a post dated 2026-11-17 on its website.
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Rating and insurance ([source](https://carboninsurance.co))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://carboninsurance.co/resources?category_equal=news))
-- **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/carbonpool/))
+### The entry
+
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Rating and insurance ([source](https://carboninsurance.co))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (No recent evidence → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as Enabling Tech, enabling company ([source](https://carboninsurance.co/resources?category_equal=news))
+- **2026-11-16:** Added to the directory ([source](https://www.linkedin.com/company/carbonpool/))
 
 ---
 

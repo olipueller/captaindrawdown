@@ -5,7 +5,7 @@ type: "directory"
 description: "Industry association / policy advocacy body representing CDR developers, investors, and buyers before the EU and UNFCCC."
 url: "/directory/negative-emissions-platform/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Negative Emissions Platform: carbon removal services across pathways, Belgium | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.negative-emissions.org"
@@ -22,8 +22,8 @@ company_country: "Belgium"
   <tr><th>Website</th><td><a href="https://www.negative-emissions.org" target="_blank" rel="noopener">https://www.negative-emissions.org</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/negative-emissions-platform/" target="_blank" rel="noopener">negative-emissions-platform</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-25)</small><br><small>Rests on a public mention on 2026-11-25. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -36,36 +36,22 @@ The Negative Emissions Platform (NEP) is a Brussels-based non-profit membership 
 
 ## History
 
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Research and field building ([source](https://www.negative-emissions.org))
-- **2026-11-25** — News: For hard-to-abate sectors like aviation, permanent carbon removal is part of the route to net… ([source](https://www.linkedin.com/feed/update/urn:li:share:7531330266636632067/))
-- **2026-11-24** — News: Negative Emissions Platform | 7 likes · 2 comments | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:share:7530983294897885186/))
-- **2026-11-23** — News: Negative Emissions Platform | 1 like · 1 comment | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:share:7530606868021538816/))
-- **2026-11-19** — News: Don’t take our word for it. Take the science’s. For years, we’ve argued that cutting emissions... ([source](https://www.linkedin.com/feed/update/urn:li:share:7529151944498704384/))
-- **2026-11-13** — News: BREAKING Carbon dioxide removal has entered the COP31 cover decision conversation. Today the... ([source](https://www.linkedin.com/feed/update/urn:li:share:7526913302829113345/))
-- **2026-11-12** — News: What does a day in carbon removal actually look like? Welcome to A Day in Removals, a new NEP... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7526564013783261184/))
-- **2026-11-10** — News: 2031 sounds far away. For carbon removal, it’s basically tomorrow. That’s the argument from… ([source](https://www.linkedin.com/feed/update/urn:li:share:7525862615030444032/))
-- **2026-11-10** — News: Secretary-General Chris Sherwood is representing the Negative Emissions Platform at the European... ([source](https://www.linkedin.com/feed/update/urn:li:share:7525909024568074240/))
-- **2026-11-10** — News: Timber Carbon: Thank you, Negative Emissions Platform , for filming Frank's announcements at… ([source](https://www.linkedin.com/company/timberfinance/#post-86492eb4da9c))
-- **2026-11-09** — News: The Think Negative - Carbon Dioxide Removal Pavilion is now open in the Blue Zone at COP31 in... ([source](https://www.linkedin.com/feed/update/urn:li:share:7525522208346075136/))
-- **2026-11-06** — News: !!Carbon removal has a new route to EU funding!! For the first time ever, carbon removal is a... ([source](https://www.linkedin.com/feed/update/urn:li:share:7524433512209534977/))
-- **2026-11-05** — News: Heading to COP31? Swipe for a preview of what’s on at the Think Negative - Carbon Dioxide Removal... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7523761524612624384/))
-- **2026-11-01** — News: Negative Emissions Platform: You may have heard the good news coming from Sweden! Our member Sysav… ([source](https://www.linkedin.com/company/negative-emissions-platform/#post-520a3d63b1e2))
-- **2026-10-30** — News: CDR Momentum, Edition IV NEP members are at the heart of this month’s carbon removal highlights. ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7521873958280011776/))
-- **2026-10-28** — News: You may have heard the good news coming from Sweden! Our member Sysav has secured further public… ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7520781965625802752/))
-- **2026-10-22** — News: The ETS is moving quickly and it&amp;#39;s easy to get lost with where we&amp;#39;re at. Here is a… ([source](https://www.linkedin.com/feed/update/urn:li:share:7518601101084979200/))
-- **2026-10-17** — News: Today, we brought together EU policymakers, the carbon removal industry, NGOs and other industry… ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7516474256092798976/))
-- **2026-10-15** — News: European policy will shape who can sell carbon removals, who buys them and what gets financed. Your ([source](https://www.linkedin.com/feed/update/urn:li:share:7516076090986176512/))
-- **2026-10-12** — News: Terradot joins the Negative Emissions Platform ([source](https://www.negative-emissions.org/updates/terradot-joins-the-negative-emissions-platform))
-- **2026-10-08** — News: Europe’s emissions cap is shrinking &mdash; Negative Emissions Platform ([source](https://www.negative-emissions.org/europes-emissions-cap-is-shrinking))
-- **2026-10-05** — News: Skyrenu: 250 million allowances is not the same as 250 million tonnes removed. In July, the Europe ([source](https://www.linkedin.com/company/skyrenu-technologies/#post-46fd8a853546))
-- **2026-10-02** — News: We’re hiring: Secretary-General of the Negative Emissions Platform ([source](https://www.negative-emissions.org/updates/were-hiring-new-secretary-general-of-the-negative-emissions-platform))
-- **2026-09-25** — News: Negative Emissions Platform: As MEP Peter Liese publishes his draft report on the EU ETS, the… ([source](https://www.linkedin.com/company/negative-emissions-platform/#post-312a139b4ed5))
-- **2026-09-23** — News: Financing the Price Gap: Making 250 Mean 250 in the EU ETS | Negative Emissions Platform ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7508097369582948353/))
-- **2026-09-22** — News: Today is a good day for permanent carbon removals in Europe. MEP Peter Liese’s draft report on the ([source](https://www.linkedin.com/feed/update/urn:li:share:7507691856651268096/))
-- **2026-09-16** — News: “Europe can, must and will stay the course on our climate targets.”- a welcome message from… ([source](https://www.linkedin.com/feed/update/urn:li:share:7505927075082690560/))
-- **2026-09-16** — News: Exomad Green joins the Negative Emissions Platform | Negative Emissions Platform ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7505949087230218241/))
-- **2026-09-16** — News: Exomad Green joins the Negative Emissions Platform ([source](https://www.negative-emissions.org/updates/exomad-green-joins-the-negative-emissions-platform))
+### The entry
+
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Research and field building ([source](https://www.negative-emissions.org))
+- **2026-04-18:** Classified as Enabling Tech, enabling company ([source](https://www.negative-emissions.org/))
+- **2026-04-18:** Added to the directory ([source](https://www.negative-emissions.org/updates/the-italian-carbon-removal-network-is-live))
+
+### News that name the company
+
+- **2026-11-24:** Negative Emissions Platform / 7 likes · 2 comments / LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:share:7530983294897885186/))
+- **2026-11-23:** Negative Emissions Platform / 1 like · 1 comment / LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:share:7530606868021538816/))
+- **2026-11-10:** Secretary-General Chris Sherwood is representing the Negative Emissions Platform at the European ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7525909024568074240/))
+- **2026-11-10:** Timber Carbon: Thank you, Negative Emissions Platform , for filming Frank's announcements at Carbon ... ([source](https://www.linkedin.com/company/timberfinance/#post-86492eb4da9c))
+- **2026-11-09:** The Think Negative - Carbon Dioxide Removal Pavilion is now open in the Blue Zone at COP31 in ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7525522208346075136/))
+
+<details class="cd-older-news"><summary>Older news (20)</summary><ul><li><strong>2026-11-05:</strong> Heading to COP31? Swipe for a preview of what’s on at the Think Negative - Carbon Dioxide Removal ... (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7523761524612624384/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-01:</strong> Negative Emissions Platform: You may have heard the good news coming from Sweden! Our member Sysav ... (<a href="https://www.linkedin.com/company/negative-emissions-platform/#post-520a3d63b1e2" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-12:</strong> Terradot joins the Negative Emissions Platform (<a href="https://www.negative-emissions.org/updates/terradot-joins-the-negative-emissions-platform" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-08:</strong> Europe’s emissions cap is shrinking, Negative Emissions Platform (<a href="https://www.negative-emissions.org/europes-emissions-cap-is-shrinking" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-02:</strong> We’re hiring: Secretary-General of the Negative Emissions Platform (<a href="https://www.negative-emissions.org/updates/were-hiring-new-secretary-general-of-the-negative-emissions-platform" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-25:</strong> Negative Emissions Platform: As MEP Peter Liese publishes his draft report on the EU ETS, the ... (<a href="https://www.linkedin.com/company/negative-emissions-platform/#post-312a139b4ed5" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-23:</strong> Financing the Price Gap: Making 250 Mean 250 in the EU ETS | Negative Emissions Platform (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7508097369582948353/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-16:</strong> Exomad Green joins the Negative Emissions Platform | Negative Emissions Platform (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7505949087230218241/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-16:</strong> Exomad Green joins the Negative Emissions Platform (<a href="https://www.negative-emissions.org/updates/exomad-green-joins-the-negative-emissions-platform" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-09:</strong> Sysav joins the Negative Emissions Platform (<a href="https://www.negative-emissions.org/updates/sysav-joins-the-negative-emissions-platform" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-09:</strong> The Negative Emissions Platform has published a new position paper on integrating permanent carbon ... (<a href="https://www.negative-emissions.org/updates/the-negative-emissions-platform-has-published-a-new-position-paper-on-integrating-permanent-carbon-removals-into-the-eu-ets" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-07:</strong> Pre-2031 CDR delivery timeline | Negative Emissions Platform (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7502683295449628673/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-02:</strong> BlueLayer joins the Negative Emissions Platform (<a href="https://www.negative-emissions.org/updates/bluelayer-joins-the-negative-emissions-platform" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-29:</strong> CDR Momentum, Edition III, August | Negative Emissions Platform (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7498298438246273024/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-22:</strong> CDR Supply Showcases, nasdaq, Stockholm | Negative Emissions Platform (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7496548530556366848/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-20:</strong> Negative Emissions Platform: Permanent carbon removal is becoming part of how European cities plan ... (<a href="https://www.linkedin.com/company/negative-emissions-platform/#post-bfef587c91d5" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-14:</strong> What will shape Europe's carbon removal market? | Negative Emissions Platform (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7493671284963328000/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-13:</strong> Negative Emissions Platform: It’s official: carbon removal is returning to the Blue Zone at COP. ... (<a href="https://www.linkedin.com/company/negative-emissions-platform/#post-fee5837e7e65" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-30:</strong> Negative Emissions Platform: CDR Momentum, Edition 2 This month brought important milestones ... (<a href="https://www.linkedin.com/company/negative-emissions-platform/#post-76f853a73091" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-30:</strong> CDR Momentum Series, Edition II | Negative Emissions Platform (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7488154993414291456/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

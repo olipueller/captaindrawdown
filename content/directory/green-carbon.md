@@ -2,10 +2,10 @@
 title: "Green Carbon"
 layout: "single"
 type: "directory"
-description: "Develops biochar CDR projects (pyrolysis of agricultural residues) via partnerships with plant manufacturers in India and Thailand, alongside a larger portfolio of non-CDR nature-based credits (rice…"
+description: "Tokyo-based developer of nature-based carbon credits, mainly rice paddy methane reduction, that also develops biochar carbon removal projects with partners."
 url: "/directory/green-carbon/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Green Carbon: biochar as a side business, Japan | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://green-carbon.co.jp/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/green-carbon-inc/"
 company_country: "Japan"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar projects count as durable carbon removal here. Rice paddy and cattle methane reduction, forest conservation, mangrove, afforestation and carbon farming credits are emission reductions or nature-based storage and are not counted as durable removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -22,15 +24,15 @@ company_country: "Japan"
   <tr><th>Website</th><td><a href="https://green-carbon.co.jp/" target="_blank" rel="noopener">https://green-carbon.co.jp/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/green-carbon-inc/" target="_blank" rel="noopener">green-carbon-inc</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-17)</small><br><small>Rests on a public mention on 2026-10-17. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Open roles</th><td>5 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
   <tr><th>Listed on registries</th><td>Isometric</td></tr>
 </table>
 
 ## About
 
-Green Carbon Inc. is a Tokyo-based nature-based carbon credit project developer founded in December 2019, operating across Japan, Southeast Asia, Australia, and South America. Its primary business is rice paddy methane reduction (AWD) credits, but it also develops biochar CDR projects targeting Puro.earth certification, including partnerships with The Varhad Group in India (targeting ~110,000 t CO2 per plant over 15 years) and Living Roots for 3,000+ t/year of biochar in Thailand. The company also offers the Agreen credit-registration platform and GreenChecker AI quality-assessment tool.
+Green Carbon is a Tokyo-based company that develops and sells nature-based carbon credits in Japan, Southeast Asia, India, Australia and other countries. Most of its projects cut methane from rice paddies through extended midseason drainage and alternate wetting and drying. It also runs forest, mangrove, carbon farming and cattle methane projects. Green Carbon also develops biochar projects with partners, including in India, and two of its biochar projects are listed with the Isometric registry.
 
 ![Green Carbon website](/screenshots/green-carbon.png)
 
@@ -46,17 +48,20 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Focus set to side business: Most of Green Carbon's credit business is nature-based or avoidance, but its website lists biochar among the… ([source](https://green-carbon.co.jp/))
-- **2026-11-28** — Method set to Biochar production ([source](https://green-carbon.co.jp/))
-- **2026-10-17** — News: Green Carbon: Selected for the Tokyo Bay eSG Project | Advancing Direct Ocean Capture in Tokyo… ([source](https://www.linkedin.com/company/green-carbon-inc/#post-187fe1f50c14))
-- **2026-09-03** — News: Green Carbon: 【 Green Carbon Signs MOU with New Forests in Vietnam】 We are pleased to announce… ([source](https://www.linkedin.com/company/green-carbon-inc/#post-9c317eb4e2c2))
-- **2026-09-02** — News: Green Carbon, New Forests Target Large-Scale Rice Methane Projects In Vietnam ([source](https://carbonherald.com/green-carbon-new-forests-target-large-scale-rice-methane-projects-in-vietnam/?utm_source=rss&utm_medium=rss&utm_campaign=green-carbon-new-forests-target-large-scale-rice-methane-projects-in-vietnam))
-- **2026-08-27** — News: Green Carbon: Turning Rice Paddies into Local Climate Action Green Carbon Inc. is pleased to… ([source](https://www.linkedin.com/company/green-carbon-inc/#post-75667ba4f4df))
-- **2026-08-13** — News: Green Carbon: Unlocking Myanmar’s Rice Paddy Potential: 16 Million Tonnes of CO2 Reduction Green… ([source](https://www.linkedin.com/company/green-carbon-inc/#post-83ef27dffe37))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://green-carbon.co.jp/en/enindia-biochar/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://green-carbon.co.jp/en/excellent-enfab-incorporation/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://green-carbon.co.jp/en/excellent-enfab-incorporation/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Listed as side business: Most of Green Carbon's credit business is nature-based or avoidance, but its website lists biochar among the project types it creates and sells credits from and names Puro Earth and Isometric … ([source](https://green-carbon.co.jp/))
+- **2026-11-28:** Method set to Biochar production ([source](https://green-carbon.co.jp/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://green-carbon.co.jp/en/excellent-enfab-incorporation/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-10-17:** Green Carbon: Selected for the Tokyo Bay eSG Project / Advancing Direct Ocean Capture in Tokyo ... ([source](https://www.linkedin.com/company/green-carbon-inc/#post-187fe1f50c14))
+- **2026-09-03:** Green Carbon: 【 Green Carbon Signs MOU with New Forests in Vietnam】 We are pleased to announce ... ([source](https://www.linkedin.com/company/green-carbon-inc/#post-9c317eb4e2c2))
+- **2026-09-02:** Green Carbon, New Forests Target Large-Scale Rice Methane Projects In Vietnam ([source](https://carbonherald.com/green-carbon-new-forests-target-large-scale-rice-methane-projects-in-vietnam/))
+- **2026-08-27:** Green Carbon: Turning Rice Paddies into Local Climate Action Green Carbon Inc. is pleased to ... ([source](https://www.linkedin.com/company/green-carbon-inc/#post-75667ba4f4df))
+- **2026-08-13:** Green Carbon: Unlocking Myanmar’s Rice Paddy Potential: 16 Million Tonnes of CO2 Reduction Green ... ([source](https://www.linkedin.com/company/green-carbon-inc/#post-83ef27dffe37))
 
 ---
 

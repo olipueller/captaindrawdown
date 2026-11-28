@@ -5,7 +5,7 @@ type: "directory"
 description: "Operates Class VI geologic CO2 sequestration hub in Wyoming, aggregating biogenic CO2 from Midwest ethanol refineries via rail for permanent underground storage (BECCS credits)."
 url: "/directory/frontier-infrastructure-holdings/"
 pathway: "BECCS"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Frontier Infrastructure Holdings: BECCS company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://frontierholdings.com/"
@@ -25,8 +25,8 @@ aliases: ["/directory/frontier-carbon-solutions/"]
   <tr><th>Website</th><td><a href="https://frontierholdings.com/" target="_blank" rel="noopener">https://frontierholdings.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/frontier-infra-holdings/" target="_blank" rel="noopener">frontier-infra-holdings</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-20)</small><br><small>Rests on a public mention on 2026-09-20. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
@@ -39,36 +39,24 @@ Frontier Infrastructure Holdings (formerly Frontier Carbon Solutions) is a Tailw
 
 ## History
 
-- **2026-11-28** — Method changed from Fermentation CO2 with storage to Project developer ([source](https://frontierholdings.com/who-we-are/))
-- **2026-11-28** — Merged a duplicate entry: Frontier Carbon Solutions now operates as Frontier Infrastructure Holdings
-- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://frontierholdings.com/))
-- **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://frontierccus.com/))
-- **2026-09-20** — News: Frontier Infrastructure Holdings: Frontier Infrastructure Holdings has entered into a multi-year… ([source](https://www.linkedin.com/company/frontier-infra-holdings/#post-7621c69dbe6c))
-- **2026-08-15** — News: Skyrenu: Demand was never the hard part of carbon removal. Supply is. Last week, Frontier… ([source](https://www.linkedin.com/company/skyrenu-technologies/#post-bc59f25c1e41))
-- **2026-08-15** — News: Frontier Infrastructure Holdings: Frontier's CO2-by-rail BECCS project has cleared Puro.earth 's… ([source](https://www.linkedin.com/company/frontier-infra-holdings/#post-8d74b222a6e1))
-- **2026-08-15** — News: Frontier Infrastructure Holdings: Frontier Infrastructure Holdings has entered into a multi-year… ([source](https://www.linkedin.com/company/frontier-infra-holdings/#post-62a2673de7d4))
-- **2026-08-15** — News: Frontier Infrastructure Holdings: We are thrilled to partner with Carbonfuture to bring… ([source](https://www.linkedin.com/company/frontier-infra-holdings/#post-7f64b738d921))
-- **2026-08-04** — News: Carbonfuture: Frontier Infrastructure Holdings has entered into a multi-year partnership with… ([source](https://www.linkedin.com/company/carbonfuture/#post-6170f927d773))
-- **2026-08-04** — News: Carbonfuture: Frontier Infrastructure Holdings and Carbonfuture have signed the largest ethanol… ([source](https://www.linkedin.com/company/carbonfuture/#post-05545c80ec33))
-- **2026-07-31** — News: Frontier Infrastructure Holdings and Carbonfuture Announce Largest Ethanol BECCS Carbon Credit… ([source](https://carboncredits.com/frontier-infrastructure-holdings-and-carbonfuture-announce-largest-ethanol-beccs-carbon-credit-agreement/))
-- **2026-07-30** — News: Growth Energy applauds progress on E15 approval in California | Ethanol Producer Magazine ([source](https://ethanolproducer.com/articles/growth-energy-applauds-progress-on-e15-approval-in-california))
-- **2026-07-30** — News: EIA weekly data: Ethanol production up 4%, stocks up 1%, exports down 13% | Ethanol Producer… ([source](https://ethanolproducer.com/articles/eia-weekly-data-ethanol-production-up-4-stocks-up-1-exports-down-13))
-- **2026-07-29** — News: EPA commits to ruling on remanded SRE petitions by Aug. 3 | Ethanol Producer Magazine ([source](https://ethanolproducer.com/articles/epa-commits-to-ruling-on-remanded-sre-petitions-by-aug-3))
-- **2026-07-29** — News: Frontier, Carbonfuture Launch 750,000-Credit BECCS Deal - ESG News ([source](https://esgnews.com/frontier-carbonfuture-launch-750000-credit-beccs-deal/))
-- **2026-07-29** — News: Frontier Infrastructure Holdings and Carbonfuture Sign Largest Ethanol BECCS Deal to Date ([source](https://igrownews.com/frontier-infrastructure-holdings-latest-news/))
-- **2026-07-29** — News: Frontier Infrastructure Holdings And Carbonfuture Ink The Largest Ethanol BECCS Deal To Date ([source](https://carbonherald.com/frontier-infrastructure-holdings-and-carbonfuture-ink-the-largest-ethanol-beccs-deal-to-date/?utm_source=rss&utm_medium=rss&utm_campaign=frontier-infrastructure-holdings-and-carbonfuture-ink-the-largest-ethanol-beccs-deal-to-date))
-- **2026-07-28** — News: Frontier Infrastructure Holdings & Carbonfuture Announce Largest Ethanol BECCS Carbon Removal… ([source](https://www.prnewswire.com/news-releases/frontier-infrastructure-holdings--carbonfuture-announce-largest-ethanol-beccs-carbon-removal-partnership-agreement-to-date-302835922.html))
-- **2026-05-15** — News: Frontier Advances CO2-By-Rail Platform With New Carbon Market Milestones ([source](https://carbonherald.com/frontier-advances-co2-by-rail-platform-with-new-carbon-market-milestones/?utm_source=rss&utm_medium=rss&utm_campaign=frontier-advances-co2-by-rail-platform-with-new-carbon-market-milestones))
-- **2026-05-01** — Status Suspect → Active ([source](https://carbonherald.com/frontier-unveils-rail-based-carbon-capture-platform-for-us-ethanol-industry/))
-- **2026-05-01** — Status Active → Moderate
-- **2026-05-01** — Status Active → Suspect ([source](https://carbonherald.com/frontier-unveils-rail-based-carbon-capture-platform-for-us-ethanol-industry/))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://frontierccus.com/))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Status Active → Suspect ([source](https://carbonherald.com/frontier-unveils-rail-based-carbon-capture-platform-for-us-ethanol-industry/))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://frontierholdings.com/))
-- **2026-04-19** — Added to the directory
-- **2026-04-18** — Classified as BECCS, supplier, 🟢 Active ([source](https://frontierccus.com/news/frontier-infrastructure-holdings-and-wild-assets-announce-major-offtake-agreement-for-high-quality-beccs-carbon-removal-credits))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method changed from Fermentation CO2 with storage to Project developer ([source](https://frontierholdings.com/who-we-are/))
+- **2026-11-28:** Merged with a duplicate entry: Frontier Carbon Solutions
+- **2026-11-28:** Method set to Fermentation CO2 with storage ([source](https://frontierholdings.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as BECCS, supplier ([source](https://frontierccus.com/news/frontier-infrastructure-holdings-and-wild-assets-announce-major-offtake-agreement-for-high-quality-beccs-carbon-removal-credits))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-09-20:** Frontier Infrastructure Holdings: Frontier Infrastructure Holdings has entered into a multi-year ... ([source](https://www.linkedin.com/company/frontier-infra-holdings/#post-7621c69dbe6c))
+- **2026-08-15:** Skyrenu: Demand was never the hard part of carbon removal. Supply is. Last week, Frontier ... ([source](https://www.linkedin.com/company/skyrenu-technologies/#post-bc59f25c1e41))
+- **2026-08-15:** Frontier Infrastructure Holdings: Frontier's CO2-by-rail BECCS project has cleared Puro.earth 's ... ([source](https://www.linkedin.com/company/frontier-infra-holdings/#post-8d74b222a6e1))
+- **2026-08-15:** Frontier Infrastructure Holdings: We are thrilled to partner with Carbonfuture to bring ... ([source](https://www.linkedin.com/company/frontier-infra-holdings/#post-7f64b738d921))
+- **2026-08-04:** Carbonfuture: Frontier Infrastructure Holdings has entered into a multi-year partnership with ... ([source](https://www.linkedin.com/company/carbonfuture/#post-6170f927d773))
+
+<details class="cd-older-news"><summary>Older news (7)</summary><ul><li><strong>2026-08-04:</strong> Carbonfuture: Frontier Infrastructure Holdings and Carbonfuture have signed the largest ethanol ... (<a href="https://www.linkedin.com/company/carbonfuture/#post-05545c80ec33" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-31:</strong> Frontier Infrastructure Holdings and Carbonfuture Announce Largest Ethanol BECCS Carbon Credit ... (<a href="https://carboncredits.com/frontier-infrastructure-holdings-and-carbonfuture-announce-largest-ethanol-beccs-carbon-credit-agreement/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-29:</strong> Frontier, Carbonfuture Launch 750,000-Credit BECCS Deal - ESG News (<a href="https://esgnews.com/frontier-carbonfuture-launch-750000-credit-beccs-deal/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-29:</strong> Frontier Infrastructure Holdings and Carbonfuture Sign Largest Ethanol BECCS Deal to Date (<a href="https://igrownews.com/frontier-infrastructure-holdings-latest-news/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-29:</strong> Frontier Infrastructure Holdings And Carbonfuture Ink The Largest Ethanol BECCS Deal To ... (<a href="https://carbonherald.com/frontier-infrastructure-holdings-and-carbonfuture-ink-the-largest-ethanol-beccs-deal-to-date/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-28:</strong> Frontier Infrastructure Holdings &amp; Carbonfuture Announce Largest Ethanol BECCS Carbon Removal ... (<a href="https://www.prnewswire.com/news-releases/frontier-infrastructure-holdings--carbonfuture-announce-largest-ethanol-beccs-carbon-removal-partnership-agreement-to-date-302835922.html" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-15:</strong> Frontier Advances CO2-By-Rail Platform With New Carbon Market Milestones (<a href="https://carbonherald.com/frontier-advances-co2-by-rail-platform-with-new-carbon-market-milestones/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

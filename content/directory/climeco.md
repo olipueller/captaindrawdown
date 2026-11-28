@@ -5,7 +5,7 @@ type: "directory"
 description: "Carbon project developer, environmental credit trader, and sustainability consultancy handling offsets, RECs, plastic credits, certification programs, and some CDR pathway projects (biochar, NBS)."
 url: "/directory/climeco/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "ClimeCo: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.climeco.com/"
@@ -23,8 +23,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.climeco.com/" target="_blank" rel="noopener">https://www.climeco.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/climeco/" target="_blank" rel="noopener">climeco</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-02)</small><br><small>Rests on a public mention on 2026-09-02. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -37,20 +37,21 @@ ClimeCo is a US-based global sustainability and decarbonization solutions firm p
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.climeco.com/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Focus set to side business: Most of ClimeCo's portfolio is avoidance and nature-based credits (N2O abatement, RECs, NBS), but its carbon… ([source](https://www.climeco.com/carbon-project-development/))
-- **2026-11-28** — Method set to Advisory and project development ([source](https://www.climeco.com/))
-- **2026-09-15** — Status Moderate → Active
-- **2026-09-02** — News: Gold Standard: Hard-to-abate sectors need real action today, not just 2050 targets We are seeing… ([source](https://www.linkedin.com/company/gold-standard/#post-981c9cca2bfb))
-- **2026-08-27** — News: ClimeCo: ClimeCo and Marsoft Global Carbon Solutions are excited to announce the first issuance of… ([source](https://www.linkedin.com/company/climeco/#post-c31d924ad087))
-- **2026-08-21** — News: ClimeCo Launches AI Insetting Engine And Hires SBTi Co-Founder Cynthia Cummis ([source](https://carbonherald.com/climeco-launches-ai-insetting-engine-and-hires-sbti-co-founder-cynthia-cummis/?utm_source=rss&utm_medium=rss&utm_campaign=climeco-launches-ai-insetting-engine-and-hires-sbti-co-founder-cynthia-cummis))
-- **2026-06-15** — Status Active → Moderate
-- **2026-05-01** — Status Moderate → Active
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.climeco.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.climeco.com/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Listed as side business: Most of ClimeCo's portfolio is avoidance and nature-based credits (N2O abatement, RECs, NBS), but its carbon project development page names biochar production among the tech-based credit types … ([source](https://www.climeco.com/carbon-project-development/))
+- **2026-11-28:** Method set to Advisory and project development ([source](https://www.climeco.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.climeco.com/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-08-27:** ClimeCo: ClimeCo and Marsoft Global Carbon Solutions are excited to announce the first issuance of ... ([source](https://www.linkedin.com/company/climeco/#post-c31d924ad087))
+- **2026-08-21:** ClimeCo Launches AI Insetting Engine And Hires SBTi Co-Founder Cynthia Cummis ([source](https://carbonherald.com/climeco-launches-ai-insetting-engine-and-hires-sbti-co-founder-cynthia-cummis/))
 
 ---
 

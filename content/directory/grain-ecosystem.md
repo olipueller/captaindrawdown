@@ -34,17 +34,17 @@ Grain Ecosystem was a Boston-based digital platform (founded 2022) that provided
 
 ## History
 
-- **2026-11-28** — Marked as closed: In April 2026 Mangrove Systems acquired select operating assets of Grain Ecosystem and migrated its customer base of… ([source](https://carbonherald.com/in-a-strategic-biochar-move-mangrove-systems-acquires-grain-ecosystem/))
-- **2026-11-28** — Method set to Services and field building ([source](https://grainecosystem.com/))
-- **2026-10-02** — News: Grain Ecosystem: Today, weâre proud to share an important update in the Grain journey. Mangrove ([source](https://www.linkedin.com/company/grain-ecosystem/#post-0f744574a362))
-- **2026-08-15** — Status Moderate → Active
-- **2026-07-23** — News: Grain Ecosystem: Today, we’re proud to share an important update in the Grain journey. Mangrove Sy ([source](https://www.linkedin.com/company/grain-ecosystem/#post-6b24e80dbaec))
-- **2026-06-15** — Status Active → Moderate
-- **2026-05-01** — Status Moderate → Active
-- **2026-04-19** — Status Likely Dead → Moderate
-- **2026-04-19** — Classified as Biochar, ecosystem, 🔴 Likely Dead ([source](https://carbonherald.com/in-a-strategic-biochar-move-mangrove-systems-acquires-grain-ecosystem/))
-- **2026-04-18** — Classified as Biochar, ecosystem, 🟠 Suspect ([source](https://carbonherald.com/in-a-strategic-biochar-move-mangrove-systems-acquires-grain-ecosystem/))
-- **2026-04-18** — Added to the directory ([source](https://carbonherald.com/in-a-strategic-biochar-move-mangrove-systems-acquires-grain-ecosystem/))
+### The entry
+
+- **2026-11-28:** Marked as closed: In April 2026 Mangrove Systems acquired select operating assets of Grain Ecosystem and migrated its customer base of biochar operators onto Mangrove's MRV platform, according to Carbon Herald and the … ([source](https://carbonherald.com/in-a-strategic-biochar-move-mangrove-systems-acquires-grain-ecosystem/))
+- **2026-11-28:** Method set to Services and field building ([source](https://grainecosystem.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, enabling company ([source](https://carbonherald.com/in-a-strategic-biochar-move-mangrove-systems-acquires-grain-ecosystem/))
+- **2026-04-18:** Added to the directory ([source](https://carbonherald.com/in-a-strategic-biochar-move-mangrove-systems-acquires-grain-ecosystem/))
+
+### News that name the company
+
+- **2026-10-02:** Grain Ecosystem: Today, we’re proud to share an important update in the Grain journey. ... ([source](https://www.linkedin.com/company/grain-ecosystem/#post-0f744574a362))
 
 ---
 

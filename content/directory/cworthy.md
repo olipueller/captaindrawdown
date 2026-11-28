@@ -5,7 +5,7 @@ type: "directory"
 description: "Builds C-Star, an open-source oceanographic and biogeochemical modeling platform for MRV of marine CDR (ocean alkalinity enhancement, direct ocean capture, etc.)."
 url: "/directory/cworthy/"
 pathway: "Ocean CDR"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "[C]Worthy: ocean CDR services, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://cworthy.org/"
@@ -22,9 +22,9 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://cworthy.org/" target="_blank" rel="noopener">https://cworthy.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cworthy/" target="_blank" rel="noopener">cworthy</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 4 open roles on the cdrjobs board on 2026-11-28. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>4 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Works for</th><td>companies on the ocean CDR pathway</td></tr>
 </table>
 
 ## About
@@ -37,10 +37,11 @@ company_country: "United States"
 
 ## History
 
-- **2026-11-28** — Pathway changed from Enabling Tech to Ocean CDR; Method set to Services and field building ([source](https://cworthy.org/))
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.cworthy.org/media))
-- **2026-04-18** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://cworthy.org/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Pathway changed from Enabling Tech to Ocean CDR; Method set to Services and field building ([source](https://cworthy.org/))
+- **2026-04-18:** Classified as Enabling Tech, enabling company ([source](https://cworthy.org/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

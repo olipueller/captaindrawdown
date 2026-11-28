@@ -2,10 +2,10 @@
 title: "Liquid Trees"
 layout: "single"
 type: "directory"
-description: "Researches and advocates for ocean iron fertilization (OIF) in high-nutrient, low-chlorophyll ocean regions, and has deployed diatom-based bioremediation in rivers and microalgae photobioreactors…"
+description: "Liquid Trees researches ocean iron fertilisation in the Southern Ocean and runs a public portal on its carbon fate, measurement, risks and governance."
 url: "/directory/liquid-trees/"
 pathway: "Ocean CDR"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Liquid Trees: ocean CDR services, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.liquidtrees.org/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/liquidtrees/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Liquid Trees does research and field building on ocean iron fertilisation and does not yet deliver carbon removal. Its earlier river bioremediation and urban microalgae photobioreactor projects do not store carbon durably.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
@@ -22,13 +24,12 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.liquidtrees.org/" target="_blank" rel="noopener">https://www.liquidtrees.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/liquidtrees/" target="_blank" rel="noopener">liquidtrees</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-07-29)</small><br><small>Rests on a post dated 2026-07-29 on its website. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Works for</th><td>companies on the ocean CDR pathway</td></tr>
 </table>
 
 ## About
 
-Liquid Trees is a seed-stage CDR company founded in 2022 by Daniel Neetzel, headquartered in San Francisco with operations in India, backed by Unruly Capital. It evolved from diatom-led freshwater bioremediation projects into ocean iron fertilization research, and partnered with India's DS Group to deploy an urban microalgae photobioreactor in Noida.
+Liquid Trees is a San Francisco-based company that researches ocean iron fertilisation (OIF), the addition of trace iron to high-nutrient, low-chlorophyll ocean waters to stimulate phytoplankton growth and move carbon into the deep ocean. Its website presents a proposed Southern Ocean OIF research programme and a public research portal. The portal covers carbon fate, measurement, ecological risks and governance, and draws on past field experiments such as SERIES, SEEDS and EIFEX. The company states that field research should only proceed once additional net removal, durability, ecological safety and lawful governance can be established.
 
 ![Liquid Trees website](/screenshots/liquid-trees.png)
 
@@ -36,11 +37,13 @@ Liquid Trees is a seed-stage CDR company founded in 2022 by Daniel Neetzel, head
 
 ## History
 
-- **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Services and field building)
-- **2026-11-28** — Method changed from Ocean fertilisation to Services and field building; Role is now enabling ([source](https://www.liquidtrees.org/))
-- **2026-11-28** — Method set to Ocean fertilisation ([source](https://www.liquidtrees.org/))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://www.liquidtrees.org/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Services and field building)
+- **2026-11-28:** Method changed from Ocean fertilisation to Services and field building; Role is now enabling ([source](https://www.liquidtrees.org/))
+- **2026-11-28:** Method set to Ocean fertilisation ([source](https://www.liquidtrees.org/))
+- **2026-04-19:** Classified as Ocean CDR, supplier ([source](https://www.liquidtrees.org/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

@@ -2,10 +2,10 @@
 title: "Ctrl-S"
 layout: "single"
 type: "directory"
-description: "Buys intellectual property, experimental data and engineering know-how from DAC startups that are in trouble or shutting down, then licenses that knowledge to organizations that can develop and…"
+description: "Buys intellectual property, experimental data and engineering know-how from DAC startups that are in trouble or shutting down, then licenses that knowledge to organizations that can develop and deploy it; it does not remove CO2 itself."
 url: "/directory/ctrl-s/"
 pathway: "DAC"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Ctrl-S: direct air capture services, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_country: "United States"
@@ -18,7 +18,7 @@ company_country: "United States"
   <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Works for</th><td>companies on the DAC pathway</td></tr>
 </table>
 
 ## About
@@ -29,16 +29,16 @@ CTRL-S (Climate Tech Rescue, License, & Scale) is an early-stage US platform fou
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Website address removed: heatmap.news is not a website of the company
-- **2026-11-28** — LinkedIn link removed: it led to the page of the news site Heatmap; the size class read from it is removed with it
-- **2026-11-28** — Pathway changed from Enabling Tech to DAC; Method set to Services and field building ([source](https://heatmap.news/carbon-removal/ctrl-s-direct-air-capture))
-- **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://heatmap.news/carbon-removal/ctrl-s-direct-air-capture))
-- **2026-11-16** — Reactivated: website reachable again
-- **2026-04-19** — Deactivated: website unreachable
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://heatmap.news/carbon-removal/ctrl-s-direct-air-capture))
-- **2026-04-18** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://heatmap.news/carbon-removal/ctrl-s-direct-air-capture))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Website address removed: heatmap.news is not a website of the company
+- **2026-11-28:** LinkedIn link removed: it led to the page of the news site Heatmap; the size class read from it is removed with it
+- **2026-11-28:** Pathway changed from Enabling Tech to DAC; Method set to Services and field building ([source](https://heatmap.news/carbon-removal/ctrl-s-direct-air-capture))
+- **2026-11-28:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company ([the rule](/data/companies/#status))
+- **2026-11-16:** Reactivated: website answers again
+- **2026-04-19:** Deactivated: website did not answer
+- **2026-04-18:** Classified as Enabling Tech, enabling company ([source](https://heatmap.news/carbon-removal/ctrl-s-direct-air-capture))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

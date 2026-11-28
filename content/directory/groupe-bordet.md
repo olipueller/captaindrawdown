@@ -2,10 +2,10 @@
 title: "Groupe Bordet"
 layout: "single"
 type: "directory"
-description: "Continuous closed-loop pyrolysis of local sawmill wood residues (within 100km) into biochar, bio-oils, and activated carbon, with pyrolysis gases recycled to self-power the process."
+description: "French maker of charcoal, activated carbon and bio-oils by continuous slow pyrolysis of wood residues, including Puro.earth-certified biochar for soils and concrete."
 url: "/directory/groupe-bordet/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Groupe Bordet: biochar as a side business, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.groupebordet.fr/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/groupe-bordet/"
 company_country: "France"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar placed in soils and building materials under Puro.earth certification counts as durable removal here. Charcoal used as a coke or anthracite substitute, barbecue charcoal, bio-oils for fuel and activated carbon are not durable removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -23,13 +25,13 @@ company_country: "France"
   <tr><th>Website</th><td><a href="https://www.groupebordet.fr/" target="_blank" rel="noopener">https://www.groupebordet.fr/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/groupe-bordet/" target="_blank" rel="noopener">groupe-bordet</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Groupe Bordet is a French industrial group based in Leuglay (Burgundy) that has produced wood charcoal since 1860 using its patented Carboépuré® continuous pyrolysis process, serving charcoal markets including food, BBQ, aluminum smelting and activated carbon. It has expanded into Puro.earth-certified biochar (via partner Carbonapp) and bio-oils, and is investing over €30M — with €14.1M support from Bpifrance — in a new plant at Decize targeting 15,000 t/year of biochar plus bio-oils by 2027.
+Groupe Bordet is a French company founded in 1860 in Leuglay, Burgundy, that turns wood residues into charcoal and bio-oils with its Carboépuré® slow, continuous, closed-loop pyrolysis process. Its biochar goes into farm soils and low-carbon concrete and is certified by Puro.earth, and the company reports 3,912 tCO₂e removed since 2024. It also sells charcoal that replaces coke and anthracite in steelmaking, metallurgy and other heavy industry, barbecue charcoal, bio-oils for fuels and coatings, and activated carbon for water and biogas treatment. The company licenses its process, including to Vallourec in Brazil, and is building a new plant in the Nièvre that won Bpifrance's "Première Usine" call in 2024.
 
 ![Groupe Bordet website](/screenshots/groupe-bordet.png)
 
@@ -40,12 +42,13 @@ Groupe Bordet is a French industrial group based in Leuglay (Burgundy) that has 
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Method set to Biochar production ([source](https://www.groupebordet.fr/))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.usinenouvelle.com/article/bordet-construit-une-nouvelle-usine-de-charbon-vegetal-dans-la-nievre.N2233125))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.usinenouvelle.com/article/bordet-construit-une-nouvelle-usine-de-charbon-vegetal-dans-la-nievre.N2233125))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.usinenouvelle.com/article/bordet-construit-une-nouvelle-usine-de-charbon-vegetal-dans-la-nievre.N2233125))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.groupebordet.fr/))
+- **2026-11-28:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.usinenouvelle.com/article/bordet-construit-une-nouvelle-usine-de-charbon-vegetal-dans-la-nievre.N2233125))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.usinenouvelle.com/article/bordet-construit-une-nouvelle-usine-de-charbon-vegetal-dans-la-nievre.N2233125))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

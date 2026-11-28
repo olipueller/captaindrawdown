@@ -2,10 +2,10 @@
 title: "AgroCCS"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes agricultural residues (rice husk/straw) into biochar using Beston pyrolysis units, then applies biochar as soil amendment on smallholder farmland across India and other Global South…"
+description: "Pyrolyzes agricultural residues (rice husk/straw) into biochar using Beston pyrolysis units, then applies biochar as soil amendment on smallholder farmland across India and other Global South locations."
 url: "/directory/agroccs/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "AgroCCS: biochar company, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://agroccs.com/"
@@ -22,8 +22,8 @@ company_country: "Netherlands"
   <tr><th>Website</th><td><a href="https://agroccs.com/" target="_blank" rel="noopener">https://agroccs.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/agro-ccs/" target="_blank" rel="noopener">agro-ccs</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,12 +36,12 @@ AgroCCS B.V. is a Dutch biochar project developer running pyrolysis-based carbon
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Biochar production ([source](https://agroccs.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://agroccs.com/))
-- **2026-04-19** — Status Moderate → Active ([source](https://www.linkedin.com/posts/agro-ccs_agroccs-carbonremoval-biochar-activity-7307710950319550465-f8pS))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://agroccs.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://agroccs.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://agroccs.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

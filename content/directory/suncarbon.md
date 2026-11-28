@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolyzes agricultural biomass residues in India into biochar sold as a soil enhancer and registered as CDR projects via the SunCarbon Saarthi farmer platform."
 url: "/directory/suncarbon/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "SunCarbon: biochar company, India | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://suncarbon.in/"
@@ -22,8 +22,8 @@ company_country: "India"
   <tr><th>Website</th><td><a href="https://suncarbon.in/" target="_blank" rel="noopener">https://suncarbon.in/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/suncarbon/" target="_blank" rel="noopener">suncarbon</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-07)</small><br><small>Rests on a public mention on 2026-09-07. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,15 +36,12 @@ SunCarbon is a biochar brand operated by Teo Ventures in India that converts agr
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://suncarbon.in/))
-- **2026-09-07** — News: Tapovanam Organic Farming Systems: Announcing Cohort 2 of our India CDR Startup #Accelerator… ([source](https://www.linkedin.com/company/tapovanam-organic-farming-systems-sustainable-business-regenerative-agriculture/#post-965deb7d47d8))
-- **2026-08-15** — Status Likely Dead → Active ([source](https://www.youtube.com/watch?v=xM5XyDath98))
-- **2026-08-02** — News: Engrow: Announcing Cohort 2 of our India CDR Startup #Accelerator Program We continued to be… ([source](https://www.linkedin.com/company/engrow-group/#post-58e84bdaa764))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://www.youtube.com/watch?v=xM5XyDath98))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://suncarbon.in/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://www.youtube.com/watch?v=xM5XyDath98))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://suncarbon.in/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://suncarbon.in/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://suncarbon.in/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

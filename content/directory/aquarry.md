@@ -5,7 +5,7 @@ type: "directory"
 description: "Dissolves alkaline minerals (including mine tailings/waste rock) into flooded open-pit mine lakes to absorb atmospheric CO2 and precipitate it as stable carbonates on the lake floor."
 url: "/directory/aquarry/"
 pathway: "Enhanced Weathering"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Aquarry: enhanced weathering company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.aquarry.earth/"
@@ -23,8 +23,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.aquarry.earth/" target="_blank" rel="noopener">https://www.aquarry.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aquarry-inc/" target="_blank" rel="noopener">aquarry-inc</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-04)</small><br><small>Rests on a public mention on 2026-11-04 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,14 +37,16 @@ Aquarry is a California-based (also listed in Denver) CDR startup founded in 202
 
 ## History
 
-- **2026-11-28** — Method set to Pit-lake alkalinity enhancement ([source](https://www.aquarry.earth/))
-- **2026-11-02** — News: Aquarry Launches Its First Mine Remediation Pilot Site In Wyoming ([source](https://carbonherald.com/aquarry-launches-its-first-mine-remediation-pilot-site-in-wyoming/?utm_source=rss&utm_medium=rss&utm_campaign=aquarry-launches-its-first-mine-remediation-pilot-site-in-wyoming))
-- **2026-10-24** — News: CDRjobs: Mineralization had a pretty good week last week Frontier buyers signed an $11.7 million… ([source](https://www.linkedin.com/company/cdrjobs/#post-fa41c9f39f1d))
-- **2026-09-20** — News: Aquarry: Mining wastes and infrastructure could help permanently remove more than 1 billion tons of ([source](https://www.linkedin.com/company/aquarry-inc/#post-e58488609e9a))
-- **2026-08-15** — News: Aquarry: Mining wastes and infrastructure could help permanently remove more than 1 billion tons of ([source](https://www.linkedin.com/company/aquarry-inc/#post-3c7024ffad6e))
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://www.aquarry.earth/))
-- **2026-04-18** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://www.aquarry.earth/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Pit-lake alkalinity enhancement ([source](https://www.aquarry.earth/))
+- **2026-04-18:** Classified as Enhanced Weathering, supplier ([source](https://www.aquarry.earth/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-02:** Aquarry Launches Its First Mine Remediation Pilot Site In Wyoming ([source](https://carbonherald.com/aquarry-launches-its-first-mine-remediation-pilot-site-in-wyoming/))
+- **2026-09-20:** Aquarry: Mining wastes and infrastructure could help permanently remove more than 1 billion tons ... ([source](https://www.linkedin.com/company/aquarry-inc/#post-e58488609e9a))
 
 ---
 

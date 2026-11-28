@@ -5,7 +5,7 @@ type: "directory"
 description: "Operates SynCraft wood-gas \"reverse power plants\" that co-produce biochar (~800 t/yr at Perg) alongside electricity and heat, plus three conventional biomass CHP plants."
 url: "/directory/nawaro-energie-betrieb/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "NAWARO ENERGIE Betrieb: biochar as a side business, Austria | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.nawaro-energie.at"
@@ -22,8 +22,8 @@ company_country: "Austria"
   <tr><th>Website</th><td><a href="https://www.nawaro-energie.at" target="_blank" rel="noopener">https://www.nawaro-energie.at</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nawaro-energie/" target="_blank" rel="noopener">nawaro-energie</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-06)</small><br><small>Rests on a public mention on 2026-11-06. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
@@ -36,18 +36,13 @@ NAWARO ENERGIE Betrieb GmbH is an Austrian bioenergy producer headquartered in Z
 
 ## History
 
-- **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.nawaro-energie.at))
-- **2026-11-06** — News: #gemeinsam #syncraft #rückwärtskraftwerk #bioenergie | SYNCRAFT ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7524391316571619328/))
-- **2026-09-15** — Status Likely Dead → Active ([source](https://www.nawaro-energie.at/willkommen-auf-der-website-von-nawaro-energie/))
-- **2026-06-15** — Status Active → Likely Dead ([source](https://www.nawaro-energie.at/willkommen-auf-der-website-von-nawaro-energie/))
-- **2026-05-01** — Status Likely Dead → Active ([source](https://www.nawaro-energie.at/willkommen-auf-der-website-von-nawaro-energie/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://www.nawaro-energie.at/willkommen-auf-der-website-von-nawaro-energie/))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.kaup.de/en/info-center/case-studies/nawaro-energie-betrieb-gmbh))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.syncraft.at/en/exkursion-perg-gruengaskongress/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://www.nawaro-energie.at/willkommen-auf-der-website-von-nawaro-energie/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.nawaro-energie.at/nawaro-investiert/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.kaup.de/en/info-center/case-studies/nawaro-energie-betrieb-gmbh))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar as a co-product ([source](https://www.nawaro-energie.at))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.kaup.de/en/info-center/case-studies/nawaro-energie-betrieb-gmbh))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.kaup.de/en/info-center/case-studies/nawaro-energie-betrieb-gmbh))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

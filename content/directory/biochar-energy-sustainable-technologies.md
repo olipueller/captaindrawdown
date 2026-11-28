@@ -2,10 +2,10 @@
 title: "Biochar Energy Sustainable Technologies"
 layout: "single"
 type: "directory"
-description: "Converts biomass into biochar via pyrolysis, branding proprietary OptiBiomass and Pyroltix/Pyrolytix AI products, and sells certified carbon credits."
+description: "Develops a biochar pyrolysis pilot plant in Wiltshire, UK, producing biochar for farming, CO2 removal certificates and electricity."
 url: "/directory/biochar-energy-sustainable-technologies/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Biochar Energy Sustainable Technologies: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.biocharfarmer.com/"
@@ -22,13 +22,13 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.biocharfarmer.com/" target="_blank" rel="noopener">https://www.biocharfarmer.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biocharfarmer/" target="_blank" rel="noopener">biocharfarmer</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Biochar Energy Sustainable Technologies (BEST) is a US-based biochar producer that uses pyrolysis to convert biomass into biochar, marketed under the OptiBiomass and Pyroltix/Pyrolytix AI brands. The company positions itself around biomass-to-biochar pyrolysis and the market for high-quality biochar and certified carbon credits.
+Biochar Energy Sustainable Technologies (BEST), which trades as Biochar Farmer, turns woodchips into biochar by pyrolysis and plans to sell the biochar, CO2 Removal Certificates (CORCs) and electricity. Its website describes a pilot plant on a managed estate in Wiltshire, UK, designed to produce 1,764 tonnes of biochar, 4,144 CORCs and 1,000 MWh of electricity a year. The company says it has secured the site, a woodchip supply contract with a forest services business and an offtake agreement with an agricultural business for all of the pilot plant's biochar. It aims to reach 92,000 tonnes of biochar a year at further UK sites by 2029, according to its website.
 
 ![Biochar Energy Sustainable Technologies website](/screenshots/biochar-energy-sustainable-technologies.png)
 
@@ -36,15 +36,14 @@ Biochar Energy Sustainable Technologies (BEST) is a US-based biochar producer th
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.biocharfarmer.com/))
-- **2026-11-28** — Method set to Biochar production ([source](https://www.biocharfarmer.com/))
-- **2026-05-01** — Status Moderate → Active
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.biocharfarmer.com/))
-- **2026-04-19** — Status Suspect → Active
-- **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://www.biocharfarmer.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.biocharfarmer.com/))
+- **2026-11-28:** Method set to Biochar production ([source](https://www.biocharfarmer.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.biocharfarmer.com/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

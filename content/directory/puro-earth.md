@@ -1,0 +1,59 @@
+---
+title: "Puro.earth"
+layout: "single"
+type: "directory"
+description: "Operates the Puro Standard methodology framework and Puro Registry that certify and track engineered CDR projects, issuing tradable CORC credits purchased and retired by corporate buyers."
+url: "/directory/puro-earth/"
+pathway: "CDR in general"
+liveliness: "Active"
+seo_title: "Puro.earth: carbon removal services across pathways, Finland | Captain Drawdown"
+lastmod: "2026-11-28"
+company_url: "https://puro.earth/"
+company_linkedin: "https://www.linkedin.com/company/puro-earth/"
+company_country: "Finland"
+aliases: ["/directory/puro/"]
+---
+
+
+<table class="company-facts">
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
+  <tr><th>Country</th><td>Finland</td></tr>
+  <tr><th>Website</th><td><a href="https://puro.earth/" target="_blank" rel="noopener">https://puro.earth/</a></td></tr>
+  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/puro-earth/" target="_blank" rel="noopener">puro-earth</a></td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on a public mention on 2026-11-28 and 3 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
+</table>
+
+## About
+
+Puro.earth is a Finland-based carbon removal standard and registry, majority-owned by Nasdaq since 2021, that certifies engineered CDR suppliers (biochar, BECCS, DAC, enhanced weathering, terrestrial biomass storage) under the Puro Standard. It issues and tracks CO2 Removal Certificates (CORCs) representing verified removals durable for 100+ or 1,000+ years and operates a supplier marketplace connecting buyers such as Microsoft, Shopify and Zurich Insurance with certified project developers.
+
+![Puro.earth website](/screenshots/puro-earth.png)
+
+
+
+## History
+
+### The entry
+
+- **2026-11-28:** Name changed from "Puro" to "Puro.earth"
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Registry and standard ([source](https://puro.earth/))
+
+### News that name the company
+
+- **2026-11-28:** https://Puro.earth has certified and issued 280,449 CO2 Removal Certificates (CORCs) for a carbon ... ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3n3exo3igy22n))
+- **2026-11-27:** Puro.earth Sets CDR Record with 280,449 Carbon Removal Credits from ADM ([source](https://carboncredits.com/puro-earth-adm-record-carbon-removal-credits/))
+- **2026-11-27:** 1M Biochar CORCs / Puro.earth ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7532050615749787648/))
+- **2026-11-27:** Puro.earth Issues Record 280,449 Carbon Removal Credits to ADM Nebraska Project - News Usa ... ([source](https://news-usa.today/puro-earth-issues-record-280449-carbon-removal-credits-to-adm-nebraska-project/))
+- **2026-11-27:** Puro.earth Issues 280,449 CO2 Removal Certificates to ADM for Nebraska CCS Project - ByteWire ... ([source](https://bytewire.news/puro-earth-issues-280449-co%E2%82%82-removal-certificates-to-adm-for-nebraska-ccs-project/))
+
+<details class="cd-older-news"><summary>Older news (20)</summary><ul><li><strong>2026-11-26:</strong> ABII, Ministry of Environment, Offset8 Capital, Puro.earth, and BlueLayer Advance Carbon Governance ... (<a href="https://biochartoday.com/news/abii-ministry-of-environment-offset8-capital-puro-earth-and-bluelayer-advance-carbon-governance-and-pilot-projects-in-indonesia/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-26:</strong> Puro.earth Issues Record 280,449 Carbon Removal Certificates For ADM Nebraska Project (<a href="https://carbonherald.com/puro-earth-issues-record-280449-carbon-removal-certificates-for-adm-nebraska-project/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-25:</strong> ADM - record CDR issuance | Puro.earth (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7531301968527523840/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-24:</strong> Happy Ground: Puro.earth has updated the biochar methodology it will use under the EU's carbon ... (<a href="https://www.linkedin.com/company/happy-ground/#post-68e20470a372" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-23:</strong> VEAS wastewater treatment plant - Puro.earth (<a href="https://puro.earth/cdr-credit-suppliers/facilities/veas-wastewater-treatment-plant/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-23:</strong> Puro.earth | 7 likes · 1 comment | LinkedIn (<a href="https://www.linkedin.com/feed/update/urn:li:share:7530590600434319360/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-20:</strong> #carbonremoval #cdr #corcs #retirements #climateaction #vcm | Puro.earth (<a href="https://www.linkedin.com/feed/update/urn:li:share:7529544101852119041/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-20:</strong> Puro: Canada is stepping in as a carbon removal buyer. Today, the Government of Canada announced 19 ... (<a href="https://www.linkedin.com/company/puro-earth/#post-cb613e7bb76a" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-20:</strong> Fasera Biochar Plant 1 - Puro.earth (<a href="https://puro.earth/cdr-credit-suppliers/facilities/fasera-biochar-plant-1/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-19:</strong> #carbonremoval #cdr #canada #corcs #publicprocurement #climateaction | Puro.earth (<a href="https://www.linkedin.com/feed/update/urn:li:share:7529233327958986752/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-18:</strong> #carbonremoval #cdr #environmentalattributes #newhires #teampuro #soilcarbon | Puro.earth (<a href="https://www.linkedin.com/feed/update/urn:li:share:7528823357031665664/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-17:</strong> Dark Earth - ARS facility - Puro.earth (<a href="https://puro.earth/cdr-credit-suppliers/facilities/dark-earth-ars-facility/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-13:</strong> #cop31 #crcf #carbonremoval #cdr #naturecredits #finlandpavilion #antalya | Puro.earth (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7527044980910116865/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-13:</strong> #cop31 #thinknegative #carbonremoval #cdr #corcs #biochar #antalya | Puro.earth (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7526689672656404482/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-12:</strong> #cop31 #thinknegative #carbonremoval #cdr #corcs #article6 #antalya | Puro.earth (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7526509103481819136/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-06:</strong> Bordet: Congratulations to Puro.earth supplier Neustark on its first CORC issuance. neustark has ... (<a href="https://www.linkedin.com/company/puro-co2-removal-marketplace/#post-4fe8899f13fd" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-05:</strong> Nellie Mwyndy Cross - Puro.earth (<a href="https://puro.earth/cdr-credit-suppliers/facilities/nellie-mwyndy-cross/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-05:</strong> BC Biocarbon: We're thrilled to announce BC Biocarbon 's second Puro.earth CORC issuance from our ... (<a href="https://www.linkedin.com/company/bc-biocarbon/#post-b026aca78ae0" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-03:</strong> Puro.earth Surpasses 2M Carbon Removal Certificates Issued (<a href="https://carbonherald.com/puro-earth-surpasses-2m-carbon-removal-certificates-issued/" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-30:</strong> #carbonunbound #carbonremoval #cdr #corcs #london #mrv #vcm | Puro.earth (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7521935501537398784/" rel="noopener nofollow">source</a>)</li></ul></details>
+
+---
+
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

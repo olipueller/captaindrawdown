@@ -2,10 +2,10 @@
 title: "Brineworks"
 layout: "single"
 type: "directory"
-description: "Electrolyzer uses saltwater and intermittent renewable electricity with no precious metals to produce acid and base, where the base captures CO₂ from air and the acid releases it for storage/use…"
+description: "Brineworks builds saltwater electrolyzers in Amsterdam that capture CO₂ from air with a base, release it with acid and co-produce hydrogen."
 url: "/directory/brineworks/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Brineworks: direct air capture company, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://brineworks.tech"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/brine-works/"
 company_country: "Netherlands"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only CO₂ that Brineworks captures and puts into durable storage, such as the tonnes behind the Milkywire pre-purchase, counts as carbon removal here. CO₂ supplied for e-fuels, plastics or other uses where it is released again does not count.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
@@ -22,13 +24,13 @@ company_country: "Netherlands"
   <tr><th>Website</th><td><a href="https://brineworks.tech" target="_blank" rel="noopener">https://brineworks.tech</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/brine-works/" target="_blank" rel="noopener">brine-works</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-03)</small><br><small>Rests on a public mention on 2026-11-03 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
 
-Brineworks is an Amsterdam-based climate tech startup founded in 2023 by Gudfinnur Sveinsson and Dr. Joseph Perryman, developing a patented saltwater electrolyzer that drives ultra-low-cost Direct Air Capture while co-producing hydrogen. The CO₂ and H₂ outputs are intended for e-fuels (SAF, e-methanol) and carbon dioxide removal, with the company targeting pilot-scale commercial readiness by the end of 2026.
+Brineworks, based in Amsterdam, builds direct air capture systems around a saltwater electrolyzer that makes an acid and a base. The base captures CO₂ from air, the acid releases it again, and the unit also produces hydrogen. Its demonstration plant at Amsterdam Science Park, rated at up to 100 tonnes of CO₂ a year, opened in June 2026, and the company holds a pre-purchase of 500 tonnes of durable carbon removal through Milkywire, backed by Salesforce. The captured CO₂ is offered for e-fuels such as e-SAF and e-methanol as well as for storage, and a first commercial plant of about 1,000 tonnes a year is planned for 2028, according to its website.
 
 ![Brineworks website](/screenshots/brineworks.png)
 
@@ -36,15 +38,18 @@ Brineworks is an Amsterdam-based climate tech startup founded in 2023 by Gudfinn
 
 ## History
 
-- **2026-11-28** — Method set to Electrochemical ([source](https://brineworks.tech))
-- **2026-11-03** — News: Brineworks: What happens when you take a DAC system out of the lab and into the real world? Four… ([source](https://www.linkedin.com/company/brine-works/#post-912654fd5d3e))
-- **2026-10-04** — News: Brineworks: We are very proud to be one of the eight suppliers in Milkywire 's latest round of… ([source](https://www.linkedin.com/company/brine-works/#post-a3b5512cd1af))
-- **2026-10-01** — News: Milkywire: Milkywire has completed eight Salesforce-backed pre-purchases, securing 3,661 tonnes… ([source](https://www.linkedin.com/company/milkywire/#post-08426181283f))
-- **2026-08-29** — News: Brineworks: On June 4, we opened the doors to our Direct Air Capture demonstration plant at… ([source](https://www.linkedin.com/company/brine-works/#post-fe57669ce1b2))
-- **2026-07-24** — News: Brineworks: On June 4, we opened the doors to our Direct Air Capture demonstration plant at… ([source](https://www.linkedin.com/company/brine-works/#post-cec3800f5ca3))
-- **2026-06-08** — News: Brineworks Opens New Amsterdam DAC Demo Plant, Targeting Sub-$115 CO2 Capture ([source](https://carbonherald.com/brineworks-opens-new-amsterdam-dac-demo-plant-targeting-sub-115-co2-capture/?utm_source=rss&utm_medium=rss&utm_campaign=brineworks-opens-new-amsterdam-dac-demo-plant-targeting-sub-115-co2-capture))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://brineworks.tech/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Electrochemical ([source](https://brineworks.tech))
+- **2026-04-19:** Classified as DAC, supplier ([source](https://brineworks.tech/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-03:** Brineworks: What happens when you take a DAC system out of the lab and into the real world? Four ... ([source](https://www.linkedin.com/company/brine-works/#post-912654fd5d3e))
+- **2026-10-04:** Brineworks: We are very proud to be one of the eight suppliers in Milkywire 's latest round of ... ([source](https://www.linkedin.com/company/brine-works/#post-a3b5512cd1af))
+- **2026-08-29:** Brineworks: On June 4, we opened the doors to our Direct Air Capture demonstration plant at ... ([source](https://www.linkedin.com/company/brine-works/#post-fe57669ce1b2))
+- **2026-06-08:** Brineworks Opens New Amsterdam DAC Demo Plant, Targeting Sub-$115 CO2 Capture ([source](https://carbonherald.com/brineworks-opens-new-amsterdam-dac-demo-plant-targeting-sub-115-co2-capture/))
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "Liquid-solvent DAC with low-temperature thermal regeneration compatible with waste heat and geothermal energy sources."
 url: "/directory/airmyne/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "AirMyne: direct air capture company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.airmyne.com/"
@@ -22,9 +22,9 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.airmyne.com/" target="_blank" rel="noopener">https://www.airmyne.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/airmyne/" target="_blank" rel="noopener">airmyne</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 1 open role on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,13 +37,15 @@ AirMyne is a Berkeley, California-based Direct Air Capture startup founded in 20
 
 ## History
 
-- **2026-11-28** — Method set to Liquid solvent ([source](https://www.airmyne.com/))
-- **2026-08-14** — News: 61 Mt is a big bet on supply that mostly doesn't exist yet. Most city plans lean on tree planting… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mszwhmpqwf2i))
-- **2026-07-24** — News: AirMyne: Team Japan keeps showing up in carbon removal. This time: ENEOS Group , through its… ([source](https://www.linkedin.com/company/airmyne/#post-2ac059f0b458))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://decarbonfuse.com/posts/announcing-an-eneos-strategic-investment-in-airmyne-to-advance-dac-technology))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.airmyne.com))
-- **2026-04-18** — Classified as DAC, supplier, 🟢 Active ([source](https://carbonherald.com/airmyne-eneos-direct-air-capture/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Liquid solvent ([source](https://www.airmyne.com/))
+- **2026-04-18:** Classified as DAC, supplier ([source](https://carbonherald.com/airmyne-eneos-direct-air-capture/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-07-24:** AirMyne: Team Japan keeps showing up in carbon removal. This time: ENEOS Group , through its ... ([source](https://www.linkedin.com/company/airmyne/#post-2ac059f0b458))
 
 ---
 

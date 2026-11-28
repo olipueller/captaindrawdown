@@ -2,10 +2,10 @@
 title: "greentrade.tech"
 layout: "single"
 type: "directory"
-description: "Blockchain-based marketplace and forward-financing platform that converts multi-year offtake agreements with carbon project developers into tradable digital assets for corporate buyers."
+description: "Berlin platform that forward-finances nature- and tech-based carbon projects through offtake agreements and sells their future credits to companies."
 url: "/directory/greentradetech/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "greentrade.tech: carbon removal services across pathways, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://greentrade.tech/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/greentradetech/"
 company_country: "Germany"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> GreenTrade operates no removal itself and mostly brokers avoidance and nature-based credits such as conservation, cookstoves, soil and forest carbon, which are not durable removal. Only the biochar, direct air capture and enhanced rock weathering projects it offers would count as durable removal, and carbon capture and storage counts only where the CO2 comes from the air or biomass.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
@@ -22,13 +24,13 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://greentrade.tech/" target="_blank" rel="noopener">https://greentrade.tech/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/greentradetech/" target="_blank" rel="noopener">greentradetech</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-12)</small><br><small>Rests on a public mention on 2026-10-12. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
 
-GreenTrade (GreenTrade Impact GmbH) is a Berlin-based marketplace founded in 2022 that provides forward financing for nature- and tech-based carbon projects via long-term offtake agreements, sometimes tokenised on blockchain. It curates a portfolio of projects for corporate buyers seeking reduction and removal credits, rather than operating removal technology itself.
+GreenTrade is a Berlin-based platform that arranges forward financing for carbon projects through pre-purchase and offtake agreements between corporate buyers and project developers. Its curated portfolio covers forest conservation, soil carbon, improved forest management, blue carbon, cookstoves, afforestation, biochar, direct air capture, enhanced rock weathering and carbon capture and storage, and it presents credits as digital carbon credits on a marketplace in beta. Listed projects include the Pian Upe Wildlife Reserve in Uganda and a regenerative agriculture project in India's Indo-Gangetic plains.
 
 ![greentrade.tech website](/screenshots/greentradetech.png)
 
@@ -36,15 +38,19 @@ GreenTrade (GreenTrade Impact GmbH) is a Berlin-based marketplace founded in 202
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://greentrade.tech/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Marketplace and broker ([source](https://greentrade.tech/))
-- **2026-10-15** — Status Moderate → Active
-- **2026-10-12** — News: greentrade.tech: Special Edition: Science Based Targets initiative releases… ([source](https://www.linkedin.com/company/greentradetech/#post-4719ae54e14c))
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://greentrade.tech/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟠 Suspect ([source](https://greentrade.tech/))
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://greentrade.tech/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Marketplace and broker ([source](https://greentrade.tech/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://greentrade.tech/))
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-10-12:** greentrade.tech: Special Edition: Science Based Targets initiative releases ... ([source](https://www.linkedin.com/company/greentradetech/#post-4719ae54e14c))
 
 ---
 

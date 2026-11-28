@@ -2,10 +2,10 @@
 title: "Carbon Time"
 layout: "single"
 type: "directory"
-description: "Researches and develops ocean alkalinity enhancement (OAE) methods — primarily olivine rock weathering and electrochemical alkalinity generation tied to coastal water-treatment/desalination…"
+description: "Develops ocean alkalinity enhancement methods for carbon removal, mainly olivine rock weathering and electrochemical alkalinity linked to coastal water plants."
 url: "/directory/carbon-time/"
 pathway: "Ocean CDR"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbon Time: ocean CDR company, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbon-time.com/"
@@ -23,13 +23,13 @@ company_country: "France"
   <tr><th>Website</th><td><a href="https://www.carbon-time.com/" target="_blank" rel="noopener">https://www.carbon-time.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-time/" target="_blank" rel="noopener">carbon-time</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on a post dated 2026-11-28 on its website. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Carbon Time is a Paris-based startup founded in 2021 and led by Ivan Communod that develops ocean alkalinity enhancement (OAE) approaches for carbon dioxide removal. Its initial focus is alkalinization via olivine rock weathering, alongside electrochemical approaches compatible with coastal industries such as desalination or water-treatment plants.
+Carbon Time is a Paris-based company, founded in 2021 and led by Ivan Communod, that develops ocean alkalinity enhancement methods for carbon dioxide removal. Its main focus is alkalinization through the weathering of olivine rock. It also works on electrochemical approaches designed to fit coastal industries such as desalination and water treatment plants. The company received seed financing from the Team for the Planet movement.
 
 ![Carbon Time website](/screenshots/carbon-time.png)
 
@@ -37,12 +37,12 @@ Carbon Time is a Paris-based startup founded in 2021 and led by Ivan Communod th
 
 ## History
 
-- **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://www.carbon-time.com/))
-- **2026-05-01** — Status Moderate → Active ([source](https://tracxn.com/d/companies/carbon-time/__17zs-noFXGmUi1E9rKCypx2b_9Mo8-kdJdKqSYefPb8))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://www.carbon-time.com/))
-- **2026-04-19** — Status Moderate → Active ([source](https://tracxn.com/d/companies/carbon-time/__17zs-noFXGmUi1E9rKCypx2b_9Mo8-kdJdKqSYefPb8))
-- **2026-04-18** — Classified as Ocean CDR, supplier, 🟡 Moderate ([source](https://www.carbon-time.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Ocean alkalinity enhancement ([source](https://www.carbon-time.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Ocean CDR, supplier ([source](https://www.carbon-time.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

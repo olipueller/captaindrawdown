@@ -5,7 +5,7 @@ type: "directory"
 description: "Steam gasification of forestry wood waste to produce hydrogen, with CO2 captured and liquefied for geologic storage plus biochar as a solid-carbon byproduct."
 url: "/directory/antmind/"
 pathway: "BECCS"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "AntMind: BECCS company, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.antmind.io/"
@@ -23,8 +23,8 @@ company_country: "Canada"
   <tr><th>Website</th><td><a href="https://www.antmind.io/" target="_blank" rel="noopener">https://www.antmind.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/antmindenergy/" target="_blank" rel="noopener">antmindenergy</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,13 +37,12 @@ AntMind is a Canadian startup developing a biomass gasification platform that co
 
 ## History
 
-- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Biomass to hydrogen or fuels with CCS ([source](https://www.antmind.io/))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.antmind.io/))
-- **2026-04-19** — Status Moderate → Active ([source](https://www.ibtimes.com/antmind-its-scalable-approach-carbon-negative-energy-forestry-waste-3788373))
-- **2026-04-19** — Classified as BECCS, supplier, 🟡 Moderate ([source](https://www.antmind.io/))
-- **2026-04-18** — Classified as BECCS, supplier, 🟡 Moderate ([source](https://www.antmind.io/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biomass to hydrogen or fuels with CCS ([source](https://www.antmind.io/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as BECCS, supplier ([source](https://www.antmind.io/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "Uses microalgae in solar-powered pods to treat polluted water and capture CO2, then pyrolyzes algal biomass with local organic waste into biochar for permanent carbon storage."
 url: "/directory/airbuild/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Airbuild: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.airbuildinc.com/"
@@ -23,8 +23,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.airbuildinc.com/" target="_blank" rel="noopener">https://www.airbuildinc.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/airbuild/" target="_blank" rel="noopener">airbuild</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-03)</small><br><small>Rests on a public mention on 2026-11-03. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,10 +37,15 @@ Airbuild is a US climate tech startup (San Diego / Troy, NY) developing self-pow
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.airbuildinc.com/))
-- **2026-11-03** — News: Airbuild: Airbuild Inc has secured a carbon removal pre-purchase with Terraset . Terraset is one of ([source](https://www.linkedin.com/company/airbuild/#post-ef56a791cb74))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.airbuildinc.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.airbuildinc.com/))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.airbuildinc.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-03:** Airbuild: Airbuild Inc has secured a carbon removal pre-purchase with Terraset . Terraset is one ... ([source](https://www.linkedin.com/company/airbuild/#post-ef56a791cb74))
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "Climate-tech venture studio that co-founds and pre-seed-funds deeptech CDR and decarbonization startups through a Founders-in-Residence programme."
 url: "/directory/marble/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Marble: carbon removal services across pathways, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://marble.studio/"
@@ -23,8 +23,8 @@ company_country: "France"
   <tr><th>Website</th><td><a href="https://marble.studio/" target="_blank" rel="noopener">https://marble.studio/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/marble-climate/" target="_blank" rel="noopener">marble-climate</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-24)</small><br><small>Rests on a public mention on 2026-11-24. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -37,17 +37,18 @@ Marble is a Paris-based climate-tech venture studio founded in 2021 by Benjamin 
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://marble.studio/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Finance and investment ([source](https://marble.studio/))
-- **2026-11-24** — News: Niloufar (Nilou) Sarvian has joined our team as a Science Expert. Nilou will develop and maintain... ([source](https://www.linkedin.com/feed/update/urn:li:share:7530918159558647810/))
-- **2026-11-06** — News: Marble: We've signed a project with SPRIND - Bundesagentur für Sprunginnovationen… ([source](https://www.linkedin.com/company/marble-climate/#post-82ec0ca76990))
-- **2026-09-09** — News: Marble: ð©ðað¥ ̈ We've signed a project with SPRIND - Bundesagentur fÃ1⁄4r Sprunginnovationen ð¥… ([source](https://www.linkedin.com/company/marble-climate/#post-0a251afdead3))
-- **2026-07-29** — News: Marble: We've signed a project with SPRIND - Bundesagentur für Sprunginnovationen Germany's ([source](https://www.linkedin.com/company/marble-climate/#post-ecd2cbc06ae0))
-- **2026-07-26** — News: Enhanced weathering of lizardite-rich sand in seawater: effects of pH and CO2 pressure on carbonate ([source](https://doi.org/10.1007/s11356-026-38071-6))
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://marble.studio/about))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://marble.studio/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Finance and investment ([source](https://marble.studio/))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://marble.studio/about))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-11-06:** Marble: We've signed a project with SPRIND - Bundesagentur für Sprunginnovationen Germany's ... ([source](https://www.linkedin.com/company/marble-climate/#post-82ec0ca76990))
 
 ---
 

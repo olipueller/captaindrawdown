@@ -2,10 +2,10 @@
 title: "Aircapture"
 layout: "single"
 type: "directory"
-description: "Aircapture builds modular, containerized solid-sorbent DAC units deployed on-site at industrial customers to deliver high-purity atmospheric CO2 for use or permanent sequestration."
+description: "Aircapture installs modular direct air capture units at customer sites and supplies the captured CO2 for beverages, industry and some mineral storage."
 url: "/directory/aircapture/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Aircapture: direct air capture company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.aircapture.com/"
@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only atmospheric CO2 that Aircapture's units deliver for durable storage, such as mineralization with 44.01 in Project Hajar or binding in concrete, counts as removal; CO2 sold for beverages, food, greenhouses and other short-lived uses does not.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only atmospheric CO2 that goes into durable storage, such as mineralization with 44.01, concrete or mine tailings carbonation, counts as removal. CO2 sold for beverages, food, greenhouses and other short-lived uses is released again and does not.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
@@ -25,14 +25,14 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.aircapture.com/" target="_blank" rel="noopener">https://www.aircapture.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aircapture-llc/" target="_blank" rel="noopener">aircapture-llc</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 4 open roles on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>4 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
 
-Aircapture, headquartered in Berkeley, CA, is a direct air capture company founded in 2019 that deploys modular DAC systems delivering atmospheric CO2 as a circular commodity for industrial and commercial customers. In 2025 it won the XPrize "Carbon Removal" prize and raised a $50M Series A led by the Larsen Lam Climate Change Foundation to scale its modular DAC systems serving food, beverage, industrial, and agricultural customers. In 2023 it partnered with 44.01 on Project Hajar in Oman, combining DAC with mineralization.
+Aircapture is a direct air capture company based in Berkeley, California, founded in 2019, that installs modular DAC units on customers' sites and sells the captured atmospheric CO2 to them as gas or liquid. Its main markets are breweries, beverages, food processing, greenhouses and manufacturing, and it also lists concrete and mine tailings carbonation, which store CO2 long term. In 2026 it launched a commercial beer carbonated with CO2 captured on site at Almanac Beer Co., won a Tencent CarbonX 2.0 award for its microwave-based capture technology, and started a DAC demonstration project in Japan with NGK. It partnered with 44.01 in 2023 on Project Hajar in Oman to combine DAC with mineralization and raised a 50 million USD Series A in 2025.
 
 ![Aircapture website](/screenshots/aircapture.png)
 
@@ -40,24 +40,19 @@ Aircapture, headquartered in Berkeley, CA, is a direct air capture company found
 
 ## History
 
-- **2026-11-28** — Method set to Solid sorbent ([source](https://www.aircapture.com/))
-- **2026-10-27** — News: Carbon Capture Market Trends And Forecast Analysis Reveal Strong Long-Term Potential ([source](https://www.einpresswire.com/article/951776681/carbon-capture-market-trends-and-forecast-analysis-reveal-strong-long-term-potential))
-- **2026-10-10** — News: Flux: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of its… ([source](https://www.linkedin.com/company/flux-carbon/#post-275de1ef31e9))
-- **2026-10-05** — News: Flux Carbon: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners… ([source](https://www.linkedin.com/company/flux-earth/#post-275de1ef31e9))
-- **2026-08-29** — News: Flux: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of its… ([source](https://www.linkedin.com/company/flux-carbon/#post-8e9257525ee9))
-- **2026-08-27** — News: Climate Impact X, Carbonplace To Merge As Carbon Markets Seek Greater Scale - Carbon Herald ([source](https://carbonherald.com/climate-impact-x-and-carbonplace-to-merge-as-carbon-markets-seek-greater-scale/))
-- **2026-08-27** — News: Aircapture And NGK Launch New DAC Demonstration Project In Japan ([source](https://carbonherald.com/aircapture-and-ngk-launch-new-dac-demonstration-project-in-japan/?utm_source=rss&utm_medium=rss&utm_campaign=aircapture-and-ngk-launch-new-dac-demonstration-project-in-japan))
-- **2026-08-20** — News: Aircapture: In a new feature, The Brewer Magazine takes a closer look at how Almanac is bringing… ([source](https://www.linkedin.com/company/aircapture-llc/#post-34101a64d964))
-- **2026-07-31** — News: PyroCCS: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of… ([source](https://www.linkedin.com/company/pyroccs/#post-8e9257525ee9))
-- **2026-07-27** — News: Flux: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of its… ([source](https://www.linkedin.com/company/flux-earth/#post-8e9257525ee9))
-- **2026-07-24** — News: PyroCCS: Direct Air Capture (DAC) wins big for ð°ða Kenya!! ð¢ Tencent has announced the… ([source](https://www.linkedin.com/company/pyroccs/#post-94e66063f6cb))
-- **2026-07-23** — News: Aircapture: The Carbon Herald recently covered Aircapture’s selection as a winner in Tencent ’s… ([source](https://www.linkedin.com/company/aircapture-llc/#post-83b23b021fab))
-- **2026-06-25** — News: Aircapture's Patented Microwave Direct Air Capture Technology Wins Tencent CarbonX 2.0 Award ([source](https://www.prnewswire.com/news-releases/aircaptures-patented-microwave-direct-air-capture-technology-wins-tencent-carbonx-2-0-award-302809973.html))
-- **2026-05-12** — News: Aircapture and Almanac Beer Co. Launch World&#039;s First Commercial Beer Carbonated with CO2… ([source](https://renewable-carbon.eu/news/?p=176646))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.eznewswire.com/newsroom/aircapture-raises-50-million-in-series-a-financing-to-scale-modular-profitable-direct-air-capture-solution))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.esgtoday.com/direct-air-capture-startup-aircapture-raises-50-million-to-remove-and-re-use-co2-at-industrial-sites/))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://carbonherald.com/aircapture-secures-50m-in-series-a-funding-to-scale-its-modular-dac-tech/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Solid sorbent ([source](https://www.aircapture.com/))
+- **2026-04-19:** Classified as DAC, supplier ([source](https://carbonherald.com/aircapture-secures-50m-in-series-a-funding-to-scale-its-modular-dac-tech/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-27:** Aircapture And NGK Launch New DAC Demonstration Project In Japan ([source](https://carbonherald.com/aircapture-and-ngk-launch-new-dac-demonstration-project-in-japan/))
+- **2026-08-20:** Aircapture: In a new feature, The Brewer Magazine takes a closer look at how Almanac is bringing ... ([source](https://www.linkedin.com/company/aircapture-llc/#post-34101a64d964))
+- **2026-07-23:** Aircapture: The Carbon Herald recently covered Aircapture’s selection as a winner in Tencent ’s ... ([source](https://www.linkedin.com/company/aircapture-llc/#post-83b23b021fab))
+- **2026-06-25:** Aircapture's Patented Microwave Direct Air Capture Technology Wins Tencent CarbonX 2.0 ... ([source](https://www.prnewswire.com/news-releases/aircaptures-patented-microwave-direct-air-capture-technology-wins-tencent-carbonx-2-0-award-302809973.html))
+- **2026-05-12:** Aircapture and Almanac Beer Co. Launch World's First Commercial Beer Carbonated with CO2 ... ([source](https://renewable-carbon.eu/news/?p=176646))
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "Cultivates microalgae in desert environments, extracts bioactive compounds as biostimulants, and converts biogenic waste into engineered biochar used to regenerate arid soils and sequester carbon."
 url: "/directory/hyve-geo/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Hyve Geo: biochar company, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.hyvegeo.com/"
@@ -22,8 +22,8 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://www.hyvegeo.com/" target="_blank" rel="noopener">https://www.hyvegeo.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/hyvegeo/" target="_blank" rel="noopener">hyvegeo</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-07-27)</small><br><small>Rests on a post dated 2026-07-27 on its website. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,16 +36,14 @@ HyveGeo is a climate-tech startup with operations in Cambridge, England and Abu 
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.hyvegeo.com/))
-- **2026-11-28** — Method set to Biochar production ([source](https://www.hyvegeo.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.cnn.com/2025/03/30/business/hyvegeo-green-desert-microalgae-charcoal-spc))
-- **2026-04-19** — Merged a duplicate entry: HyveGeo
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://hyvegeo.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://hyvegeo.com/solutions/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.hyvegeo.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.hyvegeo.com/))
+- **2026-11-28:** Method set to Biochar production ([source](https://www.hyvegeo.com/))
+- **2026-04-19:** Merged with a duplicate entry: HyveGeo
+- **2026-04-19:** Website address added
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://hyvegeo.com/solutions/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

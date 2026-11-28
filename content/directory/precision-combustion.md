@@ -2,10 +2,10 @@
 title: "Precision Combustion"
 layout: "single"
 type: "directory"
-description: "Catalytic-reactor R&D firm developing a low-temperature solid-sorbent DAC concept that uses waste/geothermal heat for sorbent regeneration, funded under DOE SBIR awards."
+description: "Catalytic reactor maker in Connecticut that is also developing a regenerable direct air capture CO2 collector powered by waste heat."
 url: "/directory/precision-combustion/"
 pathway: "DAC"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Precision Combustion: direct air capture equipment and inputs, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://pci.energy/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/precision-combustion-inc./"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the direct air capture CO2 collector, as equipment for others, relates to carbon removal, and PCI does not store CO2 itself. Its post-combustion capture system targets CO2 from combustion sources, and its fuel processors, combustors, power generation and other products are not carbon removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
@@ -22,13 +24,13 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://pci.energy/" target="_blank" rel="noopener">https://pci.energy/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/precision-combustion-inc./" target="_blank" rel="noopener">precision-combustion-inc.</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the DAC pathway</td></tr>
 </table>
 
 ## About
 
-Precision Combustion, Inc. (PCI) is a North Haven, CT clean-energy R&D firm whose core business is Microlith® catalytic reactors, fuel processors/reformers, combustors, and sorption systems sold to DoD, DOE, NASA, EPA, and industry. DAC is one small SBIR-funded research line within a much broader portfolio spanning fuel cells, gas turbines, aerospace propulsion, soil fumigation, and engine emissions — the company would clearly continue to exist if its CDR work stopped.
+Precision Combustion, Inc. (PCI) is a privately held company in North Haven, Connecticut, that develops and manufactures Microlith catalytic reactors, fuel processors, burners, combustors and air cleaners for power generation, emissions control and chemical manufacturing. Its development work is supported by U.S. government R&D contracts from DoD, DOE, EPA, NASA, NSF and USDA. Within its air cleaning line, PCI is developing a regenerable CO2 collector for direct air capture that is designed to run on low-carbon waste heat, alongside a post-combustion carbon capture system.
 
 ![Precision Combustion website](/screenshots/precision-combustion.png)
 
@@ -36,19 +38,14 @@ Precision Combustion, Inc. (PCI) is a North Haven, CT clean-energy R&D firm whos
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The…
-- **2026-11-28** — Method changed from Solid sorbent to Capture units; Role is now enabling ([source](https://pci.energy/))
-- **2026-11-28** — Method set to Solid sorbent ([source](https://pci.energy/))
-- **2026-11-15** — Status Active → Likely Dead ([source](https://pci.energy/about-pci/pci-in-the-news/))
-- **2026-09-15** — Status Likely Dead → Active ([source](https://pci.energy/about-pci/pci-in-the-news/))
-- **2026-06-15** — Status Active → Likely Dead ([source](https://pci.energy/about-pci/pci-in-the-news/))
-- **2026-05-01** — Status Suspect → Active ([source](https://pci.energy/about-pci/pci-in-the-news/))
-- **2026-05-01** — Status Active → Suspect ([source](https://pci.energy/about-pci/pci-in-the-news/))
-- **2026-04-19** — Classified as DAC, side business, 🟢 Active ([source](https://pci.energy/))
-- **2026-04-19** — Status Moderate → Suspect ([source](https://pci.energy/about-pci/pci-in-the-news/))
-- **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.precision-combustion.com/about-pci/press-releases-pci/168-pci-doe-project-carbondioxide-direct-air-capture))
-- **2026-04-19** — Classified as DAC, review needed, 🟡 Moderate ([source](https://www.precision-combustion.com/about-pci/press-releases-pci/168-pci-doe-project-carbondioxide-direct-air-capture))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method changed from Solid sorbent to Capture units; Role is now enabling ([source](https://pci.energy/))
+- **2026-11-28:** Method set to Solid sorbent ([source](https://pci.energy/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://pci.energy/))
+- **2026-04-19:** Classified as DAC ([source](https://www.precision-combustion.com/about-pci/press-releases-pci/168-pci-doe-project-carbondioxide-direct-air-capture))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

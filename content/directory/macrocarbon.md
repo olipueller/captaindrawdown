@@ -5,7 +5,7 @@ type: "directory"
 description: "Harvests free-floating Sargassum macroalgae in the open Atlantic and pyrolyzes the biomass into biochar plus bio-oil/SAF precursors for long-term carbon storage."
 url: "/directory/macrocarbon/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Macrocarbon: biochar company, Spain | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.macrocarbon.world/"
@@ -25,8 +25,8 @@ company_country: "Spain"
   <tr><th>Website</th><td><a href="https://www.macrocarbon.world/" target="_blank" rel="noopener">https://www.macrocarbon.world/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/macrocarbon/" target="_blank" rel="noopener">macrocarbon</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-22)</small><br><small>Rests on a public mention on 2026-08-22 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
@@ -39,18 +39,17 @@ MacroCarbon SL is a Las Palmas (Gran Canaria) startup spun out of Germany's Alfr
 
 ## History
 
-- **2026-11-28** — Pathway changed from Ocean CDR to Biochar; Method set to Biochar production ([source](https://www.macrocarbon.world/))
-- **2026-08-22** — News: Macrocarbon: We have completed our NEOTEC 2024 Project! We are glad to announce the successful… ([source](https://www.linkedin.com/company/macrocarbon/#post-02335664bef2))
-- **2026-08-15** — Status Moderate → Active ([source](https://climatedrift.substack.com/p/what-if-seaweed-could-build-its-own))
-- **2026-07-24** — News: Macrocarbon: Sargassum to SAF Validation ongoing !!! MacroCarbon has secured financial support… ([source](https://www.linkedin.com/company/macrocarbon/#post-6456ebdda12a))
-- **2026-06-15** — Status Active → Moderate ([source](https://climatedrift.substack.com/p/what-if-seaweed-could-build-its-own))
-- **2026-05-01** — Status Moderate → Active ([source](https://climatedrift.substack.com/p/what-if-seaweed-could-build-its-own))
-- **2026-05-01** — Status Active → Moderate ([source](https://climatedrift.substack.com/p/what-if-seaweed-could-build-its-own))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://www.macrocarbon.world/))
-- **2026-04-19** — Status Active → Moderate ([source](https://climatedrift.substack.com/p/what-if-seaweed-could-build-its-own))
-- **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://green.simpliflying.com/p/dr-mar-fernandez-mendez-macrocarbon))
-- **2026-04-18** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://green.simpliflying.com/p/dr-mar-fernandez-mendez-macrocarbon))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Pathway changed from Ocean CDR to Biochar; Method set to Biochar production ([source](https://www.macrocarbon.world/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Ocean CDR, supplier ([source](https://green.simpliflying.com/p/dr-mar-fernandez-mendez-macrocarbon))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-22:** Macrocarbon: We have completed our NEOTEC 2024 Project! We are glad to announce the successful ... ([source](https://www.linkedin.com/company/macrocarbon/#post-02335664bef2))
+- **2026-07-24:** Macrocarbon: Sargassum to SAF Validation ongoing !!! MacroCarbon has secured financial support ... ([source](https://www.linkedin.com/company/macrocarbon/#post-6456ebdda12a))
 
 ---
 

@@ -2,10 +2,10 @@
 title: "Green Carbon Products"
 layout: "single"
 type: "directory"
-description: "Small Ontario-based producer that pyrolyzes clean wood into biochar and sells it as a retail soil/compost amendment."
+description: "Ottawa company that turns clean wood residues into biochar with a mobile carbonator and supplies it for soils, landscaping and agriculture."
 url: "/directory/green-carbon-products/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Green Carbon Products: biochar company, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.greencarbonproducts.com/"
@@ -22,13 +22,13 @@ company_country: "Canada"
   <tr><th>Website</th><td><a href="https://www.greencarbonproducts.com/" target="_blank" rel="noopener">https://www.greencarbonproducts.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/green-carbon-products/" target="_blank" rel="noopener">green-carbon-products</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Green Carbon Products is a small Ontario company that makes biochar from 100% sustainably sourced clean wood and sells it as a soil and compost amendment priced in CAD. They also offer wood mass reduction services. There is no evidence of carbon credit issuance, registry participation, or involvement in the compliance/voluntary CDR market — operations appear to be a small retail biochar business.
+Green Carbon Products is an Ottawa, Ontario company that turns clean wood residues into biochar through pyrolysis in a mobile carbonator. It sells the biochar in bulk and at retail for landscaping, gardens, compost, animal bedding, agriculture and green infrastructure, and offers wood mass reduction services. Its biochar went into planting areas for the City of Ottawa's Bank Street Renewal Project and the National Capital Commission's Courtyards project in the ByWard Market. The company says it is building a system to quantify the carbon removal from its biochar production.
 
 ![Green Carbon Products website](/screenshots/green-carbon-products.png)
 
@@ -36,13 +36,12 @@ Green Carbon Products is a small Ontario company that makes biochar from 100% su
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Biochar production ([source](https://www.greencarbonproducts.com/))
-- **2026-09-15** — Status Suspect → Likely Dead
-- **2026-05-01** — Status Moderate → Suspect
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.greencarbonproducts.com/))
-- **2026-04-19** — Status Moderate → Suspect
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.greencarbonproducts.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.greencarbonproducts.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

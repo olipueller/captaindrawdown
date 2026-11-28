@@ -2,10 +2,10 @@
 title: "Carbfix"
 layout: "single"
 type: "directory"
-description: "Dissolves CO2 in water and injects the solution into basaltic subsurface where natural reactions convert it to stable carbonate minerals."
+description: "Carbfix stores CO2 permanently by dissolving it in water and injecting it into basalt, where it mineralizes into stone within about two years."
 url: "/directory/carbfix/"
 pathway: "Mineralization"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbfix: mineralization division, Iceland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbfix.com/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/carbfix/"
 company_country: "Iceland"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the storage of CO2 from direct air capture or biogenic sources counts as durable carbon removal. Injection of geothermal plant CO2 and storage of fossil or industrial point-source CO2 are emission reductions, not removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
@@ -22,13 +24,13 @@ company_country: "Iceland"
   <tr><th>Website</th><td><a href="https://www.carbfix.com/" target="_blank" rel="noopener">https://www.carbfix.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbfix/" target="_blank" rel="noopener">carbfix</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on a public mention on 2026-11-28. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>division of a larger company</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a division of a larger company</td></tr>
 </table>
 
 ## About
 
-Carbfix is an Icelandic carbon mineralization company, a subsidiary of Reykjavík Energy, that permanently stores CO2 by dissolving it in water and injecting it into basaltic rock where it mineralizes into carbonate minerals within roughly two years. It operates injection sites at the Hellisheiði and Nesjavellir geothermal plants and provides storage for DAC partners including Climeworks' Orca plant. It is developing Coda Terminal, a large-scale transport and mineralization hub, and recently received Europe's first onshore CO2 geological storage permit.
+Carbfix, a Reykjavík-based subsidiary of Reykjavík Energy, dissolves CO2 in water and injects it into reactive rock such as basalt, where it turns into carbonate minerals within about two years. It injects CO2 and hydrogen sulphide captured at two of ON Power's geothermal plants in Iceland and partners with direct air capture and bioenergy projects to store CO2 taken from the atmosphere. It also offers site screening, feasibility studies and pilot injections to industrial emitters such as steel, cement and aluminium producers, and in October 2026 it completed a research well at Grundartangi to test the area for CO2 storage.
 
 ![Carbfix website](/screenshots/carbfix.png)
 
@@ -36,36 +38,22 @@ Carbfix is an Icelandic carbon mineralization company, a subsidiary of Reykjaví
 
 ## History
 
-- **2026-11-28** — Method set to In-situ mineralization ([source](https://www.carbfix.com/))
-- **2026-11-28** — News: Vitinn — Sjálfstætt mat á gæðum íslenskrar blaðamennsku ([source](https://vitinn.news/grein/49c9fa23-015e-440b-b641-9dc21e064f76))
-- **2026-11-22** — News: ヘトリスヘイジ発電所について教えてください。 - 聞いたら書く ([source](https://uselessfellow.hatenablog.com/entry/2026/11/23/010000))
-- **2026-11-21** — News: Climate pathways lean on carbon storage the record disputes ([source](https://streamlinefeed.co.ke/news/climate-pathways-lean-on-carbon-storage-the-record-disputes))
-- **2026-11-21** — News: The Geology of storing carbon deep underground | HS Insider ([source](https://highschool.latimes.com/features/the-geology-of-storing-carbon-deep-underground/))
-- **2026-11-19** — News: Segir ekki unnið að því að skipuleggja uppsagnir hjá Orkuveitunni — Vitinn ([source](https://vitinn.news/grein/b9bdeedd-52fc-48fd-b86e-ca6aeffbb747))
-- **2026-11-19** — News: Hugmyndin um Coda Terminal „ekki praktísk eins og er“ — Vitinn ([source](https://vitinn.news/grein/4ca17b15-cec8-44d0-865b-12be20079b0e))
-- **2026-11-18** — News: Frestur Carbfix til að tryggja 17 milljarða styrk rennur út í desember - Heimildin ([source](https://heimildin.is/q9yhr/frestur-carbfix-til-ad-tryggja-17-milljarda-styrk-rennur-ut-i-desember/))
-- **2026-11-17** — News: Frestur Carbfix til að tryggja 17 milljarða styrk rennur út í desember — Vitinn ([source](https://vitinn.news/grein/9956144a-7678-40e1-a6ab-67b9ffd927b4))
-- **2026-11-17** — News: Carbfix owes Reykjavik Energy 6.6 billion krona - Daily Northern ([source](https://www.dailynorthern.com/39218/carbfix-owes-reykjavik-energy-6-6-billion-krona/))
-- **2026-11-17** — News: Uppsagnir hjá Carbfix ([source](https://www.mbl.is/vidskipti/frettir/2026/11/17/uppsagnir_hja_carbfix/))
-- **2026-11-17** — News: Carbfix skuldar Orkuveitunni 6,6 milljarða króna ([source](https://www.mbl.is/vidskipti/frettir/2026/11/17/carbfix_skuldar_orkuveitunni_6_6_milljarda_krona/))
-- **2026-11-17** — News: Carbfix cuts eight jobs as it shifts strategy - Daily Northern ([source](https://www.dailynorthern.com/39194/carbfix-cuts-eight-jobs-as-it-shifts-strategy/))
-- **2026-11-17** — News: Layoffs at Carbfix - Iceland Monitor ([source](https://icelandmonitor.mbl.is/news/news/2026/11/17/layoffs_at_carbfix/))
-- **2026-11-16** — News: Entry to Hellisheidi, Iceland | Shots of Climeworks / Carbfi... | Flickr ([source](https://www.flickr.com/photos/159447674@N04/51916488790))
-- **2026-11-16** — News: Microsoft - Wikipedia ([source](https://en.wikipedia.org/wiki/Microsoft))
-- **2026-11-13** — News: Experiments Indicate Tuzla Volcanic Rocks Can Trap Carbon Dioxide as ([source](https://bioengineer.org/experiments-indicate-tuzla-volcanic-rocks-can-trap-carbon-dioxide-as-calcite/))
-- **2026-11-11** — News: Food System’s Climate Problem Could Become Its Feedstock ([source](https://foodinnovatorskulmbach.substack.com/p/food-systems-climate-problem-could))
-- **2026-11-10** — News: Zem je zachránená. Odborníci našli konečné riešenie na klimatickú krízu, máme ho „pod nosom" ([source](https://fontech.startitup.sk/prelomovy-projekt-solid-carbon-zachrana-zeme-pokracuje-koniec-klimatickej-krizy/))
-- **2026-11-06** — News: Beyond Conventional Reservoirs: A Mechanistic Review of CO2 Storage in Basalt and Granite ([source](https://www.mdpi.com/2311-5629/12/4/87))
-- **2026-11-03** — News: Borgarstjórn boðar viðsnúning í rekstri á næstu árum — Orkuveitan ekki til sölu — Vitinn ([source](https://vitinn.news/grein/6f6f0c42-687e-40eb-bd9e-9644bfb325d1))
-- **2026-11-03** — News: Carbon Loop #026 - by Bennett Green - The Carbon Loop ([source](https://carbonloop.substack.com/p/carbon-loop-026))
-- **2026-11-03** — News: Orca (carbon capture plant) - Wikipedia ([source](https://en.wikipedia.org/wiki/Orca_(carbon_capture_plant)))
-- **2026-10-29** — News: Carbfix: Carbfix explores potential for permanent CO2 storage to support Icelandic industry. An… ([source](https://www.linkedin.com/company/carbfix/#post-74d4ffd609ac))
-- **2026-10-19** — News: Frá viðarkurli til vítissóda – loftslagið og rétttrúnaðurinn | Frettin.is ([source](https://frettin.is/2026/10/19/fra-vidarkurli-til-vitissoda-loftslagid-og-retttrunadurinn/))
-- **2026-10-18** — News: Iceland is turning 120,000 tonnes of carbon dioxide into stone. It is locking away the greenhouse… ([source](https://www.europesays.com/3317658/))
-- **2026-10-18** — News: A protest, a price: Delhi trade faces Rs 400 crore daily risk, says CAIT ([source](https://fvbb.com/ns/a-protest-a-price-delhi-trade-faces-rs-400/325382))
-- **2026-10-18** — News: Iceland is turning 120,000 tonnes of carbon dioxide into stone. It is locking away the greenhouse… ([source](https://fvbb.com/ns/iceland-is-turning-120-000-tonnes-of-carbon/325376))
-- **2026-10-18** — News: Iceland is turning 120,000 tonnes of carbon dioxide into stone. It is locking away the greenhouse… ([source](https://economictimes.indiatimes.com/magazines/panache/iceland-is-turning-120000-tonnes-of-carbon-dioxide-into-stone-it-is-locking-away-the-greenhouse-gas-underground-to-fight-global-warming/articleshow/135026889.cms?from=mdr))
-- **2026-10-16** — News: Frá viðarkurli til vítissóda. Loftslagið og rétttrúnaðurinn — Vitinn ([source](https://vitinn.news/grein/5c7895b9-0121-4f82-83da-5048cec9a8dd))
+### The entry
+
+- **2026-11-28:** Method set to In-situ mineralization ([source](https://www.carbfix.com/))
+- **2026-04-19:** Now listed as division of a larger company ([source](https://www.carbfix.com/))
+- **2026-04-18:** Classified as Mineralization, supplier ([source](https://www.carbfix.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-18:** Frestur Carbfix til að tryggja 17 milljarða styrk rennur út í desember - Heimildin ([source](https://heimildin.is/q9yhr/frestur-carbfix-til-ad-tryggja-17-milljarda-styrk-rennur-ut-i-desember/))
+- **2026-11-17:** Carbfix owes Reykjavik Energy 6.6 billion krona - Daily Northern ([source](https://www.dailynorthern.com/39218/carbfix-owes-reykjavik-energy-6-6-billion-krona/))
+- **2026-11-17:** Carbfix skuldar Orkuveitunni 6,6 milljarða króna ([source](https://www.mbl.is/vidskipti/frettir/2026/11/17/carbfix_skuldar_orkuveitunni_6_6_milljarda_krona/))
+- **2026-11-17:** Carbfix cuts eight jobs as it shifts strategy - Daily Northern ([source](https://www.dailynorthern.com/39194/carbfix-cuts-eight-jobs-as-it-shifts-strategy/))
+- **2026-11-17:** Layoffs at Carbfix - Iceland Monitor ([source](https://icelandmonitor.mbl.is/news/news/2026/11/17/layoffs_at_carbfix/))
+
+<details class="cd-older-news"><summary>Older news (8)</summary><ul><li><strong>2026-10-29:</strong> Carbfix: Carbfix explores potential for permanent CO2 storage to support Icelandic industry. An ... (<a href="https://www.linkedin.com/company/carbfix/#post-74d4ffd609ac" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-16:</strong> Carbfix chce zatrzymać emisje z Grundartangi – ICELAND NEWS (<a href="https://icelandnews.is/informacje/carbfix-chce-zatrzymac-emisje-z-grundartangi" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-21:</strong> Ratcliffe keppir við CarbFix | Frettin.is (<a href="https://frettin.is/2026/09/21/ratcliffe-keppir-vid-carbfix/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-20:</strong> Ratcliffe keppir við CarbFix - Útvarp Saga (<a href="https://utvarpsaga.is/ratcliffe-keppir-vid-carbfix/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-16:</strong> Carbfix Achieves 99.6% CO2 Capture Efficiency At ON Power‘s Hellisheiði Plant (<a href="https://carbonherald.com/carbfix-achieves-99-6-co2-capture-efficiency-at-on-powers-hellisheidi-plant/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-16:</strong> Carbfix: Carbfix technology delivers 99.6% CO2 capture efficiency in continuous operation at Orka ... (<a href="https://www.linkedin.com/company/carbfix/#post-4db6469a6717" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-15:</strong> Carbfix logra capturar el 99,6 % del CO2 y el H2S de una central geotérmica en Islandia | ... (<a href="https://www.piensageotermia.com/carbfix-logra-capturar-el-996-del-co2-y-el-h2s-de-una-central-geotermica-en-islandia/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-10:</strong> Carbfix achieves 99.6% capture of CO2 and H2S from geothermal power plant in Iceland (<a href="https://www.thinkgeoenergy.com/carbfix-achieves-99-6-capture-of-co2-and-h2s-from-geothermal-power-plant-in-iceland/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 ---
 

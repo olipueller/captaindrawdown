@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolyzes corn crop residues (stalks, leaves, cobs) from local farmers into biochar that is blended with compost and distributed locally."
 url: "/directory/enable-earth/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Enable Earth: biochar company, Thailand | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://enableearth.eco/"
@@ -22,8 +22,8 @@ company_country: "Thailand"
   <tr><th>Website</th><td><a href="https://enableearth.eco/" target="_blank" rel="noopener">https://enableearth.eco/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/enable-earth/" target="_blank" rel="noopener">enable-earth</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-07)</small><br><small>Rests on a public mention on 2026-09-07 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Isometric</td></tr>
 </table>
 
@@ -45,15 +45,18 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://enableearth.eco/))
-- **2026-09-07** — News: Enable Earth: New Post: Enable Earth Establishes Industrial Biochar Operations in Thailand to… ([source](https://www.linkedin.com/company/enable-earth/#post-45dd63ec268c))
-- **2026-09-07** — News: Enable Earth: ð1⁄2 80 tonnes of corn stalks that did not have to end in open burning. Enable Earth… ([source](https://www.linkedin.com/company/enable-earth/#post-6867f5fe40ad))
-- **2026-08-23** — News: Enable Earth: 80 tonnes of corn stalks that did not have to end in open burning. Enable Earth… ([source](https://www.linkedin.com/company/enable-earth/#post-40024b45edda))
-- **2026-08-17** — News: Enable Earth Establishes Industrial Biochar Operations in Thailand to Transform Agricultural Waste… ([source](https://biochartoday.com/news/enable-earth-establishes-industrial-biochar-operations-in-thailand-to-transform-agricultural-waste-into-verifiable-carbon-removal/?utm_source=bluesky&utm_medium=jetpack_social))
-- **2026-08-01** — News: Enable Earth: Scaling climate solutions starts with proving they work in the field. One of the ways ([source](https://www.linkedin.com/company/enable-earth/#post-5af9cea037ed))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/enable-earth-chang-rai-1-127))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.accend.earth/projects-enable-earth))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://enableearth.eco/))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.accend.earth/projects-enable-earth))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-09-07:** Enable Earth: New Post: Enable Earth Establishes Industrial Biochar Operations in Thailand to ... ([source](https://www.linkedin.com/company/enable-earth/#post-45dd63ec268c))
+- **2026-09-07:** Enable Earth: 80 tonnes of corn stalks that did not have to end in open burning. Enable Earth ... ([source](https://www.linkedin.com/company/enable-earth/#post-6867f5fe40ad))
+- **2026-08-17:** Enable Earth Establishes Industrial Biochar Operations in Thailand to Transform Agricultural Waste ... ([source](https://biochartoday.com/news/enable-earth-establishes-industrial-biochar-operations-in-thailand-to-transform-agricultural-waste-into-verifiable-carbon-removal/))
+- **2026-08-01:** Enable Earth: Scaling climate solutions starts with proving they work in the field. One of the ... ([source](https://www.linkedin.com/company/enable-earth/#post-5af9cea037ed))
 
 ---
 

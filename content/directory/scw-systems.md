@@ -5,7 +5,7 @@ type: "directory"
 description: "Supercritical water gasification of wet biomass waste into green methane/hydrogen plus biogenic CO2, with a secondary DAC tower (\"CO2 CleanUp\") for atmospheric CO2 removal and geological storage."
 url: "/directory/scw-systems/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "SCW Systems: direct air capture as a side business, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.scwsystems.com/"
@@ -24,8 +24,8 @@ company_country: "Netherlands"
   <tr><th>Website</th><td><a href="https://www.scwsystems.com/" target="_blank" rel="noopener">https://www.scwsystems.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/scw-systems/" target="_blank" rel="noopener">scw-systems</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-04)</small><br><small>Rests on a public mention on 2026-09-04. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
@@ -38,25 +38,22 @@ SCW Systems is a Dutch energy-services company in Alkmaar that operates an indus
 
 ## History
 
-- **2026-11-28** — Pathway changed from BECCS to DAC; Method changed from Biomass to hydrogen or fuels with CCS to Not disclosed ([source](https://www.scwsystems.com/))
-- **2026-11-28** — Method set to Biomass to hydrogen or fuels with CCS ([source](https://www.scwsystems.com/))
-- **2026-09-04** — News: SCW Systems: For the past years, SCW Systems has been building quietly. Now, we are ready to share… ([source](https://www.linkedin.com/company/scw-systems/#post-3347ef9aa658))
-- **2026-08-15** — Status Likely Dead → Active ([source](https://tracxn.com/d/companies/scw-systems/__hOHKyc6IYxk3Js88F7noQAnbzcnYjmEtfhIalUBdUEY/funding-and-investors))
-- **2026-07-30** — News: SCW Systems: PFAS pollution is one of the most pressing environmental challenges of our… ([source](https://www.linkedin.com/company/scw-systems/#post-289e343bdf45))
-- **2026-07-23** — News: SCW Systems B.V.: Steel CleanUp selected for funding from the EU Innovation Fund! Steel CleanUp ha ([source](https://www.linkedin.com/company/scw-systems/#post-edf084a41ee3))
-- **2026-06-15** — Status Active → Likely Dead ([source](https://tracxn.com/d/companies/scw-systems/__hOHKyc6IYxk3Js88F7noQAnbzcnYjmEtfhIalUBdUEY/funding-and-investors))
-- **2026-05-01** — Status Likely Dead → Active ([source](https://tracxn.com/d/companies/scw-systems/__hOHKyc6IYxk3Js88F7noQAnbzcnYjmEtfhIalUBdUEY/funding-and-investors))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://tracxn.com/d/companies/scw-systems/__hOHKyc6IYxk3Js88F7noQAnbzcnYjmEtfhIalUBdUEY/funding-and-investors))
-- **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://www.scwsystems.com/))
-- **2026-04-19** — Merged a duplicate entry: SCW Systems B.V
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.scwsystems.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.scwsystems.com/co2-cleanup))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://tracxn.com/d/companies/scw-systems/__hOHKyc6IYxk3Js88F7noQAnbzcnYjmEtfhIalUBdUEY/funding-and-investors))
-- **2026-04-18** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.scwsystems.com/co2-cleanup))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Pathway changed from BECCS to DAC; Method changed from Biomass to hydrogen or fuels with CCS to Not disclosed ([source](https://www.scwsystems.com/))
+- **2026-11-28:** Method set to Biomass to hydrogen or fuels with CCS ([source](https://www.scwsystems.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.scwsystems.com/))
+- **2026-04-19:** Merged with a duplicate entry: SCW Systems B.V
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as BECCS, supplier ([source](https://www.scwsystems.com/co2-cleanup))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-09-04:** SCW Systems: For the past years, SCW Systems has been building quietly. Now, we are ready to share ... ([source](https://www.linkedin.com/company/scw-systems/#post-3347ef9aa658))
+- **2026-07-30:** SCW Systems: PFAS pollution is one of the most pressing environmental challenges of our ... ([source](https://www.linkedin.com/company/scw-systems/#post-289e343bdf45))
+- **2026-07-23:** SCW Systems B.V.: Steel CleanUp selected for funding from the EU Innovation Fund! Steel CleanUp ... ([source](https://www.linkedin.com/company/scw-systems/#post-edf084a41ee3))
 
 ---
 

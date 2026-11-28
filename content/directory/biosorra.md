@@ -2,10 +2,10 @@
 title: "Biosorra"
 layout: "single"
 type: "directory"
-description: "Operates patented pyrolysis technology that transforms tropical agricultural waste into biochar (Biochar Bora) sold to farmers while generating durable carbon removal credits."
+description: "Biosorra turns tropical crop waste into biochar in Kenya, sells it to farmers as Biochar Bora and issues carbon removal credits."
 url: "/directory/biosorra/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Biosorra: biochar company, Kenya | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.biosorra.com/"
@@ -22,13 +22,13 @@ company_country: "Kenya"
   <tr><th>Website</th><td><a href="https://www.biosorra.com/" target="_blank" rel="noopener">https://www.biosorra.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biosorra/" target="_blank" rel="noopener">biosorra</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-05-28)</small><br><small>Rests on a public mention on 2026-05-28. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Biosorra is a female-led Kenyan biochar pure-play operating what it describes as the largest industrial biochar facility in East Africa, based in Murang'a/Thika. It transforms tropical crop waste into Biochar Bora sold to smallholder farmers and Kenya Nut Company while issuing biochar carbon removal credits. In October 2025 it raised $3.5M in seed funding to scale production.
+Biosorra is a Kenyan company that turns tropical crop waste into biochar through pyrolysis at a plant in the Murang'a and Thika area, which it describes as the largest industrial biochar facility in East Africa. It sells the biochar under the name Biochar Bora to smallholder farmers and to Kenya Nut Company, and it issues carbon removal credits for the carbon stored in the biochar. In October 2025 it raised $3.5 million in seed funding to expand production.
 
 ![Biosorra website](/screenshots/biosorra.png)
 
@@ -36,11 +36,11 @@ Biosorra is a female-led Kenyan biochar pure-play operating what it describes as
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.biosorra.com/))
-- **2026-05-28** — News: Les principaux fabricants de biochar transforment la santé des sols et l’élimination du carbone ([source](https://www.fortunebusinessinsights.com/blog/top-biochar-companies-11204))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbonherald.com/biosorra-to-scale-biochar-production-in-kenya-with-new-3-5m-in-seed-funding/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://carbonherald.com/biosorra-to-scale-biochar-production-in-kenya-with-new-3-5m-in-seed-funding/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.biosorra.com/))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://carbonherald.com/biosorra-to-scale-biochar-production-in-kenya-with-new-3-5m-in-seed-funding/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

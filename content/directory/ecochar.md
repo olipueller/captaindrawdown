@@ -2,10 +2,10 @@
 title: "EcoChar"
 layout: "single"
 type: "directory"
-description: "Pyrogasification of biomass waste at ~1000°C to produce biochar (soil bio-stimulant) and green charcoal briquettes as a wood-charcoal substitute."
+description: "EcoChar turns plant waste into biochar for soils and charcoal briquettes for fuel through pyrolysis and pyrogasification in France."
 url: "/directory/ecochar/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "EcoChar: biochar company, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.ecochar.tech/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/ecochar1/"
 company_country: "France"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biochar applied to soil can count as durable carbon removal. The charcoal briquettes are burned as fuel and the energy from gasification is not removal, and the sources show no measured storage or issued credits.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -22,13 +24,13 @@ company_country: "France"
   <tr><th>Website</th><td><a href="https://www.ecochar.tech/" target="_blank" rel="noopener">https://www.ecochar.tech/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ecochar1/" target="_blank" rel="noopener">ecochar1</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 
 ## About
 
-EcoChar is a France-based company that develops projects in agroforestry and regenerative agriculture, producing biochar as an agricultural bio-stimulant and green charcoal briquettes from biomass via pyrolysis units it operates. The company targets soil restoration without chemical fertilizers and offers an alternative to wood charcoal to reduce deforestation, using pyrogasification at around 1000°C in a low-oxygen environment to co-produce biochar.
+EcoChar is a company based in Courcouronnes, France, that turns plant waste into biochar and green charcoal briquettes in units it operates. It uses pyrolysis at over 500°C without oxygen, and pyrogasification at around 1000°C, which produces energy carriers and biochar at the same time. The biochar is sold as an agricultural bio-stimulant for restoring degraded soils, and the briquettes are sold as a substitute for wood charcoal. The company also develops and operates turnkey plants that produce renewable energy from biomass.
 
 ![EcoChar website](/screenshots/ecochar.png)
 
@@ -36,13 +38,12 @@ EcoChar is a France-based company that develops projects in agroforestry and reg
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Biochar production ([source](https://www.ecochar.tech/))
-- **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.ecoverse.net/brands/ecochar/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.ecochar.tech/))
-- **2026-04-19** — Status Suspect → Likely Dead ([source](https://www.ecoverse.net/brands/ecochar/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://www.ecochar.tech/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.ecochar.tech/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.ecochar.tech/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

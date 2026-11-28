@@ -2,10 +2,10 @@
 title: "Decahydron"
 layout: "single"
 type: "directory"
-description: "Injects supersaturated CO2 into ultramafic rock to simultaneously mineralize the CO2 into stone and displace/extract naturally occurring hydrogen (serpentinization), co-producing natural H2 and…"
+description: "Injects supersaturated CO2 into ultramafic rock to simultaneously mineralize the CO2 into stone and displace/extract naturally occurring hydrogen (serpentinization), co-producing natural H2 and permanent CO2 storage."
 url: "/directory/decahydron/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Decahydron: carbon removal services across pathways, Ireland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.decahydron.com/"
@@ -24,8 +24,8 @@ company_country: "Ireland"
   <tr><th>Website</th><td><a href="https://www.decahydron.com/" target="_blank" rel="noopener">https://www.decahydron.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/decahydron/" target="_blank" rel="noopener">decahydron</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-08)</small><br><small>Rests on a public mention on 2026-08-08. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -38,22 +38,23 @@ Decahydron is an Irish startup developing an integrated natural hydrogen extract
 
 ## History
 
-- **2026-11-28** — Status: No recent evidence → Active. Rests on a public mention on 2026-08-08.
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.decahydron.com/))
-- **2026-11-28** — Pathway changed from Mineralization to CDR in general; Method changed from In-situ mineralization to CO2 transport and storage; Role is now… ([source](https://www.decahydron.com/co2-mineralisation.html))
-- **2026-11-28** — Method set to In-situ mineralization ([source](https://www.decahydron.com/))
-- **2026-11-15** — Status Active → Moderate
-- **2026-08-15** — Status Moderate → Active
-- **2026-08-08** — News: Decahydron: Natural Hydrogen in Ophiolitic Settings Four publications this week converge on a… ([source](https://www.linkedin.com/company/decahydron/#post-c3ecbafa9c5b))
-- **2026-08-08** — News: Decahydron: This Week in Natural Hydrogen Research (W09) New research from the Oman Ophiolite is… ([source](https://www.linkedin.com/company/decahydron/#post-874f667b3974))
-- **2026-08-08** — News: Decahydron: This Week in Natural Hydrogen Research (W10) For the first time, scientists have… ([source](https://www.linkedin.com/company/decahydron/#post-b7236fd3dd4c))
-- **2026-08-08** — News: Decahydron: This Week in Natural Hydrogen Research (W14) Two modelling papers this week, both… ([source](https://www.linkedin.com/company/decahydron/#post-903d407d3d6c))
-- **2026-05-01** — Status Active → Moderate
-- **2026-04-19** — Classified as Mineralization, side business, 🟢 Active ([source](https://www.decahydron.com/))
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.decahydron.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.decahydron.com/))
+- **2026-11-28:** Pathway changed from Mineralization to CDR in general; Method changed from In-situ mineralization to CO2 transport and storage; Role is now enabling ([source](https://www.decahydron.com/co2-mineralisation.html))
+- **2026-11-28:** Method set to In-situ mineralization ([source](https://www.decahydron.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (No recent evidence → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Now listed as side business ([source](https://www.decahydron.com/))
+- **2026-04-19:** Classified as Mineralization, supplier ([source](https://www.decahydron.com/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-08-08:** Decahydron: Natural Hydrogen in Ophiolitic Settings Four publications this week converge on a ... ([source](https://www.linkedin.com/company/decahydron/#post-c3ecbafa9c5b))
+- **2026-08-08:** Decahydron: This Week in Natural Hydrogen Research (W09) New research from the Oman Ophiolite is ... ([source](https://www.linkedin.com/company/decahydron/#post-874f667b3974))
+- **2026-08-08:** Decahydron: This Week in Natural Hydrogen Research (W10) For the first time, scientists have ... ([source](https://www.linkedin.com/company/decahydron/#post-b7236fd3dd4c))
+- **2026-08-08:** Decahydron: This Week in Natural Hydrogen Research (W14) Two modelling papers this week, both ... ([source](https://www.linkedin.com/company/decahydron/#post-903d407d3d6c))
 
 ---
 

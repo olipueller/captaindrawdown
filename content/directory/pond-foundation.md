@@ -2,10 +2,10 @@
 title: "Pond Foundation"
 layout: "single"
 type: "directory"
-description: "Non-profit providing GHG accounting/advisory services and a transparency verification platform (Earthtrust), brokering carbon removal credits from partner suppliers (e.g."
+description: "Swiss foundation offering climate advisory, carbon accounting and claim verification to members, and developing a biochar carbon removal project in Ghana."
 url: "/directory/pond-foundation/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Pond Foundation: carbon removal services across pathways, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.pond.foundation/"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/my-carbon-zero/"
 company_country: "Switzerland"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The Ghana biochar project and the carbon removal projects offered to members count as carbon removal. Emissions accounting, advisory, claim verification, supply chain work and forest protection do not.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
@@ -23,13 +25,13 @@ company_country: "Switzerland"
   <tr><th>Website</th><td><a href="https://www.pond.foundation/" target="_blank" rel="noopener">https://www.pond.foundation/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/my-carbon-zero/" target="_blank" rel="noopener">my-carbon-zero</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-07-24)</small><br><small>Rests on a public mention on 2026-07-24. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
 
-The Pond Foundation is a Swiss-registered non-profit (founded 2021 by Scott Poynton in Carouge/Gingins) that runs the "My Carbon Zero" initiative, offering ISO 14064-aligned GHG reporting, climate advisory services, and a member community that connects companies to carbon removal project partners (e.g. biochar suppliers like Dutch Carboneers). In 2024 it launched Earthtrust, a transparency/verification platform for sustainability claims. It does not physically remove CO2 itself — it operates as an advisory/brokerage and anti-greenwashing verification player in the CDR ecosystem.
+Pond Foundation is a Switzerland-based organisation whose members receive climate advisory, greenhouse gas reporting, lifetime carbon accounting and access to carbon removal projects. It develops a biochar project in Ghana, and in August 2025 its website reported a fusinite test showing that the biochar is durable. Through its My Carbon Zero initiative it took Guardian Capital Group in Canada to an ISO 14064-1 verified emissions report in February 2024. In March 2024 it launched Earthtrust, a public platform for verifying company sustainability claims.
 
 ![Pond Foundation website](/screenshots/pond-foundation.png)
 
@@ -37,14 +39,19 @@ The Pond Foundation is a Swiss-registered non-profit (founded 2021 by Scott Poyn
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.pond.foundation/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Advisory and project development ([source](https://www.pond.foundation/))
-- **2026-07-24** — News: Pond Foundation: We're proud to share a meaningful milestone in our climate work. Guardian Capital… ([source](https://www.linkedin.com/company/my-carbon-zero/#post-181fb3795854))
-- **2026-04-19** — Status Moderate → Active
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://www.pond.foundation/initiatives/my-carbon-zero))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.pond.foundation/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Advisory and project development ([source](https://www.pond.foundation/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.pond.foundation/initiatives/my-carbon-zero))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-07-24:** Pond Foundation: We're proud to share a meaningful milestone in our climate work. Guardian Capital ... ([source](https://www.linkedin.com/company/my-carbon-zero/#post-181fb3795854))
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "MYNO pyrolyzes forest residuals into biochar at large-scale Carbon Removal Facilities, also producing renewable energy and selling carbon removal credits."
 url: "/directory/myno/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "MYNO: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://mynocarbon.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://mynocarbon.com/" target="_blank" rel="noopener">https://mynocarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/myno-carbon/" target="_blank" rel="noopener">myno-carbon</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-20)</small><br><small>Rests on a public mention on 2026-09-20. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,23 +36,19 @@ MYNO Carbon Corp. is a Washington-based biochar company founded in 2020 that is 
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://mynocarbon.com/))
-- **2026-09-20** — News: Myno Carbon: We're excited to share that bp Remediation Management Services Company has selected… ([source](https://www.linkedin.com/company/myno-enterprises/#post-24dde8817d2a))
-- **2026-09-15** — News: MYNO: We're excited to share that bp Remediation Management Services Company has selected Myno… ([source](https://www.linkedin.com/company/myno-carbon/#post-ba6a8e7f815f))
-- **2026-08-15** — News: Myno Carbon: We're excited to share that bp Remediation Management Services Company has selected… ([source](https://www.linkedin.com/company/myno-enterprises/#post-d65e97153628))
-- **2026-08-15** — Status Suspect → Active ([source](https://mynocarbon.com/))
-- **2026-08-08** — News: MYNO: We're excited to share that bp Remediation Management Services Company has selected Myno… ([source](https://www.linkedin.com/company/myno-enterprises/#post-a446768c9e40))
-- **2026-06-15** — Status Active → Suspect ([source](https://mynocarbon.com/))
-- **2026-05-01** — Status Moderate → Active ([source](https://mynocarbon.com/))
-- **2026-05-01** — Status Active → Moderate ([source](https://mynocarbon.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://mynocarbon.com/myno-plans-to-build-its-first-large-scale-biochar-carbon-removal-facility-in-port-angeles-washington/))
-- **2026-04-19** — Merged a duplicate entry: Myno Carbon
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://mynocarbon.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://mynocarbon.com/news/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://mynocarbon.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://mynocarbon.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Myno Carbon
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://mynocarbon.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-09-20:** Myno Carbon: We're excited to share that bp Remediation Management Services Company has selected ... ([source](https://www.linkedin.com/company/myno-enterprises/#post-24dde8817d2a))
+- **2026-09-15:** MYNO: We're excited to share that bp Remediation Management Services Company has selected Myno ... ([source](https://www.linkedin.com/company/myno-carbon/#post-ba6a8e7f815f))
 
 ---
 

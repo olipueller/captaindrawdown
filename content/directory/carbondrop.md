@@ -2,10 +2,10 @@
 title: "Carbondrop"
 layout: "single"
 type: "directory"
-description: "Micronizes basalt and binds it with hydrogel into pellets that are spread on cropland with standard farm equipment, speeding up silicate weathering so the soil takes up CO2."
+description: "Makes hydrogel-bound basalt pellets that replace agricultural lime on cropland and remove CO2 through enhanced rock weathering."
 url: "/directory/carbondrop/"
 pathway: "Enhanced Weathering"
-liveliness: "🟠 Suspect"
+liveliness: "Suspect"
 seo_title: "Carbondrop: enhanced weathering company, Austria | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carbondrop.net/"
@@ -22,26 +22,26 @@ company_country: "Austria"
   <tr><th>Website</th><td><a href="https://carbondrop.net/" target="_blank" rel="noopener">https://carbondrop.net/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbondop1/" target="_blank" rel="noopener">carbondop1</a></td></tr>
   <tr><th>Status</th><td>Suspect <small>(newest dated evidence: 2026-02-15)</small><br><small>Has a registry entry of 2026-02-15, but its website address no longer resolves (2026-11-28). <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Carbondrop is a carbon removal startup in Vienna, Austria, founded in 2023, that works on enhanced rock weathering. It makes a basalt-based soil amendment that it pitches as a replacement for agricultural lime, aiming to improve soils and remove CO2 at the same time.
+Carbondrop is a company in Vienna, Austria, founded in 2023, that works on enhanced rock weathering on cropland. It makes a basalt-based soil amendment that it offers as a replacement for agricultural lime. The basalt is micronized and bound with hydrogel into pellets that farmers spread with standard equipment, so that the rock improves the soil while its weathering takes up CO2.
 
 
 
 ## History
 
-- **2026-11-28** — Method set to Cropland rock application ([source](https://carbondrop.net/))
-- **2026-11-16** — Status Moderate → Suspect ([source](https://pitchbook.com/profiles/company/532653-58))
-- **2026-11-16** — Classified as Enhanced Weathering, supplier, 🟡 Moderate ([source](https://carbondrop.net/))
-- **2026-11-16** — Reactivated: website reachable again
-- **2026-04-19** — Deactivated: website unreachable
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟡 Moderate ([source](https://carbondrop.net/))
-- **2026-04-18** — Classified as Enhanced Weathering, supplier, 🟡 Moderate ([source](https://carbondrop.net/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Cropland rock application ([source](https://carbondrop.net/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Reactivated: website answers again
+- **2026-04-19:** Deactivated: website did not answer
+- **2026-04-18:** Classified as Enhanced Weathering, supplier ([source](https://carbondrop.net/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

@@ -2,10 +2,10 @@
 title: "Basic Dust"
 layout: "single"
 type: "directory"
-description: "Applies finely pulverized alkaline rock powder to water bodies and agricultural land to mineralize atmospheric CO2 into bicarbonates for durable removal, with co-benefits of reducing water acidity."
+description: "Basic Dust develops enhanced weathering projects in the US that spread alkaline rock powder on farmland and water to turn CO2 into bicarbonates."
 url: "/directory/basic-dust/"
 pathway: "Enhanced Weathering"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Basic Dust: enhanced weathering company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://basicdust.com/"
@@ -21,12 +21,12 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://basicdust.com/" target="_blank" rel="noopener">https://basicdust.com/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Basic Dust is a US-based enhanced weathering project developer that deploys alkaline rock dust on water and farmland to permanently remove CO2 as bicarbonates. The company partners with farmers, tribal shellfish operators, and water administrators as co-owners of projects. It operates as a pure-play CDR supplier, though with limited public footprint and no registry deliveries found.
+Basic Dust SPC, Inc. is a US enhanced weathering project developer with people in Washington State and New York City. It spreads finely ground alkaline rock, such as basalt, on farmland and in water so that CO2 from the air is turned into bicarbonates. The company picks the method for each site, arranges the rock and its transport, obtains permits and handles the carbon credits. Farmers, tribal shellfish companies and water administrators join as partners with an ownership stake in their projects.
 
 ![Basic Dust website](/screenshots/basic-dust.png)
 
@@ -34,17 +34,14 @@ Basic Dust is a US-based enhanced weathering project developer that deploys alka
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Cropland rock application ([source](https://basicdust.com/))
-- **2026-05-01** — Status Moderate → Likely Dead ([source](https://basicdust.com/))
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟡 Moderate ([source](https://basicdust.com/))
-- **2026-04-19** — Merged a duplicate entry: Basic Dust SPC Inc
-- **2026-04-19** — Status Suspect → Moderate
-- **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟠 Suspect ([source](https://basicdust.com/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Status Suspect → Likely Dead ([source](https://basicdust.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Cropland rock application ([source](https://basicdust.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Basic Dust SPC Inc
+- **2026-04-19:** Website address added
+- **2026-04-19:** Classified as Enhanced Weathering, supplier ([source](https://basicdust.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

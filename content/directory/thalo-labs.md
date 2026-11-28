@@ -2,7 +2,7 @@
 title: "Thalo Labs"
 layout: "single"
 type: "directory"
-description: "Modular plug-in indoor direct air capture units that mineralize captured CO2 into a synthetic carbonate powder used in concrete and consumer goods, alongside an HVAC sensing/AI platform."
+description: "Thalo Labs makes sensor and AI tools for HVAC contractors and earlier developed indoor direct air capture units."
 url: "/directory/thalo-labs/"
 closed: "true"
 seo_title: "Thalo Labs: direct air capture as a side business, United States | Captain Drawdown"
@@ -28,18 +28,19 @@ company_country: "United States"
 
 ## About
 
-Thalo Labs is a New York City-based climate-tech startup founded in 2021 whose primary website and commercial focus has pivoted to Thalo Copilot, a hardware + AI platform for predictive HVAC maintenance and leak detection in commercial and residential buildings. The company also continues to operate its Thalo Capture indoor direct air capture + mineralization product, with deployments at Newark Liberty Airport Terminal B and the Empire State Building, but DAC is now an adjacent product line rather than the main business.
+Thalo Labs is a New York City technology company that builds sensor and AI tools for HVAC contractors. Its Sidekick device monitors compressor health and refrigerant behavior over a cellular connection, and its Gordon tool, in beta testing, verifies line set commissioning during installation. The company earlier developed Thalo Capture, indoor direct air capture units that turned captured CO2 into a carbonate powder, but it no longer offers a carbon removal product.
 
 
 
 ## History
 
-- **2026-11-28** — Marked as closed: As of 2026, the Thalo Labs website describes the company as an NYC-based technology company building sensor and AI tools… ([source](https://thalolabs.com/))
-- **2026-11-28** — Method set to Not disclosed ([source](https://thalolabs.com/))
-- **2026-04-19** — Classified as DAC, side business, 🟢 Active ([source](https://thalolabs.com/))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://thalolabs.com/innovations/))
-- **2026-04-18** — Classified as DAC, review needed, 🟡 Moderate ([source](https://thalolabs.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Marked as closed: As of 2026, the Thalo Labs website describes the company as an NYC-based technology company building sensor and AI tools for HVAC companies, and presents no carbon removal product ([source](https://thalolabs.com/))
+- **2026-11-28:** Method set to Not disclosed ([source](https://thalolabs.com/))
+- **2026-04-19:** Now listed as side business ([source](https://thalolabs.com/))
+- **2026-04-18:** Classified as DAC ([source](https://thalolabs.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

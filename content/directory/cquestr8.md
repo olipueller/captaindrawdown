@@ -32,14 +32,13 @@ Cquestr8 is a Durham, UK-based startup founded in 2020 developing a reactor-base
 
 ## History
 
-- **2026-11-28** — Marked as closed: By 2026 the cquestr8.com domain hosted a casino site, and the directory record notes limited public signal from the… ([source](https://cquestr8.com/))
-- **2026-11-28** — Method set to Mineral carbonation process ([source](https://cquestr8.com/))
-- **2026-08-15** — Status Suspect → Likely Dead ([source](https://tracxn.com/d/companies/cquestr8/__-CnabcR4rjj-Os9fSTPr1Y5FIO4CZhqgFxcA9mJMs3Q))
-- **2026-05-01** — Status Moderate → Suspect ([source](https://tracxn.com/d/companies/cquestr8/__-CnabcR4rjj-Os9fSTPr1Y5FIO4CZhqgFxcA9mJMs3Q))
-- **2026-04-19** — Classified as Mineralization, supplier, 🟡 Moderate ([source](https://cquestr8.com/))
-- **2026-04-19** — Classified as Mineralization, supplier, 🟠 Suspect ([source](https://find-and-update.company-information.service.gov.uk/company/12990074))
-- **2026-04-18** — Classified as Mineralization, supplier, 🟠 Suspect ([source](https://find-and-update.company-information.service.gov.uk/company/12990074))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Marked as closed: By 2026 the cquestr8.com domain hosted a casino site, and the directory record notes limited public signal from the company since 2024 ([source](https://cquestr8.com/))
+- **2026-11-28:** Method set to Mineral carbonation process ([source](https://cquestr8.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Mineralization, supplier ([source](https://find-and-update.company-information.service.gov.uk/company/12990074))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

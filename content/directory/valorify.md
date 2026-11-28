@@ -2,10 +2,10 @@
 title: "Valorify"
 layout: "single"
 type: "directory"
-description: "Converts agricultural crop residues into biomethane and other bioenergy products; its Ararat Bioenergy Stage 1 pilot plans to capture biogenic CO2 and store it geologically through CO2CRC's Otway…"
+description: "Converts agricultural crop residues into biomethane and other bioenergy products; its Ararat Bioenergy Stage 1 pilot plans to capture biogenic CO2 and store it geologically through CO2CRC's Otway site."
 url: "/directory/valorify/"
 pathway: "BECCS"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Valorify: BECCS as a side business, Australia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://valorify.com.au"
@@ -20,7 +20,7 @@ company_country: "Australia"
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://valorify.com.au" target="_blank" rel="noopener">https://valorify.com.au</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
@@ -31,12 +31,12 @@ Valorify is the trading name of Pacific Heat & Power Pty Ltd, a Melbourne-based 
 
 ## History
 
-- **2026-11-28** — Method set to Biogas and biomethane with CCS ([source](https://valorify.com.au))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as BECCS, side business, 🟢 Active ([source](https://puro.earth/cdr-credit-suppliers/facilities/ararat-bioenergy-stage-1/))
-- **2026-11-16** — Classified as BECCS, review needed, 🟡 Moderate ([source](https://puro.earth/partners-intermediaries/partners/valorize/))
-- **2026-11-16** — Classified as BECCS, review needed, 🟡 Moderate
-- **2026-11-16** — Added to the directory ([source](https://puro.earth/cdr-credit-suppliers/facilities/ararat-bioenergy-stage-1))
+### The entry
+
+- **2026-11-28:** Method set to Biogas and biomethane with CCS ([source](https://valorify.com.au))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as BECCS
+- **2026-11-16:** Added to the directory ([source](https://puro.earth/cdr-credit-suppliers/facilities/ararat-bioenergy-stage-1))
 
 ---
 

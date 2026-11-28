@@ -5,7 +5,7 @@ type: "directory"
 description: "Oxy-combustion supercritical CO2 turbine system that gasifies waste biomass, combusts syngas with pure oxygen, drives a sCO2 turbine for electricity, and captures >99% of CO2 for geologic storage."
 url: "/directory/arbor/"
 pathway: "BECCS"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Arbor: BECCS company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://arbor.co/"
@@ -22,9 +22,9 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://arbor.co/" target="_blank" rel="noopener">https://arbor.co/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/arborenergy/" target="_blank" rel="noopener">arborenergy</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 20 open roles on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>20 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,17 +37,18 @@ Arbor is a US-based BECCS startup founded in 2022 that converts waste biomass in
 
 ## History
 
-- **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://arbor.co/))
-- **2026-11-22** — News: Arbor: Last month, the turbine inside ATLAS, our 1 MW pilot system, ran at supercritical... ([source](https://www.linkedin.com/company/arborenergy/#post-651bad31fd94))
-- **2026-10-17** — News: Arbor: MAJOR COMPANY ANNOUNCEMENT: Arbor Energy just demonstrated a world first in energy and… ([source](https://www.linkedin.com/company/arborenergy/#post-ca945c4828c3))
-- **2026-10-17** — News: Arbor Energy: MAJOR COMPANY ANNOUNCEMENT: Arbor Energy just demonstrated a world first in energy… ([source](https://www.linkedin.com/company/arbor-energy-resources/#post-b50205c17bc4))
-- **2026-07-26** — News: Naturalness catalyzes public support for carbon dioxide removal and low-carbon energy technologies ([source](https://doi.org/10.1038/s43247-026-03829-w))
-- **2026-07-02** — News: Frontier Climate - Wikipedia ([source](https://en.wikipedia.org/wiki/Frontier_Climate))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://frontierclimate.com/writing/arbor))
-- **2026-04-19** — Merged a duplicate entry: Arbor Energy
-- **2026-04-18** — Added to the directory ([source](https://arbor.earth))
-- **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://frontierclimate.com/portfolio/arbor))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biomass power and heat with CCS ([source](https://arbor.co/))
+- **2026-04-19:** Merged with a duplicate entry: Arbor Energy
+- **2026-04-19:** Classified as BECCS, supplier ([source](https://frontierclimate.com/writing/arbor))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-11-22:** Arbor: Last month, the turbine inside ATLAS, our 1 MW pilot system, ran at supercritical ... ([source](https://www.linkedin.com/company/arborenergy/#post-651bad31fd94))
+- **2026-10-17:** Arbor: MAJOR COMPANY ANNOUNCEMENT: Arbor Energy just demonstrated a world first in energy and ... ([source](https://www.linkedin.com/company/arborenergy/#post-ca945c4828c3))
+- **2026-10-17:** Arbor Energy: MAJOR COMPANY ANNOUNCEMENT: Arbor Energy just demonstrated a world first in energy ... ([source](https://www.linkedin.com/company/arbor-energy-resources/#post-b50205c17bc4))
 
 ---
 

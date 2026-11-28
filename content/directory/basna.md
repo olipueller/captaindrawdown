@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolysis of wood biomass to produce EBC-certified biochar (feed additive, soil amendment) alongside other charcoal products, with co-generated heat."
 url: "/directory/basna/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Basna: biochar company, Serbia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.basna.net/"
@@ -22,8 +22,8 @@ company_country: "Serbia"
   <tr><th>Website</th><td><a href="https://www.basna.net/" target="_blank" rel="noopener">https://www.basna.net/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/basnaholdings/" target="_blank" rel="noopener">basnaholdings</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -39,18 +39,14 @@ Basna d.o.o. is a small Swiss-owned, family-run company founded in 2010 and head
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Method set to Biochar production ([source](https://www.basna.net/))
-- **2026-05-01** — Status Moderate → Likely Dead ([source](https://cordmagazine.com/equality/vesna-baur-basna-biochar-protects-our-planet/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.basna.net/))
-- **2026-04-19** — Merged a duplicate entry: Basna d.o.o
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.basna.net/strane/o-nama-1.html))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
-- **2026-04-19** — Status Moderate → Likely Dead ([source](https://cordmagazine.com/equality/vesna-baur-basna-biochar-protects-our-planet/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://biochar-zero.com/company/basna-d-o-o/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.basna.net/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.basna.net/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Merged with a duplicate entry: Basna d.o.o
+- **2026-04-19:** Website address added
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.basna.net/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

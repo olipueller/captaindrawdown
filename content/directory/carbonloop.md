@@ -2,10 +2,10 @@
 title: "Carbonloop"
 layout: "single"
 type: "directory"
-description: "Builds and runs on-site biomass pyrolysis/gasification units (Haffner Energy HYNOCA equipment) for industrial clients, producing renewable gas or hydrogen alongside biochar that is certified as a…"
+description: "Builds and runs on-site biomass pyrolysis/gasification units (Haffner Energy HYNOCA equipment) for industrial clients, producing renewable gas or hydrogen alongside biochar that is certified as a carbon sink."
 url: "/directory/carbonloop/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Carbonloop: biochar company, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonloop.energy"
@@ -20,7 +20,7 @@ company_country: "France"
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonloop.energy" target="_blank" rel="noopener">https://www.carbonloop.energy</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -31,18 +31,15 @@ Carbonloop is a Paris-based startup launched in 2021 by the investment firm Kour
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — LinkedIn link removed: it led to the page of Haffner Energy; the size class read from it is removed with it
-- **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.carbonloop.energy))
-- **2026-11-16** — Status Suspect → Likely Dead ([source](https://www.bio360expo.com/sheet/559/3850?carbonloop=))
-- **2026-11-16** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://www.haffner-energy.com/wp-content/uploads/20230404-pr-carbonloop-haffner-energy-hynoca.pdf))
-- **2026-11-16** — Reactivated: website reachable again
-- **2026-04-19** — Deactivated: website unreachable
-- **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://www.globenewswire.com/news-release/2025/07/31/3125242/0/fr/Mise-%C3%A0-disposition-du-Rapport-Annuel-2024-2025.html))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.haffner-energy.com/2023/04/04/carbonloop-and-haffner-energy-announce-order-for-hynoca-equipment-for-first-two-hydrogen-and-biochar-production-sites-from-biomass/?lang=en))
-- **2026-04-19** — Status Moderate → Likely Dead ([source](https://www.bio360expo.com/sheet/559/3850?carbonloop=))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://fr.linkedin.com/company/carbonloop))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** LinkedIn link removed: it led to the page of Haffner Energy; the size class read from it is removed with it
+- **2026-11-28:** Method set to Biochar as a co-product ([source](https://www.carbonloop.energy))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Reactivated: website answers again
+- **2026-04-19:** Deactivated: website did not answer
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://fr.linkedin.com/company/carbonloop))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

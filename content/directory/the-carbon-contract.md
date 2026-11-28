@@ -2,10 +2,10 @@
 title: "The Carbon Contract"
 layout: "single"
 type: "directory"
-description: "Online marketplace that sells certified biochar carbon removal credits from Swedish producers (for example Solör Bioenergy's retrofitted district-heating boilers) to companies, packaged as \"Sink…"
+description: "Online marketplace that sells certified biochar carbon removal credits from Swedish producers (for example Solör Bioenergy's retrofitted district-heating boilers) to companies, packaged as \"Sink Stories\" or tailored \"Sink Portfolios\"."
 url: "/directory/the-carbon-contract/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "The Carbon Contract: biochar services, Sweden | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://thecarboncontract.com/"
@@ -20,7 +20,7 @@ company_country: "Sweden"
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://thecarboncontract.com/" target="_blank" rel="noopener">https://thecarboncontract.com/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 
 ## About
@@ -31,12 +31,12 @@ The Carbon Contract is a Swedish marketplace that connects companies with certif
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://thecarboncontract.com/))
-- **2026-11-28** — Pathway changed from Enabling Tech to Biochar; Method set to Services and field building ([source](https://thecarboncontract.com/))
-- **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://thecarboncontract.com/))
-- **2026-11-16** — Classified as Enabling Tech, review needed, 🟡 Moderate
-- **2026-11-16** — Classified as Enabling Tech, review needed, 🟡 Moderate ([source](https://en.wikipedia.org/wiki/The_Carbon_Removers))
-- **2026-11-16** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://thecarboncontract.com/))
+- **2026-11-28:** Pathway changed from Enabling Tech to Biochar; Method set to Services and field building ([source](https://thecarboncontract.com/))
+- **2026-11-16:** Classified as Enabling Tech ([source](https://en.wikipedia.org/wiki/The_Carbon_Removers))
+- **2026-11-16:** Added to the directory
 
 ---
 

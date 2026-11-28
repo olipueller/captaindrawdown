@@ -5,7 +5,7 @@ type: "directory"
 description: "Industry alliance/coalition convening CDR developers, researchers, and policymakers to build a durable CDR sector in India; it does not itself remove CO2."
 url: "/directory/carbon-removal-india-alliance/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbon Removal India Alliance: carbon removal services across pathways, India | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.cria.earth/"
@@ -23,8 +23,8 @@ company_country: "India"
   <tr><th>Website</th><td><a href="https://www.cria.earth/" target="_blank" rel="noopener">https://www.cria.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cria-earth/" target="_blank" rel="noopener">cria-earth</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-24)</small><br><small>Rests on a public mention on 2026-11-24. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -37,21 +37,23 @@ The Carbon Removal India Alliance (CRIA) is a non-partisan membership organisati
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.cria.earth/))
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Research and field building ([source](https://www.cria.earth/))
-- **2026-11-24** — News: Carbon Removal India Alliance: India’s Fertiliser Control Order now formally recognises biochar… ([source](https://www.linkedin.com/company/cria-earth/#post-4c7ea74e9a5e))
-- **2026-09-25** — News: Carbon Removal India Alliance: ð®ð3 Indiaâs Top Carbon Removal Suppliers ð®ð3 As durable… ([source](https://www.linkedin.com/company/cria-earth/#post-503ebe639179))
-- **2026-08-21** — News: Carbon Removal India Alliance: We welcome the Union Cabinet’s approval of the ₹23,731 crore… ([source](https://www.linkedin.com/company/cria-earth/#post-07964e42db42))
-- **2026-08-15** — Status Moderate → Active
-- **2026-08-13** — News: Carbon Removal India Alliance: ð¿ ðð2ð®ð1ððμð ðð1⁄4ð¶ð1ð ðoð®ð… ([source](https://www.linkedin.com/company/cria-earth/#post-d029b5267741))
-- **2026-07-23** — News: Carbon Removal India Alliance: CRIA was invited to engage with the Central Pollution Control Board… ([source](https://www.linkedin.com/company/cria-earth/#post-765622fb0c06))
-- **2026-06-15** — Status Active → Moderate
-- **2026-05-01** — Status Moderate → Active
-- **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.cria.earth/about))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.cria.earth/))
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Research and field building ([source](https://www.cria.earth/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.cria.earth/about))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-11-24:** Carbon Removal India Alliance: India’s Fertiliser Control Order now formally recognises biochar The ... ([source](https://www.linkedin.com/company/cria-earth/#post-4c7ea74e9a5e))
+- **2026-09-25:** Carbon Removal India Alliance: India’s Top Carbon Removal Suppliers As durable c ([source](https://www.linkedin.com/company/cria-earth/#post-503ebe639179))
+- **2026-08-21:** Carbon Removal India Alliance: We welcome the Union Cabinet’s approval of the ₹23,731 crore ... ([source](https://www.linkedin.com/company/cria-earth/#post-07964e42db42))
+- **2026-08-13:** Carbon Removal India Alliance: Healthy soils mak ([source](https://www.linkedin.com/company/cria-earth/#post-d029b5267741))
+- **2026-07-23:** Carbon Removal India Alliance: CRIA was invited to engage with the Central Pollution Control Board ... ([source](https://www.linkedin.com/company/cria-earth/#post-765622fb0c06))
 
 ---
 

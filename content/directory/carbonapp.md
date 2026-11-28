@@ -2,10 +2,10 @@
 title: "Carbonapp"
 layout: "single"
 type: "directory"
-description: "Carbonapp operates as a mandataire (recognized agent) that develops, certifies and aggregates multi-sector carbon contribution projects (forestry, agriculture, biochar, construction) under Label…"
+description: "Carbonapp operates as a mandataire (recognized agent) that develops, certifies and aggregates multi-sector carbon contribution projects (forestry, agriculture, biochar, construction) under Label Bas-Carbone, Puro.earth and Riverse standards, then connects them to corporate financiers."
 url: "/directory/carbonapp/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Carbonapp: carbon removal services across pathways, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonapp.fr/"
@@ -23,8 +23,8 @@ company_country: "France"
   <tr><th>Website</th><td><a href="https://www.carbonapp.fr/" target="_blank" rel="noopener">https://www.carbonapp.fr/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonapp-fr/" target="_blank" rel="noopener">carbonapp-fr</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-06)</small><br><small>Rests on a public mention on 2026-09-06. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -37,21 +37,20 @@ Founded in March 2021, Carbonapp is a mission-driven company that develops low-c
 
 ## History
 
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Marketplace and broker ([source](https://www.carbonapp.fr/))
-- **2026-09-06** — News: CarbonConnect: ð¬ Dans le cadre de la dÃ©marche de contribution carbone volontaire du Festival de ([source](https://www.linkedin.com/company/hempconnecthamburg/#post-f4b86980a60b))
-- **2026-08-27** — News: Carbonapp: We issued our 500,000th carbon credit in July. It's been three and a half years since we ([source](https://www.linkedin.com/company/carbonapp-fr/#post-48f56ecd54ab))
-- **2026-08-13** — News: Carbonapp: Le projet de reconditionnement de matériel IT porté par Largo vient d'émettre pour la… ([source](https://www.linkedin.com/company/carbonapp-fr/#post-8881a34b4bdf))
-- **2026-07-30** — News: Carbonapp: ð¬ Dans le cadre de la dÃ©marche de contribution carbone volontaire du Festival de… ([source](https://www.linkedin.com/company/carbonapp-fr/#post-f4b86980a60b))
-- **2026-07-25** — News: CarbonConnect: Dans le cadre de la démarche de contribution carbone volontaire du Festival de… ([source](https://www.linkedin.com/company/hempconnecthamburg/#post-e701a094e968))
-- **2026-07-23** — News: Carbonapp: Dans le cadre de la démarche de contribution carbone volontaire du Festival de Cannes… ([source](https://www.linkedin.com/company/carbonapp-fr/#post-e586266acb22))
-- **2026-05-01** — Status Likely Dead → Active ([source](https://fr.linkedin.com/posts/carbonapp-fr_biochar-d%C3%A9carbonation-changementclimatique-activity-7175755444404002816-FbLv))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://fr.linkedin.com/posts/carbonapp-fr_biochar-d%C3%A9carbonation-changementclimatique-activity-7175755444404002816-FbLv))
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.carbonapp.fr/en))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://fr.linkedin.com/posts/carbonapp-fr_biochar-d%C3%A9carbonation-changementclimatique-activity-7175755444404002816-FbLv))
-- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.carbonapp.fr/en/a-propos))
-- **2026-04-18** — Classified as Biochar, ecosystem, 🟢 Active ([source](https://www.carbonapp.fr/en))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Marketplace and broker ([source](https://www.carbonapp.fr/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Pathway changed from Biochar to Enabling Tech ([source](https://www.carbonapp.fr/en/a-propos))
+- **2026-04-18:** Classified as Biochar, enabling company ([source](https://www.carbonapp.fr/en))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-27:** Carbonapp: We issued our 500,000th carbon credit in July. It's been three and a half years since ... ([source](https://www.linkedin.com/company/carbonapp-fr/#post-48f56ecd54ab))
+- **2026-08-13:** Carbonapp: Le projet de reconditionnement de matériel IT porté par Largo vient d'émettre pour la ... ([source](https://www.linkedin.com/company/carbonapp-fr/#post-8881a34b4bdf))
+- **2026-07-30:** Carbonapp: Dans le cadre de la démarche de contribution carbone volontaire du Festival de ... ([source](https://www.linkedin.com/company/carbonapp-fr/#post-f4b86980a60b))
 
 ---
 

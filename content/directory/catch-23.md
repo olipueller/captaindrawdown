@@ -5,7 +5,7 @@ type: "directory"
 description: "Broker/retailer of BECCS-derived Carbon Removal Certificates sourced from Stockholm Exergi's Värtan facility, targeting Nordic corporate buyers."
 url: "/directory/catch-23/"
 pathway: "BECCS"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Catch 23: BECCS services, Sweden | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://catch23.se/"
@@ -22,8 +22,8 @@ company_country: "Sweden"
   <tr><th>Website</th><td><a href="https://catch23.se/" target="_blank" rel="noopener">https://catch23.se/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/catch-23se/" target="_blank" rel="noopener">catch-23se</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-04)</small><br><small>Rests on a public mention on 2026-10-04. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the BECCS pathway</td></tr>
 </table>
 
 ## About
@@ -36,14 +36,16 @@ Catch 23 AB is a Swedish reseller/broker of carbon removal certificates (CRCs), 
 
 ## History
 
-- **2026-11-28** — Method set to Services and field building ([source](https://catch23.se/))
-- **2026-10-04** — News: Catch 23: Historic day for carbon removals in Europe! The European Commission today proposed… ([source](https://www.linkedin.com/company/catch-23se/#post-54c56eac8ff8))
-- **2026-09-02** — News: Catch 23: Historic day for carbon removals in Europe! The European Commission today proposed… ([source](https://www.linkedin.com/company/catch-23se/#post-d1f013eec339))
-- **2026-07-26** — News: Catch 23: Historic day for carbon removals in Europe! The European Commission today proposed… ([source](https://www.linkedin.com/company/catch-23se/#post-1e035614cb2b))
-- **2026-04-19** — Status Moderate → Active
-- **2026-04-19** — Classified as BECCS, ecosystem, 🟡 Moderate ([source](https://www.catch23.se/home-eng))
-- **2026-04-18** — Classified as BECCS, ecosystem, 🟢 Active ([source](https://www.catch23.se/news-1))
-- **2026-04-18** — Added to the directory ([source](https://catch23.se/))
+### The entry
+
+- **2026-11-28:** Method set to Services and field building ([source](https://catch23.se/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as BECCS, enabling company ([source](https://www.catch23.se/news-1))
+- **2026-04-18:** Added to the directory ([source](https://catch23.se/))
+
+### News that name the company
+
+- **2026-10-04:** Catch 23: Historic day for carbon removals in Europe! The European Commission today proposed ... ([source](https://www.linkedin.com/company/catch-23se/#post-54c56eac8ff8))
 
 ---
 

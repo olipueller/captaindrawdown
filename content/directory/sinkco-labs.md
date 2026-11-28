@@ -2,10 +2,10 @@
 title: "Sinkco Labs"
 layout: "single"
 type: "directory"
-description: "Uses a patent-pending vibration-based micro-injection system to inject biomass slurry into anoxic marine sub-sediments, where compaction prevents microbial degradation and permanently stores the…"
+description: "Uses a patent-pending vibration-based micro-injection system to inject biomass slurry into anoxic marine sub-sediments, where compaction prevents microbial degradation and permanently stores the organic carbon while raising the seafloor to support coastal marsh ecosystems."
 url: "/directory/sinkco-labs/"
 pathway: "Biomass Burial"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Sinkco Labs: biomass burial company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.sinkcolabs.com/"
@@ -23,8 +23,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.sinkcolabs.com/" target="_blank" rel="noopener">https://www.sinkcolabs.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sinkco-labs/" target="_blank" rel="noopener">sinkco-labs</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-30)</small><br><small>Rests on a public mention on 2026-08-30 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -37,12 +37,16 @@ Sinkco Labs is a US-based marine CDR startup developing a micro-injection system
 
 ## History
 
-- **2026-11-28** — Method set to Biomass sinking at sea ([source](https://www.sinkcolabs.com/))
-- **2026-08-30** — News: Sinkco Labs: We have finalized a new BiCRS module: Marine Sub-Sediment Burial (MSSB). The module… ([source](https://www.linkedin.com/company/sinkco-labs/#post-84030ff87fcd))
-- **2026-08-23** — News: Sinkco Labs: I’m incredibly proud to share that Sinkco Labs has been selected as the winner of the… ([source](https://www.linkedin.com/company/sinkco-labs/#post-b9a3192f4355))
-- **2026-04-19** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://www.sinkcolabs.com/))
-- **2026-04-18** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://www.sinkcolabs.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biomass sinking at sea ([source](https://www.sinkcolabs.com/))
+- **2026-04-18:** Classified as Biomass Burial, supplier ([source](https://www.sinkcolabs.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-30:** Sinkco Labs: We have finalized a new BiCRS module: Marine Sub-Sediment Burial (MSSB). The module ... ([source](https://www.linkedin.com/company/sinkco-labs/#post-84030ff87fcd))
+- **2026-08-23:** Sinkco Labs: I’m incredibly proud to share that Sinkco Labs has been selected as the winner of the ... ([source](https://www.linkedin.com/company/sinkco-labs/#post-b9a3192f4355))
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "Runs a carbon market data platform that tracks voluntary carbon market projects, prices and buyers (including CDR), and publishes market reports and an AO500 price index."
 url: "/directory/alliedoffsets/"
 pathway: "CDR in general"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "AlliedOffsets: carbon removal services across pathways, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.alliedoffsets.com"
@@ -21,7 +21,7 @@ company_country: "United Kingdom"
   <tr><th>Website</th><td><a href="https://www.alliedoffsets.com" target="_blank" rel="noopener">https://www.alliedoffsets.com</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 4 open roles on the cdrjobs board on 2026-11-28. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Open roles</th><td>4 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 
 ## About
@@ -34,13 +34,13 @@ AlliedOffsets is a London-based carbon market intelligence company. It runs a da
 
 ## History
 
-- **2026-11-28** — Status: No recent evidence → Active. Rests on 4 open roles on the cdrjobs board on 2026-11-28.
-- **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
-- **2026-11-28** — Method set to Software and data ([source](https://www.alliedoffsets.com))
-- **2026-11-16** — Status Active → Moderate
-- **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://blog.alliedoffsets.com/))
-- **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://blog.alliedoffsets.com/pricing-highlights-a-growing-picture-of-carbon-market-data))
-- **2026-11-16** — Added to the directory ([source](https://www.cdrjobs.earth/job-board))
+### The entry
+
+- **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
+- **2026-11-28:** Method set to Software and data ([source](https://www.alliedoffsets.com))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (No recent evidence → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Classified as Enabling Tech, enabling company ([source](https://blog.alliedoffsets.com/pricing-highlights-a-growing-picture-of-carbon-market-data))
+- **2026-11-16:** Added to the directory ([source](https://www.cdrjobs.earth/job-board))
 
 ---
 

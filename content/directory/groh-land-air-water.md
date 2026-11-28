@@ -2,16 +2,18 @@
 title: "Groh Land Air & Water"
 layout: "single"
 type: "directory"
-description: "Produces and sells biochar for soil amendment, water filtration and green infrastructure. Carbon sequestration is pitched as a co-benefit, not as a credited removal service."
+description: "Wisconsin environmental-solutions firm that sells biochar for soils, water filtration and green infrastructure alongside microbial and water treatment products."
 url: "/directory/groh-land-air-water/"
 pathway: "Biochar"
-liveliness: "🟠 Suspect"
+liveliness: "Suspect"
 seo_title: "Groh Land Air & Water: biochar as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.grohusa.com/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar line can count as carbon removal, and only where the biochar is applied to soil or otherwise kept from burning. The microbes, biopolymers, nanobubble water treatment and bio-dredging services are not carbon removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -20,28 +22,26 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.grohusa.com/" target="_blank" rel="noopener">https://www.grohusa.com/</a></td></tr>
   <tr><th>Status</th><td>Suspect<br><small>No dated sign of the removal activity in the last 12 months, and its website address no longer resolves (2026-11-28). <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 
 ## About
 
-Groh Land, Air & Water LLC is an environmental-solutions company in Waukesha, Wisconsin. It sells biochar alongside beneficial microbes, biopolymers, nanobubble water treatment and bio-dredging services. Biochar is one product line among several, and no CDR credit sales or registry listings were found.
+Groh Land, Air & Water LLC is an environmental-solutions company based in Waukesha, Wisconsin. It sells biochar for soil amendment, water filtration and green infrastructure, and presents carbon sequestration as a co-benefit of these uses. Its other product lines include beneficial microbes, biopolymers, nanobubble water treatment and bio-dredging services.
 
 
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → Suspect. No dated sign of the removal activity in the last 12 months, and its website address no longer resolves…
-- **2026-11-28** — Method set to Biochar production ([source](https://www.grohusa.com/))
-- **2026-11-16** — Status Moderate → Likely Dead ([source](https://www.grohusa.com/))
-- **2026-11-16** — Classified as Biochar, side business, 🟡 Moderate ([source](https://www.grohusa.com/))
-- **2026-11-16** — Reactivated: website reachable again
-- **2026-04-19** — Deactivated: website unreachable
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.grohusa.com/))
-- **2026-04-19** — Status Suspect → Likely Dead ([source](https://www.grohusa.com/))
-- **2026-04-19** — Classified as Biochar, review needed, 🟠 Suspect ([source](https://www.grohusa.com/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://www.grohusa.com/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.grohusa.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Suspect). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-11-16:** Now listed as side business ([source](https://www.grohusa.com/))
+- **2026-11-16:** Reactivated: website answers again
+- **2026-04-19:** Deactivated: website did not answer
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.grohusa.com/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

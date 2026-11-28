@@ -2,10 +2,10 @@
 title: "2dot0"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes local agricultural residues into biochar that is applied to farm soils for carbon sequestration and soil health."
+description: "Produces biochar from agricultural residues in Andhra Pradesh, India, and applies it to farm soils for soil health and carbon removal."
 url: "/directory/2dot0/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "2dot0: biochar company, India | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://2dot0farms.com/"
@@ -20,22 +20,24 @@ company_country: "India"
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Website</th><td><a href="https://2dot0farms.com/" target="_blank" rel="noopener">https://2dot0farms.com/</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-2dot0 Farms is a small Indian regenerative-agriculture enterprise in Anantapur, Andhra Pradesh. It runs a biochar production unit in Poolachetlapalli village, Gorantla mandal, and publishes a biochar playbook for farmers. Its stated mission is to improve soil health and remove carbon from the atmosphere. No registry-certified credits were found.
+2dot0 Farms is a regenerative-agriculture enterprise based in Anantapur, Andhra Pradesh, India. It runs a biochar production unit in Poolachetlapalli village, Gorantla mandal, and publishes a biochar playbook for farmers. The company says its goal is to improve soil health while removing carbon from the atmosphere by producing biochar and applying it to farm soils.
 
 
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://2dot0farms.com/))
-- **2026-11-28** — Method set to Biochar production ([source](https://2dot0farms.com/))
-- **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://2dot0farms.com/))
-- **2026-11-16** — Classified as Enabling Tech, review needed, 🟡 Moderate
-- **2026-11-16** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://2dot0farms.com/))
+- **2026-11-28:** Method set to Biochar production ([source](https://2dot0farms.com/))
+- **2026-11-16:** Pathway changed from Enabling Tech to Biochar, supplier ([source](https://2dot0farms.com/))
+- **2026-11-16:** Classified as Enabling Tech
+- **2026-11-16:** Added to the directory
 
 ---
 

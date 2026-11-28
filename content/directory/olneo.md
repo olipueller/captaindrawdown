@@ -5,7 +5,7 @@ type: "directory"
 description: "Converts agricultural residues into certified biochar via pyrolysis for durable carbon sequestration, paired with soil-restoration benefits and digital MRV."
 url: "/directory/olneo/"
 pathway: "Biochar"
-liveliness: "🟠 Suspect"
+liveliness: "Suspect"
 seo_title: "OLNEO: biochar company, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.olneo.green/"
@@ -22,8 +22,8 @@ company_country: "France"
   <tr><th>Website</th><td><a href="https://www.olneo.green/" target="_blank" rel="noopener">https://www.olneo.green/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/olneo-%E2%80%A2-biochar-carbone/" target="_blank" rel="noopener">olneo-%E2%80%A2-biochar-carbone</a></td></tr>
   <tr><th>Status</th><td>Suspect <small>(newest dated evidence: 2026-07-27)</small><br><small>Has a public mention on 2026-07-27, but its website returns not found (2026-11-28). <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,17 +36,16 @@ OLNEO is a Paris-based climate deeptech startup developing biochar carbon remova
 
 ## History
 
-- **2026-11-28** — Status: Likely dead → Suspect. Has a public mention on 2026-07-27, but its website returns not found (2026-11-28).
-- **2026-11-28** — Method set to Biochar production ([source](https://www.olneo.green/))
-- **2026-11-15** — Status Active → Likely Dead ([source](https://www.instagram.com/olneo_green/))
-- **2026-08-15** — Status Likely Dead → Active ([source](https://www.instagram.com/olneo_green/))
-- **2026-07-27** — News: OLNEO: Annonce Officielle – OLNEO entre dans une nouvelle dimension Depuis notre création, nous… ([source](https://www.linkedin.com/company/olneo-%e2%80%a2-biochar-carbone/#post-b97a2207e05c))
-- **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.instagram.com/olneo_green/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://olneo.green/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.olneo.green/))
-- **2026-04-19** — Status Moderate → Likely Dead ([source](https://www.instagram.com/olneo_green/))
-- **2026-04-18** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://olneo.green/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.olneo.green/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Suspect). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://olneo.green/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-07-27:** OLNEO: Annonce Officielle – OLNEO entre dans une nouvelle dimension Depuis notre création, nous ... ([source](https://www.linkedin.com/company/olneo-%e2%80%a2-biochar-carbone/#post-b97a2207e05c))
 
 ---
 

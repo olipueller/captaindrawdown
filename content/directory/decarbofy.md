@@ -2,10 +2,10 @@
 title: "Decarbofy"
 layout: "single"
 type: "directory"
-description: "Planned pyrolysis of regional agricultural and forestry biomass residues into biochar at a proposed plant in Ituzaingó Industrial Park, Corrientes, Argentina."
+description: "Decarbofy develops biochar carbon removal projects from biomass residues and advises companies on whether biochar suits their waste streams."
 url: "/directory/decarbofy/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "No recent evidence"
 seo_title: "Decarbofy: biochar company, Argentina | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://decarbofy.com/"
@@ -22,13 +22,13 @@ company_country: "Argentina"
   <tr><th>Website</th><td><a href="https://decarbofy.com/" target="_blank" rel="noopener">https://decarbofy.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/decarbofy/" target="_blank" rel="noopener">decarbofy</a></td></tr>
   <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
 
-Decarbofy is an early-stage Argentinean biochar project developer that presented plans in 2024 to build a biochar production plant in the Ituzaingó Industrial Park in Corrientes province, valorizing provincial agricultural and forestry biomass. The company remains at the project-planning/permitting stage with only one LinkedIn employee and no confirmed construction or offtake deals.
+Decarbofy is a biochar company based in Argentina that develops biochar carbon removal projects and advises companies holding biomass residues. It identifies sites, secures feedstock from sawmills and farms, structures technology partnerships and sets up the carbon credit pathway for pyrolysis facilities. Its advisory work assesses whether a biochar project makes technical and economic sense and links clients to technology providers and offtake partners.
 
 ![Decarbofy website](/screenshots/decarbofy.png)
 
@@ -36,11 +36,13 @@ Decarbofy is an early-stage Argentinean biochar project developer that presented
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://decarbofy.com/))
-- **2026-11-28** — Method set to Biochar production ([source](https://decarbofy.com/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://agroempresario.com/publicacion/96714/decarbofy-planea-instalar-una-planta-de-biochar-en-el-parque-industrial-de-ituzaingo/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://decarbofy.com/))
+- **2026-11-28:** Method set to Biochar production ([source](https://decarbofy.com/))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://agroempresario.com/publicacion/96714/decarbofy-planea-instalar-una-planta-de-biochar-en-el-parque-industrial-de-ituzaingo/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
 
 ---
 

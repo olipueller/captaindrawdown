@@ -5,7 +5,7 @@ type: "directory"
 description: "Operates a BImSchG-permitted pyrolysis plant converting biomass into biochar, feed charcoal and Terra Preta, with syngas-based CO2-negative power and heat cogeneration."
 url: "/directory/egos/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "EGoS: biochar company, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.pflanzenkohle24.de/"
@@ -22,8 +22,8 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://www.pflanzenkohle24.de/" target="_blank" rel="noopener">https://www.pflanzenkohle24.de/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/3-1-2-egos-productions/" target="_blank" rel="noopener">3-1-2-egos-productions</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-05-10)</small><br><small>Rests on a public mention on 2026-05-10. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,16 +36,12 @@ EGoS was founded in 2002 by Theo Houy and has been based at its current site in 
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.pflanzenkohle24.de/))
-- **2026-10-15** — Status Likely Dead → Active ([source](https://gutschein.coupert.com/store/pflanzenkohle24.de))
-- **2026-08-15** — Status Active → Likely Dead ([source](https://gutschein.coupert.com/store/pflanzenkohle24.de))
-- **2026-05-11** — Status Likely Dead → Active ([source](https://gutschein.coupert.com/store/pflanzenkohle24.de))
-- **2026-05-10** — News: Plugging Away at the Millions of Derelict Oil and Gas Wells in the US ([source](https://insideclimatenews.org/news/10052026/well-done-foundation-plugging-abandoned-oil-gas-wells/))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://gutschein.coupert.com/store/pflanzenkohle24.de))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.pflanzenkohle24.de/info/Anlagentechnik.html))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://gutschein.coupert.com/store/pflanzenkohle24.de))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.pflanzenkohle24.de/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.pflanzenkohle24.de/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.pflanzenkohle24.de/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

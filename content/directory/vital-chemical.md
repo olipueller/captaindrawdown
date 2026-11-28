@@ -5,7 +5,7 @@ type: "directory"
 description: "Produces biochar via pyrolysis of reclaimed construction timber and forestry residues, primarily blended into hydromulch and revegetation products for land rehabilitation."
 url: "/directory/vital-chemical/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Vital Chemical: biochar services, Australia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://vitalindustries.com.au/"
@@ -22,8 +22,8 @@ company_country: "Australia"
   <tr><th>Website</th><td><a href="https://vitalindustries.com.au/" target="_blank" rel="noopener">https://vitalindustries.com.au/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/vitalchemical/" target="_blank" rel="noopener">vitalchemical</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-07-31)</small><br><small>Rests on a public mention on 2026-07-31. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>side business</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 
 ## About
@@ -36,12 +36,16 @@ Vital Chemical is a ~50-year-old Australian environmental products manufacturer 
 
 ## History
 
-- **2026-11-28** — Method set to Biochar products ([source](https://vitalindustries.com.au/))
-- **2026-11-11** — News: Environmental life cycle assessment of forestry biochar for low-carbon concrete: influence of... ([source](https://doi.org/10.1007/s11356-026-38335-1))
-- **2026-07-31** — News: Vital Chemical: Vital Chemical has released its Sustainability Impact Report for VE Geo-Loc Made by ([source](https://www.linkedin.com/company/vitalchemical/#post-0a0307de76b8))
-- **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://vitalindustries.com.au/products/vital-biochar/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://vitalindustries.com.au/products/vital-biochar/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar products ([source](https://vitalindustries.com.au/))
+- **2026-04-19:** Now listed as side business ([source](https://vitalindustries.com.au/products/vital-biochar/))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://vitalindustries.com.au/products/vital-biochar/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-07-31:** Vital Chemical: Vital Chemical has released its Sustainability Impact Report for VE Geo-Loc Made ... ([source](https://www.linkedin.com/company/vitalchemical/#post-0a0307de76b8))
 
 ---
 

@@ -5,7 +5,7 @@ type: "directory"
 description: "Electro-thermal DAC using nano-structured alkali-based sorbents regenerated via integrated electric resistive heating, powered by renewable electricity."
 url: "/directory/sustaera/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "Sustaera: direct air capture company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.sustaera.com/"
@@ -22,8 +22,8 @@ company_country: "United States"
   <tr><th>Website</th><td><a href="https://www.sustaera.com/" target="_blank" rel="noopener">https://www.sustaera.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sustaera/" target="_blank" rel="noopener">sustaera</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-20)</small><br><small>Rests on a public mention on 2026-08-20 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,18 +36,17 @@ Sustaera is a North Carolina-based Direct Air Capture startup spun out of Susteo
 
 ## History
 
-- **2026-11-28** — Method set to Solid sorbent ([source](https://www.sustaera.com/))
-- **2026-08-20** — News: From Steam to Sparks: How Electric DAC Is Changing Carbon Capture ([source](https://spectrum.ieee.org/direct-air-carbon-capture-electric))
-- **2026-08-14** — News: Sustaera: When it comes to direct air capture (DAC), a lot may depend on a small but important… ([source](https://www.linkedin.com/company/sustaera/#post-c610f18dd9f4))
-- **2026-07-31** — News: Sustaera: Today is a big day—not just for Sustaera, but for the entire DAC industry. We have… ([source](https://www.linkedin.com/company/sustaera/#post-a70c43c42e18))
-- **2026-05-22** — Status Moderate → Active ([source](https://www.manilatimes.net/2026/03/09/tmt-newswire/globenewswire/dac-breakthrough-unlocks-3x-cheaper-carbon-removal-projects/2296131))
-- **2026-05-18** — News: Sustaera’s 2026 DAC Future: An Alkaline Sorbent Analysis - EnkiAI ([source](https://enkiai.com/carbon-capture/sustaeras-2026-dac-future-an-alkaline-sorbent-analysis/))
-- **2026-05-01** — Status Active → Moderate ([source](https://www.manilatimes.net/2026/03/09/tmt-newswire/globenewswire/dac-breakthrough-unlocks-3x-cheaper-carbon-removal-projects/2296131))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.globenewswire.com/news-release/2026/03/09/3251955/0/en/DAC-Breakthrough-Unlocks-3x-Cheaper-Carbon-Removal-Projects.html))
-- **2026-04-19** — Status Active → Moderate ([source](https://www.manilatimes.net/2026/03/09/tmt-newswire/globenewswire/dac-breakthrough-unlocks-3x-cheaper-carbon-removal-projects/2296131))
-- **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.sustaera.com/))
-- **2026-04-18** — Classified as DAC, supplier, 🟢 Active ([source](https://carbonherald.com/sustaera-unlocks-pathway-for-3x-more-affordable-dac-technology/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Solid sorbent ([source](https://www.sustaera.com/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as DAC, supplier ([source](https://carbonherald.com/sustaera-unlocks-pathway-for-3x-more-affordable-dac-technology/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-14:** Sustaera: When it comes to direct air capture (DAC), a lot may depend on a small but important ... ([source](https://www.linkedin.com/company/sustaera/#post-c610f18dd9f4))
+- **2026-07-31:** Sustaera: Today is a big day, not just for Sustaera, but for the entire DAC industry. We have ... ([source](https://www.linkedin.com/company/sustaera/#post-a70c43c42e18))
 
 ---
 

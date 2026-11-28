@@ -5,7 +5,7 @@ type: "directory"
 description: "Trains smallholder farmers to produce biochar from agricultural residues using low-cost Kon-Tiki/flame-curtain pyrolysis kilns, with digital MRV and third-party-audited CDR certificate sales."
 url: "/directory/carbonconnect/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "CarbonConnect: biochar company, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbonconnect.earth/"
@@ -22,8 +22,8 @@ company_country: "Germany"
   <tr><th>Website</th><td><a href="https://www.carbonconnect.earth/" target="_blank" rel="noopener">https://www.carbonconnect.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonconnectearth/" target="_blank" rel="noopener">carbonconnectearth</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a public mention on 2026-11-16. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,15 +36,18 @@ CarbonConnect GmbH is a Hamburg-based biochar CDR project developer founded in 2
 
 ## History
 
-- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.carbonconnect.earth/))
-- **2026-11-28** — Method set to Smallholder kiln projects ([source](https://www.carbonconnect.earth/))
-- **2026-11-16** — News: CarbonConnect: 5,000+ tonnes of CO2. Back in the soil, not the air. That’s what CarbonConnect’s... ([source](https://www.linkedin.com/company/carbonconnectearth/#post-ff50139f4b74))
-- **2026-10-13** — News: CarbonConnect: 5,000+ tonnes of CO2. Back in the soil, not the air. That’s what CarbonConnect’s… ([source](https://www.linkedin.com/company/hempconnecthamburg/#post-ff50139f4b74))
-- **2026-09-06** — News: CarbonConnect: ð¬ Dans le cadre de la dÃ©marche de contribution carbone volontaire du Festival de ([source](https://www.linkedin.com/company/hempconnecthamburg/#post-f4b86980a60b))
-- **2026-07-25** — News: CarbonConnect: Dans le cadre de la démarche de contribution carbone volontaire du Festival de… ([source](https://www.linkedin.com/company/hempconnecthamburg/#post-e701a094e968))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.carbonconnect.earth/))
-- **2026-04-19** — Website address added
-- **2026-04-19** — Added to the directory
+### The entry
+
+- **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.carbonconnect.earth/))
+- **2026-11-28:** Method set to Smallholder kiln projects ([source](https://www.carbonconnect.earth/))
+- **2026-04-19:** Classified as Biochar, supplier ([source](https://www.carbonconnect.earth/))
+- **2026-04-19:** Website address added
+- **2026-04-19:** Added to the directory
+
+### News that name the company
+
+- **2026-11-16:** CarbonConnect: 5,000+ tonnes of CO2. Back in the soil, not the air. That’s what CarbonConnect’s ... ([source](https://www.linkedin.com/company/carbonconnectearth/#post-ff50139f4b74))
+- **2026-09-06:** CarbonConnect: Dans le cadre de la démarche de contribution carbone volontaire du Festival ... ([source](https://www.linkedin.com/company/hempconnecthamburg/#post-f4b86980a60b))
 
 ---
 

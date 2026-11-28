@@ -5,7 +5,7 @@ type: "directory"
 description: "Operates a pyrolysis facility converting wood- and agriculture-based biomass side streams (notably demolition wood) into biochar, with byproduct district heating and BCR carbon credits."
 url: "/directory/puhi/"
 pathway: "Biochar"
-liveliness: "🟢 Active"
+liveliness: "Active"
 seo_title: "PUHI: biochar company, Finland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.puhi.fi/"
@@ -22,8 +22,8 @@ company_country: "Finland"
   <tr><th>Website</th><td><a href="https://www.puhi.fi/" target="_blank" rel="noopener">https://www.puhi.fi/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/puhi/" target="_blank" rel="noopener">puhi</a></td></tr>
   <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-12)</small><br><small>Rests on a public mention on 2026-10-12. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 
 ## About
@@ -36,22 +36,16 @@ PUHI is a Finland-based biochar and carbon removal company operating its first p
 
 ## History
 
-- **2026-11-28** — Method set to Biochar production ([source](https://www.puhi.fi/))
-- **2026-10-12** — News: PUHI: This week American Biochar Institute released the 2025 United States Biochar Market Report… ([source](https://www.linkedin.com/company/puhi/#post-ead518b181d8))
-- **2026-09-07** — News: Viochar: We are launching a new pyrolysis reactor. Say hi to the PBR-1400! We're currently putting… ([source](https://www.linkedin.com/company/viochar/#post-60ecba5e17e6))
-- **2026-09-06** — News: PUHI: This week American Biochar Institute released the 2025 United States Biochar Market Report… ([source](https://www.linkedin.com/company/puhi/#post-47db7d12d9b9))
-- **2026-08-15** — News: PUHI: ETS Proposal: Are these realistic CDR costs? Here we go again: wild CDR costs in an… ([source](https://www.linkedin.com/company/puhi/#post-4dc7a9a0528e))
-- **2026-08-15** — Status Likely Dead → Active ([source](https://www.puhi.fi/news/puhi-receives-environmental-permit))
-- **2026-08-01** — News: PUHI: The 5th European Biochar Market Report is out â and as its lead-author, here's the message… ([source](https://www.linkedin.com/company/puhi/#post-5e0f2e19c300))
-- **2026-08-01** — News: PUHI: This week American Biochar Institute released the 2025 United States Biochar Market Report… ([source](https://www.linkedin.com/company/puhi/#post-21a5adaf83e4))
-- **2026-08-01** — News: PUHI: ð ETS Proposal: Are these realistic CDR costs? ð ð¤·âï ̧ Here we go again: wild CDR… ([source](https://www.linkedin.com/company/puhi/#post-3b462d61af20))
-- **2026-07-24** — News: PUHI: The 5th European Biochar Market Report is out – and as its lead-author, here's the message… ([source](https://www.linkedin.com/company/puhi/#post-cd544da4ae45))
-- **2026-05-01** — Status Active → Likely Dead ([source](https://www.puhi.fi/news/puhi-receives-environmental-permit))
-- **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.puhi.fi/))
-- **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.puhi.fi/))
-- **2026-04-19** — Status Active → Likely Dead ([source](https://www.puhi.fi/news/puhi-receives-environmental-permit))
-- **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.puhi.fi/))
-- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
+### The entry
+
+- **2026-11-28:** Method set to Biochar production ([source](https://www.puhi.fi/))
+- **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
+- **2026-04-18:** Classified as Biochar, supplier ([source](https://www.puhi.fi/))
+- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+### News that name the company
+
+- **2026-08-15:** PUHI: ETS Proposal: Are these realistic CDR costs? Here we go again: wild CDR costs in an ... ([source](https://www.linkedin.com/company/puhi/#post-4dc7a9a0528e))
 
 ---
 
