@@ -25,10 +25,17 @@ Search covers the researchers in the public top lists of the [CDR Researcher Cen
     const base = name.normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/[^\w\s-]/g, "").trim().replace(/[-\s]+/g, "-").toLowerCase().slice(0, 50).replace(/-+$/, "");
     return base + "-" + (id ? id.split("/").pop().slice(0, 8).toLowerCase() : "unknown");
   }
-  fetch("/data/census/search-index.txt?v=20261105").then(r => r.text()).then(txt => {
+  // "Pett-Ridge" has to find "Pett‐Ridge" (another hyphen), "Thran" "Thrän", "O'Hare" "O’Hare": accents off,
+  // every kind of hyphen and apostrophe as one, on both sides.
+  function fold(s) {
+    return (s || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
+      .replace(/[\u2010-\u2015\u2212\u00ad-]/g, "-").replace(/[\u2018\u2019\u02bc`\u00b4']/g, "'")
+      .replace(/\s+/g, " ").toLowerCase().trim();
+  }
+  fetch("/data/census/search-index.txt?v=20261129").then(r => r.text()).then(txt => {
     rows = txt.trim().split("\n").map(line => {
       const [name, id, country, pathway, h, tier, slug] = line.split("|");
-      return { name, id, country: country || "", pathway: pathway || "", h: parseInt(h, 10) || 0, tier: tier || "", slug: slug || slugOf(name, id) };
+      return { name, key: fold(name), id, country: country || "", pathway: pathway || "", h: parseInt(h, 10) || 0, tier: tier || "", slug: slug || slugOf(name, id) };
     });
     ready = true;
     info.textContent = rows.length.toLocaleString("en") + " researchers in the index.";
@@ -38,12 +45,12 @@ Search covers the researchers in the public top lists of the [CDR Researcher Cen
   let timer;
   input.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(search, 120); });
   function search() {
-    const q = input.value.trim().toLowerCase();
+    const q = fold(input.value);
     if (!ready || q.length < 2) { out.innerHTML = ""; if (ready) info.textContent = rows.length.toLocaleString("en") + " researchers in the index."; return; }
     const words = q.split(/\s+/);
     const hits = [];
     for (const r of rows) {
-      const name = r.name.toLowerCase();
+      const name = r.key;
       if (!words.every(w => name.includes(w))) continue;
       let score = 0;
       if (name === q) score += 1000; else if (name.startsWith(q)) score += 500;
