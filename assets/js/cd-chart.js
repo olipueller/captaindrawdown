@@ -238,7 +238,7 @@
 
   function tableHtml(spec) {
     var tb = spec.table;
-    return '<table><thead><tr>' + tb.columns.map(function (c) { return "<th scope=\"col\">" + esc(c) + "</th>"; }).join("") + "</tr></thead><tbody>" +
+    return '<table class="cdc-t"><thead><tr>' + tb.columns.map(function (c) { return "<th scope=\"col\">" + esc(c) + "</th>"; }).join("") + "</tr></thead><tbody>" +
       tb.rows.map(function (r) { return "<tr>" + r.map(function (c, i) { return (i ? "<td>" : '<th scope="row">') + esc(typeof c === "number" ? fmt(c) : c) + (i ? "</td>" : "</th>"); }).join("") + "</tr>"; }).join("") +
       "</tbody></table>";
   }

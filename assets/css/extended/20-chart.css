@@ -31,10 +31,14 @@ figure.cdc .cdc-plot { height: 380px; min-width: 0; position: relative; }
 figure.cdc .cdc-plot--png { height: auto; }
 figure.cdc .cdc-plot--png img { display: block; width: 100%; height: auto; margin: 0; }
 figure.cdc .cdc-table { max-height: 380px; overflow: auto; border: 1px solid var(--line); border-radius: 6px; }
-figure.cdc .cdc-table table { display: table; border-collapse: collapse; width: 100%; margin: 0; font: 400 13px/1.4 var(--font-sans); font-variant-numeric: tabular-nums; }
-figure.cdc .cdc-table th, figure.cdc .cdc-table td { padding: 6px 10px; text-align: right; border: 0; border-bottom: 1px solid var(--line); white-space: nowrap; background: none; }
-figure.cdc .cdc-table th:first-child { text-align: left; font-weight: 500; }
-figure.cdc .cdc-table thead th { position: sticky; top: 0; background: var(--surface-2); font-weight: 600; color: var(--ink); }
+/* the table view: the site's rules for tables in page text (capitals, wide cells, block display) do not apply here */
+figure.cdc.cdc--live .cdc-table table.cdc-t { display: table; width: 100%; max-width: none; margin: 0; border: 0; border-radius: 0; background: transparent; overflow: visible;
+  border-collapse: collapse; font-variant-numeric: tabular-nums; }
+figure.cdc.cdc--live .cdc-table table.cdc-t th, figure.cdc.cdc--live .cdc-table table.cdc-t td { padding: 6px 10px; font: 400 13px/1.4 var(--font-sans); letter-spacing: 0; text-transform: none;
+  color: var(--ink); text-align: right; white-space: nowrap; vertical-align: baseline; border: 0; border-bottom: 1px solid var(--line); background: none; }
+figure.cdc.cdc--live .cdc-table table.cdc-t th:first-child { text-align: left; font-weight: 500; }
+figure.cdc.cdc--live .cdc-table table.cdc-t thead th { position: sticky; top: 0; background: var(--surface-2); font-weight: 600; white-space: normal; vertical-align: bottom; }
+figure.cdc.cdc--live .cdc-table table.cdc-t tbody tr:hover td { background: var(--surface-2); }
 figure.cdc .cdc-note { font: 400 12px/1.5 var(--font-sans); color: var(--ink-muted); margin: 0; max-width: 100ch; }
 figure.cdc .cdc-foot { display: flex; gap: 12px; align-items: flex-end; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 10px; }
 figure.cdc .cdc-srcbox { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
