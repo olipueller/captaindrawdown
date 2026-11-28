@@ -2,7 +2,7 @@
 title: "Sequest"
 layout: "single"
 type: "directory"
-description: "Stores leftover agricultural biomass in engineered above-ground chambers in hyper-arid desert, where the dry air stops microbial decay, and certifies the removal under Puro.earth's Terrestrial Storage of Biomass methodology."
+description: "Stores leftover agricultural biomass in sealed above-ground chambers in the Saudi desert, where dry air stops decay, under a Puro.earth methodology."
 url: "/directory/sequest/"
 pathway: "Biomass Burial"
 liveliness: "No recent evidence"
@@ -24,7 +24,7 @@ aliases: ["/directory/sequest-horizon/"]
 
 ## About
 
-Sequest Horizon is the first commercial carbon-removal facility of the startup Sequest, Inc., located in Saudi Arabia and targeting about 1,000 tonnes of CO2 removal. The project passed Puro.earth's Preliminary Assessment, has an MoU with Red Sea Global, and its Puro facility page now says CORCs have been issued.
+Sequest, Inc. stores leftover agricultural biomass in engineered above-ground chambers in the hyper-arid desert of Saudi Arabia, where the dry air stops microbial decay and keeps the carbon out of the atmosphere. Its first commercial facility, Sequest Horizon, is sized for about 1,000 tonnes of CO2 removal and passed Puro.earth's Preliminary Assessment under the Terrestrial Storage of Biomass methodology. The company has a memorandum of understanding with Red Sea Global.
 
 
 

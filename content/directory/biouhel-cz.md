@@ -2,7 +2,7 @@
 title: "BIOUHEL.CZ"
 layout: "single"
 type: "directory"
-description: "Pyrolysis of biomass into microgranular biochar enriched with organic nutrients, rhizobacteria and mycorrhizal fungi, marketed as a soil conditioner/fertilizer with PyCCS carbon-removal claim."
+description: "Czech company behind MicroCHAR, a granular biochar enriched with nutrients, bacteria and fungi and sold as a soil conditioner."
 url: "/directory/biouhel-cz/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
@@ -29,7 +29,7 @@ aliases: ["/directory/agricarbonmicrochar/"]
 
 ## About
 
-MicroCHAR is a microgranular biochar-based soil conditioner/fertilizer developed and marketed by BIOUHEL.CZ s.r.o. (with AIVOTEC s.r.o.) in the Czech Republic, combining biochar with nutrients, rhizobacteria and mycorrhizal fungi. The product was developed through corporate research in 2020–2021, with a Czech patent (P 309512) and PCT application filed in December 2021, and has been evaluated in peer-reviewed agronomic studies including a 2024 Soil Use and Management paper and a 2025 Journal of Soil Science and Plant Nutrition paper.
+BIOUHEL.CZ is a Czech company behind MicroCHAR, a microgranular biochar loaded with nutrients and selected bacteria and fungi and sold as a soil conditioner for farming and tree planting. Three forms of the product are registered with the Czech agricultural inspection authority ÚKZÚZ as a biotised soil conditioner. The production process is covered by granted patents in the Czech Republic, Europe and Japan, which are held by agriCARBON s.r.o. in Zlín. A biochar project is listed on the Isometric registry.
 
 ![BIOUHEL.CZ website](/screenshots/biouhel-cz.png)
 

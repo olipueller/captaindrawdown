@@ -2,7 +2,7 @@
 title: "Parallel South"
 layout: "single"
 type: "directory"
-description: "Develops artisanal and community-scale pyrolysis projects that turn African agricultural and forestry residues into biochar, which is used as a soil amendment and for durable carbon storage."
+description: "Develops community biochar projects in Africa that turn crop and forestry residues and invasive plants into biochar for soils, with a pilot in Mauritius."
 url: "/directory/parallel-south/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
@@ -29,7 +29,7 @@ aliases: ["/directory/deep-carbon-africa-pvt-ltd/"]
 
 ## About
 
-Parallel South, formerly Deep Carbon Africa Pvt Ltd, is an early-stage carbon removal project developer with entities in Mauritius and South Africa. It works with farmers, communities and African governments to develop biochar projects from agricultural and forestry residues, and some biogas projects. It focuses in particular on vulnerable island nations.
+Parallel South, formerly Deep Carbon Africa, develops biochar projects in Africa, with companies registered in Moka, Mauritius and Fourways, South Africa. It uses pyrolysis to turn agricultural and forestry residues and invasive plants such as water hyacinth into biochar for soils, and pairs this with farmer training. It also develops biogas projects and advises African governments and ministries on carbon removal aligned with national climate goals. Its website describes a pilot in Mauritius and a particular focus on vulnerable island nations.
 
 ![Parallel South website](/screenshots/parallel-south.png)
 

@@ -2,7 +2,7 @@
 title: "Valorize Systems"
 layout: "single"
 type: "directory"
-description: "Software platform (MRV, LCA, feasibility modeling, credit sales management) for biochar and biocarbon carbon-removal projects; rebranded from CarbonPilot to Valorize Systems in 2025."
+description: "Valorize Systems upgrades raw biochar into industrial materials and gives biochar producers software for MRV, certification and carbon credit sales."
 url: "/directory/valorize-systems/"
 pathway: "Biochar"
 liveliness: "Active"
@@ -29,7 +29,7 @@ aliases: ["/directory/carbonpilot/"]
 
 ## About
 
-CarbonPilot (now Valorize Systems) is a software platform that helps biochar and biocarbon producers with MRV, life cycle assessments, certification, and carbon credit sales. The company does not physically remove CO2 itself but provides the transaction and compliance infrastructure for removal projects, and is a Puro.earth partner. It is led by co-founder/CEO Tristan Springer.
+Valorize Systems, formerly CarbonPilot, is a United States company that buys raw biochar from a network of producers and upgrades it by screening, pelletizing, blending or chemical treatment into materials for industrial buyers. Its products include AeroChar, an acidified biochar for poultry litter that reduces ammonia, as well as biochar for agricultural soils, environmental remediation, peat-replacement growing media, iron-treated biochar for anaerobic digesters and pelletized biocarbon for steel furnaces. It also offers biochar producers software and services for dMRV, certification, automated life cycle assessments and project documents, buyer introductions and carbon credit sales. The website names BioSource as a partner.
 
 ![Valorize Systems website](/screenshots/valorize-systems.png)
 

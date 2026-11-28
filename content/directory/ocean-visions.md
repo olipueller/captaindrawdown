@@ -2,7 +2,7 @@
 title: "Ocean Visions"
 layout: "single"
 type: "directory"
-description: "Nonprofit convener, funder, and knowledge-producer for marine CDR — road maps, accelerator (Launchpad), ecosystem/field-trial databases, and an environmental impact assessment framework for mCDR."
+description: "US nonprofit that funds research, publishes road maps and runs a public knowledge platform to advance marine carbon dioxide removal."
 url: "/directory/ocean-visions/"
 pathway: "Ocean CDR"
 liveliness: "Active"
@@ -29,7 +29,7 @@ aliases: ["/directory/ocean/"]
 
 ## About
 
-Ocean Visions is a US-based science-focused nonprofit that catalyzes research, road maps, field trials, and policy frameworks for marine carbon dioxide removal (mCDR). It runs the Launchpad accelerator, publishes an mCDR Ecosystem Database and Field Trial Database, and commissions work such as an Environmental Impact Assessment Framework for mCDR being developed by Fugro. The organization is a convener and facilitator, not a CDR supplier itself.
+Ocean Visions is a US nonprofit that builds the knowledge base for marine carbon dioxide removal (mCDR) and works with a network of universities, oceanographic institutions and practitioner partners. It publishes an mCDR road map, runs the Launchpad program and in September 2026 launched a public mCDR Knowledge Platform that connects organizations, technologies, projects and field trials. It also supports tools such as an ocean alkalinity enhancement feature in the Global Climate Solutions Simulator and a road map for seaweed-based products.
 
 ![Ocean Visions website](/screenshots/ocean-visions.png)
 

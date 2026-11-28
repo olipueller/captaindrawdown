@@ -292,6 +292,9 @@ hr { border-color: var(--line); }
 .cd-tier::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: currentColor; margin-right: 5px; vertical-align: 0.1em; }
 .cd-tier--active { color: var(--tier-active); } .cd-tier--moderate { color: var(--tier-moderate); }
 .cd-tier--suspect { color: var(--tier-suspect); } .cd-tier--dead { color: var(--tier-dead); }
+/* on a phone the status may take two lines: "No recent evidence" was cut at the edge of the table (the rule
+   in the phone block above lost against the nowrap that follows it) */
+@media (max-width: 640px) { .cd-table--companies .cd-tier, .cd-table .cd-tier { white-space: normal; } }
 .cd-badge { display: inline-block; padding: 1px 7px; border-radius: var(--radius-xs); font-family: var(--font-sans); font-size: 11px; font-weight: 600; letter-spacing: 0.04em; vertical-align: 2px; }
 .cd-badge--cdi { background: var(--signal-tint); color: var(--signal-deep); margin-left: 6px; }
 

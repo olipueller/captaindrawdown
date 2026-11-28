@@ -2,7 +2,7 @@
 title: "Leilac"
 layout: "single"
 type: "directory"
-description: "Leilac builds indirectly heated calciners that separate pure CO2 from limestone for cement and lime plants and for Heirloom's direct air capture process."
+description: "Leilac, a Calix subsidiary, builds indirectly heated calciners that capture pure CO2 at cement and lime plants and supply Heirloom's direct air capture process."
 url: "/directory/leilac/"
 pathway: "DAC"
 liveliness: "Active"
@@ -15,7 +15,7 @@ aliases: ["/directory/leilaccalix/"]
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the use of Leilac's calciner in Heirloom's direct air capture process relates to carbon removal. Its main business captures process CO2 from limestone at cement and lime plants, which reduces emissions but does not remove CO2 from the atmosphere.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the use of Leilac's calciner in Heirloom's direct air capture process relates to carbon removal. Its main business captures process CO2 from limestone at cement and lime plants, which cuts emissions but does not remove CO2 from the atmosphere.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
@@ -32,7 +32,7 @@ aliases: ["/directory/leilaccalix/"]
 
 ## About
 
-Leilac develops an indirectly heated calcination technology that keeps the CO2 released from limestone separate from furnace exhaust, giving a high-purity CO2 stream that can be captured for use or storage. It was formed from environmental technology company Calix and works mainly with cement and lime producers in Europe, the Americas and Asia Pacific. A pilot plant, Leilac-1, has operated at Heidelberg Materials in Lixhe, Belgium since 2019, and Leilac-2 is being built at Heidelberg Materials in Hanover, Germany. In 2023 Leilac signed an MOU with Heirloom for a global licence and collaboration to use its calciner in direct air capture.
+Leilac, a subsidiary formed from environmental technology company Calix, develops an indirectly heated calciner that keeps the CO2 released from limestone separate from furnace exhaust, giving a pure CO2 stream ready for use or storage. It works mainly with cement and lime producers in Europe, the Americas and Asia Pacific, where the captured CO2 comes from the limestone itself, not from the air. Its Leilac-1 pilot opened in 2019 at Heidelberg Materials in Lixhe, Belgium, and a larger Leilac-2 module is being developed for Heidelberg Materials in Hanover, Germany. In 2023 Leilac signed an MOU with Heirloom for a global licence to use its calciner in direct air capture, and in 2026 it agreed with Adani's Ambuja Cements to develop commercial-scale low-carbon cement.
 
 ![Leilac website](/screenshots/leilac.png)
 

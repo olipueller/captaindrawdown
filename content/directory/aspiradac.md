@@ -2,7 +2,7 @@
 title: "AspiraDAC"
 layout: "single"
 type: "directory"
-description: "Modular, solar-powered direct air capture using MOF-based solid sorbents with vacuum-temperature swing regeneration and geological storage of captured CO2."
+description: "AspiraDAC develops modular, solar-powered direct air capture units that use MOF-based sorbents and store the captured CO2 in geological formations."
 url: "/directory/aspiradac/"
 pathway: "DAC"
 liveliness: "Active"
@@ -29,7 +29,7 @@ aliases: ["/directory/aspiradaccorporate-carbon/"]
 
 ## About
 
-AspiraDAC is a wholly-owned subsidiary of Corporate Carbon Group developing Australia's first modular, solar-powered Direct Air Capture project using MOF-based solid sorbents, in partnership with Southern Green Gas. It was selected in Frontier's first 2022 prepurchase round (Stripe offtake) and continues to advance toward commercialization, appointing a new CTO in late 2025.
+AspiraDAC is an Australian company, part of Corporate Carbon Group, that is developing modular, solar-powered direct air capture units designed to sit close to geological storage sites. Its design uses fans to draw air across solid sorbents based on metal-organic frameworks (MOFs), then applies heat under vacuum to release the captured CO2 for permanent underground storage. The company received support from the Australian Government's CCUS Fund in June 2021 and was selected in Frontier's 2022 prepurchase round. In May 2025 it signed a memorandum of understanding with Kenya's Great Carbon Valley to scale direct air capture and storage in Kenya.
 
 ![AspiraDAC website](/screenshots/aspiradac.png)
 

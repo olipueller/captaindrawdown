@@ -2,7 +2,7 @@
 title: "Storegga"
 layout: "single"
 type: "directory"
-description: "Independent UK decarbonisation developer leading the Acorn CCS and hydrogen project at St Fergus and previously partnered with Carbon Engineering on a planned 0.5–1 Mt/yr DAC facility in north-east Scotland."
+description: "UK developer of the Acorn carbon capture and storage project in Aberdeenshire and of hydrogen projects, and holding company of Pale Blue Dot Energy."
 url: "/directory/storegga/"
 pathway: "CDR in general"
 liveliness: "Suspect"
@@ -15,7 +15,7 @@ aliases: ["/directory/storeggapale-blue-dot-energy/"]
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Storegga's development of CO2 transport and geological storage at Acorn counts as enabling carbon removal where it stores biogenic or air-captured CO2, including CO2 from its planned DAC facility with Carbon Engineering; storage of fossil industrial CO2 and its hydrogen work do not count as removal.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> CO2 transport and geological storage at Acorn counts as enabling carbon removal only where the stored CO2 is biogenic or captured from the air. Storage of fossil industrial CO2 and the hydrogen projects are not removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
@@ -32,7 +32,7 @@ aliases: ["/directory/storeggapale-blue-dot-energy/"]
 
 ## About
 
-Storegga (holding company of Pale Blue Dot Energy) is a UK-based independent developer of carbon capture, storage and hydrogen projects, best known as lead developer of the Acorn CCS project in Aberdeenshire and a DAC partnership with Carbon Engineering. In December 2025 Storegga announced a structured sales process for its portfolio of assets, including its 30% stake in Acorn, after a strategic review concluded a new long-term owner was better placed to advance the capital-intensive project.
+Storegga is a UK developer of carbon capture and storage and hydrogen projects and the holding company of Pale Blue Dot Energy. It is the lead developer of the Acorn CCS project at St Fergus in Aberdeenshire, which plans to transport CO2 and store it in geological formations under the North Sea. Storegga has also partnered with Carbon Engineering on direct air capture plans in north-east Scotland. In December 2025 the company announced a sales process for its portfolio of assets, including its 30% stake in Acorn.
 
 ![Storegga website](/screenshots/storegga.png)
 

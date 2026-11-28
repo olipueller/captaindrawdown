@@ -2,7 +2,7 @@
 title: "SunGas Renewables"
 layout: "single"
 type: "directory"
-description: "Biomass (forestry residue) gasification via SunGas S1000 fluidized-bed gasifiers produces syngas for bio-methanol synthesis; the surplus biogenic CO2 stream is captured and permanently stored in Louisiana geological formations, generating engineered CDR credits."
+description: "SunGas Renewables supplies biomass gasification technology for renewable methanol and other biofuels, with biogenic CO2 capture and storage at its Louisiana project."
 url: "/directory/sungas-renewables/"
 pathway: "BECCS"
 liveliness: "Active"
@@ -14,6 +14,8 @@ company_country: "United States"
 aliases: ["/directory/c2xsungas-renewables/"]
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biogenic CO2 that is captured and stored underground at projects such as Beaver Lake counts as durable carbon removal. The methanol and other fuels made from the syngas are burned again and are not removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
@@ -30,7 +32,7 @@ aliases: ["/directory/c2xsungas-renewables/"]
 
 ## About
 
-SunGas Renewables (headquartered in Houston, Texas, and majority-owned by C2X Ltd, which is itself majority-controlled by A.P. Moller Holding with ENEOS and Maersk as minority shareholders) is developing the Beaver Lake Renewable Energy (BLRE) bio-methanol plant on a former paper mill site in Pineville, Louisiana. The facility will use three S1000 gasifiers to convert forestry residues into ~500,000 t/yr of green methanol for marine/aviation/chemical customers, while capturing and geologically sequestering ~1 million t/yr of surplus biogenic CO2 to generate engineered CDR credits. In December 2025 C2X signed a 12-year, 3.6 Mt CDR offtake with Microsoft; FID is targeted for 2026 with operations in 2029.
+SunGas Renewables, based in Houston, Texas, supplies gasification technology that turns woody biomass and waste feedstocks into syngas for making renewable methanol, sustainable aviation fuel, renewable natural gas, other fuels, chemicals and hydrogen. Its core product is the standardized S1000 gasification system, which processes about 1,000 tons of feedstock per day. With its partner C2X, it is developing the Beaver Lake Biofuels project on a former paper mill site in Pineville, Louisiana. The project converts forestry residues into methanol and is designed to capture surplus biogenic CO2 and store it underground.
 
 ![SunGas Renewables website](/screenshots/sungas-renewables.png)
 

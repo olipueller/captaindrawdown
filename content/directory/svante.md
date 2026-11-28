@@ -2,7 +2,7 @@
 title: "Svante"
 layout: "single"
 type: "directory"
-description: "Svante manufactures nanoengineered solid-sorbent filters and modular rotating contactor machines for capturing CO2 from industrial flue gas and air, and via its Carbon Alpha subsidiary develops BECCS projects with geological storage."
+description: "Svante makes solid-sorbent carbon capture filters and machines and develops the North Star bioenergy carbon removal project in Saskatchewan."
 url: "/directory/svante/"
 pathway: "BECCS"
 liveliness: "Active"
@@ -32,7 +32,7 @@ aliases: ["/directory/svantecarbon-alpha/"]
 
 ## About
 
-Svante is a Vancouver, BC-based carbon capture and removal technology company. In March 2026 it acquired Calgary-based Carbon Alpha Corp., adding the North Star BECCS project in Saskatchewan (a partnership with Meadow Lake Tribal Council) and a CO2 pipeline/storage hub. In April 2026 the project signed a 626,000-tonne, 15-year CDR offtake with Microsoft.
+Svante, based in Vancouver, British Columbia, makes solid-sorbent filters and modular rotary contactor machines that capture CO2 from industrial flue gas and from the air, and it also supplies BASF liquid amine capture systems. Most of its capture work serves heavy industrial emitters such as cement plants, with the CO2 stored underground or used to make products. In March 2026 Svante acquired Calgary-based Carbon Alpha, adding a CO2 pipeline and storage hub. With Meadow Lake Tribal Council it develops the North Star bioenergy with carbon capture and storage project in Saskatchewan, which signed a 626,000-tonne, 15-year removal offtake with Microsoft in April 2026 and was selected for the Government of Canada's carbon removal procurement program in November 2026.
 
 ![Svante website](/screenshots/svante.png)
 

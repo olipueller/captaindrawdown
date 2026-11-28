@@ -2,7 +2,7 @@
 title: "Erguvan"
 layout: "single"
 type: "directory"
-description: "Turkish trading terminal for carbon credits, renewable energy certificates and other environmental commodities, run by Erguvan."
+description: "Erguvan runs ECM Terminal, a trading platform for carbon credits and renewable energy certificates, and Azalt, a sustainability reporting tool."
 url: "/directory/erguvan/"
 pathway: "CDR in general"
 liveliness: "Active"
@@ -31,7 +31,7 @@ aliases: ["/directory/ecm-environmental-commodities-marketplace/"]
 
 ## About
 
-ECM Terminal is the trading platform of Erguvan, a Turkey-based company that builds software for environmental commodity markets. The terminal offers pricing, negotiation and trade execution for carbon credits, renewable energy certificates and other environmental commodities, with registry connectivity for settlement. Its carbon credit coverage includes engineered removal credits issued under Puro.earth alongside other credit types. Erguvan also runs Azalt, an AI-assisted tool that helps companies prepare sustainability and integrated reports.
+Erguvan is a Turkey-based software company that builds infrastructure for environmental commodity markets. Its ECM Terminal (Environmental Commodities Marketplace) offers pricing, negotiation and trade execution for carbon credits, renewable energy certificates and other environmental commodities, with registry connectivity for settlement. Its carbon credit listings include engineered removal credits issued under Puro.earth, and the company says the terminal has more than 550 institutional users in 34 countries. Erguvan also runs Azalt, an AI-assisted tool that helps companies prepare sustainability and integrated reports.
 
 ![Erguvan website](/screenshots/erguvan.png)
 

@@ -15,7 +15,7 @@ aliases: ["/directory/sizewell-cedf-energy/"]
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The nuclear power station generates low-carbon electricity, which avoids emissions but does not remove carbon. Only the direct air capture work would count as removal, and it is at design study stage with no plant or stored CO2.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The power station's main business is low-carbon electricity, which avoids emissions but does not remove carbon. Only the direct air capture work would count as removal, and it is at design study stage with no capture plant or stored CO2.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
@@ -31,7 +31,7 @@ aliases: ["/directory/sizewell-cedf-energy/"]
 
 ## About
 
-Sizewell C is a nuclear power station under construction in Suffolk, England, designed as a near copy of Hinkley Point C. The UK Government is its largest shareholder, and private investment from EDF, Centrica, La Caisse and Amber Infrastructure was confirmed at the Final Investment Decision in July 2025. Sizewell C is part of a consortium that received government funding for a design study on running direct air capture with heat from the power station. Its website presents DAC linked to the plant as a long-run option.
+Sizewell C is a nuclear power station under construction in Suffolk, England, built as a near copy of Hinkley Point C. The UK Government is its largest shareholder, and private investment from EDF, Centrica, La Caisse and Amber Infrastructure was confirmed at the Final Investment Decision on 22 July 2025. Sizewell C is part of a consortium that has received government funding for a design study on using heat to power direct air capture. Its website describes direct air capture linked to the power station as a long-run option that could make the plant carbon negative.
 
 ![Sizewell C website](/screenshots/sizewell-c.png)
 

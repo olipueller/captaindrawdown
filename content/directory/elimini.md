@@ -2,7 +2,7 @@
 title: "Elimini"
 layout: "single"
 type: "directory"
-description: "Elimini develops bioenergy with carbon capture and storage (BECCS) projects — pairing biomass-fired power generation with CO2 capture and geological storage to produce durable carbon removal credits."
+description: "Elimini develops bioenergy with carbon capture and storage projects that burn biomass for power and store the captured CO2 underground."
 url: "/directory/elimini/"
 pathway: "BECCS"
 liveliness: "Active"
@@ -30,7 +30,7 @@ aliases: ["/directory/draxelimini/"]
 
 ## About
 
-Elimini is a wholly-owned US-based subsidiary of UK energy group Drax, launched in September 2024 at Climate Week NYC to develop BECCS projects in North America and internationally and to market carbon removals from Drax Power Station. It is developing a greenfield 300 MW BECCS facility with Sargent & Lundy (targeting ~3 Mt CO2/year, ~$2.5bn capex, online by 2030) and in July 2025 signed a joint development agreement with Copenhagen utility HOFOR for a BECCS retrofit at Amagerværket.
+Elimini is a US-based subsidiary of the UK energy group Drax that develops bioenergy with carbon capture and storage (BECCS) projects in North America and internationally and markets carbon removals from Drax Power Station. In BECCS, biomass is burned to generate power and heat, and the resulting CO2 is captured and stored underground. Elimini is developing a new BECCS power plant in the United States with the engineering firm Sargent & Lundy. In July 2025 it signed agreements with the Copenhagen utility HOFOR on a BECCS retrofit at the Amagerværket plant in Denmark.
 
 ![Elimini website](/screenshots/elimini.png)
 

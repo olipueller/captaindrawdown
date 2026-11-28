@@ -2,7 +2,7 @@
 title: "Essunga Plantskola"
 layout: "single"
 type: "directory"
-description: "Swedish plant nursery that makes EBC-certified biochar from wood chips and uses it in its growing substrate and sells it in bulk bags."
+description: "Swedish plant nursery that makes EBC-certified biochar from wood chips, uses it in its growing substrate and sells it in bulk bags and as a soil mix."
 url: "/directory/essunga-plantskola/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
@@ -15,7 +15,7 @@ aliases: ["/directory/förvaltnings-ab-helje/"]
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar made from wood chips and used in soil and growing substrate counts as carbon removal here. The plant nursery business is not removal.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar made from wood chips and used in soil and growing substrate counts as carbon removal here. The plant nursery business itself is not removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -31,7 +31,7 @@ aliases: ["/directory/förvaltnings-ab-helje/"]
 
 ## About
 
-Essunga Plantskola, operated by Förvaltnings AB Helje, is a family-owned Swedish plant nursery founded in 1937 that sells fruit trees, shrubs, roses, conifers and perennials. It runs a Biomacon C160-F pyrolysis boiler that turns wood chips into EBC-certified biochar. The nursery uses the biochar to replace peat in the growing substrate for its own container plants and sells it in bulk bags and as a soil mix. Its biochar production has a project record in the Global C-Sink registry.
+Essunga Plantskola is a family-owned Swedish plant nursery, founded in 1937, that sells fruit and berry plants, trees and shrubs, roses, rhododendrons, climbers, conifers and perennials. It runs a Biomacon C160-F pyrolysis boiler that turns wood chips into EBC-certified biochar. The nursery uses the biochar in place of peat in the growing substrate for its own container plants and sells it in bulk bags and as a soil mix called Biomix. Its biochar production has a project record in the Global C-Sink registry, dated October 2023.
 
 ![Essunga Plantskola website](/screenshots/essunga-plantskola.png)
 

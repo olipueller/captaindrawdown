@@ -30,7 +30,7 @@ aliases: ["/directory/carbon-removal-asnordic-dac-group/"]
 
 ## About
 
-Carbon Removal AS is a Norwegian company that develops direct air capture (DAC) plants in Norway, with captured CO2 to be stored permanently in an offshore saline aquifer. Its flagship project, NorDAC Kollsnes in Øygarden, sits next to the Northern Lights CO2 terminal, and the company signed a memorandum of understanding with Northern Lights in 2022. The plant is to use technology from its partner Phlair, which captures CO2 with a liquid solvent and releases it through electrochemical desorption. The two companies agreed on project implementation cooperation in July 2025, and the project received Enova support in 2024 and investment from Yinson Production and ClimatePoint in 2023.
+Carbon Removal AS is a Norwegian company that develops direct air capture (DAC) plants in Norway, with the captured CO2 to be stored permanently in an offshore saline aquifer. Its first project, NorDAC Kollsnes in Øygarden, is at the site of the Northern Lights CO2 terminal, and the company signed a memorandum of understanding with Northern Lights in 2022. The plant is to use technology from its partner Phlair, which captures CO2 with a liquid solvent and releases it through electrochemical desorption, and the two companies agreed on project implementation cooperation in July 2025. The project received Enova support in 2024, and Yinson Production and ClimatePoint invested in the company in 2023.
 
 ![Carbon Removal AS website](/screenshots/carbon-removal-as.png)
 

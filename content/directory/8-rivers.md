@@ -2,7 +2,7 @@
 title: "8 Rivers"
 layout: "single"
 type: "directory"
-description: "8 Rivers develops Calcite, a calcium-looping direct air capture technology, alongside low-emission power and hydrogen technologies."
+description: "8 Rivers develops Calcite, a calcium-looping direct air capture technology, alongside fossil power and hydrogen processes with carbon capture."
 url: "/directory/8-rivers/"
 pathway: "DAC"
 liveliness: "Active"
@@ -15,7 +15,7 @@ aliases: ["/directory/8-riverscalcite/"]
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the Calcite direct air capture technology counts as carbon removal here. The Allam-Fetvedt power cycle and 8RH2 hydrogen process capture and store fossil CO2 and are not removal.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the Calcite direct air capture technology counts as carbon removal here. The Allam-Fetvedt Cycle and 8RH2 hydrogen process capture and store fossil CO2 and are not removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
@@ -32,7 +32,7 @@ aliases: ["/directory/8-riverscalcite/"]
 
 ## About
 
-8 Rivers is a climate technology developer based in Durham, North Carolina, and Calcite is its direct air capture technology. Calcite uses calcium looping. Hydrated lime takes up CO2 from ambient air and turns into limestone, which is then heated in an oxygen-fired kiln to release concentrated CO2 for storage and regenerate the lime. The technology anchors the DOE-funded Southeast DAC Hub in Mobile County, Alabama, and 8 Rivers also develops the Allam-Fetvedt power cycle and the 8RH2 hydrogen process, both of which capture CO2 from fossil fuels.
+8 Rivers is a clean energy and climate technology company in Durham, North Carolina, that develops and licenses industrial technologies. Its direct air capture technology, Calcite, uses calcium looping: hydrated lime takes up CO2 from ambient air and becomes limestone, which is heated in an oxygen-fired kiln to release concentrated CO2 for storage and regenerate the lime. Calcite anchors the DOE-funded Southeast DAC Hub in Mobile County, Alabama. Most of the company's work is on the Allam-Fetvedt Cycle, which generates power from fossil fuels with carbon capture and is the technology behind NET Power, and on the 8RH2 hydrogen process with carbon capture.
 
 ![8 Rivers website](/screenshots/8-rivers.png)
 

@@ -15,7 +15,7 @@ aliases: ["/directory/freres-lumber/"]
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar from the Evergreen BioPower cogeneration plant, returned to soil, counts as durable carbon removal. The wood products, timber, heat and electricity businesses are not carbon removal.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar from the Evergreen BioPower cogeneration plant that is returned to soil counts as durable carbon removal. The wood products, timber, heat and electricity businesses are not carbon removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -31,7 +31,7 @@ aliases: ["/directory/freres-lumber/"]
 
 ## About
 
-Freres Engineered Wood, founded in 1922 as Freres Lumber Co., is a family-owned wood products manufacturer in Lyons, Oregon, that makes veneer, plywood, lumber and Mass Ply mass timber panels. Its cogeneration plant, Evergreen BioPower, built in 2007, burns woody residues to produce heat for its mills and electricity for the local grid. Biochar left over from this process is returned to the soil to store carbon. The biochar is certified under the Puro.earth Biochar Methodology, and credits have been sold to Microsoft through ACT Commodities.
+Freres Engineered Wood (formerly Freres Lumber Co.) is a family-owned wood products manufacturer in Lyons, Oregon, that makes veneer, plywood, lumber and Mass Ply mass timber panels. Its cogeneration plant, Evergreen BioPower, built in 2007, burns woody residues to produce heat for its mills and electricity for the local grid. Biochar left over from this process is returned to the soil to store carbon. The biochar is certified under the Puro.earth Biochar Methodology, and credits have been sold to Microsoft through ACT Commodities.
 
 ![Freres Engineered Wood website](/screenshots/freres-engineered-wood.png)
 

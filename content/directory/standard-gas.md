@@ -2,7 +2,7 @@
 title: "Standard Gas"
 layout: "single"
 type: "directory"
-description: "Standard Gas turns non-recyclable waste into syngas for energy and into biochar that it sells as carbon removal through Carbon Char Store."
+description: "Standard Gas turns non-recyclable waste into syngas for energy and into biochar that it offers as carbon removal through its Carbon Char Store."
 url: "/directory/standard-gas/"
 pathway: "Biochar"
 liveliness: "Active"
@@ -15,7 +15,7 @@ aliases: ["/directory/carbon-char-store/", "/directory/standard-gascarbon-char-s
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar from biogenic waste that is stored in soil or building materials counts as durable removal. The syngas, which is the main product, is burned or used as fuel, and char made from fossil-derived residual waste does not remove carbon from the atmosphere.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biochar made from biogenic waste and stored in soil or building materials counts as durable removal. The syngas, the main product, is used as fuel or energy, and char from fossil-derived residual waste does not remove carbon from the atmosphere.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -31,7 +31,7 @@ aliases: ["/directory/carbon-char-store/", "/directory/standard-gascarbon-char-s
 
 ## About
 
-Standard Gas Technologies is a London-based company that has developed the SG100, a plant that combines pyrolysis and gas cracking to treat biogenic and residual non-recyclable waste without burning it. Each plant turns waste into syngas, which is used for power, transport fuel, hydrogen or chemicals, and into biochar, which makes up 10 to 15% of the output and is meant for soil applications and for cement and concrete. The company sells this biochar as carbon removal through its Carbon Char Store. Its syngas holds End of Waste certification from the UK Environment Agency, and Munich Re is quoted on its website as having visited its demonstration plant.
+Standard Gas (Standard Gas Technologies Limited) is a London-based company that has developed the SG100, a plant that combines pyrolysis and gas cracking to treat biogenic and residual non-recyclable waste without burning it. Each SG100 is designed to process up to 48,000 tonnes of waste a year into syngas, used for power, transport fuel, hydrogen or chemicals, and into biochar, which makes up 10 to 15% of the output and is meant for soil applications and for cement and concrete. The company offers this biochar as carbon removal through its Carbon Char Store. Its syngas holds End of Waste certification from the UK Environment Agency, and its website quotes Munich Re as having visited its demonstration plant.
 
 ![Standard Gas website](/screenshots/standard-gas.png)
 

@@ -31,7 +31,7 @@ aliases: ["/directory/equinorrolls-royce/"]
 
 ## About
 
-Equinor is a Norwegian energy company headquartered in Stavanger that produces oil and gas, generates wind and solar power, and operates CO2 transport and storage, including Northern Lights. In April 2024 it acquired Rolls-Royce's direct air capture technology and assets, which use an amine-based liquid solvent, and took over Project ENCORE, which is funded by the UK Department for Energy Security and Net Zero. Under that project it runs a demonstrator plant on the Rolls-Royce campus in Derby, UK. Direct air capture is a small side activity within the company's low-carbon business.
+Equinor is an energy company headquartered in Stavanger, Norway, that produces oil and gas, generates wind and solar power, and holds positions in CO2 transport and storage, including Northern Lights. In April 2024 it acquired Rolls-Royce's direct air capture technology and assets, which capture CO2 from the air with an amine-based liquid solvent. With them it took over Project ENCORE, which is funded by the UK Department for Energy Security and Net Zero. Under that project it runs a direct air capture demonstrator on the Rolls-Royce campus in Derby, UK.
 
 ![Equinor website](/screenshots/equinor.png)
 

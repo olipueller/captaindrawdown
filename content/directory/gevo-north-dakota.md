@@ -2,7 +2,7 @@
 title: "Gevo North Dakota"
 layout: "single"
 type: "directory"
-description: "Captures fermentation CO2 from a corn-ethanol plant in Richardton, North Dakota and injects it into an on-site geological storage well, generating Puro-certified BECCS removal credits."
+description: "Captures fermentation CO2 at a corn ethanol plant in Richardton, North Dakota and stores it in an on-site geological well, selling Puro-certified removal credits."
 url: "/directory/gevo-north-dakota/"
 pathway: "BECCS"
 liveliness: "Active"
@@ -13,6 +13,8 @@ company_country: "United States"
 aliases: ["/directory/net-zero-richardton-llc/"]
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biogenic fermentation CO2 injected into geological storage counts as durable removal. The ethanol fuel and the food and feed products the plant sells are not removal.</p></div>
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
@@ -28,7 +30,7 @@ aliases: ["/directory/net-zero-richardton-llc/"]
 
 ## About
 
-Net-Zero Richardton LLC is the Gevo, Inc. subsidiary that owns the former Red Trail Energy ethanol plant and its carbon capture and storage assets in Richardton, North Dakota. Gevo bought them in early 2025 for about $210M. The site stores up to about 165,000 t/yr of biogenic CO2 and sells removal credits, including through a September 2025 offtake deal with Biorecro. Ethanol (and planned SAF) production is still the plant's core business.
+Gevo North Dakota is Gevo, Inc.'s ethanol plant in Richardton, North Dakota. It captures the CO2 released when corn is fermented into ethanol and injects it on site through a Class VI well into the Broom Creek Formation, about 1.3 miles underground. The facility issues carbon removal credits under the Puro.earth geological storage methodology and holds a BeZero A rating. Its website reports more than 600,000 tonnes of CO2 stored. The plant also produces ethanol fuel and food and feed products in roughly equal parts with the CO2.
 
 ## Registry Activity
 

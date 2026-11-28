@@ -2,7 +2,7 @@
 title: "ClimeFi"
 layout: "single"
 type: "directory"
-description: "Buyer-side CDR procurement, market intelligence, finance and portfolio risk management platform facilitating purchases of durable carbon removal credits across DAC, ERW, mineralization, biochar, bio-oil and marine CDR."
+description: "ClimeFi plans, procures and manages durable carbon removal portfolios and other climate instruments for corporate buyers."
 url: "/directory/climefi/"
 pathway: "CDR in general"
 liveliness: "Active"
@@ -29,7 +29,7 @@ aliases: ["/directory/carbonx-sas/"]
 
 ## About
 
-Carbonx SAS (Paris-based, founded 2022 by Paolo Piffaretti and Sébastien Dewarrat) is a durable carbon removal procurement, finance, and portfolio management service provider for corporate buyers. The company rebranded to ClimeFi and has since facilitated hundreds of thousands of tonnes of contracted dCDR on behalf of clients including the LEGO Group, backed by investors such as ENGIE New Ventures, Redstone and PROfounders.
+ClimeFi is a Paris-based company that works only for corporate buyers, helping them plan, source, check and manage portfolios of durable carbon removal credits and other market-based climate instruments. It also handles sustainable aviation fuel certificates, energy attribute certificates and Article 6 and CRCF credits, and publishes a quarterly carbon removal price index. According to its website, it has secured more than 700,000 tonnes of carbon removal for clients and delivered more than 70,000 tonnes. Named clients include the LEGO Group, BCG and Whirlpool Corporation, whose portfolio spans CREW Carbon, Gevo, InPlanet and Liferaft.
 
 ![ClimeFi website](/screenshots/climefi.png)
 
