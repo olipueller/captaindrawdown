@@ -1,18 +1,18 @@
 ---
 title: "Research on BECCS"
-description: "1,324 scientific works on bioenergy with CO2 capture and storage since 2010, by 3,318 researchers: growth per year, kind of work, evidence and funders."
+description: "1,286 scientific works on bioenergy with CO2 capture and storage since 2010, by 3,278 researchers: growth per year, kind of work, evidence and funders."
 url: "/cdr-researcher-census/pathways/beccs/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--beccs" aria-hidden="true"></span>BECCS</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **1,324 scientific works** on bioenergy with CO2 capture and storage published since 2010, written by **3,318 researchers**. 2,593 of them have a work since 2021: that is the number in the row above and the base of the [top lists](/data/researchers/beccs/). A work counts when BECCS is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<span class="cd-pwchip"><span class="cd-pw cd-pw--beccs" aria-hidden="true"></span>BECCS</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **1,286 scientific works** on bioenergy with CO2 capture and storage published since 2010, written by **3,278 researchers**. 2,593 of them have a work since 2021: that is the number in the row above and the base of the [top lists](/data/researchers/beccs/). A work counts when BECCS is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
 
-- **161** works in 2025, **105** in 2020 ([factor](/cdr-researcher-census/method/#growth-factor) ×1.5)
-- **169** works in 2026 up to 28 Nov
-- **647** researchers publishing in 2025, **487** of them with their first work in the field
+- **156** works in 2025, **104** in 2020 ([factor](/cdr-researcher-census/method/#growth-factor) ×1.5)
+- **167** works in 2026 up to 28 Nov
+- **634** researchers publishing in 2025, **477** of them with their first work in the field
 
 ## Works per year
 
-161 works appeared in 2025, against 105 in 2020. 2026 stands at 169 up to 28 Nov, 105 % of the whole of 2025.
+156 works appeared in 2025, against 104 in 2020. 2026 stands at 167 up to 28 Nov, 107 % of the whole of 2025.
 
 {{< chart "pathways/beccs-works-per-year" >}}
 
@@ -20,7 +20,7 @@ url: "/cdr-researcher-census/pathways/beccs/"
 
 ## Researchers
 
-647 researchers published on BECCS in 2025; 487 of them had not published in the field before. In 2020 it was 413 researchers.
+634 researchers published on BECCS in 2025; 477 of them had not published in the field before. In 2020 it was 414 researchers.
 
 {{< chart "pathways/beccs-researchers-per-year" >}}
 
@@ -32,7 +32,7 @@ Quarters show the recent course more finely than years. The striped quarters sti
 
 ## Kind of work
 
-Each work with an abstract is sorted by its main kind: field trial, laboratory experiment, model, assessment, policy study or review. In 2024 to 2026 the largest group is "cost and life-cycle assessment" with 40 % of 397 works.
+Each work with an abstract is sorted by its main kind: field trial, laboratory experiment, model, assessment, policy study or review. In 2024 to 2026 the largest group is "cost and life-cycle assessment" with 41 % of 395 works.
 
 {{< chart "pathways/beccs-kind-of-work" >}}
 
@@ -44,29 +44,29 @@ The strongest evidence on the removal that a work itself reports: measured in th
 
 ## Variants
 
-What the 1,101 works with an abstract are about, by variant of the method.
+What the 1,092 works with an abstract are about, by variant of the method.
 
 | Variant | Works | Share |
 |---|---:|---:|
-| Power and heat | 348 | 32 % |
+| Power and heat | 347 | 32 % |
 | Biofuels | 91 | 8 % |
-| Hydrogen | 66 | 6 % |
+| Hydrogen | 65 | 6 % |
 | Waste to energy | 55 | 5 % |
-| Biogas and biomethane | 42 | 4 % |
+| Biogas and biomethane | 41 | 4 % |
 | Pulp and paper industry | 33 | 3 % |
-| Several variants | 118 | 11 % |
+| Several variants | 116 | 11 % |
 | Other | 32 | 3 % |
-| Not specified | 316 | 29 % |
+| Not specified | 312 | 29 % |
 
 ## Funders
 
-470 of 911 works since 2021 name a funder (52 %). Share of those works that name at least one funder from the region: EU and member states 45 %, United States 20 %, China 16 %, United Kingdom 12 %, Other 28 %. A work with funders from two regions counts for both, so the shares add up to more than 100. The source is the funding acknowledgement as [OpenAlex](https://openalex.org/) records it; it holds no amounts, and a work that names no funder is not necessarily unfunded.
+466 of 894 works since 2021 name a funder (52 %). Share of those works that name at least one funder from the region: EU and member states 45 %, United States 19 %, China 16 %, United Kingdom 12 %, Other 28 %. A work with funders from two regions counts for both, so the shares add up to more than 100. The source is the funding acknowledgement as [OpenAlex](https://openalex.org/) records it; it holds no amounts, and a work that names no funder is not necessarily unfunded.
 
 | Funder | Works |
 |---|---:|
-| European Commission | 62 |
+| European Commission | 61 |
+| U.S. Department of Energy | 54 |
 | National Natural Science Foundation of China | 54 |
-| U.S. Department of Energy | 48 |
 | Energimyndigheten | 41 |
 | Engineering and Physical Sciences Research Council | 25 |
 | Natural Environment Research Council | 19 |

@@ -1,7 +1,7 @@
 ---
 title: "Dilyara Karimova"
 description: "Dilyara Karimova. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 95 by activity, 6610 by citations). 3 publications, h-index n/a, 0 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/dilyara-karimova-a5139726/"
 layout: "researcher"
 pathway: "Biochar"
@@ -20,13 +20,11 @@ robots: "index, follow"
 </script>
 
 <table class="company-facts cd-facts">
-  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 95 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 6610 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Early-career</td></tr>
+  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 95 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 6610 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>n/a</td></tr>
   <tr><th>Citations</th><td>0</td></tr>
   <tr><th>Publications</th><td>3</td></tr>
-  <tr><th>Share of publications on CDR</th><td>100.0%</td></tr>
   <tr><th>Profiles</th><td><a href="https://openalex.org/A5139726363">OpenAlex</a></td></tr>
 </table>
 
@@ -34,11 +32,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant works since 2021, by pathway: Biochar 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Biochar 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Methodology for Ensuring Data Reliability in Assessing the Stability of Carbon-Containing Mineral Composite Obtained via Hydropyrolysis Technology](https://doi.org/10.5281/zenodo.21103025)<br><small>with Vladimir Kitaikin, Tufariello Maria</small> | Biochar | 0 |
+| 2026 | [Methodology for Ensuring Data Reliability in Assessing the Stability of Carbon-Containing Mineral Composite Obtained via Hydropyrolysis Technology](https://openalex.org/W7166863796)<br><small>with Vladimir Kitaikin, Tufariello Maria</small> | Biochar | 0 |
 | 2026 | [Results of the Assessment of Thermodynamically Stable Carbon Sequestration with Persistence of No Less Than 500 Years: Reasonable Assurance and Financial Risk Reduction](https://doi.org/10.5281/zenodo.21595931)<br><small>with Vladimir Kitaykin</small> | Biochar | 0 |
 
 ---

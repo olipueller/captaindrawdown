@@ -1,7 +1,7 @@
 ---
 title: "Davey L. Jones"
-description: "Davey L. Jones, Bangor University, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 98 by activity, 80 by citations; Europe rank 37 by activity, 22 by citations). 1043 publications, h-index 131, 73,346 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:02+00:00
+description: "Davey L. Jones, Bangor University, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 98 by activity, 80 by citations; Europe rank 37 by activity, 22 by citations). 1,043 publications, h-index 131, 73,346 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:20:08+00:00
 url: "/cdr-researcher-census/researchers/davey-l-jones-a5064381/"
 layout: "researcher"
 pathway: "Biochar"
@@ -29,14 +29,11 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>Bangor University</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
   <tr><th>Top lists, Biochar</th><td>worldwide: rank 98 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 80 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 37 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 22 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>131</td></tr>
   <tr><th>Citations</th><td>73,346</td></tr>
-  <tr><th>Publications</th><td>1043</td></tr>
-  <tr><th>Share of publications on CDR</th><td>1.4%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
+  <tr><th>Publications</th><td>1,043</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-1482-4209">ORCID</a> · <a href="https://openalex.org/A5064381910">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: Biochar 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Biochar 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

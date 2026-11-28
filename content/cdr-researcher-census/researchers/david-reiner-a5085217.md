@@ -1,7 +1,7 @@
 ---
 title: "David Reiner"
 description: "David Reiner, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 2022 by activity, 25 by citations; Europe rank 427 by activity, 8 by citations). 271 publications, h-index 42, 11,697 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/david-reiner-a5085217/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -31,13 +31,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Cambridge</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 2022 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 25 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 427 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 8 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 2022 by activity (beyond the list), rank 25 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 427 by activity (beyond the list), rank 8 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>h-index</th><td>42</td></tr>
   <tr><th>Citations</th><td>11,697</td></tr>
   <tr><th>Publications</th><td>271</td></tr>
-  <tr><th>Share of publications on CDR</th><td>4.8%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-2004-8696">ORCID</a> · <a href="https://openalex.org/A5085217342">OpenAlex</a></td></tr>
 </table>
 
@@ -45,7 +42,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-13 CDR-relevant works since 2021, by pathway: CDR in general 8, BECCS 3, DAC 2, Enhanced Weathering 1, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+12 CDR-relevant works since 2021, by pathway: CDR in general 7, BECCS 3, DAC 2, Enhanced Weathering 1, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -59,7 +56,6 @@ robots: "index, follow"
 | 2022 | [Comparing approaches for carbon dioxide removal](https://doi.org/10.1016/j.joule.2022.09.005)<br><small>Joule · with [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/), R. Stuart Haszeldine</small> | CDR in general | 59 |
 | 2022 | [Political and Socio-economic Challenges of Greenhouse Gas Removal Technologies](https://doi.org/10.1039/9781839165245-00390)<br><small>with [Zeynep Clulow](/cdr-researcher-census/researchers/zeynep-clulow-a5091372/)</small> | CDR in general | 4 |
 | 2022 | [Global Distribution of Negative Emissions](https://doi.org/10.1039/9781839165245-00378)<br><small>with Carlos Pozo, [Gonzalo Guillén‐Gosálbez](/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/), [Mai Bui](/cdr-researcher-census/researchers/mai-bui-a5089539/), [Ángel Galán‐Martín](/cdr-researcher-census/researchers/angel-galanmartin-a5067787/), [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/)</small> | CDR in general | 3 |
-| 2022 | [Science Or Morality? The Effects of Frames on Stakeholder Dialogue, a Field Experiment](https://doi.org/10.5465/ambpp.2022.11853abstract)<br><small>Academy of Management Proceedings · with Lucrezia Nava, Celina Scott-Buechler</small> | CDR in general | 0 |
 | 2021 | [Life cycle optimization of BECCS supply chains in the European Union](https://doi.org/10.1016/j.apenergy.2021.117252)<br><small>Applied Energy · with Valentina Negri, Carlos Pozo, [Mathilde Fajardy](/cdr-researcher-census/researchers/mathilde-fajardy-a5027334/), [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/), [Ángel Galán‐Martín](/cdr-researcher-census/researchers/angel-galanmartin-a5067787/), [Gonzalo Guillén‐Gosálbez](/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/)</small> | BECCS | 52 |
 | 2021 | [Europe’s ‘green deal’ and carbon dioxide removal](https://doi.org/10.1038/d41586-020-03643-0)<br><small>Nature · with [Gonzalo Guillén‐Gosálbez](/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/), Ilkka Hannula, [Myles Allen](/cdr-researcher-census/researchers/myles-allen-a5090929/), Tiina Koljonen, Wolfgang Lucht, [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/)</small> | CDR in general | 5 |
 

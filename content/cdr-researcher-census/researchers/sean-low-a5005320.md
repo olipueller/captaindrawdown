@@ -1,7 +1,7 @@
 ---
 title: "Sean Low"
 description: "Sean Low, Aarhus University, Denmark. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 10 by activity, 4 by citations; Europe rank 8 by activity, 3 by citations), Ocean CDR (worldwide rank 821 by activity, 90 by citations; Europe rank 315 by activity, 38 by citations). 77 publications, h-index 25, 2,028 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/sean-low-a5005320/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -31,13 +31,10 @@ robots: "index, follow"
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
   <tr><th>Top lists, CDR in general</th><td>worldwide: rank 10 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 4 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 8 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 3 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 821 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 90 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 315 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 38 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 821 by activity (beyond the list), rank 90 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 315 by activity (beyond the list), rank 38 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>h-index</th><td>25</td></tr>
   <tr><th>Citations</th><td>2,028</td></tr>
   <tr><th>Publications</th><td>77</td></tr>
-  <tr><th>Share of publications on CDR</th><td>32.5%</td></tr>
-  <tr><th>Trajectory</th><td>Declining</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-3654-5964">ORCID</a> · <a href="https://openalex.org/A5005320428">OpenAlex</a></td></tr>
 </table>
 
@@ -45,7 +42,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-25 CDR-relevant works since 2021, by pathway: CDR in general 22, Ocean CDR 2, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+25 CDR-relevant works since 2021, by pathway: CDR in general 22, Ocean CDR 2, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

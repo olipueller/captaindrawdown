@@ -1,7 +1,7 @@
 ---
 title: "Sebastian Ehrling"
 description: "Sebastian Ehrling, 3P Instruments. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 5233 by activity, 62 by citations). 78 publications, h-index 25, 2,224 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/sebastian-ehrling-a5015502/"
 layout: "researcher"
 pathway: "DAC"
@@ -29,13 +29,10 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>3P Instruments</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 5233 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 62 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 5233 by activity (beyond the list), rank 62 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>h-index</th><td>25</td></tr>
   <tr><th>Citations</th><td>2,224</td></tr>
   <tr><th>Publications</th><td>78</td></tr>
-  <tr><th>Share of publications on CDR</th><td>1.3%</td></tr>
-  <tr><th>Trajectory</th><td>Exiting</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-0949-4572">ORCID</a> · <a href="https://openalex.org/A5015502482">OpenAlex</a></td></tr>
 </table>
 
@@ -43,11 +40,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-1 CDR-relevant works since 2021, by pathway: DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant work since 2021, by pathway: DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2024 | [Carbon dioxide capture from open air using covalent organic frameworks](https://doi.org/10.1038/s41586-024-08080-x)<br><small>with [Zihui Zhou](/cdr-researcher-census/researchers/zihui-zhou-a5066774/), [Ali H. Alawadhi](/cdr-researcher-census/researchers/ali-h-alawadhi-a5032842/), [Chuanshuai Li](/cdr-researcher-census/researchers/chuanshuai-li-a5003277/), [H. Zhang](/cdr-researcher-census/researchers/h-zhang-a5004893/), [Haozhe Li](/cdr-researcher-census/researchers/haozhe-li-a5013634/), [Joachim Sauer](/cdr-researcher-census/researchers/joachim-sauer-a5079038/) and 8 more</small> | DAC | 576 |
+| 2024 | [Carbon dioxide capture from open air using covalent organic frameworks](https://doi.org/10.1038/s41586-024-08080-x)<br><small>with [Zihui Zhou](/cdr-researcher-census/researchers/zihui-zhou-a5066774/), [Ali H. Alawadhi](/cdr-researcher-census/researchers/ali-h-alawadhi-a5032842/), [Chuanshuai Li](/cdr-researcher-census/researchers/chuanshuai-li-a5003277/), [H. Zhang](/cdr-researcher-census/researchers/h-zhang-a5004893/), [Haozhe Li](/cdr-researcher-census/researchers/haozhe-li-a5101457/), [Joachim Sauer](/cdr-researcher-census/researchers/joachim-sauer-a5079038/) and 8 more</small> | DAC | 576 |
 
 ---
 

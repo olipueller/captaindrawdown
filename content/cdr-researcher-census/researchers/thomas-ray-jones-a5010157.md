@@ -1,7 +1,7 @@
 ---
 title: "Thomas Ray Jones"
 description: "Thomas Ray Jones, University of Queensland, Australia. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 4 by activity, 83 by citations). 34 publications, h-index 8, 172 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/thomas-ray-jones-a5010157/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
   <tr><th>Top lists, Mineralization</th><td>worldwide: rank 4 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 83 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>8</td></tr>
   <tr><th>Citations</th><td>172</td></tr>
   <tr><th>Publications</th><td>34</td></tr>
-  <tr><th>Share of publications on CDR</th><td>29.4%</td></tr>
-  <tr><th>Trajectory</th><td>Declining</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-2275-7659">ORCID</a> · <a href="https://openalex.org/A5010157285">OpenAlex</a></td></tr>
 </table>
 
@@ -44,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant works since 2021, by pathway: Mineralization 9, Ocean CDR 1, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: Mineralization 9, Ocean CDR 1, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Thrombolites as a potential nature-based solution for carbon dioxide removal](https://doi.org/10.1016/j.ccst.2026.100651)<br><small>with [Veena Nagaraj](/cdr-researcher-census/researchers/veena-nagaraj-a5024487/), Anna H. Kaksonen, Daniel Gorman, David Renshaw, F. Hafna Ahmed, Heng Taing and 10 more</small> | Mineralization; Ocean CDR | 1 |
+| 2026 | [Thrombolites as a potential nature-based solution for carbon dioxide removal](https://doi.org/10.1016/j.ccst.2026.100651)<br><small>with [Veena Nagaraj](/cdr-researcher-census/researchers/veena-nagaraj-a5024487/), Anna H. Kaksonen, Daniel Gorman, David Renshaw, F. Hafna Ahmed, Heng Taing and 8 more</small> | Mineralization; Ocean CDR | 1 |
 | 2026 | [Dry CO2 exposure of rock flours: Implications for enhanced rock weathering in moisture limited environments?](https://doi.org/10.1016/j.ccst.2026.100708)<br><small>with Anicia Henne, Bobby Pejcic, Nicholas D. Owen, Anton Wasson</small> | Enhanced Weathering | 0 |
 | 2024 | [Migration of transition metals and potential for carbon mineralization during acid leaching of processed kimberlite from Venetia diamond mine, South Africa](https://doi.org/10.1016/j.apgeochem.2024.105986)<br><small>with [Baolin Wang](/cdr-researcher-census/researchers/baolin-wang-a5100648/), Daniel S. Alessi, David Paterson, [Gordon Southam](/cdr-researcher-census/researchers/gordon-southam-a5051582/), [Jessica Hamilton](/cdr-researcher-census/researchers/jessica-hamilton-a5017012/), Konstantin von Gunten and 3 more</small> | Mineralization | 21 |
 | 2024 | [Microbe-mineral interactions within kimberlitic fine residue deposits: impacts on mineral carbonation](https://doi.org/10.3389/fclim.2024.1345085)<br><small>Frontiers in Climate · with Alan Levett, Andrew Langendam, Andrew Vietti, Benjamin Ryan, Guilherme da Silva, [Jordan Poitras](/cdr-researcher-census/researchers/jordan-poitras-a5064831/) and 2 more</small> | Mineralization | 2 |

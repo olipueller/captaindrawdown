@@ -1,7 +1,7 @@
 ---
 title: "Nico Bauer"
 description: "Nico Bauer, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 41 by activity, 32 by citations; Europe rank 30 by activity, 26 by citations). 194 publications, h-index 58, 21,153 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:02+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/nico-bauer-a5055801/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
   <tr><th>Top lists, CDR in general</th><td>worldwide: rank 41 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 32 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 30 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 26 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>58</td></tr>
   <tr><th>Citations</th><td>21,153</td></tr>
   <tr><th>Publications</th><td>194</td></tr>
-  <tr><th>Share of publications on CDR</th><td>6.2%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-0211-4162">ORCID</a> · <a href="https://openalex.org/A5055801778">OpenAlex</a></td></tr>
 </table>
 
@@ -44,13 +41,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: CDR in general 7, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: CDR in general 6, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Assessing Earth system responses in mitigation scenarios with activity-driven simulation of carbon dioxide removal](https://doi.org/10.5194/esd-17-1341-2026)<br><small>with [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), Daniele Peano, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/), [Helene Muri](/cdr-researcher-census/researchers/helene-muri-a5010735/), [Julia Pongratz](/cdr-researcher-census/researchers/julia-pongratz-a5054849/), Lars Nieradzik and 11 more</small> | CDR in general | 3 |
 | 2025 | [Separating CO2 emission from removal targets comes with limited cost impacts](https://doi.org/10.1038/s41467-025-60606-7)<br><small>Nature Communications · with [Anne Merfort](/cdr-researcher-census/researchers/anne-merfort-a5022363/), [Elmar Kriegler](/cdr-researcher-census/researchers/elmar-kriegler-a5023849/), Gabriel Medeiros Abrahão, Gunnar Luderer, [Jessica Strefler](/cdr-researcher-census/researchers/jessica-strefler-a5056511/), [Leon Merfort](/cdr-researcher-census/researchers/leon-merfort-a5010129/) and 2 more</small> | CDR in general | 26 |
-| 2025 | [Deliverable D1.2 from the EU Horizon Project RESCUE - Report on CDR portfolio climate neutrality scenarios with and without overshoot including sensitivity analysis, gridding and extensions](https://doi.org/10.5281/zenodo.23182158)<br><small>with [Leon Merfort](/cdr-researcher-census/researchers/leon-merfort-a5010129/), Jan Philipp Dietrich, [Katsumasa Tanaka](/cdr-researcher-census/researchers/katsumasa-tanaka-a5033739/), Marco Zecchetto, P. Sauer, Weiwei Xiong and 1 more</small> | CDR in general | 2 |
 | 2025 | [Emulating an Integrated Assessment Model to Project Long-Term Emissions and Carbon Dioxide Removal Pathways to 2300](https://doi.org/10.5281/zenodo.23187501)<br><small>with [Katsumasa Tanaka](/cdr-researcher-census/researchers/katsumasa-tanaka-a5033739/), [Leon Merfort](/cdr-researcher-census/researchers/leon-merfort-a5010129/), Weiwei Xiong</small> | CDR in general | 1 |
 | 2023 | [Exploring risks and benefits of overshooting a 1.5 °C carbon budget over space and time](https://doi.org/10.1088/1748-9326/accd83)<br><small>Environmental Research Letters · with David Keller, Franziska Piontek, [Jessica Strefler](/cdr-researcher-census/researchers/jessica-strefler-a5056511/), Julius Garbe, Kirsten Thonicke, Kristine Karstens and 5 more</small> | CDR in general | 37 |
 | 2021 | [Carbon dioxide removal technologies are not born equal](https://doi.org/10.1088/1748-9326/ac0a11)<br><small>Environmental Research Letters · with [Jessica Strefler](/cdr-researcher-census/researchers/jessica-strefler-a5056511/), [Alexander Popp](/cdr-researcher-census/researchers/alexander-popp-a5088947/), David Klein, [Florian Humpenöder](/cdr-researcher-census/researchers/florian-humpenoder-a5060104/), [Elmar Kriegler](/cdr-researcher-census/researchers/elmar-kriegler-a5023849/)</small> | CDR in general | 161 |

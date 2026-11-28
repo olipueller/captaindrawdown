@@ -1,7 +1,7 @@
 ---
 title: "Marco Mazzotti"
 description: "Marco Mazzotti, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 123 by activity, 1 by citations; Europe rank 83 by activity, 1 by citations), DAC (worldwide rank 10 by activity, 18 by citations; Europe rank 4 by activity, 4 by citations), Mineralization (worldwide rank 1353 by activity, 32 by citations; Europe rank 258 by activity, 13 by citations), CDR in general (worldwide rank 151 by activity, 20 by citations; Europe rank 101 by activity, 17 by citations). 657 publications, h-index 89, 31,177 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:02+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/marco-mazzotti-a5038211/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,16 +30,13 @@ robots: "index, follow"
   <tr><th>Institution</th><td>ETH Zurich</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 123 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 1 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 83 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 1 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 123 by activity (beyond the list), rank 1 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 83 by activity (beyond the list), rank 1 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Top lists, DAC</th><td>worldwide: rank 10 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 18 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 4 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 4 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1353 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 32 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 258 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 13 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 151 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 20 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 101 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 17 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1353 by activity (beyond the list), rank 32 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 258 by activity (beyond the list), rank 13 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 151 by activity (beyond the list), rank 20 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 101 by activity (beyond the list), rank 17 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>h-index</th><td>89</td></tr>
   <tr><th>Citations</th><td>31,177</td></tr>
   <tr><th>Publications</th><td>657</td></tr>
-  <tr><th>Share of publications on CDR</th><td>5.0%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-4948-6705">ORCID</a> · <a href="https://openalex.org/A5038211904">OpenAlex</a></td></tr>
 </table>
 
@@ -47,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-22 CDR-relevant works since 2021, by pathway: DAC 13, BECCS 7, CDR in general 3, Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+22 CDR-relevant works since 2021, by pathway: DAC 13, BECCS 7, CDR in general 3, Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

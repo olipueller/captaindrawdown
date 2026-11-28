@@ -1,7 +1,7 @@
 ---
 title: "Pacharapol Nokpho"
 description: "Pacharapol Nokpho, Chulalongkorn University, Thailand. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 85 by activity, 633 by citations). 11 publications, h-index 6, 87 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/pacharapol-nokpho-a5076032/"
 layout: "researcher"
 pathway: "DAC"
@@ -27,13 +27,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Chulalongkorn University</td></tr>
   <tr><th>Country</th><td>Thailand</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 85 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 633 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 85 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 633 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>6</td></tr>
   <tr><th>Citations</th><td>87</td></tr>
   <tr><th>Publications</th><td>11</td></tr>
-  <tr><th>Share of publications on CDR</th><td>72.7%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://openalex.org/A5076032169">OpenAlex</a></td></tr>
 </table>
 
@@ -41,12 +38,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: DAC 8. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: DAC 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [A Study of CO <sub>2</sub> Adsorption of MEA-Modified Zeolite 13X and K <sub>2</sub> CO <sub>3</sub> -Impregnated Alumina for Direct Air Capture](https://doi.org/10.1021/acsomega.6c02131)<br><small>with Wiphawi Jansuda, [Benjapon Chalermsinsuwan](/cdr-researcher-census/researchers/benjapon-chalermsinsuwan-a5090351/), Kanchana Phianchana, Pranut Potiyaraj, Lapyote Prasittisopin</small> | DAC | 3 |
-| 2026 | [A Study of CO<sub>2</sub> Adsorption of MEA-ModifiedZeolite 13X and K<sub>2</sub>CO<sub>3</sub>‑Impregnated Aluminafor Direct Air Capture](https://openalex.org/W7164578247)<br><small>with Wiphawi Jansuda, [Benjapon Chalermsinsuwan](/cdr-researcher-census/researchers/benjapon-chalermsinsuwan-a5090351/), Kanchana Phianchana, Pranut Potiyaraj, Lapyote Prasittisopin</small> | DAC | 0 |
 | 2026 | [Dry deep eutectic solvent (dry DES): silica-DES hybrid sorbents for direct air capture via rapid and scalable synthesis](https://doi.org/10.1016/j.molliq.2026.129748)<br><small>with Chomponoot Suppaso, Apichat Imyim, Apisara Somteds, [Benjapon Chalermsinsuwan](/cdr-researcher-census/researchers/benjapon-chalermsinsuwan-a5090351/), Jerald T. Villarmino, Kanchana Phianchana and 5 more</small> | DAC | 0 |
 | 2026 | [Cycle-stabilized amine-functionalized Zeolite 13X pellets for humid direct air CO2 capture](https://doi.org/10.1016/j.seppur.2026.140369)<br><small>with Kanchana Phianchana, Xinyi Wang, [Benjapon Chalermsinsuwan](/cdr-researcher-census/researchers/benjapon-chalermsinsuwan-a5090351/)</small> | DAC | 0 |
 | 2025 | [Investigation of microwave-assisted regeneration of zeolite 13X for efficient direct air CO2 capture: a comparison with conventional heating method](https://doi.org/10.1038/s41598-025-02074-z)<br><small>Scientific Reports · with Paka-on Amornsin, Pornpote Piumsomboon, Xiaolin Wang, [Benjapon Chalermsinsuwan](/cdr-researcher-census/researchers/benjapon-chalermsinsuwan-a5090351/)</small> | DAC | 39 |

@@ -1,7 +1,7 @@
 ---
 title: "Adam V. Subhas"
 description: "Adam V. Subhas, Woods Hole Oceanographic Institution, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 10 by activity, 99 by citations). 111 publications, h-index 20, 1,601 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/adam-v-subhas-a5048374/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
   <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 10 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 99 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>20</td></tr>
   <tr><th>Citations</th><td>1,601</td></tr>
   <tr><th>Publications</th><td>111</td></tr>
-  <tr><th>Share of publications on CDR</th><td>18.0%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-7688-6624">ORCID</a> · <a href="https://openalex.org/A5048374257">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-13 CDR-relevant works since 2021, by pathway: Ocean CDR 13. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+13 CDR-relevant works since 2021, by pathway: Ocean CDR 13. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -52,7 +49,7 @@ robots: "index, follow"
 | 2026 | [The Ecological Activity Index tool for mapping potential ecosystem exposure to ocean alkalinity enhancement](https://doi.org/10.1038/s44458-026-00123-w)<br><small>with [Lukas Marx](/cdr-researcher-census/researchers/lukas-marx-a5002822/), [Anna P. M. Michel](/cdr-researcher-census/researchers/anna-p-m-michel-a5024026/), Christopher M. Murray, [Daniel C. McCorkle](/cdr-researcher-census/researchers/daniel-c-mccorkle-a5110912/), Heather H. Kim, [Hyewon Kim](/cdr-researcher-census/researchers/hyewon-kim-a5100600/) and 4 more</small> | Ocean CDR | 6 |
 | 2026 | [The effects of elevated seawater pH and total alkalinity following dosing of sodium hydroxide in <i>Calanus finmarchicus</i>](https://doi.org/10.1093/icesjms/fsag057)<br><small>with Christopher M. Murray, [Anna P. M. Michel](/cdr-researcher-census/researchers/anna-p-m-michel-a5024026/), [Daniel C. McCorkle](/cdr-researcher-census/researchers/daniel-c-mccorkle-a5110912/), [Hyewon Kim](/cdr-researcher-census/researchers/hyewon-kim-a5100600/), [Jennie E. Rheuban](/cdr-researcher-census/researchers/jennie-e-rheuban-a5040595/), Ke Chen and 3 more</small> | Ocean CDR | 3 |
 | 2026 | [Impact on oysters in first-of-its-kind field trial of marine Enhanced Rock Weathering (mERW) with olivine as carbon dioxide removal (CDR) strategy](https://doi.org/10.3389/fclim.2026.1851765)<br><small>with [Emilia Jankowska](/cdr-researcher-census/researchers/emilia-jankowska-a5055160/), Bonnie X. Chang, Brian P Jackson, Chloe Leach, Christopher J. Gobler, [Devon B. Cole](/cdr-researcher-census/researchers/devon-b-cole-a5006623/) and 6 more</small> | Ocean CDR | 3 |
-| 2026 | [Monitoring, reporting, and verification of marine carbon dioxide removal: Exploring scientific consensus and divergences across continents](https://doi.org/10.1525/elementa.2025.00113)<br><small>with Linn J. Hoffmann, Abbie Akinyi Allela, Abubakari Munna, Adrienne Sutton, Alicia Karspeck and 77 more</small> | Ocean CDR | 2 |
+| 2026 | [Monitoring, reporting, and verification of marine carbon dioxide removal: Exploring scientific consensus and divergences across continents](https://doi.org/10.1525/elementa.2025.00113)<br><small>with Linn J. Hoffmann, Abbie Akinyi Allela, Abubakari Munna, Adrienne Sutton, Alicia Karspeck, Andréa da Consolação de Oliveira Carvalho and 76 more</small> | Ocean CDR | 2 |
 | 2026 | [Field notes on public communication and engagement for the LOC-NESS Ocean Alkalinity Enhancement field trial](https://doi.org/10.1093/icesjms/fsag114)<br><small>with [Anna P. M. Michel](/cdr-researcher-census/researchers/anna-p-m-michel-a5024026/), Chloe L. Dean, Christopher S. Murray, [Daniel C. McCorkle](/cdr-researcher-census/researchers/daniel-c-mccorkle-a5110912/), Elizabeth Martin, [Hyewon Kim](/cdr-researcher-census/researchers/hyewon-kim-a5100600/) and 15 more</small> | Ocean CDR | 0 |
 | 2025 | [Mineral formation during shipboard ocean alkalinity enhancement experiments in the North Atlantic](https://doi.org/10.5194/bg-22-7149-2025)<br><small>Biogeosciences · with Mohammed S. Hashim, Chloe L. Dean, [Daniel C. McCorkle](/cdr-researcher-census/researchers/daniel-c-mccorkle-a5110912/), Emily Burdige, Frieder Klein, [Lukas Marx](/cdr-researcher-census/researchers/lukas-marx-a5002822/) and 1 more</small> | Ocean CDR | 19 |
 | 2025 | [Site selection for ocean alkalinity enhancement informed by passive tracer simulations](https://doi.org/10.1038/s43247-025-02480-1)<br><small>Communications Earth & Environment · with Yiming Guo, [Anna P. M. Michel](/cdr-researcher-census/researchers/anna-p-m-michel-a5024026/), [Daniel C. McCorkle](/cdr-researcher-census/researchers/daniel-c-mccorkle-a5110912/), [Jennie E. Rheuban](/cdr-researcher-census/researchers/jennie-e-rheuban-a5040595/), Ke Chen, [Zhaohui Aleck Wang](/cdr-researcher-census/researchers/zhaohui-aleck-wang-a5031746/) and 1 more</small> | Ocean CDR | 18 |

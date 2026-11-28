@@ -1,7 +1,7 @@
 ---
 title: "Claudia Kammann"
 description: "Claudia Kammann, Hochschule Geisenheim University, Germany. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 7 by activity, 7 by citations; Europe rank 6 by activity, 3 by citations), Enhanced Weathering (worldwide rank 98 by activity, 616 by citations). 188 publications, h-index 56, 16,379 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/claudia-kammann-a5061014/"
 layout: "researcher"
 pathway: "Biochar"
@@ -29,15 +29,12 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>Hochschule Geisenheim University</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
-  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
   <tr><th>Top lists, Biochar</th><td>worldwide: rank 7 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 7 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 6 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 3 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 98 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 616 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 98 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 616 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>56</td></tr>
   <tr><th>Citations</th><td>16,379</td></tr>
   <tr><th>Publications</th><td>188</td></tr>
-  <tr><th>Share of publications on CDR</th><td>8.5%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-7477-1279">ORCID</a> · <a href="https://openalex.org/A5061014244">OpenAlex</a></td></tr>
 </table>
 
@@ -45,7 +42,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-13 CDR-relevant works since 2021, by pathway: Biochar 12, Enhanced Weathering 4, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+13 CDR-relevant works since 2021, by pathway: Biochar 12, Enhanced Weathering 4, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

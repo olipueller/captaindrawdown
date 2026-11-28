@@ -1,7 +1,7 @@
 ---
 title: "Vassilis Daioglou"
 description: "Vassilis Daioglou, Netherlands Environmental Assessment Agency, Netherlands. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 127 by activity, 49 by citations; Europe rank 87 by activity, 27 by citations). 171 publications, h-index 48, 11,016 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/vassilis-daioglou-a5020000/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Netherlands Environmental Assessment Agency</td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 127 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 49 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 87 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 27 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 127 by activity (beyond the list), rank 49 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 87 by activity (beyond the list), rank 27 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>h-index</th><td>48</td></tr>
   <tr><th>Citations</th><td>11,016</td></tr>
   <tr><th>Publications</th><td>171</td></tr>
-  <tr><th>Share of publications on CDR</th><td>5.3%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-6028-352X">ORCID</a> · <a href="https://openalex.org/A5020000077">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: BECCS 4, CDR in general 2, Biochar 1, Enhanced Weathering 1, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: BECCS 4, CDR in general 2, Biochar 1, Enhanced Weathering 1, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -54,7 +51,7 @@ robots: "index, follow"
 | 2026 | [Carbon dioxide removal deployment and sustainability assessment in the low emission scenarios for CMIP7](https://doi.org/10.5281/zenodo.23210746)<br><small>preprint · with Osamu Nishiura, [Alexander Popp](/cdr-researcher-census/researchers/alexander-popp-a5088947/), [Anne Merfort](/cdr-researcher-census/researchers/anne-merfort-a5022363/), [Candelaria Bergero](/cdr-researcher-census/researchers/candelaria-bergero-a5081360/), Christoph Bertram, Cindy G. Azuero-Pedraza and 42 more</small> | CDR in general | 0 |
 | 2024 | [Reducing sectoral hard-to-abate emissions to limit reliance on carbon dioxide removal](https://doi.org/10.1038/s41558-024-02025-y)<br><small>Nature Climate Change · with Oreane Y. Edelenbosch, Andries F. Hof, Elke Stehfest, Harmen Sytze de Boer, Hsing-Hsuan Chen, [Isabela Schmidt Tagomori](/cdr-researcher-census/researchers/isabela-schmidt-tagomori-a5004479/) and 9 more</small> | BECCS | 155 |
 | 2022 | [Environmental trade-offs of direct air capture technologies in climate change mitigation toward 2100](https://doi.org/10.1038/s41467-022-31146-1)<br><small>Nature Communications · with Yang Qiu, [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/), Harmen Sytze de Boer, [Jennifer Wilcox](/cdr-researcher-census/researchers/jennifer-wilcox-a5062642/), Mathijs Harmsen, [Noah McQueen](/cdr-researcher-census/researchers/noah-mcqueen-a5036880/) and 2 more</small> | DAC | 195 |
-| 2022 | [<scp>BLOEM</scp>: A spatially explicit model of bioenergy and carbon capture and storage, applied to Brazil](https://doi.org/10.1111/gcbb.13008)<br><small>GCB Bioenergy · with [Isabela Schmidt Tagomori](/cdr-researcher-census/researchers/isabela-schmidt-tagomori-a5004479/), [Detlef P. van Vuuren](/cdr-researcher-census/researchers/detlef-p-van-vuuren-a5082748/), Gerd Brantes Angelkorte, [Pedro Rochedo](/cdr-researcher-census/researchers/pedro-rochedo-a5013873/), Roberto Schaeffer, Alexandre Szklo</small> | BECCS | 14 |
+| 2022 | [BLOEM: A spatially explicit model of bioenergy and carbon capture and storage, applied to Brazil](https://doi.org/10.1111/gcbb.13008)<br><small>GCB Bioenergy · with [Isabela Schmidt Tagomori](/cdr-researcher-census/researchers/isabela-schmidt-tagomori-a5004479/), [Detlef P. van Vuuren](/cdr-researcher-census/researchers/detlef-p-van-vuuren-a5082748/), Gerd Brantes Angelkorte, [Pedro Rochedo](/cdr-researcher-census/researchers/pedro-rochedo-a5013873/), Roberto Schaeffer, Alexandre Szklo</small> | BECCS | 14 |
 | 2021 | [Global implications of crop‐based bioenergy with carbon capture and storage for terrestrial vertebrate biodiversity](https://doi.org/10.1111/gcbb.12911)<br><small>GCB Bioenergy · with Steef V. Hanssen, [Detlef P. van Vuuren](/cdr-researcher-census/researchers/detlef-p-van-vuuren-a5082748/), Mirza Čengić, Zoran J. N. Steinmann, Mark A. J. Huijbregts</small> | BECCS | 65 |
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Xianxian Zhang"
-description: "Xianxian Zhang, Shenyang Pharmaceutical University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 64 by activity, 965 by citations). 133 publications, h-index 22, 1,770 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+description: "Xianxian Zhang, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 64 by activity, 965 by citations). 133 publications, h-index 22, 1,770 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/xianxian-zhang-a5082681/"
 layout: "researcher"
 pathway: "Biochar"
@@ -15,10 +15,6 @@ robots: "index, follow"
   "@type": "Person",
   "name": "Xianxian Zhang",
   "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/xianxian-zhang-a5082681/",
-  "affiliation": {
-    "@type": "Organization",
-    "name": "Shenyang Pharmaceutical University"
-  },
   "sameAs": [
     "https://orcid.org/0000-0003-1238-1341",
     "https://openalex.org/A5082681724"
@@ -27,16 +23,12 @@ robots: "index, follow"
 </script>
 
 <table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Shenyang Pharmaceutical University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
-  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 64 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 965 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 64 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 965 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>22</td></tr>
   <tr><th>Citations</th><td>1,770</td></tr>
   <tr><th>Publications</th><td>133</td></tr>
-  <tr><th>Share of publications on CDR</th><td>5.3%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-1238-1341">ORCID</a> · <a href="https://openalex.org/A5082681724">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +36,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: Biochar 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Biochar 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

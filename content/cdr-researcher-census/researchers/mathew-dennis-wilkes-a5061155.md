@@ -1,7 +1,7 @@
 ---
 title: "Mathew Dennis Wilkes"
 description: "Mathew Dennis Wilkes, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 26 by activity, 864 by citations; Europe rank 19 by activity, 413 by citations). 24 publications, h-index 7, 248 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/mathew-dennis-wilkes-a5061155/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Sheffield</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 26 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 864 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 19 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 413 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 26 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 864 by citations (beyond the list); Europe: rank 19 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 413 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>7</td></tr>
   <tr><th>Citations</th><td>248</td></tr>
   <tr><th>Publications</th><td>24</td></tr>
-  <tr><th>Share of publications on CDR</th><td>25.0%</td></tr>
-  <tr><th>Trajectory</th><td>Declining</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-0842-787X">ORCID</a> · <a href="https://openalex.org/A5061155876">OpenAlex</a></td></tr>
 </table>
 
@@ -44,15 +41,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: BECCS 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: BECCS 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Influence of CDR Price and Economies of Scale for Biohydrogen Production](https://doi.org/10.5071/34theubce2026-5bv.6.1)<br><small>with M.D. Wilkes, J. Gower, S. Brown, [Solomon Brown](/cdr-researcher-census/researchers/solomon-brown-a5048780/)</small> | BECCS | 0 |
 | 2024 | [Blending biomass fuels for next-generation Power-BECCS plants](https://doi.org/10.1016/j.enconman.2024.119287)<br><small>Energy Conversion and Management · with Erik Resendiz-Mora, [Solomon Brown](/cdr-researcher-census/researchers/solomon-brown-a5048780/)</small> | BECCS | 13 |
 | 2024 | [Process simulation of BECCS-to-X: Investigating the potential of Hydrogen and Sustainable Aviation Fuel Production](https://doi.org/10.1016/b978-0-443-28824-1.50355-0)<br><small>Computer-aided chemical engineering/Computer aided chemical engineering · with [Solomon Brown](/cdr-researcher-census/researchers/solomon-brown-a5048780/)</small> | BECCS | 1 |
-| 2024 | [Decarbonizing the Lime &amp;amp; Cement Industry Using BECCS: a Mini-Review](http://doi.org/10.2139/ssrn.5016506)<br><small>SSRN Electronic Journal · with [Solomon Brown](/cdr-researcher-census/researchers/solomon-brown-a5048780/)</small> | BECCS | 1 |
-| 2024 | [Techno-Economic Comparison of BECCS-to-X Pathways: Co-Production of Power and Low-carbon Fuels](http://dx.doi.org/10.2139/ssrn.5016498)<br><small>SSRN Electronic Journal · with J. E. Gower, [Solomon Brown](/cdr-researcher-census/researchers/solomon-brown-a5048780/)</small> | BECCS | 0 |
+| 2024 | [Decarbonizing the Lime &amp; Cement Industry Using BECCS: a Mini-Review](https://doi.org/10.2139/ssrn.5016506)<br><small>SSRN Electronic Journal (repository) · with [Solomon Brown](/cdr-researcher-census/researchers/solomon-brown-a5048780/)</small> | BECCS | 1 |
+| 2024 | [Techno-Economic Comparison of BECCS-to-X Pathways: Co-Production of Power and Low-carbon Fuels](https://doi.org/10.2139/ssrn.5016498)<br><small>SSRN Electronic Journal (repository) · with J. E. Gower, [Solomon Brown](/cdr-researcher-census/researchers/solomon-brown-a5048780/)</small> | BECCS | 0 |
 | 2023 | [Bioenergy with carbon capture and storage (BECCS) – power generation coupled with hydrogen production](https://doi.org/10.1016/b978-0-443-15274-0.50461-3)<br><small>Computer-aided chemical engineering/Computer aided chemical engineering · with Oludayo Asuni, [Solomon Brown](/cdr-researcher-census/researchers/solomon-brown-a5048780/)</small> | BECCS | 4 |
 
 ---

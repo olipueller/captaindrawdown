@@ -1,7 +1,7 @@
 ---
 title: "Miles A. Sakwa‐Novak"
 description: "Miles A. Sakwa‐Novak, Global Thermostat (United States), United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 73 by activity, 87 by citations). 36 publications, h-index 24, 2,325 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/miles-a-sakwanovak-a5020907/"
 layout: "researcher"
 pathway: "DAC"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
   <tr><th>Top lists, DAC</th><td>worldwide: rank 73 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 87 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>24</td></tr>
   <tr><th>Citations</th><td>2,325</td></tr>
   <tr><th>Publications</th><td>36</td></tr>
-  <tr><th>Share of publications on CDR</th><td>33.3%</td></tr>
-  <tr><th>Trajectory</th><td>Declining</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-9071-5269">ORCID</a> · <a href="https://openalex.org/A5020907141">OpenAlex</a></td></tr>
 </table>
 
@@ -44,12 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant works since 2021, by pathway: DAC 9. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: DAC 8. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Understanding and mitigating degradation in amine-based sorbents for CO2 direct air capture](https://doi.org/10.1016/j.chempr.2026.102958)<br><small>Chem · with Anthony J. Varni, Amitesh Maiti, [Carsten Sievers](/cdr-researcher-census/researchers/carsten-sievers-a5088976/), [Christopher W. Jones](/cdr-researcher-census/researchers/christopher-w-jones-a5052807/), [Elwin Hunter‐Sellars](/cdr-researcher-census/researchers/elwin-huntersellars-a5057320/), G. Michael Carroll and 10 more</small> | DAC | 27 |
-| 2026 | [Microalgae Commodities Production with a Direct Air Capture Process (Final Technical Report)](https://doi.org/10.2172/3363409)<br><small>with Office of Energy Technology (E-Tech). Alternative Fuels and Feedstocks Office USDOE Office of Critical Minerals and Energy Innovation (CMEI), Aubrey K. Davis, Braden Crowe, Brianna Atherton, Casper Pratt, Charles O'Kelly and 14 more</small> | DAC | 0 |
 | 2025 | [Evaluating Autoxidation Radical Scavengers and Additives to Enhance Aminopolymer Sorbent Stability](https://doi.org/10.1021/acs.energyfuels.5c04042)<br><small>Energy & Fuels · with Yoseph A. Guta, [Carsten Sievers](/cdr-researcher-census/researchers/carsten-sievers-a5088976/), Jiaqi Zhang, Paco Tang, [Sichi Li](/cdr-researcher-census/researchers/sichi-li-a5001581/), [Simon H. Pang](/cdr-researcher-census/researchers/simon-h-pang-a5037709/) and 1 more</small> | DAC | 11 |
 | 2024 | [Glycidyl Ether-Functionalized Poly(ethylenimine)-Impregnated Sorbents for CO<sub>2</sub> Capture from Ultradilute Sources](https://doi.org/10.1021/acsapm.4c01454)<br><small>ACS Applied Polymer Materials · with Shaikh Samser, Stephanie A. Didas, [Christopher W. Jones](/cdr-researcher-census/researchers/christopher-w-jones-a5052807/)</small> | DAC | 20 |
 | 2024 | [Oxidation of Supported Amines for CO <sub>2</sub> Direct Air Capture: Assessing Impact on Physical Properties and Mobility via NMR Relaxometry](https://doi.org/10.1002/macp.202400023)<br><small>Macromolecular Chemistry and Physics · with [Elwin Hunter‐Sellars](/cdr-researcher-census/researchers/elwin-huntersellars-a5057320/), Anthony J. Varni, Hannah V. Eshelman, Julia D. Kerr, Maxwell A. T. Marple, Zoe A. Pollard and 1 more</small> | DAC | 16 |

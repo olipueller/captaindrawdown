@@ -1,7 +1,7 @@
 ---
 title: "Jens Leifeld"
 description: "Jens Leifeld, Agroscope, Switzerland. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 18 by activity, 30 by citations; Europe rank 11 by activity, 10 by citations). 344 publications, h-index 71, 19,667 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:02+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/jens-leifeld-a5078135/"
 layout: "researcher"
 pathway: "Biochar"
@@ -29,14 +29,11 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>Agroscope</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
-  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
   <tr><th>Top lists, Biochar</th><td>worldwide: rank 18 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 30 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 11 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 10 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>71</td></tr>
   <tr><th>Citations</th><td>19,667</td></tr>
   <tr><th>Publications</th><td>344</td></tr>
-  <tr><th>Share of publications on CDR</th><td>6.4%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-7245-9852">ORCID</a> · <a href="https://openalex.org/A5078135225">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-12 CDR-relevant works since 2021, by pathway: Biochar 12. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+12 CDR-relevant works since 2021, by pathway: Biochar 12. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -52,7 +49,7 @@ robots: "index, follow"
 | 2026 | [Recovery and composition of biochar after feeding to cattle](https://doi.org/10.1007/s42773-025-00507-6)<br><small>Biochar · with Iva Walz, Marie T. Dittmann</small> | Biochar | 2 |
 | 2026 | [Biochar-treated cropland fields show variable soil organic carbon response but low nitrogen demand for carbon sequestration](https://doi.org/10.3389/fsoil.2026.1991383)<br><small>with Dilani Rathnayake</small> | Biochar | 0 |
 | 2025 | [Biochar Permanence—A Policy Commentary](https://doi.org/10.1111/gcbb.70092)<br><small>GCB Bioenergy · with [Hans‐Peter Schmidt](/cdr-researcher-census/researchers/hanspeter-schmidt-a5065464/), Andrew R. Zimmerman, [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/), [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), Cornélia Rumpel and 7 more</small> | Biochar | 24 |
-| 2025 | [Efficiency of Plant Biomass Processing Pathways for Long‐Term Soil Carbon Storage](https://doi.org/10.1111/ejss.70074)<br><small>European Journal of Soil Science · with [Sonja G. Keel](/cdr-researcher-census/researchers/sonja-g-keel-a5055705/), [Alice Budai](/cdr-researcher-census/researchers/alice-budai-a5036047/), Brieuc Hardy, [Claudio Mondini](/cdr-researcher-census/researchers/claudio-mondini-a5039901/), César Plaza, Florent Levavasseur and 2 more</small> | Biochar | 12 |
+| 2025 | [Efficiency of Plant Biomass Processing Pathways for Long‐Term Soil Carbon Storage](https://doi.org/10.1111/ejss.70074)<br><small>European Journal of Soil Science · with [Sonja G. Keel](/cdr-researcher-census/researchers/sonja-g-keel-a5055705/), [Alice Budai](/cdr-researcher-census/researchers/alice-budai-a5036047/), Brieuc Hardy, [Claudio Mondini](/cdr-researcher-census/researchers/claudio-mondini-a5039901/), César Plaza, Florent Levavasseur and 2 more</small> | Biochar | 12 |
 | 2024 | [Quantifying soil organic carbon after biochar application: how to avoid (the risk of) counting CDR twice?](https://doi.org/10.3389/fclim.2024.1343516)<br><small>Frontiers in Climate · with Dilani Rathnayake, Diane Bürge, [Hans‐Peter Schmidt](/cdr-researcher-census/researchers/hanspeter-schmidt-a5065464/), [Thomas D. Bucheli](/cdr-researcher-census/researchers/thomas-d-bucheli-a5078159/), [Nikolas Hagemann](/cdr-researcher-census/researchers/nikolas-hagemann-a5062868/)</small> | Biochar | 9 |
 | 2023 | [The importance of biochar quality and pyrolysis yield for soil carbon sequestration in practice](https://doi.org/10.1111/ejss.13396)<br><small>European Journal of Soil Science · with Leonor Rodrigues, [Alice Budai](/cdr-researcher-census/researchers/alice-budai-a5036047/), Brieuc Hardy, [Claudio Mondini](/cdr-researcher-census/researchers/claudio-mondini-a5039901/), César Plaza, Lars Elsgaard and 1 more</small> | Biochar | 98 |
 | 2023 | [Soil carbon sequestration potential bounded by population growth, land availability, food production, and climate change](https://doi.org/10.1080/17583004.2023.2244456)<br><small>Carbon Management · with [Sonja G. Keel](/cdr-researcher-census/researchers/sonja-g-keel-a5055705/), Albert von Ow, Daniel Bretscher, Chloé Wüst‐Galley</small> | Biochar | 25 |

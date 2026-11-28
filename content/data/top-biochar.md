@@ -12,13 +12,13 @@ ShowToc: false
 
 Jump to: [most active, world](#most-active-worldwide-top-100) · [most active, Europe](#most-active-europe-top-50) · [most cited, world](#most-cited-worldwide-top-100) · [most cited, Europe](#most-cited-europe-top-50).
 
-**Activity** sums the researcher's CDR-relevant papers and preprints 2021–2026 in this pathway, each weighted by age with a half-life of 3 years: a paper from the as-of year counts 1.0, one from three years earlier 0.5, one from six years earlier 0.25. **Citations** count citations to those papers. Every row carries its rank in the other ordering. A preprint and its journal version count once where OpenAlex links them. Institution comes from the researcher's own papers 2024–2026, else from the ORCID record, else from the OpenAlex author profile (marked †, the least reliable source). Corrections and removal: [info@carbon-drawdown.de](mailto:info@carbon-drawdown.de?subject=Census%20correction), done within five working days ([privacy notice](/privacy/)).
+**Activity** sums the researcher's CDR-relevant papers and preprints 2021–2026 in this pathway, each weighted by age with a half-life of 3 years: a paper from the as-of year counts 1.0, one from three years earlier 0.5, one from six years earlier 0.25. **Citations** count citations to those papers. Every row carries its rank in the other ordering. A preprint and its journal version count once. Institution comes from the researcher's own papers 2024–2026, else from the ORCID record, else from the OpenAlex author profile (marked †, the least reliable source). Corrections and removal: [info@carbon-drawdown.de](mailto:info@carbon-drawdown.de?subject=Census%20correction), done within five working days ([privacy notice](/privacy/)).
 
 </div>
 <aside class="cd-aside"><div class="cd-panel"><h4>Release</h4><p>2026-12 · data as of 2026-11-28</p><span class="num">8,679</span><span class="lbl">researchers with papers on Biochar since 2021</span><h4>Download</h4><ul><li><a href="https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12">GitHub folder</a> · <a href="https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12/captaindrawdown-data-2026-12.zip">zip</a></li><li>most active, top 100: <a href="/data/v1/2026-12/top100_biochar.csv">CSV</a> · <a href="/data/v1/2026-12/top100_biochar.json">JSON</a></li><li>most active, Europe top 50: <a href="/data/v1/2026-12/top50_europe_biochar.csv">CSV</a> · <a href="/data/v1/2026-12/top50_europe_biochar.json">JSON</a></li><li>most cited, top 100: <a href="/data/v1/2026-12/top100_cited_biochar.csv">CSV</a> · <a href="/data/v1/2026-12/top100_cited_biochar.json">JSON</a></li><li>most cited, Europe top 50: <a href="/data/v1/2026-12/top50_europe_cited_biochar.csv">CSV</a> · <a href="/data/v1/2026-12/top50_europe_cited_biochar.json">JSON</a></li><li>counted papers: <a href="/data/v1/2026-12/top100_biochar_papers.csv">CSV</a> · <a href="/data/v1/2026-12/top100_biochar_papers.json">JSON</a></li></ul><h4>Licence</h4><p><a href="https://creativecommons.org/licenses/by/4.0/"><span class="lic">CC BY 4.0</span></a></p><h4>Cite as</h4><p class="cite">Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, version 2026-12. Carbon Drawdown Initiative. https://captaindrawdown.com/data/researchers/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957366 (all versions)</p><p>DOI, all versions <a href="https://doi.org/10.5281/zenodo.23957366">10.5281/zenodo.23957366</a><br><small>Zenodo holds version 2026-11.4 (<a href="https://doi.org/10.5281/zenodo.23957367">10.5281/zenodo.23957367</a>); release 2026-12 follows</small></p><p><small><a href="#cite">BibTeX</a></small></p><h4>Use the data</h4><ul><li><a href="https://github.com/dirkpaessler/cdr-databases">GitHub repository</a></li><li><a href="/api/v1/researchers/by-pathway.json">JSON API</a></li><li><a href="/api/#mcp">MCP server</a></li><li><a href="https://huggingface.co/datasets/carbondrawdowninitiative/cdr-researcher-census">Hugging Face</a></li><li><a href="/data/v1/2026-12/manifest.json">Manifest, checksums</a></li></ul><h4>Corrections</h4><p><a href="mailto:info@carbon-drawdown.de">info@carbon-drawdown.de</a>, in the next release; <a href="/data/changelog/">changelog</a></p></div></aside>
 </div>
 
-## Most active, worldwide top 100
+## Most active, worldwide top 100 {#most-active-worldwide-top-100}
 
 | World # | Cit. rank | Name | Institution | Country | Activity | Papers 2021–26 | Citations |
 |---:|---:|---|---|---|---:|---:|---:|
@@ -123,9 +123,9 @@ Jump to: [most active, world](#most-active-worldwide-top-100) · [most active, E
 | 99 | 502 | [Colin E. Snape](/cdr-researcher-census/researchers/colin-e-snape-a5038069/) | University of Nottingham | GB | 3.9 | [5](/cdr-researcher-census/researchers/colin-e-snape-a5038069/#papers) | 124 |
 | 100 | 797 | [Jinjing Zhang](/cdr-researcher-census/researchers/jinjing-zhang-a5101530/) | Jilin Agricultural University | CN | 3.9 | [5](/cdr-researcher-census/researchers/jinjing-zhang-a5101530/#papers) | 83 |
 
-## Most active, Europe top 50
+## Most active, Europe top 50 {#most-active-europe-top-50}
 
-The same ranking restricted to researchers based in Europe (EU27 plus the UK, Switzerland, Norway and the other non-EU countries); everyone here also appears above when they are in the world top 100, with their world rank in the second column.
+The same ranking restricted to researchers based in Europe (EU27 plus the UK, Switzerland, Norway and the other non-EU countries); everyone here also appears above when they are on the world list, with their world rank in the second column.
 
 | Europe # | World # | Cit. rank | Name | Institution | Country | Activity | Papers 2021–26 | Citations |
 |---:|---:|---:|---|---|---|---:|---:|---:|
@@ -180,7 +180,7 @@ The same ranking restricted to researchers based in Europe (EU27 plus the UK, Sw
 | 49 | – | 33 | [Luca Campion](/cdr-researcher-census/researchers/luca-campion-a5066955/) | Hasselt University | BE | 3.5 | [4](/cdr-researcher-census/researchers/luca-campion-a5066955/#papers) | 322 |
 | 50 | – | 82 | [Sonja G. Keel](/cdr-researcher-census/researchers/sonja-g-keel-a5055705/) | Agroscope | CH | 3.3 | [5](/cdr-researcher-census/researchers/sonja-g-keel-a5055705/#papers) | 139 |
 
-## Most cited, worldwide top 100
+## Most cited, worldwide top 100 {#most-cited-worldwide-top-100}
 
 The same researchers ranked by citations to their CDR papers since 2021. Citations lag by years, so this list favours established names and papers from 2021 and 2022; the activity rank beside each name says where the person stands on the other list.
 
@@ -287,7 +287,7 @@ The same researchers ranked by citations to their CDR papers since 2021. Citatio
 | 99 | 375 | [Jianming Xu](/cdr-researcher-census/researchers/jianming-xu-a5068464/) | Zhejiang University | CN | 2.3 | [6](/cdr-researcher-census/researchers/jianming-xu-a5068464/#papers) | 379 |
 | 100 | 1209 | [Erik S. Button](/cdr-researcher-census/researchers/erik-s-button-a5016544/) | Land and Soil |  | 1.4 | [2](/cdr-researcher-census/researchers/erik-s-button-a5016544/#papers) | 372 |
 
-## Most cited, Europe top 50
+## Most cited, Europe top 50 {#most-cited-europe-top-50}
 
 | Europe # | World # | Act. rank | Name | Institution | Country | Activity | Papers 2021–26 | Citations |
 |---:|---:|---:|---|---|---|---:|---:|---:|

@@ -1,7 +1,7 @@
 ---
 title: "Jennifer Pett‐Ridge"
-description: "Jennifer Pett‐Ridge, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 198 by activity, 95 by citations). 25637 publications, h-index 77, 19,573 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:02+00:00
+description: "Jennifer Pett‐Ridge, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 198 by activity, 95 by citations). h-index 77, 19,573 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -31,13 +31,9 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Lawrence Livermore National Laboratory</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 198 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 95 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 198 by activity (beyond the list), rank 95 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>h-index</th><td>77</td></tr>
   <tr><th>Citations</th><td>19,573</td></tr>
-  <tr><th>Publications</th><td>25637</td></tr>
-  <tr><th>Share of publications on CDR</th><td>0.0%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-4439-2398">ORCID</a> · <a href="https://openalex.org/A5002194740">OpenAlex</a></td></tr>
 </table>
 
@@ -45,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant works since 2021, by pathway: CDR in general 3, Enhanced Weathering 3, BECCS 2, Biomass Burial 1, DAC 1, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: CDR in general 3, Enhanced Weathering 3, BECCS 2, Biomass Burial 1, DAC 1, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -55,7 +51,7 @@ robots: "index, follow"
 | 2025 | [Land-based resources for engineered carbon dioxide removal in the United States exceed the expected needs](https://doi.org/10.1016/j.oneear.2025.101349)<br><small>One Earth · with Tao Dai, Alvina Aui, Andrew A. Wong, Bruno Basso, Chad Hellwinckel, [Elwin Hunter‐Sellars](/cdr-researcher-census/researchers/elwin-huntersellars-a5057320/) and 10 more</small> | BECCS; DAC | 5 |
 | 2024 | [Reduced accrual of mineral-associated organic matter after two years of enhanced rock weathering in cropland soils, though no net losses of soil organic carbon](https://doi.org/10.1007/s10533-024-01160-0)<br><small>Biogeochemistry · with [Noah W. Sokol](/cdr-researcher-census/researchers/noah-w-sokol-a5011737/), [Benjamin Z. Houlton](/cdr-researcher-census/researchers/benjamin-z-houlton-a5072170/), Emily K. Geoghegan, Eric Slessarev, Heath Goertzen, [Iris Holzer](/cdr-researcher-census/researchers/iris-holzer-a5020373/) and 7 more</small> | Enhanced Weathering | 57 |
 | 2024 | [Testing the potential of ERW in California working lands: challenges and opportunities](https://doi.org/10.22541/essoar.173524642.29644351/v1)<br><small>preprint · with Seth Whiteaker, Anthony Debons, [Iris Holzer](/cdr-researcher-census/researchers/iris-holzer-a5020373/), [Isabel P. Montañez](/cdr-researcher-census/researchers/isabel-p-montanez-a5081538/), [Jaeeun Sohng](/cdr-researcher-census/researchers/jaeeun-sohng-a5054138/), Karen Esquivel and 2 more</small> | Enhanced Weathering | 1 |
-| 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/), Alvin Aui and 74 more</small> | CDR in general | 75 |
+| 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/), Alvin Aui and 72 more</small> | CDR in general | 75 |
 | 2022 | [Deep-C storage: Biological, chemical and physical strategies to enhance carbon stocks in agricultural subsoils](https://doi.org/10.1016/j.soilbio.2022.108697)<br><small>Soil Biology and Biochemistry · with [Erik S. Button](/cdr-researcher-census/researchers/erik-s-button-a5016544/), Daniel V. Murphy, [David R. Chadwick](/cdr-researcher-census/researchers/david-r-chadwick-a5000532/), [Yakov Kuzyakov](/cdr-researcher-census/researchers/yakov-kuzyakov-a5062508/), [Davey L. Jones](/cdr-researcher-census/researchers/davey-l-jones-a5064381/)</small> | Biochar | 372 |
 | 2022 | [Initial Considerations for Large-Scale Carbon Removal in the United States](https://doi.org/10.2172/1867535)<br><small>with Briana Schmidt, Eric Slessarev, George Peridas, [Simon H. Pang](/cdr-researcher-census/researchers/simon-h-pang-a5037709/), Sarah E. Baker</small> | CDR in general | 2 |
 

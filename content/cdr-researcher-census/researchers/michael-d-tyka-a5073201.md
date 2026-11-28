@@ -1,7 +1,7 @@
 ---
 title: "Michael D. Tyka"
 description: "Michael D. Tyka, Google (United States), United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 8 by activity, 10 by citations). 48 publications, h-index 23, 6,043 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/michael-d-tyka-a5073201/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
   <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 8 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 10 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>23</td></tr>
   <tr><th>Citations</th><td>6,043</td></tr>
   <tr><th>Publications</th><td>48</td></tr>
-  <tr><th>Share of publications on CDR</th><td>47.9%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-0108-6558">ORCID</a> · <a href="https://openalex.org/A5073201933">OpenAlex</a></td></tr>
 </table>
 
@@ -44,12 +41,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-16 CDR-relevant works since 2021, by pathway: Ocean CDR 16, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+16 CDR-relevant works since 2021, by pathway: Ocean CDR 16, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Lethal by Design? Resolving Differences Between Experimental and Real‐World Alkalinity Perturbations in Ocean Alkalinity Enhancement](https://doi.org/10.1029/2025jc023598)<br><small>with [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/), Bin Wang, [Katja Fennel](/cdr-researcher-census/researchers/katja-fennel-a5000863/)</small> | Ocean CDR | 6 |
-| 2026 | [Substantial inter-model variation in OAE efficiency between the CESM2/MARBL and ECCO-Darwin ocean biogeochemistry models](https://doi.org/10.5194/egusphere-2025-3713)<br><small>with Elizabeth Yankovsky, Mengyang Zhou, Dustin Carroll</small> | Ocean CDR | 2 |
+| 2026 | [Substantial inter-model variation in OAE efficiency between the CESM2/MARBL and ECCO-Darwin ocean biogeochemistry models](https://doi.org/10.5194/bg-23-4943-2026)<br><small>with Elizabeth Yankovsky, Mengyang Zhou, Dustin Carroll</small> | Ocean CDR | 2 |
 | 2026 | [Offsetting carbon removal costs: a techno-economic analysis of waste concrete upcycling using E-OAE byproducts](https://doi.org/10.1039/d6gc02583h)<br><small>with Anna Lee Tonkovich, Antonio R. Papania-Davis, Christopher Davis, Christopher Van Arsdale, Cristian Rodriguez Martinez, Ray A. Nagatani and 1 more</small> | Ocean CDR | 0 |
 | 2026 | [Linearized Carbonate Chemistry for Efficient Modeling of Ocean-Based Carbon Dioxide Removal](https://doi.org/10.70212/cdrxiv.2026567.v1)<br><small>preprint · with Nora Loose, Alicia Karspeck, Dafydd Stephenson, M. Jeroen Molemaker, [Matthew C. Long](/cdr-researcher-census/researchers/matthew-c-long-a5055580/), Pierre Damien and 3 more</small> | Ocean CDR | 0 |
 | 2026 | [Global intercomparison of ocean-based geochemical carbon dioxide removal efficiencies](https://doi.org/10.1038/s41467-026-78856-4)<br><small>with Mengyang Zhou, Elizabeth Yankovsky, Mary‐Louise Timmermans, [Matthew C. Long](/cdr-researcher-census/researchers/matthew-c-long-a5055580/)</small> | Enhanced Weathering; Ocean CDR | 0 |
@@ -61,7 +58,7 @@ robots: "index, follow"
 | 2025 | [A Possible Path Toward Profitable Carbon Removal: A Techno-Economic Analysis on Combined Ocean Alkalinity Enhancement and Waste Concrete Upcycling](https://doi.org/10.26434/chemrxiv-2025-gf8r3)<br><small>with Shijian Jin, Anna Lee Tonkovich, Christopher Davis, Christopher Van Arsdale, Cristian Rodriguez Martinez, Ray A. Nagatani and 1 more</small> | Ocean CDR | 0 |
 | 2024 | [Mapping the global variation in the efficiency of ocean alkalinity enhancement for carbon dioxide removal](https://doi.org/10.1038/s41558-024-02179-9)<br><small>Nature Climate Change · with Mengyang Zhou, Alicia Karspeck, [David T. Ho](/cdr-researcher-census/researchers/david-t-ho-a5080281/), Elizabeth Yankovsky, Scott Bachman, T. Nicholas and 1 more</small> | Ocean CDR | 103 |
 | 2023 | [Limits and CO <sub>2</sub> equilibration of near-coast alkalinity enhancement](https://doi.org/10.5194/bg-20-27-2023)<br><small>Biogeosciences · with [Jing He](/cdr-researcher-census/researchers/jing-he-a5046957/)</small> | Ocean CDR | 214 |
-| 2023 | [Toward a consensus framework to evaluate air–sea <scp>CO<sub>2</sub></scp> equilibration for marine <scp>CO<sub>2</sub></scp> removal](https://doi.org/10.1002/lol2.10330)<br><small>Limnology and Oceanography Letters · with [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/), [David T. Ho](/cdr-researcher-census/researchers/david-t-ho-a5080281/), [Philip W. Boyd](/cdr-researcher-census/researchers/philip-w-boyd-a5091179/)</small> | Ocean CDR | 103 |
+| 2023 | [Toward a consensus framework to evaluate air–sea CO<sub>2</sub> equilibration for marine CO<sub>2</sub> removal](https://doi.org/10.1002/lol2.10330)<br><small>Limnology and Oceanography Letters · with [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/), [David T. Ho](/cdr-researcher-census/researchers/david-t-ho-a5080281/), [Philip W. Boyd](/cdr-researcher-census/researchers/philip-w-boyd-a5091179/)</small> | Ocean CDR | 103 |
 | 2023 | [Ocean storage and ocean CDR methods](https://doi.org/10.1016/b978-0-12-819663-2.00003-4)<br><small>Elsevier eBooks · with Steve Rackley</small> | Ocean CDR | 0 |
 | 2021 | [CO2 capture by pumping surface acidity to the deep ocean](https://doi.org/10.31223/x5tk60)<br><small>with John Platt, Christopher Van Arsdale</small> | Ocean CDR | 0 |
 

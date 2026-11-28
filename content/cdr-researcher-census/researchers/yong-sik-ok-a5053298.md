@@ -1,7 +1,7 @@
 ---
 title: "Yong Sik Ok"
-description: "Yong Sik Ok, Korea University, South Korea. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 145 by activity, 9 by citations). 1325 publications, h-index 188, 132,336 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:02+00:00
+description: "Yong Sik Ok, Korea University, South Korea. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 145 by activity, 9 by citations). 1,325 publications, h-index 188, 132,336 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:20:08+00:00
 url: "/cdr-researcher-census/researchers/yong-sik-ok-a5053298/"
 layout: "researcher"
 pathway: "Biochar"
@@ -29,14 +29,11 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>Korea University</td></tr>
   <tr><th>Country</th><td>South Korea</td></tr>
-  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 145 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 9 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
+  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 145 by activity (beyond the list), rank 9 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>h-index</th><td>188</td></tr>
   <tr><th>Citations</th><td>132,336</td></tr>
-  <tr><th>Publications</th><td>1325</td></tr>
-  <tr><th>Share of publications on CDR</th><td>0.6%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
+  <tr><th>Publications</th><td>1,325</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-3401-0912">ORCID</a> · <a href="https://openalex.org/A5053298437">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: Biochar 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Biochar 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

@@ -1,7 +1,7 @@
 ---
 title: "Jongsoo Shin"
 description: "Jongsoo Shin, Woods Hole Oceanographic Institution, United States. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 52 by activity, 75 by citations). 71 publications, h-index 19, 1,080 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/jongsoo-shin-a5079999/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
   <tr><th>Top lists, CDR in general</th><td>worldwide: rank 52 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 75 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>19</td></tr>
   <tr><th>Citations</th><td>1,080</td></tr>
   <tr><th>Publications</th><td>71</td></tr>
-  <tr><th>Share of publications on CDR</th><td>14.1%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-3199-7646">ORCID</a> · <a href="https://openalex.org/A5079999299">OpenAlex</a></td></tr>
 </table>
 
@@ -44,16 +41,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant works since 2021, by pathway: CDR in general 9. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: CDR in general 8. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [Continued permafrost ecosystem carbon loss under net-zero and negative emissions](https://doi.org/10.1126/sciadv.adn8819)<br><small>Science Advances · with So‐Won Park, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/), Jin-Hyuk Mun, Jung Soo Mun, [Norman Julius Steinert](/cdr-researcher-census/researchers/norman-julius-steinert-a5029222/), [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/) and 1 more</small> | CDR in general | 28 |
-| 2025 | [Asymmetric response of Northern Hemisphere near-surface wind speed to CO <sub>2</sub> removal](https://doi.org/10.5194/wcd-6-1107-2025)<br><small>Weather and Climate Dynamics · with Zhibo Li, Chao Liu, César Azorín-Molina, Deliang Chen, [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/), Xu Yang and 3 more</small> | CDR in general | 3 |
+| 2025 | [Asymmetric response of Northern Hemisphere near-surface wind speed to CO <sub>2</sub> removal](https://doi.org/10.5194/wcd-6-1107-2025)<br><small>Weather and Climate Dynamics · with Zhibo Li, Chao Liu, César Azorín-Molina, Deliang Chen, [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/), Xu Yang and 2 more</small> | CDR in general | 3 |
 | 2024 | [Pervasive fire danger continued under a negative emission scenario](https://doi.org/10.1038/s41467-024-54339-2)<br><small>Nature Communications · with Hyo-Jeong Kim, Jin‐Soo Kim, Ji‐Hoon Oh, [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/), [Jong‐Seong Kug](/cdr-researcher-census/researchers/jongseong-kug-a5091389/)</small> | CDR in general | 11 |
-| 2024 | [Delayed recovery of Atlantic meridional ocean circulation threatens Europe-wide gross primary productivity under positive and negative CO2 emissions](http://dx.doi.org/10.21203/rs.3.rs-3831926/v1)<br><small>Research Square (Research Square) (preprint) · with Young‐Min Yang, Bin Wang, [Jong‐Seong Kug](/cdr-researcher-census/researchers/jongseong-kug-a5091389/), June‐Yi Lee, [Sang‐Wook Yeh](/cdr-researcher-census/researchers/sangwook-yeh-a5031307/), [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/) and 2 more</small> | CDR in general | 0 |
-| 2023 | [Negative CO2 emissions mitigate extremes of the terrestrial hydrological cycle via a vegetation physiological feedback](http://dx.doi.org/10.21203/rs.3.rs-3176943/v1)<br><small>Research Square (Research Square) (preprint) · with [Jong‐Seong Kug](/cdr-researcher-census/researchers/jongseong-kug-a5091389/), Chang-Kyun Park, Hyoeun Oh, Jonghun Kam, [Sang‐Wook Yeh](/cdr-researcher-census/researchers/sangwook-yeh-a5031307/), [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/) and 3 more</small> | CDR in general | 1 |
-| 2022 | [Intensity changes of Indian Ocean dipole mode in a carbon dioxide removal scenario](https://doi.org/10.1038/s41612-022-00246-6)<br><small>npj Climate and Atmospheric Science · with [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/), Hyo-Jin Park, [Sang‐Wook Yeh](/cdr-researcher-census/researchers/sangwook-yeh-a5031307/), Soong‐Ki Kim, [Jong‐Seong Kug](/cdr-researcher-census/researchers/jongseong-kug-a5091389/)</small> | CDR in general | 46 |
+| 2024 | [Delayed recovery of Atlantic meridional ocean circulation threatens Europe-wide gross primary productivity under positive and negative CO2 emissions](http://dx.doi.org/10.21203/rs.3.rs-3831926/v1)<br><small>Research Square (preprint) · with Young‐Min Yang, Bin Wang, [Jong‐Seong Kug](/cdr-researcher-census/researchers/jongseong-kug-a5091389/), June‐Yi Lee, [Sang‐Wook Yeh](/cdr-researcher-census/researchers/sangwook-yeh-a5031307/), [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/) and 2 more</small> | CDR in general | 0 |
+| 2023 | [Negative CO2 emissions mitigate extremes of the terrestrial hydrological cycle via a vegetation physiological feedback](https://doi.org/10.21203/rs.3.rs-3176943/v1)<br><small>Research Square (preprint) · with [Jong‐Seong Kug](/cdr-researcher-census/researchers/jongseong-kug-a5091389/), Chang-Kyun Park, Hyoeun Oh, Jonghun Kam, [Sang‐Wook Yeh](/cdr-researcher-census/researchers/sangwook-yeh-a5031307/), [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/) and 3 more</small> | CDR in general | 1 |
 | 2022 | [Centennial Memory of the Arctic Ocean for Future Arctic Climate Recovery in Response to a Carbon Dioxide Removal](https://doi.org/10.1029/2022ef002804)<br><small>Earth s Future · with Ji‐Hoon Oh, [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/), [Jong‐Seong Kug](/cdr-researcher-census/researchers/jongseong-kug-a5091389/)</small> | CDR in general | 38 |
 | 2022 | [General circulation and global heat transport in a quadrupling CO2 pulse experiment](https://doi.org/10.1038/s41598-022-15905-0)<br><small>Scientific Reports · with [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/), [Sang‐Wook Yeh](/cdr-researcher-census/researchers/sangwook-yeh-a5031307/), Seok‐Woo Son, So-Eun Park, Young‐Min Yang, [Jong‐Seong Kug](/cdr-researcher-census/researchers/jongseong-kug-a5091389/)</small> | CDR in general | 10 |
 | 2021 | [Global Cooling Hiatus Driven by an AMOC Overshoot in a Carbon Dioxide Removal Scenario](https://doi.org/10.1029/2021ef002165)<br><small>Earth s Future · with [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/), [Jong‐Seong Kug](/cdr-researcher-census/researchers/jongseong-kug-a5091389/), [Sang‐Wook Yeh](/cdr-researcher-census/researchers/sangwook-yeh-a5031307/), Seok‐Woo Son, Seung‐Ki Min, Hyo-Jeong Kim and 1 more</small> | CDR in general | 88 |

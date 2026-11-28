@@ -1,7 +1,7 @@
 ---
 title: "Niklas von der Aßen"
 description: "Niklas von der Aßen, RWTH Aachen University, Germany. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 29 by activity, 348 by citations; Europe rank 11 by activity, 120 by citations). 101 publications, h-index 21, 2,808 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/niklas-von-der-aen-a5054263/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>RWTH Aachen University</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 29 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 348 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 11 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 120 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 29 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 348 by citations (beyond the list); Europe: rank 11 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 120 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>21</td></tr>
   <tr><th>Citations</th><td>2,808</td></tr>
   <tr><th>Publications</th><td>101</td></tr>
-  <tr><th>Share of publications on CDR</th><td>12.9%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-8855-9420">ORCID</a> · <a href="https://openalex.org/A5054263137">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-13 CDR-relevant works since 2021, by pathway: DAC 13, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+12 CDR-relevant works since 2021, by pathway: DAC 12, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -58,9 +55,8 @@ robots: "index, follow"
 | 2024 | [Environmental process optimisation of an adsorption-based direct air carbon capture and storage system](https://doi.org/10.1039/d3ee02970k)<br><small>Energy & Environmental Science · with [Patrik Postweiler](/cdr-researcher-census/researchers/patrik-postweiler-a5056523/), Andrej Gibelhaus, [Daniel Rezo](/cdr-researcher-census/researchers/daniel-rezo-a5093964/), [Mirko Engelpracht](/cdr-researcher-census/researchers/mirko-engelpracht-a5026220/)</small> | DAC | 56 |
 | 2024 | [A method for siting adsorption-based direct air carbon capture and storage plants for maximum CO2 removal](https://doi.org/10.1007/s43979-024-00100-z)<br><small>Carbon Neutrality · with [Daniel Rezo](/cdr-researcher-census/researchers/daniel-rezo-a5093964/), Lara Meuleneers, [Mirko Engelpracht](/cdr-researcher-census/researchers/mirko-engelpracht-a5026220/), [Patrik Postweiler](/cdr-researcher-census/researchers/patrik-postweiler-a5056523/)</small> | DAC; Mineralization | 26 |
 | 2024 | [Eliciting laypeople's mental models and risk perceptions of direct air carbon capture and storage: Implications for effective risk communication](https://doi.org/10.1016/j.egyr.2024.06.070)<br><small>Energy Reports · with Katrin Arning, Anika Linzenich, [Daniel Rezo](/cdr-researcher-census/researchers/daniel-rezo-a5093964/), Lara Meuleneers, Martina Ziefle</small> | DAC | 24 |
-| 2024 | [Identifying Data Gaps and Research Needs in Life Cycle Assessment of Direct Air Carbon Capture and Storage](https://doi.org/10.2139/ssrn.5042798)<br><small>SSRN Electronic Journal · with Lara Meuleneers, Carla Esch, [Daniel Rezo](/cdr-researcher-census/researchers/daniel-rezo-a5093964/), Matthias Weßling, [Patrik Postweiler](/cdr-researcher-census/researchers/patrik-postweiler-a5056523/), [Sarah Deutz](/cdr-researcher-census/researchers/sarah-deutz-a5086401/)</small> | DAC | 0 |
-| 2024 | [Model-Based Process Design Optimization of DAC to Minimize Costs: Accounting for Diurnal Variations in Ambient Temperature and Relative Humidity](https://doi.org/10.2139/ssrn.5064773)<br><small>SSRN Electronic Journal · with [Daniel Rezo](/cdr-researcher-census/researchers/daniel-rezo-a5093964/), Marcus Glaser, [Mirko Engelpracht](/cdr-researcher-census/researchers/mirko-engelpracht-a5026220/), [Patrik Postweiler](/cdr-researcher-census/researchers/patrik-postweiler-a5056523/)</small> | DAC | 0 |
-| 2022 | [Direct Air Capture – Transdisciplinary Assessment Combining Labs, Environment, Economy, and Society](https://doi.org/10.1002/cite.202255347)<br><small>Chemie Ingenieur Technik · with Carla Esch, Hannah Roth, Martina Ziefle, Thomas S. Lontzek, Matthias Weßling</small> | DAC | 0 |
+| 2024 | [Identifying Data Gaps and Research Needs in Life Cycle Assessment of Direct Air Carbon Capture and Storage](https://doi.org/10.2139/ssrn.5042798)<br><small>SSRN Electronic Journal (repository) · with Lara Meuleneers, Carla Esch, [Daniel Rezo](/cdr-researcher-census/researchers/daniel-rezo-a5093964/), Matthias Weßling, [Patrik Postweiler](/cdr-researcher-census/researchers/patrik-postweiler-a5056523/), [Sarah Deutz](/cdr-researcher-census/researchers/sarah-deutz-a5086401/)</small> | DAC | 0 |
+| 2024 | [Model-Based Process Design Optimization of DAC to Minimize Costs: Accounting for Diurnal Variations in Ambient Temperature and Relative Humidity](https://doi.org/10.2139/ssrn.5064773)<br><small>SSRN Electronic Journal (repository) · with [Daniel Rezo](/cdr-researcher-census/researchers/daniel-rezo-a5093964/), Marcus Glaser, [Mirko Engelpracht](/cdr-researcher-census/researchers/mirko-engelpracht-a5026220/), [Patrik Postweiler](/cdr-researcher-census/researchers/patrik-postweiler-a5056523/)</small> | DAC | 0 |
 
 ---
 

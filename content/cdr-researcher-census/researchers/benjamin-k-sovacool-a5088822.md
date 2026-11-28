@@ -1,7 +1,7 @@
 ---
 title: "Benjamin K. Sovacool"
-description: "Benjamin K. Sovacool, Boston University, United States. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 1 by activity, 1 by citations). 1071 publications, h-index 144, 78,861 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:02+00:00
+description: "Benjamin K. Sovacool, Boston University, United States. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 1 by activity, 1 by citations). 1,071 publications, h-index 144, 78,861 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:20:08+00:00
 url: "/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
   <tr><th>Top lists, CDR in general</th><td>worldwide: rank 1 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 1 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>144</td></tr>
   <tr><th>Citations</th><td>78,861</td></tr>
-  <tr><th>Publications</th><td>1071</td></tr>
-  <tr><th>Share of publications on CDR</th><td>3.9%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
+  <tr><th>Publications</th><td>1,071</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-4794-9403">ORCID</a> · <a href="https://openalex.org/A5088822272">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-39 CDR-relevant works since 2021, by pathway: CDR in general 34, DAC 4, BECCS 1, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+39 CDR-relevant works since 2021, by pathway: CDR in general 34, DAC 4, BECCS 1, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -60,7 +57,7 @@ robots: "index, follow"
 | 2025 | [Collective climate geoengineering futures through a global participatory technology foresight exercise](https://doi.org/10.1016/j.erss.2025.104329)<br><small>Energy Research & Social Science · with Laurence L. Delina, Ben R. Martin</small> | CDR in general | 7 |
 | 2025 | [Social attitudes towards climate interventions: Are European publics uninformed about carbon removal and solar radiation management?](https://doi.org/10.1016/j.envsci.2025.104287)<br><small>with [Chad M. Baum](/cdr-researcher-census/researchers/chad-m-baum-a5057828/), [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/), Hans Jakob Walnum, Livia Fritz, Lucilla Losi and 1 more</small> | CDR in general | 7 |
 | 2025 | [Exploring global climate intervention experiments: sociotechnical promises, innovation dynamics, and perceived co-impacts across 20 projects and pilots](https://doi.org/10.1007/s11625-025-01696-6)<br><small>Sustainability Science · with [Chad M. Baum](/cdr-researcher-census/researchers/chad-m-baum-a5057828/), Livia Fritz, [Sean Low](/cdr-researcher-census/researchers/sean-low-a5005320/)</small> | CDR in general | 0 |
-| 2025 | [Assessment report on climate interventions governance strategies](https://doi.org/10.5281/zenodo.17980941)<br><small>Zenodo (CERN European Organization for Nuclear Research) · with [Chad M. Baum](/cdr-researcher-census/researchers/chad-m-baum-a5057828/), Lara Aleluia Reis, Pietro Andreoni, Massimo Tavoni</small> | CDR in general | 0 |
+| 2025 | [Assessment report on climate interventions governance strategies](https://doi.org/10.5281/zenodo.17980940)<br><small>Zenodo (repository) · with [Chad M. Baum](/cdr-researcher-census/researchers/chad-m-baum-a5057828/), Lara Aleluia Reis, Pietro Andreoni, Massimo Tavoni</small> | CDR in general | 0 |
 | 2024 | [Public perceptions and support of climate intervention technologies across the Global North and Global South](https://doi.org/10.1038/s41467-024-46341-5)<br><small>Nature Communications · with [Chad M. Baum](/cdr-researcher-census/researchers/chad-m-baum-a5057828/), Livia Fritz, [Sean Low](/cdr-researcher-census/researchers/sean-low-a5005320/)</small> | CDR in general | 130 |
 | 2024 | [Public engagement for inclusive and sustainable governance of climate interventions](https://doi.org/10.1038/s41467-024-48510-y)<br><small>Nature Communications · with Livia Fritz, [Chad M. Baum](/cdr-researcher-census/researchers/chad-m-baum-a5057828/), [Sean Low](/cdr-researcher-census/researchers/sean-low-a5005320/)</small> | CDR in general | 114 |
 | 2024 | [Public perceptions on carbon removal from focus groups in 22 countries](https://doi.org/10.1038/s41467-024-47853-w)<br><small>Nature Communications · with [Sean Low](/cdr-researcher-census/researchers/sean-low-a5005320/), [Chad M. Baum](/cdr-researcher-census/researchers/chad-m-baum-a5057828/), Livia Fritz</small> | CDR in general | 82 |

@@ -1,7 +1,7 @@
 ---
 title: "Jacob S. Jordan"
 description: "Jacob S. Jordan, Mati Carbon, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 40 by activity, 33 by citations). 46 publications, h-index 11, 582 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/jacob-s-jordan-a5091258/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
   <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 40 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 33 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>11</td></tr>
   <tr><th>Citations</th><td>582</td></tr>
   <tr><th>Publications</th><td>46</td></tr>
-  <tr><th>Share of publications on CDR</th><td>26.1%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-7219-1606">ORCID</a> · <a href="https://openalex.org/A5091258756">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant works since 2021, by pathway: Enhanced Weathering 9. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: Enhanced Weathering 8. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -53,7 +50,6 @@ robots: "index, follow"
 | 2026 | [On the pH-dependent export of anthropogenic alkalinity in pore water through soil: Implications for enhanced rock weathering](https://doi.org/10.70212/cdrxiv.2026489.v1)<br><small>with Mohammad Afzal Shadab, [Noah J. Planavsky](/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/), Valentina Prigiobbe, [Yoshiki Kanzaki](/cdr-researcher-census/researchers/yoshiki-kanzaki-a5017547/), Chris Reinhard</small> | Enhanced Weathering | 0 |
 | 2025 | [Soil cation storage is a key control on the carbon removal dynamics of enhanced weathering](https://doi.org/10.1088/1748-9326/ade0d5)<br><small>Environmental Research Letters · with [Yoshiki Kanzaki](/cdr-researcher-census/researchers/yoshiki-kanzaki-a5017547/), [Noah J. Planavsky](/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/), [Shuang Zhang](/cdr-researcher-census/researchers/shuang-zhang-a5100321/), [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/)</small> | Enhanced Weathering | 48 |
 | 2025 | [An Updated Framework and Signal-to-Noise Analysis of Soil Mass Balance Approaches for Quantifying Enhanced Weathering on Managed Lands](https://doi.org/10.1021/acs.est.5c08303)<br><small>Environmental Science & Technology · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Boriana Kalderon-Asael, [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/), [Ella Milliken](/cdr-researcher-census/researchers/ella-milliken-a5117487/), M. J. Thompson, Rufaro Nyateka and 6 more</small> | Enhanced Weathering | 8 |
-| 2025 | [Updated framework and signal-to-noise analysis of soil mass balance approaches for quantifying enhanced weathering on managed lands](https://doi.org/10.70212/cdrxiv.2025390.v2)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Boriana Kalderon-Asael, [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/), [Ella Milliken](/cdr-researcher-census/researchers/ella-milliken-a5117487/), Rufaro Nyateka, Shihan Li and 5 more</small> | Enhanced Weathering | 2 |
 | 2024 | [Enhanced weathering in the US Corn Belt delivers carbon removal with agronomic benefits](https://doi.org/10.1073/pnas.2319436121)<br><small>Proceedings of the National Academy of Sciences · with [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), [Christopher R. Pearce](/cdr-researcher-census/researchers/christopher-r-pearce-a5070628/), [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/), [Dimitar Z. Epihov](/cdr-researcher-census/researchers/dimitar-z-epihov-a5056786/), [Evan H. DeLucia](/cdr-researcher-census/researchers/evan-h-delucia-a5044416/), [I. B. Kantola](/cdr-researcher-census/researchers/i-b-kantola-a5084112/) and 10 more</small> | Enhanced Weathering | 223 |
 | 2024 | [A tool for assessing the sensitivity of soil-based approaches for quantifying enhanced weathering: a US case study](https://doi.org/10.3389/fclim.2024.1346117)<br><small>Frontiers in Climate · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/), Jiuyuan Wang, [Tom Reershemius](/cdr-researcher-census/researchers/tom-reershemius-a5008768/), [Noah J. Planavsky](/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/)</small> | Enhanced Weathering | 23 |
 | 2023 | [Initial Validation of a Soil-Based Mass-Balance Approach for Empirical Monitoring of Enhanced Rock Weathering Rates](https://doi.org/10.1021/acs.est.3c03609)<br><small>Environmental Science & Technology · with [Tom Reershemius](/cdr-researcher-census/researchers/tom-reershemius-a5008768/), Boriana Kalderon-Asael, [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/), Dan Asael, [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), [Dimitar Z. Epihov](/cdr-researcher-census/researchers/dimitar-z-epihov-a5056786/) and 5 more</small> | Enhanced Weathering | 105 |

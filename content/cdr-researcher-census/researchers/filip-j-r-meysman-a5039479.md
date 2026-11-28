@@ -1,7 +1,7 @@
 ---
 title: "Filip J. R. Meysman"
 description: "Filip J. R. Meysman, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 37 by activity, 94 by citations; Europe rank 20 by activity, 40 by citations). 420 publications, h-index 66, 15,082 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/filip-j-r-meysman-a5039479/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
   <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 37 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 94 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 20 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 40 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>66</td></tr>
   <tr><th>Citations</th><td>15,082</td></tr>
   <tr><th>Publications</th><td>420</td></tr>
-  <tr><th>Share of publications on CDR</th><td>3.1%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-5334-7655">ORCID</a> · <a href="https://openalex.org/A5039479895">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant works since 2021, by pathway: Ocean CDR 8, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: Ocean CDR 8, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

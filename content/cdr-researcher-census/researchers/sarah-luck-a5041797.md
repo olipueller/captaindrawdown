@@ -1,7 +1,7 @@
 ---
 title: "Sarah Lück"
 description: "Sarah Lück, Mercator Research Institute on Global Commons and Climate Change, Germany. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 46 by activity, 67 by citations; Europe rank 34 by activity, 46 by citations). 27 publications, h-index 11, 644 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/sarah-luck-a5041797/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
   <tr><th>Top lists, CDR in general</th><td>worldwide: rank 46 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 67 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 34 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 46 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>11</td></tr>
   <tr><th>Citations</th><td>644</td></tr>
   <tr><th>Publications</th><td>27</td></tr>
-  <tr><th>Share of publications on CDR</th><td>48.1%</td></tr>
-  <tr><th>Trajectory</th><td>Declining</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0009-0007-2975-1923">ORCID</a> · <a href="https://openalex.org/A5041797666">OpenAlex</a></td></tr>
 </table>
 
@@ -44,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: CDR in general 6, Enhanced Weathering 1, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: CDR in general 6, Enhanced Weathering 1, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://doi.org/10.70212/cdrxiv.2026417.v1)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 98 more</small> | Enhanced Weathering | 5 |
+| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://doi.org/10.70212/cdrxiv.2026417.v1)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 97 more</small> | Enhanced Weathering | 5 |
 | 2025 | [An ecosystem of carbon dioxide removal reviews – part 1: direct air CO <sub>2</sub> capture and storage](https://doi.org/10.1039/d5ee01732g)<br><small>Energy & Environmental Science · with [Mijndert van der Spek](/cdr-researcher-census/researchers/mijndert-van-der-spek-a5062642/), [Ali Kiani](/cdr-researcher-census/researchers/ali-kiani-a5070604/), [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/), [Benjamin K. Sovacool](/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/), Carla Esch, [Chad M. Baum](/cdr-researcher-census/researchers/chad-m-baum-a5057828/) and 22 more</small> | DAC | 80 |
 | 2025 | [Scientific literature on carbon dioxide removal revealed as much larger through AI-enhanced systematic mapping](https://doi.org/10.1038/s41467-025-61485-8)<br><small>Nature Communications · with [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Benedict Probst](/cdr-researcher-census/researchers/benedict-probst-a5091139/), [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), [Daniela Thrän](/cdr-researcher-census/researchers/daniela-thran-a5012569/), David Keller, [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/) and 20 more</small> | CDR in general | 42 |
 | 2024 | [Assessing global urban CO2 removal](https://doi.org/10.1038/s44284-024-00069-x)<br><small>Nature Cities · with [Quirina Rodriguez Mendez](/cdr-researcher-census/researchers/quirina-rodriguez-mendez-a5092806/), [Sabine Fuss](/cdr-researcher-census/researchers/sabine-fuss-a5011197/), [Felix Creutzig](/cdr-researcher-census/researchers/felix-creutzig-a5078552/)</small> | CDR in general | 73 |

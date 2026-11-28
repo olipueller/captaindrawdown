@@ -1,7 +1,7 @@
 ---
 title: "Stephen M. Smith"
 description: "Stephen M. Smith, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 24 by activity, 8 by citations; Europe rank 18 by activity, 7 by citations). 575 publications, h-index 156, 213,994 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:02+00:00
+date: 2026-11-28T23:20:08+00:00
 url: "/cdr-researcher-census/researchers/stephen-m-smith-a5066553/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
   <tr><th>Top lists, CDR in general</th><td>worldwide: rank 24 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 8 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 18 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 7 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>156</td></tr>
   <tr><th>Citations</th><td>213,994</td></tr>
   <tr><th>Publications</th><td>575</td></tr>
-  <tr><th>Share of publications on CDR</th><td>2.8%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-8166-069X">ORCID</a> · <a href="https://openalex.org/A5066553010">OpenAlex</a></td></tr>
 </table>
 
@@ -44,13 +41,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-14 CDR-relevant works since 2021, by pathway: CDR in general 12, DAC 2, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+12 CDR-relevant works since 2021, by pathway: CDR in general 10, DAC 2, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://doi.org/10.17605/osf.io/zrd65)<br><small>with Sarah Singleton, Abby Lunstrum, [Benedict Probst](/cdr-researcher-census/researchers/benedict-probst-a5091139/), [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/), [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/) and 15 more</small> | CDR in general | 26 |
-| 2026 | [Chapter 7: Current levels of CDR, The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://doi.org/10.17605/osf.io/vh7u6)<br><small>with Sarah Singleton, Clemens Schwingshackl, [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/), Kirsty Harrington, Roberto Pilli, Shradda Gupta and 1 more</small> | CDR in general | 8 |
-| 2026 | [Chapter 1: Introduction, The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://doi.org/10.17605/osf.io/5k2sf)<br><small>with [Morgan R. Edwards](/cdr-researcher-census/researchers/morgan-r-edwards-a5113308/), Sarah Singleton, [Matthew Gidden](/cdr-researcher-census/researchers/matthew-gidden-a5012881/), [Oliver Geden](/cdr-researcher-census/researchers/oliver-geden-a5016996/)</small> | CDR in general | 2 |
+| 2026 | [Chapter 7: Current levels of CDR, The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://doi.org/10.17605/osf.io/vh7u6)<br><small>part of a book or report that counts once for this researcher · with Sarah Singleton, Clemens Schwingshackl, [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/), Kirsty Harrington, Roberto Pilli, Shradda Gupta and 1 more</small> | CDR in general | 8 |
+| 2026 | [Chapter 1: Introduction, The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://doi.org/10.17605/osf.io/5k2sf)<br><small>part of a book or report that counts once for this researcher · with [Morgan R. Edwards](/cdr-researcher-census/researchers/morgan-r-edwards-a5113308/), Sarah Singleton, [Matthew Gidden](/cdr-researcher-census/researchers/matthew-gidden-a5012881/), [Oliver Geden](/cdr-researcher-census/researchers/oliver-geden-a5016996/)</small> | CDR in general | 2 |
 | 2025 | [Scientific literature on carbon dioxide removal revealed as much larger through AI-enhanced systematic mapping](https://doi.org/10.1038/s41467-025-61485-8)<br><small>Nature Communications · with [Sarah Lück](/cdr-researcher-census/researchers/sarah-luck-a5041797/), [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Benedict Probst](/cdr-researcher-census/researchers/benedict-probst-a5091139/), [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), [Daniela Thrän](/cdr-researcher-census/researchers/daniela-thran-a5012569/), David Keller and 20 more</small> | CDR in general | 42 |
 | 2025 | [Clustering direct air capture and low-temperature waste heat sources to optimise the United Kingdom’s future energy system](https://doi.org/10.1016/j.enconman.2025.120588)<br><small>Energy Conversion and Management · with A. B. Middleton, Katie G. Cooper, S. M. Smith, Budimir Rosic</small> | DAC | 10 |
 | 2024 | [The carbon dioxide removal gap](https://doi.org/10.1038/s41558-024-01984-6)<br><small>Nature Climate Change · with [William F. Lamb](/cdr-researcher-census/researchers/william-f-lamb-a5002742/), [Carter M. Powis](/cdr-researcher-census/researchers/carter-m-powis-a5038337/), [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/), [Gregory F. Nemet](/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/), [Harry Smith](/cdr-researcher-census/researchers/harry-smith-a5074711/), [Jan Steinhauser](/cdr-researcher-census/researchers/jan-steinhauser-a5062853/) and 8 more</small> | CDR in general | 161 |

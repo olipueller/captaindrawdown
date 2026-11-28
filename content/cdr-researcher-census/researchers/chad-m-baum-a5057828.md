@@ -1,7 +1,7 @@
 ---
 title: "Chad M. Baum"
 description: "Chad M. Baum, Aarhus University, Denmark. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 3 by activity, 3 by citations; Europe rank 2 by activity, 2 by citations). 85 publications, h-index 26, 1,980 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/chad-m-baum-a5057828/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
   <tr><th>Top lists, CDR in general</th><td>worldwide: rank 3 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 3 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 2 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 2 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>26</td></tr>
   <tr><th>Citations</th><td>1,980</td></tr>
   <tr><th>Publications</th><td>85</td></tr>
-  <tr><th>Share of publications on CDR</th><td>42.4%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-6513-5518">ORCID</a> · <a href="https://openalex.org/A5057828579">OpenAlex</a></td></tr>
 </table>
 
@@ -44,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-35 CDR-relevant works since 2021, by pathway: CDR in general 30, DAC 3, Enhanced Weathering 1, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+35 CDR-relevant works since 2021, by pathway: CDR in general 30, DAC 3, Enhanced Weathering 1, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://doi.org/10.70212/cdrxiv.2026417.v1)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 98 more</small> | Enhanced Weathering | 5 |
+| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://doi.org/10.70212/cdrxiv.2026417.v1)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 97 more</small> | Enhanced Weathering | 5 |
 | 2026 | [A multiplicity of tomorrows from ‘giving the world cancer’ to ‘colonizing space’: Imagining 299 climate intervention futures from a foresight exercise across 44 focus groups](https://doi.org/10.1016/j.envsci.2026.104367)<br><small>with [Benjamin K. Sovacool](/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/), Francesc Martori, Livia Fritz, Ramit Debnath, Roberto Cantoni</small> | CDR in general | 3 |
 | 2026 | [Chapter 6: Perceptions and Communication, The State of Carbon Dioxide Removal](https://openalex.org/W7172564256)<br><small>with [Rob Bellamy](/cdr-researcher-census/researchers/rob-bellamy-a5054398/), Christine Merk, [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/) and 3 more</small> | CDR in general | 2 |
 | 2026 | [Public support for novel carbon removal hinges on procedural and distributive fairness](https://doi.org/10.1038/s41558-026-02741-7)<br><small>with Livia Fritz, Christine Merk, Lucilla Losi, Michela Boldrini, Valentina Bosetti, [Benjamin K. Sovacool](/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/)</small> | CDR in general | 2 |
@@ -58,7 +55,7 @@ robots: "index, follow"
 | 2025 | [Beyond environmental identity: Testing public support for novel carbon dioxide removal in Australia using structural modelling](https://doi.org/10.1016/j.jenvman.2025.127633)<br><small>Journal of Environmental Management · with Yuwan Malakar, John Gardner, Kerryn Brent, Livia Fritz, Talia Jeanneret, [Benjamin K. Sovacool](/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/)</small> | CDR in general | 10 |
 | 2025 | [Social attitudes towards climate interventions: Are European publics uninformed about carbon removal and solar radiation management?](https://doi.org/10.1016/j.envsci.2025.104287)<br><small>with [Benjamin K. Sovacool](/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/), [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/), Hans Jakob Walnum, Livia Fritz, Lucilla Losi and 1 more</small> | CDR in general | 7 |
 | 2025 | [Exploring global climate intervention experiments: sociotechnical promises, innovation dynamics, and perceived co-impacts across 20 projects and pilots](https://doi.org/10.1007/s11625-025-01696-6)<br><small>Sustainability Science · with [Benjamin K. Sovacool](/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/), Livia Fritz, [Sean Low](/cdr-researcher-census/researchers/sean-low-a5005320/)</small> | CDR in general | 0 |
-| 2025 | [Assessment report on climate interventions governance strategies](https://doi.org/10.5281/zenodo.17980941)<br><small>Zenodo (CERN European Organization for Nuclear Research) · with [Benjamin K. Sovacool](/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/), Lara Aleluia Reis, Pietro Andreoni, Massimo Tavoni</small> | CDR in general | 0 |
+| 2025 | [Assessment report on climate interventions governance strategies](https://doi.org/10.5281/zenodo.17980940)<br><small>Zenodo (repository) · with [Benjamin K. Sovacool](/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/), Lara Aleluia Reis, Pietro Andreoni, Massimo Tavoni</small> | CDR in general | 0 |
 | 2024 | [Public perceptions and support of climate intervention technologies across the Global North and Global South](https://doi.org/10.1038/s41467-024-46341-5)<br><small>Nature Communications · with Livia Fritz, [Sean Low](/cdr-researcher-census/researchers/sean-low-a5005320/), [Benjamin K. Sovacool](/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/)</small> | CDR in general | 130 |
 | 2024 | [Public engagement for inclusive and sustainable governance of climate interventions](https://doi.org/10.1038/s41467-024-48510-y)<br><small>Nature Communications · with Livia Fritz, [Sean Low](/cdr-researcher-census/researchers/sean-low-a5005320/), [Benjamin K. Sovacool](/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/)</small> | CDR in general | 114 |
 | 2024 | [Public perceptions on carbon removal from focus groups in 22 countries](https://doi.org/10.1038/s41467-024-47853-w)<br><small>Nature Communications · with [Sean Low](/cdr-researcher-census/researchers/sean-low-a5005320/), Livia Fritz, [Benjamin K. Sovacool](/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/)</small> | CDR in general | 82 |

@@ -1,7 +1,7 @@
 ---
 title: "Ahmed Sodiq"
 description: "Ahmed Sodiq, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 219 by activity, 51 by citations). 31 publications, h-index 17, 3,052 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/ahmed-sodiq-a5005608/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Hamad bin Khalifa University</td></tr>
   <tr><th>Country</th><td>Qatar</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 219 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 51 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 219 by activity (beyond the list), rank 51 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>h-index</th><td>17</td></tr>
   <tr><th>Citations</th><td>3,052</td></tr>
   <tr><th>Publications</th><td>31</td></tr>
-  <tr><th>Share of publications on CDR</th><td>22.6%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-4299-9495">ORCID</a> · <a href="https://openalex.org/A5005608947">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: DAC 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: DAC 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -54,7 +51,7 @@ robots: "index, follow"
 | 2023 | [Emerging trends in direct air capture of CO<sub>2</sub>: a review of technology options targeting net-zero emissions](https://doi.org/10.1039/d2ra07940b)<br><small>RSC Advances · with [Yasser M. Abdullatif](/cdr-researcher-census/researchers/yasser-m-abdullatif-a5059366/), [Muftah H. El‐Naas](/cdr-researcher-census/researchers/muftah-h-elnaas-a5011669/), Namra Mir, [Tareq Al‐Ansari](/cdr-researcher-census/researchers/tareq-alansari-a5086098/), [Yusuf Biçer](/cdr-researcher-census/researchers/yusuf-bicer-a5022863/), [Abdulkarem I. Amhamed](/cdr-researcher-census/researchers/abdulkarem-i-amhamed-a5037947/)</small> | DAC | 135 |
 | 2023 | [Optimizing chemisorption based direct air capture unit efficiency in HVAC systems: A study on the impact of DAC location and adsorption conditions as a response to the climate crisis and indoor air quality](https://doi.org/10.1016/j.enconman.2023.117280)<br><small>Energy Conversion and Management · with [Yasser M. Abdullatif](/cdr-researcher-census/researchers/yasser-m-abdullatif-a5059366/), [Nashaat N. Nassar](/cdr-researcher-census/researchers/nashaat-n-nassar-a5009532/), [Tareq Al‐Ansari](/cdr-researcher-census/researchers/tareq-alansari-a5086098/), [Abdulkarem I. Amhamed](/cdr-researcher-census/researchers/abdulkarem-i-amhamed-a5037947/)</small> | DAC | 48 |
 | 2023 | [Unlocking the potentials of integrating direct air capture with HVAC system](https://doi.org/10.1016/b978-0-443-15274-0.50224-9)<br><small>Computer-aided chemical engineering/Computer aided chemical engineering · with [Yasser M. Abdullatif](/cdr-researcher-census/researchers/yasser-m-abdullatif-a5059366/), Odi Fawwaz Alrebei, [Tareq Al‐Ansari](/cdr-researcher-census/researchers/tareq-alansari-a5086098/), [Abdulkarem I. Amhamed](/cdr-researcher-census/researchers/abdulkarem-i-amhamed-a5037947/)</small> | DAC | 8 |
-| 2022 | [A review on progress made in direct air capture of CO <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="inline" id="d1e1035" altimg="si1.svg"> <mml:msub> <mml:mrow/> <mml:mrow> <mml:mn>2</mml:mn> </mml:mrow> </mml:msub> </mml:math>](https://doi.org/10.1016/j.eti.2022.102991)<br><small>Environmental Technology & Innovation · with [Arash Ostovar](/cdr-researcher-census/researchers/arash-ostovar-a5019334/), [Brahim Aïssa](/cdr-researcher-census/researchers/brahim-aissa-a5078722/), [Muftah H. El‐Naas](/cdr-researcher-census/researchers/muftah-h-elnaas-a5011669/), [Nashaat N. Nassar](/cdr-researcher-census/researchers/nashaat-n-nassar-a5009532/), [Yasser M. Abdullatif](/cdr-researcher-census/researchers/yasser-m-abdullatif-a5059366/), [Abdulkarem I. Amhamed](/cdr-researcher-census/researchers/abdulkarem-i-amhamed-a5037947/)</small> | DAC | 355 |
+| 2022 | [A review on progress made in direct air capture of CO &lt;mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="inline" id="d1e1035" altimg="si1.svg"&gt; 2](https://doi.org/10.1016/j.eti.2022.102991)<br><small>Environmental Technology & Innovation · with [Arash Ostovar](/cdr-researcher-census/researchers/arash-ostovar-a5019334/), [Brahim Aïssa](/cdr-researcher-census/researchers/brahim-aissa-a5078722/), [Muftah H. El‐Naas](/cdr-researcher-census/researchers/muftah-h-elnaas-a5011669/), [Nashaat N. Nassar](/cdr-researcher-census/researchers/nashaat-n-nassar-a5009532/), [Yasser M. Abdullatif](/cdr-researcher-census/researchers/yasser-m-abdullatif-a5059366/), [Abdulkarem I. Amhamed](/cdr-researcher-census/researchers/abdulkarem-i-amhamed-a5037947/)</small> | DAC | 355 |
 
 ---
 

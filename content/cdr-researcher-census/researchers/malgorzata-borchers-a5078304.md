@@ -1,7 +1,7 @@
 ---
 title: "Malgorzata Borchers"
 description: "Malgorzata Borchers, Helmholtz Centre for Environmental Research, Germany. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 17 by activity, 1208 by citations; Europe rank 14 by activity, 551 by citations), CDR in general (worldwide rank 135 by activity, 84 by citations). 37 publications, h-index 10, 358 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/malgorzata-borchers-a5078304/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -30,14 +30,11 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Helmholtz Centre for Environmental Research</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 17 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 1208 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 14 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 551 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 135 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 84 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 17 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 1208 by citations (beyond the list); Europe: rank 14 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 551 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 135 by activity (beyond the list), rank 84 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>h-index</th><td>10</td></tr>
   <tr><th>Citations</th><td>358</td></tr>
   <tr><th>Publications</th><td>37</td></tr>
-  <tr><th>Share of publications on CDR</th><td>40.5%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-6392-1216">ORCID</a> · <a href="https://openalex.org/A5078304290">OpenAlex</a></td></tr>
 </table>
 
@@ -45,14 +42,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant works since 2021, by pathway: CDR in general 5, BECCS 4, Biochar 1, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: CDR in general 5, BECCS 4, Biochar 1, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [A Modular BECCS Process Chain Framework from Biomass to Carbon Removal](https://doi.org/10.70212/cdrxiv.2026508.v1)<br><small>with Viola Schaber, [Ronja Wollnik](/cdr-researcher-census/researchers/ronja-wollnik-a5098773/), [Daniela Thrän](/cdr-researcher-census/researchers/daniela-thran-a5012569/)</small> | BECCS | 1 |
 | 2026 | [Evaluating Bio-based CDR Pathways through an Integrated Energy-land Optimization Framework for Germany](https://doi.org/10.5071/34theubce2026-2bo.6.5)<br><small>with M. Sadr, D.E. Aliabadi, [Danial Esmaeili Aliabadi](/cdr-researcher-census/researchers/danial-esmaeili-aliabadi-a5029647/), M. Borchers, R. Wollnik, [Ronja Wollnik](/cdr-researcher-census/researchers/ronja-wollnik-a5098773/) and 1 more</small> | BECCS; Biochar | 0 |
 | 2025 | [Scientific literature on carbon dioxide removal revealed as much larger through AI-enhanced systematic mapping](https://doi.org/10.1038/s41467-025-61485-8)<br><small>Nature Communications · with [Sarah Lück](/cdr-researcher-census/researchers/sarah-luck-a5041797/), [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Benedict Probst](/cdr-researcher-census/researchers/benedict-probst-a5091139/), [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), [Daniela Thrän](/cdr-researcher-census/researchers/daniela-thran-a5012569/), David Keller and 20 more</small> | CDR in general | 42 |
-| 2025 | [Exploring Site‐Specific Carbon Dioxide Removal Options With Storage or Sequestration in the Marine Environment – The 10 Mt CO<sub>2</sub> yr<sup>−1</sup> Removal Challenge for Germany](https://doi.org/10.1029/2024ef004902)<br><small>Earth s Future · with [Wanxuan Yao](/cdr-researcher-census/researchers/wanxuan-yao-a5069543/), A. S. Chua, Achim Kopf, Alexander Proelß, [Amrita Bhaumik](/cdr-researcher-census/researchers/amrita-bhaumik-a5070177/), Amy J. Anschutz and 59 more</small> | Ocean CDR | 17 |
+| 2025 | [Exploring Site‐Specific Carbon Dioxide Removal Options With Storage or Sequestration in the Marine Environment – The 10 Mt CO<sub>2</sub> yr<sup>−1</sup> Removal Challenge for Germany](https://doi.org/10.1029/2024ef004902)<br><small>Earth s Future · with [Wanxuan Yao](/cdr-researcher-census/researchers/wanxuan-yao-a5069543/), A. S. Chua, Achim Kopf, Alexander Proelß, [Amrita Bhaumik](/cdr-researcher-census/researchers/amrita-bhaumik-a5070177/), Amy J. Anschutz and 59 more</small> | Ocean CDR | 17 |
 | 2025 | [The role of BECCS in Germany: a key to sustainable and permanent CO<sub>2</sub> removal?](https://doi.org/10.1088/2515-7620/ae02ee)<br><small>Environmental Research Communications · with [Daniela Thrän](/cdr-researcher-census/researchers/daniela-thran-a5012569/), Daniela Siedschlag, Danny Otto, Kai Radtke, Katja Oehmichen, [Matthias Jordan](/cdr-researcher-census/researchers/matthias-jordan-a5033535/) and 6 more</small> | BECCS | 8 |
 | 2024 | [A Comprehensive Assessment of Carbon Dioxide Removal Options for Germany](https://doi.org/10.1029/2023ef003986)<br><small>Earth s Future · with [Andreas Oschlies](/cdr-researcher-census/researchers/andreas-oschlies-a5063745/), Angela Stevenson, Aram Kalhori, Christian Dold, Christopher Yeates, Cornelia Schmidt‐Hattenberger and 21 more</small> | CDR in general | 44 |
 | 2024 | [Dynamics of bio-based carbon dioxide removal in Germany](https://doi.org/10.1038/s41598-024-71017-x)<br><small>Scientific Reports · with [Ronja Wollnik](/cdr-researcher-census/researchers/ronja-wollnik-a5098773/), Jakob Hildebrandt, Kai Radtke, Kathleen Meisel, Marco Selig, Nóra Szarka and 7 more</small> | CDR in general | 16 |

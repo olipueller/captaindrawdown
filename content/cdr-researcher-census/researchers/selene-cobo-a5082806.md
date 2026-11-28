@@ -1,10 +1,11 @@
 ---
 title: "Selene Cobo"
 description: "Selene Cobo, Universidad de Cantabria, Spain. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 75 by activity, 242 by citations; Europe rank 50 by activity, 154 by citations). 37 publications, h-index 13, 827 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/selene-cobo-a5082806/"
 layout: "researcher"
-pathway: "CDR in general"
+pathway: "DAC"
+pathway_row: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
@@ -29,14 +30,11 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>Universidad de Cantabria</td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
-  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 75 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 242 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 50 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 154 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 75 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 242 by citations (beyond the list); Europe: rank 50 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 154 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>13</td></tr>
   <tr><th>Citations</th><td>827</td></tr>
   <tr><th>Publications</th><td>37</td></tr>
-  <tr><th>Share of publications on CDR</th><td>27.0%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-2879-6261">ORCID</a> · <a href="https://openalex.org/A5082806753">OpenAlex</a></td></tr>
 </table>
 
@@ -44,13 +42,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: CDR in general 4, BECCS 3, DAC 3, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: CDR in general 3, BECCS 3, DAC 3, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Negative emissions technologies and practices could challenge global resource supply and environmental limits](https://doi.org/10.1038/s43247-026-03348-8)<br><small>Communications Earth & Environment · with Ángel Galán-Martín, [Ángel Galán‐Martín](/cdr-researcher-census/researchers/angel-galanmartin-a5067787/), Gonzalo Guillén-Gosálbez, [Gonzalo Guillén‐Gosálbez](/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/)</small> | CDR in general | 5 |
 | 2026 | [Delayed Climate Benefits and Toxicity Risks Could Hinder the Sustainable Deployment of Enhanced Weathering](https://doi.org/10.1021/acs.est.6c08993)<br><small>with Gonzalo Guillén Gosalbez, [Gonzalo Guillén‐Gosálbez](/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/)</small> | Enhanced Weathering | 1 |
-| 2025 | [Negative emissions pose trade-offs among human health, planetary boundaries and mineral resources](https://doi.org/10.21203/rs.3.rs-6403773/v1)<br><small>preprint · with [Ángel Galán‐Martín](/cdr-researcher-census/researchers/angel-galanmartin-a5067787/), [Gonzalo Guillén‐Gosálbez](/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/)</small> | CDR in general | 0 |
 | 2024 | [Responsible carbon dioxide removals and the EU’s 2040 climate target](https://doi.org/10.1088/1748-9326/ad6d83)<br><small>Environmental Research Letters · with [Kati Koponen](/cdr-researcher-census/researchers/kati-koponen-a5091330/), A. J. Paul, Alice Evatt, Chieh-Yu Lee, [David Reiner](/cdr-researcher-census/researchers/david-reiner-a5085217/), Fabian Levihn and 13 more</small> | CDR in general | 16 |
 | 2023 | [Sustainable scale-up of negative emissions technologies and practices: where to focus](https://doi.org/10.1088/1748-9326/acacb3)<br><small>Environmental Research Letters · with António Valente, [David Reiner](/cdr-researcher-census/researchers/david-reiner-a5085217/), [Lorie Hamelin](/cdr-researcher-census/researchers/lorie-hamelin-a5085714/), [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/), Valentina Negri, [Gonzalo Guillén‐Gosálbez](/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/)</small> | CDR in general | 59 |
 | 2022 | [Human and planetary health implications of negative emissions technologies](https://doi.org/10.1038/s41467-022-30136-7)<br><small>Nature Communications · with Mark A. J. Huijbregts, Víctor Tulus, [Ángel Galán‐Martín](/cdr-researcher-census/researchers/angel-galanmartin-a5067787/), [Gonzalo Guillén‐Gosálbez](/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/)</small> | BECCS; DAC | 55 |

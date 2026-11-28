@@ -1,7 +1,7 @@
 ---
 title: "Cara Nichole Maesano"
 description: "Cara Nichole Maesano, Rocky Mountain Institute, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1012 by activity, 58 by citations), Enhanced Weathering (worldwide rank 407 by activity, 83 by citations). 56 publications, h-index 22, 2,051 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/cara-nichole-maesano-a5016028/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -30,14 +30,11 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Rocky Mountain Institute</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1012 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 58 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 407 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 83 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1012 by activity (beyond the list), rank 58 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 407 by activity (beyond the list), rank 83 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>h-index</th><td>22</td></tr>
   <tr><th>Citations</th><td>2,051</td></tr>
   <tr><th>Publications</th><td>56</td></tr>
-  <tr><th>Share of publications on CDR</th><td>14.3%</td></tr>
-  <tr><th>Trajectory</th><td>Exiting</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-7704-1749">ORCID</a> · <a href="https://openalex.org/A5016028954">OpenAlex</a></td></tr>
 </table>
 
@@ -45,12 +42,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant works since 2021, by pathway: Enhanced Weathering 3, Mineralization 2, Ocean CDR 2, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: Enhanced Weathering 3, Mineralization 2, Ocean CDR 2, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2024 | [A review of measurement for quantification of carbon dioxide removal by enhanced weathering in soil](https://doi.org/10.3389/fclim.2024.1345224)<br><small>Frontiers in Climate · with Matthew O Clarkson, [Christina Larkin](/cdr-researcher-census/researchers/christina-larkin-a5074798/), [Philipp Swoboda](/cdr-researcher-census/researchers/philipp-swoboda-a5038674/), [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), [Tom Reershemius](/cdr-researcher-census/researchers/tom-reershemius-a5008768/), [James Campbell](/cdr-researcher-census/researchers/james-campbell-a5089134/)</small> | Enhanced Weathering | 96 |
 | 2023 | [A roadmap for achieving scalable, safe, and low-cost direct air carbon capture and storage](https://doi.org/10.1039/d3ee01008b)<br><small>Energy & Environmental Science · with Lukas Küng, [Charithea Charalambous](/cdr-researcher-census/researchers/charithea-charalambous-a5040855/), [Daniel G. Pike](/cdr-researcher-census/researchers/daniel-g-pike-a5088728/), Fergus Mcilwaine, [John F. Young](/cdr-researcher-census/researchers/john-f-young-a5108406/), Karen Strassel and 5 more</small> | DAC | 139 |
+| 2023 | [A review of measurement for quantification of carbon dioxide removal by enhanced weathering in soil](https://doi.org/10.3389/fclim.2024.1345224)<br><small>Frontiers in Climate · with Matthew O Clarkson, [Christina Larkin](/cdr-researcher-census/researchers/christina-larkin-a5074798/), [Philipp Swoboda](/cdr-researcher-census/researchers/philipp-swoboda-a5038674/), [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), [Tom Reershemius](/cdr-researcher-census/researchers/tom-reershemius-a5008768/), [James Campbell](/cdr-researcher-census/researchers/james-campbell-a5089134/)</small> | Enhanced Weathering | 96 |
 | 2022 | [Geochemical Negative Emissions Technologies: Part I. Review](https://doi.org/10.3389/fclim.2022.879133)<br><small>Frontiers in Climate · with [James Campbell](/cdr-researcher-census/researchers/james-campbell-a5089134/), [Daniel G. Pike](/cdr-researcher-census/researchers/daniel-g-pike-a5088728/), [Daniel Goodwin](/cdr-researcher-census/researchers/daniel-goodwin-a5039142/), [Edward S. Boyden](/cdr-researcher-census/researchers/edward-s-boyden-a5109593/), [Loren L. Looger](/cdr-researcher-census/researchers/loren-l-looger-a5054436/), [Olivia Hawrot](/cdr-researcher-census/researchers/olivia-hawrot-a5085624/) and 5 more</small> | Enhanced Weathering; Mineralization; Ocean CDR | 92 |
 | 2022 | [Geochemical Negative Emissions Technologies: Part II. Roadmap](https://doi.org/10.3389/fclim.2022.945332)<br><small>with [Daniel G. Pike](/cdr-researcher-census/researchers/daniel-g-pike-a5088728/), [Daniel Goodwin](/cdr-researcher-census/researchers/daniel-goodwin-a5039142/), [Edward S. Boyden](/cdr-researcher-census/researchers/edward-s-boyden-a5109593/), [James Campbell](/cdr-researcher-census/researchers/james-campbell-a5089134/), [Loren L. Looger](/cdr-researcher-census/researchers/loren-l-looger-a5054436/), [Olivia Hawrot](/cdr-researcher-census/researchers/olivia-hawrot-a5085624/) and 5 more</small> | Enhanced Weathering; Mineralization; Ocean CDR | 21 |
 

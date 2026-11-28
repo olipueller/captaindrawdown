@@ -1,7 +1,7 @@
 ---
 title: "Dong‐Yeun Koh"
 description: "Dong‐Yeun Koh, Korea Advanced Institute of Science and Technology, South Korea. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 20 by activity, 424 by citations). 136 publications, h-index 33, 3,544 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/dongyeun-koh-a5082658/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Korea Advanced Institute of Science and Technology</td></tr>
   <tr><th>Country</th><td>South Korea</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 20 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 424 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 20 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 424 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>33</td></tr>
   <tr><th>Citations</th><td>3,544</td></tr>
   <tr><th>Publications</th><td>136</td></tr>
-  <tr><th>Share of publications on CDR</th><td>11.0%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-6049-9371">ORCID</a> · <a href="https://openalex.org/A5082658370">OpenAlex</a></td></tr>
 </table>
 
@@ -44,13 +41,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-13 CDR-relevant works since 2021, by pathway: DAC 12, Mineralization 1, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+13 CDR-relevant works since 2021, by pathway: DAC 12, Mineralization 1, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Scale-bridging solid adsorbents for direct air capture: integrating material chemistry, structured contactors, and advanced regeneration processes](https://doi.org/10.1039/d6ta01777k)<br><small>with [Injun Park](/cdr-researcher-census/researchers/injun-park-a5065407/), Inhwan Park, Karoline L. Hebisch, Minhyung Lee, Sieun Kim</small> | DAC | 9 |
 | 2026 | [Additive manufacturing of architected Ca(OH)2 monoliths for accelerated CO2 mineralization](https://doi.org/10.1016/j.ccst.2026.100568)<br><small>Carbon Capture Science & Technology · with [Injun Park](/cdr-researcher-census/researchers/injun-park-a5065407/), Byeongju Jeon, Huiryung Heo, Jay H. Lee, Siyoung Q. Choi and 1 more</small> | DAC; Mineralization | 2 |
-| 2026 | [Solvent-Free Manufacturing of Electrified Structured Sorbents for Scalable Direct Air Capture](https://doi.org/10.26434/chemrxiv.15000091/v1)<br><small>with [Injun Park](/cdr-researcher-census/researchers/injun-park-a5065407/), Aqil Jamal, Huiryung Heo, Inhwan Park, Jinsu Kim and 5 more</small> | DAC | 2 |
+| 2026 | [Solvent-Free Manufacturing of Electrified Structured Sorbents for Scalable Direct Air Capture](https://doi.org/10.26434/chemrxiv.15000091/v1)<br><small>with [Injun Park](/cdr-researcher-census/researchers/injun-park-a5065407/), Aqil Jamal, Huiryung Heo, Inhwan Park, Jinsu Kim and 4 more</small> | DAC | 2 |
 | 2026 | [Sub-hour Rapid Cycling of Direct Air Capture Enabled by Engineered Hollow Fiber Sorbents](https://doi.org/10.1021/acssuschemeng.5c11415)<br><small>ACS Sustainable Chemistry & Engineering · with [Injun Park](/cdr-researcher-census/researchers/injun-park-a5065407/), Jinhong Jeong, Karoline L. Hebisch, Kyunam Kim, [Matthew J. Realff](/cdr-researcher-census/researchers/matthew-j-realff-a5078923/) and 2 more</small> | DAC | 1 |
 | 2026 | [A Compact Hollow Fiber Electrode Assembly Architecture for Continuous Electrochemical Marine Carbon Dioxide Removal](https://doi.org/10.1002/aenm.71205)<br><small>with I O Park, Jung Hun Lee, Seung‐Jeong Oh, [T. Alan Hatton](/cdr-researcher-census/researchers/t-alan-hatton-a5046348/), Young Hun Lee</small> | Ocean CDR | 0 |
 | 2026 | [Impregnation of liquid-like nanoparticle organic hybrid materials in mesoporous fiber sorbent with hierarchical structures for scalable direct air capture](https://doi.org/10.1016/j.cej.2026.181601)<br><small>with Yugyeong Sung, [Ah‐Hyung Alissa Park](/cdr-researcher-census/researchers/ahhyung-alissa-park-a5046175/), Ingyu Park, Miseong Kim, Seungin Lee, Yeonwook Kim and 2 more</small> | DAC | 0 |

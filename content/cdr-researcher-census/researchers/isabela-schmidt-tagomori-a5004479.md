@@ -1,7 +1,7 @@
 ---
 title: "Isabela Schmidt Tagomori"
 description: "Isabela Schmidt Tagomori, Netherlands Environmental Assessment Agency, Netherlands. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 487 by activity, 95 by citations). 49 publications, h-index 12, 748 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/isabela-schmidt-tagomori-a5004479/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Netherlands Environmental Assessment Agency</td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 487 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 95 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 487 by activity (beyond the list), rank 95 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>h-index</th><td>12</td></tr>
   <tr><th>Citations</th><td>748</td></tr>
   <tr><th>Publications</th><td>49</td></tr>
-  <tr><th>Share of publications on CDR</th><td>12.2%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-0469-6055">ORCID</a> · <a href="https://openalex.org/A5004479493">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: CDR in general 2, BECCS 2, Biochar 1, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: CDR in general 2, BECCS 2, Biochar 1, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -52,7 +49,7 @@ robots: "index, follow"
 | 2026 | [Carbon dioxide removal consistent with climate pledges: a multi-model assessment of regional potential](https://doi.org/10.1039/d6va00109b)<br><small>with Roan Chadsey, Catrin Harris, [Detlef P. van Vuuren](/cdr-researcher-census/researchers/detlef-p-van-vuuren-a5082748/), [Haewon McJeon](/cdr-researcher-census/researchers/haewon-mcjeon-a5062879/), Hattie Whittaker, Jae Edmonds and 13 more</small> | Biochar; Enhanced Weathering | 2 |
 | 2026 | [Carbon dioxide removal deployment and sustainability assessment in the low emission scenarios for CMIP7](https://doi.org/10.5281/zenodo.23210746)<br><small>preprint · with Osamu Nishiura, [Alexander Popp](/cdr-researcher-census/researchers/alexander-popp-a5088947/), [Anne Merfort](/cdr-researcher-census/researchers/anne-merfort-a5022363/), [Candelaria Bergero](/cdr-researcher-census/researchers/candelaria-bergero-a5081360/), Christoph Bertram, Cindy G. Azuero-Pedraza and 42 more</small> | CDR in general | 0 |
 | 2024 | [Reducing sectoral hard-to-abate emissions to limit reliance on carbon dioxide removal](https://doi.org/10.1038/s41558-024-02025-y)<br><small>Nature Climate Change · with Oreane Y. Edelenbosch, Andries F. Hof, Elke Stehfest, Harmen Sytze de Boer, Hsing-Hsuan Chen, [Jonathan Doelman](/cdr-researcher-census/researchers/jonathan-doelman-a5006446/) and 9 more</small> | BECCS | 155 |
-| 2022 | [<scp>BLOEM</scp>: A spatially explicit model of bioenergy and carbon capture and storage, applied to Brazil](https://doi.org/10.1111/gcbb.13008)<br><small>GCB Bioenergy · with [Detlef P. van Vuuren](/cdr-researcher-census/researchers/detlef-p-van-vuuren-a5082748/), Gerd Brantes Angelkorte, [Pedro Rochedo](/cdr-researcher-census/researchers/pedro-rochedo-a5013873/), Roberto Schaeffer, [Vassilis Daioglou](/cdr-researcher-census/researchers/vassilis-daioglou-a5020000/), Alexandre Szklo</small> | BECCS | 14 |
+| 2022 | [BLOEM: A spatially explicit model of bioenergy and carbon capture and storage, applied to Brazil](https://doi.org/10.1111/gcbb.13008)<br><small>GCB Bioenergy · with [Detlef P. van Vuuren](/cdr-researcher-census/researchers/detlef-p-van-vuuren-a5082748/), Gerd Brantes Angelkorte, [Pedro Rochedo](/cdr-researcher-census/researchers/pedro-rochedo-a5013873/), Roberto Schaeffer, [Vassilis Daioglou](/cdr-researcher-census/researchers/vassilis-daioglou-a5020000/), Alexandre Szklo</small> | BECCS | 14 |
 
 ---
 

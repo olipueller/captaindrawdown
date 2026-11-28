@@ -82,7 +82,7 @@ Person-level data is published only for the researchers in the top lists per pat
 
 Two lists per pathway, each worldwide (top 100) and for Europe (top 50): **most active**, where every CDR paper since 2021 counts with a weight that halves every three years (`activity_score`; ties by paper count, then citations), and **most cited**, by citations to those papers. Every row carries its rank in the other ordering (`rank_by_citations` or `rank_by_activity`) and per-year paper counts, so you can re-rank for any year. Each pathway has its own page with all four tables. Institution comes from the researcher's own papers 2024–2026 where at least three carry one (`institution_source` = works, or works_raw when taken from the affiliation text), else from the ORCID record (orcid), else from the OpenAlex author profile (openalex, the least reliable source).
 
-| Pathway | Researchers with papers since 2021 | Most active | Most cited | Europe in the active top 100 | Lists |
+| Pathway | Researchers with papers since 2021 | Most active | Most cited | Europe on the most-active list | Lists |
 |---|---|---|---|---|---|
 | [DAC](/data/researchers/dac/) | 7,466 | Christopher W. Jones | Christopher W. Jones | 27 of 100 | [page](/data/researchers/dac/) · [active CSV](/data/v1/2026-12/top100_dac.csv) · [Europe CSV](/data/v1/2026-12/top50_europe_dac.csv) · [cited CSV](/data/v1/2026-12/top100_cited_dac.csv) |
 | [BECCS](/data/researchers/beccs/) | 2,593 | William Joe Sagues | Marco Mazzotti | 70 of 100 | [page](/data/researchers/beccs/) · [active CSV](/data/v1/2026-12/top100_beccs.csv) · [Europe CSV](/data/v1/2026-12/top50_europe_beccs.csv) · [cited CSV](/data/v1/2026-12/top100_cited_beccs.csv) |

@@ -1,7 +1,7 @@
 ---
 title: "Erika Callagon La Plante"
 description: "Erika Callagon La Plante, University of California, Davis, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 25 by activity, 6 by citations), Ocean CDR (worldwide rank 71 by activity, 51 by citations). 71 publications, h-index 20, 1,372 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/erika-callagon-la-plante-a5071999/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -32,12 +32,9 @@ robots: "index, follow"
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
   <tr><th>Top lists, Mineralization</th><td>worldwide: rank 25 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 6 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 71 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 51 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>20</td></tr>
   <tr><th>Citations</th><td>1,372</td></tr>
   <tr><th>Publications</th><td>71</td></tr>
-  <tr><th>Share of publications on CDR</th><td>14.1%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-5273-9523">ORCID</a> · <a href="https://openalex.org/A5071999876">OpenAlex</a></td></tr>
 </table>
 
@@ -45,7 +42,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant works since 2021, by pathway: Ocean CDR 8, Mineralization 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: Ocean CDR 7, Mineralization 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -55,7 +52,6 @@ robots: "index, follow"
 | 2025 | [Seawater carbonate chemistry based carbon dioxide removal: towards commonly agreed principles for carbon monitoring, reporting, and verification](https://doi.org/10.3389/fclim.2025.1487138)<br><small>Frontiers in Climate · with Paul R. Halloran, C. M. B. Henderson, [Christopher R. Pearce](/cdr-researcher-census/researchers/christopher-r-pearce-a5070628/), [David T. Ho](/cdr-researcher-census/researchers/david-t-ho-a5080281/), F. J. R. Taylor, Katherine Toome and 11 more</small> | Ocean CDR | 29 |
 | 2024 | [Seawater Enables High-Quality Carbon Removal](https://doi.org/10.1007/978-3-031-50244-6_9)<br><small>The minerals, metals & materials series · with [Dante Simonetti](/cdr-researcher-census/researchers/dante-simonetti-a5044603/), [David Jassby](/cdr-researcher-census/researchers/david-jassby-a5039178/), [Lorenzo Corsini](/cdr-researcher-census/researchers/lorenzo-corsini-a5076707/), [Gaurav Sant](/cdr-researcher-census/researchers/gaurav-sant-a5044493/)</small> | Ocean CDR | 1 |
 | 2023 | [Electrolytic Seawater Mineralization and the Mass Balances That Demonstrate Carbon Dioxide Removal](https://doi.org/10.1021/acsestengg.3c00004)<br><small>ACS ES&T Engineering · with Arnaud Bouissonnié, [Dante Simonetti](/cdr-researcher-census/researchers/dante-simonetti-a5044603/), [David Jassby](/cdr-researcher-census/researchers/david-jassby-a5039178/), [Lorenzo Corsini](/cdr-researcher-census/researchers/lorenzo-corsini-a5076707/), [Steven Bustillos](/cdr-researcher-census/researchers/steven-bustillos-a5078750/), [Thomas Traynor](/cdr-researcher-census/researchers/thomas-traynor-a5025446/) and 2 more</small> | Mineralization; Ocean CDR | 85 |
-| 2023 | [Alkaline cation enrichment and water electrolysis to provide CO&lt;sub&gt;2&lt;/sub&gt; mineralization and global-scale carbon management](https://www.osti.gov/biblio/1924982)<br><small>OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information) · with [Gaurav Sant](/cdr-researcher-census/researchers/gaurav-sant-a5044493/), [Abdulaziz A. Alturki](/cdr-researcher-census/researchers/abdulaziz-a-alturki-a5002659/), [Dante Simonetti](/cdr-researcher-census/researchers/dante-simonetti-a5044603/), [David Jassby](/cdr-researcher-census/researchers/david-jassby-a5039178/), [Jingbo Wang](/cdr-researcher-census/researchers/jingbo-wang-a5100456/), Xin Chen</small> | Mineralization; Ocean CDR | 0 |
 | 2021 | [Saline Water-Based Mineralization Pathway for Gigatonne-Scale CO 2 Management](https://doi.org/10.1021/acssuschemeng.0c08561)<br><small>with [Abdulaziz A. Alturki](/cdr-researcher-census/researchers/abdulaziz-a-alturki-a5002659/), [Dante Simonetti](/cdr-researcher-census/researchers/dante-simonetti-a5044603/), [David Jassby](/cdr-researcher-census/researchers/david-jassby-a5039178/), [Gaurav Sant](/cdr-researcher-census/researchers/gaurav-sant-a5044493/), [Jingbo Wang](/cdr-researcher-census/researchers/jingbo-wang-a5100456/), [Xin Chen](/cdr-researcher-census/researchers/xin-chen-a5101654/)</small> | Mineralization; Ocean CDR | 151 |
 | 2021 | [Controls on CO<sub>2</sub> Mineralization Using Natural and Industrial Alkaline Solids under Ambient Conditions](https://doi.org/10.1021/acssuschemeng.1c00838)<br><small>ACS Sustainable Chemistry & Engineering · with [Dante Simonetti](/cdr-researcher-census/researchers/dante-simonetti-a5044603/), Ian Shortt, Iman Mehdipour, Kai Yang, Mathieu Bauchy, [Gaurav Sant](/cdr-researcher-census/researchers/gaurav-sant-a5044493/)</small> | Mineralization | 70 |
 

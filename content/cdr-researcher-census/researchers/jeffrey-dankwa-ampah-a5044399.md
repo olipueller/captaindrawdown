@@ -1,7 +1,7 @@
 ---
 title: "Jeffrey Dankwa Ampah"
 description: "Jeffrey Dankwa Ampah, Tianjin University, China. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 14 by activity, 38 by citations). 105 publications, h-index 33, 3,192 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/jeffrey-dankwa-ampah-a5044399/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
   <tr><th>Top lists, CDR in general</th><td>worldwide: rank 14 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 38 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>33</td></tr>
   <tr><th>Citations</th><td>3,192</td></tr>
   <tr><th>Publications</th><td>105</td></tr>
-  <tr><th>Share of publications on CDR</th><td>17.1%</td></tr>
-  <tr><th>Trajectory</th><td>Declining</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-0985-151X">ORCID</a> · <a href="https://openalex.org/A5044399467">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-16 CDR-relevant works since 2021, by pathway: CDR in general 13, BECCS 3, DAC 2, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+16 CDR-relevant works since 2021, by pathway: CDR in general 13, BECCS 3, DAC 2, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -61,7 +58,7 @@ robots: "index, follow"
 | 2024 | [Near-term carbon dioxide removal deployment can minimize disruptive pace of decarbonization and economic risks towards United States’ net-zero goal](https://doi.org/10.1038/s43247-024-01916-4)<br><small>Communications Earth & Environment · with [Humphrey Adun](/cdr-researcher-census/researchers/humphrey-adun-a5027923/), Iain Staffell, [Olusola Bamisile](/cdr-researcher-census/researchers/olusola-bamisile-a5057518/), Yihua Hu, Haris R. Gilani</small> | CDR in general | 23 |
 | 2024 | [Deployment of carbon removal technologies could reduce the rapid and potentially disruptive pace of decarbonization in South Africa's climate ambitions](https://doi.org/10.1016/j.jclepro.2024.142753)<br><small>Journal of Cleaner Production · with [Sandylove Afrane](/cdr-researcher-census/researchers/sandylove-afrane-a5021147/), Jian Lin Chen, Pingjian Yang, Zhao Jinjuan, Guozhu Mao</small> | CDR in general | 10 |
 | 2024 | [Carbon dioxide removal and net zero emissions in Africa: an integrated assessment modelling based on three different land-based negative emission solutions](https://doi.org/10.1088/1748-9326/ad5dcf)<br><small>Environmental Research Letters · with Abdulfatah Abdu Yusuf, Ephraim Bonah Agyekum, [Humphrey Adun](/cdr-researcher-census/researchers/humphrey-adun-a5027923/), Michael O. Dioha, Mudassar Naseer, [Sandylove Afrane](/cdr-researcher-census/researchers/sandylove-afrane-a5021147/) and 1 more</small> | BECCS; Biochar | 10 |
-| 2024 | [Sector-specific and carbon removal targets could limit adverse impacts of climate change and promote sustainability](http://dx.doi.org/10.21203/rs.3.rs-5045485/v1)<br><small>preprint · with [Haifeng Liu](/cdr-researcher-census/researchers/haifeng-liu-a5100325/), [Chao Jin](/cdr-researcher-census/researchers/chao-jin-a5101961/), [David T. Ho](/cdr-researcher-census/researchers/david-t-ho-a5080281/), [Humphrey Adun](/cdr-researcher-census/researchers/humphrey-adun-a5027923/), [Jay Fuhrman](/cdr-researcher-census/researchers/jay-fuhrman-a5034052/), Michael O. Dioha and 8 more</small> | CDR in general | 1 |
+| 2024 | [Sector-specific and carbon removal targets could limit adverse impacts of climate change and promote sustainability](https://doi.org/10.21203/rs.3.rs-5045485/v1)<br><small>preprint · with [Haifeng Liu](/cdr-researcher-census/researchers/haifeng-liu-a5100325/), [Chao Jin](/cdr-researcher-census/researchers/chao-jin-a5101961/), [David T. Ho](/cdr-researcher-census/researchers/david-t-ho-a5080281/), [Humphrey Adun](/cdr-researcher-census/researchers/humphrey-adun-a5027923/), [Jay Fuhrman](/cdr-researcher-census/researchers/jay-fuhrman-a5034052/), Michael O. Dioha and 8 more</small> | CDR in general | 1 |
 | 2023 | [Does China's pathway to carbon neutrality require the integration of land-based biological negative emission solutions with geochemical and chemical alternatives?](https://doi.org/10.1016/j.spc.2023.12.025)<br><small>Sustainable Production and Consumption · with Bowen Li, [Chao Jin](/cdr-researcher-census/researchers/chao-jin-a5101961/), [Haifeng Liu](/cdr-researcher-census/researchers/haifeng-liu-a5100325/), [Humphrey Adun](/cdr-researcher-census/researchers/humphrey-adun-a5027923/), [Mingfa Yao](/cdr-researcher-census/researchers/mingfa-yao-a5065939/), [Sandylove Afrane](/cdr-researcher-census/researchers/sandylove-afrane-a5021147/) and 1 more</small> | CDR in general | 27 |
 | 2023 | [Ambitious near-term decarbonization and direct air capture deployment in Latin America's net-zero goal](https://doi.org/10.1016/j.esd.2023.101338)<br><small>Energy Sustainable Development/Energy for sustainable development · with [Humphrey Adun](/cdr-researcher-census/researchers/humphrey-adun-a5027923/), [Olusola Bamisile](/cdr-researcher-census/researchers/olusola-bamisile-a5057518/), Yihua Hu, Iain Staffell</small> | BECCS; DAC | 14 |
 

@@ -1,7 +1,7 @@
 ---
 title: "Kenneth Okosun"
 description: "Kenneth Okosun, Forschungszentrum Jülich, Germany. CDR Researcher Census top lists (2026-12): DAC (Europe rank 35 by activity, 492 by citations). 11 publications, h-index 2, 22 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/kenneth-okosun-a5118195/"
 layout: "researcher"
 pathway: "DAC"
@@ -27,13 +27,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Forschungszentrum Jülich</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>Europe: rank 35 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 492 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Early-career</td></tr>
+  <tr><th>Top lists, DAC</th><td>Europe: rank 35 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 492 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>2</td></tr>
   <tr><th>Citations</th><td>22</td></tr>
   <tr><th>Publications</th><td>11</td></tr>
-  <tr><th>Share of publications on CDR</th><td>63.6%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://openalex.org/A5118195894">OpenAlex</a></td></tr>
 </table>
 
@@ -41,11 +38,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant works since 2021, by pathway: DAC 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: DAC 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Global strategic deployment of Direct Air Capture technologies](https://doi.org/10.1016/j.ijggc.2026.104743)<br><small>with [Detlef Stolten](/cdr-researcher-census/researchers/detlef-stolten-a5004526/), [Freia Harzendorf](/cdr-researcher-census/researchers/freia-harzendorf-a5028836/), [Henrik Wenzel](/cdr-researcher-census/researchers/henrik-wenzel-a5102746/), [Jochen Linßen](/cdr-researcher-census/researchers/jochen-linen-a5055909/), [Mak Đukan](/cdr-researcher-census/researchers/mak-ukan-a5013904/) and 2 more</small> | DAC | 3 |
+| 2026 | [Global strategic deployment of Direct Air Capture technologies](https://doi.org/10.1016/j.ijggc.2026.104743)<br><small>with [Detlef Stolten](/cdr-researcher-census/researchers/detlef-stolten-a5004526/), [Freia Harzendorf](/cdr-researcher-census/researchers/freia-harzendorf-a5028836/), [Henrik Wenzel](/cdr-researcher-census/researchers/henrik-wenzel-a5102746/), [Jochen Linßen](/cdr-researcher-census/researchers/jochen-linen-a5055909/), [Mak Đukan](/cdr-researcher-census/researchers/mak-ukan-a5013904/), [Thomas Schöb](/cdr-researcher-census/researchers/thomas-schob-a5057352/) and 1 more</small> | DAC | 3 |
 | 2026 | [Global Cost Drivers of Direct Air Capture: Insights from Interviews and Techno-Economic Assessment](https://juser.fz-juelich.de/record/1055508)<br><small>JuSER (Forschungszentrum Jülich) · with [Mak Đukan](/cdr-researcher-census/researchers/mak-ukan-a5013904/), [Jochen Linßen](/cdr-researcher-census/researchers/jochen-linen-a5055909/), [Thomas Schöb](/cdr-researcher-census/researchers/thomas-schob-a5057352/)</small> | DAC | 0 |
 | 2025 | [Weather conditions severely impact optimal direct air capture siting](https://doi.org/10.1016/j.adapen.2025.100229)<br><small>Advances in Applied Energy · with [Henrik Wenzel](/cdr-researcher-census/researchers/henrik-wenzel-a5102746/), [Freia Harzendorf](/cdr-researcher-census/researchers/freia-harzendorf-a5028836/), [Jann Michael Weinand](/cdr-researcher-census/researchers/jann-michael-weinand-a5064139/), [Thomas Schöb](/cdr-researcher-census/researchers/thomas-schob-a5057352/), [Detlef Stolten](/cdr-researcher-census/researchers/detlef-stolten-a5004526/)</small> | DAC | 21 |
 | 2025 | [Direct Air Capture and Storage](https://juser.fz-juelich.de/record/1052647)<br><small>JuSER (Forschungszentrum Jülich) · with [Thomas Schöb](/cdr-researcher-census/researchers/thomas-schob-a5057352/), [Henrik Wenzel](/cdr-researcher-census/researchers/henrik-wenzel-a5102746/)</small> | DAC | 0 |

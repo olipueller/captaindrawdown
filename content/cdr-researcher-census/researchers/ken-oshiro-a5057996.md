@@ -1,7 +1,7 @@
 ---
 title: "Ken Oshiro"
 description: "Ken Oshiro, Hokkaido University, Japan. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 93 by activity, 245 by citations). 124 publications, h-index 30, 3,481 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/ken-oshiro-a5057996/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Hokkaido University</td></tr>
   <tr><th>Country</th><td>Japan</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 93 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 245 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 93 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 245 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>30</td></tr>
   <tr><th>Citations</th><td>3,481</td></tr>
   <tr><th>Publications</th><td>124</td></tr>
-  <tr><th>Share of publications on CDR</th><td>7.3%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-6720-409X">ORCID</a> · <a href="https://openalex.org/A5057996181">OpenAlex</a></td></tr>
 </table>
 
@@ -44,17 +41,17 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: CDR in general 6, DAC 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: CDR in general 6, DAC 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Transient reliance on carbon removal and storage in long-term energy system transitions](https://doi.org/10.21203/rs.3.rs-8393021/v1)<br><small>preprint · with [Shinichiro Fujimori](/cdr-researcher-census/researchers/shinichiro-fujimori-a5006789/), Hiroto Shiraki, Kiyoshi Takahashi, Osamu Nishiura, S. MORI, Shinichiro Asayama and 4 more</small> | CDR in general | 1 |
+| 2026 | [Transient reliance on carbon removal and storage in long-term energy system transitions](https://doi.org/10.21203/rs.3.rs-8393021/v1)<br><small>preprint · with [Shinichiro Fujimori](/cdr-researcher-census/researchers/shinichiro-fujimori-a5006789/), Hiroto Shiraki, Kiyoshi Takahashi, Osamu Nishiura, S. Mori, Shinichiro Asayama and 4 more</small> | CDR in general | 1 |
 | 2026 | [Development of a computable general equilibrium model representing direct air capture and carbon dioxide utilization](https://doi.org/10.1016/j.egycc.2026.100250)<br><small>with Osamu Nishiura, [Shinichiro Fujimori](/cdr-researcher-census/researchers/shinichiro-fujimori-a5006789/)</small> | DAC | 1 |
-| 2026 | [Indirect electrification enables the 2°C goal without reliance on carbon dioxide removal](https://doi.org/10.21203/rs.3.rs-10492629/v1)<br><small>preprint · with Hitomi Eto, S. MORI, [Shinichiro Fujimori](/cdr-researcher-census/researchers/shinichiro-fujimori-a5006789/)</small> | CDR in general | 0 |
+| 2026 | [Indirect electrification enables the 2°C goal without reliance on carbon dioxide removal](https://doi.org/10.21203/rs.3.rs-10492629/v1)<br><small>preprint · with Hitomi Eto, S. Mori, [Shinichiro Fujimori](/cdr-researcher-census/researchers/shinichiro-fujimori-a5006789/)</small> | CDR in general | 0 |
 | 2026 | [Carbon dioxide removal deployment and sustainability assessment in the low emission scenarios for CMIP7](https://doi.org/10.5281/zenodo.23210746)<br><small>preprint · with Osamu Nishiura, [Alexander Popp](/cdr-researcher-census/researchers/alexander-popp-a5088947/), [Anne Merfort](/cdr-researcher-census/researchers/anne-merfort-a5022363/), [Candelaria Bergero](/cdr-researcher-census/researchers/candelaria-bergero-a5081360/), Christoph Bertram, Cindy G. Azuero-Pedraza and 42 more</small> | CDR in general | 0 |
 | 2024 | [Residual emissions and carbon removal towards Japan’s net-zero goal: a multi-model analysis](https://doi.org/10.1088/2515-7620/ad4af2)<br><small>Environmental Research Communications · with Masahiro Sugiyama, Etsushi Kato, Kenichi Wada, Osamu Nishiura, [Shinichiro Fujimori](/cdr-researcher-census/researchers/shinichiro-fujimori-a5006789/), Yuhji Matsuo and 1 more</small> | CDR in general | 17 |
-| 2024 | [ASSESSMENT OF THE SOCIETAL CONSTRAINTS ON THE AVAILABILITY OF CARBON DIOXIDE REMOVAL TECHNOLOGIES ON THE ENERGY SYSTEMS](https://doi.org/10.2208/jscejj.24-27001)<br><small>Japanese Journal of JSCE · with Hajime Etô, Hiroki Saito, Shotaro Mori, [Shinichiro Fujimori](/cdr-researcher-census/researchers/shinichiro-fujimori-a5006789/)</small> | CDR in general | 0 |
-| 2022 | [AN ASSESSMENT OF DIRECT AIR CAPTURE IN THE CLIMATE CHANGE MITIGATION SCENARIOS USING THE COMPUTABLE GENERAL EQUILIBRIUM MODEL](http://dx.doi.org/10.2208/jscejer.78.5_i_417)<br><small>Journal of Japan Society of Civil Engineers Ser G (Environmental Research) · with Osamu Nishiura, [Shinichiro Fujimori](/cdr-researcher-census/researchers/shinichiro-fujimori-a5006789/)</small> | DAC | 0 |
+| 2024 | [Assessment of the societal constraints on the availability of carbon dioxide removal technologies on the energy systems](https://doi.org/10.2208/jscejj.24-27001)<br><small>Japanese Journal of JSCE · with Hajime Etô, Hiroki Saito, Shotaro Mori, [Shinichiro Fujimori](/cdr-researcher-census/researchers/shinichiro-fujimori-a5006789/)</small> | CDR in general | 0 |
+| 2022 | [An assessment of direct air capture in the climate change mitigation scenarios using the computable general equilibrium model](https://doi.org/10.2208/jscejer.78.5_i_417)<br><small>Journal of Japan Society of Civil Engineers Ser G (Environmental Research) · with Osamu Nishiura, [Shinichiro Fujimori](/cdr-researcher-census/researchers/shinichiro-fujimori-a5006789/)</small> | DAC | 0 |
 | 2021 | [Land-based implications of early climate actions without global net-negative emissions](https://doi.org/10.1038/s41893-021-00772-w)<br><small>Nature Sustainability · with Tomoko Hasegawa, [Alexander Popp](/cdr-researcher-census/researchers/alexander-popp-a5088947/), Anique-Marie Cabardos, Bas van Ruijven, Christoph Bertram, [Detlef P. van Vuuren](/cdr-researcher-census/researchers/detlef-p-van-vuuren-a5082748/) and 17 more</small> | CDR in general | 78 |
 
 ---

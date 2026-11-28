@@ -1,7 +1,7 @@
 ---
 title: "David S. Sholl"
 description: "David S. Sholl, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 15 by activity, 73 by citations). 626 publications, h-index 100, 41,774 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:02+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/david-s-sholl-a5031523/"
 layout: "researcher"
 pathway: "DAC"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
   <tr><th>Top lists, DAC</th><td>worldwide: rank 15 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 73 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>100</td></tr>
   <tr><th>Citations</th><td>41,774</td></tr>
   <tr><th>Publications</th><td>626</td></tr>
-  <tr><th>Share of publications on CDR</th><td>3.5%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-2771-9168">ORCID</a> · <a href="https://openalex.org/A5031523641">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-15 CDR-relevant works since 2021, by pathway: DAC 14, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+15 CDR-relevant works since 2021, by pathway: DAC 14, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -60,7 +57,7 @@ robots: "index, follow"
 | 2024 | [Magnetic nanoparticle‐induced sorbent regeneration for direct air capture](https://doi.org/10.1002/aic.18500)<br><small>AIChE Journal · with Kai Li, Edgar Lara‐Curzio, Huixin Jiang, M. J. Thompson, Michael A. McGuire, Michael S. Kesler and 5 more</small> | DAC | 8 |
 | 2024 | [Assessment of Long-Term Degradation of Adsorbents for Direct Air Capture by Ozonolysis](https://doi.org/10.1021/acs.jpcc.4c07054)<br><small>The Journal of Physical Chemistry C · with Shubham Jamdade, Xuqing Cai</small> | DAC | 5 |
 | 2024 | [“Hybridizing heat-integrated 3D printed modules with mass manufacturable, low pressure drop fiber sorbents” (Final Report)](https://doi.org/10.2172/2341545)<br><small>with [Ryan P. Lively](/cdr-researcher-census/researchers/ryan-p-lively-a5021581/), Andrew Sexton, Anne Ryan, Christopher J. Janke, João Marreiros, [Matthew J. Realff](/cdr-researcher-census/researchers/matthew-j-realff-a5078923/) and 4 more</small> | DAC | 1 |
-| 2024 | [Sub-2GJ/tonne Direct Air Capture via Thermal Coupling with Liquified Natural Gas Regasification](http://dx.doi.org/10.2139/ssrn.4818768)<br><small>SSRN Electronic Journal (preprint) · with Seoyul Kim, Akriti Sarswat, [Matthew J. Realff](/cdr-researcher-census/researchers/matthew-j-realff-a5078923/), Sunghyun Cho, [Ryan P. Lively](/cdr-researcher-census/researchers/ryan-p-lively-a5021581/)</small> | DAC | 0 |
+| 2024 | [Sub-2GJ/tonne Direct Air Capture via Thermal Coupling with Liquified Natural Gas Regasification](https://doi.org/10.2139/ssrn.4818768)<br><small>SSRN Electronic Journal (preprint) · with Seoyul Kim, Akriti Sarswat, [Matthew J. Realff](/cdr-researcher-census/researchers/matthew-j-realff-a5078923/), Sunghyun Cho, [Ryan P. Lively](/cdr-researcher-census/researchers/ryan-p-lively-a5021581/)</small> | DAC | 0 |
 | 2023 | [An effective air–liquid contactor for CO2 direct air capture using aqueous solvents](https://doi.org/10.1016/j.seppur.2023.124398)<br><small>Separation and Purification Technology · with Abishek Kasturi, Adeola Dona-Tella Akin, Amiee Jackson, [Diāna Stamberga](/cdr-researcher-census/researchers/diana-stamberga-a5070443/), Gyoung Gug Jang, Jiheon Jun and 3 more</small> | DAC | 44 |
 | 2021 | [Computational Screening of MOFs and Zeolites for Direct Air Capture of Carbon Dioxide under Humid Conditions](https://doi.org/10.1021/acs.jpcc.1c06924)<br><small>The Journal of Physical Chemistry C · with John M. Findley</small> | DAC | 77 |
 

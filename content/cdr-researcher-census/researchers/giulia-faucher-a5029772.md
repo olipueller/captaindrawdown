@@ -1,7 +1,7 @@
 ---
 title: "Giulia Faucher"
 description: "Giulia Faucher, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 23 by activity, 107 by citations; Europe rank 11 by activity, 44 by citations). 66 publications, h-index 12, 482 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/giulia-faucher-a5029772/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>GEOMAR Helmholtz Centre for Ocean Research Kiel</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 23 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 107 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 11 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 44 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 23 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 107 by citations (beyond the list); Europe: rank 11 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 44 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>h-index</th><td>12</td></tr>
   <tr><th>Citations</th><td>482</td></tr>
   <tr><th>Publications</th><td>66</td></tr>
-  <tr><th>Share of publications on CDR</th><td>19.7%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-8930-477X">ORCID</a> · <a href="https://openalex.org/A5029772892">OpenAlex</a></td></tr>
 </table>
 
@@ -44,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant works since 2021, by pathway: Ocean CDR 9. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: Ocean CDR 8. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Surface area and Ω-aragonite oversaturation as controls of the runaway precipitation process in ocean alkalinity enhancement](https://doi.org/10.5194/egusphere-2025-381)<br><small>preprint · with [Niels Suitner](/cdr-researcher-census/researchers/niels-suitner-a5035414/), [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/), [Philipp Suessle](/cdr-researcher-census/researchers/philipp-suessle-a5032614/), [Selene Varliero](/cdr-researcher-census/researchers/selene-varliero-a5063753/), [Charly A. Moras](/cdr-researcher-census/researchers/charly-a-moras-a5020057/)</small> | Ocean CDR | 11 |
+| 2026 | [Surface area and Ω-aragonite oversaturation as controls of the runaway precipitation process in ocean alkalinity enhancement](https://doi.org/10.5194/bg-23-3965-2026)<br><small>preprint · with [Niels Suitner](/cdr-researcher-census/researchers/niels-suitner-a5035414/), [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/), [Philipp Suessle](/cdr-researcher-census/researchers/philipp-suessle-a5032614/), [Selene Varliero](/cdr-researcher-census/researchers/selene-varliero-a5063753/), [Charly A. Moras](/cdr-researcher-census/researchers/charly-a-moras-a5020057/)</small> | Ocean CDR | 11 |
 | 2026 | [Biological thresholds for marine carbon dioxide removal (mCDR): the effect of changes in carbonate chemistry](https://doi.org/10.5194/egusphere-2026-1597)<br><small>with Paul McElhany, Christina A. Frieder, Christopher M. Murray, Lenaïg G. Hemery, Maria Debora Iglesias-Rodriguez, Mattias Cape and 1 more</small> | Ocean CDR | 4 |
 | 2026 | [A sequential gated research framework for addressing potential impacts of marine carbon dioxide removal on fisheries, aquaculture, and Indigenous communities](https://doi.org/10.1093/icesjms/fsag076)<br><small>with [Kalina C. Grabb](/cdr-researcher-census/researchers/kalina-c-grabb-a5071547/), Elena Balestri, [Elizabeth B. Jewett](/cdr-researcher-census/researchers/elizabeth-b-jewett-a5060285/), Elizabeth T. Methratta, Fiona E. Culhane, Fiona Hogan and 14 more</small> | Ocean CDR | 1 |
 | 2026 | [Spring phytoplankton bloom dynamics reveal thresholds of ocean alkalinity enhancement in the North Sea](https://doi.org/10.1038/s43247-026-03986-y)<br><small>with Juliane K. Tammen, [Kai G. Schulz](/cdr-researcher-census/researchers/kai-g-schulz-a5091734/), [Leila Kittu](/cdr-researcher-census/researchers/leila-kittu-a5085342/), [Maarten Boersma](/cdr-researcher-census/researchers/maarten-boersma-a5042168/), Markus Schartau, [Ulf Riebesell](/cdr-researcher-census/researchers/ulf-riebesell-a5005675/)</small> | Ocean CDR | 0 |
@@ -56,7 +53,6 @@ robots: "index, follow"
 | 2025 | [Prey dynamics as a buffer: enhancing copepod resilience to ocean alkalinity enhancement](https://doi.org/10.1088/1748-9326/adaa8c)<br><small>Environmental Research Letters · with [Amrita Bhaumik](/cdr-researcher-census/researchers/amrita-bhaumik-a5070177/), Cédric L. Meunier, M. W. Henning, [Maarten Boersma](/cdr-researcher-census/researchers/maarten-boersma-a5042168/)</small> | Ocean CDR | 18 |
 | 2024 | [Ocean alkalinity enhancement approaches and the predictability of runaway precipitation processes: results of an experimental study to determine critical alkalinity ranges for safe and sustainable application scenarios](https://doi.org/10.5194/bg-21-4587-2024)<br><small>Biogeosciences · with [Niels Suitner](/cdr-researcher-census/researchers/niels-suitner-a5035414/), [Carl Lim](/cdr-researcher-census/researchers/carl-lim-a5015184/), [Charly A. Moras](/cdr-researcher-census/researchers/charly-a-moras-a5020057/), [Julieta Schneider](/cdr-researcher-census/researchers/julieta-schneider-a5032139/), [Ulf Riebesell](/cdr-researcher-census/researchers/ulf-riebesell-a5005675/), [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/)</small> | Ocean CDR | 71 |
 | 2024 | [Phytoplankton response to increased nickel in the context of ocean alkalinity enhancement](https://doi.org/10.5194/bg-21-761-2024)<br><small>Biogeosciences · with Xiaoke Xin, [Ulf Riebesell](/cdr-researcher-census/researchers/ulf-riebesell-a5005675/)</small> | Ocean CDR | 36 |
-| 2024 | [Ocean Alkalinity Enhancement impacts on pelagic communitites](https://orcid.org/0000-0001-8930-477X>,)<br><small>Helmholtz Centre for Ocean Research Kiel (GEOMAR) · with [Amrita Bhaumik](/cdr-researcher-census/researchers/amrita-bhaumik-a5070177/), Cedric L. Meuner, D. Antoni, E. Tiarks, J. Tammen, [Leila Kittu](/cdr-researcher-census/researchers/leila-kittu-a5085342/) and 3 more</small> | Ocean CDR | 0 |
 
 ---
 

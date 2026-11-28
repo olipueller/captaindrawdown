@@ -1,7 +1,7 @@
 ---
 title: "Christiana Dietzen"
 description: "Christiana Dietzen, University of Copenhagen, Denmark. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 41 by activity, 100 by citations; Europe rank 25 by activity, 65 by citations). 31 publications, h-index 7, 352 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/christiana-dietzen-a5050210/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Copenhagen</td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 41 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 100 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 25 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 65 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 41 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 100 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 25 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 65 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>7</td></tr>
   <tr><th>Citations</th><td>352</td></tr>
   <tr><th>Publications</th><td>31</td></tr>
-  <tr><th>Share of publications on CDR</th><td>29.0%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-3939-9472">ORCID</a> · <a href="https://openalex.org/A5050210023">OpenAlex</a></td></tr>
 </table>
 
@@ -44,12 +41,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: Enhanced Weathering 8. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: Enhanced Weathering 8. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Expert elicitation on agricultural enhanced weathering reveals carbon dioxide removal potential and uncertainties in loss pathways](https://doi.org/10.1038/s43247-026-03375-5)<br><small>Communications Earth & Environment · with Brian Buma, Alexandra Klemme, [Benjamin Z. Houlton](/cdr-researcher-census/researchers/benjamin-z-houlton-a5072170/), [Bonnie G. Waring](/cdr-researcher-census/researchers/bonnie-g-waring-a5010282/), [Christopher R. Pearce](/cdr-researcher-census/researchers/christopher-r-pearce-a5070628/), Doria R. Gordon and 17 more</small> | Enhanced Weathering | 11 |
-| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://doi.org/10.70212/cdrxiv.2026417.v1)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 98 more</small> | Enhanced Weathering | 5 |
+| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://doi.org/10.70212/cdrxiv.2026417.v1)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 97 more</small> | Enhanced Weathering | 5 |
 | 2026 | [Short-term effects of Greenlandic glacial rock flour on soil physical properties and maize yield](https://doi.org/10.1007/s10705-025-10452-2)<br><small>Nutrient Cycling in Agroecosystems · with William Akortey, Bernard Kwabena Boadi Mensah, Daniel Amoako Darko, Edward Benjamin Sabi, Emmanuel Arthur, Eric Oppong Danso and 6 more</small> | Enhanced Weathering | 4 |
 | 2026 | [Enhanced weathering of glacial rock flour drives coupled inorganic and organic carbon sequestration in a five-year field experiment](https://doi.org/10.5194/bg-23-7727-2026)<br><small>with Małgorzata Rizzi, [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Minik T. Rosing</small> | Enhanced Weathering | 1 |
 | 2026 | [Geochemical Characteristics and Potential Environmental Roles of Glacial Rock Flour in Chinese Glaciers](https://doi.org/10.1016/j.rcar.2026.10.002)<br><small>with ZhiHeng Du, ChangLian Tao, Chao Zhang, FangPing Yan, Jiao Yang, Junmin Guo and 11 more</small> | Enhanced Weathering | 0 |

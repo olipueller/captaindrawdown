@@ -1,7 +1,7 @@
 ---
 title: "Siegfried E. Vlaeminck"
 description: "Siegfried E. Vlaeminck, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 49 by activity, 240 by citations; Europe rank 30 by activity, 119 by citations). 357 publications, h-index 59, 11,932 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/siegfried-e-vlaeminck-a5066581/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Antwerp</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 49 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 240 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 30 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 119 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 49 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 240 by citations (beyond the list); Europe: rank 30 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 119 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>59</td></tr>
   <tr><th>Citations</th><td>11,932</td></tr>
   <tr><th>Publications</th><td>357</td></tr>
-  <tr><th>Share of publications on CDR</th><td>2.5%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-2596-8857">ORCID</a> · <a href="https://openalex.org/A5066581329">OpenAlex</a></td></tr>
 </table>
 
@@ -44,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant works since 2021, by pathway: Enhanced Weathering 9, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: Enhanced Weathering 9, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Contribution of dissolved organic carbon to total alkalinity in Enhanced Weathering experiments](https://doi.org/10.1016/j.apgeochem.2026.106685)<br><small>Applied Geochemistry · with [Lukas Rieder](/cdr-researcher-census/researchers/lukas-rieder-a5093245/), [Abhijeet Singh](/cdr-researcher-census/researchers/abhijeet-singh-a5044155/), [Alix Vidal](/cdr-researcher-census/researchers/alix-vidal-a5059677/), [Anna Neubeck](/cdr-researcher-census/researchers/anna-neubeck-a5004740/), [Harun Niron](/cdr-researcher-census/researchers/harun-niron-a5045276/), [Iris Janssens](/cdr-researcher-census/researchers/iris-janssens-a5051345/) and 11 more</small> | Enhanced Weathering | 6 |
+| 2026 | [Contribution of dissolved organic carbon to total alkalinity in Enhanced Weathering experiments](https://doi.org/10.1016/j.apgeochem.2026.106685)<br><small>Applied Geochemistry · with [Lukas Rieder](/cdr-researcher-census/researchers/lukas-rieder-a5093245/), [Abhijeet Singh](/cdr-researcher-census/researchers/abhijeet-singh-a5044155/), [Alix Vidal](/cdr-researcher-census/researchers/alix-vidal-a5059677/), [Anna Neubeck](/cdr-researcher-census/researchers/anna-neubeck-a5004740/), [Harun Niron](/cdr-researcher-census/researchers/harun-niron-a5045276/), [Iris Janssens](/cdr-researcher-census/researchers/iris-janssens-a5051345/) and 10 more</small> | Enhanced Weathering | 6 |
 | 2026 | [Testing the bio-additionality hypothesis for enhancing the alkalinity production via Enhanced Weathering](https://doi.org/10.1016/j.apgeochem.2026.107168)<br><small>with [Lukas Rieder](/cdr-researcher-census/researchers/lukas-rieder-a5093245/), [Abhijeet Singh](/cdr-researcher-census/researchers/abhijeet-singh-a5044155/), [Anna Neubeck](/cdr-researcher-census/researchers/anna-neubeck-a5004740/), [Harun Niron](/cdr-researcher-census/researchers/harun-niron-a5045276/), [Mathilde Hagens](/cdr-researcher-census/researchers/mathilde-hagens-a5069214/), [Reinaldy Poetra](/cdr-researcher-census/researchers/reinaldy-poetra-a5051333/) and 3 more</small> | Enhanced Weathering | 0 |
 | 2025 | [Alive and dead earthworms capture carbon during mineral weathering through different pathways](https://doi.org/10.1038/s43247-025-02766-4)<br><small>Communications Earth & Environment · with [Tullia Calogiuri](/cdr-researcher-census/researchers/tullia-calogiuri-a5091603/), [Abhijeet Singh](/cdr-researcher-census/researchers/abhijeet-singh-a5044155/), [Anna Neubeck](/cdr-researcher-census/researchers/anna-neubeck-a5004740/), Florian Wichern, [Harun Niron](/cdr-researcher-census/researchers/harun-niron-a5045276/), [Ivan A. Janssens](/cdr-researcher-census/researchers/ivan-a-janssens-a5013418/) and 7 more</small> | Enhanced Weathering | 8 |
 | 2025 | [Microbial dissolution of Gran Canaria lapilli in small-scale flow through columns: carbon dioxide removal potential](https://doi.org/10.1038/s41529-025-00611-9)<br><small>npj Materials Degradation · with [Thomas Corbett](/cdr-researcher-census/researchers/thomas-corbett-a5012497/), [Abhijeet Singh](/cdr-researcher-census/researchers/abhijeet-singh-a5044155/), Elisabeth Odelius, [Harun Niron](/cdr-researcher-census/researchers/harun-niron-a5045276/), [Ivan A. Janssens](/cdr-researcher-census/researchers/ivan-a-janssens-a5013418/), [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/) and 9 more</small> | Enhanced Weathering | 5 |

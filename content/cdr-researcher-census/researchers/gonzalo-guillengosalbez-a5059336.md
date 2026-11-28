@@ -1,10 +1,10 @@
 ---
 title: "Gonzalo Guillén‐Gosálbez"
 description: "Gonzalo Guillén‐Gosálbez, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 124 by activity, 57 by citations; Europe rank 84 by activity, 32 by citations), CDR in general (worldwide rank 62 by activity, 228 by citations; Europe rank 43 by activity, 147 by citations). 468 publications, h-index 63, 13,833 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/"
 layout: "researcher"
-pathway: "CDR in general"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
@@ -29,15 +29,12 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>ETH Zurich</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
-  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 124 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 57 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 84 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 32 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 62 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 228 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 43 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 147 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
+  <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 124 by activity (beyond the list), rank 57 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 84 by activity (beyond the list), rank 32 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 62 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 228 by citations (beyond the list); Europe: rank 43 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 147 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>63</td></tr>
   <tr><th>Citations</th><td>13,833</td></tr>
   <tr><th>Publications</th><td>468</td></tr>
-  <tr><th>Share of publications on CDR</th><td>3.4%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-6074-8473">ORCID</a> · <a href="https://openalex.org/A5059336153">OpenAlex</a></td></tr>
 </table>
 
@@ -45,14 +42,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-15 CDR-relevant works since 2021, by pathway: CDR in general 7, BECCS 6, DAC 3, Enhanced Weathering 1, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+14 CDR-relevant works since 2021, by pathway: CDR in general 6, BECCS 6, DAC 3, Enhanced Weathering 1, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Negative emissions technologies and practices could challenge global resource supply and environmental limits](https://doi.org/10.1038/s43247-026-03348-8)<br><small>Communications Earth & Environment · with [Selene Cobo](/cdr-researcher-census/researchers/selene-cobo-a5082806/), Ángel Galán-Martín, [Ángel Galán‐Martín](/cdr-researcher-census/researchers/angel-galanmartin-a5067787/), Gonzalo Guillén-Gosálbez</small> | CDR in general | 5 |
 | 2026 | [Delayed Climate Benefits and Toxicity Risks Could Hinder the Sustainable Deployment of Enhanced Weathering](https://doi.org/10.1021/acs.est.6c08993)<br><small>with [Selene Cobo](/cdr-researcher-census/researchers/selene-cobo-a5082806/), Gonzalo Guillén Gosalbez</small> | Enhanced Weathering | 1 |
 | 2026 | [Biochar-Enhanced Geopolymers from Construction and Demolition Waste: Toward Carbon-Negative Construction Materials](https://doi.org/10.1021/acssusresmgt.6c00373)<br><small>with [Ángel Galán‐Martín](/cdr-researcher-census/researchers/angel-galanmartin-a5067787/), Richard Cabrera-Jiménez, Salvador Bueno</small> | Biochar | 0 |
-| 2025 | [Negative emissions pose trade-offs among human health, planetary boundaries and mineral resources](https://doi.org/10.21203/rs.3.rs-6403773/v1)<br><small>preprint · with [Selene Cobo](/cdr-researcher-census/researchers/selene-cobo-a5082806/), [Ángel Galán‐Martín](/cdr-researcher-census/researchers/angel-galanmartin-a5067787/)</small> | CDR in general | 0 |
 | 2024 | [One-tenth of the EU’s sustainable biomethane coupled with carbon capture and storage can enable net-zero ammonia production](https://doi.org/10.1016/j.oneear.2024.11.005)<br><small>with Abhinandan Nabera, Ioan-Robert Istrate, Javier Pérez‐Ramírez</small> | BECCS | 19 |
 | 2024 | [Responsible carbon dioxide removals and the EU’s 2040 climate target](https://doi.org/10.1088/1748-9326/ad6d83)<br><small>Environmental Research Letters · with [Kati Koponen](/cdr-researcher-census/researchers/kati-koponen-a5091330/), A. J. Paul, Alice Evatt, Chieh-Yu Lee, [David Reiner](/cdr-researcher-census/researchers/david-reiner-a5085217/), Fabian Levihn and 13 more</small> | CDR in general | 16 |
 | 2024 | [A tailored decomposition approach for optimization under uncertainty of carbon removal technologies in the EU power system](https://doi.org/10.1016/j.compchemeng.2024.108691)<br><small>with Daniel Vázquez, Ignacio E. Grossmann, Valentina Negri</small> | CDR in general | 2 |

@@ -1,7 +1,7 @@
 ---
 title: "Katrin Sievert"
 description: "Katrin Sievert, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): DAC (Europe rank 39 by activity, 54 by citations). 19 publications, h-index 6, 276 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/katrin-sievert-a5094051/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>ETH Zurich</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>Europe: rank 39 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 54 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>Top lists, DAC</th><td>Europe: rank 39 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 54 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>6</td></tr>
   <tr><th>Citations</th><td>276</td></tr>
   <tr><th>Publications</th><td>19</td></tr>
-  <tr><th>Share of publications on CDR</th><td>42.1%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-9090-0162">ORCID</a> · <a href="https://openalex.org/A5094051316">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: DAC 6, BECCS 1, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: DAC 6, BECCS 1, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -54,7 +51,7 @@ robots: "index, follow"
 | 2026 | [The scale of direct air capture in a net-zero California](https://doi.org/10.1016/j.ijggc.2026.104809)<br><small>with Dimitri M. Saad, Andea Scott, Bjarne Steffen, Mathis Heyer, Mo Sodwatana, Adam R. Brandt</small> | DAC | 0 |
 | 2024 | [Considering technology characteristics to project future costs of direct air capture](https://doi.org/10.1016/j.joule.2024.02.005)<br><small>Joule · with Tobias S. Schmidt, Bjarne Steffen</small> | DAC | 231 |
 | 2024 | [Utilizing CO<sub>2</sub> as a strategy to scale up direct air capture may face fewer short-term barriers than directly storing CO<sub>2</sub>](https://doi.org/10.1088/1748-9326/ad3b1f)<br><small>Environmental Research Letters · with [Nicoletta Brazzola](/cdr-researcher-census/researchers/nicoletta-brazzola-a5030128/), Anthony Patt, Christian Moretti, Johan Lilliestam</small> | DAC | 14 |
-| 2024 | [Sequencing Carbon Dioxide Removal into the EU ETS](https://doi.org/10.2139/ssrn.4875550)<br><small>SSRN Electronic Journal · with Darius Sultani, Bjarne Steffen, Claudia Günther, Michael Pahle, Sebastián Osorio, Tobias S. Schmidt and 1 more</small> | CDR in general | 10 |
+| 2024 | [Sequencing Carbon Dioxide Removal into the EU ETS](https://doi.org/10.2139/ssrn.4875550)<br><small>SSRN Electronic Journal (repository) · with Darius Sultani, Bjarne Steffen, Claudia Günther, Michael Pahle, Sebastián Osorio, Tobias S. Schmidt and 1 more</small> | CDR in general | 10 |
 
 ---
 

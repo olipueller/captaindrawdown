@@ -1,7 +1,7 @@
 ---
 title: "Mateusz Proniewicz"
 description: "Mateusz Proniewicz, Silesian University of Technology, Poland. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 68 by activity, 1958 by citations). 10 publications, h-index 3, 50 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/mateusz-proniewicz-a5092799/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Silesian University of Technology</td></tr>
   <tr><th>Country</th><td>Poland</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 68 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 1958 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Early-career</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 68 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 1958 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>3</td></tr>
   <tr><th>Citations</th><td>50</td></tr>
   <tr><th>Publications</th><td>10</td></tr>
-  <tr><th>Share of publications on CDR</th><td>40.0%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-1453-8138">ORCID</a> · <a href="https://openalex.org/A5092799085">OpenAlex</a></td></tr>
 </table>
 
@@ -44,12 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant works since 2021, by pathway: BECCS 2, Biochar 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant work since 2021, by pathway: BECCS 1, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Industrial and rural partnerships underpinned by biomass-based solutions for carbon removal, chemicals, and renewable energy — the NET-Fuels project](https://doi.org/10.5281/zenodo.18819204)<br><small>Zenodo (CERN European Organization for Nuclear Research) · with [Diego Marazza](/cdr-researcher-census/researchers/diego-marazza-a5076670/), [Christian Groves](/cdr-researcher-census/researchers/christian-groves-a5029536/), [Daniele Molognoni](/cdr-researcher-census/researchers/daniele-molognoni-a5004963/), [Donata Chiari](/cdr-researcher-census/researchers/donata-chiari-a5127581/), [Fatima Dargam](/cdr-researcher-census/researchers/fatima-dargam-a5127711/), [Gabriel Steffen](/cdr-researcher-census/researchers/gabriel-steffen-a5124337/) and 7 more</small> | BECCS; Biochar | 0 |
-| 2025 | [INDUSTRIAL AND RURAL USE-CASES UNDERPINNED BY BIOMASS-BASED SOLUTIONS FOR CARBON REMOVAL, CHEMICALS AND RENEWABLE ENERGY - THE NET-FUELS PROJECT](https://doi.org/10.5281/zenodo.18819486)<br><small>Zenodo (CERN European Organization for Nuclear Research) · with [Diego Marazza](/cdr-researcher-census/researchers/diego-marazza-a5076670/), [Christian Groves](/cdr-researcher-census/researchers/christian-groves-a5029536/), [Daniele Molognoni](/cdr-researcher-census/researchers/daniele-molognoni-a5004963/), [Donata Chiari](/cdr-researcher-census/researchers/donata-chiari-a5127581/), [Fatima Dargam](/cdr-researcher-census/researchers/fatima-dargam-a5127711/), [Gabriel Steffen](/cdr-researcher-census/researchers/gabriel-steffen-a5124337/) and 7 more</small> | BECCS; Biochar | 0 |
+| 2025 | [Industrial and rural partnerships underpinned by biomass-based solutions for carbon removal, chemicals, and renewable energy — the NET-Fuels project](https://doi.org/10.5281/zenodo.18819203)<br><small>Zenodo (repository) · with [Diego Marazza](/cdr-researcher-census/researchers/diego-marazza-a5076670/), [Christian Groves](/cdr-researcher-census/researchers/christian-groves-a5029536/), [Daniele Molognoni](/cdr-researcher-census/researchers/daniele-molognoni-a5004963/), [Donata Chiari](/cdr-researcher-census/researchers/donata-chiari-a5127581/), [Fatima Dargam](/cdr-researcher-census/researchers/fatima-dargam-a5127711/), [Gabriel Steffen](/cdr-researcher-census/researchers/gabriel-steffen-a5124337/) and 7 more</small> | BECCS; Biochar | 0 |
 
 ---
 

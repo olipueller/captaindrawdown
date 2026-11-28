@@ -1,7 +1,7 @@
 ---
 title: "Sonja Geilert"
 description: "Sonja Geilert, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 27 by activity, 7 by citations; Europe rank 14 by activity, 4 by citations). 88 publications, h-index 23, 1,639 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/sonja-geilert-a5043903/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
   <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 27 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 7 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 14 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 4 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>23</td></tr>
   <tr><th>Citations</th><td>1,639</td></tr>
   <tr><th>Publications</th><td>88</td></tr>
-  <tr><th>Share of publications on CDR</th><td>15.9%</td></tr>
-  <tr><th>Trajectory</th><td>Declining</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-8971-5867">ORCID</a> · <a href="https://openalex.org/A5043903020">OpenAlex</a></td></tr>
 </table>
 
@@ -44,14 +41,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-11 CDR-relevant works since 2021, by pathway: Ocean CDR 11. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+11 CDR-relevant works since 2021, by pathway: Ocean CDR 11. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Effectiveness of olivine dissolution in beach simulations for ocean alkalinity enhancement – insights from flow-through experiments](https://doi.org/10.5194/egusphere-2026-3096)<br><small>with Andre Baldermann, [Fabrice Pernet](/cdr-researcher-census/researchers/fabrice-pernet-a5076989/), Jessica Volz, Lucille Hoogerdijk, Mariëtte Wolthers, Yasmina Ben Hammou Abboud and 1 more</small> | Ocean CDR | 0 |
 | 2026 | [Microbial responses to ocean alkalinity enhancement in seasonally hypoxic coastal sediments](https://doi.org/10.3389/fmicb.2026.1854407)<br><small>with Stefanie Böhnke-Brandt, [Andrew W. Dale](/cdr-researcher-census/researchers/andrew-w-dale-a5042262/), Janina Fuß, [Michael Fuhr](/cdr-researcher-census/researchers/michael-fuhr-a5072752/), Rebecca Bährle and 1 more</small> | Ocean CDR | 0 |
 | 2025 | [Calcite is an efficient and low-cost material to enhance benthic weathering in shelf sediments of the Baltic Sea](https://doi.org/10.1038/s43247-025-02079-6)<br><small>Communications Earth & Environment · with [Michael Fuhr](/cdr-researcher-census/researchers/michael-fuhr-a5072752/), [Andrew W. Dale](/cdr-researcher-census/researchers/andrew-w-dale-a5042262/), Björn Buchholz, Habeeb Thanveer Kalapurakkal, [Klaus Wallmann](/cdr-researcher-census/researchers/klaus-wallmann-a5062527/), [Mark Schmidt](/cdr-researcher-census/researchers/mark-schmidt-a5010139/) and 5 more</small> | Ocean CDR | 19 |
-| 2025 | [Exploring Site‐Specific Carbon Dioxide Removal Options With Storage or Sequestration in the Marine Environment – The 10 Mt CO<sub>2</sub> yr<sup>−1</sup> Removal Challenge for Germany](https://doi.org/10.1029/2024ef004902)<br><small>Earth s Future · with [Wanxuan Yao](/cdr-researcher-census/researchers/wanxuan-yao-a5069543/), A. S. Chua, Achim Kopf, Alexander Proelß, [Amrita Bhaumik](/cdr-researcher-census/researchers/amrita-bhaumik-a5070177/), Amy J. Anschutz and 59 more</small> | Ocean CDR | 17 |
+| 2025 | [Exploring Site‐Specific Carbon Dioxide Removal Options With Storage or Sequestration in the Marine Environment – The 10 Mt CO<sub>2</sub> yr<sup>−1</sup> Removal Challenge for Germany](https://doi.org/10.1029/2024ef004902)<br><small>Earth s Future · with [Wanxuan Yao](/cdr-researcher-census/researchers/wanxuan-yao-a5069543/), A. S. Chua, Achim Kopf, Alexander Proelß, [Amrita Bhaumik](/cdr-researcher-census/researchers/amrita-bhaumik-a5070177/), Amy J. Anschutz and 59 more</small> | Ocean CDR | 17 |
 | 2024 | [Alkaline mineral addition to anoxic to hypoxic Baltic Sea sediments as a potentially efficient CO2-removal technique](https://doi.org/10.3389/fclim.2024.1338556)<br><small>Frontiers in Climate · with [Michael Fuhr](/cdr-researcher-census/researchers/michael-fuhr-a5072752/), [Andrew W. Dale](/cdr-researcher-census/researchers/andrew-w-dale-a5042262/), Christian Deusner, Habeeb Thanveer Kalapurakkal, J. Kowalski, [Klaus Wallmann](/cdr-researcher-census/researchers/klaus-wallmann-a5062527/) and 3 more</small> | Ocean CDR | 31 |
 | 2024 | [Seafloor alkalinity enhancement as a carbon dioxide removal strategy in the Baltic Sea](https://doi.org/10.1038/s43247-024-01569-3)<br><small>Communications Earth & Environment · with [Andrew W. Dale](/cdr-researcher-census/researchers/andrew-w-dale-a5042262/), Florian Scholz, Isabel Diercks, [Michael Fuhr](/cdr-researcher-census/researchers/michael-fuhr-a5072752/), [Mirjam Perner](/cdr-researcher-census/researchers/mirjam-perner-a5015166/), [Klaus Wallmann](/cdr-researcher-census/researchers/klaus-wallmann-a5062527/)</small> | Ocean CDR | 31 |
 | 2024 | [Impacts on benthic microbial communities by artificially enhanced weathering as a CO2 removal strategy](https://openalex.org/W7223161454)<br><small>with [Mirjam Perner](/cdr-researcher-census/researchers/mirjam-perner-a5015166/), Andy W. Dale, [Michael Fuhr](/cdr-researcher-census/researchers/michael-fuhr-a5072752/), Rebecca Bährle, Stefanie Böhnke-Brandt</small> | Ocean CDR | 0 |

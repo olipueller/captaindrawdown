@@ -1,7 +1,7 @@
 ---
 title: "Chao Jin"
 description: "Chao Jin, Tianjin University, China. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 51 by activity, 121 by citations). 146 publications, h-index 39, 5,505 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/chao-jin-a5101961/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Tianjin University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 51 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 121 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 51 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 121 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>39</td></tr>
   <tr><th>Citations</th><td>5,505</td></tr>
   <tr><th>Publications</th><td>146</td></tr>
-  <tr><th>Share of publications on CDR</th><td>5.5%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-3700-2574">ORCID</a> · <a href="https://openalex.org/A5101961986">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: CDR in general 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: CDR in general 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -53,7 +50,7 @@ robots: "index, follow"
 | 2025 | [Scaling carbon removal without delaying emission reductions](https://doi.org/10.1038/s44359-025-00081-x)<br><small>Nature Reviews Clean Technology · with [Jeffrey Dankwa Ampah](/cdr-researcher-census/researchers/jeffrey-dankwa-ampah-a5044399/), [David R. Morrow](/cdr-researcher-census/researchers/david-r-morrow-a5090536/), [David T. Ho](/cdr-researcher-census/researchers/david-t-ho-a5080281/), [Felix Schenuit](/cdr-researcher-census/researchers/felix-schenuit-a5054371/), [Haifeng Liu](/cdr-researcher-census/researchers/haifeng-liu-a5100325/), [Humphrey Adun](/cdr-researcher-census/researchers/humphrey-adun-a5027923/) and 4 more</small> | CDR in general | 13 |
 | 2024 | [Prioritizing Non-Carbon Dioxide Removal Mitigation Strategies Could Reduce the Negative Impacts Associated with Large-Scale Reliance on Negative Emissions](https://doi.org/10.1021/acs.est.3c06866)<br><small>Environmental Science & Technology · with [Jeffrey Dankwa Ampah](/cdr-researcher-census/researchers/jeffrey-dankwa-ampah-a5044399/), [David R. Morrow](/cdr-researcher-census/researchers/david-r-morrow-a5090536/), [Haifeng Liu](/cdr-researcher-census/researchers/haifeng-liu-a5100325/), [Humphrey Adun](/cdr-researcher-census/researchers/humphrey-adun-a5027923/), [Sandylove Afrane](/cdr-researcher-census/researchers/sandylove-afrane-a5021147/), [David T. Ho](/cdr-researcher-census/researchers/david-t-ho-a5080281/)</small> | CDR in general | 64 |
 | 2024 | [Deployment expectations of multi-gigatonne scale carbon removal could have adverse impacts on Asia’s energy-water-land nexus](https://doi.org/10.1038/s41467-024-50594-5)<br><small>Nature Communications · with [Jeffrey Dankwa Ampah](/cdr-researcher-census/researchers/jeffrey-dankwa-ampah-a5044399/), [David T. Ho](/cdr-researcher-census/researchers/david-t-ho-a5080281/), [Haifeng Liu](/cdr-researcher-census/researchers/haifeng-liu-a5100325/), [Humphrey Adun](/cdr-researcher-census/researchers/humphrey-adun-a5027923/), [Jay Fuhrman](/cdr-researcher-census/researchers/jay-fuhrman-a5034052/), [Mingfa Yao](/cdr-researcher-census/researchers/mingfa-yao-a5065939/) and 2 more</small> | CDR in general | 45 |
-| 2024 | [Sector-specific and carbon removal targets could limit adverse impacts of climate change and promote sustainability](http://dx.doi.org/10.21203/rs.3.rs-5045485/v1)<br><small>preprint · with [Haifeng Liu](/cdr-researcher-census/researchers/haifeng-liu-a5100325/), [David T. Ho](/cdr-researcher-census/researchers/david-t-ho-a5080281/), [Humphrey Adun](/cdr-researcher-census/researchers/humphrey-adun-a5027923/), [Jay Fuhrman](/cdr-researcher-census/researchers/jay-fuhrman-a5034052/), [Jeffrey Dankwa Ampah](/cdr-researcher-census/researchers/jeffrey-dankwa-ampah-a5044399/), Michael O. Dioha and 8 more</small> | CDR in general | 1 |
+| 2024 | [Sector-specific and carbon removal targets could limit adverse impacts of climate change and promote sustainability](https://doi.org/10.21203/rs.3.rs-5045485/v1)<br><small>preprint · with [Haifeng Liu](/cdr-researcher-census/researchers/haifeng-liu-a5100325/), [David T. Ho](/cdr-researcher-census/researchers/david-t-ho-a5080281/), [Humphrey Adun](/cdr-researcher-census/researchers/humphrey-adun-a5027923/), [Jay Fuhrman](/cdr-researcher-census/researchers/jay-fuhrman-a5034052/), [Jeffrey Dankwa Ampah](/cdr-researcher-census/researchers/jeffrey-dankwa-ampah-a5044399/), Michael O. Dioha and 8 more</small> | CDR in general | 1 |
 | 2023 | [Does China's pathway to carbon neutrality require the integration of land-based biological negative emission solutions with geochemical and chemical alternatives?](https://doi.org/10.1016/j.spc.2023.12.025)<br><small>Sustainable Production and Consumption · with [Jeffrey Dankwa Ampah](/cdr-researcher-census/researchers/jeffrey-dankwa-ampah-a5044399/), Bowen Li, [Haifeng Liu](/cdr-researcher-census/researchers/haifeng-liu-a5100325/), [Humphrey Adun](/cdr-researcher-census/researchers/humphrey-adun-a5027923/), [Mingfa Yao](/cdr-researcher-census/researchers/mingfa-yao-a5065939/), [Sandylove Afrane](/cdr-researcher-census/researchers/sandylove-afrane-a5021147/) and 1 more</small> | CDR in general | 27 |
 
 ---

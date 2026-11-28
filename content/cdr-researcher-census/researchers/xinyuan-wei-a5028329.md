@@ -1,10 +1,10 @@
 ---
 title: "Xinyuan Wei"
 description: "Xinyuan Wei, Anhui Science and Technology University, China. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 186 by activity, 32 by citations). 79 publications, h-index 17, 938 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/xinyuan-wei-a5028329/"
 layout: "researcher"
-pathway: "Biomass Burial"
+pathway_row: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
@@ -26,26 +26,16 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>Anhui Science and Technology University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
-  <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
-  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 186 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 32 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 186 by activity (beyond the list), rank 32 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>h-index</th><td>17</td></tr>
   <tr><th>Citations</th><td>938</td></tr>
   <tr><th>Publications</th><td>79</td></tr>
-  <tr><th>Share of publications on CDR</th><td>5.1%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://openalex.org/A5028329488">OpenAlex</a></td></tr>
 </table>
 
 <p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
-## Papers counted in the census {#papers}
-
-1 CDR-relevant works since 2021, by pathway: Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
-
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2022 | [The potential for storing carbon by harvested wood products](https://doi.org/10.3389/ffgc.2022.1055410)<br><small>with [Jianheng Zhao](/cdr-researcher-census/researchers/jianheng-zhao-a5004142/)</small> | Biomass Burial | 38 |
+<p class="cd-note-line">The census as it stands today counts no work since 2021 for this researcher: a correction since release 2026-12 took the works away (a namesake's papers, records that are no scientific work, or a second version of a work). The ranks above are those of the release; this page goes with the next one.</p>
 
 ---
 

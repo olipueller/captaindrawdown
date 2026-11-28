@@ -1,7 +1,7 @@
 ---
 title: "Sara Nawaz"
 description: "Sara Nawaz, American University, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 42 by activity, 53 by citations). 41 publications, h-index 15, 504 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/sara-nawaz-a5083576/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
   <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 42 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 53 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>15</td></tr>
   <tr><th>Citations</th><td>504</td></tr>
   <tr><th>Publications</th><td>41</td></tr>
-  <tr><th>Share of publications on CDR</th><td>48.8%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-4337-1453">ORCID</a> · <a href="https://openalex.org/A5083576219">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-17 CDR-relevant works since 2021, by pathway: Ocean CDR 11, DAC 5, Mineralization 3, CDR in general 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+16 CDR-relevant works since 2021, by pathway: Ocean CDR 10, DAC 5, Mineralization 3, CDR in general 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -58,13 +55,12 @@ robots: "index, follow"
 | 2024 | [Carbon removal for a just transition](https://doi.org/10.1080/14693062.2024.2418305)<br><small>with Andrew Dana Hudson, Duncan McLaren, Holly Caggiano, Celina Scott-Buechler</small> | CDR in general | 27 |
 | 2024 | [Grappling with a sea change: Tensions in expert imaginaries of marine carbon dioxide removal](https://doi.org/10.1016/j.gloenvcha.2024.102806)<br><small>Global Environmental Change · with [Javier Lezaun](/cdr-researcher-census/researchers/javier-lezaun-a5085557/)</small> | Ocean CDR | 24 |
 | 2023 | [Public evaluations of four approaches to ocean-based carbon dioxide removal](https://doi.org/10.1080/14693062.2023.2179589)<br><small>Climate Policy · with Guillaume Peterson St‐Laurent, [Terre Satterfield](/cdr-researcher-census/researchers/terre-satterfield-a5087921/)</small> | DAC; Ocean CDR | 74 |
-| 2023 | [Exploring public acceptability of direct air carbon capture with storage: climate urgency, moral hazards and perceptions of the ‘whole versus the parts’](https://doi.org/10.1007/s10584-023-03483-7)<br><small>Climatic Change · with [Terre Satterfield](/cdr-researcher-census/researchers/terre-satterfield-a5087921/), Guillaume Peterson St‐Laurent</small> | DAC; Mineralization | 68 |
+| 2023 | [Exploring public acceptability of direct air carbon capture with storage: climate urgency, moral hazards and perceptions of the ‘whole versus the parts’](https://doi.org/10.1007/s10584-023-03483-7)<br><small>Climatic Change · with [Terre Satterfield](/cdr-researcher-census/researchers/terre-satterfield-a5087921/), Guillaume Peterson St‐Laurent</small> | DAC; Mineralization | 68 |
 | 2023 | [Broaden Research on Ocean Alkalinity Enhancement to Better Characterize Social Impacts](https://doi.org/10.1021/acs.est.2c09595)<br><small>Environmental Science & Technology · with [Javier Lezaun](/cdr-researcher-census/researchers/javier-lezaun-a5085557/), José María Valenzuela, [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/)</small> | Ocean CDR | 47 |
 | 2023 | [Social considerations and best practices to apply to engaging publics on ocean alkalinity enhancement](https://doi.org/10.5194/sp-2-oae2023-11-2023)<br><small>State of the Planet · with [Terre Satterfield](/cdr-researcher-census/researchers/terre-satterfield-a5087921/), [Miranda Boettcher](/cdr-researcher-census/researchers/miranda-boettcher-a5061263/)</small> | Ocean CDR | 39 |
 | 2023 | [Towards just, responsible, and socially viable carbon removal: lessons from offshore DACCS research for early-stage carbon removal projects](https://doi.org/10.1016/j.envsci.2023.103633)<br><small>Environmental Science & Policy · with [Terre Satterfield](/cdr-researcher-census/researchers/terre-satterfield-a5087921/)</small> | DAC | 29 |
 | 2023 | [Upscaling DAC Hubs with Wind Energy and CO<sub>2</sub> Mineral Storage: Considerations for Large-Scale Carbon Removal from the Atmosphere](https://doi.org/10.1021/acs.est.3c03492)<br><small>Environmental Science & Technology · with David Goldberg, James K Lavin, Angela L. Slagle</small> | DAC; Mineralization | 16 |
-| 2023 | [Paths forward for exploring ocean iron fertilization](http://dx.doi.org/10.1575/1912/67120)<br><small>with Angelicaue White, [Benjamin S. Twining](/cdr-researcher-census/researchers/benjamin-s-twining-a5088517/), Buessele Buesseler, Daniele Bianchi, [David A. Siegel](/cdr-researcher-census/researchers/david-a-siegel-a5015835/), Deborah Lynn Steinberg and 14 more</small> | Ocean CDR | 5 |
-| 2022 | [Summary report on deliberative workshop with stakeholders on mesocosm research in Bergen, Norway](https://doi.org/10.3289/oceannets_d7.2)<br><small>with [Javier Lezaun](/cdr-researcher-census/researchers/javier-lezaun-a5085557/), Jose M. Valenzuela</small> | Ocean CDR | 0 |
+| 2023 | [Paths forward for exploring ocean iron fertilization](https://doi.org/10.1575/1912/67120)<br><small>with Angelicaue White, [Benjamin S. Twining](/cdr-researcher-census/researchers/benjamin-s-twining-a5088517/), Buessele Buesseler, Daniele Bianchi, [David A. Siegel](/cdr-researcher-census/researchers/david-a-siegel-a5015835/), Deborah Lynn Steinberg and 13 more</small> | Ocean CDR | 5 |
 
 ---
 

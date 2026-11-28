@@ -1,7 +1,7 @@
 ---
 title: "Tao Wang"
 description: "Tao Wang, Chinese Academy of Geological Sciences, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 41 by activity, 162 by citations). 206 publications, h-index 42, 6,188 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/tao-wang-a5100453/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Chinese Academy of Geological Sciences</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 41 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 162 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 41 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 162 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>42</td></tr>
   <tr><th>Citations</th><td>6,188</td></tr>
   <tr><th>Publications</th><td>206</td></tr>
-  <tr><th>Share of publications on CDR</th><td>6.8%</td></tr>
-  <tr><th>Trajectory</th><td>Declining</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-0535-7821">ORCID</a> · <a href="https://openalex.org/A5100453461">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-12 CDR-relevant works since 2021, by pathway: DAC 12. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+12 CDR-relevant works since 2021, by pathway: DAC 12. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

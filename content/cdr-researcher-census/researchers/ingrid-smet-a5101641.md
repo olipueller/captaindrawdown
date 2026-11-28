@@ -1,7 +1,7 @@
 ---
 title: "Ingrid Smet"
 description: "Ingrid Smet, Carbon Drawdown Initiative, Germany. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 44 by activity, 640 by citations; Europe rank 28 by activity, 258 by citations). 32 publications, h-index 8, 269 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/ingrid-smet-a5101641/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -30,21 +30,20 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Carbon Drawdown Initiative</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 44 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 640 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 28 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 258 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 44 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 640 by citations (beyond the list); Europe: rank 28 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 258 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>8</td></tr>
   <tr><th>Citations</th><td>269</td></tr>
   <tr><th>Publications</th><td>32</td></tr>
-  <tr><th>Share of publications on CDR</th><td>25.0%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-4783-4232">ORCID</a> · <a href="https://openalex.org/A5101641069">OpenAlex</a></td></tr>
 </table>
+
+<p class="cd-note-line"><strong>Disclosure:</strong> Carbon Drawdown Initiative publishes this website. Its researchers are counted and ranked by the same rules as everyone else.</p>
 
 <p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: Enhanced Weathering 7, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Enhanced Weathering 7, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -54,7 +53,7 @@ robots: "index, follow"
 | 2026 | [Systematic comparison of major enhanced rock weathering feedstocks highlights agronomic benefits and trace-metal concerns](https://doi.org/10.70212/cdrxiv.2026570.v1)<br><small>preprint · with [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/), [Benjamin Möller](/cdr-researcher-census/researchers/benjamin-moller-a5120556/), Emily E. E. M. te Pas, Emma Bonvin, Favour Etinkumoh, [Jens Hammes](/cdr-researcher-census/researchers/jens-hammes-a5108549/) and 6 more</small> | Enhanced Weathering | 0 |
 | 2026 | [A soil–feedstock greenhouse mesocosm matrix for screening carbon dioxide removal via enhanced rock weathering](https://doi.org/10.70212/cdrxiv.2026564.v1)<br><small>preprint · with [Melissa J. Murphy](/cdr-researcher-census/researchers/melissa-j-murphy-a5075982/), [Anna A. Stoeckel](/cdr-researcher-census/researchers/anna-a-stoeckel-a5120424/), [Dirk Paessler](/cdr-researcher-census/researchers/dirk-paessler-a5009555/), [Jens Hammes](/cdr-researcher-census/researchers/jens-hammes-a5108549/), [Ralf Steffens](/cdr-researcher-census/researchers/ralf-steffens-a5036254/), [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/)</small> | Enhanced Weathering | 0 |
 | 2025 | [Soil processes govern alkalinity and cation retention in enhanced weathering for carbon dioxide removal](https://doi.org/10.5194/egusphere-2025-5402)<br><small>with [Jens Hammes](/cdr-researcher-census/researchers/jens-hammes-a5108549/), [Anna A. Stoeckel](/cdr-researcher-census/researchers/anna-a-stoeckel-a5120424/), [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Bruno Casimiro, [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/), Johannes A. C. Barth and 6 more</small> | Enhanced Weathering | 8 |
-| 2023 | [Monitoring CO2 Concentrations in Soil Gas: A Novel MRV Approach for Cropland-Based ERW?](http://dx.doi.org/10.31223/x5267r)<br><small>preprint · with [Dirk Paessler](/cdr-researcher-census/researchers/dirk-paessler-a5009555/), [Jens Hammes](/cdr-researcher-census/researchers/jens-hammes-a5108549/), [Ralf Steffens](/cdr-researcher-census/researchers/ralf-steffens-a5036254/)</small> | Enhanced Weathering | 6 |
+| 2023 | [Monitoring CO2 Concentrations in Soil Gas: A Novel MRV Approach for Cropland-Based ERW?](https://doi.org/10.31223/x5267r)<br><small>preprint · with [Dirk Paessler](/cdr-researcher-census/researchers/dirk-paessler-a5009555/), [Jens Hammes](/cdr-researcher-census/researchers/jens-hammes-a5108549/), [Ralf Steffens](/cdr-researcher-census/researchers/ralf-steffens-a5036254/)</small> | Enhanced Weathering | 6 |
 
 ---
 

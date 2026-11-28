@@ -1,7 +1,7 @@
 ---
 title: "Yongyu Zhang"
 description: "Yongyu Zhang, QIBEBT, Chinese Academy of Sciences, China. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 67 by activity, 118 by citations). 134 publications, h-index 37, 3,867 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/yongyu-zhang-a5073152/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>QIBEBT, Chinese Academy of Sciences</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 67 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 118 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 67 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 118 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>37</td></tr>
   <tr><th>Citations</th><td>3,867</td></tr>
   <tr><th>Publications</th><td>134</td></tr>
-  <tr><th>Share of publications on CDR</th><td>6.0%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-5065-1237">ORCID</a> · <a href="https://openalex.org/A5073152086">OpenAlex</a></td></tr>
 </table>
 
@@ -44,14 +41,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant works since 2021, by pathway: Ocean CDR 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Ocean CDR 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Enhancing ocean alkalinity and CO2 sequestration via microalgae-driven carbonate precipitation and biomimetic catalysis](https://doi.org/10.1016/j.jenvman.2025.128457)<br><small>Journal of Environmental Management · with Tahir Fazal, Azeem Mushtaq, Shengwei Hou, Y. H. Zhang, Yu Wang, Yuze Wang and 1 more</small> | Ocean CDR | 3 |
 | 2026 | [Small Suspended Particulate Organic Carbon from Kelp Farming: A Neglected Pathway for Microbially Persistent Carbon Retention](https://doi.org/10.1021/acs.est.6c07832)<br><small>with Hongmei Li, Ding He, Jianfu Man, Shengkang Liang, Shengrong Huang, Wei Shao and 2 more</small> | Ocean CDR | 1 |
 | 2025 | [Fate and carbon sequestration potential of sunken macroalgae in coastal oceans from long-term microbial degradation perspective](https://doi.org/10.1093/nsr/nwaf273)<br><small>National Science Review · with Hongmei Li, Ding He, Hanshuang Zhao, Jing Chen, Kitack Lee, [Nianzhi Jiao](/cdr-researcher-census/researchers/nianzhi-jiao-a5024666/) and 3 more</small> | Ocean CDR | 32 |
-| 2025 | [Underestimated carbon sequestration effects of seaweed farming  and carbon sequestration capability of sunken wild macroalgae in coastal oceans](https://doi.org/10.5194/oos2025-959)<br><small>preprint · with Hongmei Li, Xiuting Feng</small> | Ocean CDR | 1 |
 
 ---
 

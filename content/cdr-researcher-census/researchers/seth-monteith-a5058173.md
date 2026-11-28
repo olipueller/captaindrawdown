@@ -1,7 +1,7 @@
 ---
 title: "Seth Monteith"
 description: "Seth Monteith, ClimateWorks Foundation, United States. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 595 by activity, 46 by citations). 16 publications, h-index 6, 1,208 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/seth-monteith-a5058173/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>ClimateWorks Foundation</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 595 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 46 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 595 by activity (beyond the list), rank 46 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>h-index</th><td>6</td></tr>
   <tr><th>Citations</th><td>1,208</td></tr>
   <tr><th>Publications</th><td>16</td></tr>
-  <tr><th>Share of publications on CDR</th><td>12.5%</td></tr>
-  <tr><th>Trajectory</th><td>Exiting</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-6586-8829">ORCID</a> · <a href="https://openalex.org/A5058173971">OpenAlex</a></td></tr>
 </table>
 
@@ -44,12 +41,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant works since 2021, by pathway: CDR in general 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: CDR in general 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2024 | [Ambitious efforts on residual emissions can reduce CO<sub>2</sub> removal and lower peak temperatures in a net-zero future](https://doi.org/10.1088/1748-9326/ad456d)<br><small>Environmental Research Letters · with [Jay Fuhrman](/cdr-researcher-census/researchers/jay-fuhrman-a5034052/), [Glen P. Peters](/cdr-researcher-census/researchers/glen-p-peters-a5040159/), [Haewon McJeon](/cdr-researcher-census/researchers/haewon-mcjeon-a5062879/), Laura Aldrete Lopez, Patrick O’Rourke, Simone Speizer and 2 more</small> | CDR in general | 44 |
-| 2023 | [Diverse carbon dioxide removal approaches could reduce impacts on the energy–water–land system](https://doi.org/10.1038/s41558-023-01604-9)<br><small>Nature Climate Change · with [Jay Fuhrman](/cdr-researcher-census/researchers/jay-fuhrman-a5034052/), [Andrés F. Clarens](/cdr-researcher-census/researchers/andres-f-clarens-a5019693/), [Candelaria Bergero](/cdr-researcher-census/researchers/candelaria-bergero-a5081360/), [Frances M. Wang](/cdr-researcher-census/researchers/frances-m-wang-a5001180/), [Frances Wang](/cdr-researcher-census/researchers/frances-wang-a5008163/), [Maridee Weber](/cdr-researcher-census/researchers/maridee-weber-a5034531/) and 3 more</small> | CDR in general | 245 |
+| 2024 | [Ambitious efforts on residual emissions can reduce CO<sub>2</sub> removal and lower peak temperatures in a net-zero future](https://doi.org/10.1088/1748-9326/ad456d)<br><small>Environmental Research Letters · with [Jay Fuhrman](/cdr-researcher-census/researchers/jay-fuhrman-a5034052/), [Glen P. Peters](/cdr-researcher-census/researchers/glen-p-peters-a5040159/), [Haewon McJeon](/cdr-researcher-census/researchers/haewon-mcjeon-a5062879/), Laura Aldrete Lopez, Patrick O’Rourke, Simone Speizer and 1 more</small> | CDR in general | 44 |
+| 2023 | [Diverse carbon dioxide removal approaches could reduce impacts on the energy–water–land system](https://doi.org/10.1038/s41558-023-01604-9)<br><small>Nature Climate Change · with [Jay Fuhrman](/cdr-researcher-census/researchers/jay-fuhrman-a5034052/), [Andrés F. Clarens](/cdr-researcher-census/researchers/andres-f-clarens-a5019693/), [Candelaria Bergero](/cdr-researcher-census/researchers/candelaria-bergero-a5081360/), [Frances M. Wang](/cdr-researcher-census/researchers/frances-m-wang-a5001180/), [Maridee Weber](/cdr-researcher-census/researchers/maridee-weber-a5034531/), [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/) and 2 more</small> | CDR in general | 245 |
 
 ---
 

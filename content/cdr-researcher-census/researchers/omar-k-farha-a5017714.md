@@ -1,7 +1,7 @@
 ---
 title: "Omar K. Farha"
-description: "Omar K. Farha, Northwestern University, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 61 by activity, 66 by citations). 1235 publications, h-index 173, 122,784 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:02+00:00
+description: "Omar K. Farha, Northwestern University, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 61 by activity, 66 by citations). 1,235 publications, h-index 173, 122,784 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:20:08+00:00
 url: "/cdr-researcher-census/researchers/omar-k-farha-a5017714/"
 layout: "researcher"
 pathway: "DAC"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
   <tr><th>Top lists, DAC</th><td>worldwide: rank 61 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 66 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>173</td></tr>
   <tr><th>Citations</th><td>122,784</td></tr>
-  <tr><th>Publications</th><td>1235</td></tr>
-  <tr><th>Share of publications on CDR</th><td>0.9%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
+  <tr><th>Publications</th><td>1,235</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-9904-9845">ORCID</a> · <a href="https://openalex.org/A5017714289">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant works since 2021, by pathway: DAC 10. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: DAC 9. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -57,7 +54,6 @@ robots: "index, follow"
 | 2023 | [Challenges and Opportunities: Metal–Organic Frameworks for Direct Air Capture](https://doi.org/10.1002/adfm.202307478)<br><small>Advanced Functional Materials · with Saptasree Bose, [Ali Sekizkardes](/cdr-researcher-census/researchers/ali-sekizkardes-a5089033/), Debabrata Sengupta, [Kent O. Kirlikovali](/cdr-researcher-census/researchers/kent-o-kirlikovali-a5065187/), Thomas M. Rayder, Timur İslamoğlu and 1 more</small> | DAC | 224 |
 | 2023 | [Suitability of a diamine functionalized metal–organic framework for direct air capture](https://doi.org/10.1039/d3sc02554c)<br><small>Chemical Science · with Saptasree Bose, Christos D. Malliakas, Debabrata Sengupta, Haomiao Xie, Karam B. Idrees, Michael L. Barsoum and 4 more</small> | DAC | 68 |
 | 2023 | [Expanding the Library of Ions for Moisture-Swing Carbon Capture](https://doi.org/10.1021/acs.est.3c02543)<br><small>Environmental Science & Technology · with J. Hegarty, Benjamin Shindel, Daria Sukhareva, Michael L. Barsoum, Vinayak P. Dravid</small> | DAC | 38 |
-| 2023 | [Mechanistic Determination of Metal–Organic Framework Degradation Under Humid Conditions Through <i>Ex-situ</i> STEM-PDF](https://doi.org/10.1093/micmic/ozad067.924)<br><small>with Michael L. Barsoum, Roberto dos Reis, Vinayak P. Dravid</small> | DAC | 1 |
 
 ---
 

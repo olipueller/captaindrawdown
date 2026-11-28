@@ -1,7 +1,7 @@
 ---
 title: "Roland Séférian"
 description: "Roland Séférian, Centre National de Recherches Météorologiques, France. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 78 by activity, 474 by citations). 316 publications, h-index 74, 36,764 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:02+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/roland-seferian-a5019912/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Centre National de Recherches Météorologiques</td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 78 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 474 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 78 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 474 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>74</td></tr>
   <tr><th>Citations</th><td>36,764</td></tr>
   <tr><th>Publications</th><td>316</td></tr>
-  <tr><th>Share of publications on CDR</th><td>2.5%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-2571-2114">ORCID</a> · <a href="https://openalex.org/A5019912667">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: CDR in general 5, BECCS 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: CDR in general 5, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -52,9 +49,8 @@ robots: "index, follow"
 | 2026 | [Is Anthropogenic Climate Change Reversible? Results from CDRMIP on transient Earth system response under atmospheric CO 2 increase and decrease](https://doi.org/10.5194/egusphere-2026-5520)<br><small>preprint · with [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), A. Yamamoto, Andrew Lenton, Andy Wiltshire, Aurich Jeltsch‐Thömmes, Ben Kravitz and 26 more</small> | CDR in general | 0 |
 | 2025 | [Degrees of reversibility of ocean deoxygenation in an atmospheric carbon dioxide removal scenario](https://doi.org/10.1088/1748-9326/ade900)<br><small>Environmental Research Letters · with Estela A. Monteiro, A. Wiltshire, [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), James R. Christian, Jasmin G. John, [Jerry Tjiputra](/cdr-researcher-census/researchers/jerry-tjiputra-a5063959/) and 2 more</small> | CDR in general | 5 |
 | 2024 | [Carbon cycle feedbacks in an idealized simulation and a scenario simulation of negative emissions in CMIP6 Earth system models](https://doi.org/10.5194/bg-21-411-2024)<br><small>Biogeosciences · with Ali Asaadi, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/), [Jerry Tjiputra](/cdr-researcher-census/researchers/jerry-tjiputra-a5063959/), [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), Spencer Liddicoat, Tomohiro Hajima and 3 more</small> | CDR in general | 38 |
-| 2023 | [The impact of carbon dioxide removal on temperature parameters over West Africa](http://dx.doi.org/10.1007/s00703-023-00992-z)<br><small>Meteorology and Atmospheric Physics · with Ekene Kingsley Uzoma, [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), M. O. Adeniyi, E. O. Oladiran</small> | CDR in general | 2 |
-| 2022 | [Impact of bioenergy crop expansion on climate–carbon cycle feedbacks in overshoot scenarios](https://doi.org/10.5194/esd-13-779-2022)<br><small>Earth System Dynamics · with Irina Melnikova, Hideo Shiogama, Kaoru Tachiiri, [Katsumasa Tanaka](/cdr-researcher-census/researchers/katsumasa-tanaka-a5033739/), Nicolas Vuichard, [Oliviér Boucher](/cdr-researcher-census/researchers/olivier-boucher-a5077051/) and 6 more</small> | BECCS | 51 |
-| 2021 | [Impact of bioenergy crops expansion on climate-carbon cycle feedbacks in overshoot scenarios](https://doi.org/10.5194/esd-2021-72)<br><small>with Irina Melnikova, Hideo Shiogama, Kaoru Tachiiri, [Katsumasa Tanaka](/cdr-researcher-census/researchers/katsumasa-tanaka-a5033739/), Nicolas Vuichard, [Oliviér Boucher](/cdr-researcher-census/researchers/olivier-boucher-a5077051/) and 6 more</small> | BECCS | 16 |
+| 2023 | [The impact of carbon dioxide removal on temperature parameters over West Africa](https://doi.org/10.1007/s00703-023-00992-z)<br><small>Meteorology and Atmospheric Physics · with Ekene Kingsley Uzoma, [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), M. O. Adeniyi, E. O. Oladiran</small> | CDR in general | 2 |
+| 2021 | [Impact of bioenergy crop expansion on climate–carbon cycle feedbacks in overshoot scenarios](https://doi.org/10.5194/esd-13-779-2022)<br><small>Earth System Dynamics · with Irina Melnikova, Hideo Shiogama, Kaoru Tachiiri, [Katsumasa Tanaka](/cdr-researcher-census/researchers/katsumasa-tanaka-a5033739/), Nicolas Vuichard, [Oliviér Boucher](/cdr-researcher-census/researchers/olivier-boucher-a5077051/) and 6 more</small> | BECCS | 51 |
 
 ---
 

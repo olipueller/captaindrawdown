@@ -1,7 +1,7 @@
 ---
 title: "Matthew Gidden"
 description: "Matthew Gidden, Climate Analytics, Germany. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 2 by activity, 9 by citations; Europe rank 1 by activity, 8 by citations). 170 publications, h-index 41, 11,292 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/matthew-gidden-a5012881/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
   <tr><th>Top lists, CDR in general</th><td>worldwide: rank 2 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 9 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 1 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 8 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>41</td></tr>
   <tr><th>Citations</th><td>11,292</td></tr>
   <tr><th>Publications</th><td>170</td></tr>
-  <tr><th>Share of publications on CDR</th><td>19.4%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-0687-414X">ORCID</a> · <a href="https://openalex.org/A5012881631">OpenAlex</a></td></tr>
 </table>
 
@@ -44,16 +41,16 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-23 CDR-relevant works since 2021, by pathway: CDR in general 19, Biochar 2, DAC 2, Enhanced Weathering 1, Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+21 CDR-relevant works since 2021, by pathway: CDR in general 17, Biochar 2, DAC 2, Enhanced Weathering 1, Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://doi.org/10.17605/osf.io/zrd65)<br><small>with Sarah Singleton, Abby Lunstrum, [Benedict Probst](/cdr-researcher-census/researchers/benedict-probst-a5091139/), [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/), [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/) and 15 more</small> | CDR in general | 26 |
 | 2026 | [Responsibility for emissions and mitigation capability should guide use of carbon removal offsets](https://doi.org/10.1016/j.oneear.2026.101654)<br><small>with [Andy Reisinger](/cdr-researcher-census/researchers/andy-reisinger-a5042253/), [Gaurav Ganti](/cdr-researcher-census/researchers/gaurav-ganti-a5002533/), Saphira A. C. Rekker, [William F. Lamb](/cdr-researcher-census/researchers/william-f-lamb-a5002742/)</small> | CDR in general | 6 |
 | 2026 | [Temporary carbon dioxide removal to offset short-lived climate forcers](https://doi.org/10.1038/s41586-026-10607-3)<br><small>with Yue He, [Keywan Riahi](/cdr-researcher-census/researchers/keywan-riahi-a5035238/), Shilong Piao, Tao Wang, [Thomas Gasser](/cdr-researcher-census/researchers/thomas-gasser-a5062044/)</small> | CDR in general | 6 |
-| 2026 | [Chapter 8: Paris-Consistent CDR Scenarios, The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://doi.org/10.17605/osf.io/jzdqm)<br><small>with Sarah Singleton, Joana Portugal-Pereira, Joana Portugal‐Pereira</small> | CDR in general | 3 |
+| 2026 | [Chapter 8: Paris-Consistent CDR Scenarios, The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://doi.org/10.17605/osf.io/jzdqm)<br><small>part of a book or report that counts once for this researcher · with Sarah Singleton, Joana Portugal-Pereira, Joana Portugal‐Pereira</small> | CDR in general | 3 |
 | 2026 | [Assessing Earth system responses in mitigation scenarios with activity-driven simulation of carbon dioxide removal](https://doi.org/10.5194/esd-17-1341-2026)<br><small>with [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), Daniele Peano, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/), [Helene Muri](/cdr-researcher-census/researchers/helene-muri-a5010735/), [Julia Pongratz](/cdr-researcher-census/researchers/julia-pongratz-a5054849/), Lars Nieradzik and 11 more</small> | CDR in general | 3 |
-| 2026 | [Chapter 1: Introduction, The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://doi.org/10.17605/osf.io/5k2sf)<br><small>with [Morgan R. Edwards](/cdr-researcher-census/researchers/morgan-r-edwards-a5113308/), Sarah Singleton, [Oliver Geden](/cdr-researcher-census/researchers/oliver-geden-a5016996/), [Stephen M. Smith](/cdr-researcher-census/researchers/stephen-m-smith-a5066553/)</small> | CDR in general | 2 |
+| 2026 | [Chapter 1: Introduction, The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://doi.org/10.17605/osf.io/5k2sf)<br><small>part of a book or report that counts once for this researcher · with [Morgan R. Edwards](/cdr-researcher-census/researchers/morgan-r-edwards-a5113308/), Sarah Singleton, [Oliver Geden](/cdr-researcher-census/researchers/oliver-geden-a5016996/), [Stephen M. Smith](/cdr-researcher-census/researchers/stephen-m-smith-a5066553/)</small> | CDR in general | 2 |
 | 2026 | [Carbon dioxide removal consistent with climate pledges: a multi-model assessment of regional potential](https://doi.org/10.1039/d6va00109b)<br><small>with Roan Chadsey, Catrin Harris, [Detlef P. van Vuuren](/cdr-researcher-census/researchers/detlef-p-van-vuuren-a5082748/), [Haewon McJeon](/cdr-researcher-census/researchers/haewon-mcjeon-a5062879/), Hattie Whittaker, [Isabela Schmidt Tagomori](/cdr-researcher-census/researchers/isabela-schmidt-tagomori-a5004479/) and 13 more</small> | Biochar; Enhanced Weathering | 2 |
 | 2026 | [Carbon storage and mitigation potential of structural wood and biochar-based concrete in global urban building scenarios](https://doi.org/10.1088/1748-9326/ae9f73)<br><small>with [Alessio Mastrucci](/cdr-researcher-census/researchers/alessio-mastrucci-a5090387/), Bas van Ruijven, Di Sheng, [Dominik Maierhofer](/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/), [Felix Creutzig](/cdr-researcher-census/researchers/felix-creutzig-a5078552/), Florian Maczek and 4 more</small> | Biochar; Biomass Burial | 0 |
 | 2026 | [Broader CO2 Removal Portfolios Expand What Is Achievable but Cannot Substitute for Strong Emissions Reductions](https://doi.org/10.2139/ssrn.7477798)<br><small>preprint · with [Yoga Wienda Pratama](/cdr-researcher-census/researchers/yoga-wienda-pratama-a5074877/), Di Sheng, [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), [Gregory F. Nemet](/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/), [Jan C. Minx](/cdr-researcher-census/researchers/jan-c-minx-a5060648/), [Jan Steinhauser](/cdr-researcher-census/researchers/jan-steinhauser-a5062853/) and 5 more</small> | CDR in general | 0 |

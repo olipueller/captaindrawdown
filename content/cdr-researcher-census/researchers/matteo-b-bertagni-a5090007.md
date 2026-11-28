@@ -1,7 +1,7 @@
 ---
 title: "Matteo B. Bertagni"
 description: "Matteo B. Bertagni, Politecnico di Torino, Italy. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 57 by activity, 76 by citations; Europe rank 36 by activity, 54 by citations). 67 publications, h-index 14, 871 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/matteo-b-bertagni-a5090007/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Politecnico di Torino</td></tr>
   <tr><th>Country</th><td>Italy</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 57 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 76 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 36 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 54 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 57 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 76 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 36 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 54 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>14</td></tr>
   <tr><th>Citations</th><td>871</td></tr>
   <tr><th>Publications</th><td>67</td></tr>
-  <tr><th>Share of publications on CDR</th><td>14.9%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-5912-4794">ORCID</a> · <a href="https://openalex.org/A5090007153">OpenAlex</a></td></tr>
 </table>
 
@@ -44,12 +41,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: Enhanced Weathering 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Enhanced Weathering 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Soil Structure and Mixing Controls on Water‐Rock Contact: Implications for Enhanced Weathering](https://doi.org/10.1029/2025wr041479)<br><small>Water Resources Research · with Shashank Kumar Anand, Felipe Aburto, [Salvatore Calabrese](/cdr-researcher-census/researchers/salvatore-calabrese-a5026553/)</small> | Enhanced Weathering | 6 |
-| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://doi.org/10.70212/cdrxiv.2026417.v1)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 98 more</small> | Enhanced Weathering | 5 |
+| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://doi.org/10.70212/cdrxiv.2026417.v1)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 97 more</small> | Enhanced Weathering | 5 |
 | 2025 | [Three Years of Field Trials Indicate a Sustained Enhanced Rock Weathering Signal with Limited CO <sub>2</sub> Removal](https://doi.org/10.1021/acs.est.5c09820)<br><small>Environmental Science & Technology · with [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/), [Stéphanie Grand](/cdr-researcher-census/researchers/stephanie-grand-a5023581/)</small> | Enhanced Weathering | 18 |
 | 2025 | [An Integrated Modelling Framework to Determine Terrestrial Carbon Dioxide Removal via Enhanced Rock Weathering](https://doi.org/10.1111/gcb.70650)<br><small>Global Change Biology · with Ziyan Zhang, [Bonnie G. Waring](/cdr-researcher-census/researchers/bonnie-g-waring-a5010282/), Gregory Jones, [Salvatore Calabrese](/cdr-researcher-census/researchers/salvatore-calabrese-a5026553/), Simone Fatichi, Athanasios Paschalis</small> | Enhanced Weathering | 6 |
 | 2024 | [Advancing Enhanced Weathering Modeling in Soils: Critical Comparison With Experimental Data](https://doi.org/10.1029/2024ms004224)<br><small>Journal of Advances in Modeling Earth Systems · with [Giuseppe Cipolla](/cdr-researcher-census/researchers/giuseppe-cipolla-a5019374/), [Leonardo Noto](/cdr-researcher-census/researchers/leonardo-noto-a5007481/), [Salvatore Calabrese](/cdr-researcher-census/researchers/salvatore-calabrese-a5026553/), [Amilcare Porporato](/cdr-researcher-census/researchers/amilcare-porporato-a5010484/)</small> | Enhanced Weathering | 28 |

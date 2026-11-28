@@ -1,7 +1,7 @@
 ---
 title: "Ondřej Mašek"
 description: "Ondřej Mašek, University of Edinburgh, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 9 by activity, 28 by citations; Europe rank 7 by activity, 9 by citations). 254 publications, h-index 67, 15,376 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/ondrej-masek-a5087096/"
 layout: "researcher"
 pathway: "Biochar"
@@ -29,14 +29,11 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>University of Edinburgh</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
   <tr><th>Top lists, Biochar</th><td>worldwide: rank 9 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 28 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 7 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 9 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>67</td></tr>
   <tr><th>Citations</th><td>15,376</td></tr>
   <tr><th>Publications</th><td>254</td></tr>
-  <tr><th>Share of publications on CDR</th><td>6.3%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-0713-766X">ORCID</a> · <a href="https://openalex.org/A5087096764">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-15 CDR-relevant works since 2021, by pathway: Biochar 15. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+15 CDR-relevant works since 2021, by pathway: Biochar 15. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -55,7 +52,7 @@ robots: "index, follow"
 | 2025 | [Pyrolysis of anaerobically digested and undigested sewage sludge: Comparative assessment of product quality, emissions, and carbon sequestration](https://doi.org/10.1016/j.ecmx.2025.101213)<br><small>Energy Conversion and Management X · with Omar Moussa, Yassir Makkawi, Baraa Mohamed</small> | Biochar | 9 |
 | 2024 | [Biochar is a long-lived form of carbon removal, making evidence-based CDR projects possible](https://doi.org/10.1007/s42773-024-00366-7)<br><small>Biochar · with [David Chiaramonti](/cdr-researcher-census/researchers/david-chiaramonti-a5071729/), Franco Berruti, [Hamed Sanei](/cdr-researcher-census/researchers/hamed-sanei-a5054476/), [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/), Paola Giudicianni</small> | Biochar | 60 |
 | 2024 | [Harnessing green tide Ulva biomass for carbon dioxide sequestration](https://doi.org/10.1007/s11157-024-09705-3)<br><small>Reviews in Environmental Science and Bio/Technology · with Jihae Park, Colin Janssen, Di Wu, Filip Tack, Frederik Ronsse, Hojun Lee and 8 more</small> | Biochar | 41 |
-| 2024 | [Fundamentals of biochar production](http://dx.doi.org/10.4324/9781003297673-3)<br><small>with Robert C. Brown, Santanu Bakshi</small> | Biochar | 1 |
+| 2024 | [Fundamentals of biochar production](https://doi.org/10.4324/9781003297673-3)<br><small>with Robert C. Brown, Santanu Bakshi</small> | Biochar | 1 |
 | 2022 | [Biochar affects greenhouse gas emissions in various environments: A critical review](https://doi.org/10.1002/ldr.4405)<br><small>Land Degradation and Development · with Honghong Lyu, Chengfang Zhang, Hui Zhang, Jingchun Tang, Mengwei Chu, [Scott X. Chang](/cdr-researcher-census/researchers/scott-x-chang-a5086611/) and 1 more</small> | Biochar | 146 |
 | 2022 | [Mineral-enriched biochar delivers enhanced nutrient recovery and carbon dioxide removal](https://doi.org/10.1038/s43247-022-00394-w)<br><small>Communications Earth & Environment · with [Wolfram Buss](/cdr-researcher-census/researchers/wolfram-buss-a5038598/), Christian Wurzer, [David A.C. Manning](/cdr-researcher-census/researchers/david-ac-manning-a5016005/), [Eelco J. Rohling](/cdr-researcher-census/researchers/eelco-j-rohling-a5076761/), [Justin Borevitz](/cdr-researcher-census/researchers/justin-borevitz-a5081111/)</small> | Biochar | 140 |
 | 2022 | [Minerals: A missing role for enhanced biochar carbon sequestration from the thermal conversion of biomass to the application in soil](https://doi.org/10.1016/j.earscirev.2022.104215)<br><small>Earth-Science Reviews · with Hongyan Nan, Fan Yang, [Hao Qiu](/cdr-researcher-census/researchers/hao-qiu-a5070423/), [Xiaoyun Xu](/cdr-researcher-census/researchers/xiaoyun-xu-a5067165/), [Xinde Cao](/cdr-researcher-census/researchers/xinde-cao-a5010856/), [Ling Zhao](/cdr-researcher-census/researchers/ling-zhao-a5084662/)</small> | Biochar | 65 |

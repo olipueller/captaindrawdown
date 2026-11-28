@@ -1,7 +1,7 @@
 ---
 title: "Grazia Leonzio"
 description: "Grazia Leonzio, University of Cagliari, Italy. CDR Researcher Census top lists (2026-12): DAC (Europe rank 37 by activity, 45 by citations). 89 publications, h-index 29, 2,450 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/grazia-leonzio-a5023097/"
 layout: "researcher"
 pathway: "DAC"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>Italy</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
   <tr><th>Top lists, DAC</th><td>Europe: rank 37 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 45 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>29</td></tr>
   <tr><th>Citations</th><td>2,450</td></tr>
   <tr><th>Publications</th><td>89</td></tr>
-  <tr><th>Share of publications on CDR</th><td>10.1%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-6460-3519">ORCID</a> · <a href="https://openalex.org/A5023097254">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant works since 2021, by pathway: DAC 9. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: DAC 9. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -56,7 +53,7 @@ robots: "index, follow"
 | 2022 | [Environmental performance of different sorbents used for direct air capture](https://doi.org/10.1016/j.spc.2022.04.004)<br><small>Sustainable Production and Consumption · with Onesmus Mwabonje, [Paul S. Fennell](/cdr-researcher-census/researchers/paul-s-fennell-a5053737/), [Nilay Shah](/cdr-researcher-census/researchers/nilay-shah-a5078158/)</small> | DAC | 83 |
 | 2022 | [Analysis of Technologies for Carbon Dioxide Capture from the Air](https://doi.org/10.3390/app12168321)<br><small>Applied Sciences · with [Paul S. Fennell](/cdr-researcher-census/researchers/paul-s-fennell-a5053737/), [Nilay Shah](/cdr-researcher-census/researchers/nilay-shah-a5078158/)</small> | DAC | 44 |
 | 2022 | [Innovative Process Integrating Air Source Heat Pumps and Direct Air Capture Processes](https://doi.org/10.1021/acs.iecr.2c01816)<br><small>Industrial & Engineering Chemistry Research · with [Nilay Shah](/cdr-researcher-census/researchers/nilay-shah-a5078158/)</small> | DAC | 34 |
-| 2022 | [Modelling and analysis of direct air capture systems in different locations](https://doaj.org/article/2350f648fa2a431aa78ede6d7e9b7ad6)<br><small>SHILAP Revista de lepidopterología · with [Paul S. Fennell](/cdr-researcher-census/researchers/paul-s-fennell-a5053737/), [Nilay Shah](/cdr-researcher-census/researchers/nilay-shah-a5078158/)</small> | DAC | 10 |
+| 2022 | [Modelling and analysis of direct air capture systems in different locations](https://doi.org/10.3303/cet2296001)<br><small>with [Paul S. Fennell](/cdr-researcher-census/researchers/paul-s-fennell-a5053737/), [Nilay Shah](/cdr-researcher-census/researchers/nilay-shah-a5078158/)</small> | DAC | 10 |
 
 ---
 

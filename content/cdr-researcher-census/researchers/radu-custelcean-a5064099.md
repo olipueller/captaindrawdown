@@ -1,7 +1,7 @@
 ---
 title: "Radu Custelcean"
 description: "Radu Custelcean, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 5 by activity, 50 by citations). 446 publications, h-index 48, 9,104 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/radu-custelcean-a5064099/"
 layout: "researcher"
 pathway: "DAC"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
   <tr><th>Top lists, DAC</th><td>worldwide: rank 5 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 50 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>48</td></tr>
   <tr><th>Citations</th><td>9,104</td></tr>
   <tr><th>Publications</th><td>446</td></tr>
-  <tr><th>Share of publications on CDR</th><td>7.2%</td></tr>
-  <tr><th>Trajectory</th><td>Declining</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-0727-7972">ORCID</a> · <a href="https://openalex.org/A5064099131">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-25 CDR-relevant works since 2021, by pathway: DAC 25. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+24 CDR-relevant works since 2021, by pathway: DAC 24. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -53,7 +50,6 @@ robots: "index, follow"
 | 2026 | [Hydrogen-bond dynamics, proton transfer, and water mobility in crystalline guanidinium carbonates for direct air capture](https://doi.org/10.21203/rs.3.rs-11211165/v1)<br><small>preprint · with Xiaoping Wang, Debmalya Ray, [Jeffrey D. Einkauf](/cdr-researcher-census/researchers/jeffrey-d-einkauf-a5080750/), Sylwia Pawlędzio, Thiago Pinheiro dos Santos, [Vyacheslav S. Bryantsev](/cdr-researcher-census/researchers/vyacheslav-s-bryantsev-a5035510/)</small> | DAC | 0 |
 | 2025 | [Intermolecular Interactions in Direct Air Capture Materials: Insights from Charge Density Analysis](https://doi.org/10.1021/jacs.5c01946)<br><small>Journal of the American Chemical Society · with Sylwia Pawlędzio, [Jeffrey D. Einkauf](/cdr-researcher-census/researchers/jeffrey-d-einkauf-a5080750/), Xiaoping Wang</small> | DAC | 4 |
 | 2025 | [Direct Air Capture Using Aqueous Amino Acid Solvents in a Crossflow Absorber](https://doi.org/10.1021/acs.iecr.5c02551)<br><small>Industrial & Engineering Chemistry Research · with Jorge Gabitto, Abishek Kasturi, Gyoung Gug Jang, [Costas Tsouris](/cdr-researcher-census/researchers/costas-tsouris-a5032628/)</small> | DAC | 4 |
-| 2025 | [Quantum Crystallography combined with Neutron Study: Molecular Insights of Crystal Engineering for Carbon Capture Materials](https://doi.org/10.1063/4.0000367)<br><small>Structural Dynamics · with Sylwia Pawlędzio, [Jeffrey D. Einkauf](/cdr-researcher-census/researchers/jeffrey-d-einkauf-a5080750/), Xiaoping Wang</small> | DAC | 0 |
 | 2025 | [Influence of Extreme Environmental Conditions on Co2 Direct Air Capture Using Amino-Acid Solutions](https://doi.org/10.2139/ssrn.5289599)<br><small>SSRN Electronic Journal (preprint) · with Gyoung Gug Jang, A. S. Meyer, Abishek Kasturi, Christina Forrester, [Diāna Stamberga](/cdr-researcher-census/researchers/diana-stamberga-a5070443/), Gang Seob Jung and 4 more</small> | DAC | 0 |
 | 2024 | [Synergistic Assembly of Charged Oligomers and Amino Acids at the Air–Water Interface: An Avenue toward Surface-Directed CO<sub>2</sub> Capture](https://doi.org/10.1021/acsami.3c18225)<br><small>ACS Applied Materials & Interfaces · with [Uvinduni I. Premadasa](/cdr-researcher-census/researchers/uvinduni-i-premadasa-a5025606/), [Diāna Stamberga](/cdr-researcher-census/researchers/diana-stamberga-a5070443/), Jan‐Michael Y. Carrillo, [Jeffrey D. Einkauf](/cdr-researcher-census/researchers/jeffrey-d-einkauf-a5080750/), Nitesh Kumar, Santanu Roy and 6 more</small> | DAC | 19 |
 | 2024 | [Effective direct steam regeneration of bis-iminoguanidine solid sorbent used for carbon dioxide capture](https://doi.org/10.1016/j.cej.2024.153469)<br><small>Chemical Engineering Journal · with Gyoung Gug Jang, Abishek Kasturi, [Diāna Stamberga](/cdr-researcher-census/researchers/diana-stamberga-a5070443/), Gang Seob Jung, Pimphan A. Meyer, [Costas Tsouris](/cdr-researcher-census/researchers/costas-tsouris-a5032628/)</small> | DAC | 17 |

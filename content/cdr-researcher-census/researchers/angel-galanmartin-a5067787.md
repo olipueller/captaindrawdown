@@ -1,7 +1,7 @@
 ---
 title: "Ángel Galán‐Martín"
 description: "Ángel Galán‐Martín, Universidad de Jaén, Spain. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 91 by activity, 54 by citations; Europe rank 67 by activity, 29 by citations), CDR in general (worldwide rank 79 by activity, 346 by citations). 81 publications, h-index 29, 2,789 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/angel-galanmartin-a5067787/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,14 +30,11 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Universidad de Jaén</td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 91 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 54 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 67 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 29 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 79 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 346 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 91 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 54 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 67 by activity (beyond the list), rank 29 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 79 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 346 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>29</td></tr>
   <tr><th>Citations</th><td>2,789</td></tr>
   <tr><th>Publications</th><td>81</td></tr>
-  <tr><th>Share of publications on CDR</th><td>14.8%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-1209-0985">ORCID</a> · <a href="https://openalex.org/A5067787980">OpenAlex</a></td></tr>
 </table>
 
@@ -45,15 +42,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-11 CDR-relevant works since 2021, by pathway: BECCS 7, CDR in general 3, DAC 3, Biochar 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: BECCS 7, DAC 3, CDR in general 2, Biochar 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Negative emissions technologies and practices could challenge global resource supply and environmental limits](https://doi.org/10.1038/s43247-026-03348-8)<br><small>Communications Earth & Environment · with [Selene Cobo](/cdr-researcher-census/researchers/selene-cobo-a5082806/), Ángel Galán-Martín, Gonzalo Guillén-Gosálbez, [Gonzalo Guillén‐Gosálbez](/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/)</small> | CDR in general | 5 |
 | 2026 | [Biochar-Enhanced Geopolymers from Construction and Demolition Waste: Toward Carbon-Negative Construction Materials](https://doi.org/10.1021/acssusresmgt.6c00373)<br><small>with [Gonzalo Guillén‐Gosálbez](/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/), Richard Cabrera-Jiménez, Salvador Bueno</small> | Biochar | 0 |
-| 2025 | [Negative emissions pose trade-offs among human health, planetary boundaries and mineral resources](https://doi.org/10.21203/rs.3.rs-6403773/v1)<br><small>preprint · with [Selene Cobo](/cdr-researcher-census/researchers/selene-cobo-a5082806/), [Gonzalo Guillén‐Gosálbez](/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/)</small> | CDR in general | 0 |
 | 2024 | [Economic and environmental implications of carbon capture in an olive pruning tree biomass biorefinery](https://doi.org/10.1016/j.jclepro.2024.142361)<br><small>Journal of Cleaner Production · with Stylianos Fanourakis, Eulógio Castro, Juan Miguel Romero‐García, Laureano Jiménez</small> | BECCS | 22 |
-| 2024 | [Carbon-negative products to engage society in climate action: The life cycle of olive oil](http://dx.doi.org/10.1016/j.spc.2024.04.025)<br><small>Sustainable Production and Consumption · with Ángel Galán-Martín, María del Mar Contreras, Eulógio Castro</small> | BECCS | 8 |
+| 2024 | [Carbon-negative products to engage society in climate action: The life cycle of olive oil](https://doi.org/10.1016/j.spc.2024.04.025)<br><small>Sustainable Production and Consumption · with Ángel Galán-Martín, María del Mar Contreras, Eulógio Castro</small> | BECCS | 8 |
 | 2022 | [The potential role of olive groves to deliver carbon dioxide removal in a carbon-neutral Europe: Opportunities and challenges](https://doi.org/10.1016/j.rser.2022.112609)<br><small>Renewable and Sustainable Energy Reviews · with Dolores Eliche‐Quesada, Encarnación Ruiz, Inmaculada Romero, María del Mar Contreras, Salvador Bueno, Eulógio Castro</small> | BECCS; Biochar | 65 |
 | 2022 | [Human and planetary health implications of negative emissions technologies](https://doi.org/10.1038/s41467-022-30136-7)<br><small>Nature Communications · with [Selene Cobo](/cdr-researcher-census/researchers/selene-cobo-a5082806/), Mark A. J. Huijbregts, Víctor Tulus, [Gonzalo Guillén‐Gosálbez](/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/)</small> | BECCS; DAC | 55 |
 | 2022 | [Global Distribution of Negative Emissions](https://doi.org/10.1039/9781839165245-00378)<br><small>with Carlos Pozo, [David Reiner](/cdr-researcher-census/researchers/david-reiner-a5085217/), [Gonzalo Guillén‐Gosálbez](/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/), [Mai Bui](/cdr-researcher-census/researchers/mai-bui-a5089539/), [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/)</small> | CDR in general | 3 |

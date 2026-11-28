@@ -1,7 +1,7 @@
 ---
 title: "Cecilia Sundberg"
 description: "Cecilia Sundberg, Swedish University of Agricultural Sciences, Sweden. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 16 by activity, 58 by citations; Europe rank 10 by activity, 17 by citations). 152 publications, h-index 42, 5,284 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/cecilia-sundberg-a5031213/"
 layout: "researcher"
 pathway: "Biochar"
@@ -29,14 +29,11 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>Swedish University of Agricultural Sciences</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
-  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
   <tr><th>Top lists, Biochar</th><td>worldwide: rank 16 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 58 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 10 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 17 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>42</td></tr>
   <tr><th>Citations</th><td>5,284</td></tr>
   <tr><th>Publications</th><td>152</td></tr>
-  <tr><th>Share of publications on CDR</th><td>12.5%</td></tr>
-  <tr><th>Trajectory</th><td>Declining</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-5979-9521">ORCID</a> · <a href="https://openalex.org/A5031213092">OpenAlex</a></td></tr>
 </table>
 
@@ -44,14 +41,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-14 CDR-relevant works since 2021, by pathway: Biochar 13, BECCS 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+14 CDR-relevant works since 2021, by pathway: Biochar 13, BECCS 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Biogas-based hydrogen production and carbon dioxide removal: Techno-economic and climate impact assessment](https://doi.org/10.1016/j.ijhydene.2026.156625)<br><small>with Linus Engstam, Gülru Bulkan, Leandro Janke, [Åke Nordberg](/cdr-researcher-census/researchers/ake-nordberg-a5086900/)</small> | BECCS; Biochar | 1 |
 | 2026 | [Bomb 14 C for tracing biochar mineralization in soil](https://doi.org/10.1017/rdc.2026.10247)<br><small>with Haichao Li, [Elias Azzi](/cdr-researcher-census/researchers/elias-azzi-a5039260/), Harald Cederlund, [Erik Karltun](/cdr-researcher-census/researchers/erik-karltun-a5078282/)</small> | Biochar | 0 |
 | 2024 | [Can inert pool models improve predictions of biochar long-term persistence in soils?](https://doi.org/10.1016/j.geoderma.2024.117093)<br><small>with [Elias Azzi](/cdr-researcher-census/researchers/elias-azzi-a5039260/), [Erik Karltun](/cdr-researcher-census/researchers/erik-karltun-a5078282/), Haichao Li, Harald Cederlund</small> | Biochar | 7 |
-| 2024 | [Biochar sustainability](http://dx.doi.org/10.4324/9781003297673-31)<br><small>with [Elias Azzi](/cdr-researcher-census/researchers/elias-azzi-a5039260/)</small> | Biochar | 3 |
+| 2024 | [Biochar sustainability](https://doi.org/10.4324/9781003297673-31)<br><small>with [Elias Azzi](/cdr-researcher-census/researchers/elias-azzi-a5039260/)</small> | Biochar | 3 |
 | 2023 | [Modelling biochar long-term carbon storage in soil with harmonized analysis of decomposition data](https://doi.org/10.1016/j.geoderma.2023.116761)<br><small>Geoderma · with [Elias Azzi](/cdr-researcher-census/researchers/elias-azzi-a5039260/), [Erik Karltun](/cdr-researcher-census/researchers/erik-karltun-a5078282/), Haichao Li, Harald Cederlund</small> | Biochar | 126 |
 | 2023 | [Potential for biochar carbon sequestration from crop residues: A global spatially explicit assessment](https://doi.org/10.1111/gcbb.13102)<br><small>GCB Bioenergy · with [Shivesh Kishore Karan](/cdr-researcher-census/researchers/shivesh-kishore-karan-a5041123/), [Dominic Woolf](/cdr-researcher-census/researchers/dominic-woolf-a5010625/), [Elias Azzi](/cdr-researcher-census/researchers/elias-azzi-a5039260/), Stephen A. Wood</small> | Biochar | 69 |
 | 2023 | [Climate impact of bioenergy with or without carbon dioxide removal: influence of functional unit and parameter variability](https://doi.org/10.1007/s11367-023-02144-2)<br><small>The International Journal of Life Cycle Assessment · with Lisa Zakrisson, [Elias Azzi](/cdr-researcher-census/researchers/elias-azzi-a5039260/)</small> | BECCS; Biochar | 27 |

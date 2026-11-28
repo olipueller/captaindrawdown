@@ -1,7 +1,7 @@
 ---
 title: "Eva Thorin"
 description: "Eva Thorin, Mälardalen University, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 75 by activity, 424 by citations). 227 publications, h-index 36, 4,711 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/eva-thorin-a5052844/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Mälardalen University</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 75 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 424 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 75 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 424 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>36</td></tr>
   <tr><th>Citations</th><td>4,711</td></tr>
   <tr><th>Publications</th><td>227</td></tr>
-  <tr><th>Share of publications on CDR</th><td>2.6%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-3485-5440">ORCID</a> · <a href="https://openalex.org/A5052844123">OpenAlex</a></td></tr>
 </table>
 
@@ -44,16 +41,16 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: BECCS 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: BECCS 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [Selecting proper technologies for capturing CO2 from bioenergy conversion](https://doi.org/10.1016/j.rser.2025.115747)<br><small>with [Hailong Li](/cdr-researcher-census/researchers/hailong-li-a5100440/), [Beibei Dong](/cdr-researcher-census/researchers/beibei-dong-a5112316/), Qie Sun, Worrada Nookuea, Zhixin Yu</small> | BECCS | 9 |
 | 2024 | [Negative emission potential from biomass/waste combined heat and power plants integrated with CO2 capture: An approach from the national perspective](https://doi.org/10.1016/j.jclepro.2024.142917)<br><small>Journal of Cleaner Production · with [Beibei Dong](/cdr-researcher-census/researchers/beibei-dong-a5112316/), Qie Sun, Shuo Wang, [Hailong Li](/cdr-researcher-census/researchers/hailong-li-a5100440/)</small> | BECCS | 16 |
-| 2023 | [Aggregated Negative Emission from Biomass Fired CHP Plants in Sweden](http://dx.doi.org/10.46855/energy-proceedings-10471)<br><small>preprint · with [Beibei Dong](/cdr-researcher-census/researchers/beibei-dong-a5112316/), [Hailong Li](/cdr-researcher-census/researchers/hailong-li-a5100440/), Jan Škvařil, Qie Sun, Shuo Wang and 1 more</small> | BECCS | 0 |
+| 2023 | [Aggregated Negative Emission from Biomass Fired CHP Plants in Sweden](https://doi.org/10.46855/energy-proceedings-10471)<br><small>preprint · with [Beibei Dong](/cdr-researcher-census/researchers/beibei-dong-a5112316/), [Hailong Li](/cdr-researcher-census/researchers/hailong-li-a5100440/), Jan Škvařil, Qie Sun, Shuo Wang, Kåre Gustafsson</small> | BECCS | 0 |
 | 2022 | [Technology selection for capturing CO2 from wood pyrolysis](https://doi.org/10.1016/j.enconman.2022.115835)<br><small>Energy Conversion and Management · with Yingying Sun, [Beibei Dong](/cdr-researcher-census/researchers/beibei-dong-a5112316/), [Hailong Li](/cdr-researcher-census/researchers/hailong-li-a5100440/), Liang Wang</small> | BECCS | 25 |
 | 2022 | [Capturing CO2 from Wood Fast Pyrolysis](https://doi.org/10.46855/energy-proceedings-9442)<br><small>preprint · with Yingying Sun, [Beibei Dong](/cdr-researcher-census/researchers/beibei-dong-a5112316/), Liang Wang, [Hailong Li](/cdr-researcher-census/researchers/hailong-li-a5100440/)</small> | BECCS | 0 |
-| 2021 | [Differences on Capturing CO2 from the Combustion of Biomass and Coal by using Chemical Absorption](https://doi.org/10.46855/energy-proceedings-7511)<br><small>preprint · with Worrada Nookuea, [Beibei Dong](/cdr-researcher-census/researchers/beibei-dong-a5112316/), [Hailong Li](/cdr-researcher-census/researchers/hailong-li-a5100440/), Jinyue Yan, Kåre Gustafsson and 1 more</small> | BECCS | 1 |
+| 2021 | [Differences on Capturing CO2 from the Combustion of Biomass and Coal by using Chemical Absorption](https://doi.org/10.46855/energy-proceedings-7511)<br><small>preprint · with Worrada Nookuea, [Beibei Dong](/cdr-researcher-census/researchers/beibei-dong-a5112316/), [Hailong Li](/cdr-researcher-census/researchers/hailong-li-a5100440/), Jinyue Yan, Kåre Gustafsson</small> | BECCS | 1 |
 
 ---
 

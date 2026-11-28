@@ -1,7 +1,7 @@
 ---
 title: "Morgan R. Edwards"
 description: "Morgan R. Edwards, University of Wisconsin–Madison, United States. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 29 by activity, 397 by citations). 64 publications, h-index 15, 1,588 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/morgan-r-edwards-a5113308/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -27,13 +27,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Wisconsin–Madison</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 29 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 397 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 29 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 397 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>15</td></tr>
   <tr><th>Citations</th><td>1,588</td></tr>
   <tr><th>Publications</th><td>64</td></tr>
-  <tr><th>Share of publications on CDR</th><td>14.1%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://openalex.org/A5113308797">OpenAlex</a></td></tr>
 </table>
 
@@ -41,16 +38,16 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: CDR in general 6, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: CDR in general 4, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://doi.org/10.17605/osf.io/zrd65)<br><small>with Sarah Singleton, Abby Lunstrum, [Benedict Probst](/cdr-researcher-census/researchers/benedict-probst-a5091139/), [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/), [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/) and 15 more</small> | CDR in general | 26 |
-| 2026 | [Chapter 1: Introduction, The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://doi.org/10.17605/osf.io/5k2sf)<br><small>with Sarah Singleton, [Matthew Gidden](/cdr-researcher-census/researchers/matthew-gidden-a5012881/), [Oliver Geden](/cdr-researcher-census/researchers/oliver-geden-a5016996/), [Stephen M. Smith](/cdr-researcher-census/researchers/stephen-m-smith-a5066553/)</small> | CDR in general | 2 |
+| 2026 | [Chapter 1: Introduction, The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://doi.org/10.17605/osf.io/5k2sf)<br><small>part of a book or report that counts once for this researcher · with Sarah Singleton, [Matthew Gidden](/cdr-researcher-census/researchers/matthew-gidden-a5012881/), [Oliver Geden](/cdr-researcher-census/researchers/oliver-geden-a5016996/), [Stephen M. Smith](/cdr-researcher-census/researchers/stephen-m-smith-a5066553/)</small> | CDR in general | 2 |
 | 2026 | [Residual emissions may perpetuate community-scale inequalities in US air pollution](https://doi.org/10.1038/s41558-026-02675-0)<br><small>with [Candelaria Bergero](/cdr-researcher-census/researchers/candelaria-bergero-a5081360/), Destenie Nock, [Haewon McJeon](/cdr-researcher-census/researchers/haewon-mcjeon-a5062879/), Inês L. Azevedo, Jing Cheng, Qiang Zhang and 2 more</small> | CDR in general | 2 |
-| 2026 | [Chapter 3: Demonstration and upscaling, The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://doi.org/10.17605/osf.io/82xv6)<br><small>with Sarah Singleton, [Gregory F. Nemet](/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/)</small> | CDR in general | 1 |
+| 2026 | [Chapter 3: Demonstration and upscaling, The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://doi.org/10.17605/osf.io/82xv6)<br><small>part of a book or report that counts once for this researcher · with Sarah Singleton, [Gregory F. Nemet](/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/)</small> | CDR in general | 1 |
 | 2025 | [Risks of relying on uncertain carbon dioxide removal in climate policy](https://doi.org/10.1038/s41467-025-61106-4)<br><small>Nature Communications · with Matilyn Bindl, Ryna Cui</small> | CDR in general | 33 |
-| 2025 | [Carbon dioxide removal in the G20 pledges: limited and lacking credibility](https://osf.io/x8u9m)<br><small>OSF Preprints (OSF Preprints) · with [Oliver Geden](/cdr-researcher-census/researchers/oliver-geden-a5016996/)</small> | CDR in general | 1 |
+| 2025 | [Carbon dioxide removal in the G20 pledges: limited and lacking credibility](https://doi.org/10.17605/osf.io/x8u9m)<br><small>OSF Preprints (repository) · with [Oliver Geden](/cdr-researcher-census/researchers/oliver-geden-a5016996/)</small> | CDR in general | 1 |
 | 2024 | [Modeling direct air carbon capture and storage in a 1.5 °C climate future using historical analogs](https://doi.org/10.1073/pnas.2215679121)<br><small>Proceedings of the National Academy of Sciences · with [Gregory F. Nemet](/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/), [Jay Fuhrman](/cdr-researcher-census/researchers/jay-fuhrman-a5034052/), Jenna Greene, Kathleen M. Kennedy, Kavita Surana, Sagar Rathod and 2 more</small> | DAC | 59 |
 
 ---

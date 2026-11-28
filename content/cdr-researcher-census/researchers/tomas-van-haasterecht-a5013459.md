@@ -1,7 +1,7 @@
 ---
 title: "Tomas van Haasterecht"
 description: "Tomas van Haasterecht, Wageningen University & Research, Netherlands. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 35 by activity, 607 by citations; Europe rank 15 by activity, 181 by citations). 67 publications, h-index 12, 563 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/tomas-van-haasterecht-a5013459/"
 layout: "researcher"
 pathway: "DAC"
@@ -27,13 +27,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Wageningen University & Research</td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 35 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 607 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 15 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 181 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 35 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 607 by citations (beyond the list); Europe: rank 15 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 181 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>12</td></tr>
   <tr><th>Citations</th><td>563</td></tr>
   <tr><th>Publications</th><td>67</td></tr>
-  <tr><th>Share of publications on CDR</th><td>20.9%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://openalex.org/A5013459293">OpenAlex</a></td></tr>
 </table>
 
@@ -41,19 +38,10 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-11 CDR-relevant works since 2021, by pathway: DAC 11. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: DAC 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Mechanistic insights into carbon supported K2CO3 sorbents for Direct Air Capture with using in-situ XRD](https://research.wur.nl/en/activities/mechanistic-insights-into-carbon-supported-k2co3-sorbents-for-dir)<br><small>Socio-Environmental Systems Modeling · with Torin de Groot, J.H. Bitter, [Johannes H. Bitter](/cdr-researcher-census/researchers/johannes-h-bitter-a5084836/)</small> | DAC | 0 |
-| 2025 | [Mechanistic insights into Direct Air Capture with carbon supported K2CO3 sorbents using in-situ XRD](https://research.wur.nl/en/publications/mechanistic-insights-into-direct-air-capture-with-carbon-supporte-2)<br><small>Socio-Environmental Systems Modeling · with Torin de Groot, A. Asadi Tashvigh, Akbar Asadi Tashvigh, J.H. Bitter, [Johannes H. Bitter](/cdr-researcher-census/researchers/johannes-h-bitter-a5084836/)</small> | DAC | 0 |
-| 2024 | [Dual Functional Material for Direct Air Capture & Conversion of CO2: Insights into Conversion Pathway](https://research.wur.nl/en/activities/dual-functional-material-for-direct-air-capture-amp-conversion-of-3)<br><small>Socio-Environmental Systems Modeling · with F. Karaçoban, Anthony Beauvois, Juan José Delgado, T. van Haasterecht and 3 more</small> | DAC | 0 |
-| 2024 | [Carbon-Based Dual Functional Material for the Direct Air Capture & Conversion of CO2: Insights into Conversion Pathway](https://research.wur.nl/en/publications/carbon-based-dual-functional-material-for-the-direct-air-capture-)<br><small>Socio-Environmental Systems Modeling · with [Johannes H. Bitter](/cdr-researcher-census/researchers/johannes-h-bitter-a5084836/)</small> | DAC | 0 |
-| 2024 | [Dual Functional Material of Ruthenium and K2CO3 for Direct Air Capture and Conversion of CO2](https://research.wur.nl/en/publications/dual-functional-material-of-ruthenium-and-k2co3-for-direct-air-ca)<br><small>Socio-Environmental Systems Modeling · with [Johannes H. Bitter](/cdr-researcher-census/researchers/johannes-h-bitter-a5084836/)</small> | DAC | 0 |
-| 2024 | [Sorbent-Catalyst interactions in a Dual Functional Material for Direct Air Capture and Conversion of CO2](https://research.wur.nl/en/publications/sorbent-catalyst-interactions-in-a-dual-functional-material-for-d)<br><small>Socio-Environmental Systems Modeling · with [Johannes H. Bitter](/cdr-researcher-census/researchers/johannes-h-bitter-a5084836/)</small> | DAC | 0 |
-| 2024 | [Pathway of CO2 Conversion over a Ru-K2CO3 Dual Functional Material for Direct Air Capture & Conversion of CO2](https://research.wur.nl/en/publications/pathway-of-co2-conversion-over-a-ru-k2co3-dual-functional-materia)<br><small>Socio-Environmental Systems Modeling · with [Johannes H. Bitter](/cdr-researcher-census/researchers/johannes-h-bitter-a5084836/)</small> | DAC | 0 |
-| 2023 | [Dual Functional Material for Direct Air Capture & Conversion of CO2 : Sorbent-Catalyst interaction](https://research.wur.nl/en/publications/dual-functional-material-for-direct-air-capture-amp-conversion-of)<br><small>Socio-Environmental Systems Modeling · with [Johannes H. Bitter](/cdr-researcher-census/researchers/johannes-h-bitter-a5084836/)</small> | DAC | 0 |
-| 2023 | [Dual Functional Material for Direct Air Capture & Conversion of CO2 : Sorbent-Catalyst interactions](https://research.wur.nl/en/publications/dual-functional-material-for-direct-air-capture-amp-conversion-of-2)<br><small>Socio-Environmental Systems Modeling · with [Johannes H. Bitter](/cdr-researcher-census/researchers/johannes-h-bitter-a5084836/)</small> | DAC | 0 |
 | 2022 | [Shedding Light on Solid Sorbents: Evaluation of Supported Potassium Carbonate Particle Size and Its Effect on CO2 Capture from Air](https://doi.org/10.1021/acs.iecr.2c01508)<br><small>with Jan P. Hofmann, [Johannes H. Bitter](/cdr-researcher-census/researchers/johannes-h-bitter-a5084836/), Marlene Führer, Nazila Masoud, Victorien Clement</small> | DAC | 24 |
 | 2021 | [Effect of Support Surface Properties on CO<sub>2</sub> Capture from Air by Carbon-Supported Potassium Carbonate](https://doi.org/10.1021/acs.iecr.1c01229)<br><small>Industrial & Engineering Chemistry Research · with Nazila Masoud, Guillermo Bordanaba-Florit, [Johannes H. Bitter](/cdr-researcher-census/researchers/johannes-h-bitter-a5084836/)</small> | DAC | 53 |
 

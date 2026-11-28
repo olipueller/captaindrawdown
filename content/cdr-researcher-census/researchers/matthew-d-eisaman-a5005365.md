@@ -1,7 +1,7 @@
 ---
 title: "Matthew D. Eisaman"
 description: "Matthew D. Eisaman, Yale University, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 22 by activity, 14 by citations). 98 publications, h-index 24, 5,420 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/matthew-d-eisaman-a5005365/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
   <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 22 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 14 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>24</td></tr>
   <tr><th>Citations</th><td>5,420</td></tr>
   <tr><th>Publications</th><td>98</td></tr>
-  <tr><th>Share of publications on CDR</th><td>15.3%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-3814-6430">ORCID</a> · <a href="https://openalex.org/A5005365119">OpenAlex</a></td></tr>
 </table>
 
@@ -44,12 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-11 CDR-relevant works since 2021, by pathway: Ocean CDR 10, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: Ocean CDR 9, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Coupling Acid Neutralization and Resource Recovery to Scale Ocean Alkalinity Enhancement](https://doi.org/10.1021/acs.est.6c01719)<br><small>with Rocco D’Ascanio, Joachim Katchinoff, [Mojtaba Fakhraee](/cdr-researcher-census/researchers/mojtaba-fakhraee-a5051417/), Nicolas Theunissen, [Noah J. Planavsky](/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/)</small> | Ocean CDR | 3 |
-| 2026 | [Coupling Acid Neutralizationand Resource Recoveryto Scale Ocean Alkalinity Enhancement](https://openalex.org/W7163560965)<br><small>with Rocco D’Ascanio, Joachim Katchinoff, [Mojtaba Fakhraee](/cdr-researcher-census/researchers/mojtaba-fakhraee-a5051417/), Nicolas Theunissen, Noah J. Planavsky (7006829)</small> | Ocean CDR | 0 |
 | 2025 | [Using magnesium hydroxide for ocean alkalinity enhancement: elucidating the role of formation conditions on material properties and dissolution kinetics](https://doi.org/10.3389/fclim.2025.1616362)<br><small>Frontiers in Climate · with Cody Shaw, [Brendan R. Carter](/cdr-researcher-census/researchers/brendan-r-carter-a5008670/), [Mallory Ringham](/cdr-researcher-census/researchers/mallory-ringham-a5042898/), [Michael D. Tyka](/cdr-researcher-census/researchers/michael-d-tyka-a5073201/)</small> | Ocean CDR | 14 |
 | 2025 | [Biological response of eelgrass epifauna, Taylor's Sea hare ( <i>Phyllaplysia taylori</i> ) and eelgrass isopod ( <i>Idotea resecata</i> ), to elevated ocean alkalinity](https://doi.org/10.5194/bg-22-1615-2025)<br><small>Biogeosciences · with Kristin Jones, Lenaïg G. Hemery, [Mallory Ringham](/cdr-researcher-census/researchers/mallory-ringham-a5042898/), [Nicholas Ward](/cdr-researcher-census/researchers/nicholas-ward-a5016338/), Peter Regier</small> | Ocean CDR | 12 |
 | 2025 | [Determining the net influence of biological processes on aqueous hydroxide-based ocean alkalinity enhancement: a mesocosm approach](https://doi.org/10.3389/fclim.2025.1652680)<br><small>Frontiers in Climate · with Derek Fucich, Cody Shaw, Heather J. Lynch, [Mallory Ringham](/cdr-researcher-census/researchers/mallory-ringham-a5042898/)</small> | Ocean CDR | 2 |

@@ -1,7 +1,7 @@
 ---
 title: "Arianna Azzellino"
 description: "Arianna Azzellino, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 74 by activity, 415 by citations; Europe rank 38 by activity, 139 by citations). 235 publications, h-index 30, 3,254 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/arianna-azzellino-a5025068/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Politecnico di Milano</td></tr>
   <tr><th>Country</th><td>Italy</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 74 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 415 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 38 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 139 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 74 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 415 by citations (beyond the list); Europe: rank 38 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 139 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>30</td></tr>
   <tr><th>Citations</th><td>3,254</td></tr>
   <tr><th>Publications</th><td>235</td></tr>
-  <tr><th>Share of publications on CDR</th><td>3.4%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-1065-9469">ORCID</a> · <a href="https://openalex.org/A5025068282">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: Ocean CDR 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Ocean CDR 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -53,7 +50,7 @@ robots: "index, follow"
 | 2025 | [The effect of ocean alkalinity enhancement on zooplankton standing stock and community composition in the Eastern Mediterranean Sea: a mesocosm study](https://doi.org/10.1016/j.marenvres.2025.107489)<br><small>Marine Environmental Research · with Ariadna C. Nocera, Christos Chantzaras, Claudia Traboni, [Daniela Basso](/cdr-researcher-census/researchers/daniela-basso-a5026560/), Filomena Romano, [Guido Raos](/cdr-researcher-census/researchers/guido-raos-a5052105/) and 6 more</small> | Ocean CDR | 6 |
 | 2025 | [Genus-specific calcification dynamics in coralline algae: insights into Mg incorporation as response to Ocean Alkalinity Enhancement](https://doi.org/10.22541/essoar.174349824.43745090/v1)<br><small>preprint · with Laura Borromeo, [Daniela Basso](/cdr-researcher-census/researchers/daniela-basso-a5026560/), F. Romanò, Fabio Panizzuti, Iordanis Magiopoulos, José González and 5 more</small> | Ocean CDR | 0 |
 | 2024 | [Ocean liming effects on dissolved organic matter dynamics](https://doi.org/10.5194/bg-21-5131-2024)<br><small>with Chiara Santinelli, [Daniela Basso](/cdr-researcher-census/researchers/daniela-basso-a5026560/), Elisa Camatti, Giancarlo Bachi, Giovanni Checcucci, Mirco Guerrazzi and 3 more</small> | Ocean CDR | 9 |
-| 2024 | [Coccolithophore response to marine alkalinization: The results of ocean alkalinity enhancement exposure.](http://dx.doi.org/10.58998/3206)<br><small>Journal of Nannoplankton Research · with Pietro Bazzicalupo, Eleonora Barbaccia, F. Romanò, Iordanis Magiopoulos, José M. González, Pablo Serret and 4 more</small> | Ocean CDR | 1 |
+| 2024 | [Coccolithophore response to marine alkalinization: The results of ocean alkalinity enhancement exposure.](https://doi.org/10.58998/3206)<br><small>Journal of Nannoplankton Research · with Pietro Bazzicalupo, Eleonora Barbaccia, F. Romanò, Iordanis Magiopoulos, José M. González, Pablo Serret and 4 more</small> | Ocean CDR | 1 |
 | 2023 | [Short-term impact assessment of ocean liming: A copepod exposure test](https://doi.org/10.1016/j.marpolbul.2023.115833)<br><small>Marine Pollution Bulletin · with Elisa Camatti, Chiara Santinelli, [Daniela Basso](/cdr-researcher-census/researchers/daniela-basso-a5026560/), Eleonora Barbaccia, Silvia Valsecchi, [Stefano Caserini](/cdr-researcher-census/researchers/stefano-caserini-a5070147/)</small> | Ocean CDR | 27 |
 
 ---

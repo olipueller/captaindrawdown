@@ -1,7 +1,7 @@
 ---
 title: "Carlos Paulo"
 description: "Carlos Paulo, Trent University, Canada. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 5 by activity, 4 by citations), Enhanced Weathering (worldwide rank 115 by activity, 82 by citations). 60 publications, h-index 17, 874 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/carlos-paulo-a5077581/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -31,13 +31,10 @@ robots: "index, follow"
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
   <tr><th>Top lists, Mineralization</th><td>worldwide: rank 5 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 4 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 115 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 82 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 115 by activity (beyond the list), rank 82 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>h-index</th><td>17</td></tr>
   <tr><th>Citations</th><td>874</td></tr>
   <tr><th>Publications</th><td>60</td></tr>
-  <tr><th>Share of publications on CDR</th><td>25.0%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-0490-7497">ORCID</a> · <a href="https://openalex.org/A5077581438">OpenAlex</a></td></tr>
 </table>
 
@@ -45,7 +42,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-15 CDR-relevant works since 2021, by pathway: Mineralization 11, Enhanced Weathering 9, DAC 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+11 CDR-relevant works since 2021, by pathway: Mineralization 8, Enhanced Weathering 6, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -58,12 +55,8 @@ robots: "index, follow"
 | 2023 | [Impact of wet-dry cycles on enhanced rock weathering of brucite, wollastonite, serpentinite and kimberlite: Implications for carbon verification](https://doi.org/10.1016/j.chemgeo.2023.121674)<br><small>Chemical Geology · with [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), [Baolin Wang](/cdr-researcher-census/researchers/baolin-wang-a5100648/), Evelyn M. Mervine, [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), [Nina Zeyen](/cdr-researcher-census/researchers/nina-zeyen-a5054079/), [Sasha Wilson](/cdr-researcher-census/researchers/sasha-wilson-a5073578/) and 1 more</small> | Enhanced Weathering | 19 |
 | 2022 | [Rates of atmospheric CO2 capture using magnesium oxide powder](https://doi.org/10.1016/j.ijggc.2022.103701)<br><small>International journal of greenhouse gas control · with [Kwon Rausis](/cdr-researcher-census/researchers/kwon-rausis-a5026373/), [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/)</small> | DAC; Mineralization | 48 |
 | 2022 | [Cation Exchange in Smectites as a New Approach to Mineral Carbonation](https://doi.org/10.3389/fclim.2022.913632)<br><small>Frontiers in Climate · with [Nina Zeyen](/cdr-researcher-census/researchers/nina-zeyen-a5054079/), [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), Antonio Lanzirotti, [Baolin Wang](/cdr-researcher-census/researchers/baolin-wang-a5100648/), [Connor Turvey](/cdr-researcher-census/researchers/connor-turvey-a5011973/), David Paterson and 8 more</small> | Mineralization | 38 |
-| 2022 | [Enhanced weathering rates of kimberlite residues: Insights from field and laboratory studies](https://doi.org/10.46427/gold2022.12169)<br><small>Goldschmidt2022 abstracts · with Zivi Schaffer, [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), [Kwon Rausis](/cdr-researcher-census/researchers/kwon-rausis-a5026373/)</small> | Enhanced Weathering | 0 |
-| 2022 | [Atmospheric CO<sub>2</sub> removal rates using magnesium oxide powder](https://doi.org/10.46427/gold2022.11408)<br><small>Goldschmidt2022 abstracts · with [Kwon Rausis](/cdr-researcher-census/researchers/kwon-rausis-a5026373/), [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/)</small> | DAC; Mineralization | 0 |
 | 2021 | [Evaluating feedstocks for carbon dioxide removal by enhanced rock weathering and CO2 mineralization](https://doi.org/10.1016/j.apgeochem.2021.104955)<br><small>Applied Geochemistry · with [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), [Baolin Wang](/cdr-researcher-census/researchers/baolin-wang-a5100648/), [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), [Nina Zeyen](/cdr-researcher-census/researchers/nina-zeyen-a5054079/), [Sasha Wilson](/cdr-researcher-census/researchers/sasha-wilson-a5073578/)</small> | Enhanced Weathering; Mineralization | 69 |
 | 2021 | [Direct measurement of CO2 drawdown in mine wastes and rock powders: Implications for enhanced rock weathering](https://doi.org/10.1016/j.ijggc.2021.103554)<br><small>International journal of greenhouse gas control · with [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), [Baolin Wang](/cdr-researcher-census/researchers/baolin-wang-a5100648/), [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), [Nina Zeyen](/cdr-researcher-census/researchers/nina-zeyen-a5054079/), [Sasha Wilson](/cdr-researcher-census/researchers/sasha-wilson-a5073578/)</small> | Enhanced Weathering; Mineralization | 58 |
-| 2021 | [Direct measurement of CO<sub>2</sub> fluxes into kimberlite residues and powdered rocks: Implications for enhanced weathering](https://doi.org/10.7185/gold2021.4858)<br><small>Goldschmidt2021 abstracts · with [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), [Baolin Wang](/cdr-researcher-census/researchers/baolin-wang-a5100648/), [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), [Nina Zeyen](/cdr-researcher-census/researchers/nina-zeyen-a5054079/), [Sasha Wilson](/cdr-researcher-census/researchers/sasha-wilson-a5073578/)</small> | Enhanced Weathering; Mineralization | 0 |
-| 2021 | [Effects of mineral reactivity and seasonality on enhanced rock weathering of kimberlite mine residues](https://doi.org/10.7185/gold2021.5357)<br><small>Goldschmidt2021 abstracts · with [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), Andrew Vietti, Henry May, Khangeziwe Senzani, Senzeni Ndlovu, [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/)</small> | Enhanced Weathering; Mineralization | 0 |
 
 ---
 

@@ -12,7 +12,7 @@ The numbers on the [homepage](/), the pathway pages and the data pages link to t
 
 ### Work {#work}
 
-A scientific work with carbon removal as its subject (level "core", [below](#reading-every-work)): article, review, preprint, thesis, book chapter, report or conference paper. A preprint and its journal version are one work. "Papers" and "works" mean the same count. The table of the homepage and the pathway pages count works since 2010; the data release and the top lists count works since 2021. A work on two pathways counts for both and once in "all pathways". More: [what a work is](#what-a-work-is).
+A scientific work with carbon removal as its subject (level "core", [below](#reading-every-work)): article, review, preprint, thesis, book chapter, report or conference paper. Meeting abstracts, slides, posters, patents and project deliverables are not works. A preprint and its journal version are one work. "Papers" and "works" mean the same count. The table of the homepage and the pathway pages count works since 2010; the data release and the top lists count works since 2021. A work on two pathways counts for both and once in "all pathways". More: [what a work is](#what-a-work-is).
 
 ### Researcher {#researcher}
 
@@ -72,7 +72,7 @@ A language model reads the title and the abstract of every candidate and assigns
 | Peripheral | Removal is a real part but not the subject: one option among several, or underlying science the work frames as informing a method. | 19 % |
 | None | Not about removal, even when the vocabulary matches. | 59 % |
 
-Only core works count, for the paper numbers, the researchers and the top lists. A small model (Claude Haiku) reads everything first. A strong model (Claude Opus) then reads again every work the first reading called core or peripheral, every verdict the first reading was not sure of, and a fixed 2 % sample of the confident rejections; its verdict stands. So every work that counts carries the strong model's verdict. 87 % of the candidates have an abstract; the rest are judged from the title.
+Only core works count, for the paper numbers, the researchers and the top lists. A small model (Claude Haiku) reads everything first. A strong model (Claude Opus) then reads again every work the first reading called core or peripheral, every verdict the first reading was not sure of, and a fixed 2 % sample of the confident rejections; its verdict stands. So every work that counts carries the strong model's verdict. 87 % of the candidates have an abstract; the rest are judged from the title. Of the 15,741 works that count, 949 (6.0 %) were judged from the title alone.
 
 Where an abstract points to a short-lived use of the carbon or to a temporary store and leaves open whether that is all the work is about, the strong model reads again with one more document: the open full text, or else the publisher's page. Where neither can be fetched, the first reading stands. So far 124 works got this second reading. For 3 works the verdict was agreed by hand, by Dirk Paessler and me, where the model read the work differently; the list with date and reason is part of the open code.
 
@@ -86,20 +86,48 @@ A work gets one to three pathways. A work on two pathways counts for both.
 | BECCS | Biogenic point sources with capture and geological storage |
 | Biochar | Char and the persistence of its carbon in soil or materials |
 | Enhanced weathering | Rock or alkaline minerals spread on land; alkalinity added to inland waters: rivers, wastewater treatment plants, pit lakes |
-| Mineralisation | Carbonation of rock, tailings, slag or concrete outside the soil, as part of a removal process |
+| Mineralization | Carbonation of rock, tailings, slag or concrete outside the soil, as part of a removal process |
 | Ocean CDR | Only what goes directly into the sea: alkalinity enhancement, minerals such as olivine in the open ocean, on beaches or in coastal waters, electrochemistry, fertilisation, macroalgae sinking ([test](#storage-time)) |
-| Biomass burial | Biomass or bio-oil stored without burning |
+| Biomass burial | Biomass or bio-oil stored without burning: buried or injected underground, sunk in the deep sea, or bound in long-lived materials such as buildings |
 | CDR in general | Removal across methods: comparisons, portfolios, policy, markets, verification, perception |
 
 Minerals put into the sea are Ocean CDR and not also enhanced weathering. Soil carbon through management and forests, peatland and blue carbon are classified but not published as pathways.
 
 ## What a work is
 
-Articles, reviews, preprints, theses, book chapters, reports and conference papers. Datasets, code archives, supplements, comments, corrections and editorials are not works. Meeting abstracts are not works either. A preprint, its journal version and a repository copy are one work: records that OpenAlex has merged, that carry the same DOI, or that have the same title and share an author. The published version stands for the work, with its year, its authors and the highest citation count of the versions.
+OpenAlex files many things as "article" or "report" that are no scientific work. The line I draw:
+
+| Counts | Does not count |
+|---|---|
+| Journal articles, reviews, book chapters, conference papers | Abstracts of meeting contributions (EGU, Goldschmidt, ECS, GSA, One Ocean Science and others) |
+| Preprints, also on SSRN | Slides and posters, wherever they are hosted |
+| Theses | Patents |
+| Technical reports of research laboratories | Calls for proposals, crowdfunding pages |
+| Uploads on ResearchGate | Brochures and outreach texts |
+| | Project deliverables of EU projects |
+| | Repository entries of a talk with no text behind them |
+| | Datasets, code archives, supplements, comments, corrections, editorials |
+
+The rule reads what the record itself says: DOI, type, title, venue and the first words of the abstract. The rule is written down in the code, one line per kind. On the census as it stands, 1,440 records that the reading called core are left out this way, 1,163 of them meeting abstracts.
+
+A preprint, its journal version and a repository copy are one work: records that OpenAlex has merged, that carry the same DOI, or that have the same title and share an author. A copy whose title lost its spaces or gained a version mark is the same title, and a deposit under a new title is the same work when it has the same authors and the same text. The published version stands for the work, with its authors, the highest citation count of the versions and the year of the earliest published version.
+
+The chapters of one book count as one work of an author who wrote several of them, and so do the chapters of one edition of a report. A chapter that is only "Summary", "Introduction" or the name of a country is no work.
+
+## How the top lists rank {#top-lists}
+
+From release 2026-12.1 on:
+
+- Equal value, equal rank. Two researchers with the same activity score share a rank, shown as =12; the next rank is the one after the block (1, 2, 2, 4).
+- The most-active list needs at least two counted works. One paper is no activity ranking. The most-cited list has no such minimum.
+- A list ends where the tie at its cut-off begins. If place 100 and place 101 share a score, nobody with that score is on the list. A list can therefore be shorter than 100 (or 50 for Europe), and its heading says how long it is.
+- Who is on no list has no profile page.
+
+Carbon Drawdown Initiative publishes this website and has researchers of its own in the census. They are counted and ranked by the same rules, and the lists and their profile pages say so.
 
 ## Who is a researcher
 
-Every author of a counted work, in the year of that work; a preprint and its journal version count in the year of the published version, with the authors of the published version. Author records that belong to the same person count once. Records that OpenAlex has deleted and organisations that appear as authors are left out. The pathway pages, the flow charts on the [history page](/directory/history/) and the chart of active researchers on the [census page](/cdr-researcher-census/) all use this one count.
+Every author of a counted work, in the year of that work; a preprint and its journal version count in the year of the published version, with the authors of the published version. Author records that belong to the same person count once. When OpenAlex puts one author of a paper on it twice, under two records with the same name, the paper is credited once: to the record whose institution the co-authors share, and a namesake in another field loses the paper. Records that OpenAlex has deleted and organisations that appear as authors are left out. The pathway pages, the flow charts on the [history page](/directory/history/) and the chart of active researchers on the [census page](/cdr-researcher-census/) all use this one count.
 
 ## What is read out of each abstract
 
@@ -111,32 +139,32 @@ The census runs behind the calendar. OpenAlex adds a work weeks to months after 
 
 **Striped bars.** The running year and the running quarter are always striped. A closed quarter stays striped until, at its age, a quarter used to hold 95 % of its works: 59 days after its end a quarter held 92 % of the works it holds a year or more later, after 424 days 96 %. Today 4 closed quarters are striped. The measure is the median over the quarters since 2022 that have had a year longer to fill.
 
-**The projection.** On 28 Nov of 2022 to 2025 the census would have shown 74 to 85 % of what each of those years held twelve months later:
+**The projection.** On 28 Nov of 2022 to 2025 the census would have shown 75 to 86 % of what each of those years held twelve months later:
 
 | Year | Works seen on 28 Nov | Works twelve months later | Share |
 |---|---:|---:|---:|
-| 2022 | 530 | 712 | 74 % |
-| 2023 | 784 | 917 | 85 % |
-| 2024 | 1,120 | 1,323 | 85 % |
-| 2025 | 1,454 | 1,819 | 80 % |
+| 2022 | 501 | 672 | 75 % |
+| 2023 | 746 | 864 | 86 % |
+| 2024 | 1,076 | 1,264 | 85 % |
+| 2025 | 1,346 | 1,684 | 80 % |
 
-I divide the count of the running year by the mean share (81.1 %); the smallest and the largest share give the range. The projection appears as a dashed outline on the yearly chart of a pathway and nowhere else: tables, key numbers and headlines carry the counted number. A pathway gets the outline only when the same calculation, made on 28 Nov of 2025 with what was known then, came within 5 % of what 2025 held twelve months later, and when 2025 held at least 50 works.
+I divide the count of the running year by the mean share (81.5 %); the smallest and the largest share give the range. The projection appears as a dashed outline on the yearly chart of a pathway and nowhere else: tables, key numbers and headlines carry the counted number. A pathway gets the outline only when the same calculation, made on 28 Nov of 2025 with what was known then, came within 5 % of what 2025 held twelve months later, and when 2025 held at least 50 works.
 
 | | Projection for 2025, made on 28 Nov 2025 | Works twelve months later | Error | Outline for 2026 |
 |---|---:|---:|---:|---|
-| All pathways | 1,783 | 1,819 | −2.0 % | – |
-| DAC | 537 | 554 | −3.0 % | yes |
-| Biochar | 494 | 494 | +0.1 % | yes |
-| Ocean CDR | 226 | 210 | +7.5 % | no |
-| BECCS | 141 | 161 | −12.4 % | no |
-| Enhanced weathering | 159 | 156 | +2.2 % | yes |
-| Mineralisation | 110 | 106 | +4.1 % | yes |
-| Biomass burial | 22 | 24 | −8.0 % | no |
-| CDR in general | 191 | 214 | −10.6 % | no |
+| All pathways | 1,641 | 1,684 | −2.5 % | – |
+| DAC | 469 | 493 | −4.8 % | yes |
+| Biochar | 485 | 484 | +0.3 % | yes |
+| Ocean CDR | 182 | 174 | +4.4 % | yes |
+| BECCS | 138 | 156 | −11.7 % | no |
+| Enhanced weathering | 150 | 148 | +1.3 % | yes |
+| Mineralization | 109 | 104 | +4.4 % | yes |
+| Biomass burial | 20 | 22 | −11.3 % | no |
+| CDR in general | 183 | 200 | −8.5 % | no |
 
-Over all pathways the same test for the years before: 2023 projected 1,053, held 917 (+14.9 %, from 1 earlier year); 2024 projected 1,401, held 1,323 (+5.9 %, from 2 earlier years).
+Over all pathways the same test for the years before: 2023 projected 1,001, held 864 (+15.8 %, from 1 earlier year); 2024 projected 1,338, held 1,264 (+5.8 %, from 2 earlier years).
 
-Years that are over still grow: 2024 held 1,323 works twelve months after its cut-off day and holds 1,420 today (enhanced weathering: 90 and 98). The projection therefore aims at what a year holds twelve months after the cut-off day, not at a final number.
+Years that are over still grow: 2024 held 1,264 works twelve months after its cut-off day and holds 1,345 today (enhanced weathering: 86 and 94). The projection therefore aims at what a year holds twelve months after the cut-off day, not at a final number.
 
 ## Charts and their pictures
 
@@ -148,11 +176,11 @@ A fixed benchmark runs before every release: 761 sampled works with a verdict th
 
 | Check | Result | Must reach |
 |---|---:|---:|
-| Removal or not: same verdict as the reference (759 works) | 95.0 % | 93 % |
-| Same level (core, peripheral, none) | 92.1 % | 88 % |
-| Same main pathway, where both readings see removal | 97.8 % | 90 % |
+| Removal or not: same verdict as the reference (759 works) | 94.9 % | 93 % |
+| Same level (core, peripheral, none) | 92.0 % | 88 % |
+| Same main pathway, where both readings see removal | 97.6 % | 90 % |
 | Of the works counted as core, core in the reference too | 96.1 % | no threshold |
-| Of the core works of the reference, counted as core | 95.0 % | no threshold |
+| Of the core works of the reference, counted as core | 94.8 % | no threshold |
 | Works of the enhanced weathering bibliography not rejected (466 works) | 98.9 % | 95 % |
 | Benchmark works that carry a verdict | 99.7 % | 98 % |
 

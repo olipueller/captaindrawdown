@@ -1,7 +1,7 @@
 ---
 title: "Sichi Li"
 description: "Sichi Li, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 24 by activity, 164 by citations). 65 publications, h-index 22, 2,224 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/sichi-li-a5001581/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Lawrence Livermore National Laboratory</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 24 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 164 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 24 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 164 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>22</td></tr>
   <tr><th>Citations</th><td>2,224</td></tr>
   <tr><th>Publications</th><td>65</td></tr>
-  <tr><th>Share of publications on CDR</th><td>24.6%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-2565-5906">ORCID</a> · <a href="https://openalex.org/A5001581010">OpenAlex</a></td></tr>
 </table>
 
@@ -44,12 +41,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-12 CDR-relevant works since 2021, by pathway: DAC 12. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+12 CDR-relevant works since 2021, by pathway: DAC 12. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Understanding and mitigating degradation in amine-based sorbents for CO2 direct air capture](https://doi.org/10.1016/j.chempr.2026.102958)<br><small>Chem · with Anthony J. Varni, Amitesh Maiti, [Carsten Sievers](/cdr-researcher-census/researchers/carsten-sievers-a5088976/), [Christopher W. Jones](/cdr-researcher-census/researchers/christopher-w-jones-a5052807/), [Elwin Hunter‐Sellars](/cdr-researcher-census/researchers/elwin-huntersellars-a5057320/), G. Michael Carroll and 10 more</small> | DAC | 27 |
-| 2026 | [Development of Next-Generation Additive Chemistry for Direct Air Capture Sorbents (CRADA Final Report)](https://doi.org/10.2172/3021677)<br><small>with USDOE National Nuclear Security Administration (NNSA), [Simon H. Pang](/cdr-researcher-census/researchers/simon-h-pang-a5037709/), USDOE Assistant Secretary for Human Resources and Administration, Benjamin Greydanus</small> | DAC | 0 |
+| 2026 | [Development of Next-Generation Additive Chemistry for Direct Air Capture Sorbents (CRADA Final Report)](https://doi.org/10.2172/3021677)<br><small>with [Simon H. Pang](/cdr-researcher-census/researchers/simon-h-pang-a5037709/), Benjamin Greydanus and 2 more</small> | DAC | 0 |
 | 2026 | [Speciation-Resolved Mechanistic Insights into Amine Degradation in PEI-based Sorbents Across a Wide Range of Humidities](https://doi.org/10.1016/j.ccst.2026.100717)<br><small>with Jiaqi Zhang, [Carsten Sievers](/cdr-researcher-census/researchers/carsten-sievers-a5088976/), [Simon H. Pang](/cdr-researcher-census/researchers/simon-h-pang-a5037709/), [Christopher W. Jones](/cdr-researcher-census/researchers/christopher-w-jones-a5052807/)</small> | DAC | 0 |
 | 2026 | [Predicting Oxidative Degradation of Aminopolymer Adsorbents for CO2 Direct Air Capture via Time−Temperature Superposition of Accelerated Aging Data](https://doi.org/10.1021/acsengineeringau.6c00121)<br><small>with Amitesh Maiti, [Carsten Sievers](/cdr-researcher-census/researchers/carsten-sievers-a5088976/), [Christopher W. Jones](/cdr-researcher-census/researchers/christopher-w-jones-a5052807/), [Elwin Hunter‐Sellars](/cdr-researcher-census/researchers/elwin-huntersellars-a5057320/), [Simon H. Pang](/cdr-researcher-census/researchers/simon-h-pang-a5037709/), Yoseph A. Guta</small> | DAC | 0 |
 | 2025 | [Understanding the Role of Hydroxyl Functionalization in Linear Poly(Ethylenimine) for Oxidation‐Resistant Direct Air Capture of CO <sub>2</sub>](https://doi.org/10.1002/adsu.202400960)<br><small>Advanced Sustainable Systems · with Anthony J. Varni, Amitesh Maiti, [Elwin Hunter‐Sellars](/cdr-researcher-census/researchers/elwin-huntersellars-a5057320/), L. Thigpen, Marcos F. Calegari Andrade, Maxwell A. T. Marple and 1 more</small> | DAC | 11 |

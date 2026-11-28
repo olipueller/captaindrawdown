@@ -1,7 +1,7 @@
 ---
 title: "Katie Lebling"
 description: "Katie Lebling, World Resources Institute, United States. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 64 by activity, 494 by citations). 53 publications, h-index 10, 311 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/katie-lebling-a5029759/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -27,13 +27,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>World Resources Institute</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 64 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 494 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 64 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 494 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>10</td></tr>
   <tr><th>Citations</th><td>311</td></tr>
   <tr><th>Publications</th><td>53</td></tr>
-  <tr><th>Share of publications on CDR</th><td>18.9%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://openalex.org/A5029759185">OpenAlex</a></td></tr>
 </table>
 
@@ -41,12 +38,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant works since 2021, by pathway: CDR in general 5, Ocean CDR 2, DAC 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: CDR in general 4, Ocean CDR 2, DAC 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://doi.org/10.17605/osf.io/zrd65)<br><small>with Sarah Singleton, Abby Lunstrum, [Benedict Probst](/cdr-researcher-census/researchers/benedict-probst-a5091139/), [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/), [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/) and 15 more</small> | CDR in general | 26 |
-| 2026 | [Chapter 5: Policymaking and Governance, The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://doi.org/10.17605/osf.io/62548)<br><small>with Sarah Singleton, [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), [Oliver Geden](/cdr-researcher-census/researchers/oliver-geden-a5016996/)</small> | CDR in general | 0 |
+| 2026 | [Chapter 5: Policymaking and Governance, The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://doi.org/10.17605/osf.io/62548)<br><small>part of a book or report that counts once for this researcher · with Sarah Singleton, [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), [Oliver Geden](/cdr-researcher-census/researchers/oliver-geden-a5016996/)</small> | CDR in general | 0 |
 | 2025 | [Principles for responsible and effective marine carbon dioxide removal development and governance](https://doi.org/10.69902/84b3a9a8)<br><small>with [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/), Carolyn Savoldelli, [Christopher R. Pearce](/cdr-researcher-census/researchers/christopher-r-pearce-a5070628/), [David T. Ho](/cdr-researcher-census/researchers/david-t-ho-a5080281/), [Helen S. Findlay](/cdr-researcher-census/researchers/helen-s-findlay-a5034359/), [Jean‐Pierre Gattuso](/cdr-researcher-census/researchers/jeanpierre-gattuso-a5079156/) and 9 more</small> | Ocean CDR | 23 |
 | 2025 | [Next Generation of US Policies To Remove Carbon Pollution From the Atmosphere](https://doi.org/10.46830/wrien.24.00117)<br><small>with Angela Anderson</small> | CDR in general | 0 |
 | 2024 | [Measurement, Reporting, and Verification for Novel Carbon Dioxide Removal in US Federal Policy](https://doi.org/10.46830/wriwp.23.00044)<br><small>with Danielle Riedl, Haley Leslie-Bole</small> | CDR in general | 10 |

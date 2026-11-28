@@ -4,7 +4,7 @@ hiddenInHomeList: true
 title: "CDR Collaboration Atlas"
 date: 2026-03-22T13:00:00+00:00
 url: "/cdr-researcher-census/collaboration/"
-description: "Collaboration networks across the 25,050 researchers of the CDR Researcher Census: who works with whom, which institutions connect, and where the pathways meet."
+description: "Collaboration networks across the 23,192 researchers of the CDR Researcher Census: who works with whom, which institutions connect, and where the pathways meet."
 type: "page"
 build:
   render: always
@@ -16,7 +16,7 @@ sitemap:
 
 ## What This Page Shows
 
-This atlas maps the co-authorship network of the **25,050 researchers** in my CDR Researcher Census (public scope: papers since 2021 on DAC, BECCS, enhanced weathering, ocean CDR, biochar, mineralization, biomass burial and CDR in general), built from OpenAlex. The 88,459 co-authorship links show who publishes with whom across institutions and countries, and which communities bridge different carbon dioxide removal methods. Names appear only for researchers in the public top lists; everyone else is counted, not named.
+This atlas maps the co-authorship network of the **23,192 researchers** in my CDR Researcher Census (public scope: papers since 2021 on DAC, BECCS, enhanced weathering, ocean CDR, biochar, mineralization, biomass burial and CDR in general), built from OpenAlex. The 88,459 co-authorship links show who publishes with whom across institutions and countries, and which communities bridge different carbon dioxide removal methods. Names appear only for researchers in the public top lists; everyone else is counted, not named.
 
 ### How It Was Built
 
@@ -69,7 +69,7 @@ How do CDR research methods connect through co-authorship? This chord diagram sh
 (function(){
   const methods = ["Biochar", "DAC", "EW", "BECCS", "Ocean", "Mineral.", "Burial", "General"];
   const colors = ["#8c5a2b", "#2a7fa8", "#5e4fa2", "#6a8b1e", "#1bb5a5", "#6f6f6f", "#4e6b3a", "#a23b72"];
-  const matrix = [[0, 297, 715, 678, 76, 127, 50, 374], [297, 0, 278, 683, 519, 176, 6, 990], [715, 278, 0, 157, 496, 331, 1, 245], [678, 683, 157, 0, 116, 20, 61, 810], [76, 519, 496, 116, 0, 111, 21, 634], [127, 176, 331, 20, 111, 0, 78, 31], [50, 6, 1, 61, 21, 78, 0, 41], [374, 990, 245, 810, 634, 31, 41, 0]];
+  const matrix = [[0, 290, 707, 654, 75, 125, 38, 260], [290, 0, 188, 718, 431, 304, 4, 960], [707, 188, 0, 160, 626, 306, 1, 271], [654, 718, 160, 0, 141, 19, 43, 784], [75, 431, 626, 141, 0, 146, 16, 595], [125, 304, 306, 19, 146, 0, 78, 34], [38, 4, 1, 43, 16, 78, 0, 43], [260, 960, 271, 784, 595, 34, 43, 0]];
 
   const svg = document.getElementById('chord-svg');
   const cx = 320, cy = 320, outerR = 270, innerR = 250, labelR = 295;
@@ -162,84 +162,84 @@ This matrix shows co-authorship links between researchers from different CDR met
 <th style="padding:6px 4px;text-align:center;font-size:0.85em;writing-mode:vertical-lr;transform:rotate(180deg);height:80px">General</th>
 </tr>
 <tr><td style="padding:4px 8px;font-weight:600;white-space:nowrap;font-size:0.9em">Biochar</td>
-<td style="padding:4px;text-align:center;background:#555;color:#fff;min-width:50px;font-size:0.85em" title="Biochar ↔ Biochar: 31,921">32k</td>
-<td style="padding:4px;text-align:center;background:rgb(195,201,225);color:#333;min-width:50px;font-size:0.85em" title="Biochar ↔ DAC: 297">297</td>
-<td style="padding:4px;text-align:center;background:rgb(110,125,182);color:#fff;min-width:50px;font-size:0.85em" title="Biochar ↔ Enhanced Weathering: 715">715</td>
-<td style="padding:4px;text-align:center;background:rgb(118,131,186);color:#fff;min-width:50px;font-size:0.85em" title="Biochar ↔ BECCS: 678">678</td>
-<td style="padding:4px;text-align:center;background:rgb(239,241,247);color:#333;min-width:50px;font-size:0.85em" title="Biochar ↔ Ocean CDR: 76">76</td>
-<td style="padding:4px;text-align:center;background:rgb(229,231,242);color:#333;min-width:50px;font-size:0.85em" title="Biochar ↔ Mineralization: 127">127</td>
-<td style="padding:4px;text-align:center;background:rgb(244,245,249);color:#333;min-width:50px;font-size:0.85em" title="Biochar ↔ Biomass Burial: 50">50</td>
-<td style="padding:4px;text-align:center;background:rgb(179,187,217);color:#333;min-width:50px;font-size:0.85em" title="Biochar ↔ General CDR: 374">374</td>
+<td style="padding:4px;text-align:center;background:#555;color:#fff;min-width:50px;font-size:0.85em" title="Biochar ↔ Biochar: 31,183">31k</td>
+<td style="padding:4px;text-align:center;background:rgb(194,200,224);color:#333;min-width:50px;font-size:0.85em" title="Biochar ↔ DAC: 290">290</td>
+<td style="padding:4px;text-align:center;background:rgb(107,122,181);color:#fff;min-width:50px;font-size:0.85em" title="Biochar ↔ Enhanced Weathering: 707">707</td>
+<td style="padding:4px;text-align:center;background:rgb(118,132,186);color:#fff;min-width:50px;font-size:0.85em" title="Biochar ↔ BECCS: 654">654</td>
+<td style="padding:4px;text-align:center;background:rgb(239,240,247);color:#333;min-width:50px;font-size:0.85em" title="Biochar ↔ Ocean CDR: 75">75</td>
+<td style="padding:4px;text-align:center;background:rgb(228,231,241);color:#333;min-width:50px;font-size:0.85em" title="Biochar ↔ Mineralization: 125">125</td>
+<td style="padding:4px;text-align:center;background:rgb(247,247,251);color:#333;min-width:50px;font-size:0.85em" title="Biochar ↔ Biomass Burial: 38">38</td>
+<td style="padding:4px;text-align:center;background:rgb(200,206,227);color:#333;min-width:50px;font-size:0.85em" title="Biochar ↔ General CDR: 260">260</td>
 </tr>
 <tr><td style="padding:4px 8px;font-weight:600;white-space:nowrap;font-size:0.9em">DAC</td>
-<td style="padding:4px;text-align:center;background:rgb(195,201,225);color:#333;min-width:50px;font-size:0.85em" title="DAC ↔ Biochar: 297">297</td>
-<td style="padding:4px;text-align:center;background:#555;color:#fff;min-width:50px;font-size:0.85em" title="DAC ↔ DAC: 32,676">33k</td>
-<td style="padding:4px;text-align:center;background:rgb(198,204,226);color:#333;min-width:50px;font-size:0.85em" title="DAC ↔ Enhanced Weathering: 278">278</td>
-<td style="padding:4px;text-align:center;background:rgb(117,130,186);color:#fff;min-width:50px;font-size:0.85em" title="DAC ↔ BECCS: 683">683</td>
-<td style="padding:4px;text-align:center;background:rgb(150,160,202);color:#fff;min-width:50px;font-size:0.85em" title="DAC ↔ Ocean CDR: 519">519</td>
-<td style="padding:4px;text-align:center;background:rgb(219,223,237);color:#333;min-width:50px;font-size:0.85em" title="DAC ↔ Mineralization: 176">176</td>
-<td style="padding:4px;text-align:center;background:rgb(253,253,254);color:#333;min-width:50px;font-size:0.85em" title="DAC ↔ Biomass Burial: 6">6</td>
-<td style="padding:4px;text-align:center;background:rgb(55,75,155);color:#fff;min-width:50px;font-size:0.85em" title="DAC ↔ General CDR: 990">990</td>
+<td style="padding:4px;text-align:center;background:rgb(194,200,224);color:#333;min-width:50px;font-size:0.85em" title="DAC ↔ Biochar: 290">290</td>
+<td style="padding:4px;text-align:center;background:#555;color:#fff;min-width:50px;font-size:0.85em" title="DAC ↔ DAC: 28,793">29k</td>
+<td style="padding:4px;text-align:center;background:rgb(215,219,235);color:#333;min-width:50px;font-size:0.85em" title="DAC ↔ Enhanced Weathering: 188">188</td>
+<td style="padding:4px;text-align:center;background:rgb(105,120,180);color:#fff;min-width:50px;font-size:0.85em" title="DAC ↔ BECCS: 718">718</td>
+<td style="padding:4px;text-align:center;background:rgb(165,174,210);color:#333;min-width:50px;font-size:0.85em" title="DAC ↔ Ocean CDR: 431">431</td>
+<td style="padding:4px;text-align:center;background:rgb(191,198,223);color:#333;min-width:50px;font-size:0.85em" title="DAC ↔ Mineralization: 304">304</td>
+<td style="padding:4px;text-align:center;background:rgb(254,254,254);color:#333;min-width:50px;font-size:0.85em" title="DAC ↔ Biomass Burial: 4">4</td>
+<td style="padding:4px;text-align:center;background:rgb(55,75,155);color:#fff;min-width:50px;font-size:0.85em" title="DAC ↔ General CDR: 960">960</td>
 </tr>
 <tr><td style="padding:4px 8px;font-weight:600;white-space:nowrap;font-size:0.9em">EW</td>
-<td style="padding:4px;text-align:center;background:rgb(110,125,182);color:#fff;min-width:50px;font-size:0.85em" title="Enhanced Weathering ↔ Biochar: 715">715</td>
-<td style="padding:4px;text-align:center;background:rgb(198,204,226);color:#333;min-width:50px;font-size:0.85em" title="Enhanced Weathering ↔ DAC: 278">278</td>
-<td style="padding:4px;text-align:center;background:#555;color:#fff;min-width:50px;font-size:0.85em" title="Enhanced Weathering ↔ Enhanced Weathering: 9,646">9.6k</td>
-<td style="padding:4px;text-align:center;background:rgb(223,226,239);color:#333;min-width:50px;font-size:0.85em" title="Enhanced Weathering ↔ BECCS: 157">157</td>
-<td style="padding:4px;text-align:center;background:rgb(154,164,204);color:#fff;min-width:50px;font-size:0.85em" title="Enhanced Weathering ↔ Ocean CDR: 496">496</td>
-<td style="padding:4px;text-align:center;background:rgb(188,194,221);color:#333;min-width:50px;font-size:0.85em" title="Enhanced Weathering ↔ Mineralization: 331">331</td>
+<td style="padding:4px;text-align:center;background:rgb(107,122,181);color:#fff;min-width:50px;font-size:0.85em" title="Enhanced Weathering ↔ Biochar: 707">707</td>
+<td style="padding:4px;text-align:center;background:rgb(215,219,235);color:#333;min-width:50px;font-size:0.85em" title="Enhanced Weathering ↔ DAC: 188">188</td>
+<td style="padding:4px;text-align:center;background:#555;color:#fff;min-width:50px;font-size:0.85em" title="Enhanced Weathering ↔ Enhanced Weathering: 9,390">9.4k</td>
+<td style="padding:4px;text-align:center;background:rgb(221,225,238);color:#333;min-width:50px;font-size:0.85em" title="Enhanced Weathering ↔ BECCS: 160">160</td>
+<td style="padding:4px;text-align:center;background:rgb(124,137,189);color:#fff;min-width:50px;font-size:0.85em" title="Enhanced Weathering ↔ Ocean CDR: 626">626</td>
+<td style="padding:4px;text-align:center;background:rgb(191,197,223);color:#333;min-width:50px;font-size:0.85em" title="Enhanced Weathering ↔ Mineralization: 306">306</td>
 <td style="padding:4px;text-align:center;background:rgb(254,254,254);color:#333;min-width:50px;font-size:0.85em" title="Enhanced Weathering ↔ Biomass Burial: 1">1</td>
-<td style="padding:4px;text-align:center;background:rgb(205,210,230);color:#333;min-width:50px;font-size:0.85em" title="Enhanced Weathering ↔ General CDR: 245">245</td>
+<td style="padding:4px;text-align:center;background:rgb(198,204,226);color:#333;min-width:50px;font-size:0.85em" title="Enhanced Weathering ↔ General CDR: 271">271</td>
 </tr>
 <tr><td style="padding:4px 8px;font-weight:600;white-space:nowrap;font-size:0.9em">BECCS</td>
-<td style="padding:4px;text-align:center;background:rgb(118,131,186);color:#fff;min-width:50px;font-size:0.85em" title="BECCS ↔ Biochar: 678">678</td>
-<td style="padding:4px;text-align:center;background:rgb(117,130,186);color:#fff;min-width:50px;font-size:0.85em" title="BECCS ↔ DAC: 683">683</td>
-<td style="padding:4px;text-align:center;background:rgb(223,226,239);color:#333;min-width:50px;font-size:0.85em" title="BECCS ↔ Enhanced Weathering: 157">157</td>
-<td style="padding:4px;text-align:center;background:#555;color:#fff;min-width:50px;font-size:0.85em" title="BECCS ↔ BECCS: 6,726">6.7k</td>
-<td style="padding:4px;text-align:center;background:rgb(231,233,243);color:#333;min-width:50px;font-size:0.85em" title="BECCS ↔ Ocean CDR: 116">116</td>
-<td style="padding:4px;text-align:center;background:rgb(250,251,252);color:#333;min-width:50px;font-size:0.85em" title="BECCS ↔ Mineralization: 20">20</td>
-<td style="padding:4px;text-align:center;background:rgb(242,243,248);color:#333;min-width:50px;font-size:0.85em" title="BECCS ↔ Biomass Burial: 61">61</td>
-<td style="padding:4px;text-align:center;background:rgb(91,107,173);color:#fff;min-width:50px;font-size:0.85em" title="BECCS ↔ General CDR: 810">810</td>
+<td style="padding:4px;text-align:center;background:rgb(118,132,186);color:#fff;min-width:50px;font-size:0.85em" title="BECCS ↔ Biochar: 654">654</td>
+<td style="padding:4px;text-align:center;background:rgb(105,120,180);color:#fff;min-width:50px;font-size:0.85em" title="BECCS ↔ DAC: 718">718</td>
+<td style="padding:4px;text-align:center;background:rgb(221,225,238);color:#333;min-width:50px;font-size:0.85em" title="BECCS ↔ Enhanced Weathering: 160">160</td>
+<td style="padding:4px;text-align:center;background:#555;color:#fff;min-width:50px;font-size:0.85em" title="BECCS ↔ BECCS: 6,280">6.3k</td>
+<td style="padding:4px;text-align:center;background:rgb(225,228,240);color:#333;min-width:50px;font-size:0.85em" title="BECCS ↔ Ocean CDR: 141">141</td>
+<td style="padding:4px;text-align:center;background:rgb(251,251,253);color:#333;min-width:50px;font-size:0.85em" title="BECCS ↔ Mineralization: 19">19</td>
+<td style="padding:4px;text-align:center;background:rgb(246,246,250);color:#333;min-width:50px;font-size:0.85em" title="BECCS ↔ Biomass Burial: 43">43</td>
+<td style="padding:4px;text-align:center;background:rgb(91,108,173);color:#fff;min-width:50px;font-size:0.85em" title="BECCS ↔ General CDR: 784">784</td>
 </tr>
 <tr><td style="padding:4px 8px;font-weight:600;white-space:nowrap;font-size:0.9em">Ocean</td>
-<td style="padding:4px;text-align:center;background:rgb(239,241,247);color:#333;min-width:50px;font-size:0.85em" title="Ocean CDR ↔ Biochar: 76">76</td>
-<td style="padding:4px;text-align:center;background:rgb(150,160,202);color:#fff;min-width:50px;font-size:0.85em" title="Ocean CDR ↔ DAC: 519">519</td>
-<td style="padding:4px;text-align:center;background:rgb(154,164,204);color:#fff;min-width:50px;font-size:0.85em" title="Ocean CDR ↔ Enhanced Weathering: 496">496</td>
-<td style="padding:4px;text-align:center;background:rgb(231,233,243);color:#333;min-width:50px;font-size:0.85em" title="Ocean CDR ↔ BECCS: 116">116</td>
-<td style="padding:4px;text-align:center;background:#555;color:#fff;min-width:50px;font-size:0.85em" title="Ocean CDR ↔ Ocean CDR: 12,732">13k</td>
-<td style="padding:4px;text-align:center;background:rgb(232,234,243);color:#333;min-width:50px;font-size:0.85em" title="Ocean CDR ↔ Mineralization: 111">111</td>
-<td style="padding:4px;text-align:center;background:rgb(250,251,252);color:#333;min-width:50px;font-size:0.85em" title="Ocean CDR ↔ Biomass Burial: 21">21</td>
-<td style="padding:4px;text-align:center;background:rgb(126,139,190);color:#fff;min-width:50px;font-size:0.85em" title="Ocean CDR ↔ General CDR: 634">634</td>
+<td style="padding:4px;text-align:center;background:rgb(239,240,247);color:#333;min-width:50px;font-size:0.85em" title="Ocean CDR ↔ Biochar: 75">75</td>
+<td style="padding:4px;text-align:center;background:rgb(165,174,210);color:#333;min-width:50px;font-size:0.85em" title="Ocean CDR ↔ DAC: 431">431</td>
+<td style="padding:4px;text-align:center;background:rgb(124,137,189);color:#fff;min-width:50px;font-size:0.85em" title="Ocean CDR ↔ Enhanced Weathering: 626">626</td>
+<td style="padding:4px;text-align:center;background:rgb(225,228,240);color:#333;min-width:50px;font-size:0.85em" title="Ocean CDR ↔ BECCS: 141">141</td>
+<td style="padding:4px;text-align:center;background:#555;color:#fff;min-width:50px;font-size:0.85em" title="Ocean CDR ↔ Ocean CDR: 10,705">11k</td>
+<td style="padding:4px;text-align:center;background:rgb(224,227,239);color:#333;min-width:50px;font-size:0.85em" title="Ocean CDR ↔ Mineralization: 146">146</td>
+<td style="padding:4px;text-align:center;background:rgb(251,252,253);color:#333;min-width:50px;font-size:0.85em" title="Ocean CDR ↔ Biomass Burial: 16">16</td>
+<td style="padding:4px;text-align:center;background:rgb(131,143,193);color:#fff;min-width:50px;font-size:0.85em" title="Ocean CDR ↔ General CDR: 595">595</td>
 </tr>
 <tr><td style="padding:4px 8px;font-weight:600;white-space:nowrap;font-size:0.9em">Mineral.</td>
-<td style="padding:4px;text-align:center;background:rgb(229,231,242);color:#333;min-width:50px;font-size:0.85em" title="Mineralization ↔ Biochar: 127">127</td>
-<td style="padding:4px;text-align:center;background:rgb(219,223,237);color:#333;min-width:50px;font-size:0.85em" title="Mineralization ↔ DAC: 176">176</td>
-<td style="padding:4px;text-align:center;background:rgb(188,194,221);color:#333;min-width:50px;font-size:0.85em" title="Mineralization ↔ Enhanced Weathering: 331">331</td>
-<td style="padding:4px;text-align:center;background:rgb(250,251,252);color:#333;min-width:50px;font-size:0.85em" title="Mineralization ↔ BECCS: 20">20</td>
-<td style="padding:4px;text-align:center;background:rgb(232,234,243);color:#333;min-width:50px;font-size:0.85em" title="Mineralization ↔ Ocean CDR: 111">111</td>
-<td style="padding:4px;text-align:center;background:#555;color:#fff;min-width:50px;font-size:0.85em" title="Mineralization ↔ Mineralization: 3,034">3.0k</td>
-<td style="padding:4px;text-align:center;background:rgb(239,240,247);color:#333;min-width:50px;font-size:0.85em" title="Mineralization ↔ Biomass Burial: 78">78</td>
-<td style="padding:4px;text-align:center;background:rgb(248,249,251);color:#333;min-width:50px;font-size:0.85em" title="Mineralization ↔ General CDR: 31">31</td>
+<td style="padding:4px;text-align:center;background:rgb(228,231,241);color:#333;min-width:50px;font-size:0.85em" title="Mineralization ↔ Biochar: 125">125</td>
+<td style="padding:4px;text-align:center;background:rgb(191,198,223);color:#333;min-width:50px;font-size:0.85em" title="Mineralization ↔ DAC: 304">304</td>
+<td style="padding:4px;text-align:center;background:rgb(191,197,223);color:#333;min-width:50px;font-size:0.85em" title="Mineralization ↔ Enhanced Weathering: 306">306</td>
+<td style="padding:4px;text-align:center;background:rgb(251,251,253);color:#333;min-width:50px;font-size:0.85em" title="Mineralization ↔ BECCS: 19">19</td>
+<td style="padding:4px;text-align:center;background:rgb(224,227,239);color:#333;min-width:50px;font-size:0.85em" title="Mineralization ↔ Ocean CDR: 146">146</td>
+<td style="padding:4px;text-align:center;background:#555;color:#fff;min-width:50px;font-size:0.85em" title="Mineralization ↔ Mineralization: 3,134">3.1k</td>
+<td style="padding:4px;text-align:center;background:rgb(238,240,246);color:#333;min-width:50px;font-size:0.85em" title="Mineralization ↔ Biomass Burial: 78">78</td>
+<td style="padding:4px;text-align:center;background:rgb(247,248,251);color:#333;min-width:50px;font-size:0.85em" title="Mineralization ↔ General CDR: 34">34</td>
 </tr>
 <tr><td style="padding:4px 8px;font-weight:600;white-space:nowrap;font-size:0.9em">Burial</td>
-<td style="padding:4px;text-align:center;background:rgb(244,245,249);color:#333;min-width:50px;font-size:0.85em" title="Biomass Burial ↔ Biochar: 50">50</td>
-<td style="padding:4px;text-align:center;background:rgb(253,253,254);color:#333;min-width:50px;font-size:0.85em" title="Biomass Burial ↔ DAC: 6">6</td>
+<td style="padding:4px;text-align:center;background:rgb(247,247,251);color:#333;min-width:50px;font-size:0.85em" title="Biomass Burial ↔ Biochar: 38">38</td>
+<td style="padding:4px;text-align:center;background:rgb(254,254,254);color:#333;min-width:50px;font-size:0.85em" title="Biomass Burial ↔ DAC: 4">4</td>
 <td style="padding:4px;text-align:center;background:rgb(254,254,254);color:#333;min-width:50px;font-size:0.85em" title="Biomass Burial ↔ Enhanced Weathering: 1">1</td>
-<td style="padding:4px;text-align:center;background:rgb(242,243,248);color:#333;min-width:50px;font-size:0.85em" title="Biomass Burial ↔ BECCS: 61">61</td>
-<td style="padding:4px;text-align:center;background:rgb(250,251,252);color:#333;min-width:50px;font-size:0.85em" title="Biomass Burial ↔ Ocean CDR: 21">21</td>
-<td style="padding:4px;text-align:center;background:rgb(239,240,247);color:#333;min-width:50px;font-size:0.85em" title="Biomass Burial ↔ Mineralization: 78">78</td>
-<td style="padding:4px;text-align:center;background:#555;color:#fff;min-width:50px;font-size:0.85em" title="Biomass Burial ↔ Biomass Burial: 502">502</td>
-<td style="padding:4px;text-align:center;background:rgb(246,247,250);color:#333;min-width:50px;font-size:0.85em" title="Biomass Burial ↔ General CDR: 41">41</td>
+<td style="padding:4px;text-align:center;background:rgb(246,246,250);color:#333;min-width:50px;font-size:0.85em" title="Biomass Burial ↔ BECCS: 43">43</td>
+<td style="padding:4px;text-align:center;background:rgb(251,252,253);color:#333;min-width:50px;font-size:0.85em" title="Biomass Burial ↔ Ocean CDR: 16">16</td>
+<td style="padding:4px;text-align:center;background:rgb(238,240,246);color:#333;min-width:50px;font-size:0.85em" title="Biomass Burial ↔ Mineralization: 78">78</td>
+<td style="padding:4px;text-align:center;background:#555;color:#fff;min-width:50px;font-size:0.85em" title="Biomass Burial ↔ Biomass Burial: 453">453</td>
+<td style="padding:4px;text-align:center;background:rgb(246,246,250);color:#333;min-width:50px;font-size:0.85em" title="Biomass Burial ↔ General CDR: 43">43</td>
 </tr>
 <tr><td style="padding:4px 8px;font-weight:600;white-space:nowrap;font-size:0.9em">General</td>
-<td style="padding:4px;text-align:center;background:rgb(179,187,217);color:#333;min-width:50px;font-size:0.85em" title="General CDR ↔ Biochar: 374">374</td>
-<td style="padding:4px;text-align:center;background:rgb(55,75,155);color:#fff;min-width:50px;font-size:0.85em" title="General CDR ↔ DAC: 990">990</td>
-<td style="padding:4px;text-align:center;background:rgb(205,210,230);color:#333;min-width:50px;font-size:0.85em" title="General CDR ↔ Enhanced Weathering: 245">245</td>
-<td style="padding:4px;text-align:center;background:rgb(91,107,173);color:#fff;min-width:50px;font-size:0.85em" title="General CDR ↔ BECCS: 810">810</td>
-<td style="padding:4px;text-align:center;background:rgb(126,139,190);color:#fff;min-width:50px;font-size:0.85em" title="General CDR ↔ Ocean CDR: 634">634</td>
-<td style="padding:4px;text-align:center;background:rgb(248,249,251);color:#333;min-width:50px;font-size:0.85em" title="General CDR ↔ Mineralization: 31">31</td>
-<td style="padding:4px;text-align:center;background:rgb(246,247,250);color:#333;min-width:50px;font-size:0.85em" title="General CDR ↔ Biomass Burial: 41">41</td>
-<td style="padding:4px;text-align:center;background:#555;color:#fff;min-width:50px;font-size:0.85em" title="General CDR ↔ General CDR: 6,810">6.8k</td>
+<td style="padding:4px;text-align:center;background:rgb(200,206,227);color:#333;min-width:50px;font-size:0.85em" title="General CDR ↔ Biochar: 260">260</td>
+<td style="padding:4px;text-align:center;background:rgb(55,75,155);color:#fff;min-width:50px;font-size:0.85em" title="General CDR ↔ DAC: 960">960</td>
+<td style="padding:4px;text-align:center;background:rgb(198,204,226);color:#333;min-width:50px;font-size:0.85em" title="General CDR ↔ Enhanced Weathering: 271">271</td>
+<td style="padding:4px;text-align:center;background:rgb(91,108,173);color:#fff;min-width:50px;font-size:0.85em" title="General CDR ↔ BECCS: 784">784</td>
+<td style="padding:4px;text-align:center;background:rgb(131,143,193);color:#fff;min-width:50px;font-size:0.85em" title="General CDR ↔ Ocean CDR: 595">595</td>
+<td style="padding:4px;text-align:center;background:rgb(247,248,251);color:#333;min-width:50px;font-size:0.85em" title="General CDR ↔ Mineralization: 34">34</td>
+<td style="padding:4px;text-align:center;background:rgb(246,246,250);color:#333;min-width:50px;font-size:0.85em" title="General CDR ↔ Biomass Burial: 43">43</td>
+<td style="padding:4px;text-align:center;background:#555;color:#fff;min-width:50px;font-size:0.85em" title="General CDR ↔ General CDR: 6,780">6.8k</td>
 </tr>
 </table></div>
 
@@ -303,7 +303,7 @@ These researchers connect the most CDR methods through their co-authorship netwo
 <tr style="border-bottom:1px solid var(--border)"><td style="padding:0.4rem 0.5rem">12</td><td style="padding:0.4rem 0.5rem"><a href="/cdr-researcher-census/researchers/matthew-j-realff-a5078923/" style="text-decoration:none;color:inherit"><strong>Matthew J. Realff</strong></a></td><td style="padding:0.4rem 0.5rem;text-align:center">4</td><td style="padding:0.4rem 0.5rem;text-align:center">81</td><td style="padding:0.4rem 0.5rem"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#2a7fa8;color:#fff">DAC</span></td><td style="padding:0.4rem 0.5rem;font-size:0.9em">Georgia Institute of Technology</td><td style="padding:0.4rem 0.5rem">United States</td></tr>
 <tr style="border-bottom:1px solid var(--border)"><td style="padding:0.4rem 0.5rem">13</td><td style="padding:0.4rem 0.5rem"><a href="/cdr-researcher-census/researchers/jens-hartmann-a5019869/" style="text-decoration:none;color:inherit"><strong>Jens Hartmann</strong></a></td><td style="padding:0.4rem 0.5rem;text-align:center">6</td><td style="padding:0.4rem 0.5rem;text-align:center">125</td><td style="padding:0.4rem 0.5rem"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#5e4fa2;color:#fff">Enhanced Weathering</span></td><td style="padding:0.4rem 0.5rem;font-size:0.9em">Universität Hamburg</td><td style="padding:0.4rem 0.5rem">Germany</td></tr>
 <tr style="border-bottom:1px solid var(--border)"><td style="padding:0.4rem 0.5rem">14</td><td style="padding:0.4rem 0.5rem"><a href="/cdr-researcher-census/researchers/kathleen-b-aviso-a5009843/" style="text-decoration:none;color:inherit"><strong>Kathleen B. Aviso</strong></a></td><td style="padding:0.4rem 0.5rem;text-align:center">6</td><td style="padding:0.4rem 0.5rem;text-align:center">42</td><td style="padding:0.4rem 0.5rem"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#a23b72;color:#fff">CDR in general</span></td><td style="padding:0.4rem 0.5rem;font-size:0.9em">De La Salle University</td><td style="padding:0.4rem 0.5rem">Philippines</td></tr>
-<tr style="border-bottom:1px solid var(--border)"><td style="padding:0.4rem 0.5rem">15</td><td style="padding:0.4rem 0.5rem"><a href="/cdr-researcher-census/researchers/ian-power-a5058336/" style="text-decoration:none;color:inherit"><strong>Ian Power</strong></a></td><td style="padding:0.4rem 0.5rem;text-align:center">5</td><td style="padding:0.4rem 0.5rem;text-align:center">58</td><td style="padding:0.4rem 0.5rem"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#5e4fa2;color:#fff">Enhanced Weathering</span></td><td style="padding:0.4rem 0.5rem;font-size:0.9em">Trent University</td><td style="padding:0.4rem 0.5rem">Canada</td></tr>
+<tr style="border-bottom:1px solid var(--border)"><td style="padding:0.4rem 0.5rem">15</td><td style="padding:0.4rem 0.5rem"><a href="/cdr-researcher-census/researchers/ian-power-a5058336/" style="text-decoration:none;color:inherit"><strong>Ian Power</strong></a></td><td style="padding:0.4rem 0.5rem;text-align:center">5</td><td style="padding:0.4rem 0.5rem;text-align:center">58</td><td style="padding:0.4rem 0.5rem"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#6f6f6f;color:#fff">Mineralization</span></td><td style="padding:0.4rem 0.5rem;font-size:0.9em">Trent University</td><td style="padding:0.4rem 0.5rem">Canada</td></tr>
 <tr style="border-bottom:1px solid var(--border)"><td style="padding:0.4rem 0.5rem">16</td><td style="padding:0.4rem 0.5rem"><a href="/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/" style="text-decoration:none;color:inherit"><strong>Daniel C.W. Tsang</strong></a></td><td style="padding:0.4rem 0.5rem;text-align:center">4</td><td style="padding:0.4rem 0.5rem;text-align:center">60</td><td style="padding:0.4rem 0.5rem"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#8c5a2b;color:#fff">Biochar</span></td><td style="padding:0.4rem 0.5rem;font-size:0.9em">Hong Kong University of Science and Technology</td><td style="padding:0.4rem 0.5rem">Hong Kong</td></tr>
 <tr style="border-bottom:1px solid var(--border)"><td style="padding:0.4rem 0.5rem">17</td><td style="padding:0.4rem 0.5rem"><a href="/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/" style="text-decoration:none;color:inherit"><strong>Niall Mac Dowell</strong></a></td><td style="padding:0.4rem 0.5rem;text-align:center">4</td><td style="padding:0.4rem 0.5rem;text-align:center">53</td><td style="padding:0.4rem 0.5rem"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#a23b72;color:#fff">CDR in general</span></td><td style="padding:0.4rem 0.5rem;font-size:0.9em">Imperial College London</td><td style="padding:0.4rem 0.5rem">United Kingdom</td></tr>
 <tr style="border-bottom:1px solid var(--border)"><td style="padding:0.4rem 0.5rem">18</td><td style="padding:0.4rem 0.5rem"><a href="/cdr-researcher-census/researchers/mathias-fridahl-a5081929/" style="text-decoration:none;color:inherit"><strong>Mathias Fridahl</strong></a></td><td style="padding:0.4rem 0.5rem;text-align:center">4</td><td style="padding:0.4rem 0.5rem;text-align:center">52</td><td style="padding:0.4rem 0.5rem"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#6a8b1e;color:#fff">BECCS</span></td><td style="padding:0.4rem 0.5rem;font-size:0.9em">Linköping University</td><td style="padding:0.4rem 0.5rem">Sweden</td></tr>
@@ -352,53 +352,53 @@ A community is a cluster in the co-authorship network: researchers who publish w
 
 <div style="background:var(--surface-2);border-radius:8px;padding:1rem 1.2rem;margin:0.8rem 0">
 <h3 style="margin:0 0 0.5rem 0;font-size:1em">Community 36: Biochar, 406 researchers</h3>
-<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#8c5a2b;color:#fff">Biochar</span> 86% of the members work mainly on Biochar · 81% are based in China · most common institution: Chinese Academy of Sciences</p>
+<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#8c5a2b;color:#fff">Biochar</span> 85% of the members work mainly on Biochar · 80% are based in China · most common institution: Zhejiang A & F University</p>
 <p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/jordi-sardans-a5061849/">Jordi Sardans</a>, <a href="/cdr-researcher-census/researchers/ke-sun-a5066774/">Ke Sun</a>, <a href="/cdr-researcher-census/researchers/josep-penuelas-a5016893/">Josep Peñuelas</a>, <a href="/cdr-researcher-census/researchers/yalan-chen-a5007453/">Yalan Chen</a>, <a href="/cdr-researcher-census/researchers/yunying-fang-a5005260/">Yunying Fang</a> and 5 more without a profile page</p>
 </div>
 <div style="background:var(--surface-2);border-radius:8px;padding:1rem 1.2rem;margin:0.8rem 0">
 <h3 style="margin:0 0 0.5rem 0;font-size:1em">Community 46: Biochar, 273 researchers</h3>
-<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#8c5a2b;color:#fff">Biochar</span> 80% of the members work mainly on Biochar · 23% are based in Germany · most common institution: University of Nottingham</p>
+<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#8c5a2b;color:#fff">Biochar</span> 78% of the members work mainly on Biochar · 23% are based in Germany · most common institution: University of Nottingham</p>
 <p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/nikolas-hagemann-a5062868/">Nikolas Hagemann</a>, <a href="/cdr-researcher-census/researchers/bruno-glaser-a5027366/">Bruno Glaser</a>, <a href="/cdr-researcher-census/researchers/hanspeter-schmidt-a5065464/">Hans‐Peter Schmidt</a>, <a href="/cdr-researcher-census/researchers/jens-leifeld-a5078135/">Jens Leifeld</a>, <a href="/cdr-researcher-census/researchers/claudia-kammann-a5061014/">Claudia Kammann</a> and 5 more without a profile page</p>
 </div>
 <div style="background:var(--surface-2);border-radius:8px;padding:1rem 1.2rem;margin:0.8rem 0">
 <h3 style="margin:0 0 0.5rem 0;font-size:1em">Community 31: Biochar, 272 researchers</h3>
-<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#8c5a2b;color:#fff">Biochar</span> 91% of the members work mainly on Biochar · 69% are based in China · most common institution: Northwest A&F University</p>
-<p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/kadambot-h-m-siddique-a5082109/">Kadambot H. M. Siddique</a>, <a href="/cdr-researcher-census/researchers/zhongyi-qu-a5031916/">Zhongyi Qu</a>, <a href="/cdr-researcher-census/researchers/nanthi-bolan-a5007065/">Nanthi Bolan</a> and 7 more without a profile page</p>
+<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#8c5a2b;color:#fff">Biochar</span> 89% of the members work mainly on Biochar · 69% are based in China · most common institution: Northwest A&F University</p>
+<p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/kadambot-h-m-siddique-a5082109/">Kadambot H. M. Siddique</a>, <a href="/cdr-researcher-census/researchers/zhongyi-qu-a5031916/">Zhongyi Qu</a>, <a href="/cdr-researcher-census/researchers/nanthi-bolan-a5007065/">Nanthi Bolan</a></p>
 </div>
 
 ## CDR in general
 
 <div style="background:var(--surface-2);border-radius:8px;padding:1rem 1.2rem;margin:0.8rem 0">
 <h3 style="margin:0 0 0.5rem 0;font-size:1em">Community 30: CDR in general, 310 researchers</h3>
-<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#a23b72;color:#fff">CDR in general</span> 47% of the members work mainly on CDR in general · 23% are based in United Kingdom · most common institution: International Institute for Applied Systems Analysis</p>
+<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#a23b72;color:#fff">CDR in general</span> 44% of the members work mainly on CDR in general · 23% are based in United Kingdom · most common institution: International Institute for Applied Systems Analysis</p>
 <p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/mathias-fridahl-a5081929/">Mathias Fridahl</a>, <a href="/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/">Benjamin K. Sovacool</a>, <a href="/cdr-researcher-census/researchers/chad-m-baum-a5057828/">Chad M. Baum</a>, <a href="/cdr-researcher-census/researchers/matthew-gidden-a5012881/">Matthew Gidden</a>, <a href="/cdr-researcher-census/researchers/oliver-geden-a5016996/">Oliver Geden</a> and 5 more without a profile page</p>
 </div>
 <div style="background:var(--surface-2);border-radius:8px;padding:1rem 1.2rem;margin:0.8rem 0">
 <h3 style="margin:0 0 0.5rem 0;font-size:1em">Community 6: CDR in general, 234 researchers</h3>
-<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#a23b72;color:#fff">CDR in general</span> 56% of the members work mainly on CDR in general · 22% are based in Germany · most common institution: ETH Zurich</p>
+<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#a23b72;color:#fff">CDR in general</span> 56% of the members work mainly on CDR in general · 23% are based in Germany · most common institution: Potsdam Institute for Climate Impact Research</p>
 <p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/sabine-fuss-a5011197/">Sabine Fuss</a>, <a href="/cdr-researcher-census/researchers/mark-workman-a5041613/">Mark Workman</a>, <a href="/cdr-researcher-census/researchers/joeri-rogelj-a5017820/">Joeri Rogelj</a>, <a href="/cdr-researcher-census/researchers/liam-a-bullock-a5076444/">Liam A. Bullock</a>, <a href="/cdr-researcher-census/researchers/aidong-yang-a5067371/">Aidong Yang</a> and 5 more without a profile page</p>
 </div>
 <div style="background:var(--surface-2);border-radius:8px;padding:1rem 1.2rem;margin:0.8rem 0">
 <h3 style="margin:0 0 0.5rem 0;font-size:1em">Community 63: CDR in general, 218 researchers</h3>
-<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#a23b72;color:#fff">CDR in general</span> 44% of the members work mainly on CDR in general · 44% are based in United States · most common institution: Tianjin University</p>
-<p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/jay-fuhrman-a5034052/">Jay Fuhrman</a>, <a href="/cdr-researcher-census/researchers/haewon-mcjeon-a5062879/">Haewon McJeon</a>, <a href="/cdr-researcher-census/researchers/jeffrey-dankwa-ampah-a5044399/">Jeffrey Dankwa Ampah</a>, <a href="/cdr-researcher-census/researchers/humphrey-adun-a5027923/">Humphrey Adun</a>, <a href="/cdr-researcher-census/researchers/steven-j-davis-a5021527/">Steven J. Davis</a> and 5 more without a profile page</p>
+<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#a23b72;color:#fff">CDR in general</span> 45% of the members work mainly on CDR in general · 44% are based in United States · most common institution: Tianjin University</p>
+<p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/jay-fuhrman-a5034052/">Jay Fuhrman</a>, <a href="/cdr-researcher-census/researchers/haewon-mcjeon-a5062879/">Haewon McJeon</a>, <a href="/cdr-researcher-census/researchers/jeffrey-dankwa-ampah-a5044399/">Jeffrey Dankwa Ampah</a>, <a href="/cdr-researcher-census/researchers/humphrey-adun-a5027923/">Humphrey Adun</a>, <a href="/cdr-researcher-census/researchers/andres-f-clarens-a5019693/">Andrés F. Clarens</a> and 4 more without a profile page</p>
 </div>
 
 ## Ocean CDR
 
 <div style="background:var(--surface-2);border-radius:8px;padding:1rem 1.2rem;margin:0.8rem 0">
 <h3 style="margin:0 0 0.5rem 0;font-size:1em">Community 59: Ocean CDR, 284 researchers</h3>
-<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#1bb5a5;color:#fff">Ocean CDR</span> 95% of the members work mainly on Ocean CDR · 49% are based in United States · most common institution: Pacific Northwest National Laboratory</p>
+<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#1bb5a5;color:#fff">Ocean CDR</span> 84% of the members work mainly on Ocean CDR · 47% are based in United States · most common institution: Pacific Northwest National Laboratory</p>
 <p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/michael-d-tyka-a5073201/">Michael D. Tyka</a>, <a href="/cdr-researcher-census/researchers/david-t-ho-a5080281/">David T. Ho</a>, <a href="/cdr-researcher-census/researchers/chinmayee-v-subban-a5062579/">Chinmayee V. Subban</a>, <a href="/cdr-researcher-census/researchers/matthew-d-eisaman-a5005365/">Matthew D. Eisaman</a>, <a href="/cdr-researcher-census/researchers/matthew-c-long-a5055580/">Matthew C. Long</a> and 5 more without a profile page</p>
 </div>
 <div style="background:var(--surface-2);border-radius:8px;padding:1rem 1.2rem;margin:0.8rem 0">
 <h3 style="margin:0 0 0.5rem 0;font-size:1em">Community 53: Ocean CDR, 281 researchers</h3>
-<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#1bb5a5;color:#fff">Ocean CDR</span> 89% of the members work mainly on Ocean CDR · 64% are based in China · most common institution: Shandong University</p>
-<p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/jihua-liu-a5100629/">Jihua Liu</a>, <a href="/cdr-researcher-census/researchers/nianzhi-jiao-a5024666/">Nianzhi Jiao</a>, <a href="/cdr-researcher-census/researchers/yongyu-zhang-a5073152/">Yongyu Zhang</a>, <a href="/cdr-researcher-census/researchers/yubin-hu-a5040781/">Yubin Hu</a>, <a href="/cdr-researcher-census/researchers/liwen-zheng-a5081995/">Liwen Zheng</a> and 5 more without a profile page</p>
+<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#1bb5a5;color:#fff">Ocean CDR</span> 62% of the members work mainly on Ocean CDR · 55% are based in China · most common institution: Shandong University</p>
+<p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/jihua-liu-a5100629/">Jihua Liu</a>, <a href="/cdr-researcher-census/researchers/yubin-hu-a5040781/">Yubin Hu</a>, <a href="/cdr-researcher-census/researchers/liwen-zheng-a5081995/">Liwen Zheng</a> and 2 more without a profile page</p>
 </div>
 <div style="background:var(--surface-2);border-radius:8px;padding:1rem 1.2rem;margin:0.8rem 0">
 <h3 style="margin:0 0 0.5rem 0;font-size:1em">Community 58: Ocean CDR, 249 researchers</h3>
-<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#1bb5a5;color:#fff">Ocean CDR</span> 49% of the members work mainly on Ocean CDR · 19% are based in United Kingdom · most common institution: Heriot-Watt University</p>
+<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#1bb5a5;color:#fff">Ocean CDR</span> 42% of the members work mainly on Ocean CDR · 19% are based in United Kingdom · most common institution: Heriot-Watt University</p>
 <p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/phil-renforth-a5011758/">Phil Renforth</a>, <a href="/cdr-researcher-census/researchers/mijndert-van-der-spek-a5062642/">Mijndert van der Spek</a>, <a href="/cdr-researcher-census/researchers/spyros-foteinis-a5057305/">Spyros Foteinis</a>, <a href="/cdr-researcher-census/researchers/susana-garcia-a5044341/">Susana García</a>, <a href="/cdr-researcher-census/researchers/john-f-young-a5108406/">John F. Young</a> and 5 more without a profile page</p>
 </div>
 
@@ -406,17 +406,17 @@ A community is a cluster in the co-authorship network: researchers who publish w
 
 <div style="background:var(--surface-2);border-radius:8px;padding:1rem 1.2rem;margin:0.8rem 0">
 <h3 style="margin:0 0 0.5rem 0;font-size:1em">Community 15: Enhanced Weathering, 315 researchers</h3>
-<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#5e4fa2;color:#fff">Enhanced Weathering</span> 80% of the members work mainly on Enhanced Weathering · 45% are based in United States · most common institution: Yale University</p>
+<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#5e4fa2;color:#fff">Enhanced Weathering</span> 78% of the members work mainly on Enhanced Weathering · 43% are based in United States · most common institution: Yale University</p>
 <p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/">Noah J. Planavsky</a>, <a href="/cdr-researcher-census/researchers/david-j-beerling-a5073877/">David J. Beerling</a>, <a href="/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/">Christopher T. Reinhard</a>, <a href="/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/">Tim Jesper Suhrhoff</a>, <a href="/cdr-researcher-census/researchers/yoshiki-kanzaki-a5017547/">Yoshiki Kanzaki</a> and 5 more without a profile page</p>
 </div>
 <div style="background:var(--surface-2);border-radius:8px;padding:1rem 1.2rem;margin:0.8rem 0">
 <h3 style="margin:0 0 0.5rem 0;font-size:1em">Community 10: Enhanced Weathering, 209 researchers</h3>
-<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#5e4fa2;color:#fff">Enhanced Weathering</span> 46% of the members work mainly on Enhanced Weathering · 62% are based in China · most common institution: Chinese Academy of Sciences</p>
-<p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/philippe-ciais-a5070378/">Philippe Ciais</a>, <a href="/cdr-researcher-census/researchers/daniel-s-goll-a5063381/">Daniel S. Goll</a>, <a href="/cdr-researcher-census/researchers/yunting-fang-a5012369/">Yunting Fang</a>, <a href="/cdr-researcher-census/researchers/wei-li-a5100318/">Wei Li</a>, <a href="/cdr-researcher-census/researchers/ang-wang-a5055145/">Ang Wang</a> and 5 more without a profile page</p>
+<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#5e4fa2;color:#fff">Enhanced Weathering</span> 46% of the members work mainly on Enhanced Weathering · 60% are based in China · most common institution: Chinese Academy of Sciences</p>
+<p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/philippe-ciais-a5070378/">Philippe Ciais</a>, <a href="/cdr-researcher-census/researchers/daniel-s-goll-a5063381/">Daniel S. Goll</a>, <a href="/cdr-researcher-census/researchers/yunting-fang-a5012369/">Yunting Fang</a>, <a href="/cdr-researcher-census/researchers/wei-li-a5100318/">Wei Li</a>, <a href="/cdr-researcher-census/researchers/ang-wang-a5055145/">Ang Wang</a> and 3 more without a profile page</p>
 </div>
 <div style="background:var(--surface-2);border-radius:8px;padding:1rem 1.2rem;margin:0.8rem 0">
 <h3 style="margin:0 0 0.5rem 0;font-size:1em">Community 3: Enhanced Weathering, 164 researchers</h3>
-<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#5e4fa2;color:#fff">Enhanced Weathering</span> 41% of the members work mainly on Enhanced Weathering · 25% are based in Canada · most common institution: University of Alberta</p>
+<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#5e4fa2;color:#fff">Enhanced Weathering</span> 39% of the members work mainly on Enhanced Weathering · 24% are based in Canada · most common institution: University of Alberta</p>
 <p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/ian-power-a5058336/">Ian Power</a>, <a href="/cdr-researcher-census/researchers/rafael-m-santos-a5100699/">Rafael M. Santos</a>, <a href="/cdr-researcher-census/researchers/sasha-wilson-a5073578/">Sasha Wilson</a>, <a href="/cdr-researcher-census/researchers/carlos-paulo-a5077581/">Carlos Paulo</a>, <a href="/cdr-researcher-census/researchers/yi-wai-chiang-a5024380/">Yi Wai Chiang</a> and 5 more without a profile page</p>
 </div>
 
@@ -424,36 +424,36 @@ A community is a cluster in the co-authorship network: researchers who publish w
 
 <div style="background:var(--surface-2);border-radius:8px;padding:1rem 1.2rem;margin:0.8rem 0">
 <h3 style="margin:0 0 0.5rem 0;font-size:1em">Community 29: BECCS, 245 researchers</h3>
-<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#6a8b1e;color:#fff">BECCS</span> 29% of the members work mainly on BECCS · 62% are based in United States · most common institution: North Carolina State University</p>
-<p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/">Daniel L. Sanchez</a>, <a href="/cdr-researcher-census/researchers/william-joe-sagues-a5008564/">William Joe Sagues</a>, <a href="/cdr-researcher-census/researchers/benjamin-z-houlton-a5072170/">Benjamin Z. Houlton</a>, <a href="/cdr-researcher-census/researchers/corinne-d-scown-a5018132/">Corinne D. Scown</a>, <a href="/cdr-researcher-census/researchers/ning-zeng-a5081386/">Ning Zeng</a> and 5 more without a profile page</p>
+<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#6a8b1e;color:#fff">BECCS</span> 27% of the members work mainly on BECCS · 60% are based in United States · most common institution: North Carolina State University</p>
+<p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/">Daniel L. Sanchez</a>, <a href="/cdr-researcher-census/researchers/william-joe-sagues-a5008564/">William Joe Sagues</a>, <a href="/cdr-researcher-census/researchers/benjamin-z-houlton-a5072170/">Benjamin Z. Houlton</a>, <a href="/cdr-researcher-census/researchers/corinne-d-scown-a5018132/">Corinne D. Scown</a>, <a href="/cdr-researcher-census/researchers/ning-zeng-a5081386/">Ning Zeng</a> and 4 more without a profile page</p>
 </div>
 <div style="background:var(--surface-2);border-radius:8px;padding:1rem 1.2rem;margin:0.8rem 0">
 <h3 style="margin:0 0 0.5rem 0;font-size:1em">Community 7: BECCS, 153 researchers</h3>
-<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#6a8b1e;color:#fff">BECCS</span> 79% of the members work mainly on BECCS · 37% are based in Sweden · most common institution: Chalmers University of Technology</p>
-<p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/filip-johnsson-a5027528/">Filip Johnsson</a>, <a href="/cdr-researcher-census/researchers/simon-harvey-a5109635/">Simon Harvey</a>, <a href="/cdr-researcher-census/researchers/simon-roussanaly-a5006945/">Simon Roussanaly</a>, <a href="/cdr-researcher-census/researchers/rahul-anantharaman-a5061021/">Rahul Anantharaman</a>, <a href="/cdr-researcher-census/researchers/dariusz-mikielewicz-a5028768/">Dariusz Mikielewicz</a> and 5 more without a profile page</p>
+<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#6a8b1e;color:#fff">BECCS</span> 70% of the members work mainly on BECCS · 30% are based in Sweden · most common institution: Chalmers University of Technology</p>
+<p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/filip-johnsson-a5027528/">Filip Johnsson</a>, <a href="/cdr-researcher-census/researchers/simon-harvey-a5109635/">Simon Harvey</a>, <a href="/cdr-researcher-census/researchers/simon-roussanaly-a5006945/">Simon Roussanaly</a>, <a href="/cdr-researcher-census/researchers/rahul-anantharaman-a5061021/">Rahul Anantharaman</a>, <a href="/cdr-researcher-census/researchers/dariusz-mikielewicz-a5028768/">Dariusz Mikielewicz</a> and 4 more without a profile page</p>
 </div>
 <div style="background:var(--surface-2);border-radius:8px;padding:1rem 1.2rem;margin:0.8rem 0">
 <h3 style="margin:0 0 0.5rem 0;font-size:1em">Community 51: BECCS, 130 researchers</h3>
-<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#6a8b1e;color:#fff">BECCS</span> 52% of the members work mainly on BECCS · 44% are based in China · most common institution: State Key Laboratory of Coal Combustion</p>
-<p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/haiping-yang-a5024934/">Haiping Yang</a>, <a href="/cdr-researcher-census/researchers/alberto-abad-a5100666/">Alberto Abad</a>, <a href="/cdr-researcher-census/researchers/hanping-chen-a5007450/">Hanping Chen</a>, <a href="/cdr-researcher-census/researchers/pietro-bartocci-a5082211/">Pietro Bartocci</a>, <a href="/cdr-researcher-census/researchers/hailong-li-a5100440/">Hailong Li</a> and 5 more without a profile page</p>
+<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#6a8b1e;color:#fff">BECCS</span> 48% of the members work mainly on BECCS · 45% are based in China · most common institution: State Key Laboratory of Coal Combustion</p>
+<p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/haiping-yang-a5024934/">Haiping Yang</a>, <a href="/cdr-researcher-census/researchers/alberto-abad-a5100666/">Alberto Abad</a>, <a href="/cdr-researcher-census/researchers/hanping-chen-a5007450/">Hanping Chen</a>, <a href="/cdr-researcher-census/researchers/pietro-bartocci-a5082211/">Pietro Bartocci</a>, <a href="/cdr-researcher-census/researchers/hailong-li-a5100440/">Hailong Li</a> and 4 more without a profile page</p>
 </div>
 
 ## DAC
 
 <div style="background:var(--surface-2);border-radius:8px;padding:1rem 1.2rem;margin:0.8rem 0">
 <h3 style="margin:0 0 0.5rem 0;font-size:1em">Community 21: DAC, 231 researchers</h3>
-<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#2a7fa8;color:#fff">DAC</span> 85% of the members work mainly on DAC · 58% are based in China · most common institution: Shanghai Jiao Tong University</p>
-<p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/xuancan-zhu-a5072713/">Xuancan Zhu</a>, <a href="/cdr-researcher-census/researchers/jia-li-a5100613/">Jia Li</a>, <a href="/cdr-researcher-census/researchers/yihe-miao-a5086130/">Yihe Miao</a>, <a href="/cdr-researcher-census/researchers/tianshu-ge-a5063310/">Tianshu Ge</a>, <a href="/cdr-researcher-census/researchers/shigenori-fujikawa-a5053164/">Shigenori Fujikawa</a> and 5 more without a profile page</p>
+<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#2a7fa8;color:#fff">DAC</span> 70% of the members work mainly on DAC · 50% are based in China · most common institution: Shanghai Jiao Tong University</p>
+<p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/xuancan-zhu-a5072713/">Xuancan Zhu</a>, <a href="/cdr-researcher-census/researchers/jia-li-a5100613/">Jia Li</a>, <a href="/cdr-researcher-census/researchers/yihe-miao-a5086130/">Yihe Miao</a>, <a href="/cdr-researcher-census/researchers/tianshu-ge-a5063310/">Tianshu Ge</a>, <a href="/cdr-researcher-census/researchers/shigenori-fujikawa-a5053164/">Shigenori Fujikawa</a> and 3 more without a profile page</p>
 </div>
 <div style="background:var(--surface-2);border-radius:8px;padding:1rem 1.2rem;margin:0.8rem 0">
 <h3 style="margin:0 0 0.5rem 0;font-size:1em">Community 48: DAC, 218 researchers</h3>
-<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#2a7fa8;color:#fff">DAC</span> 89% of the members work mainly on DAC · 77% are based in United States · most common institution: Georgia Institute of Technology</p>
+<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#2a7fa8;color:#fff">DAC</span> 82% of the members work mainly on DAC · 74% are based in United States · most common institution: Georgia Institute of Technology</p>
 <p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/christopher-w-jones-a5052807/">Christopher W. Jones</a>, <a href="/cdr-researcher-census/researchers/ryan-p-lively-a5021581/">Ryan P. Lively</a>, <a href="/cdr-researcher-census/researchers/matthew-j-realff-a5078923/">Matthew J. Realff</a>, <a href="/cdr-researcher-census/researchers/simon-h-pang-a5037709/">Simon H. Pang</a>, <a href="/cdr-researcher-census/researchers/david-s-sholl-a5031523/">David S. Sholl</a> and 5 more without a profile page</p>
 </div>
 <div style="background:var(--surface-2);border-radius:8px;padding:1rem 1.2rem;margin:0.8rem 0">
 <h3 style="margin:0 0 0.5rem 0;font-size:1em">Community 19: DAC, 197 researchers</h3>
-<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#2a7fa8;color:#fff">DAC</span> 95% of the members work mainly on DAC · 83% are based in United States · most common institution: Oak Ridge National Laboratory</p>
-<p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/radu-custelcean-a5064099/">Radu Custelcean</a>, <a href="/cdr-researcher-census/researchers/diana-stamberga-a5070443/">Diāna Stamberga</a>, <a href="/cdr-researcher-census/researchers/michelle-k-kidder-a5064754/">Michelle K. Kidder</a>, <a href="/cdr-researcher-census/researchers/sean-mccoy-a5001684/">Sean McCoy</a>, <a href="/cdr-researcher-census/researchers/keju-an-a5040806/">Keju An</a> and 5 more without a profile page</p>
+<p style="margin:0 0 0.4rem;font-family:var(--font-sans);font-size:15px;line-height:22px;color:var(--ink)"><span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75em;font-weight:600;background:#2a7fa8;color:#fff">DAC</span> 91% of the members work mainly on DAC · 81% are based in United States · most common institution: Oak Ridge National Laboratory</p>
+<p style="margin:0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)">Most connected members: <a href="/cdr-researcher-census/researchers/radu-custelcean-a5064099/">Radu Custelcean</a>, <a href="/cdr-researcher-census/researchers/diana-stamberga-a5070443/">Diāna Stamberga</a>, <a href="/cdr-researcher-census/researchers/michelle-k-kidder-a5064754/">Michelle K. Kidder</a>, <a href="/cdr-researcher-census/researchers/sean-mccoy-a5001684/">Sean McCoy</a>, <a href="/cdr-researcher-census/researchers/keju-an-a5040806/">Keju An</a> and 4 more without a profile page</p>
 </div>
 
 ## Mineralization

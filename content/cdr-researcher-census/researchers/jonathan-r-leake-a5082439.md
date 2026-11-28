@@ -1,7 +1,7 @@
 ---
 title: "Jonathan R. Leake"
 description: "Jonathan R. Leake, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 244 by activity, 71 by citations). 207 publications, h-index 75, 16,810 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/jonathan-r-leake-a5082439/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Sheffield</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 244 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 71 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 244 by activity (beyond the list), rank 71 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>h-index</th><td>75</td></tr>
   <tr><th>Citations</th><td>16,810</td></tr>
   <tr><th>Publications</th><td>207</td></tr>
-  <tr><th>Share of publications on CDR</th><td>3.4%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-8364-7616">ORCID</a> · <a href="https://openalex.org/A5082439673">OpenAlex</a></td></tr>
 </table>
 
@@ -44,13 +41,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant works since 2021, by pathway: Enhanced Weathering 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Enhanced Weathering 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Enhanced rock weathering in grassland: Impacts of basalt dust on hay meadow soil, forage, and floristic diversity](https://doi.org/10.1016/j.scitotenv.2026.181888)<br><small>with Derek Stuart Bell, [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), [Dimitar Z. Epihov](/cdr-researcher-census/researchers/dimitar-z-epihov-a5056786/), [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/)</small> | Enhanced Weathering | 6 |
-| 2024 | [The role of carbonic anhydrase in rock weathering and pH regulation by the soil bacterium <i>Burkholderia thailandensis</i> E264](http://dx.doi.org/10.1101/2024.11.21.624755)<br><small>preprint · with Derek Stuart Bell, [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), Jurriaan Ton, [Dimitar Z. Epihov](/cdr-researcher-census/researchers/dimitar-z-epihov-a5056786/)</small> | Enhanced Weathering | 0 |
-| 2021 | [Effects of mineralogy, chemistry and physical properties of basalts on carbon capture potential and plant-nutrient element release via enhanced weathering](https://doi.org/10.1016/j.apgeochem.2021.105023)<br><small>Applied Geochemistry · with [Amy L. Lewis](/cdr-researcher-census/researchers/amy-l-lewis-a5050000/), [Binoy Sarkar](/cdr-researcher-census/researchers/binoy-sarkar-a5083577/), [Evan H. DeLucia](/cdr-researcher-census/researchers/evan-h-delucia-a5044416/), [I. B. Kantola](/cdr-researcher-census/researchers/i-b-kantola-a5084112/), [Kalu Davies](/cdr-researcher-census/researchers/kalu-davies-a5004833/), [Kok Loong Yeong](/cdr-researcher-census/researchers/kok-loong-yeong-a5006137/) and 10 more</small> | Enhanced Weathering | 219 |
+| 2024 | [The role of carbonic anhydrase in rock weathering and pH regulation by the soil bacterium <i>Burkholderia thailandensis</i> E264](https://doi.org/10.1101/2024.11.21.624755)<br><small>preprint · with Derek Stuart Bell, [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), Jurriaan Ton, [Dimitar Z. Epihov](/cdr-researcher-census/researchers/dimitar-z-epihov-a5056786/)</small> | Enhanced Weathering | 0 |
+| 2021 | [Effects of mineralogy, chemistry and physical properties of basalts on carbon capture potential and plant-nutrient element release via enhanced weathering](https://doi.org/10.1016/j.apgeochem.2021.105023)<br><small>Applied Geochemistry · with [Amy L. Lewis](/cdr-researcher-census/researchers/amy-l-lewis-a5050000/), [Binoy Sarkar](/cdr-researcher-census/researchers/binoy-sarkar-a5083577/), [Evan H. DeLucia](/cdr-researcher-census/researchers/evan-h-delucia-a5044416/), [I. B. Kantola](/cdr-researcher-census/researchers/i-b-kantola-a5084112/), [Kalu Davies](/cdr-researcher-census/researchers/kalu-davies-a5004833/), [Kok Loong Yeong](/cdr-researcher-census/researchers/kok-loong-yeong-a5006137/) and 9 more</small> | Enhanced Weathering | 219 |
 
 ---
 

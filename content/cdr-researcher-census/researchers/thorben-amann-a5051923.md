@@ -1,7 +1,7 @@
 ---
 title: "Thorben Amann"
 description: "Thorben Amann, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 62 by activity, 29 by citations; Europe rank 40 by activity, 21 by citations). 78 publications, h-index 18, 4,244 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/thorben-amann-a5051923/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
   <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 62 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 29 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 40 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 21 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>18</td></tr>
   <tr><th>Citations</th><td>4,244</td></tr>
   <tr><th>Publications</th><td>78</td></tr>
-  <tr><th>Share of publications on CDR</th><td>15.4%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-9347-0615">ORCID</a> · <a href="https://openalex.org/A5051923172">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-12 CDR-relevant works since 2021, by pathway: Enhanced Weathering 10, Ocean CDR 4, Biochar 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+12 CDR-relevant works since 2021, by pathway: Enhanced Weathering 10, Ocean CDR 4, Biochar 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -52,7 +49,7 @@ robots: "index, follow"
 | 2025 | [Pyrogenic carbon and carbonating minerals for carbon capture and storage (PyMiCCS) part II: organic and inorganic carbon dioxide removal in an Oxisol](https://doi.org/10.3389/fclim.2025.1592454)<br><small>Frontiers in Climate · with [Maria-Elena Vorrath](/cdr-researcher-census/researchers/maria-elena-vorrath-a5010895/), [Annette Eschenbach](/cdr-researcher-census/researchers/annette-eschenbach-a5006233/), Chris Aldrich, Cierra Aldrich, Janine Börker, [Johannes Meyer zu Drewer](/cdr-researcher-census/researchers/johannes-meyer-zu-drewer-a5089195/) and 5 more</small> | Biochar; Enhanced Weathering | 16 |
 | 2025 | [Pyrogenic carbon and carbonating minerals for carbon capture and storage (PyMiCCS) part I: production, physico-chemical characterization and C-sink potential](https://doi.org/10.3389/fclim.2025.1631368)<br><small>Frontiers in Climate · with [Johannes Meyer zu Drewer](/cdr-researcher-census/researchers/johannes-meyer-zu-drewer-a5089195/), [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), Clement N. Uguna, [Colin E. Snape](/cdr-researcher-census/researchers/colin-e-snape-a5038069/), [Hans‐Peter Schmidt](/cdr-researcher-census/researchers/hanspeter-schmidt-a5065464/), [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/) and 6 more</small> | Biochar; Enhanced Weathering | 8 |
 | 2025 | [Stability of alkalinity in the land-ocean transition zone: a geochemical CDR perspective for the Elbe River, Germany](https://doi.org/10.1088/1748-9326/adeeab)<br><small>Environmental Research Letters · with Mingyang Tian, [Carl Lim](/cdr-researcher-census/researchers/carl-lim-a5015184/), [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/), [Niels Suitner](/cdr-researcher-census/researchers/niels-suitner-a5035414/), Stephan Kempe, [Charly A. Moras](/cdr-researcher-census/researchers/charly-a-moras-a5020057/)</small> | Enhanced Weathering; Ocean CDR | 7 |
-| 2024 | [Marine carbon dioxide removal by alkalinization should no longer be overlooked](https://doi.org/10.1088/1748-9326/ad5192)<br><small>Environmental Research Letters · with Katarzyna A. Kowalczyk, Katarzyna Kowalczyk, [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/), [Jessica Strefler](/cdr-researcher-census/researchers/jessica-strefler-a5056511/), [Maria-Elena Vorrath](/cdr-researcher-census/researchers/maria-elena-vorrath-a5010895/), [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/) and 3 more</small> | Ocean CDR | 29 |
+| 2024 | [Marine carbon dioxide removal by alkalinization should no longer be overlooked](https://doi.org/10.1088/1748-9326/ad5192)<br><small>Environmental Research Letters · with Katarzyna Kowalczyk, [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/), [Jessica Strefler](/cdr-researcher-census/researchers/jessica-strefler-a5056511/), [Maria-Elena Vorrath](/cdr-researcher-census/researchers/maria-elena-vorrath-a5010895/), [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/), [Serena De Marco](/cdr-researcher-census/researchers/serena-de-marco-a5004353/) and 2 more</small> | Ocean CDR | 29 |
 | 2024 | [Soil electrical conductivity as a proxy for enhanced weathering in soils](https://doi.org/10.3389/fclim.2023.1283107)<br><small>Frontiers in Climate · with [Lukas Rieder](/cdr-researcher-census/researchers/lukas-rieder-a5093245/), [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/)</small> | Enhanced Weathering | 25 |
 | 2024 | [Regional potential of coastal ocean alkalinization with olivine within 100 years](https://doi.org/10.1088/1748-9326/ad4664)<br><small>with Murugan Ramasamy, Nils Moosdorf</small> | Ocean CDR | 18 |
 | 2024 | [Energy demand and savings opportunities in the supply of limestone and olivine-rich rocks for geochemical carbon dioxide removal](https://doi.org/10.1088/1748-9326/ad4efb)<br><small>Environmental Research Letters · with [Serena De Marco](/cdr-researcher-census/researchers/serena-de-marco-a5004353/), [Stefano Caserini](/cdr-researcher-census/researchers/stefano-caserini-a5070147/), [Mario Grosso](/cdr-researcher-census/researchers/mario-grosso-a5082273/)</small> | Enhanced Weathering; Ocean CDR | 10 |

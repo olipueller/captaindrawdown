@@ -1,11 +1,10 @@
 ---
 title: "Jörg Schwinger"
 description: "Jörg Schwinger, NORCE Research AS, Norway. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 44 by activity, 166 by citations; Europe rank 33 by activity, 112 by citations). 207 publications, h-index 44, 26,637 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:02+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/jorg-schwinger-a5026788/"
 layout: "researcher"
-pathway: "Ocean CDR"
-pathway_row: "CDR in general"
+pathway: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
@@ -30,14 +29,11 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>NORCE Research AS</td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
-  <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 44 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 166 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 33 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 112 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
+  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 44 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 166 by citations (beyond the list); Europe: rank 33 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 112 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>44</td></tr>
   <tr><th>Citations</th><td>26,637</td></tr>
   <tr><th>Publications</th><td>207</td></tr>
-  <tr><th>Share of publications on CDR</th><td>7.7%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-7525-6882">ORCID</a> · <a href="https://openalex.org/A5026788850">OpenAlex</a></td></tr>
 </table>
 
@@ -45,22 +41,19 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-13 CDR-relevant works since 2021, by pathway: Ocean CDR 7, CDR in general 6, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: CDR in general 6, Ocean CDR 4, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Efficacy of individual and combined terrestrial and marine carbon dioxide removal](https://doi.org/10.1088/1748-9326/ae2af5)<br><small>Environmental Research Letters · with Anusha Sathyanadh, Antti‐Ilari Partanen, [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), H Esfandiari, Matvey Debolskiy, [Miriam Seifert](/cdr-researcher-census/researchers/miriam-seifert-a5036998/) and 3 more</small> | BECCS; Ocean CDR | 4 |
 | 2026 | [Assessing Earth system responses in mitigation scenarios with activity-driven simulation of carbon dioxide removal](https://doi.org/10.5194/esd-17-1341-2026)<br><small>with Daniele Peano, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/), [Helene Muri](/cdr-researcher-census/researchers/helene-muri-a5010735/), [Julia Pongratz](/cdr-researcher-census/researchers/julia-pongratz-a5054849/), Lars Nieradzik, [Leon Merfort](/cdr-researcher-census/researchers/leon-merfort-a5010129/) and 11 more</small> | CDR in general | 3 |
 | 2026 | [A typology of the temperature response in overshoot, peak and decline pathways](https://doi.org/10.5194/egusphere-2026-5338)<br><small>preprint · with Benjamin M. Sanderson, Charles D. Koven, [Kirsten Zickfeld](/cdr-researcher-census/researchers/kirsten-zickfeld-a5032945/), [Nadine Mengis](/cdr-researcher-census/researchers/nadine-mengis-a5079879/), [Norman Julius Steinert](/cdr-researcher-census/researchers/norman-julius-steinert-a5029222/), Pia Undine Rethmeier</small> | CDR in general | 0 |
-| 2026 | [Marine Carbon Dioxide Removal under Overshoot Conditions: A Multi-Model Assessment of Efficiency and Carbon Cycle Responses](https://doi.org/10.5194/egusphere-2026-5784)<br><small>preprint · with Anusha Sathyanadh, Antti‐Ilari Partanen, Claudia Eisenring, David Keller, [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), [Judith Hauck](/cdr-researcher-census/researchers/judith-hauck-a5068651/) and 7 more</small> | Ocean CDR | 0 |
+| 2026 | [Marine Carbon Dioxide Removal under Overshoot Conditions: A Multi-Model Assessment of Efficiency and Carbon Cycle Responses](https://doi.org/10.5194/egusphere-2026-5784)<br><small>preprint · with Anusha Sathyanadh, Antti‐Ilari Partanen, Claudia Eisenring, [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), [Judith Hauck](/cdr-researcher-census/researchers/judith-hauck-a5068651/), [Miriam Seifert](/cdr-researcher-census/researchers/miriam-seifert-a5036998/) and 6 more</small> | Ocean CDR | 0 |
 | 2026 | [Is Anthropogenic Climate Change Reversible? Results from CDRMIP on transient Earth system response under atmospheric CO 2 increase and decrease](https://doi.org/10.5194/egusphere-2026-5520)<br><small>preprint · with [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), A. Yamamoto, Andrew Lenton, Andy Wiltshire, Aurich Jeltsch‐Thömmes, Ben Kravitz and 26 more</small> | CDR in general | 0 |
 | 2025 | [CMIP6 models agree on similar carbon cycle feedbacks between enhancing terrestrial and marine carbon sinks](https://doi.org/10.1088/1748-9326/adc617)<br><small>Environmental Research Letters · with Hao‐Wei Wey, [Andreas Oschlies](/cdr-researcher-census/researchers/andreas-oschlies-a5063745/), Rosie A. Fisher, Spencer Liddicoat, Tilo Ziehn, Tobias Nützel and 4 more</small> | Ocean CDR | 10 |
-| 2025 | [Prospects and Challenges of Investigating Ocean-Based Negative Emission Technologies: Insights from the OceanNETs Project](https://doi.org/10.3289/oceannets_d7.10-12)<br><small>with Markus Schartau, Adriaan Perrels, Anusha Sathyanadh, [Barbara Neumann](/cdr-researcher-census/researchers/barbara-neumann-a5026993/), Christine Merk, [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/) and 14 more</small> | Ocean CDR | 1 |
-| 2025 | [On the emission-path dependence of the efficiency of ocean alkalinity enhancement](https://doi.org/10.5194/oos2025-1110)<br><small>preprint · with Timothée Bourgeois, [Wilfried Rickels](/cdr-researcher-census/researchers/wilfried-rickels-a5020112/)</small> | Ocean CDR | 0 |
 | 2024 | [Carbon cycle feedbacks in an idealized simulation and a scenario simulation of negative emissions in CMIP6 Earth system models](https://doi.org/10.5194/bg-21-411-2024)<br><small>Biogeosciences · with Ali Asaadi, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/), [Jerry Tjiputra](/cdr-researcher-census/researchers/jerry-tjiputra-a5063959/), [Roland Séférian](/cdr-researcher-census/researchers/roland-seferian-a5019912/), Spencer Liddicoat, Tomohiro Hajima and 3 more</small> | CDR in general | 38 |
 | 2024 | [On the emission-path dependency of the efficiency of ocean alkalinity enhancement](https://doi.org/10.1088/1748-9326/ad5a27)<br><small>Environmental Research Letters · with Timothée Bourgeois, [Wilfried Rickels](/cdr-researcher-census/researchers/wilfried-rickels-a5020112/)</small> | Ocean CDR | 32 |
 | 2022 | [Emit now, mitigate later? Earth system reversibility under overshoots of different magnitudes and durations](https://doi.org/10.5194/esd-13-1641-2022)<br><small>Earth System Dynamics · with Ali Asaadi, [Norman Julius Steinert](/cdr-researcher-census/researchers/norman-julius-steinert-a5029222/), [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/)</small> | CDR in general | 75 |
-| 2022 | [Report on modifications of ocean carbon cycle feedbacks under ocean alkalinization](https://doi.org/10.3289/oceannets_d4.2) | Ocean CDR | 1 |
 | 2021 | [Implications of temperature overshoot dynamics for climate and carbon dioxide removal policies in the DICE model](https://doi.org/10.1088/1748-9326/ac22c0)<br><small>Environmental Research Letters · with [Wilfried Rickels](/cdr-researcher-census/researchers/wilfried-rickels-a5020112/)</small> | CDR in general | 7 |
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Steven J. Davis"
 description: "Steven J. Davis, Stanford University, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 188 by activity, 4 by citations), Mineralization (worldwide rank 188 by activity, 35 by citations). 388 publications, h-index 97, 46,954 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:02+00:00
+date: 2026-11-28T23:20:08+00:00
 url: "/cdr-researcher-census/researchers/steven-j-davis-a5021527/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -31,14 +31,11 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Stanford University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 188 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 4 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 188 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 35 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 188 by activity (beyond the list), rank 4 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 188 by activity (beyond the list), rank 35 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>h-index</th><td>97</td></tr>
   <tr><th>Citations</th><td>46,954</td></tr>
   <tr><th>Publications</th><td>388</td></tr>
-  <tr><th>Share of publications on CDR</th><td>3.1%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-9338-0844">ORCID</a> · <a href="https://openalex.org/A5021527359">OpenAlex</a></td></tr>
 </table>
 
@@ -46,7 +43,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: CDR in general 4, Ocean CDR 3, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: CDR in general 4, Ocean CDR 3, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -54,7 +51,7 @@ robots: "index, follow"
 | 2026 | [Engineered bacterial siderophore production accelerates rock weathering for carbon removal](https://doi.org/10.1038/s41587-026-03288-w)<br><small>with Neil C. Dalvie, Abigail Fitzgibbon, Amogh P. Jalihal, Jan-Tobias Böhnke, Mohammed Hijaz, Pamela A. Silver and 2 more</small> | Ocean CDR | 1 |
 | 2025 | [Building materials could store more than 16 billion tonnes of CO <sub>2</sub> annually](https://doi.org/10.1126/science.adq8594)<br><small>Science · with [Elisabeth Van Roijen](/cdr-researcher-census/researchers/elisabeth-van-roijen-a5053381/), [Sabbie A. Miller](/cdr-researcher-census/researchers/sabbie-a-miller-a5030953/)</small> | CDR in general | 137 |
 | 2025 | [Natural Carbonation of Alkaline Industrial Wastes: A Large-Scale, Unaccounted Sink for CO2](https://doi.org/10.21203/rs.3.rs-5763182/v1)<br><small>preprint · with [Fengming Xi](/cdr-researcher-census/researchers/fengming-xi-a5031813/), Anlin Shao, Gang Liu, Jiaoyue Wang, Le Niu, Longfei Bing and 3 more</small> | Mineralization | 1 |
-| 2025 | [The climate implications of failing to manage carbon](https://doi.org/10.70212/cdrxiv.2025395.v1)<br><small>preprint · with [Candelaria Bergero](/cdr-researcher-census/researchers/candelaria-bergero-a5081360/), [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), Emily Grubert, [Matthew Gidden](/cdr-researcher-census/researchers/matthew-gidden-a5012881/), Zebedee Nicholls, Steven J. Davis</small> | CDR in general | 0 |
+| 2025 | [The climate implications of failing to manage carbon](https://doi.org/10.70212/cdrxiv.2025395.v1)<br><small>preprint · with [Candelaria Bergero](/cdr-researcher-census/researchers/candelaria-bergero-a5081360/), [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), Emily Grubert, [Matthew Gidden](/cdr-researcher-census/researchers/matthew-gidden-a5012881/), Zebedee Nicholls</small> | CDR in general | 0 |
 | 2023 | [Large global variations in the carbon dioxide removal potential of seaweed farming due to biophysical constraints](https://doi.org/10.1038/s43247-023-00833-2)<br><small>Communications Earth & Environment · with Isabella B. Arzeno‐Soltero, Benjamin T. Saenz, Christina A. Frieder, Julianne DeAngelo, [Matthew C. Long](/cdr-researcher-census/researchers/matthew-c-long-a5055580/), Kristen A. Davis</small> | Ocean CDR | 52 |
 | 2023 | [The global mismatch between equitable carbon dioxide removal liability and capacity](https://doi.org/10.1093/nsr/nwad254)<br><small>National Science Review · with Yang Pu, D’Maris Coffman, Hua Liao, Jia-Ning Kang, Lan-Cui Liu, Pengtao Wang and 5 more</small> | CDR in general | 44 |
 | 2022 | [Biophysical potential and uncertainties of global seaweed farming](https://doi.org/10.31223/x52p8z)<br><small>preprint · with Isabella B. Arzeno‐Soltero, Benjamin T. Saenz, Christina A. Frieder, Julianne DeAngelo, [Matthew C. Long](/cdr-researcher-census/researchers/matthew-c-long-a5055580/), Matthew H. Long and 1 more</small> | Ocean CDR | 7 |

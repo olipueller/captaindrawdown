@@ -1,7 +1,7 @@
 ---
 title: "Peter Psarras"
 description: "Peter Psarras, University of Pennsylvania, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 129 by activity, 68 by citations). 63 publications, h-index 19, 3,102 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/peter-psarras-a5075179/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Pennsylvania</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 129 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 68 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 129 by activity (beyond the list), rank 68 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>h-index</th><td>19</td></tr>
   <tr><th>Citations</th><td>3,102</td></tr>
   <tr><th>Publications</th><td>63</td></tr>
-  <tr><th>Share of publications on CDR</th><td>23.8%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-5302-3412">ORCID</a> · <a href="https://openalex.org/A5075179959">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-12 CDR-relevant works since 2021, by pathway: DAC 9, CDR in general 2, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+12 CDR-relevant works since 2021, by pathway: DAC 9, CDR in general 2, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -54,11 +51,11 @@ robots: "index, follow"
 | 2025 | [Evaluating Thermal Efficiency and Economic Impacts in Supplying Energy Demands for Direct Air Capture](https://doi.org/10.1021/acs.est.5c12850)<br><small>Environmental Science & Technology · with Madeleine Siegel, [Jennifer Wilcox](/cdr-researcher-census/researchers/jennifer-wilcox-a5062642/), Joe Huyett, [Maxwell Pisciotta](/cdr-researcher-census/researchers/maxwell-pisciotta-a5082529/), Todd M. Bandhauer</small> | DAC | 1 |
 | 2024 | [Meeting Net-Zero America Direct Air Capture Targets with Sedimentary Basin Geothermal Heat While Considering Environmental Justice](https://doi.org/10.31224/3684)<br><small>preprint · with Jonathan Ogland-Hand, B. Brooks, Benjamin M. Adams, J. R. Johnson, Nathan R. Holwerda</small> | DAC | 2 |
 | 2024 | [Enhanced mineral carbonation on surface functionalized MgO derived from mine tailings](https://doi.org/10.26434/chemrxiv-2024-ghclf-v2)<br><small>preprint · with Aleksandra Vojvodić, Eric A. Stach, Rajeev Kumar, Rui Serra-Maia, Yingjie Shi</small> | Mineralization | 1 |
-| 2024 | [Spatial Granularity Matters: Weather Data Resolution Impacts Direct Air Capture Performance and Siting Decisions](https://doi.org/10.2139/ssrn.5049511)<br><small>SSRN Electronic Journal · with B. Brooks, Jonathan Ogland-Hand, Richard S. Middleton</small> | DAC | 0 |
+| 2024 | [Spatial Granularity Matters: Weather Data Resolution Impacts Direct Air Capture Performance and Siting Decisions](https://doi.org/10.2139/ssrn.5049511)<br><small>SSRN Electronic Journal (repository) · with B. Brooks, Jonathan Ogland-Hand, Richard S. Middleton</small> | DAC | 0 |
 | 2023 | [The cost of direct air capture and storage can be reduced via strategic deployment but is unlikely to fall below stated cost targets](https://doi.org/10.1016/j.oneear.2023.06.004)<br><small>One Earth · with [John F. Young](/cdr-researcher-census/researchers/john-f-young-a5108406/), [Charithea Charalambous](/cdr-researcher-census/researchers/charithea-charalambous-a5040855/), Hélène Pilorgé, [John M. Andrésen](/cdr-researcher-census/researchers/john-m-andresen-a5054622/), [Manuel Ojeda](/cdr-researcher-census/researchers/manuel-ojeda-a5051569/), [Noah McQueen](/cdr-researcher-census/researchers/noah-mcqueen-a5036880/) and 5 more</small> | DAC | 274 |
-| 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/) and 74 more</small> | CDR in general | 75 |
+| 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/) and 72 more</small> | CDR in general | 75 |
 | 2022 | [Direct Air Capture: Assessing Impacts to Enable Responsible Scaling](https://doi.org/10.46830/wriwp.21.00058)<br><small>with [Katie Lebling](/cdr-researcher-census/researchers/katie-lebling-a5029759/), Elizabeth Bridgwater, Haley Leslie-Bole, Zachary Byrum, Hélène Pilorgé</small> | DAC | 23 |
-| 2022 | [Driving down the cost of direct air capture with intelligent policy design and technology deployment](https://doi.org/10.2139/ssrn.4277708)<br><small>SSRN Electronic Journal · with [John F. Young](/cdr-researcher-census/researchers/john-f-young-a5108406/), [Charithea Charalambous](/cdr-researcher-census/researchers/charithea-charalambous-a5040855/), Hélène Pilorgé, Joh Andresen, [Manuel Ojeda](/cdr-researcher-census/researchers/manuel-ojeda-a5051569/), [Noah McQueen](/cdr-researcher-census/researchers/noah-mcqueen-a5036880/) and 5 more</small> | DAC | 1 |
+| 2022 | [Driving down the cost of direct air capture with intelligent policy design and technology deployment](https://doi.org/10.2139/ssrn.4277708)<br><small>SSRN Electronic Journal (repository) · with [John F. Young](/cdr-researcher-census/researchers/john-f-young-a5108406/), [Charithea Charalambous](/cdr-researcher-census/researchers/charithea-charalambous-a5040855/), Hélène Pilorgé, Joh Andresen, [Manuel Ojeda](/cdr-researcher-census/researchers/manuel-ojeda-a5051569/), [Noah McQueen](/cdr-researcher-census/researchers/noah-mcqueen-a5036880/) and 5 more</small> | DAC | 1 |
 | 2021 | [Natural Gas vs. Electricity for Solvent-Based Direct Air Capture](https://doi.org/10.3389/fclim.2020.618644)<br><small>Frontiers in Climate · with [Noah McQueen](/cdr-researcher-census/researchers/noah-mcqueen-a5036880/), Michael J. Desmond, Robert H. Socolow, [Jennifer Wilcox](/cdr-researcher-census/researchers/jennifer-wilcox-a5062642/)</small> | DAC | 109 |
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "David A.C. Manning"
 description: "David A.C. Manning, Newcastle University, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 23 by activity, 95 by citations; Europe rank 15 by activity, 62 by citations). 318 publications, h-index 59, 20,381 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:02+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/david-ac-manning-a5016005/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Newcastle University</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 23 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 95 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 15 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 62 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 23 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 95 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 15 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 62 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>59</td></tr>
   <tr><th>Citations</th><td>20,381</td></tr>
   <tr><th>Publications</th><td>318</td></tr>
-  <tr><th>Share of publications on CDR</th><td>6.9%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-3473-120X">ORCID</a> · <a href="https://openalex.org/A5016005773">OpenAlex</a></td></tr>
 </table>
 
@@ -44,19 +41,19 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-14 CDR-relevant works since 2021, by pathway: Enhanced Weathering 12, Biochar 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+14 CDR-relevant works since 2021, by pathway: Enhanced Weathering 12, Biochar 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://doi.org/10.70212/cdrxiv.2026417.v1)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 98 more</small> | Enhanced Weathering | 5 |
+| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://doi.org/10.70212/cdrxiv.2026417.v1)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 97 more</small> | Enhanced Weathering | 5 |
 | 2026 | [Mining by-products and circular economy: improving soil health and carbon stocks through rock dust application](https://doi.org/10.1016/j.jenvman.2026.130406)<br><small>with Raissa Razera, Bruna Emanuele Schiebelbein, Luis Fernando Vieira da Silva, Maurício Roberto Cherubin, Victória Santos Souza and 1 more</small> | Enhanced Weathering | 3 |
 | 2026 | [A novel soil porewater extraction technique for enhanced rock weathering products: SATuration–Centrifugation](https://doi.org/10.1017/cat.2026.10011)<br><small>with [Kirstine Skov](/cdr-researcher-census/researchers/kirstine-skov-a5042164/), [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), Amy Frew, [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), Anežka Borčinová Radková, Callum Mitchell and 24 more</small> | Enhanced Weathering | 0 |
 | 2025 | [Enhanced rock weathering — A nature-based solution for climate mitigation](https://doi.org/10.47248/ges2505020003)<br><small>Green Energy and Sustainability</small> | Enhanced Weathering | 9 |
 | 2025 | [Quantifying potential carbon dioxide removal via enhanced weathering using porewater from a field trial in Scotland](https://doi.org/10.3389/fclim.2025.1606574)<br><small>Frontiers in Climate · with [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), Amy Frew, Anežka Borčinová Radková, C. Ainsworth Mitchell, Chieh‐Jhen Chen and 20 more</small> | Enhanced Weathering | 6 |
 | 2025 | [Unlocking Gigatonne-scale Carbon Dioxide Removal with strategic tipping point frameworks](https://doi.org/10.31223/x56j15)<br><small>with Matthew O Clarkson, Bruno Ramos, David W. Manning, Eduardda Pivatto, Ina Souza Nogueira, [Injy Johnstone](/cdr-researcher-census/researchers/injy-johnstone-a5035898/) and 11 more</small> | Enhanced Weathering | 1 |
-| 2024 | [Initial agronomic benefits of enhanced weathering using basalt: A study of spring oat in a temperate climate](https://doi.org/10.1371/journal.pone.0295031)<br><small>PLoS ONE · with [Kirstine Skov](/cdr-researcher-census/researchers/kirstine-skov-a5042164/), [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), Dave George, Ifeoma Edeh, Jez Wardman, Jim Mann and 10 more</small> | Enhanced Weathering | 78 |
 | 2024 | [Soil carbon management and enhanced rock weathering: The separate fates of organic and inorganic carbon](https://doi.org/10.1111/ejss.13534)<br><small>European Journal of Soil Science · with Antônio Carlos de Azevedo, Caio Fernandes Zani, Arlete S. Barneze</small> | Enhanced Weathering | 33 |
 | 2024 | [A method to evaluate enhanced rock weathering using intact soil monoliths under field conditions](https://doi.org/10.1016/j.mex.2024.102971)<br><small>MethodsX · with Caio Fernandes Zani, Arlete S. Barneze, Gerlinde B. De Deyn, Jack Bakker, Kevin Stott</small> | Enhanced Weathering | 2 |
+| 2023 | [Initial agronomic benefits of enhanced weathering using basalt: A study of spring oat in a temperate climate](https://doi.org/10.1371/journal.pone.0295031)<br><small>PLoS ONE · with [Kirstine Skov](/cdr-researcher-census/researchers/kirstine-skov-a5042164/), [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), Dave George, Ifeoma Edeh, Jez Wardman, Jim Mann and 10 more</small> | Enhanced Weathering | 78 |
 | 2022 | [Mineral-enriched biochar delivers enhanced nutrient recovery and carbon dioxide removal](https://doi.org/10.1038/s43247-022-00394-w)<br><small>Communications Earth & Environment · with [Wolfram Buss](/cdr-researcher-census/researchers/wolfram-buss-a5038598/), Christian Wurzer, [Eelco J. Rohling](/cdr-researcher-census/researchers/eelco-j-rohling-a5076761/), [Justin Borevitz](/cdr-researcher-census/researchers/justin-borevitz-a5081111/), [Ondřej Mašek](/cdr-researcher-census/researchers/ondrej-masek-a5087096/)</small> | Biochar | 140 |
 | 2022 | [Removal of atmospheric CO2 by engineered soils in infrastructure projects](https://doi.org/10.1016/j.jenvman.2022.115016)<br><small>Journal of Environmental Management · with M. Ehsan Jorat, Karl E. Kraavi</small> | Enhanced Weathering | 27 |
 | 2022 | [Mineral stabilities in soils: how minerals can feed the world and mitigate climate change](https://doi.org/10.1180/clm.2022.17)<br><small>Clay Minerals</small> | Enhanced Weathering | 27 |

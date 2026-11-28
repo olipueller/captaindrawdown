@@ -1,7 +1,7 @@
 ---
 title: "Rafael M. Santos"
 description: "Rafael M. Santos, University of Guelph, Canada. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 14 by activity, 59 by citations). 218 publications, h-index 40, 6,700 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/rafael-m-santos-a5100699/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
   <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 14 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 59 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>40</td></tr>
   <tr><th>Citations</th><td>6,700</td></tr>
   <tr><th>Publications</th><td>218</td></tr>
-  <tr><th>Share of publications on CDR</th><td>13.3%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-8368-8618">ORCID</a> · <a href="https://openalex.org/A5100699543">OpenAlex</a></td></tr>
 </table>
 
@@ -44,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-22 CDR-relevant works since 2021, by pathway: Enhanced Weathering 20, Mineralization 3, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+21 CDR-relevant works since 2021, by pathway: Enhanced Weathering 19, Mineralization 3, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://doi.org/10.70212/cdrxiv.2026417.v1)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 98 more</small> | Enhanced Weathering | 5 |
+| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://doi.org/10.70212/cdrxiv.2026417.v1)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 97 more</small> | Enhanced Weathering | 5 |
 | 2026 | [Potential Impact of Fires on Enhanced Rock Weathering: Learning from the Effects of Fires on Soil Properties and Nutrients](https://doi.org/10.3390/fire9040173)<br><small>with Karam Abu El Haija</small> | Enhanced Weathering | 1 |
 | 2026 | [Synthesis, weathering and machine learning modeling of nutrient-doped fast-weathering silicate minerals for carbon capture, utilization and sequestration (CCUS)](https://doi.org/10.1039/d5va00394f)<br><small>with Asif Ali</small> | Enhanced Weathering; Mineralization | 0 |
 | 2026 | [Mobility of nitrogen and phosphorus solutes in fertilized and silicate-amended soil profiles](https://doi.org/10.1007/s10705-026-10494-0)<br><small>with Hiral Jariwala, Ogochukwu Ann Udume, [Yi Wai Chiang](/cdr-researcher-census/researchers/yi-wai-chiang-a5024380/)</small> | Enhanced Weathering | 0 |
@@ -58,15 +55,14 @@ robots: "index, follow"
 | 2024 | [Adapting and Verifying the Liming Index for Enhanced Rock Weathering Minerals as an Alternative Liming Approach](https://doi.org/10.3390/land13111839)<br><small>Land · with Francisco S. M. Araujo, Andrea Gabriela Monsalve Chacon, Jaime Phasquinel Lopes Cavalcante, Raphael F. Porto, [Yi Wai Chiang](/cdr-researcher-census/researchers/yi-wai-chiang-a5024380/)</small> | Enhanced Weathering | 8 |
 | 2024 | [Rethinking Biochar’s MRV Systems: A Perspective on Incorporating Agronomic and Organic Chemistry Indicators](https://doi.org/10.3390/suschem5040020)<br><small>with Karam Abu El Haija</small> | Biochar | 5 |
 | 2024 | [Reactive transport modeling of carbon capture in soil amended with fast weathering silicate minerals](https://doi.org/10.21203/rs.3.rs-3851603/v1)<br><small>preprint · with [Reza Khalidy](/cdr-researcher-census/researchers/reza-khalidy-a5010802/), [Yi Wai Chiang](/cdr-researcher-census/researchers/yi-wai-chiang-a5024380/)</small> | Enhanced Weathering | 2 |
-| 2023 | [Constraining the Capacity of Global Croplands to CO<sub>2</sub> Drawdown via Mineral Weathering](https://doi.org/10.1021/acsearthspacechem.2c00374)<br><small>ACS Earth and Space Chemistry · with Fatima Haque, [Reza Khalidy](/cdr-researcher-census/researchers/reza-khalidy-a5010802/), [Yi Wai Chiang](/cdr-researcher-census/researchers/yi-wai-chiang-a5024380/)</small> | Enhanced Weathering | 29 |
 | 2023 | [Fate and migration of enhanced rock weathering products through soil horizons; implications of irrigation and percolation regimes](https://doi.org/10.1016/j.catena.2023.107524)<br><small>CATENA · with [Reza Khalidy](/cdr-researcher-census/researchers/reza-khalidy-a5010802/), [Yi Wai Chiang](/cdr-researcher-census/researchers/yi-wai-chiang-a5024380/)</small> | Enhanced Weathering | 23 |
 | 2023 | [Pathways, roundabouts, roadblocks, and shortcuts to safe and sustainable deployment of enhanced rock weathering in agriculture](https://doi.org/10.3389/feart.2023.1215930)<br><small>Frontiers in Earth Science · with Fatima Haque, Francisco S. M. Araujo, Hiral Jariwala, [Reza Khalidy](/cdr-researcher-census/researchers/reza-khalidy-a5010802/), [Yi Wai Chiang](/cdr-researcher-census/researchers/yi-wai-chiang-a5024380/)</small> | Enhanced Weathering | 15 |
 | 2023 | [Multiscale Process Intensification of Waste Valorization Reactions](https://doi.org/10.1021/acs.accounts.3c00364)<br><small>Accounts of Chemical Research · with Ning Zhang, Reza Bakhshoodeh</small> | Enhanced Weathering; Mineralization | 15 |
 | 2023 | [Synthesis of Fast-Weathering Nutrient-Doped Silicate Minerals and Their Prospect as a Negative Emissions Technology](https://doi.org/10.1007/978-3-031-17425-4_10)<br><small>with Asif Ali, [Yi Wai Chiang](/cdr-researcher-census/researchers/yi-wai-chiang-a5024380/)</small> | Enhanced Weathering | 3 |
 | 2022 | [Natural and Human-Induced Factors on the Accumulation and Migration of Pedogenic Carbonate in Soil: A Review](https://doi.org/10.3390/land11091448)<br><small>Land · with [Reza Khalidy](/cdr-researcher-census/researchers/reza-khalidy-a5010802/), Emmanuelle Arnaud</small> | Enhanced Weathering | 51 |
 | 2022 | [Mineral–Soil–Plant–Nutrient Synergisms of Enhanced Weathering for Agriculture: Short-Term Investigations Using Fast-Weathering Wollastonite Skarn](https://doi.org/10.3389/fpls.2022.929457)<br><small>Frontiers in Plant Science · with Hiral Jariwala, Fatima Haque, Stephen Vanderburgt, [Yi Wai Chiang](/cdr-researcher-census/researchers/yi-wai-chiang-a5024380/)</small> | Enhanced Weathering | 45 |
-| 2022 | [Nutrient-doped synthetic silicates for enhanced weathering, remineralization and fertilization on agricultural lands of global cold regions – A perspective on the research ahead](https://doi.org/10.1016/j.isci.2022.105556)<br><small>iScience · with Andrea Hicks, Asif Ali, Pratik P. Dholabhai</small> | Enhanced Weathering | 8 |
-| 2022 | [ANALYZING THE REFLECTANCE SPECTRA OF SOILS AMENDED WITH FINELY GROUND CARBONATE AND SILICATE MINERALS FOR ENHANCED ROCK WEATHERING](https://doi.org/10.1130/abs/2022am-383724)<br><small>Abstracts with programs - Geological Society of America · with Jonathan Spence, Benoît Rivard, Jilu Feng, [Sasha Wilson](/cdr-researcher-census/researchers/sasha-wilson-a5073578/), [Yi Wai Chiang](/cdr-researcher-census/researchers/yi-wai-chiang-a5024380/)</small> | Enhanced Weathering | 0 |
+| 2022 | [Constraining the Capacity of Global Croplands to CO<sub>2</sub> Drawdown via Mineral Weathering](https://doi.org/10.1021/acsearthspacechem.2c00374)<br><small>ACS Earth and Space Chemistry · with Fatima Haque, [Reza Khalidy](/cdr-researcher-census/researchers/reza-khalidy-a5010802/), [Yi Wai Chiang](/cdr-researcher-census/researchers/yi-wai-chiang-a5024380/)</small> | Enhanced Weathering | 29 |
+| 2022 | [Nutrient-doped synthetic silicates for enhanced weathering, remineralization and fertilization on agricultural lands of global cold regions – A perspective on the research ahead](https://doi.org/10.1016/j.isci.2022.105556)<br><small>iScience · with Andrea Hicks, Asif Ali, Pratik P. Dholabhai</small> | Enhanced Weathering | 8 |
 | 2021 | [The fate of atmospheric carbon sequestrated through weathering in mine tailings](https://doi.org/10.1016/j.mineng.2020.106767)<br><small>with [Reza Khalidy](/cdr-researcher-census/researchers/reza-khalidy-a5010802/)</small> | Mineralization | 42 |
 | 2021 | [Urban Farming with Enhanced Rock Weathering As a Prospective Climate Stabilization Wedge](https://doi.org/10.1021/acs.est.1c04111)<br><small>Environmental Science & Technology · with Fatima Haque, [Yi Wai Chiang](/cdr-researcher-census/researchers/yi-wai-chiang-a5024380/)</small> | Enhanced Weathering | 23 |
 | 2021 | [Monitoring Pedogenic Inorganic Carbon Accumulation Due to Weathering of Amended Silicate Minerals in Agricultural Soils.](https://doi.org/10.3791/61996-v)<br><small>Journal of Visualized Experiments · with [Reza Khalidy](/cdr-researcher-census/researchers/reza-khalidy-a5010802/), Fatima Haque, [Yi Wai Chiang](/cdr-researcher-census/researchers/yi-wai-chiang-a5024380/)</small> | Enhanced Weathering | 6 |

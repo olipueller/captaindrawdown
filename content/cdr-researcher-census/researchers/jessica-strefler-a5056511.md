@@ -1,7 +1,7 @@
 ---
 title: "Jessica Strefler"
 description: "Jessica Strefler, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 32 by activity, 24 by citations; Europe rank 24 by activity, 20 by citations). 115 publications, h-index 35, 14,540 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/jessica-strefler-a5056511/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -31,12 +31,9 @@ robots: "index, follow"
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
   <tr><th>Top lists, CDR in general</th><td>worldwide: rank 32 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 24 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 24 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 20 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>35</td></tr>
   <tr><th>Citations</th><td>14,540</td></tr>
   <tr><th>Publications</th><td>115</td></tr>
-  <tr><th>Share of publications on CDR</th><td>14.8%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-5279-4629">ORCID</a> · <a href="https://openalex.org/A5056511064">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-14 CDR-relevant works since 2021, by pathway: CDR in general 9, Ocean CDR 3, Biochar 1, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+14 CDR-relevant works since 2021, by pathway: CDR in general 9, Ocean CDR 3, Biochar 1, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -57,7 +54,7 @@ robots: "index, follow"
 | 2025 | [Separating CO2 emission from removal targets comes with limited cost impacts](https://doi.org/10.1038/s41467-025-60606-7)<br><small>Nature Communications · with [Anne Merfort](/cdr-researcher-census/researchers/anne-merfort-a5022363/), [Elmar Kriegler](/cdr-researcher-census/researchers/elmar-kriegler-a5023849/), Gabriel Medeiros Abrahão, Gunnar Luderer, [Leon Merfort](/cdr-researcher-census/researchers/leon-merfort-a5010129/), [Nico Bauer](/cdr-researcher-census/researchers/nico-bauer-a5055801/) and 2 more</small> | CDR in general | 26 |
 | 2025 | [Ocean liming can help achieve the Paris climate target](https://doi.org/10.1088/1748-9326/adf12c)<br><small>Environmental Research Letters · with Katarzyna Kowalczyk, Tabea Dorndorf, Verena Hofbauer, Lavinia Baumstark</small> | Ocean CDR | 9 |
 | 2025 | [New findings on capturing CO₂ by increasing the alkalinity of seawater: The seven most important outcomes of RETAKE research](https://doi.org/10.3289/cdrmare.52)<br><small>with Sina Löschke, [Andreas Oschlies](/cdr-researcher-census/researchers/andreas-oschlies-a5063745/), Gregor Rehder, [Judith Hauck](/cdr-researcher-census/researchers/judith-hauck-a5068651/), [Maarten Boersma](/cdr-researcher-census/researchers/maarten-boersma-a5042168/), Marie-Catherine Rieckhof and 5 more</small> | Ocean CDR | 1 |
-| 2024 | [Marine carbon dioxide removal by alkalinization should no longer be overlooked](https://doi.org/10.1088/1748-9326/ad5192)<br><small>Environmental Research Letters · with Katarzyna A. Kowalczyk, Katarzyna Kowalczyk, [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/), [Maria-Elena Vorrath](/cdr-researcher-census/researchers/maria-elena-vorrath-a5010895/), [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/), [Serena De Marco](/cdr-researcher-census/researchers/serena-de-marco-a5004353/) and 3 more</small> | Ocean CDR | 29 |
+| 2024 | [Marine carbon dioxide removal by alkalinization should no longer be overlooked](https://doi.org/10.1088/1748-9326/ad5192)<br><small>Environmental Research Letters · with Katarzyna Kowalczyk, [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/), [Maria-Elena Vorrath](/cdr-researcher-census/researchers/maria-elena-vorrath-a5010895/), [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/), [Serena De Marco](/cdr-researcher-census/researchers/serena-de-marco-a5004353/), [Spyros Foteinis](/cdr-researcher-census/researchers/spyros-foteinis-a5057305/) and 2 more</small> | Ocean CDR | 29 |
 | 2023 | [Understanding the carbon dioxide removal range in 1.5 °C compatible and high overshoot pathways](https://doi.org/10.1088/2515-7620/accdba)<br><small>Environmental Research Communications · with [Ruben Prütz](/cdr-researcher-census/researchers/ruben-prutz-a5011946/), [Joeri Rogelj](/cdr-researcher-census/researchers/joeri-rogelj-a5017820/), [Sabine Fuss](/cdr-researcher-census/researchers/sabine-fuss-a5011197/)</small> | CDR in general | 55 |
 | 2023 | [Exploring risks and benefits of overshooting a 1.5 °C carbon budget over space and time](https://doi.org/10.1088/1748-9326/accd83)<br><small>Environmental Research Letters · with [Nico Bauer](/cdr-researcher-census/researchers/nico-bauer-a5055801/), David Keller, Franziska Piontek, Julius Garbe, Kirsten Thonicke, Kristine Karstens and 5 more</small> | CDR in general | 37 |
 | 2021 | [Carbon dioxide removal technologies are not born equal](https://doi.org/10.1088/1748-9326/ac0a11)<br><small>Environmental Research Letters · with [Alexander Popp](/cdr-researcher-census/researchers/alexander-popp-a5088947/), David Klein, [Florian Humpenöder](/cdr-researcher-census/researchers/florian-humpenoder-a5060104/), [Nico Bauer](/cdr-researcher-census/researchers/nico-bauer-a5055801/), [Elmar Kriegler](/cdr-researcher-census/researchers/elmar-kriegler-a5023849/)</small> | CDR in general | 161 |

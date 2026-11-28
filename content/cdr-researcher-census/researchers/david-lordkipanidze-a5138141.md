@@ -1,7 +1,7 @@
 ---
 title: "David Lordkipanidze"
-description: "David Lordkipanidze, Georgian National Museum, GE. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 53 by activity, 142 by citations). 10 publications, h-index 1, 7 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+description: "David Lordkipanidze, Georgian National Museum, Georgia. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 53 by activity, 142 by citations). 10 publications, h-index 1, 7 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/david-lordkipanidze-a5138141/"
 layout: "researcher"
 pathway: "Biomass Burial"
@@ -25,14 +25,12 @@ robots: "index, follow"
 
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>Georgian National Museum</td></tr>
-  <tr><th>Country</th><td>GE</td></tr>
-  <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
-  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 53 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 142 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Early-career</td></tr>
+  <tr><th>Country</th><td>Georgia</td></tr>
+  <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass durably without burning it: buried or injected underground, sunk in the deep sea, or bound in long-lived materials such as buildings.</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 53 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 142 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>1</td></tr>
   <tr><th>Citations</th><td>7</td></tr>
   <tr><th>Publications</th><td>10</td></tr>
-  <tr><th>Share of publications on CDR</th><td>10.0%</td></tr>
   <tr><th>Profiles</th><td><a href="https://openalex.org/A5138141477">OpenAlex</a></td></tr>
 </table>
 
@@ -40,11 +38,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-1 CDR-relevant works since 2021, by pathway: Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant work since 2021, by pathway: Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Ideas and perspectives: Max MACS – constraining the potential global scale of Marine Anoxic Carbon Storage for CO 2 removal](https://doi.org/10.5194/bg-23-3755-2026)<br><small>with [Aaron M. Martinez](/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/), [Adrian Stănică](/cdr-researcher-census/researchers/adrian-stanica-a5081011/), [Allison Matzelle](/cdr-researcher-census/researchers/allison-matzelle-a5108934/), [Andreas Neumann](/cdr-researcher-census/researchers/andreas-neumann-a5119531/), [Andrew  K. Sweetman](/cdr-researcher-census/researchers/andrew-k-sweetman-a5136150/), [Antoine Crémière](/cdr-researcher-census/researchers/antoine-cremiere-a5076129/) and 25 more</small> | Biomass Burial | 4 |
+| 2026 | [Ideas and perspectives: Max MACS – constraining the potential global scale of Marine Anoxic Carbon Storage for CO 2 removal](https://doi.org/10.5194/bg-23-3755-2026)<br><small>with [Aaron M. Martinez](/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/), [Adrian Stănică](/cdr-researcher-census/researchers/adrian-stanica-a5081011/), [Allison Matzelle](/cdr-researcher-census/researchers/allison-matzelle-a5108934/), [Andreas Neumann](/cdr-researcher-census/researchers/andreas-neumann-a5119531/), [Andrew K. Sweetman](/cdr-researcher-census/researchers/andrew-k-sweetman-a5136150/), [Antoine Crémière](/cdr-researcher-census/researchers/antoine-cremiere-a5076129/) and 25 more</small> | Biomass Burial | 4 |
 
 ---
 

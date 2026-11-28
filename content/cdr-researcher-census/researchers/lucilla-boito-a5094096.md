@@ -1,7 +1,7 @@
 ---
 title: "Lucilla Boito"
 description: "Lucilla Boito, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 20 by activity, 171 by citations; Europe rank 13 by activity, 93 by citations). 30 publications, h-index 5, 101 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/lucilla-boito-a5094096/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Antwerp</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 20 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 171 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 13 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 93 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 20 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 171 by citations (beyond the list); Europe: rank 13 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 93 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>5</td></tr>
   <tr><th>Citations</th><td>101</td></tr>
   <tr><th>Publications</th><td>30</td></tr>
-  <tr><th>Share of publications on CDR</th><td>40.0%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-3966-4501">ORCID</a> · <a href="https://openalex.org/A5094096782">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant works since 2021, by pathway: Enhanced Weathering 10, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: Enhanced Weathering 10, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -53,7 +50,7 @@ robots: "index, follow"
 | 2026 | [Impacts of enhanced rock weathering on soil sponge function: a global synthesis of soil physical and hydrological responses](https://doi.org/10.70212/cdrxiv.2026527.v1)<br><small>with [Behrouz Gholamahmadi](/cdr-researcher-census/researchers/behrouz-gholamahmadi-a5079131/), [Laura Steinwidder](/cdr-researcher-census/researchers/laura-steinwidder-a5058405/), [Sara Vicca](/cdr-researcher-census/researchers/sara-vicca-a5006929/)</small> | Enhanced Weathering | 3 |
 | 2026 | [Enhanced weathering in agriculture : impacts on organic carbon, soil fertility, and greenhouse gas dynamics](https://doi.org/10.63028/10067/2218150151162165141) | Enhanced Weathering | 1 |
 | 2026 | [Interactive effects of basalt, B. subtilis, and soil moisture on maize physiology and nutrient uptake](https://doi.org/10.1007/s11104-026-08911-y)<br><small>with [Harun Niron](/cdr-researcher-census/researchers/harun-niron-a5045276/), [Jasper Roussard](/cdr-researcher-census/researchers/jasper-roussard-a5094096/), [Laura Steinwidder](/cdr-researcher-census/researchers/laura-steinwidder-a5058405/), Sarah Janse, [Sara Vicca](/cdr-researcher-census/researchers/sara-vicca-a5006929/)</small> | Enhanced Weathering | 1 |
-| 2026 | [Effects of basalt amendment and mycorrhizal inoculation on soil chemical properties and maize growth](https://doi.org/10.1101/2025.11.03.686277)<br><small>preprint · with [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), [Erik Verbruggen](/cdr-researcher-census/researchers/erik-verbruggen-a5085648/), [Jet Rijnders](/cdr-researcher-census/researchers/jet-rijnders-a5052294/), [Laura Steinwidder](/cdr-researcher-census/researchers/laura-steinwidder-a5058405/), Maria Luiza Maes, [Patrick Frings](/cdr-researcher-census/researchers/patrick-frings-a5066536/) and 1 more</small> | Enhanced Weathering | 0 |
+| 2026 | [Effects of basalt amendment and mycorrhizal inoculation on soil chemical properties and maize growth](https://doi.org/10.5194/soil-12-1057-2026)<br><small>preprint · with [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), [Erik Verbruggen](/cdr-researcher-census/researchers/erik-verbruggen-a5085648/), [Jet Rijnders](/cdr-researcher-census/researchers/jet-rijnders-a5052294/), [Laura Steinwidder](/cdr-researcher-census/researchers/laura-steinwidder-a5058405/), Maria Luiza Maes, [Patrick Frings](/cdr-researcher-census/researchers/patrick-frings-a5066536/) and 1 more</small> | Enhanced Weathering | 0 |
 | 2026 | [Synergistic effects of basalt and earthworms: enhanced nutrient availability and altered heavy metal dynamics](https://doi.org/10.5194/egusphere-2026-603)<br><small>with [Jet Rijnders](/cdr-researcher-census/researchers/jet-rijnders-a5052294/), [Harun Niron](/cdr-researcher-census/researchers/harun-niron-a5045276/), [Jasper Roussard](/cdr-researcher-census/researchers/jasper-roussard-a5094096/), [Laura Steinwidder](/cdr-researcher-census/researchers/laura-steinwidder-a5058405/), [Patrick Frings](/cdr-researcher-census/researchers/patrick-frings-a5066536/), [Sara Vicca](/cdr-researcher-census/researchers/sara-vicca-a5006929/)</small> | Enhanced Weathering | 0 |
 | 2026 | [Soil and crop responses to basalt, tephrite and lime amendments in a 16-month maize field trial](https://doi.org/10.70212/cdrxiv.2026577.v1)<br><small>preprint · with [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Charline Vandenhove, [Ivan A. Janssens](/cdr-researcher-census/researchers/ivan-a-janssens-a5013418/), [Laura Steinwidder](/cdr-researcher-census/researchers/laura-steinwidder-a5058405/), Lowie Van Ryckeghem, Teneille Nel and 1 more</small> | Enhanced Weathering | 0 |
 | 2025 | [Beyond Inorganic C: Soil Organic C as a Key Pathway for Carbon Sequestration in Enhanced Weathering](https://doi.org/10.1111/gcb.70340)<br><small>Global Change Biology · with [Laura Steinwidder](/cdr-researcher-census/researchers/laura-steinwidder-a5058405/), Anthony de Schutter, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), [Harun Niron](/cdr-researcher-census/researchers/harun-niron-a5045276/), [Jet Rijnders](/cdr-researcher-census/researchers/jet-rijnders-a5052294/), [Patrick Frings](/cdr-researcher-census/researchers/patrick-frings-a5066536/) and 1 more</small> | Enhanced Weathering | 37 |

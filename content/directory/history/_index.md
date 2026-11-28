@@ -87,13 +87,13 @@ The charts above track companies; this section tracks people, the researchers be
 
 ![Researchers publishing per year by pathway since 2010](/charts/pathways/all-researchers-per-year.png)
 
-**All pathways combined.** 240 researchers published a counted work in 2010, 1,579 in 2020 and 7,085 in 2025. Of the 21,163 who published one between 2010 and 2025, 14,078 did not publish in 2025. The researchers at work in the last complete year, pathway by pathway, are on the [census page](/cdr-researcher-census/). The census lists 25,050 researchers, everyone with a counted work since 2021. 6,925 of them published their first counted work after 2025, in a year the charts leave out because it is not complete. 4,372 researchers in the charts published only before 2021 and are not listed.
+**All pathways combined.** 237 researchers published a counted work in 2010, 1,576 in 2020 and 6,832 in 2025. Of the 20,764 who published one between 2010 and 2025, 13,932 did not publish in 2025. The researchers at work in the last complete year, pathway by pathway, are on the [census page](/cdr-researcher-census/). The census lists 25,050 researchers, everyone with a counted work since 2021. 6,781 of them published their first counted work after 2025, in a year the charts leave out because it is not complete. 4,353 researchers in the charts published only before 2021 and are not listed.
 
 ![Researcher trajectories, all pathways](/charts/census-trajectory-all.png)
 
 ### By pathway
 
-The same view, one pathway at a time; a researcher who works on two pathways appears in both. The share of a pathway's researchers since 2010 who published in 2025 runs from 23 % (BECCS) to 45 % (ocean CDR).
+The same view, one pathway at a time; a researcher who works on two pathways appears in both. The share of a pathway's researchers since 2010 who published in 2025 runs from 23 % (BECCS) to 45 % (enhanced weathering).
 
 **CDR in general**
 

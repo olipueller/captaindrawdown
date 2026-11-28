@@ -1,7 +1,7 @@
 ---
 title: "Sandrine Selosse"
 description: "Sandrine Selosse, Mines Paris, Université PSL, Centre de Mathématiques Appliquées (CMA), France. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 3 by activity, 182 by citations; Europe rank 2 by activity, 102 by citations). 269 publications, h-index 20, 1,250 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/sandrine-selosse-a5067314/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,13 +30,10 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Mines Paris, Université PSL, Centre de Mathématiques Appliquées (CMA)</td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 3 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 182 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 2 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 102 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 3 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 182 by citations (beyond the list); Europe: rank 2 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 102 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>20</td></tr>
   <tr><th>Citations</th><td>1,250</td></tr>
   <tr><th>Publications</th><td>269</td></tr>
-  <tr><th>Share of publications on CDR</th><td>7.1%</td></tr>
-  <tr><th>Trajectory</th><td>Declining</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-1516-6129">ORCID</a> · <a href="https://openalex.org/A5067314498">OpenAlex</a></td></tr>
 </table>
 
@@ -44,27 +41,25 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-17 CDR-relevant works since 2021, by pathway: BECCS 11, CDR in general 4, DAC 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+15 CDR-relevant works since 2021, by pathway: BECCS 9, CDR in general 4, DAC 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Land–energy nexus to assess the contribution of carbon dioxide removal in net-zero emission pathways](https://doi.org/10.1016/j.apenergy.2026.128215)<br><small>with [Sophie Chlela](/cdr-researcher-census/researchers/sophie-chlela-a5010115/), [Nicklas Forsell](/cdr-researcher-census/researchers/nicklas-forsell-a5027318/)</small> | BECCS; DAC | 0 |
 | 2025 | [The co-benefits of integrating carbon dioxide removal in the energy system: A review from the prism of natural climate solutions](https://doi.org/10.1016/j.scitotenv.2025.179271)<br><small>The Science of The Total Environment · with [Sophie Chlela](/cdr-researcher-census/researchers/sophie-chlela-a5010115/)</small> | BECCS | 13 |
 | 2025 | [Life Cycle Assessment and System Integration of Carbon Dioxide Removal: Addressing Challenges in Environmental Evaluation and Model Representation](https://doi.org/10.1007/s40518-025-00271-y)<br><small>Current Sustainable/Renewable Energy Reports · with [Sophie Chlela](/cdr-researcher-census/researchers/sophie-chlela-a5010115/)</small> | CDR in general | 13 |
-| 2025 | [Balancing between carbon dioxide removal options: what are the lessons learned from techno-economic modelling?](https://hal.science/hal-05453344)<br><small>SPIRE - Sciences Po Institutional REpository · with [Sophie Chlela](/cdr-researcher-census/researchers/sophie-chlela-a5010115/)</small> | CDR in general | 0 |
 | 2024 | [Net-negative emission opportunities for the iron and steel industry on a global scale](https://doi.org/10.1016/j.apenergy.2023.122566)<br><small>with Carlos Andrade, Lucas Desport</small> | BECCS | 64 |
 | 2024 | [Feasibility, conditions, and opportunities for achieving net-negative emissions in the global cement industry](https://doi.org/10.1016/j.ijggc.2024.104280)<br><small>International journal of greenhouse gas control · with Lucas Desport, Carlos Andrade, Damien Corral</small> | BECCS | 20 |
 | 2024 | [Water use in a sustainable net zero energy system: what are the implications of employing bioenergy with carbon capture and storage?](https://doi.org/10.54337/ijsepm.8159)<br><small>International Journal of Sustainable Energy Planning and Management · with [Sophie Chlela](/cdr-researcher-census/researchers/sophie-chlela-a5010115/)</small> | BECCS | 10 |
-| 2024 | [From Theory to Practice: Modeling Biomass Supply and Carbon Dioxide Removal for Climate Goals](https://hal.science/hal-04863144)<br><small>SPIRE - Sciences Po Institutional REpository · with [Sophie Chlela](/cdr-researcher-census/researchers/sophie-chlela-a5010115/)</small> | BECCS | 0 |
-| 2024 | [Climate actions effects on ressource sustainability in a carbon constrained world](https://hal.science/hal-04863274)<br><small>SPIRE - Sciences Po Institutional REpository · with [Sophie Chlela](/cdr-researcher-census/researchers/sophie-chlela-a5010115/)</small> | BECCS | 0 |
+| 2024 | [From Theory to Practice: Modeling Biomass Supply and Carbon Dioxide Removal for Climate Goals](https://hal.science/hal-04863144)<br><small>SPIRE - Sciences Po Institutional REpository (repository) · with [Sophie Chlela](/cdr-researcher-census/researchers/sophie-chlela-a5010115/)</small> | BECCS | 0 |
+| 2024 | [Climate actions effects on ressource sustainability in a carbon constrained world](https://doi.org/10.23646/mpdd.wp2024-01-34)<br><small>SPIRE - Sciences Po Institutional REpository (repository) · with [Sophie Chlela](/cdr-researcher-census/researchers/sophie-chlela-a5010115/)</small> | BECCS | 0 |
 | 2023 | [Deploying direct air capture at scale: How close to reality?](https://doi.org/10.1016/j.eneco.2023.107244)<br><small>Energy Economics · with Lucas Desport, [Angelo Gurgel](/cdr-researcher-census/researchers/angelo-gurgel-a5086031/), [Howard J. Herzog](/cdr-researcher-census/researchers/howard-j-herzog-a5108415/), [Jennifer Morris](/cdr-researcher-census/researchers/jennifer-morris-a5077783/), Y.-H. Henry Chen, Yen-Heng Henry Chen and 1 more</small> | DAC | 40 |
-| 2023 | [Carbon Dioxide Removal in SDGs and Nationally Determined Contributions](https://doi.org/10.1007/978-3-030-91261-1_100-1)<br><small>Implementing the UN sustainable development goals - regional perspectives · with [Sophie Chlela](/cdr-researcher-census/researchers/sophie-chlela-a5010115/)</small> | BECCS | 3 |
-| 2023 | [Net-Zero Emission Opportunities for the Iron and Steel Industry at a Global Scale](http://dx.doi.org/10.46855/energy-proceedings-10409)<br><small>preprint · with Lucas Desport, Carlos Andrade</small> | BECCS | 0 |
-| 2023 | [Exploring the conditions and implications of deploying direct air capture at scale](https://hal.science/hal-04298491)<br><small>HAL (Le Centre pour la Communication Scientifique Directe) (preprint) · with Lucas Desport, [Angelo Gurgel](/cdr-researcher-census/researchers/angelo-gurgel-a5086031/), Henry Chen, [Howard J. Herzog](/cdr-researcher-census/researchers/howard-j-herzog-a5108415/), [Jennifer Morris](/cdr-researcher-census/researchers/jennifer-morris-a5077783/), Y.-H. Henry Chen and 1 more</small> | DAC | 0 |
+| 2023 | [Carbon Dioxide Removal in SDGs and Nationally Determined Contributions](https://doi.org/10.1007/978-3-030-91261-1_100-1)<br><small>Implementing the UN sustainable development goals - regional perspectives · with [Sophie Chlela](/cdr-researcher-census/researchers/sophie-chlela-a5010115/)</small> | CDR in general | 3 |
+| 2023 | [Net-Zero Emission Opportunities for the Iron and Steel Industry at a Global Scale](https://doi.org/10.46855/energy-proceedings-10409)<br><small>preprint · with Lucas Desport, Carlos Andrade</small> | BECCS | 0 |
+| 2023 | [Exploring the conditions and implications of deploying direct air capture at scale](https://hal.science/hal-04298491)<br><small>HAL (preprint) · with Lucas Desport, [Angelo Gurgel](/cdr-researcher-census/researchers/angelo-gurgel-a5086031/), Henry Chen, [Howard J. Herzog](/cdr-researcher-census/researchers/howard-j-herzog-a5108415/), [Jennifer Morris](/cdr-researcher-census/researchers/jennifer-morris-a5077783/), Y.-H. Henry Chen and 1 more</small> | DAC | 0 |
 | 2022 | [Perspectives of CO2 utilization as a negative emission technology](https://doi.org/10.1016/j.seta.2022.102623)<br><small>with Lucas Desport</small> | CDR in general | 44 |
 | 2022 | [Assessing the Role of Negative Emission Technologies in the Low Carbon Transition of the Iron and Steel Sector](https://doi.org/10.2139/ssrn.4279708)<br><small>preprint · with Carlos Andrade, Gondia Sokhna Seck, Lucas Desport</small> | CDR in general | 0 |
-| 2022 | [Biomass from the carbon dioxide removal and carbon neutrality perspective: a long term assessment using TIAM-FR](https://hal.science/hal-03934511)<br><small>HAL (Le Centre pour la Communication Scientifique Directe) (preprint) · with [Sophie Chlela](/cdr-researcher-census/researchers/sophie-chlela-a5010115/)</small> | BECCS | 0 |
-| 2022 | [Techno-economic assessment of bio-based Carbon Dioxide Removal using TIAM-FR](https://hal.science/hal-03934516)<br><small>HAL (Le Centre pour la Communication Scientifique Directe) (preprint) · with [Sophie Chlela](/cdr-researcher-census/researchers/sophie-chlela-a5010115/)</small> | BECCS | 0 |
+| 2022 | [Biomass from the carbon dioxide removal and carbon neutrality perspective: a long term assessment using TIAM-FR](https://hal.science/hal-03934511)<br><small>HAL (preprint) · with [Sophie Chlela](/cdr-researcher-census/researchers/sophie-chlela-a5010115/)</small> | BECCS | 0 |
 
 ---
 

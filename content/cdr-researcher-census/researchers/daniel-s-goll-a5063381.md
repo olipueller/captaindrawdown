@@ -1,7 +1,7 @@
 ---
 title: "Daniel S. Goll"
 description: "Daniel S. Goll, Laboratoire des Sciences du Climat et de l’Environnement, France. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 51 by activity, 9 by citations; Europe rank 32 by activity, 7 by citations), BECCS (worldwide rank 105 by activity, 64 by citations; Europe rank 73 by activity, 35 by citations). 276 publications, h-index 60, 17,972 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/daniel-s-goll-a5063381/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -31,13 +31,10 @@ robots: "index, follow"
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
   <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 51 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 9 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 32 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 7 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 105 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 64 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 73 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 35 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 105 by activity (beyond the list), rank 64 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 73 by activity (beyond the list), rank 35 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>h-index</th><td>60</td></tr>
   <tr><th>Citations</th><td>17,972</td></tr>
   <tr><th>Publications</th><td>276</td></tr>
-  <tr><th>Share of publications on CDR</th><td>6.5%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-9246-9671">ORCID</a> · <a href="https://openalex.org/A5063381462">OpenAlex</a></td></tr>
 </table>
 
@@ -45,12 +42,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-17 CDR-relevant works since 2021, by pathway: Enhanced Weathering 10, BECCS 5, Biochar 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+17 CDR-relevant works since 2021, by pathway: Enhanced Weathering 10, BECCS 5, Biochar 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [OverlookedSoil Acidity Leads to Significant Overestimationof Carbon Sequestration in Enhanced Rock Weathering](https://doi.org/10.1021/acs.est.6c05139)<br><small>with Chenxia Su, [Ang Wang](/cdr-researcher-census/researchers/ang-wang-a5055145/), Charles T. Driscoll, [Ronghua Kang](/cdr-researcher-census/researchers/ronghua-kang-a5032068/), Weixing Zhu, Wentao Huang and 1 more</small> | Enhanced Weathering | 4 |
-| 2026 | [Carbon dioxide removal potential of biochar with biomass supply from bioenergy crops in China](https://doi.org/10.1007/s42773-025-00564-x)<br><small>Biochar · with Mengjie Han, Chenyi Yuan, Dabo Guan, Jianxiang Shen, Jiaxin Zhou, Liang Jing and 12 more</small> | BECCS; Biochar | 2 |
+| 2026 | [Carbon dioxide removal potential of biochar with biomass supply from bioenergy crops in China](https://doi.org/10.1007/s42773-025-00564-x)<br><small>Biochar · with Mengjie Han, Chenyi Yuan, Dabo Guan, Jianxiang Shen, Jiaxin Zhou, Liang Jing and 11 more</small> | BECCS; Biochar | 2 |
 | 2025 | [Enhanced Rock Weathering Promotes Soil Organic Carbon Accumulation: A Global Meta‐Analysis Based on Experimental Evidence](https://doi.org/10.1111/gcb.70483)<br><small>Global Change Biology · with [Tongtong Xu](/cdr-researcher-census/researchers/tongtong-xu-a5088061/), [Boyuan Bi](/cdr-researcher-census/researchers/boyuan-bi-a5047206/), [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), Huiwen Li, [Qiong Chen](/cdr-researcher-census/researchers/qiong-chen-a5100336/), [Sara Vicca](/cdr-researcher-census/researchers/sara-vicca-a5006929/) and 3 more</small> | Enhanced Weathering | 32 |
 | 2025 | [Leveraging ecosystems responses to enhanced rock weathering in mitigation scenarios](https://doi.org/10.1038/s41467-025-58284-6)<br><small>Nature Communications · with Yann Gaucher, Daniel Johansson, [Katsumasa Tanaka](/cdr-researcher-census/researchers/katsumasa-tanaka-a5033739/), [Philippe Ciais](/cdr-researcher-census/researchers/philippe-ciais-a5070378/)</small> | Enhanced Weathering | 28 |
 | 2025 | [Divergent responses of carbon and nitrogen functional genes composition to enhanced rock weathering](https://doi.org/10.1038/s43247-025-02455-2)<br><small>Communications Earth & Environment · with [Qiong Chen](/cdr-researcher-census/researchers/qiong-chen-a5100336/), [Boyuan Bi](/cdr-researcher-census/researchers/boyuan-bi-a5047206/), Chenlu Li, [Guochen Li](/cdr-researcher-census/researchers/guochen-li-a5006651/), [Mardin Abdalqadir](/cdr-researcher-census/researchers/mardin-abdalqadir-a5034890/), [Tongtong Xu](/cdr-researcher-census/researchers/tongtong-xu-a5088061/) and 7 more</small> | Enhanced Weathering | 9 |

@@ -1,7 +1,7 @@
 ---
 title: "Kate Maher"
 description: "Kate Maher, Stanford University, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 74 by activity, 493 by citations), Biochar (worldwide rank 77 by activity, 976 by citations). 343 publications, h-index 53, 10,963 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/kate-maher-a5001814/"
 layout: "researcher"
 pathway: "Biochar"
@@ -29,15 +29,12 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>Stanford University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 74 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 493 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 77 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 976 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
+  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 74 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 493 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 77 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 976 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>53</td></tr>
   <tr><th>Citations</th><td>10,963</td></tr>
   <tr><th>Publications</th><td>343</td></tr>
-  <tr><th>Share of publications on CDR</th><td>3.5%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-5982-6064">ORCID</a> · <a href="https://openalex.org/A5001814840">OpenAlex</a></td></tr>
 </table>
 
@@ -45,7 +42,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant works since 2021, by pathway: Biochar 5, Enhanced Weathering 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: Biochar 5, Enhanced Weathering 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -53,8 +50,8 @@ robots: "index, follow"
 | 2026 | [An uncertainty-aware framework for solid-phase measurement and verification of enhanced weathering](https://doi.org/10.3389/fclim.2025.1688361)<br><small>Frontiers in Climate · with Brian Rogers</small> | Enhanced Weathering | 5 |
 | 2026 | [Surface Proton Reservoirs Constrain Alkalinity Export from Enhanced Weathering](https://doi.org/10.1021/acs.est.6c03236)<br><small>with David B. Rogers, Zach Perzan, [Tyler Kukla](/cdr-researcher-census/researchers/tyler-kukla-a5044186/)</small> | Enhanced Weathering | 3 |
 | 2026 | [Closing the carbon removal attribution gap requires an objective atmospheric basis](https://doi.org/10.70212/cdrxiv.2026303.v1)<br><small>with [Alexandra J. Ringsby](/cdr-researcher-census/researchers/alexandra-j-ringsby-a5082283/), Gian Maria Mallarino, Marc Roston, Mislav Radić</small> | Biochar | 2 |
-| 2026 | [Molecular-to-system scale analysis of biochar and its role in carbon dioxide removal markets](https://doi.org/10.25740/rf146wg8328)<br><small>with [Alexandra J. Ringsby](/cdr-researcher-census/researchers/alexandra-j-ringsby-a5082283/), Katharine Maher, Stanford University. School of Engineering., William Abraham Tarpeh, Zhenan Bao, Stanford University. Department of Chemical Engineering.</small> | Biochar | 0 |
-| 2026 | [Mechanistic and measurement constraints on soil alkalinity enhancement for carbon dioxide removal](https://doi.org/10.25740/ty118xz8869)<br><small>with David B. Rogers, Alison M. Hoyt, Jef Caers, Katharine Maher, Stanford Doerr School of Sustainability., Steven M. Gorelick and 1 more</small> | Enhanced Weathering | 0 |
+| 2026 | [Molecular-to-system scale analysis of biochar and its role in carbon dioxide removal markets](https://doi.org/10.25740/rf146wg8328)<br><small>with [Alexandra J. Ringsby](/cdr-researcher-census/researchers/alexandra-j-ringsby-a5082283/), Katharine Maher, William Abraham Tarpeh, Zhenan Bao and 2 more</small> | Biochar | 0 |
+| 2026 | [Mechanistic and measurement constraints on soil alkalinity enhancement for carbon dioxide removal](https://doi.org/10.25740/ty118xz8869)<br><small>with David B. Rogers, Alison M. Hoyt, Jef Caers, Katharine Maher, Steven M. Gorelick and 2 more</small> | Enhanced Weathering | 0 |
 | 2025 | [Do oversimplified durability metrics undervalue biochar carbon dioxide removal?](https://doi.org/10.1088/1748-9326/adac7b)<br><small>Environmental Research Letters · with [Alexandra J. Ringsby](/cdr-researcher-census/researchers/alexandra-j-ringsby-a5082283/)</small> | Biochar | 8 |
 | 2025 | [Reactive transport simulation of organic and inorganic carbon cycling following carbon dioxide sorption onto soil amendments in drylands](https://doi.org/10.3389/fclim.2025.1505472)<br><small>Frontiers in Climate · with Stefanie Helmrich, [Alexandra J. Ringsby](/cdr-researcher-census/researchers/alexandra-j-ringsby-a5082283/)</small> | Biochar | 2 |
 | 2024 | [Sorption of Soil Carbon Dioxide by Biochar and Engineered Porous Carbons](https://doi.org/10.1021/acs.est.4c02015)<br><small>Environmental Science & Technology · with [Alexandra J. Ringsby](/cdr-researcher-census/researchers/alexandra-j-ringsby-a5082283/), Cynthia M. Ross</small> | Biochar | 57 |

@@ -1,7 +1,7 @@
 ---
 title: "Liam A. Bullock"
 description: "Liam A. Bullock, Instituto Geológico y Minero de España, Spain. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 6 by activity, 26 by citations; Europe rank 2 by activity, 11 by citations), Enhanced Weathering (worldwide rank 33 by activity, 106 by citations; Europe rank 21 by activity, 68 by citations). 57 publications, h-index 16, 676 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/liam-a-bullock-a5076444/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -31,13 +31,10 @@ robots: "index, follow"
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
   <tr><th>Top lists, Mineralization</th><td>worldwide: rank 6 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 26 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 2 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 11 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 33 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 106 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 21 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 68 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 33 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 106 by citations (beyond the list); Europe: rank 21 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 68 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>16</td></tr>
   <tr><th>Citations</th><td>676</td></tr>
   <tr><th>Publications</th><td>57</td></tr>
-  <tr><th>Share of publications on CDR</th><td>26.3%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-9524-7206">ORCID</a> · <a href="https://openalex.org/A5076444409">OpenAlex</a></td></tr>
 </table>
 
@@ -45,13 +42,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-13 CDR-relevant works since 2021, by pathway: Enhanced Weathering 8, Mineralization 8, Ocean CDR 3, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+13 CDR-relevant works since 2021, by pathway: Enhanced Weathering 8, Mineralization 8, Ocean CDR 3, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://doi.org/10.70212/cdrxiv.2026417.v1)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 98 more</small> | Enhanced Weathering | 5 |
+| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://doi.org/10.70212/cdrxiv.2026417.v1)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 97 more</small> | Enhanced Weathering | 5 |
 | 2026 | [Assessing urban green roofs for CO2 removal via enhanced rock weathering in Europe](https://doi.org/10.1016/j.envadv.2026.100708)<br><small>with Amy Lewis, Peter-Paul Laarhuis, [Quirina Rodriguez Mendez](/cdr-researcher-census/researchers/quirina-rodriguez-mendez-a5092806/), Rasesh Pokharel, Robert van der Luijt, [Sabine Fuss](/cdr-researcher-census/researchers/sabine-fuss-a5011197/) and 1 more</small> | Enhanced Weathering | 1 |
-| 2026 | [Carbon Removal Using Geological Resources and Mine By-Products](https://doi.org/10.1007/978-3-031-87501-4_67-1)<br><small>with [Juan Alcalde](/cdr-researcher-census/researchers/juan-alcalde-a5059043/)</small> | Enhanced Weathering; Mineralization | 1 |
+| 2026 | [Carbon Removal Using Geological Resources and Mine By-Products](https://doi.org/10.1007/978-3-031-87501-4_67-1)<br><small>with Juan Alcalde</small> | Enhanced Weathering; Mineralization | 1 |
 | 2026 | [Spain's realistic potential for ocean alkalinity enhancement: Carbon dioxide removal through industrial integration](https://doi.org/10.1016/j.jclepro.2026.149298)<br><small>with [Spyros Foteinis](/cdr-researcher-census/researchers/spyros-foteinis-a5057305/), [James Campbell](/cdr-researcher-census/researchers/james-campbell-a5089134/), [Javier Lezaun](/cdr-researcher-census/researchers/javier-lezaun-a5085557/), José María Valenzuela, Mijndert Der Spek, [Mijndert van der Spek](/cdr-researcher-census/researchers/mijndert-van-der-spek-a5062642/) and 2 more</small> | Ocean CDR | 1 |
 | 2026 | [Carbon dioxide removal efficiency of co-applied and co-pyrolyzed feedstocks for enhanced rock weathering and biochar in a sandy soil](https://doi.org/10.70212/cdrxiv.2026511.v1)<br><small>with [Maria-Elena Vorrath](/cdr-researcher-census/researchers/maria-elena-vorrath-a5010895/), Cierra Aldrich, [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), Dirk Eifler, [Ingrid Smet](/cdr-researcher-census/researchers/ingrid-smet-a5101641/), Ivo Neumann and 14 more</small> | Biochar; Enhanced Weathering | 0 |
 | 2026 | [Dissolution kinetics of platinum mine by-products for nature-based and engineered carbon dioxide removal](https://doi.org/10.1016/j.apgeochem.2026.106964)<br><small>with A. Cunningham, D. Hasson, E. M. Mervine, E. Smith, Evelyn M. Mervine, J. Matter and 3 more</small> | Enhanced Weathering; Mineralization | 0 |

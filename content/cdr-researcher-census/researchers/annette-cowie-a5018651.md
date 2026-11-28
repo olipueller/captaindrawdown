@@ -1,7 +1,7 @@
 ---
 title: "Annette Cowie"
 description: "Annette Cowie, University of New England, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 86 by activity, 3 by citations). 285 publications, h-index 69, 23,571 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:02+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/annette-cowie-a5018651/"
 layout: "researcher"
 pathway: "Biochar"
@@ -29,14 +29,11 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>University of New England</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
   <tr><th>Top lists, Biochar</th><td>worldwide: rank 86 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 3 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>69</td></tr>
   <tr><th>Citations</th><td>23,571</td></tr>
   <tr><th>Publications</th><td>285</td></tr>
-  <tr><th>Share of publications on CDR</th><td>6.0%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-3858-959X">ORCID</a> · <a href="https://openalex.org/A5018651156">OpenAlex</a></td></tr>
 </table>
 
@@ -44,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-11 CDR-relevant works since 2021, by pathway: Biochar 8, BECCS 2, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+11 CDR-relevant works since 2021, by pathway: Biochar 8, BECCS 2, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -52,7 +49,7 @@ robots: "index, follow"
 | 2025 | [Estimates vary but credible evidence points to gigaton-scale climate change mitigation potential of biochar](https://doi.org/10.1038/s43247-025-02228-x)<br><small>Communications Earth & Environment · with [Zhe Weng](/cdr-researcher-census/researchers/zhe-weng-a5005076/)</small> | Biochar | 46 |
 | 2025 | [Scientific literature on carbon dioxide removal revealed as much larger through AI-enhanced systematic mapping](https://doi.org/10.1038/s41467-025-61485-8)<br><small>Nature Communications · with [Sarah Lück](/cdr-researcher-census/researchers/sarah-luck-a5041797/), [Benedict Probst](/cdr-researcher-census/researchers/benedict-probst-a5091139/), [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), [Daniela Thrän](/cdr-researcher-census/researchers/daniela-thran-a5012569/), David Keller, [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/) and 20 more</small> | CDR in general | 42 |
 | 2025 | [Biochar Permanence—A Policy Commentary](https://doi.org/10.1111/gcbb.70092)<br><small>GCB Bioenergy · with [Hans‐Peter Schmidt](/cdr-researcher-census/researchers/hanspeter-schmidt-a5065464/), Andrew R. Zimmerman, [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/), [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), Cornélia Rumpel, [Daniel P. Rasse](/cdr-researcher-census/researchers/daniel-p-rasse-a5060395/) and 7 more</small> | Biochar | 24 |
-| 2025 | [Quantifying Climate Change Effects of Bioenergy and <scp>BECCS</scp>: Critical Considerations and Guidance on Methodology](https://doi.org/10.1111/gcbb.70070)<br><small>GCB Bioenergy · with Anthony Benoist, Eric Marland, Göran Berndes, [Kati Koponen](/cdr-researcher-census/researchers/kati-koponen-a5091330/), Leif Gustavsson, Miguel Brandão and 4 more</small> | BECCS | 9 |
+| 2025 | [Quantifying Climate Change Effects of Bioenergy and BECCS: Critical Considerations and Guidance on Methodology](https://doi.org/10.1111/gcbb.70070)<br><small>GCB Bioenergy · with Anthony Benoist, Eric Marland, Göran Berndes, [Kati Koponen](/cdr-researcher-census/researchers/kati-koponen-a5091330/), Leif Gustavsson, Miguel Brandão and 4 more</small> | BECCS | 9 |
 | 2024 | [Biochar, greenhouse gas accounting, and climate change mitigation](https://doi.org/10.4324/9781003297673-30)<br><small>with [Elias Azzi](/cdr-researcher-census/researchers/elias-azzi-a5039260/), [Zhe Weng](/cdr-researcher-census/researchers/zhe-weng-a5005076/), [Dominic Woolf](/cdr-researcher-census/researchers/dominic-woolf-a5010625/)</small> | Biochar | 14 |
 | 2023 | [Inducing Inorganic Carbon Accrual in Subsoil through Biochar Application on Calcareous Topsoil](https://doi.org/10.1021/acs.est.2c06419)<br><small>Environmental Science & Technology · with Yang Wang, Baoguo Li, David R. G. Mitchell, Guitong Li, [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/), [Lukas Van Zwieten](/cdr-researcher-census/researchers/lukas-van-zwieten-a5021650/) and 12 more</small> | Biochar | 87 |
 | 2022 | [Microspectroscopic visualization of how biochar lifts the soil organic carbon ceiling](https://doi.org/10.1038/s41467-022-32819-7)<br><small>with Annaleise R. Klein, Ashley E. Franks, [Bhupinder Pal Singh](/cdr-researcher-census/researchers/bhupinder-pal-singh-a5014201/), Bráulio S. Archanjo, Caixian Tang, [Ehsan Tavakkoli](/cdr-researcher-census/researchers/ehsan-tavakkoli-a5011143/) and 14 more</small> | Biochar | 192 |

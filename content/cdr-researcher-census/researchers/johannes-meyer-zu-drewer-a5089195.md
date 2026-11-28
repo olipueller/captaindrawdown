@@ -1,7 +1,7 @@
 ---
 title: "Johannes Meyer zu Drewer"
 description: "Johannes Meyer zu Drewer, Ithaka Institute for Carbon Strategies, Switzerland. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 5 by activity, 1709 by citations; Europe rank 4 by activity, 323 by citations), Enhanced Weathering (worldwide rank 19 by activity, 377 by citations; Europe rank 12 by activity, 166 by citations). 20 publications, h-index 4, 65 citations (OpenAlex, all fields)."
-date: 2026-11-28T19:31:03+00:00
+date: 2026-11-28T23:20:09+00:00
 url: "/cdr-researcher-census/researchers/johannes-meyer-zu-drewer-a5089195/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -30,14 +30,11 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Ithaka Institute for Carbon Strategies</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 5 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 1709 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 4 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 323 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 19 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 377 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 12 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 166 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Career stage</th><td>Early-career</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 5 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 1709 by citations (beyond the list); Europe: rank 4 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 323 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 19 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 377 by citations (beyond the list); Europe: rank 12 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 166 by citations (beyond the list) (2026-12)</td></tr>
   <tr><th>h-index</th><td>4</td></tr>
   <tr><th>Citations</th><td>65</td></tr>
   <tr><th>Publications</th><td>20</td></tr>
-  <tr><th>Share of publications on CDR</th><td>65.0%</td></tr>
-  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-2619-8417">ORCID</a> · <a href="https://openalex.org/A5089195581">OpenAlex</a></td></tr>
 </table>
 
@@ -45,11 +42,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant works since 2021, by pathway: Enhanced Weathering 10, Biochar 9. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: Enhanced Weathering 10, Biochar 9. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://doi.org/10.70212/cdrxiv.2026417.v1)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 98 more</small> | Enhanced Weathering | 5 |
+| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://doi.org/10.70212/cdrxiv.2026417.v1)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 97 more</small> | Enhanced Weathering | 5 |
 | 2026 | [Biochar dominated the combined effect of silicate rock powder and biochar application on extracellular enzyme kinetics and nutrient dynamics in a sandy soil](https://doi.org/10.1016/j.still.2026.107234)<br><small>with Maria Ansari, [Annette Eschenbach](/cdr-researcher-census/researchers/annette-eschenbach-a5006233/), [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), Michaela A. Dippold, [Nikolas Hagemann](/cdr-researcher-census/researchers/nikolas-hagemann-a5062868/), [Susanne E. Hamburger](/cdr-researcher-census/researchers/susanne-e-hamburger-a5116618/) and 2 more</small> | Biochar; Enhanced Weathering | 3 |
 | 2026 | [Combining biochar and basanite rock powder enhances carbon dioxide removal by carbonate alkalinity production](https://doi.org/10.3389/fclim.2026.1853116)<br><small>with [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/), Marcela Cárcamo Pérez, Maria Ansari, [Maria-Elena Vorrath](/cdr-researcher-census/researchers/maria-elena-vorrath-a5010895/), [Thorben Amann](/cdr-researcher-census/researchers/thorben-amann-a5051923/), [Nikolas Hagemann](/cdr-researcher-census/researchers/nikolas-hagemann-a5062868/)</small> | Biochar; Enhanced Weathering | 3 |
 | 2026 | [Carbon dioxide removal efficiency of co-applied and co-pyrolyzed feedstocks for enhanced rock weathering and biochar in a sandy soil](https://doi.org/10.70212/cdrxiv.2026511.v1)<br><small>with [Maria-Elena Vorrath](/cdr-researcher-census/researchers/maria-elena-vorrath-a5010895/), Cierra Aldrich, [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), Dirk Eifler, [Ingrid Smet](/cdr-researcher-census/researchers/ingrid-smet-a5101641/), Ivo Neumann and 14 more</small> | Biochar; Enhanced Weathering | 0 |
