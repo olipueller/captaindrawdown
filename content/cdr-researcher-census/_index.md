@@ -33,11 +33,13 @@ Primary pathway = the pathway with the most CDR papers per researcher. A paper t
 
 The counts above are cumulative and place each researcher under one pathway: everyone who has published since 2021, including the many who wrote one paper and moved on. The chart shows who is at work now: the researchers with a counted work on each pathway in the last complete year. A researcher who works on two pathways counts in both bars. The same numbers stand on the [pathway pages](/cdr-researcher-census/pathways/) and at the end of the [flow charts since 2010](/directory/history/).
 
-![Active CDR researchers per pathway in the last complete year](/charts/census-active-by-pathway.png)
+{{< chart "census-active-by-pathway" >}}
 
 ## Countries
 
 Listed researchers per country, by the country of the researcher's institution.
+
+{{< chart "census-researchers-world" >}}
 
 | Country | Researchers | Share |
 |---|---:|---:|

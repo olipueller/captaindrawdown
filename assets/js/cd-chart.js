@@ -24,7 +24,7 @@
     var cs = getComputedStyle(document.documentElement);
     var v = function (name, fallback) { return (cs.getPropertyValue(name) || "").trim() || fallback; };
     T = {ink: v("--ink", "#15262c"), muted: v("--ink-muted", "#56666b"), line: v("--line", "#d9dfde"),
-         surface: v("--surface-1", "#ffffff"), petrol: v("--petrol", "#0e5a6a"),
+         surface: v("--surface-1", "#ffffff"), surface2: v("--surface-2", "#eef2f2"), petrol: v("--petrol", "#0e5a6a"),
          sans: v("--font-sans", "Inter, Arial, sans-serif")};
     return T;
   }
@@ -37,6 +37,11 @@
   function alpha(hex, a) {
     var m = /^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(hex);
     return m ? "rgba(" + parseInt(m[1], 16) + "," + parseInt(m[2], 16) + "," + parseInt(m[3], 16) + "," + a + ")" : hex;
+  }
+  function isDark(hex) {            // white text reads better than ink on this colour (as lib/crameri.is_dark)
+    var m = /^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(hex); if (!m) return false;
+    var lin = [1, 2, 3].map(function (i) { var c = parseInt(m[i], 16) / 255; return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); });
+    return 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2] < 0.30;
   }
   function esc(s) {
     return String(s === null || s === undefined ? "" : s).replace(/[&<>"]/g, function (c) {
@@ -74,7 +79,7 @@
     return {symbol: "rect", symbolSize: 1, dashArrayX: [1, 0], dashArrayY: [2, 3], rotation: -Math.PI / 4, color: alpha(tokens().surface, 0.8)};
   }
   function visibleSeries(spec, st) {
-    return spec.series.filter(function (s) { return st.on[s.name] !== false; });
+    return (spec.series || []).filter(function (s) { return st.on[s.name] !== false; });
   }
 
   function barsOption(spec, st, wide) {
@@ -84,6 +89,9 @@
     var vis = visibleSeries(spec, st), proj = spec.projection, big = st.scale || 1;
     var totals = cats.map(function (_, i) { return vis.reduce(function (a, s) { return a + (s.values[i] || 0); }, 0); });
     var width = spec.dense ? "82%" : "72%";
+    // the text at the end of a whole bar belongs to the whole bar: with a series switched off the plain total is shown
+    var ends = wide && spec.x.end_labels && vis.length === spec.series.length ? spec.x.end_labels : null;
+    var endRoom = (ends || totals.map(fmt)).reduce(function (m, s) { return Math.max(m, String(s).length); }, 2) * 6.6 + 14;
     var series = vis.map(function (s, si) {
       var top = si === vis.length - 1;
       var label = {show: false};
@@ -93,9 +101,9 @@
       } else if (spec.labels === "custom" && s.labels) {
         label = {show: true, position: horiz ? "right" : "top", color: t.ink, fontSize: 12 * big, fontFamily: t.sans,
                  formatter: function (p) { return s.labels[p.dataIndex]; }};
-      } else if (spec.labels === "total" && top && wide) {
+      } else if (spec.labels === "total" && top && (wide || horiz)) {
         label = {show: true, position: horiz ? "right" : "top", color: t.ink, fontSize: 11.5 * big, fontFamily: t.sans, distance: 4,
-                 formatter: function (p) { return fmt(totals[p.dataIndex]); }};
+                 formatter: function (p) { return ends ? ends[p.dataIndex] : fmt(totals[p.dataIndex]); }};
       }
       return {
         type: "bar", name: s.name, stack: stacked ? "a" : undefined, barWidth: stacked || vis.length === 1 ? width : undefined,
@@ -148,7 +156,7 @@
         return out;
       }
     });
-    var grid = horiz ? {left: 8, right: (spec.labels === "custom" ? (wide ? 190 : 120) : 24) * big, top: 8, bottom: 8, containLabel: true}
+    var grid = horiz ? {left: 8, right: (spec.labels === "custom" ? (wide ? 190 : 120) : spec.labels === "total" ? endRoom : 24) * big, top: 8, bottom: 8, containLabel: true}
                      : {left: 8, right: 14, top: (proj ? 34 : 22) * big, bottom: 4, containLabel: true};
     return {grid: grid, tooltip: tip, xAxis: horiz ? valAxis : catAxis, yAxis: horiz ? catAxis : valAxis, series: series};
   }
@@ -190,26 +198,132 @@
 
   function pointsOption(spec, st) {
     var t = tokens(), vis = visibleSeries(spec, st), big = st.scale || 1, x = spec.x || {}, y = spec.y || {};
+    var lab = spec.labels === "all";
     var tip = Object.assign(tooltipBase(), {trigger: "item", formatter: function (p) {
-      return "<b>" + esc(p.data[2] || p.seriesName) + "</b><br>" + esc(x.name || "x") + " " + fmt(p.data[0]) + " · " + esc(y.name || "y") + " " + fmt(p.data[1]);
+      return "<b>" + esc(p.data[2] || p.seriesName) + "</b><br>" + esc(x.name || "x") + " <b>" + fmt(p.data[0]) + "</b><br>" + esc(y.name || "y") + " <b>" + fmt(p.data[1]) + "</b>";
     }});
+    var axis = function (a, isX) {
+      return {type: a.log ? "log" : "value", min: a.min, max: a.max, scale: !a.log, axisTick: {show: false},
+              axisLine: isX ? {lineStyle: {color: t.ink}} : {show: false}, splitLine: isX ? {show: false} : {lineStyle: {color: t.line}},
+              name: a.name || "", nameLocation: isX ? "middle" : "end", nameGap: (isX ? 28 : 14) * big,
+              nameTextStyle: {color: t.muted, fontSize: 12 * big, fontFamily: t.sans, align: isX ? "center" : "left"},
+              axisLabel: Object.assign(axisLabel(12 * big), {formatter: function (v) { return a.integer ? String(v) : fmt(v); }})};
+    };
     return {
-      grid: {left: 8, right: 18, top: 14 * big, bottom: 4, containLabel: true}, tooltip: tip,
-      xAxis: {type: "value", min: x.min, max: x.max, scale: true, axisTick: {show: false}, axisLine: {lineStyle: {color: t.ink}},
-              splitLine: {show: false}, axisLabel: Object.assign(axisLabel(12 * big), {formatter: function (v) { return x.integer ? String(v) : fmt(v); }})},
-      yAxis: {type: y.log ? "log" : "value", min: y.min, max: y.max, axisTick: {show: false}, axisLine: {show: false},
-              splitLine: {lineStyle: {color: t.line}}, axisLabel: Object.assign(axisLabel(12 * big), {formatter: function (v) { return fmt(v); }})},
+      grid: {left: 8, right: (lab ? 56 : 18) * big, top: (y.name ? 34 : 14) * big, bottom: (x.name ? 26 : 4) * big, containLabel: true}, tooltip: tip,
+      xAxis: axis(x, true), yAxis: axis(y, false),
       series: vis.map(function (s) {
-        return {type: "scatter", name: s.name, symbolSize: 7.5 * big, data: s.points,
-                itemStyle: {color: s.color, opacity: 0.55, borderColor: t.surface, borderWidth: 0.6},
-                emphasis: {scale: 1.6, itemStyle: {opacity: 1, borderColor: t.ink, borderWidth: 1.5}}};
+        return {type: "scatter", name: s.name, symbolSize: (spec.size || 7.5) * big, data: s.points,
+                itemStyle: {color: s.color, opacity: lab ? 0.85 : 0.55, borderColor: t.surface, borderWidth: lab ? 1.2 : 0.6},
+                label: {show: lab, position: "right", distance: 5, color: t.ink, fontSize: 12 * big, fontFamily: t.sans,
+                        formatter: function (p) { return p.data[2] || ""; }},
+                labelLayout: {hideOverlap: true},
+                emphasis: {scale: lab ? 1.15 : 1.6, itemStyle: {opacity: 1, borderColor: t.ink, borderWidth: 1.5}}};
       })
+    };
+  }
+
+  function heatmapOption(spec, st, wide) {
+    var t = tokens(), cols = spec.x.categories, rows = spec.y.categories, big = st.scale || 1, n = spec.scale.length;
+    var colNames = !wide && spec.x.short ? spec.x.short : cols, rowNames = !wide && spec.y.short ? spec.y.short : rows;
+    var step = function (v) { var p = spec.max ? (v || 0) / spec.max : 0; return spec.scale[Math.max(0, Math.min(n - 1, Math.round(p * (n - 1))))]; };
+    var data = [];
+    rows.forEach(function (_, r) { cols.forEach(function (_, c) {
+      var v = spec.values[r][c];
+      data.push({value: [c, r, v], label: {color: isDark(step(v)) ? t.surface : t.ink}});
+    }); });
+    return {
+      grid: {left: 8, right: 8, top: 6, bottom: 4, containLabel: true},
+      tooltip: Object.assign(tooltipBase(), {trigger: "item", formatter: function (p) {
+        return "<b>" + esc(rows[p.value[1]]) + "</b><br>" + esc(cols[p.value[0]]) + " <b>" + fmt(p.value[2]) + esc(spec.unit || "") + "</b>";
+      }}),
+      // the scale of the spec (Crameri steps written by lib/chart_spec), from 0 to the largest value
+      visualMap: {show: false, type: "continuous", min: 0, max: spec.max || 1, dimension: 2, inRange: {color: spec.scale}},
+      xAxis: {type: "category", data: cols, position: "top", axisTick: {show: false}, axisLine: {show: false}, splitArea: {show: false},
+              axisLabel: Object.assign(axisLabel((wide ? 12 : 11) * big), {interval: 0, width: (wide ? 130 : 52) * big, overflow: "break", lineHeight: 15 * big,
+                                                                             formatter: function (v, i) { return colNames[i]; }})},
+      yAxis: {type: "category", data: rows, inverse: true, axisTick: {show: false}, axisLine: {show: false}, splitArea: {show: false},
+              axisLabel: Object.assign(axisLabel((wide ? 12 : 11) * big), {interval: 0, width: wide ? undefined : 96, overflow: wide ? undefined : "truncate",
+                                                                             formatter: function (v, i) { return rowNames[i]; }})},
+      series: [{type: "heatmap", data: data, itemStyle: {borderColor: t.surface, borderWidth: 2},
+                label: {show: true, fontSize: (wide ? 12.5 : 11) * big, fontFamily: t.sans, formatter: function (p) { return fmt(Math.round(p.value[2])); }},
+                emphasis: {itemStyle: {borderColor: t.ink, borderWidth: 1.5}}}]
+    };
+  }
+
+  /* Equal Earth projection (Savrič, Patterson, Jenny 2018): equal areas, so a country's colour covers its true share of the map */
+  var EE = {a1: 1.340264, a2: -0.081106, a3: 0.000893, a4: 0.003796, m: Math.sqrt(3) / 2};
+  function eeProject(p) {
+    var l = p[0] * Math.PI / 180, th = Math.asin(EE.m * Math.sin(p[1] * Math.PI / 180)), t2 = th * th, t6 = t2 * t2 * t2;
+    return [100 * l * Math.cos(th) / (EE.m * (EE.a1 + 3 * EE.a2 * t2 + t6 * (7 * EE.a3 + 9 * EE.a4 * t2))),
+            -100 * th * (EE.a1 + EE.a2 * t2 + t6 * (EE.a3 + EE.a4 * t2))];
+  }
+  function eeUnproject(p) {
+    var x = p[0] / 100, y = -p[1] / 100, th = y, t2, t6, f, i;
+    for (i = 0; i < 12; i++) {
+      t2 = th * th; t6 = t2 * t2 * t2;
+      f = th * (EE.a1 + EE.a2 * t2 + t6 * (EE.a3 + EE.a4 * t2)) - y;
+      th -= f / (EE.a1 + 3 * EE.a2 * t2 + t6 * (7 * EE.a3 + 9 * EE.a4 * t2));
+      if (Math.abs(f) < 1e-9) break;
+    }
+    t2 = th * th; t6 = t2 * t2 * t2;
+    return [EE.m * x * (EE.a1 + 3 * EE.a2 * t2 + t6 * (7 * EE.a3 + 9 * EE.a4 * t2)) / Math.cos(th) * 180 / Math.PI,
+            Math.asin(Math.max(-1, Math.min(1, Math.sin(th) / EE.m))) * 180 / Math.PI];
+  }
+
+  var WORLD = null, WORLD_NAMES = {}, worldLoading = null, worldReady = false;
+  function loadWorld() {
+    WORLD = WORLD || window.CD_CHART_WORLD || null;
+    if (WORLD) return Promise.resolve();
+    if (!worldLoading) {
+      worldLoading = fetch(BASE + "/vendor/naturalearth/world-110m.json").then(function (r) {
+        if (!r.ok) throw new Error("world map did not load");
+        return r.json();
+      }).then(function (j) { WORLD = j; }, function (e) { worldLoading = null; throw e; });
+    }
+    return worldLoading;
+  }
+  function registerWorld() {
+    if (worldReady) return;
+    echarts.registerMap("cd-world", WORLD);
+    WORLD.features.forEach(function (f) { WORLD_NAMES[f.properties.iso] = f.properties.name; });
+    worldReady = true;
+  }
+  function mapView(st) {            // zoom and centre survive a redraw
+    var z = st.map || (st.map = {zoom: 1, center: null});
+    if (st.chart && st.full) {
+      var cur = (st.chart.getOption().series || [])[0];
+      if (cur && cur.zoom) { z.zoom = cur.zoom; z.center = cur.center || null; }
+    }
+    return z;
+  }
+  function mapOption(spec, st) {
+    var t = tokens(), by = {}, z = mapView(st);
+    spec.countries.forEach(function (c) { by[c.code] = c; });
+    var s = {type: "map", map: "cd-world", nameProperty: "iso", projection: {project: eeProject, unproject: eeUnproject},
+             roam: !!st.full, zoom: z.zoom, scaleLimit: {min: 1, max: 12}, left: 4, right: 4, top: 6, bottom: 6,
+             selectedMode: false, label: {show: false}, cursor: spec.selectable ? "pointer" : "default",
+             itemStyle: {areaColor: t.surface2, borderColor: t.surface, borderWidth: 0.6},
+             emphasis: {label: {show: false}, itemStyle: {areaColor: t.surface2, borderColor: t.ink, borderWidth: 1}},
+             data: spec.countries.map(function (c) {
+               var col = spec.bins[c.bin].color;
+               return {name: c.code, value: c.value, itemStyle: {areaColor: col}, emphasis: {itemStyle: {areaColor: col}}};
+             })};
+    if (z.center) s.center = z.center;
+    return {
+      tooltip: Object.assign(tooltipBase(), {trigger: "item", formatter: function (p) {
+        var c = by[p.name], name = c ? c.name : WORLD_NAMES[p.name];
+        if (!name) return "";
+        return "<b>" + esc(name) + "</b><br>" + (c ? "<b>" + fmt(c.value) + "</b> " + esc(c.value === 1 && spec.unit_one ? spec.unit_one : spec.unit) : "no " + esc(spec.unit));
+      }}),
+      series: [s]
     };
   }
 
   function option(spec, st, width) {
     var wide = width >= WIDE * (st.scale || 1) * 0.999;
-    var o = spec.kind === "lines" ? linesOption(spec, st, wide) : spec.kind === "points" ? pointsOption(spec, st) : barsOption(spec, st, wide);
+    var o = spec.kind === "lines" ? linesOption(spec, st, wide) : spec.kind === "points" ? pointsOption(spec, st)
+          : spec.kind === "heatmap" ? heatmapOption(spec, st, wide) : spec.kind === "map" ? mapOption(spec, st) : barsOption(spec, st, wide);
     o.animation = !(reduce || st.fixed);
     o.animationDuration = 350;
     o.textStyle = {fontFamily: tokens().sans};
@@ -220,19 +334,29 @@
   /* ── frame ────────────────────────────────────────────────────────────── */
 
   function keysHtml(spec, st) {
-    var toggles = spec.series.length > 1 && !st.fixed;
-    var out = spec.series.length > 1 || spec.show_key ? spec.series.map(function (s) {
+    var S = spec.series || [], showKey = spec.show_key === undefined ? S.length > 1 : spec.show_key;
+    var toggles = showKey && S.length > 1 && !st.fixed;
+    var plain = function (sw, text) { return '<span class="cdc-key">' + sw + esc(text) + "</span>"; };
+    var out = showKey ? S.map(function (s) {
       var sw = '<span class="cdc-sw" style="background-color:' + s.color + '"></span>';
       return toggles
         ? '<button type="button" class="cdc-key" data-k="' + esc(s.name) + '" aria-pressed="' + (st.on[s.name] !== false) + '">' + sw + esc(s.name) + "</button>"
-        : '<span class="cdc-key">' + sw + esc(s.name) + "</span>";
+        : plain(sw, s.name);
     }) : [];
     if ((spec.incomplete || []).length && spec.incomplete_label) {
-      out.push('<span class="cdc-key"><span class="cdc-sw cdc-sw--stripe" style="background-color:' + (spec.incomplete_color || spec.series[0].color) + '"></span>' + esc(spec.incomplete_label) + "</span>");
+      out.push(plain('<span class="cdc-sw cdc-sw--stripe" style="background-color:' + (spec.incomplete_color || S[0].color) + '"></span>', spec.incomplete_label));
     }
     if (spec.projection && spec.projection.key) {
-      out.push('<span class="cdc-key"><span class="cdc-sw cdc-sw--dash"></span>' + esc(spec.projection.key) + "</span>");
+      out.push(plain('<span class="cdc-sw cdc-sw--dash"' + (spec.projection.color ? ' style="border-color:' + spec.projection.color + '"' : "") + "></span>", spec.projection.key));
     }
+    if (spec.kind === "map") {
+      spec.bins.forEach(function (b) { out.push(plain('<span class="cdc-sw" style="background-color:' + b.color + '"></span>', b.label)); });
+      out.push(plain('<span class="cdc-sw cdc-sw--none"></span>', "none"));
+    }
+    if (spec.kind === "heatmap") {
+      out.push(plain('<span class="cdc-ramp" style="background-image:linear-gradient(90deg,' + spec.scale.join(",") + ')"></span>', "0 to " + fmt(spec.max) + (spec.unit || "")));
+    }
+    st.manyKeys = out.length > 4;
     return out.join("");
   }
 
@@ -256,15 +380,19 @@
     var tools = st.fixed ? "" :
       '<div class="cdc-tools"><div class="cdc-seg" role="group" aria-label="View">' +
       '<button type="button" data-v="chart" aria-pressed="true">Chart</button><button type="button" data-v="table" aria-pressed="false">Table</button></div>' +
+      (spec.kind === "map" ? '<div class="cdc-seg cdc-mapz" role="group" aria-label="Map zoom"><button type="button" data-z="in" aria-label="Zoom in">+</button>' +
+        '<button type="button" data-z="out" aria-label="Zoom out">−</button><button type="button" data-z="reset">Reset</button></div>' : "") +
       '<button type="button" class="cdc-btn cdc-zoom" aria-expanded="false"><span aria-hidden="true">⤢</span> <span class="cdc-zoom-t">Zoom to full</span></button></div>';
     var actions = st.fixed ? "" :
       '<div class="cdc-actions"><a class="cdc-act" href="' + esc(spec.png) + '" download>Download PNG</a>' +
       '<button type="button" class="cdc-act cdc-csv">Download CSV</button>' +
       '<button type="button" class="cdc-act cdc-link" aria-expanded="false">Link and citation</button></div>';
     var keys = keysHtml(spec, st);
+    if (spec.kind === "map" || spec.kind === "heatmap") fig.classList.add("cdc--" + spec.kind);
     fig.innerHTML =
       '<div class="cdc-head"><h3 class="cdc-title">' + esc(spec.title) + "</h3>" + (spec.subtitle ? '<p class="cdc-sub">' + esc(spec.subtitle) + "</p>" : "") + "</div>" +
-      '<div class="cdc-bar"><div class="cdc-keys">' + keys + "</div>" + tools + "</div>" +
+      (spec.insight ? '<p class="cdc-insight">' + esc(spec.insight) + "</p>" : "") +
+      '<div class="cdc-bar"><div class="cdc-keys' + (st.manyKeys ? " cdc-keys--many" : "") + '">' + keys + "</div>" + tools + "</div>" +
       '<div class="cdc-plot" role="img" aria-label="' + esc(spec.alt || spec.title) + '"></div>' +
       '<div class="cdc-table" hidden tabindex="0" role="region" aria-label="Data of the chart as a table"></div>' +
       (spec.note ? '<p class="cdc-note">' + esc(spec.note) + "</p>" : "") +
@@ -276,16 +404,24 @@
 
     st.keysEl.addEventListener("click", function (ev) {
       var b = ev.target.closest("button.cdc-key"); if (!b) return;
-      var k = b.getAttribute("data-k"), onCount = spec.series.filter(function (s) { return st.on[s.name] !== false; }).length;
+      var k = b.getAttribute("data-k"), onCount = visibleSeries(spec, st).length;
       if (st.on[k] !== false) { if (onCount > 1) st.on[k] = false; } else st.on[k] = true;
       st.keysEl.innerHTML = keysHtml(spec, st);
       var again = st.keysEl.querySelector('[data-k="' + (window.CSS && CSS.escape ? CSS.escape(k) : k) + '"]'); if (again) again.focus();
       draw(spec, st);
     });
-    fig.querySelector(".cdc-seg").addEventListener("click", function (ev) {
+    var mapz = fig.querySelector(".cdc-mapz");
+    if (mapz) mapz.addEventListener("click", function (ev) {
+      var b = ev.target.closest("button"); if (!b || !st.chart) return;
+      var z = mapView(st), how = b.getAttribute("data-z");
+      if (how === "reset") { z.zoom = 1; z.center = null; } else z.zoom = Math.max(1, Math.min(12, z.zoom * (how === "in" ? 1.6 : 1 / 1.6)));
+      if (z.zoom === 1) z.center = null;
+      st.chart.setOption(option(spec, st, st.plot.clientWidth), true);
+    });
+    fig.querySelector(".cdc-seg:not(.cdc-mapz)").addEventListener("click", function (ev) {
       var b = ev.target.closest("button"); if (!b) return;
       st.view = b.getAttribute("data-v");
-      fig.querySelectorAll(".cdc-seg button").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+      fig.querySelectorAll(".cdc-seg:not(.cdc-mapz) button").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
       st.plot.hidden = st.view !== "chart"; st.tableEl.hidden = st.view !== "table";
       if (st.view === "table" && !st.tableEl.firstChild) st.tableEl.innerHTML = tableHtml(spec);
       if (st.view === "chart") draw(spec, st);
@@ -350,8 +486,18 @@
 
   function draw(spec, st) {
     if (!window.echarts || st.view === "table" || !st.near) return;
+    if (spec.kind === "map") registerWorld();
     if (!st.chart) {
       st.chart = echarts.init(st.plot, null, {renderer: "canvas"});
+      if (spec.kind === "map" && spec.selectable) {
+        // a click on a country with a value is announced to the page (the directory filters its table by it)
+        var names = {}; spec.countries.forEach(function (c) { names[c.code] = c; });
+        st.chart.on("click", function (p) {
+          var c = names[p.name]; if (!c) return;
+          if (st.full) zoom(st, false);
+          st.fig.dispatchEvent(new CustomEvent("cdc:select", {bubbles: true, detail: {code: c.code, name: c.name, value: c.value}}));
+        });
+      }
       if (window.ResizeObserver && !st.fixed) {
         new ResizeObserver(function () {
           if (!st.chart || st.plot.hidden) return;
@@ -363,7 +509,8 @@
     }
     var w = st.plot.clientWidth;
     st.wasWide = w >= WIDE;
-    st.chart.setOption(option(spec, st, w), true);
+    var o = option(spec, st, w);          // reads the map view before the old option goes
+    st.chart.setOption(o, true);
   }
 
   function failed(st) {
@@ -379,7 +526,10 @@
     try { spec = JSON.parse(holder.textContent); } catch (e) { return; }
     var st = {spec: spec, on: {}, view: "chart", near: false, fixed: false, scale: 1};
     build(fig, spec, st);
-    var start = function () { st.near = true; loadEcharts().then(function () { draw(spec, st); }, function () { failed(st); }); };
+    var start = function () {
+      st.near = true;
+      Promise.all([loadEcharts(), spec.kind === "map" ? loadWorld() : null]).then(function () { draw(spec, st); }, function () { failed(st); });
+    };
     if (window.IntersectionObserver) {
       var io = new IntersectionObserver(function (es) {
         if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); start(); }
@@ -425,6 +575,7 @@
                  new Promise(function (res) { if (logo.complete) res(); else { logo.onload = res; logo.onerror = res; } })];
     return Promise.all(ready).then(function () {
       return new Promise(function (resolve) {
+        if (spec.kind === "map") { WORLD = WORLD || window.CD_CHART_WORLD; registerWorld(); }
         st.chart = echarts.init(st.plot, null, {renderer: "canvas"});
         st.chart.on("finished", function () { resolve(measure(st)); });
         st.chart.setOption(option(spec, st, st.plot.clientWidth), true);

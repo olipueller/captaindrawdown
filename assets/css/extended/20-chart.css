@@ -20,6 +20,12 @@ figure.cdc button.cdc-key[aria-pressed="false"] .cdc-sw { opacity: .25; }
 figure.cdc .cdc-sw { width: 10px; height: 10px; border-radius: 2px; flex: none; }
 figure.cdc .cdc-sw--stripe { background-image: repeating-linear-gradient(45deg, color-mix(in srgb, var(--surface-1) 80%, transparent) 0 2px, transparent 2px 5px); }
 figure.cdc .cdc-sw--dash { background: transparent; border: 1.5px dashed var(--petrol); }
+figure.cdc .cdc-sw--none { background: var(--surface-2); border: 1px solid var(--line); }
+figure.cdc .cdc-ramp { width: 72px; height: 10px; border-radius: 2px; flex: none; }
+figure.cdc .cdc-insight { font: 600 15px/1.4 var(--font-sans); color: var(--ink); margin: 0; max-width: 78ch; }
+figure.cdc .cdc-mapz button { min-width: 30px; color: var(--ink); }
+figure.cdc .cdc-mapz button + button { border-left: 1px solid var(--line); }
+figure.cdc.cdc--map .cdc-plot { height: 430px; }
 figure.cdc .cdc-tools { display: flex; gap: 8px; align-items: center; margin-left: auto; }
 figure.cdc .cdc-seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; flex: none; }
 figure.cdc .cdc-seg button { font: 500 12px/1 var(--font-sans); padding: 7px 10px; border: 0; background: var(--surface-1); color: var(--ink-muted); cursor: pointer; }
@@ -67,6 +73,7 @@ figure.cdc.cdc--static .cdc-title { font-size: 23px; }
 figure.cdc.cdc--static .cdc-sub { font-size: 14px; }
 figure.cdc.cdc--static .cdc-logo { width: 92px; }
 figure.cdc.cdc--static .cdc-src { font-size: 12px; }
+figure.cdc.cdc--static .cdc-insight { font-size: 16px; }
 figure.cdc.cdc--wide .cdc-note, figure.cdc.cdc--square .cdc-note { display: none; }
 
 @media (max-width: 600px) {
@@ -76,7 +83,18 @@ figure.cdc.cdc--wide .cdc-note, figure.cdc.cdc--square .cdc-note { display: none
   figure.cdc:not(.cdc--static) .cdc-key { font-size: 11.5px; padding: 4px 8px 4px 6px; }
   figure.cdc:not(.cdc--static) .cdc-zoom-t { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   figure.cdc:not(.cdc--static) .cdc-logo { width: 68px; }
+  /* many keys on a phone: one row that scrolls sideways instead of four rows above the plot */
+  figure.cdc:not(.cdc--static) .cdc-keys--many { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; max-width: 100%; padding-right: 24px;
+    -webkit-mask-image: linear-gradient(90deg, black calc(100% - 28px), transparent); mask-image: linear-gradient(90deg, black calc(100% - 28px), transparent); }
+  figure.cdc:not(.cdc--static) .cdc-keys--many::-webkit-scrollbar { display: none; }
+  figure.cdc:not(.cdc--static) .cdc-keys--many .cdc-key { flex: none; }
+  figure.cdc:not(.cdc--static):not(.cdc--full).cdc--map .cdc-plot { height: 250px; }
+  /* the page's "to top" button would sit on the source line and the logo of a chart */
+  body:has(figure.cdc) .top-link { display: none; }
 }
+body.cdc-full-open .top-link { display: none; }
 @media (prefers-reduced-motion: no-preference) {
   figure.cdc .cdc-key, figure.cdc .cdc-btn { transition: border-color .15s, background-color .15s; }
 }
+/* interactive charts inside the chart grid of the directory page */
+.cd-chartgrid > figure.cdc { margin: 0; }

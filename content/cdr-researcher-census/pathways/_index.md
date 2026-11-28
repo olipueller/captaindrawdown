@@ -51,7 +51,7 @@ The strongest evidence on the removal that a work itself reports. Works that do 
 
 OpenAlex records the funders a work acknowledges, without amounts. Of the core works since 2021, 52 % name a funder. The chart shows, per pathway, the share of those works that name at least one funder from each region.
 
-![Regions of the funders by pathway](/charts/pathways/all-funder-regions.png)
+{{< chart "pathways/all-funder-regions" >}}
 
 | Pathway | Funded works | EU and member states | United States | China | United Kingdom | Other |
 |---|---:|---:|---:|---:|---:|---:|

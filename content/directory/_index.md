@@ -14,9 +14,21 @@ wide: true
 
 <p class="cd-links">Release 2026-12, data as of 2026-11-28 · <a href="#all-companies">Jump to the table</a> · <a href="/data/companies/">Data page, CSV, JSON, API</a> · <a href="/directory/history/">History</a> · <a href="/directory/closed/">Closed companies</a></p>
 
-<div class="cd-chartgrid"><figure class="cd-chart"><img src="/charts/directory-companies-by-pathway.png" alt="Companies by primary pathway" loading="lazy"><figcaption>Published companies by primary pathway.</figcaption></figure><figure class="cd-chart"><img src="/charts/directory-companies-by-country.png" alt="Companies by country" loading="lazy"><figcaption>The countries with the most published companies.</figcaption></figure><figure class="cd-chart"><img src="/charts/directory-size-by-pathway.png" alt="Company sizes by pathway" loading="lazy"><figcaption>EU SME size classes (micro under 10, small 10 to 49, medium 50 to 249, large 250 and more) from LinkedIn size bands.</figcaption></figure><figure class="cd-chart"><img src="/charts/directory-liveliness-by-pathway.png" alt="Status by pathway" loading="lazy"><figcaption>Liveliness tiers per pathway.</figcaption></figure><figure class="cd-chart"><img src="/charts/directory-size-liveliness-violin.png" alt="Headcount and liveliness per pathway" loading="lazy"><figcaption>Pure-play companies as anonymous dots: headcount on a log scale, colour = liveliness tier.</figcaption></figure></div>
+<div class="cd-chartgrid cd-chartgrid--live">
 
-<figure class="cd-chart cd-chart--map"><div class="cd-map" id="cd-map" data-rows="company-table"><div class="cd-map-tip" id="cd-map-tip" hidden></div></div><figcaption>Companies per country; click a country to filter the table.</figcaption></figure>
+{{< chart "directory-companies-by-pathway" >}}
+
+{{< chart "directory-companies-by-country" >}}
+
+{{< chart "directory-size-by-pathway" >}}
+
+{{< chart "directory-liveliness-by-pathway" >}}
+
+<figure class="cd-chart"><img src="/charts/directory-size-liveliness-violin.png" alt="Headcount and liveliness per pathway" loading="lazy"><figcaption>Pure-play companies as anonymous dots: headcount on a log scale, colour = liveliness tier.</figcaption></figure></div>
+
+{{< chart "directory-companies-world" >}}
+
+<p class="cd-legend">Click a country on the map to filter the table.</p>
 
 <h2 id="all-companies">700 suppliers and 293 enabling companies</h2>
 
