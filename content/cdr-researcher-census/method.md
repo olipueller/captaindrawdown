@@ -49,7 +49,7 @@ Articles, reviews, preprints, theses, book chapters, reports and conference pape
 
 ## Who is a researcher
 
-Every author of a counted work, in the year of that work; a preprint and its journal version count in the year of the published version. Author records that belong to the same person count once, and organisations that appear as authors are left out. The pathway pages, the flow charts on the [history page](/directory/history/) and the chart of active researchers on the [census page](/cdr-researcher-census/) all use this one count.
+Every author of a counted work, in the year of that work; a preprint and its journal version count in the year of the published version. Author records that belong to the same person count once. Records that OpenAlex has deleted and organisations that appear as authors are left out. The pathway pages, the flow charts on the [history page](/directory/history/) and the chart of active researchers on the [census page](/cdr-researcher-census/) all use this one count.
 
 ## What is read out of each abstract
 

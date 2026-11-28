@@ -1,14 +1,14 @@
 ---
 title: "Research on BECCS"
-description: "1,376 scientific works on bioenergy with CO2 capture and storage since 2010, by 3,427 researchers: growth per year, kind of work, evidence and funders."
+description: "1,376 scientific works on bioenergy with CO2 capture and storage since 2010, by 3,426 researchers: growth per year, kind of work, evidence and funders."
 url: "/cdr-researcher-census/pathways/beccs/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--beccs" aria-hidden="true"></span>BECCS</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **1,376 scientific works** on bioenergy with CO2 capture and storage published since 2010, written by **3,427 researchers**. A work counts when BECCS is its subject, judged from title and abstract ([method](/cdr-researcher-census/method/)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<span class="cd-pwchip"><span class="cd-pw cd-pw--beccs" aria-hidden="true"></span>BECCS</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **1,376 scientific works** on bioenergy with CO2 capture and storage published since 2010, written by **3,426 researchers**. A work counts when BECCS is its subject, judged from title and abstract ([method](/cdr-researcher-census/method/)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
 
 - **174** works in 2025, **108** in 2020 (factor ×1.6)
 - **178** works in 2026 up to 28 Nov
-- **694** researchers publishing in 2025, **525** of them with their first work in the field
+- **693** researchers publishing in 2025, **525** of them with their first work in the field
 
 ## Works per year
 
@@ -18,7 +18,7 @@ url: "/cdr-researcher-census/pathways/beccs/"
 
 ## Researchers
 
-694 researchers published on BECCS in 2025; 525 of them had not published in the field before. In 2020 it was 421 researchers.
+693 researchers published on BECCS in 2025; 525 of them had not published in the field before. In 2020 it was 421 researchers.
 
 ![Researchers publishing per year on BECCS](/charts/pathways/beccs-researchers-per-year.png)
 

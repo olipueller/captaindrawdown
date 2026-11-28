@@ -1,14 +1,14 @@
 ---
 title: "Research on enhanced rock weathering"
-description: "752 scientific works on spreading rock on land to remove CO2 since 2010, by 2,226 researchers: growth per year, kind of work, evidence and funders."
+description: "752 scientific works on spreading rock on land to remove CO2 since 2010, by 2,225 researchers: growth per year, kind of work, evidence and funders."
 url: "/cdr-researcher-census/pathways/enhanced-weathering/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--enhanced-weathering" aria-hidden="true"></span>Enhanced weathering</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **752 scientific works** on spreading rock on land to remove CO2 published since 2010, written by **2,226 researchers**. A work counts when enhanced rock weathering is its subject, judged from title and abstract ([method](/cdr-researcher-census/method/)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<span class="cd-pwchip"><span class="cd-pw cd-pw--enhanced-weathering" aria-hidden="true"></span>Enhanced weathering</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **752 scientific works** on spreading rock on land to remove CO2 published since 2010, written by **2,225 researchers**. A work counts when enhanced rock weathering is its subject, judged from title and abstract ([method](/cdr-researcher-census/method/)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
 
 - **166** works in 2025, **18** in 2020 (factor ×9.2)
 - **215** works in 2026 up to 28 Nov
-- **709** researchers publishing in 2025, **480** of them with their first work in the field
+- **708** researchers publishing in 2025, **480** of them with their first work in the field
 
 ## Works per year
 
@@ -18,7 +18,7 @@ url: "/cdr-researcher-census/pathways/enhanced-weathering/"
 
 ## Researchers
 
-709 researchers published on enhanced rock weathering in 2025; 480 of them had not published in the field before. In 2020 it was 73 researchers.
+708 researchers published on enhanced rock weathering in 2025; 480 of them had not published in the field before. In 2020 it was 73 researchers.
 
 ![Researchers publishing per year on enhanced rock weathering](/charts/pathways/enhanced-weathering-researchers-per-year.png)
 

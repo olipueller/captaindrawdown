@@ -1,14 +1,14 @@
 ---
 title: "Research on carbon mineralisation"
-description: "675 scientific works on binding CO2 in rock, tailings, slag and concrete since 2010, by 2,322 researchers: growth per year, kind of work, evidence and funders."
+description: "675 scientific works on binding CO2 in rock, tailings, slag and concrete since 2010, by 2,321 researchers: growth per year, kind of work, evidence and funders."
 url: "/cdr-researcher-census/pathways/mineralization/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--mineralization" aria-hidden="true"></span>Mineralisation</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **675 scientific works** on binding CO2 in rock, tailings, slag and concrete published since 2010, written by **2,322 researchers**. A work counts when carbon mineralisation is its subject, judged from title and abstract ([method](/cdr-researcher-census/method/)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<span class="cd-pwchip"><span class="cd-pw cd-pw--mineralization" aria-hidden="true"></span>Mineralisation</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **675 scientific works** on binding CO2 in rock, tailings, slag and concrete published since 2010, written by **2,321 researchers**. A work counts when carbon mineralisation is its subject, judged from title and abstract ([method](/cdr-researcher-census/method/)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
 
 - **107** works in 2025, **16** in 2020 (factor ×6.7)
 - **182** works in 2026 up to 28 Nov
-- **454** researchers publishing in 2025, **374** of them with their first work in the field
+- **453** researchers publishing in 2025, **374** of them with their first work in the field
 
 ## Works per year
 
@@ -18,7 +18,7 @@ url: "/cdr-researcher-census/pathways/mineralization/"
 
 ## Researchers
 
-454 researchers published on carbon mineralisation in 2025; 374 of them had not published in the field before. In 2020 it was 57 researchers.
+453 researchers published on carbon mineralisation in 2025; 374 of them had not published in the field before. In 2020 it was 57 researchers.
 
 ![Researchers publishing per year on carbon mineralisation](/charts/pathways/mineralization-researchers-per-year.png)
 
