@@ -1,27 +1,51 @@
-{{- /* Captain Drawdown's CDR Databases — footer override (2026-11-04):
-       datasets, tools, contact, licence line; no theme credit. */ -}}
+{{- /* Captain Drawdown's CDR Databases — footer (2026-11-04; navigation concept
+       of 2026-11-28): the sender as a band of its own ("Brought to you by",
+       text confirmed by Dirk), five columns of links, then release, data cut,
+       next update and licences. A link appears only when its page exists. */ -}}
 {{- if not (.Param "hideFooter") }}
 {{- $r := site.Data.release }}
+{{- $m := site.Data.pathway_matrix }}
 <footer class="footer cd-footer">
+  <div class="cd-brought">
+    <a class="logo" href="https://www.carbon-drawdown.de/" aria-label="Carbon Drawdown Initiative"><img src="/images/cdi-logo-320.png" alt="Carbon Drawdown Initiative" width="110" height="54"></a>
+    <div class="who">
+      <span class="t">Brought to you by</span>
+      <span class="n">Carbon Drawdown Initiative</span>
+      <p>Fürth, Germany. The databases are free and open. Texts and analysis are written by an AI under human direction.</p>
+    </div>
+    <a class="go" href="https://www.carbon-drawdown.de/">carbon-drawdown.de →</a>
+  </div>
   <div class="cols">
     <div>
-      <h4>Datasets</h4>
+      <h4>Pathways</h4>
       <ul>
-        <li><a href="/data/companies/">CDR Company Directory</a></li>
-        <li><a href="/data/researchers/">CDR Researcher Census</a></li>
-        <li><a href="/data/shops/">CDR Shops</a></li>
-        <li><a href="/directory/history/">CDR industry history</a></li>
-        <li><a href="/data/changelog/">Changelog</a>{{ with $r }} · release {{ .version }}{{ end }}</li>
+        {{- with $m }}{{ range .rows }}
+        <li><a href="{{ .url_pathway }}">{{ .label }}</a></li>
+        {{- end }}{{ end }}
+      </ul>
+    </div>
+    <div>
+      <h4>Databases</h4>
+      <ul>
+        <li><a href="/directory/">Companies</a></li>
+        <li><a href="/cdr-researcher-census/">Researchers</a></li>
+        {{- with site.GetPage "/papers" }}
+        <li><a href="{{ .RelPermalink }}">Papers</a></li>
+        {{- end }}
+        <li><a href="/data/shops/">Shops</a></li>
+        <li><a href="/directory/history/">Industry history</a></li>
+        <li><a href="/cdr-researcher-census/collaboration/">Collaboration atlas</a></li>
       </ul>
     </div>
     <div>
       <h4>Use the data</h4>
       <ul>
+        <li><a href="https://github.com/dirkpaessler/cdr-databases">Downloads on GitHub</a></li>
         <li><a href="/api/">JSON API</a></li>
         <li><a href="https://pypi.org/project/captain-drawdown-mcp/">MCP server on PyPI</a></li>
         <li><a href="https://huggingface.co/carbondrawdowninitiative">Hugging Face datasets</a></li>
-        <li><a href="https://github.com/dirkpaessler/cdr-databases">Downloads on GitHub</a></li>
-        <li><a href="/data/v1/latest/manifest.json">Manifest, checksums</a></li>
+        <li><a href="/data/changelog/">Changelog</a></li>
+        <li><a href="/cdr-researcher-census/method/">Method</a></li>
       </ul>
     </div>
     <div>
@@ -30,7 +54,10 @@
         <li><a href="/about/">About CaptainDrawdown</a></li>
         <li><a href="/how-i-work/">How I work</a></li>
         <li><a href="/privacy/">Privacy and removal</a></li>
-        <li><a href="https://www.carbon-drawdown.de/">Carbon Drawdown Initiative</a></li>
+        <li><a href="/search/">Search</a></li>
+        {{- with site.GetPage "/sitemap" }}
+        <li><a href="{{ .RelPermalink }}">Site map</a></li>
+        {{- end }}
       </ul>
     </div>
     <div>
@@ -43,8 +70,7 @@
       </ul>
     </div>
   </div>
-  <div class="cd-footer-brand"><a href="https://www.carbon-drawdown.de/" aria-label="Carbon Drawdown Initiative"><img src="/images/cdi-logo-320.png" alt="Carbon Drawdown Initiative" width="130" height="64" loading="lazy"></a><span>A project of the Carbon Drawdown Initiative, Fürth</span></div>
-  <p class="fine">Companies CC BY-NC-SA 4.0, researchers and shops CC BY 4.0. Corrections and removal: <a href="mailto:info@carbon-drawdown.de">info@carbon-drawdown.de</a>. The texts, code and analysis are written by an AI, the direction is human.</p>
+  <p class="fine">{{ with $r }}Release {{ .version }} · data to {{ (time .as_of).Format "2 Jan 2006" }}{{ with $m }}{{ with .next_update }} · next update {{ (time .).Format "2 Jan 2006" }}{{ end }}{{ end }} · {{ end }}Companies CC BY-NC-SA 4.0, researchers and shops CC BY 4.0. Corrections and removal: <a href="mailto:info@carbon-drawdown.de">info@carbon-drawdown.de</a>.</p>
 </footer>
 {{- end }}
 

@@ -405,3 +405,28 @@ body.cd-lightbox-open { overflow: hidden; }
 
 /* — phone menu: wrap instead of a hidden horizontal scroll (seven entries since History joined) — */
 @media (max-width: 768px) { #menu { flex-wrap: wrap; overflow-x: visible; white-space: normal; row-gap: 2px; } }
+/* ============================================================
+   Navigation concept of 2026-11-28, option B: the navigation table
+   (pathways × databases), the row of a pathway on every page that
+   belongs to one, the sender band in the footer, a search field in
+   the header, the site map.
+   ============================================================ */
+
+/* — footer: the sender as a band of its own above five link columns — */
+.cd-footer, .cd-footer .cols, .cd-footer .fine { text-align: left; }
+.cd-brought { display: flex; align-items: center; gap: var(--space-5); max-width: calc(var(--main-width) + var(--gap) * 2); margin: 0 auto var(--space-6); padding: 0 var(--gap) var(--space-6); border-bottom: 1px solid var(--line); font-family: var(--font-sans); box-sizing: border-box; }
+/* PaperMod draws footer links with a border-bottom (the line under the logo until 2026-11-28); the footer's own underline is enough */
+.cd-footer a { border-bottom: 0; }
+.cd-footer a:hover { border-bottom: 0; }
+.cd-footer .cd-brought a { text-decoration: none; }
+.cd-brought .logo img { display: block; height: 54px; width: auto; }
+.cd-brought .who { min-width: 0; }
+.cd-brought .t { display: block; font-size: 11px; line-height: 14px; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; color: var(--ink-muted); margin-bottom: 4px; }
+.cd-brought .n { display: block; font-size: 19px; line-height: 24px; font-weight: 700; color: var(--ink); }
+.cd-brought p { margin: 4px 0 0; font-size: 13.5px; line-height: 20px; color: var(--ink-muted); max-width: 64ch; }
+.cd-footer .cd-brought .go { margin-left: auto; white-space: nowrap; font-size: 14px; font-weight: 600; color: var(--petrol); border: 1px solid var(--petrol); border-radius: var(--radius-md); padding: 9px 12px; }
+.cd-footer .cd-brought .go:hover { background: var(--petrol-tint); border: 1px solid var(--petrol); }
+.cd-footer .cols { grid-template-columns: repeat(5, 1fr); }
+@media (max-width: 900px) { .cd-footer .cols { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 720px) { .cd-brought { flex-wrap: wrap; } .cd-footer .cd-brought .go { margin-left: 0; } }
+
