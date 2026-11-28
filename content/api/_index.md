@@ -4,7 +4,7 @@ description: "Read-only JSON API for the Captain Drawdown datasets: companies, r
 url: "/api/"
 ---
 
-Read-only JSON, served as static files: no key, no sign-up. Every response carries `version`, `as_of`, `license` and `cite_as`. Current release **2026-11.6** (2026-11-28), 1,079 files.
+Read-only JSON, served as static files: no key, no sign-up. Every response carries `version`, `as_of`, `license` and `cite_as`. Current release **2026-12** (2026-11-28), 1,079 files.
 
 | Endpoint | What you get |
 |---|---|
@@ -13,7 +13,7 @@ Read-only JSON, served as static files: no key, no sign-up. Every response carri
 | [`/api/v1/companies.json`](/api/v1/companies.json) | all 1,062 published companies |
 | `/api/v1/companies/{slug}.json` | one company, e.g. [`climeworks`](/api/v1/companies/climeworks.json) |
 | [`/api/v1/countries.json`](/api/v1/countries.json) · [`/api/v1/pathways.json`](/api/v1/pathways.json) | companies per country and per pathway |
-| [`/api/v1/researchers/by-country.json`](/api/v1/researchers/by-country.json) · [`by-pathway.json`](/api/v1/researchers/by-pathway.json) | listed researchers with the calibrated estimate |
+| [`/api/v1/researchers/by-country.json`](/api/v1/researchers/by-country.json) · [`by-pathway.json`](/api/v1/researchers/by-pathway.json) | listed researchers per country and per pathway |
 | `/api/v1/researchers/top/{pathway}.json` | top 100 worldwide and top 50 in Europe, e.g. [`enhanced-weathering`](/api/v1/researchers/top/enhanced-weathering.json) |
 | [`/api/v1/shops.json`](/api/v1/shops.json) | shops with prices |
 | [`/api/v1/openapi.json`](/api/v1/openapi.json) | OpenAPI 3.0 description |

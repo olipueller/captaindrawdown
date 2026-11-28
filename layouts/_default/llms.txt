@@ -10,7 +10,7 @@
 ## Data (start here for numbers)
 {{- with site.Data.release }}
 
-- [Captain Drawdown Data](/data/) — release {{ .version }}, data as of {{ .as_of }}: {{ lang.FormatNumber 0 .headline.companies.published }} published CDR companies ({{ lang.FormatNumber 0 .headline.companies.active_total }} active in the database), {{ lang.FormatNumber 0 .headline.researchers.total }} researchers with CDR papers since 2021 (calibrated estimate {{ lang.FormatNumber 0 .headline.researchers.calibrated_estimate }}), {{ .headline.shops.count }} shops.
+- [Captain Drawdown Data](/data/) — release {{ .version }}, data as of {{ .as_of }}: {{ lang.FormatNumber 0 .headline.companies.published }} published CDR companies ({{ lang.FormatNumber 0 .headline.companies.active_total }} active in the database), {{ lang.FormatNumber 0 .headline.researchers.total }} researchers with CDR papers since 2021, {{ .headline.shops.count }} shops.
 {{- end }}
 - [Release manifest](/data/v1/latest/manifest.json) — the map for agents: every file of the newest release with description, row count, size, licence and SHA-256. Pick the file that answers the question, fetch it, quote its version. The aggregate files are small (researchers per country, per pathway, the top-100 lists, shops); companies.csv is the large one (about 700 KB).
 - Always current: /data/v1/latest/ and the API serve the newest release at a fixed address; pin /data/v1/<version>/ only for a result that must not change, and cite its DOI.
