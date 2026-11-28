@@ -11,6 +11,7 @@ lastmod: "2026-11-15"
 company_url: "https://www.aspiradac.com/"
 company_linkedin: "https://www.linkedin.com/company/aspiradac/"
 company_country: "Australia"
+aliases: ["/directory/aspiradac/"]
 ---
 
 

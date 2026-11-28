@@ -1,13 +1,58 @@
 {{- define "main" }}
+{{- /* Not found (navigation concept 2026-11-28): 13.6 % of the visits of November 2026 ended here.
+       The page offers the search, prefilled with the words of the address that failed, and the
+       navigation table. extend_head.html records the failed address for the usage report. */}}
 <div class="cd-404">
   <p class="cd-eyebrow">404</p>
   <h1>Nothing at this address</h1>
-  <p class="cd-lead">The page moved, or the address has a typo. Everything on this site is one of three datasets or a note about them.</p>
+  <p class="cd-lead">The page moved or was withdrawn, or the address has a typo. Search for it, or pick a pathway and a database in the table.</p>
+  <p class="cd-404-hint" id="cd-404-hint" hidden></p>
+  <form class="cd-404-search" action="{{ "search/" | absLangURL }}" method="get" role="search">
+    <input type="search" name="q" id="cd-404-q" placeholder="Company, researcher, pathway, country…" aria-label="Search the site" autocomplete="off">
+    <button type="submit">Search</button>
+  </form>
+  {{ partial "pathway-matrix.html" . }}
   <ul class="cd-404-links">
     <li><a href="/directory/">CDR Company Directory</a>: all published companies, searchable</li>
-    <li><a href="/cdr-researcher-census/">CDR Researcher Census</a>: pathways, countries, top lists</li>
+    <li><a href="/cdr-researcher-census/">CDR Researcher Census</a>: countries, sectors, top lists, lookup</li>
     <li><a href="/data/">Data, API, MCP</a>: downloads and documentation</li>
-    <li><a href="/search/">Search</a> every page</li>
+    <li><a href="/posts/">CDR Week and notes</a></li>
+    {{- with site.GetPage "/sitemap" }}
+    <li><a href="{{ .RelPermalink }}">Site map</a>: every part of the site on one page</li>
+    {{- end }}
   </ul>
 </div>
+<script>
+(function () {
+  var path = location.pathname.replace(/\/+$/, '');
+  // the last part of the address that failed, as words: /directory/some-company/ -> "some company"
+  var q = document.getElementById('cd-404-q');
+  var parts = path.split('/').filter(Boolean);
+  var last = parts.length ? decodeURIComponent(parts[parts.length - 1]).replace(/\.html?$/, '').replace(/^\d{4}-\d{2}-\d{2}-/, '').replace(/-a?\d{6,}$/, '').replace(/[-_]+/g, ' ').trim() : '';
+  if (q && last && last !== '404') { q.value = last; }
+  // what kind of page was asked for
+  var hint = document.getElementById('cd-404-hint');
+  if (hint && path.indexOf('/cdr-researcher-census/researchers/') === 0) {
+    hint.innerHTML = 'Profile pages exist for the researchers in the current top lists; this one is no longer among them. Try the <a href="/cdr-researcher-census/lookup/">researcher lookup</a>.';
+    hint.hidden = false;
+  } else if (hint && path.indexOf('/directory/') === 0) {
+    hint.innerHTML = 'This company is not, or no longer, in the published directory. The <a href="/directory/">directory</a> has a search over all published companies.';
+    hint.hidden = false;
+  }
+  // Old forms of addresses that still circulate: posts with the date in front of the slug, a page below
+  // a company page, capital letters. Go there only when the page answers.
+  var tries = [], m;
+  if ((m = path.match(/^\/posts\/\d{4}-\d{2}-\d{2}-(.+)$/))) { tries.push('/posts/' + m[1] + '/'); }
+  if ((m = path.match(/^(\/directory\/[^\/]+)\/[^\/]+$/))) { tries.push(m[1] + '/'); }
+  if (path !== path.toLowerCase()) { tries.push(path.toLowerCase() + '/'); }
+  function probe(i) {
+    if (i >= tries.length || !window.fetch) { return; }
+    fetch(tries[i], { method: 'HEAD' }).then(function (r) {
+      if (r.ok) { setTimeout(function () { location.replace(tries[i]); }, 600); }   // leave time to record the miss
+      else { probe(i + 1); }
+    }).catch(function () { probe(i + 1); });
+  }
+  probe(0);
+})();
+</script>
 {{- end }}

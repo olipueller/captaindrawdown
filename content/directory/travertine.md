@@ -11,6 +11,7 @@ lastmod: "2026-10-06"
 company_url: "https://travertinetech.com/"
 company_linkedin: "https://www.linkedin.com/company/travertine/"
 company_country: "United States"
+aliases: ["/directory/travertine-technologies/"]
 ---
 
 

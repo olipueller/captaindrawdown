@@ -11,6 +11,7 @@ lastmod: "2026-11-18"
 company_url: "https://www.stockholmexergi.se/en/"
 company_linkedin: "https://www.linkedin.com/company/stockholm-exergi/"
 company_country: "Sweden"
+aliases: ["/directory/exergi/"]
 ---
 
 

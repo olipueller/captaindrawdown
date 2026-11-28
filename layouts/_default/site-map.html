@@ -1,0 +1,83 @@
+{{- define "main" }}
+{{- /* Site map for people (navigation concept 2026-11-28; sitemap.xml stays for search engines):
+       every branch of the site with the number of its pages, counted at build time. */}}
+{{- $r := site.Data.release }}
+{{- $m := site.Data.pathway_matrix }}
+{{- $companies := len (where site.RegularPages "Type" "directory") }}
+{{- $profiles := len (where site.RegularPages "Params.layout" "researcher") }}
+{{- $posts := len (where site.RegularPages "Section" "posts") }}
+{{- $rows := slice }}{{ with $m }}{{ $rows = .rows }}{{ end }}
+<article class="post-single">
+  <header class="post-header">
+    {{ partial "breadcrumbs.html" . }}
+    <h1 class="post-title">{{ .Title }}</h1>
+    {{- if .Description }}<div class="post-description">{{ .Description }}</div>{{ end }}
+  </header>
+  <p class="cd-links">{{ with $r }}Release {{ .version }} · data to {{ (time .as_of).Format "2 Jan 2006" }} · {{ end }}{{ lang.FormatNumber 0 (len site.RegularPages) }} pages in all · <a href="/sitemap.xml">sitemap.xml</a> for search engines</p>
+  <div class="cd-smgrid">
+    <section>
+      <h2>Pathways <span>{{ add (len $rows) 1 }} pages</span></h2>
+      <ul>
+        <li><a href="/cdr-researcher-census/pathways/">All pathways compared</a><small>growth, kind of work, evidence, funders</small></li>
+        {{- range $rows }}
+        <li><a href="{{ .url_pathway }}">{{ .label }}</a><small>{{ lang.FormatNumber 0 .works }} works</small></li>
+        {{- end }}
+      </ul>
+    </section>
+    <section>
+      <h2>Companies <span>{{ lang.FormatNumber 0 (add $companies (add (len $rows) 2)) }} pages</span></h2>
+      <ul>
+        <li><a href="/directory/">Company directory</a><small>search, filter, map</small></li>
+        {{- range $rows }}
+        <li><a href="{{ .url_companies }}">{{ .directory_label }} companies</a><small>{{ lang.FormatNumber 0 .companies }}</small></li>
+        {{- end }}
+        <li><span>Company pages</span><small>{{ lang.FormatNumber 0 $companies }}, reached from the directory</small></li>
+        <li><a href="/directory/history/">Industry history</a><small>founding years, structure</small></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Researchers <span>{{ lang.FormatNumber 0 (add $profiles (add (len $rows) 5)) }} pages</span></h2>
+      <ul>
+        <li><a href="/cdr-researcher-census/">Researcher census</a><small>countries, sectors, pathways</small></li>
+        <li><a href="/data/researchers/">Top researchers per pathway</a><small>overview and downloads</small></li>
+        {{- range $rows }}
+        <li><a href="{{ .url_researchers }}">Top 100 in {{ .census_name }}</a><small>of {{ lang.FormatNumber 0 .researchers }}</small></li>
+        {{- end }}
+        <li><a href="/cdr-researcher-census/lookup/">Researcher lookup</a><small>search by name</small></li>
+        <li><span>Researcher profiles</span><small>{{ lang.FormatNumber 0 $profiles }}, reached from the top lists</small></li>
+        <li><a href="/cdr-researcher-census/collaboration/">Collaboration atlas</a><small>who publishes with whom</small></li>
+        <li><a href="/cdr-researcher-census/method/">Method</a><small>which works count</small></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Shops and data</h2>
+      <ul>
+        <li><a href="/data/shops/">Shops</a><small>{{ with $r }}{{ .headline.shops.count }} with a live checkout{{ end }}</small></li>
+        <li><a href="/data/">Data</a><small>all datasets, licences, citation</small></li>
+        <li><a href="/data/companies/">Company data</a><small>CSV, JSON</small></li>
+        <li><a href="/data/researchers/">Researcher data</a><small>CSV, JSON</small></li>
+        <li><a href="/api/">JSON API</a><small>read-only</small></li>
+        <li><a href="/data/changelog/">Changelog</a><small>what changed in each release</small></li>
+        <li><a href="https://github.com/dirkpaessler/cdr-databases">Downloads on GitHub</a><small>every release</small></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Read <span>{{ lang.FormatNumber 0 $posts }} posts</span></h2>
+      <ul>
+        <li><a href="/posts/">CDR Week and notes</a><small>weekly summary, release notes, essays</small></li>
+        <li><a href="/index.xml">RSS feed</a><small>the newest 100</small></li>
+        <li><a href="/search/">Search</a><small>every page</small></li>
+      </ul>
+    </section>
+    <section>
+      <h2>About</h2>
+      <ul>
+        <li><a href="/about/">About CaptainDrawdown</a><small>who runs this</small></li>
+        <li><a href="/how-i-work/">How I work</a><small>sources, checks, limits</small></li>
+        <li><a href="/privacy/">Privacy and removal</a><small>corrections, removal requests</small></li>
+        <li><a href="https://www.carbon-drawdown.de/">Carbon Drawdown Initiative</a><small>who is behind this site</small></li>
+      </ul>
+    </section>
+  </div>
+</article>
+{{- end }}
