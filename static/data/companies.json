@@ -21022,28 +21022,6 @@
     "cdrjobs_job_count": 0
   },
   {
-    "name": "atdepth",
-    "slug": "atdepth",
-    "category": "Ocean CDR",
-    "method": "Services and field building",
-    "role": "enabling",
-    "role_type": "Services",
-    "country": "United States",
-    "url": "https://atdepthmrv.com/",
-    "tech_note": "GPU-accelerated multi-scale ocean and biogeochemical modeling integrated with in-situ monitoring to deliver MRV (Measurement, Reporting, Verification) for marine CDR projects.",
-    "description": "atdepth MRV is a Cambridge, Massachusetts-based MIT spin-off providing Monitoring, Reporting and Verification (MRV) services to the marine carbon dioxide removal (mCDR) industry. The company combines GPU-based multi-scale ocean and biogeochemical modeling with monitoring data to quantify ocean carbon removal for mCDR project developers. It is funded by the US DOE ARPA-E SEA-CO2 program and has partnered with Deep Sky to monitor direct ocean capture operations in Canada.",
-    "cdr_focus": "ecosystem",
-    "cdi_portfolio": false,
-    "size_class": "Micro (under 10)",
-    "size_rank": 1,
-    "health_tier": "🟢 Active",
-    "health_score": 70,
-    "pathway_primary": "Ocean CDR",
-    "liveliness_tier": "🟢 Active",
-    "liveliness_score": 70,
-    "cdrjobs_job_count": 0
-  },
-  {
     "name": "atdepth MRV",
     "slug": "atdepth-mrv",
     "category": "Ocean CDR",

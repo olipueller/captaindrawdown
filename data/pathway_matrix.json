@@ -105,7 +105,7 @@
    "bar_works": 31,
    "bar_researchers": 35,
    "bar_companies": 9,
-   "enabling": 11,
+   "enabling": 10,
    "url_enabling": "/directory/ocean-cdr/?role=enabling"
   },
   {
@@ -288,7 +288,7 @@
   "url_researchers": "/cdr-researcher-census/",
   "url_companies": "/directory/",
   "url_shops": "/data/shops/",
-  "enabling": 294,
+  "enabling": 293,
   "url_enabling": "/directory/?role=enabling",
   "company_countries": 70
  }

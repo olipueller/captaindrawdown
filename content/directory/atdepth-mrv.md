@@ -11,6 +11,7 @@ lastmod: "2026-11-28"
 company_url: "https://www.atdepth.org"
 company_linkedin: "https://www.linkedin.com/company/atdepth-mrv/"
 company_country: "United States"
+aliases: ["/directory/atdepth/"]
 ---
 
 
@@ -37,6 +38,11 @@ atdepth MRV is an MIT spin-off based in Cambridge, Massachusetts that provides M
 
 ## History
 
+- **2026-11-28** — Merged a duplicate entry: atdepth
+- **2026-11-28** — Pathway changed from Enabling Tech to Ocean CDR; Method set to Services and field building ([source](https://atdepthmrv.com/))
+- **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.atdepth.org/deepsky-pressrelease))
+- **2026-04-18** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://atdepthmrv.com/))
+- **2026-04-18** — Added to the directory ([source](https://atdepthmrv.com/))
 - **2026-11-28** — Pathway changed from Enabling Tech to Ocean CDR; Method set to Services and field building ([source](https://www.atdepth.org))
 - **2026-05-01** — Status Moderate → Active
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://www.atdepth.org/deepsky-pressrelease))
