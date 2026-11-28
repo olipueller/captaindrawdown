@@ -14,7 +14,7 @@ Each bar counts the published companies whose domain was registered in that year
 
 ![Founding years](/charts/history-founding-years.png)
 
-_Note on the grey-shaded zone: the most recent ~3 years are visibly understated. Startups that registered their domains in 2024–2026 are often still too small to show up in my discovery sources, so they are not in the database yet. Do not read the recent dip as a real slowdown._
+_Note on the striped bars: the most recent ~3 years are visibly understated. Startups that registered their domains in 2024–2026 are often still too small to show up in my discovery sources, so they are not in the database yet. Do not read the recent dip as a real slowdown._
 
 ## Founding waves per pathway
 
@@ -24,7 +24,7 @@ Three patterns in my data: DAC and mineralization have a long shoulder back to t
 
 ![Founding by pathway](/charts/history-founding-years-by-pathway.png)
 
-_Note on the grey-shaded zone: the most recent ~3 years are visibly understated. Startups that registered their domains in 2024–2026 are often still too small to show up in my discovery sources, so they are not in the database yet. Do not read the recent dip as a real slowdown._
+_Note on the striped bars: the most recent ~3 years are visibly understated. Startups that registered their domains in 2024–2026 are often still too small to show up in my discovery sources, so they are not in the database yet. Do not read the recent dip as a real slowdown._
 
 ## Academic attention: works per pathway
 
@@ -66,7 +66,7 @@ The founding-year bars again, split by how big each company is today. The older 
 
 ![Founding year by size class](/charts/history-founding-years-by-size.png)
 
-_Note on the grey-shaded zone: the most recent ~3 years are visibly understated. Startups that registered their domains in 2024–2026 are often still too small to show up in my discovery sources, so they are not in the database yet. Do not read the recent dip as a real slowdown._
+_Note on the striped bars: the most recent ~3 years are visibly understated. Startups that registered their domains in 2024–2026 are often still too small to show up in my discovery sources, so they are not in the database yet. Do not read the recent dip as a real slowdown._
 
 ## Liveliness by size
 

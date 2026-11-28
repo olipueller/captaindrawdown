@@ -14,19 +14,21 @@ url: "/cdr-researcher-census/pathways/cross-cutting-cdr/"
 
 219 works appeared in 2025, against 64 in 2020. 2026 stands at 267 up to 28 Nov, 122 % of the whole of 2025.
 
-![Works per year on carbon removal across methods, 2010 to 2026](/charts/pathways/cross-cutting-cdr-works-per-year.png)
+![Works per year on carbon removal across methods, 2010 to 2026; 2026 is striped because it runs to 28 Nov](/charts/pathways/cross-cutting-cdr-works-per-year.png)
+
+*Striped: 2026 runs to 28 Nov and still gains works. I show no projection of 2026 for this pathway: the same calculation missed 2025 by 10 % ([how the projection works](/cdr-researcher-census/method/#how-the-projection-works)).*
 
 ## Researchers
 
 613 researchers published on carbon removal across methods in 2025; 407 of them had not published in the field before. In 2020 it was 189 researchers.
 
-![Researchers publishing per year on carbon removal across methods](/charts/pathways/cross-cutting-cdr-researchers-per-year.png)
+![Researchers publishing per year on carbon removal across methods; 2026 is striped because it runs to 28 Nov](/charts/pathways/cross-cutting-cdr-researchers-per-year.png)
 
 ## Works per quarter
 
-Quarters show the recent course more finely than years. The last quarters still gain works, because indexing lags by weeks to months.
+Quarters show the recent course more finely than years. The striped quarters still gain works. In earlier years a quarter held 92 % of its works 59 days after it ended, and I draw a quarter striped until that share reaches 95 %: today the running quarter and 4 before it ([how the stripes are set](/cdr-researcher-census/method/#how-the-projection-works)).
 
-![Works per quarter on carbon removal across methods](/charts/pathways/cross-cutting-cdr-works-per-quarter.png)
+![Works per quarter on carbon removal across methods; the newest quarters are striped](/charts/pathways/cross-cutting-cdr-works-per-quarter.png)
 
 ## Kind of work
 

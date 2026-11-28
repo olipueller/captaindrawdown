@@ -74,7 +74,7 @@ All 126 countries: [researchers_by_country](/data/v1/2026-12/researchers_by_coun
 
 ## Papers per year
 
-Papers and preprints with carbon removal as their subject, by publication year. The last two years are incomplete because of indexing lag. Per pathway and back to 2010: [research by pathway](/cdr-researcher-census/pathways/).
+Papers and preprints with carbon removal as their subject, by publication year. 2026 runs to 28 Nov; it and 2025 still gain papers, because indexing lags behind publication. Per pathway and back to 2010: [research by pathway](/cdr-researcher-census/pathways/).
 
 | Year | Papers |
 |---|---:|
@@ -83,7 +83,7 @@ Papers and preprints with carbon removal as their subject, by publication year. 
 | 2023 | 1,103 |
 | 2024 | 1,592 |
 | 2025 | 2,107 |
-| 2026 | 2,480 |
+| 2026, to 28 Nov | 2,480 |
 
 ## Method
 
@@ -99,7 +99,7 @@ Papers and preprints with carbon removal as their subject, by publication year. 
 - Author disambiguation relies on OpenAlex; name collisions occur, above all for common names.
 - A preprint and its journal version count twice when OpenAlex lists both; this inflates paper counts for prolific preprinting groups.
 - Institutions for a small share of top-list researchers still come from the OpenAlex author profile (marked † on the list pages), which mixes in mis-attributed papers.
-- 2025 and 2026 are incomplete because of indexing lag.
+- 2026 runs to 28 Nov, and it and 2025 are incomplete because of indexing lag ([how much is missing](/cdr-researcher-census/method/#how-the-projection-works)).
 - Soil carbon through management and nature-based removal (afforestation, peatland, blue carbon) are classified but not published; the pathways are BECCS, Biochar, Biomass Burial, Cross-cutting CDR, DAC, Enhanced Weathering, Mineralization, Ocean CDR.
 
 For scale: [Lück et al. (2025)](https://doi.org/10.1038/s41467-025-56166-9) map about 53,000 CDR papers across 13 methods, including nature-based ones, with a topic model and without author profiling; this census covers 8,755 papers on 8 technological pathways with per-paper classification, author profiles and monthly updates.

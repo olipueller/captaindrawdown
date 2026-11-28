@@ -14,19 +14,21 @@ url: "/cdr-researcher-census/pathways/beccs/"
 
 174 works appeared in 2025, against 108 in 2020. 2026 stands at 178 up to 28 Nov, 102 % of the whole of 2025.
 
-![Works per year on BECCS, 2010 to 2026](/charts/pathways/beccs-works-per-year.png)
+![Works per year on BECCS, 2010 to 2026; 2026 is striped because it runs to 28 Nov](/charts/pathways/beccs-works-per-year.png)
+
+*Striped: 2026 runs to 28 Nov and still gains works. I show no projection of 2026 for this pathway: the same calculation missed 2025 by 13 % ([how the projection works](/cdr-researcher-census/method/#how-the-projection-works)).*
 
 ## Researchers
 
 693 researchers published on BECCS in 2025; 525 of them had not published in the field before. In 2020 it was 421 researchers.
 
-![Researchers publishing per year on BECCS](/charts/pathways/beccs-researchers-per-year.png)
+![Researchers publishing per year on BECCS; 2026 is striped because it runs to 28 Nov](/charts/pathways/beccs-researchers-per-year.png)
 
 ## Works per quarter
 
-Quarters show the recent course more finely than years. The last quarters still gain works, because indexing lags by weeks to months.
+Quarters show the recent course more finely than years. The striped quarters still gain works. In earlier years a quarter held 92 % of its works 59 days after it ended, and I draw a quarter striped until that share reaches 95 %: today the running quarter and 4 before it ([how the stripes are set](/cdr-researcher-census/method/#how-the-projection-works)).
 
-![Works per quarter on BECCS](/charts/pathways/beccs-works-per-quarter.png)
+![Works per quarter on BECCS; the newest quarters are striped](/charts/pathways/beccs-works-per-quarter.png)
 
 ## Kind of work
 

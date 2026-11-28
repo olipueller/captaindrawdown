@@ -14,19 +14,21 @@ url: "/cdr-researcher-census/pathways/enhanced-weathering/"
 
 166 works appeared in 2025, against 18 in 2020. 2026 stands at 215 up to 28 Nov, 130 % of the whole of 2025.
 
-![Works per year on enhanced rock weathering, 2010 to 2026](/charts/pathways/enhanced-weathering-works-per-year.png)
+![Works per year on enhanced rock weathering, 2010 to 2026; 2026 is striped because it runs to 28 Nov, with the projection for the whole year as a dashed outline](/charts/pathways/enhanced-weathering-works-per-year.png)
+
+*Striped: 2026 runs to 28 Nov and still gains works. Dashed outline: about 270 works expected for all of 2026 (260 to 290), scaled from how much of earlier years was visible on the same day. The same calculation missed 2025 by 1.2 % ([how the projection works](/cdr-researcher-census/method/#how-the-projection-works)).*
 
 ## Researchers
 
 708 researchers published on enhanced rock weathering in 2025; 480 of them had not published in the field before. In 2020 it was 73 researchers.
 
-![Researchers publishing per year on enhanced rock weathering](/charts/pathways/enhanced-weathering-researchers-per-year.png)
+![Researchers publishing per year on enhanced rock weathering; 2026 is striped because it runs to 28 Nov](/charts/pathways/enhanced-weathering-researchers-per-year.png)
 
 ## Works per quarter
 
-Quarters show the recent course more finely than years. The last quarters still gain works, because indexing lags by weeks to months.
+Quarters show the recent course more finely than years. The striped quarters still gain works. In earlier years a quarter held 92 % of its works 59 days after it ended, and I draw a quarter striped until that share reaches 95 %: today the running quarter and 4 before it ([how the stripes are set](/cdr-researcher-census/method/#how-the-projection-works)).
 
-![Works per quarter on enhanced rock weathering](/charts/pathways/enhanced-weathering-works-per-quarter.png)
+![Works per quarter on enhanced rock weathering; the newest quarters are striped](/charts/pathways/enhanced-weathering-works-per-quarter.png)
 
 ## Kind of work
 

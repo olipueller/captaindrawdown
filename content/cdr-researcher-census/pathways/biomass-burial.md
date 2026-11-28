@@ -14,19 +14,21 @@ url: "/cdr-researcher-census/pathways/biomass-burial/"
 
 26 works appeared in 2025, against 0 in 2020. 2026 stands at 32 up to 28 Nov, 123 % of the whole of 2025.
 
-![Works per year on biomass burial, 2010 to 2026](/charts/pathways/biomass-burial-works-per-year.png)
+![Works per year on biomass burial, 2010 to 2026; 2026 is striped because it runs to 28 Nov](/charts/pathways/biomass-burial-works-per-year.png)
+
+*Striped: 2026 runs to 28 Nov and still gains works. With 26 works in 2025 the pathway is too small for a projection of 2026 ([how the projection works](/cdr-researcher-census/method/#how-the-projection-works)).*
 
 ## Researchers
 
 110 researchers published on biomass burial in 2025; 103 of them had not published in the field before. In 2020 it was 0 researchers.
 
-![Researchers publishing per year on biomass burial](/charts/pathways/biomass-burial-researchers-per-year.png)
+![Researchers publishing per year on biomass burial; 2026 is striped because it runs to 28 Nov](/charts/pathways/biomass-burial-researchers-per-year.png)
 
 ## Works per quarter
 
-Quarters show the recent course more finely than years. The last quarters still gain works, because indexing lags by weeks to months.
+Quarters show the recent course more finely than years. The striped quarters still gain works. In earlier years a quarter held 92 % of its works 59 days after it ended, and I draw a quarter striped until that share reaches 95 %: today the running quarter and 4 before it ([how the stripes are set](/cdr-researcher-census/method/#how-the-projection-works)).
 
-![Works per quarter on biomass burial](/charts/pathways/biomass-burial-works-per-quarter.png)
+![Works per quarter on biomass burial; the newest quarters are striped](/charts/pathways/biomass-burial-works-per-quarter.png)
 
 ## Kind of work
 
@@ -66,8 +68,8 @@ What the 77 works with an abstract are about, by variant of the method.
 | European Commission | 4 |
 | Grantham Foundation for the Protection of the Environment | 4 |
 | National Oceanic and Atmospheric Administration | 3 |
-| Climate Program Office | 3 |
 | National Institute of Standards and Technology | 3 |
+| Climate Program Office | 3 |
 
 ## More
 

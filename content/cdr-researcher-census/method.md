@@ -55,6 +55,39 @@ Every author of a counted work, in the year of that work; a preprint and its jou
 
 For every core work with an abstract, the strong model also notes the main kind of work (field trial, laboratory, model, assessment, policy, review), the strongest evidence on the removal that the work itself reports, and the variant of the method. The pathway pages show these as shares per period. One such label is weak evidence, an abstract advertises its results; the shares over many works are the measure. Read twice by the same model, 850 works got the same kind of work in 96 % and the same evidence class in 94 % of cases.
 
+## How the projection works
+
+The census runs behind the calendar. OpenAlex adds a work weeks to months after it appears, and some records years later. Two rules follow, both measured on the day OpenAlex created each record.
+
+**Striped bars.** The running year and the running quarter are always striped. A closed quarter stays striped until, at its age, a quarter used to hold 95 % of its works: 59 days after its end a quarter held 92 % of the works it holds a year or more later, after 424 days 96 %. Today 4 closed quarters are striped. The measure is the median over the quarters since 2022 that have had a year longer to fill.
+
+**The projection.** On 28 Nov of 2022 to 2025 the census would have shown 74 to 84 % of what each of those years held twelve months later:
+
+| Year | Works seen on 28 Nov | Works twelve months later | Share |
+|---|---:|---:|---:|
+| 2022 | 562 | 763 | 74 % |
+| 2023 | 843 | 1,008 | 84 % |
+| 2024 | 1,197 | 1,452 | 82 % |
+| 2025 | 1,535 | 1,962 | 78 % |
+
+I divide the count of the running year by the mean share (79.5 %); the smallest and the largest share give the range. The projection appears as a dashed outline on the yearly chart of a pathway and nowhere else: tables, key numbers and headlines carry the counted number. A pathway gets the outline only when the same calculation, made on 28 Nov of 2025 with what was known then, came within 5 % of what 2025 held twelve months later, and when 2025 held at least 50 works.
+
+| | Projection for 2025, made on 28 Nov 2025 | Works twelve months later | Error | Outline for 2026 |
+|---|---:|---:|---:|---|
+| All pathways | 1,921 | 1,962 | −2.1 % | – |
+| DAC | 597 | 624 | −4.3 % | yes |
+| Biochar | 517 | 510 | +1.3 % | yes |
+| Ocean CDR | 263 | 251 | +4.7 % | yes |
+| BECCS | 151 | 174 | −13.0 % | no |
+| Enhanced weathering | 164 | 166 | −1.2 % | yes |
+| Mineralisation | 111 | 107 | +4.1 % | yes |
+| Biomass burial | 26 | 26 | +1.1 % | no |
+| Cross-cutting | 198 | 219 | −9.7 % | no |
+
+Over all pathways the same test for the years before: 2023 projected 1,144, held 1,008 (+13.5 %, from 1 earlier year); 2024 projected 1,522, held 1,452 (+4.8 %, from 2 earlier years).
+
+Years that are over still grow: 2024 held 1,452 works twelve months after its cut-off day and holds 1,562 today (enhanced weathering: 101 and 112). The projection therefore aims at what a year holds twelve months after the cut-off day, not at a final number.
+
 ## How the quality is checked
 
 A fixed benchmark runs before every release: 761 sampled works with a verdict that two strong readings agree on, and the works of T. J. Suhrhoff's [Bibliography of Enhanced Weathering literature](https://doi.org/10.5281/zenodo.15797187) (CC BY 4.0) that the census holds, which must never come out as "none". The run fails below fixed thresholds.
@@ -63,7 +96,7 @@ A fixed benchmark runs before every release: 761 sampled works with a verdict th
 
 - OpenAlex is the only source of candidates; a work it does not index, or that no search phrase reaches, is missing. An audit of alternative phrases in November 2026 found about one core work in eight missing; the phrases that found them are now part of the search.
 - The abstract is all the model reads. Abstracts are read and analysed and not republished.
-- The last two years are incomplete because of indexing lag.
+- The running year and the newest quarters are incomplete because of indexing lag; the charts draw them striped ([how](#how-the-projection-works)).
 - Funders come from the acknowledgements as OpenAlex records them: about half of the works name one, and no amounts are known.
 
 ---
