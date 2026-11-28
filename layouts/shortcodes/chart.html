@@ -1,0 +1,22 @@
+{{- /*
+  A chart from its spec: {{< chart "pathways/dac-works-per-year" >}}.
+  static/charts/<name>.json is written by scripts/lib/chart_spec.py and
+  static/charts/<name>.png is rendered from the same spec (scripts/lib/chart_png.py).
+  The figure holds the PNG; assets/js/cd-chart.js replaces it with the
+  interactive frame once JavaScript runs. The spec travels inline, so the frame
+  is built without a request and the page does not jump while it loads.
+*/ -}}
+{{- $name := .Get 0 -}}
+{{- $file := printf "static/charts/%s.json" $name -}}
+{{- if not (fileExists $file) -}}
+  {{- errorf "chart shortcode: %s is missing (%s)" $file .Position -}}
+{{- else -}}
+  {{- $raw := readFile $file -}}
+  {{- $spec := $raw | transform.Unmarshal -}}
+  {{- $cite := "" -}}
+  {{- with site.Data.release_facts }}{{ with index .cite (default "researchers" $spec.dataset) }}{{ $cite = .full }}{{ end }}{{ end -}}
+<figure class="cdc" id="chart-{{ path.Base $name }}" data-citation="{{ $cite }}">
+<img src="/charts/{{ $name }}.png" alt="{{ $spec.alt }}" width="{{ $spec.png_size.width }}" height="{{ $spec.png_size.height }}" loading="lazy">
+<script type="application/json">{{ $raw | safeJS }}</script>
+</figure>
+{{- end -}}

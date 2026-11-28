@@ -138,6 +138,10 @@ Over all pathways the same test for the years before: 2023 projected 1,053, held
 
 Years that are over still grow: 2024 held 1,323 works twelve months after its cut-off day and holds 1,420 today (enhanced weathering: 90 and 98). The projection therefore aims at what a year holds twelve months after the cut-off day, not at a final number.
 
+## Charts and their pictures
+
+The bar and line charts of the pathway pages are interactive: values under the pointer, series switched on and off, a table view, the data as CSV. Each chart also exists as a picture, which is what loads without JavaScript and what the download gives. Picture and interactive chart are drawn from the same numbers by the same code, so they cannot show different things.
+
 ## How the quality is checked
 
 A fixed benchmark runs before every release: 761 sampled works with a verdict that two strong readings agree on, and the works of T. J. Suhrhoff's [Bibliography of Enhanced Weathering literature](https://doi.org/10.5281/zenodo.15797187) (CC BY 4.0) that the census holds, which must never come out as "none". The run fails below fixed thresholds. The census as it stands, against that benchmark:

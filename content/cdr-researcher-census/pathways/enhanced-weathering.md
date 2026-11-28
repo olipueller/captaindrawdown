@@ -14,33 +14,33 @@ url: "/cdr-researcher-census/pathways/enhanced-weathering/"
 
 156 works appeared in 2025, against 17 in 2020. 2026 stands at 216 up to 28 Nov, 138 % of the whole of 2025.
 
-![Works per year on enhanced rock weathering, 2010 to 2026; 2026 is striped because it runs to 28 Nov, with the projection for the whole year as a dashed outline](/charts/pathways/enhanced-weathering-works-per-year.png)
+{{< chart "pathways/enhanced-weathering-works-per-year" >}}
 
-*Striped: 2026 runs to 28 Nov and still gains works. Dashed outline: about 270 works expected for all of 2026 (250 to 290), scaled from how much of earlier years was visible on the same day. The same calculation missed 2025 by 2.2 % ([how the projection works](/cdr-researcher-census/method/#how-the-projection-works)).*
+*Dashed outline: about 270 works expected for all of 2026 (250 to 290), scaled from how much of earlier years was visible on the same day. The same calculation missed 2025 by 2.2 % ([how the projection works](/cdr-researcher-census/method/#how-the-projection-works)).*
 
 ## Researchers
 
 635 researchers published on enhanced rock weathering in 2025; 432 of them had not published in the field before. In 2020 it was 72 researchers.
 
-![Researchers publishing per year on enhanced rock weathering; 2026 is striped because it runs to 28 Nov](/charts/pathways/enhanced-weathering-researchers-per-year.png)
+{{< chart "pathways/enhanced-weathering-researchers-per-year" >}}
 
 ## Works per quarter
 
 Quarters show the recent course more finely than years. The striped quarters still gain works. In earlier years a quarter held 92 % of its works 59 days after it ended, and I draw a quarter striped until that share reaches 95 %: today the running quarter and 4 before it ([how the stripes are set](/cdr-researcher-census/method/#how-the-projection-works)).
 
-![Works per quarter on enhanced rock weathering; the newest quarters are striped](/charts/pathways/enhanced-weathering-works-per-quarter.png)
+{{< chart "pathways/enhanced-weathering-works-per-quarter" >}}
 
 ## Kind of work
 
 Each work with an abstract is sorted by its main kind: field trial, laboratory experiment, model, assessment, policy study or review. In 2024 to 2026 the largest group is "laboratory and greenhouse" with 30 % of 394 works.
 
-![Kind of work on enhanced rock weathering per period](/charts/pathways/enhanced-weathering-kind-of-work.png)
+{{< chart "pathways/enhanced-weathering-kind-of-work" >}}
 
 ## Evidence on the removal
 
 The strongest evidence on the removal that a work itself reports: measured in the field or a plant, measured in the laboratory, modelled, or not quantified. In 2024 to 2026, 16 % of the works report removal measured in the field or in a plant.
 
-![Evidence on the removal in works on enhanced rock weathering per period](/charts/pathways/enhanced-weathering-evidence.png)
+{{< chart "pathways/enhanced-weathering-evidence" >}}
 
 ## Variants
 

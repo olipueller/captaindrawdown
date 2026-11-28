@@ -14,27 +14,27 @@ url: "/cdr-researcher-census/pathways/biomass-burial/"
 
 24 works appeared in 2025, against 0 in 2020. 2026 stands at 31 up to 28 Nov, 129 % of the whole of 2025.
 
-![Works per year on biomass burial, 2010 to 2026; 2026 is striped because it runs to 28 Nov](/charts/pathways/biomass-burial-works-per-year.png)
+{{< chart "pathways/biomass-burial-works-per-year" >}}
 
-*Striped: 2026 runs to 28 Nov and still gains works. With 24 works in 2025 the pathway is too small for a projection of 2026 ([how the projection works](/cdr-researcher-census/method/#how-the-projection-works)).*
+*With 24 works in 2025 the pathway is too small for a projection of 2026 ([how the projection works](/cdr-researcher-census/method/#how-the-projection-works)).*
 
 ## Researchers
 
 100 researchers published on biomass burial in 2025; 95 of them had not published in the field before. In 2020 it was 0 researchers.
 
-![Researchers publishing per year on biomass burial; 2026 is striped because it runs to 28 Nov](/charts/pathways/biomass-burial-researchers-per-year.png)
+{{< chart "pathways/biomass-burial-researchers-per-year" >}}
 
 ## Kind of work
 
 Each work with an abstract is sorted by its main kind: field trial, laboratory experiment, model, assessment, policy study or review. In 2024 to 2026 the largest group is "cost and life-cycle assessment" with 31 % of 49 works.
 
-![Kind of work on biomass burial per period](/charts/pathways/biomass-burial-kind-of-work.png)
+{{< chart "pathways/biomass-burial-kind-of-work" >}}
 
 ## Evidence on the removal
 
 The strongest evidence on the removal that a work itself reports: measured in the field or a plant, measured in the laboratory, modelled, or not quantified. In 2024 to 2026, 4 % of the works report removal measured in the field or in a plant.
 
-![Evidence on the removal in works on biomass burial per period](/charts/pathways/biomass-burial-evidence.png)
+{{< chart "pathways/biomass-burial-evidence" >}}
 
 ## Variants
 
@@ -60,8 +60,8 @@ What the 75 works with an abstract are about, by variant of the method.
 | European Commission | 4 |
 | Grantham Foundation for the Protection of the Environment | 4 |
 | National Oceanic and Atmospheric Administration | 3 |
-| Climate Program Office | 3 |
 | National Institute of Standards and Technology | 3 |
+| Climate Program Office | 3 |
 | U.S. Department of Agriculture | 3 |
 | University of California, Santa Barbara | 3 |
 

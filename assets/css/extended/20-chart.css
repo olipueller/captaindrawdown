@@ -1,0 +1,78 @@
+/* Chart frame (assets/js/cd-chart.js): the same rules draw the interactive chart on the
+   website and, through scripts/lib/chart_png.py, the PNG. Until JavaScript runs, and
+   without it, a figure.cdc holds the PNG. Colours come from the tokens only. */
+
+figure.cdc { margin: var(--space-5) 0; min-width: 0; }
+figure.cdc > img, figure.cdc > a > img { display: block; width: 100%; height: auto; margin: 0; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface-1); }
+
+figure.cdc.cdc--live { background: var(--surface-1); border: 1px solid var(--line); border-radius: var(--radius-md); padding: var(--space-4) var(--space-4) var(--space-3);
+  display: flex; flex-direction: column; gap: 10px; font-family: var(--font-sans); color: var(--ink); scroll-margin-top: 80px; }
+figure.cdc .cdc-head { display: flex; flex-direction: column; gap: 4px; }
+figure.cdc .cdc-title { font: 600 19px/1.25 var(--font-serif); color: var(--ink); margin: 0; padding: 0; border: 0; text-wrap: balance; }
+figure.cdc .cdc-sub { font: 400 13.5px/1.45 var(--font-sans); color: var(--ink-muted); margin: 0; max-width: 78ch; }
+figure.cdc .cdc-bar { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; justify-content: space-between; }
+figure.cdc .cdc-keys { display: flex; flex-wrap: wrap; gap: 6px; min-width: 0; }
+figure.cdc .cdc-key { font: 500 12px/1 var(--font-sans); color: var(--ink); background: var(--surface-1); border: 1px solid var(--line); border-radius: var(--radius-pill);
+  padding: 5px 9px 5px 7px; display: inline-flex; align-items: center; gap: 6px; margin: 0; }
+figure.cdc button.cdc-key { cursor: pointer; }
+figure.cdc button.cdc-key[aria-pressed="false"] { color: var(--ink-muted); background: var(--surface-2); }
+figure.cdc button.cdc-key[aria-pressed="false"] .cdc-sw { opacity: .25; }
+figure.cdc .cdc-sw { width: 10px; height: 10px; border-radius: 2px; flex: none; }
+figure.cdc .cdc-sw--stripe { background-image: repeating-linear-gradient(45deg, color-mix(in srgb, var(--surface-1) 80%, transparent) 0 2px, transparent 2px 5px); }
+figure.cdc .cdc-sw--dash { background: transparent; border: 1.5px dashed var(--petrol); }
+figure.cdc .cdc-tools { display: flex; gap: 8px; align-items: center; margin-left: auto; }
+figure.cdc .cdc-seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; flex: none; }
+figure.cdc .cdc-seg button { font: 500 12px/1 var(--font-sans); padding: 7px 10px; border: 0; background: var(--surface-1); color: var(--ink-muted); cursor: pointer; }
+figure.cdc .cdc-seg button[aria-pressed="true"] { background: var(--petrol); color: var(--petrol-ink); }
+figure.cdc .cdc-btn { font: 500 12px/1 var(--font-sans); padding: 7px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface-1); color: var(--ink); cursor: pointer; white-space: nowrap; }
+figure.cdc .cdc-btn:hover, figure.cdc button.cdc-key:hover { border-color: var(--petrol); }
+figure.cdc button:focus-visible, figure.cdc a:focus-visible, figure.cdc .cdc-table:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+figure.cdc .cdc-plot { height: 380px; min-width: 0; position: relative; }
+figure.cdc .cdc-plot--png { height: auto; }
+figure.cdc .cdc-plot--png img { display: block; width: 100%; height: auto; margin: 0; }
+figure.cdc .cdc-table { max-height: 380px; overflow: auto; border: 1px solid var(--line); border-radius: 6px; }
+figure.cdc .cdc-table table { display: table; border-collapse: collapse; width: 100%; margin: 0; font: 400 13px/1.4 var(--font-sans); font-variant-numeric: tabular-nums; }
+figure.cdc .cdc-table th, figure.cdc .cdc-table td { padding: 6px 10px; text-align: right; border: 0; border-bottom: 1px solid var(--line); white-space: nowrap; background: none; }
+figure.cdc .cdc-table th:first-child { text-align: left; font-weight: 500; }
+figure.cdc .cdc-table thead th { position: sticky; top: 0; background: var(--surface-2); font-weight: 600; color: var(--ink); }
+figure.cdc .cdc-note { font: 400 12px/1.5 var(--font-sans); color: var(--ink-muted); margin: 0; max-width: 100ch; }
+figure.cdc .cdc-foot { display: flex; gap: 12px; align-items: flex-end; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 10px; }
+figure.cdc .cdc-srcbox { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+figure.cdc .cdc-src { font: 400 11.5px/1.5 var(--font-sans); color: var(--ink-muted); }
+figure.cdc .cdc-actions { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+figure.cdc .cdc-act { font: 500 12px/1.4 var(--font-sans); color: var(--petrol); background: none; border: 0; padding: 2px 0; margin: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; box-shadow: none; }
+figure.cdc .cdc-logo { width: 80px; height: auto; flex: none; margin: 0; border: 0; border-radius: 0; }
+figure.cdc .cdc-cite { display: flex; flex-direction: column; gap: 8px; background: var(--surface-2); border-radius: 6px; padding: 10px 12px; }
+figure.cdc .cdc-cite[hidden] { display: none; }
+figure.cdc .cdc-cite label { display: flex; flex-direction: column; gap: 3px; font: 500 12px/1.3 var(--font-sans); color: var(--ink-muted); }
+figure.cdc .cdc-cite input, figure.cdc .cdc-cite textarea { font: 400 12.5px/1.45 var(--font-sans); color: var(--ink); background: var(--surface-1); border: 1px solid var(--line); border-radius: 4px; padding: 6px 8px; width: 100%; resize: vertical; }
+figure.cdc .cdc-cite-hint { font: 400 11.5px/1.4 var(--font-sans); color: var(--ink-muted); margin: 0; }
+
+/* Zoom to full: the frame fills the window; the page keeps its height through a placeholder */
+figure.cdc.cdc--full { position: fixed; inset: 0; z-index: 1000; margin: 0; border: 0; border-radius: 0; overflow: auto;
+  padding: max(16px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) max(12px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+figure.cdc.cdc--full .cdc-plot { flex: 1 1 auto; height: auto; min-height: 240px; }
+figure.cdc.cdc--full .cdc-table { flex: 1 1 auto; max-height: none; }
+figure.cdc.cdc--full .cdc-title { font-size: 22px; }
+body.cdc-full-open { overflow: hidden; }
+
+/* The picture: the frame at the size of its host, without controls */
+figure.cdc.cdc--static { width: 100%; height: 100%; margin: 0; border: 0; border-radius: 0; padding: 26px 30px 20px; box-sizing: border-box; }
+figure.cdc.cdc--static .cdc-plot { flex: 1 1 auto; height: auto; min-height: 0; }
+figure.cdc.cdc--static .cdc-title { font-size: 23px; }
+figure.cdc.cdc--static .cdc-sub { font-size: 14px; }
+figure.cdc.cdc--static .cdc-logo { width: 92px; }
+figure.cdc.cdc--static .cdc-src { font-size: 12px; }
+figure.cdc.cdc--wide .cdc-note, figure.cdc.cdc--square .cdc-note { display: none; }
+
+@media (max-width: 600px) {
+  figure.cdc.cdc--live:not(.cdc--static) { padding: var(--space-3) var(--space-3) 10px; }
+  figure.cdc:not(.cdc--static):not(.cdc--full) .cdc-plot { height: 300px; }
+  figure.cdc:not(.cdc--static) .cdc-title { font-size: 17px; }
+  figure.cdc:not(.cdc--static) .cdc-key { font-size: 11.5px; padding: 4px 8px 4px 6px; }
+  figure.cdc:not(.cdc--static) .cdc-zoom-t { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  figure.cdc:not(.cdc--static) .cdc-logo { width: 68px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  figure.cdc .cdc-key, figure.cdc .cdc-btn { transition: border-color .15s, background-color .15s; }
+}

@@ -21,31 +21,31 @@ How much research there is on each carbon removal pathway, how fast it grows, wh
 
 DAC has the most works in 2025 (554), ahead of Biochar (494) and CDR in general (214).
 
-![Works per year by pathway](/charts/pathways/all-works-per-year.png)
+{{< chart "pathways/all-works-per-year" >}}
 
 ## Growth in five years
 
 Ocean CDR grew fastest: 13.1 times as many works in 2025 as in 2020. BECCS grew least, by a factor of 1.5.
 
-![Growth of works per year by pathway](/charts/pathways/all-growth-factor.png)
+{{< chart "pathways/all-growth-factor" >}}
 
 ## Researchers
 
 Researchers who published on the pathway in the year. Many publish once and move on, so this is the working community of a year and not a cumulative headcount.
 
-![Researchers publishing per year by pathway](/charts/pathways/all-researchers-per-year.png)
+{{< chart "pathways/all-researchers-per-year" >}}
 
 ## Kind of work
 
 The main kind of each work, from field trial to review, as shares per pathway over the last three years.
 
-![Kind of work by pathway](/charts/pathways/all-kind-of-work.png)
+{{< chart "pathways/all-kind-of-work" >}}
 
 ## Evidence on the removal
 
 The strongest evidence on the removal that a work itself reports. Works that do not quantify removal are mostly reviews, policy studies and methods papers.
 
-![Evidence on the removal by pathway](/charts/pathways/all-evidence.png)
+{{< chart "pathways/all-evidence" >}}
 
 ## Funders
 
