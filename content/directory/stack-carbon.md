@@ -22,7 +22,7 @@ company_country: "Uganda"
   <tr><th>Country</th><td>Uganda</td></tr>
   <tr><th>Website</th><td><a href="https://www.stackcarbon.earth/" target="_blank" rel="noopener">https://www.stackcarbon.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/stackcarbon/" target="_blank" rel="noopener">stackcarbon</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-13)</small><br><small>Rests on a public mention on 2026-11-13. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
@@ -45,7 +45,6 @@ Stack Carbon Investments UG Ltd is a Ugandan climate-tech company developing the
 - **2026-08-16** — News: Stack Carbon: ðð ̈ððð2 ð¦ðð«ð¤ð¬ ð ðððð¢ð§ð¢ð§ð… ([source](https://www.linkedin.com/company/stackcarbon/#post-aecef9478f4f))
 - **2026-08-16** — News: Stack Carbon: Abundant feedstock, ideal weather, 1,500+ farmers collaborating and a design that… ([source](https://www.linkedin.com/company/stackcarbon/#post-1756e34f2bd2))
 - **2026-08-16** — News: Stack Carbon: ð° This week saw some huge developments in durable CDR, as Microsoft bought 23,602… ([source](https://www.linkedin.com/company/stackcarbon/#post-c541c578511b))
-- **2026-08-12** — News: CDR.fyi: This week saw some huge developments in durable CDR, as Microsoft bought 23,602 tonnes… ([source](https://www.linkedin.com/company/cdr-fyi/#post-9bb0bb24022d))
 - **2026-08-08** — News: Stack Carbon: Today marks a defining milestone for STACK CARBON We are proud to announce that we… ([source](https://www.linkedin.com/company/stackcarbon/#post-94053f1e64a4))
 - **2026-08-03** — News: Uganda's Stack Carbon signs major carbon credits deal | Latest Market News ([source](https://www.argusmedia.com/en/news-and-insights/latest-market-news/2860077-uganda-s-stack-carbon-signs-major-carbon-credits-deal))
 - **2026-08-01** — News: Stack Carbon: ðð¿ð1⁄4ð»ðð¶ð2ð¿ has announced an additional $ðμð­ð±… ([source](https://www.linkedin.com/company/stackcarbon/#post-0e0c867695aa))
@@ -55,4 +54,4 @@ Stack Carbon Investments UG Ltd is a Ugandan climate-tech company developing the
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolyzes biogenic residues (wood, grape pomace, miscanthus, urban lop) at ~400-700°C to produce EBC-certified biochar for soil applications and CDR credits."
 url: "/directory/swiss-biochar/"
 pathway: "Biochar"
-liveliness: "🔴 Likely Dead"
+liveliness: "🟢 Active"
 seo_title: "Swiss Biochar: biochar company, Switzerland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.swiss-biochar.com/"
@@ -21,8 +21,9 @@ company_country: "Switzerland"
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.swiss-biochar.com/" target="_blank" rel="noopener">https://www.swiss-biochar.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/swissbiochar/" target="_blank" rel="noopener">swissbiochar</a></td></tr>
-  <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-23)</small><br><small>Rests on a public mention on 2026-11-23. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Also listed</th><td><a href="/directory/novocarbo/">Novocarbo</a><br><small>Entries that belong together (parent and subsidiary); each is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
@@ -36,6 +37,7 @@ Swiss Biochar is a Swiss producer of EBC-certified biochar and soil substrates b
 
 ## History
 
+- **2026-11-28** — Status: Likely dead → Active. Rests on a public mention on 2026-11-23.
 - **2026-11-28** — Method set to Biochar production ([source](https://www.swiss-biochar.com/))
 - **2026-11-23** — News: Swiss Biochar Study Finds Variable Carbon Gains, Less Nitrogen ([source](https://biochartoday.com/news/agroscope-and-university-of-peradeniya-five-year-swiss-trial-finds-biochar-reduces-nitrogen-demand-per-unit-of-soil-carbon-gained/?utm_source=bluesky&utm_medium=jetpack_social))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://www.swiss-biochar.com/?lang=en))
@@ -50,4 +52,4 @@ Swiss Biochar is a Swiss producer of EBC-certified biochar and soil substrates b
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

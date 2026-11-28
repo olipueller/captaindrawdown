@@ -19,9 +19,9 @@ company_country: "United States"
   <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://arborx.io/" target="_blank" rel="noopener">https://arborx.io/</a></td></tr>
-  <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
+  <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
-  <tr><th>Registry-verified</th><td>Climate Action Reserve</td></tr>
+  <tr><th>Listed on registries</th><td>Climate Action Reserve</td></tr>
 </table>
 
 ## About
@@ -30,10 +30,10 @@ ArborX, Inc. is a small biochar startup in Naples, Florida, led by President Chr
 
 ## Registry Activity
 
-Independently verified by carbon-credit registries:
+Projects that carbon-credit registries list under this company's name:
 
 **Climate Action Reserve**
-- 1 project · Unknown &nbsp;[↗](https://thereserve2.apx.com/mymodule/reg/prjView.asp?id1=2219)
+- 1 project &nbsp;[↗](https://thereserve2.apx.com/mymodule/reg/prjView.asp?id1=2219)
 
 <small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). Refreshed monthly.</small>
 
@@ -48,4 +48,4 @@ Independently verified by carbon-credit registries:
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

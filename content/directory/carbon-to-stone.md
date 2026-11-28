@@ -9,7 +9,6 @@ liveliness: "🟢 Active"
 seo_title: "Carbon To Stone: mineralization company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carbontostone.com/"
-company_linkedin: "https://www.linkedin.com/company/revoramaterials/"
 company_country: "United States"
 ---
 
@@ -21,9 +20,7 @@ company_country: "United States"
   <tr><th>Method</th><td>Carbonation of waste and tailings<br><small>Reacts CO2 with industrial residues, slags, ashes or mine tailings in a plant or heap.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://carbontostone.com/" target="_blank" rel="noopener">https://carbontostone.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/revoramaterials/" target="_blank" rel="noopener">revoramaterials</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-15)</small><br><small>Rests on a public mention on 2026-11-15 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
@@ -37,6 +34,7 @@ Carbon To Stone (CTS) is a Cornell University spinout in Ithaca, New York, comme
 
 ## History
 
+- **2026-11-28** — LinkedIn link removed: it led to the page of Revora Materials; the size class read from it is removed with it
 - **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://carbontostone.com/))
 - **2026-11-15** — News: Carbon To Stone: Carbon To Stone is now Revora Materials. Our new name more accurately reflects… ([source](https://www.linkedin.com/company/revoramaterials/#post-a3e2f77236af))
 - **2026-08-30** — News: Carbon To Stone: We are thrilled to share that Carbon To Stone has been awarded funding by Carbont ([source](https://www.linkedin.com/company/carbon-to-stone/#post-ef3f95c3791b))
@@ -49,4 +47,4 @@ Carbon To Stone (CTS) is a Cornell University spinout in Ithaca, New York, comme
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

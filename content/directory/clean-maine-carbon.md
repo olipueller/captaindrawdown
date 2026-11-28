@@ -21,10 +21,10 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://cleanmainecarbon.com/" target="_blank" rel="noopener">https://cleanmainecarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/clean-maine-carbon/" target="_blank" rel="noopener">clean-maine-carbon</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 80/100) <small>— in active puro crediting window through 2028-07-31</small></td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2028-07-31 (registry read 2026-11-16) and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
-  <tr><th>Registry-verified</th><td>Puro.earth <small>(active crediting window through 2028-07-31)</small></td></tr>
+  <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2028-07-31)</small></td></tr>
 </table>
 
 ## About
@@ -35,7 +35,7 @@ Clean Maine Carbon is a biochar producer operating from the former Greenville St
 
 ## Registry Activity
 
-Independently verified by carbon-credit registries:
+Projects that carbon-credit registries list under this company's name:
 
 **Puro.earth**
 - 1 project · Biochar, 2022 · crediting period 2023-08-01 → 2028-07-31 (active) &nbsp;[↗](https://my.puro.earth/CORC-co2-removal-certificate/supplier-listing/greenville-facility-111)
@@ -58,4 +58,4 @@ Independently verified by carbon-credit registries:
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

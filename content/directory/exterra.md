@@ -21,7 +21,7 @@ company_country: "Canada"
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://exterratechnologies.com/" target="_blank" rel="noopener">https://exterratechnologies.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/exterratechnologies/" target="_blank" rel="noopener">exterratechnologies</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-05)</small><br><small>Rests on a public mention on 2026-09-05. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
@@ -50,12 +50,12 @@ Exterra Technologies (formerly Exterra Carbon Solutions, rebranded February 2026
 - **2026-04-19** — Merged a duplicate entry: Exterra Carbon Solutions
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://exterratechnologies.com/news/exterra-carbon-solutions-becomes-exterra-technologies))
-- **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/exterra-carbon-solutions))
-- **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/exterra-carbon-solutions))
+- **2026-04-19** — Website address added
+- **2026-04-19** — Added to the directory
 - **2026-04-19** — Status Active → Suspect ([source](https://enkiai.com/exterra-carbon-solutions-dac-initiatives-for-2025-key-projects-strategies-and-partnerships))
 - **2026-04-18** — Classified as Mineralization, supplier, 🟢 Active ([source](https://cleanenergyventures.com/clean-energy-venture-capital/exterra-20m-series-a-to-transform-mining-waste-into-low-carbon-critical-minerals/))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

@@ -5,7 +5,7 @@ type: "directory"
 description: "Plans to pyrolyze biomass (likely agricultural residues) into biochar for permanent carbon sequestration, credited via the Puro.earth CORC 100+ methodology."
 url: "/directory/biocarbon-tech-asia/"
 pathway: "Biochar"
-liveliness: "🔴 Likely Dead"
+liveliness: "🟢 Active"
 seo_title: "Biocarbon Tech Asia: biochar company, Malaysia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_country: "Malaysia"
@@ -17,7 +17,7 @@ company_country: "Malaysia"
   <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
   <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Malaysia</td></tr>
-  <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-25)</small><br><small>Rests on a public mention on 2026-11-25. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
@@ -29,6 +29,7 @@ Biocarbon Tech Asia is a biochar carbon removal supplier listed on Puro.earth, t
 
 ## History
 
+- **2026-11-28** — Status: Likely dead → Active. Rests on a public mention on 2026-11-25.
 - **2026-11-28** — Method set to Biochar production
 - **2026-11-25** — News: Oil palm and biochar - Planboo ([source](https://planboo.eco/oil-palm-and-biochar/))
 - **2026-08-15** — Status Suspect → Likely Dead ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/biocarbon-tech-asia-145))
@@ -38,4 +39,4 @@ Biocarbon Tech Asia is a biochar carbon removal supplier listed on Puro.earth, t
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

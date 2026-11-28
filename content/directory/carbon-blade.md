@@ -45,9 +45,9 @@ Carbon Blade is a San Diego-based startup founded around 2021 that develops modu
 - **2026-04-18** — Classified as DAC, supplier, 🟢 Active ([source](https://www.carbon-blade.com/home))
 - **2026-04-18** — Added to the directory ([source](https://carbon-blade.com/))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.carbon-blade.com/home))
-- **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/carbon-blade))
-- **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/carbon-blade))
+- **2026-04-19** — Website address added
+- **2026-04-19** — Added to the directory
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

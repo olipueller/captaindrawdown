@@ -17,12 +17,12 @@ company_country: "Canada"
 <table class="company-facts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
   <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Secondary pathways</th><td>Afforestation, Biomass Burial, Biochar</td></tr>
-  <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
+  <tr><th>Secondary pathways</th><td>Biomass Burial, Biochar</td></tr>
+  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://hempcarbonstandard.org" target="_blank" rel="noopener">https://hempcarbonstandard.org</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/hemp-carbon-standard/" target="_blank" rel="noopener">hemp-carbon-standard</a></td></tr>
-  <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
+  <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
@@ -37,15 +37,18 @@ Hemp Carbon Standard (HCS) is a Calgary-based wholly-owned subsidiary of Hempalt
 
 ## History
 
+- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://hempcarbonstandard.org))
+- **2026-11-28** — Method changed from Measurement and verification to Registry and standard ([source](https://hempcarbonstandard.org))
+- **2026-11-28** — Secondary pathways set to Biomass Burial, Biochar
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own; Focus…
 - **2026-11-28** — Pathway changed from Biochar to Enabling Tech; Method set to Measurement and verification ([source](https://hempcarbonstandard.org))
 - **2026-05-01** — Status Active → Moderate
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://hempcarbonstandard.org/about-hcs/))
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as Afforestation, division, 🟢 Active ([source](https://hempcarbonstandard.org/))
-- **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/hemp-carbon-standard))
-- **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/hemp-carbon-standard))
+- **2026-04-19** — Website address added
+- **2026-04-19** — Added to the directory
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

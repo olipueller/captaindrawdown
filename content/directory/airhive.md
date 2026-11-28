@@ -21,7 +21,7 @@ company_country: "United Kingdom"
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.airhive.earth/" target="_blank" rel="noopener">https://www.airhive.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonnet-limited/" target="_blank" rel="noopener">carbonnet-limited</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-21)</small><br><small>Rests on a post dated 2026-10-21 on its website and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
@@ -56,7 +56,6 @@ Airhive, founded in 2022, is a UK-based DAC company developing a low-cost, energ
 - **2026-07-24** — News: Airhive: Welcome to the Airhive team, Carbyon ! Building DAC at commercial scale has never been… ([source](https://www.linkedin.com/company/carbonnet-limited/#post-f6406cc296b2))
 - **2026-07-22** — News: Carbyon: Today marks a significant step for Carbyon: Airhive has acquired Carbyon. Two European… ([source](https://www.linkedin.com/company/carbyon/#post-89f97823b9a2))
 - **2026-07-22** — News: Mission Zero: Huge congratulations to our PhD alumni, Shiladitya Ghosh and Jasper Wong , on the… ([source](https://www.linkedin.com/company/mission-zero/#post-8e06b57a5f96))
-- **2026-07-22** — News: CDR.fyi: The CDR sector is seeing increasing M&amp;A activity. Airhive recently announced the… ([source](https://www.linkedin.com/company/cdr-fyi/#post-76936359736c))
 - **2026-07-15** — News: Airhive acquires Carbyon, creating a European leader in low-cost direct air capture technology… ([source](https://www.carbyon.com/news/airhive-acquires-carbyon))
 - **2026-07-15** — News: London's Airhive acquires Dutch carbon capture competitor Carbyon ([source](https://ioplus.nl/en/posts/londons-airhive-acquires-dutch-carbon-capture-competitor-carbyon))
 - **2026-07-15** — News: Three deals in one week redrew the DAC and CCS map. Hyundai-KNOC locked in cross-border CCS.… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mqnwxdtabs2r))
@@ -66,7 +65,8 @@ Airhive, founded in 2022, is a UK-based DAC company developing a low-cost, energ
 - **2026-05-01** — Status Active → Moderate ([source](https://tracxn.com/d/companies/airhive/__58otEpxQIKuZ3IUk3wwzVyXRekF9iOrUoIuzs9evcG0))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.airhive.earth/publications/airhive-opens-one-of-the-worlds-largest-and-lowest-cost-direct-air-capture-systems))
 - **2026-04-19** — Status Active → Moderate ([source](https://tracxn.com/d/companies/airhive/__58otEpxQIKuZ3IUk3wwzVyXRekF9iOrUoIuzs9evcG0))
+- **2026-04-18** — Classified as DAC, supplier, 🟢 Active ([source](https://www.airhive.earth/publications/airhive-opens-one-of-the-worlds-largest-and-lowest-cost-direct-air-capture-systems))
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

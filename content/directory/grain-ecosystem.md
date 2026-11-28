@@ -39,7 +39,6 @@ Grain Ecosystem was a Boston-based digital platform (founded 2022) that provided
 - **2026-10-02** — News: Grain Ecosystem: Today, weâre proud to share an important update in the Grain journey. Mangrove ([source](https://www.linkedin.com/company/grain-ecosystem/#post-0f744574a362))
 - **2026-08-15** — Status Moderate → Active
 - **2026-07-23** — News: Grain Ecosystem: Today, we’re proud to share an important update in the Grain journey. Mangrove Sy ([source](https://www.linkedin.com/company/grain-ecosystem/#post-6b24e80dbaec))
-- **2026-07-22** — News: CDR.fyi: The CDR sector is seeing increasing M&amp;A activity. Airhive recently announced the… ([source](https://www.linkedin.com/company/cdr-fyi/#post-76936359736c))
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active
 - **2026-04-19** — Status Likely Dead → Moderate
@@ -49,4 +48,4 @@ Grain Ecosystem was a Boston-based digital platform (founded 2022) that provided
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

@@ -21,8 +21,9 @@ company_country: "Canada"
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://carbonremoval.ca/" target="_blank" rel="noopener">https://carbonremoval.ca/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-removal-canada/" target="_blank" rel="noopener">carbon-removal-canada</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 1 open role on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
@@ -36,6 +37,7 @@ Carbon Removal Canada is an independent policy advocacy initiative, a project of
 
 ## History
 
+- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://carbonremoval.ca/))
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Research and field building ([source](https://carbonremoval.ca/))
 - **2026-11-23** — News: Carbon Removal Canada: Thank you, Minister Julie Dabrusin. With 19 Canadian projects now able to... ([source](https://www.linkedin.com/company/carbon-removal-canada/#post-acdd22f3fbcb))
@@ -56,14 +58,13 @@ Carbon Removal Canada is an independent policy advocacy initiative, a project of
 - **2026-05-11** — News: Carbon Removal Canada Newsletter Signup ([source](https://mailchi.mp/carbonremoval/newsletter-signup))
 - **2026-05-03** — News: Daily digest: W18 picks from 48 candidate stories. Headline signal this week is a five-year… ([source](https://x.com/CaptainDrawdown/status/2050968952516349989))
 - **2026-05-03** — News: Daily digest: W18 picks from 48 candidate stories. Headline signal this week is a five-year… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mkxjpttl6227))
-- **2026-05-02** — News: This Week in CDR - May 1, 2026 | CDR.fyi ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7455979489584619520/))
 - **2026-04-29** — News: Frontier And Carbon Removal Canada Launch The World’s First Surficial Mineralization Hub ([source](https://carbonherald.com/frontier-and-carbon-removal-canada-launch-the-worlds-first-surficial-mineralization-hub/?utm_source=rss&utm_medium=rss&utm_campaign=frontier-and-carbon-removal-canada-launch-the-worlds-first-surficial-mineralization-hub))
 - **2026-04-27** — News: Reports &amp; Resources ([source](https://carbonremoval.ca/reports-resources/))
 - **2026-04-24** — News: Biochar and Indigenous Nations: a double helix model for Canada - Carbon Removal Canada ([source](https://carbonremoval.ca/biochar-and-indigenous-nations-a-double-helix-model-for-canadas-climate-goals/))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://carbonremoval.ca/about/))
-- **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/carbon-removal-canada))
-- **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/marketplace/carbon-removal-canada))
+- **2026-04-19** — Website address added
+- **2026-04-19** — Added to the directory
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

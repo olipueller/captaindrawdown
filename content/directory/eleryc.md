@@ -5,10 +5,9 @@ type: "directory"
 description: "Electrochemical hydroxide generation (liquid-solvent DAC) using patents acquired from Arelac/Fortera (originally Calera), coupled in some applications with lithium extraction."
 url: "/directory/eleryc/"
 pathway: "DAC"
-liveliness: "🔴 Likely Dead"
+liveliness: "🟡 Moderate"
 seo_title: "Eleryc: direct air capture company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
-company_url: "https://github.com/frontierclimate/carbon-removal-source-materials/blob/main/Project%20Applications/2025%20Summer/%5BEleryc%5D%20Prepurchase%20Application%202025.pdf"
 company_country: "United States"
 ---
 
@@ -19,8 +18,7 @@ company_country: "United States"
   <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
   <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://github.com/frontierclimate/carbon-removal-source-materials/blob/main/Project%20Applications/2025%20Summer/%5BEleryc%5D%20Prepurchase%20Application%202025.pdf" target="_blank" rel="noopener">https://github.com/frontierclimate/carbon-removal-source-materials/blob/main/Project%20Applications/2025%20Summer/%5BEleryc%5D%20Prepurchase%20Application%202025.pdf</a></td></tr>
-  <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
+  <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
@@ -34,6 +32,8 @@ Eleryc, Inc. is a venture-backed, stealth-mode climate-tech startup based in San
 
 ## History
 
+- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
+- **2026-11-28** — Website address removed: github.com is not a website of the company
 - **2026-11-28** — Method set to Electrochemical ([source](https://github.com/frontierclimate/carbon-removal-source-materials/blob/main/Project%20Applications/2025%20Summer/%5BEleryc%5D%20Prepurchase%20Application%202025.pdf))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://github.com/frontierclimate/carbon-removal-source-materials/blob/main/Project%20Applications/2025%20Summer/%5BEleryc%5D%20Prepurchase%20Application%202025.pdf))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://patents.justia.com/assignee/eleryc-inc))
@@ -48,4 +48,4 @@ Eleryc, Inc. is a venture-backed, stealth-mode climate-tech startup based in San
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

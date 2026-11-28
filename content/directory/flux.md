@@ -21,8 +21,9 @@ company_country: "Kenya"
   <tr><th>Country</th><td>Kenya</td></tr>
   <tr><th>Website</th><td><a href="https://www.fluxcarbon.earth/" target="_blank" rel="noopener">https://www.fluxcarbon.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/flux-carbon/" target="_blank" rel="noopener">flux-carbon</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-07)</small><br><small>Rests on a public mention on 2026-11-07. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Also listed</th><td><a href="/directory/tamu-group/">Tamu group</a>, <a href="/directory/tera/">Tera</a><br><small>Entries that belong together (holding and two subsidiaries); each is listed and counted on its own.</small></td></tr>
   <tr><th>CDI Portfolio</th><td>yes</td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
@@ -57,7 +58,6 @@ Flux is a Nairobi-based enhanced rock weathering startup spreading crushed basal
 - **2026-09-06** — News: Comment on egusphere-2026-4781 ([source](https://doi.org/10.5194/egusphere-2026-4781-rc1))
 - **2026-09-06** — News: Cation incorporation into biochar affects alkalinity-driven carbon dioxide removal accounting ([source](https://doi.org/10.70212/cdrxiv.2026533.v2))
 - **2026-09-05** — News: PyroCCS: Happy news from our alumni community! During London Climate Action Week, four remove… ([source](https://www.linkedin.com/company/pyroccs/#post-9c412fcfa15e))
-- **2026-09-05** — News: Flux: From Lab to Scale.....CarbonX 2.0 Winners of $30M are in. We at CDR.fyi are thrilled to… ([source](https://www.linkedin.com/company/flux-carbon/#post-04a10797fc3a))
 - **2026-08-31** — News: Comment on egusphere-2026-4194 ([source](https://doi.org/10.5194/egusphere-2026-4194-rc1))
 - **2026-08-31** — News: Silicate Weathering Dynamics in the Kasaï Basin and Implications for Enhanced Rock Weathering… ([source](https://doi.org/10.31223/x58b8c))
 - **2026-08-29** — News: Flux: Year-on-year improvements in crop yields for smallholder farmers In 2024, Flux applied rock ([source](https://www.linkedin.com/company/flux-carbon/#post-e5a8e4834581))
@@ -67,7 +67,8 @@ Flux is a Nairobi-based enhanced rock weathering startup spreading crushed basal
 - **2026-08-26** — News: Flux Carbon: Excited to announce that Flux has signed as a carbon removal supplier with… ([source](https://www.linkedin.com/company/flux-earth/#post-6a1ed2446405))
 - **2026-08-25** — News: Supplementary material to "A comparison of metrics for CO 2 uptake efficiency of regional ocean… ([source](https://doi.org/10.5194/egusphere-2026-4781-supplement))
 - **2026-08-25** — News: A comparison of metrics for CO 2 uptake efficiency of regional ocean alkalinity enhancement in an… ([source](https://doi.org/10.5194/egusphere-2026-4781))
+- **2026-08-22** — News: Emilia Jankowska just published the first field trial dosing live oysters with olivine for marine… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mtnivj7tey2z))
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

@@ -21,7 +21,7 @@ company_country: "United Kingdom"
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://co2re.org/" target="_blank" rel="noopener">https://co2re.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/co2re/" target="_blank" rel="noopener">co2re</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-17)</small><br><small>Rests on a public mention on 2026-11-17 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
@@ -36,6 +36,7 @@ CO₂RE is the UK's national research hub on Greenhouse Gas Removal, led by the 
 
 ## History
 
+- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://co2re.org/))
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Research and field building ([source](https://co2re.org/))
 - **2026-11-17** — News: CO2Re: It's our penultimate post and our final policy briefing! Today we've published "Technology... ([source](https://www.linkedin.com/company/co2re/#post-ac951293c7c6))
@@ -57,9 +58,9 @@ CO₂RE is the UK's national research hub on Greenhouse Gas Removal, led by the 
 - **2026-05-21** — News: Join CO2RE at #LondonClimateActionWeek! On 24 June at 9:30am, we're holding a panel discussion on… ([source](https://bsky.app/profile/co2rehub.bsky.social/post/3mme5w6ok6c2j))
 - **2026-05-15** — News: We can't wait for our "Reclaiming Hope, Removing Carbon" event at the @bristoluni.bsky.social… ([source](https://bsky.app/profile/co2rehub.bsky.social/post/3mlutzzgvx22h))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://co2re.org/))
-- **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/co2re))
-- **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/marketplace/co2re))
+- **2026-04-19** — Website address added
+- **2026-04-19** — Added to the directory
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

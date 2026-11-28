@@ -5,7 +5,7 @@ type: "directory"
 description: "Electrochemical direct air capture (EC-DAC) using a metal-air cell reaction that turns atmospheric CO2 into sodium carbonate while producing electricity; the carbonate is being developed into a…"
 url: "/directory/carbon-energy/"
 pathway: "DAC"
-liveliness: "🟡 Moderate"
+liveliness: "🟢 Active"
 seo_title: "Carbon Energy: direct air capture company, South Korea | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "http://www.carbonenergy.ai/"
@@ -22,7 +22,7 @@ company_country: "South Korea"
   <tr><th>Country</th><td>South Korea</td></tr>
   <tr><th>Website</th><td><a href="http://www.carbonenergy.ai/" target="_blank" rel="noopener">http://www.carbonenergy.ai/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonenergy/" target="_blank" rel="noopener">carbonenergy</a></td></tr>
-  <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on a public mention on 2026-11-28. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
@@ -35,6 +35,7 @@ CarbonEnergy Inc. is a Daegu-based climate-tech startup founded in March 2022. I
 
 ## History
 
+- **2026-11-28** — Status: No recent evidence → Active. Rests on a public mention on 2026-11-28.
 - **2026-11-28** — Method set to Electrochemical ([source](http://www.carbonenergy.ai/))
 - **2026-11-28** — News: Carbon Energy: We're excited to share an important milestone for Carbon Energy! Our Direct Air... ([source](https://www.linkedin.com/company/carbonenergy/#post-f1e2a296d04e))
 - **2026-11-16** — Status Active → Moderate ([source](N/A))
@@ -45,8 +46,8 @@ CarbonEnergy Inc. is a Daegu-based climate-tech startup founded in March 2022. I
 - **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://interestingengineering.com/energy/air-capture-carbon-energy-climate))
 - **2026-04-19** — Merged a duplicate entry: CarbonEnergy
 - **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](http://www.carbonenergy.ai/))
-- **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/carbonenergy))
-- **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/carbonenergy))
+- **2026-04-19** — Website address added
+- **2026-04-19** — Added to the directory
 - **2026-04-19** — Status Suspect → Moderate ([source](N/A))
 - **2026-04-19** — Classified as DAC, supplier, 🟠 Suspect ([source](https://shizune.co/investors/energy-investors-south-korea))
 - **2026-04-19** — Classified as DAC, supplier, 🟠 Suspect ([source](https://www.crunchbase.com/organization/carbon-energy-cf97))
@@ -54,4 +55,4 @@ CarbonEnergy Inc. is a Daegu-based climate-tech startup founded in March 2022. I
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

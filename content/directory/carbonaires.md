@@ -22,8 +22,9 @@ company_country: "United Kingdom"
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://carbonaires.com/" target="_blank" rel="noopener">https://carbonaires.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonaires/" target="_blank" rel="noopener">carbonaires</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 70/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 1 open role on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
@@ -37,6 +38,7 @@ Carbonaires is a London-based carbon asset management and finance firm that stru
 
 ## History
 
+- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://carbonaires.com/))
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Finance and investment ([source](https://carbonaires.com/))
 - **2026-11-25** — News: Carbonaires Maps Investment Barriers for Carbon Removal | Wisevoter ([source](https://wisevoter.com/world/2026/11/25/carbonaires-carbon-removal-debt-financing-barriers))
@@ -49,13 +51,12 @@ Carbonaires is a London-based carbon asset management and finance firm that stru
 - **2026-07-10** — News: Shoosmiths To Invest In HUSK Biochar Credits Via Carbonaires ([source](https://carbonherald.com/shoosmiths-to-invest-in-husk-biochar-credits-via-carbonaires/?utm_source=rss&utm_medium=rss&utm_campaign=shoosmiths-to-invest-in-husk-biochar-credits-via-carbonaires))
 - **2026-05-03** — News: Daily digest: W18 picks from 48 candidate stories. Headline signal this week is a five-year… ([source](https://x.com/CaptainDrawdown/status/2050968952516349989))
 - **2026-05-03** — News: Daily digest: W18 picks from 48 candidate stories. Headline signal this week is a five-year… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mkxjpttl6227))
-- **2026-05-02** — News: This Week in CDR - May 1, 2026 | CDR.fyi ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7455979489584619520/))
 - **2026-04-30** — News: In A New RFP, Carbonaires To Bring Offtake-Backed Financing Into High-Quality Removals ([source](https://carbonherald.com/in-a-new-rfp-carbonaires-to-bring-offtake-backed-financing-into-high-quality-removals/?utm_source=rss&utm_medium=rss&utm_campaign=in-a-new-rfp-carbonaires-to-bring-offtake-backed-financing-into-high-quality-removals))
 - **2026-04-19** — Status Moderate → Active
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://carbonaires.com/))
-- **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/marketplace/carbonaires))
-- **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/marketplace/carbonaires))
+- **2026-04-19** — Website address added
+- **2026-04-19** — Added to the directory
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

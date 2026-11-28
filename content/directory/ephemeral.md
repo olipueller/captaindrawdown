@@ -5,7 +5,7 @@ type: "directory"
 description: "Developing coastal ocean alkalinity enhancement by adding ground silicate minerals (\"sand\") to seawater, speeding up rock weathering so that CO2 is converted into dissolved carbonates."
 url: "/directory/ephemeral/"
 pathway: "Ocean CDR"
-liveliness: "🔴 Likely Dead"
+liveliness: "🟢 Active"
 seo_title: "Ephemeral: ocean CDR company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://ephemeralcarbon.com/"
@@ -22,7 +22,7 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://ephemeralcarbon.com/" target="_blank" rel="noopener">https://ephemeralcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ephemeral-carbon/" target="_blank" rel="noopener">ephemeral-carbon</a></td></tr>
-  <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on a post dated 2026-11-28 on its website. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
@@ -35,6 +35,7 @@ Ephemeral Carbon Inc. is an early-stage marine CDR startup in Santa Clara, Calif
 
 ## History
 
+- **2026-11-28** — Status: Likely dead → Active. Rests on a post dated 2026-11-28 on its website.
 - **2026-11-28** — Pathway changed from Enhanced Weathering to Ocean CDR; Method set to Ocean alkalinity enhancement ([source](https://ephemeralcarbon.com/))
 - **2026-11-16** — Status Suspect → Likely Dead ([source](https://www.career.com/job/ephemeral-carbon/marine-biogeochemist/j202403292107340478052))
 - **2026-11-16** — Classified as Enhanced Weathering, supplier, 🟠 Suspect ([source](https://ephemeralcarbon.com/))
@@ -48,4 +49,4 @@ Ephemeral Carbon Inc. is an early-stage marine CDR startup in Santa Clara, Calif
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

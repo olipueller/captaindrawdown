@@ -21,9 +21,9 @@ company_country: "Canada"
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.mangrovesystems.com/" target="_blank" rel="noopener">https://www.mangrovesystems.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/mangrovesystems/" target="_blank" rel="noopener">mangrovesystems</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 7 open roles on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Open roles</th><td>5 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
+  <tr><th>Open roles</th><td>7 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
@@ -34,9 +34,6 @@ Mangrove Systems is a Toronto-based digital MRV software company whose Mangrove 
 ![Mangrove Systems website](/screenshots/mangrove-systems.png)
 
 
-## Registry Memberships
-
-- Cdrjobsearth
 
 ## History
 
@@ -51,11 +48,10 @@ Mangrove Systems is a Toronto-based digital MRV software company whose Mangrove 
 - **2026-07-31** — News: Pacific Biochar/Wren: Our Humboldt Sawmill project has been generating carbon credits since 2020… ([source](https://www.linkedin.com/company/pacific-biochar/#post-868b6c3c8758))
 - **2026-07-24** — News: Mangrove Systems: We're excited to share that Mangrove Systems has partnered with A Healthier Earth ([source](https://www.linkedin.com/company/gomangrove/#post-b39b306039c0))
 - **2026-07-23** — News: Grain Ecosystem: Today, we’re proud to share an important update in the Grain journey. Mangrove Sy ([source](https://www.linkedin.com/company/grain-ecosystem/#post-6b24e80dbaec))
-- **2026-07-22** — News: CDR.fyi: The CDR sector is seeing increasing M&amp;A activity. Airhive recently announced the… ([source](https://www.linkedin.com/company/cdr-fyi/#post-76936359736c))
 - **2026-04-22** — News: Mangrove Systems Acquires Biochar Carbon Removal ... ([source](https://www.esgtoday.com/mangrove-systems-acquires-biochar-carbon-removal-platform-grain-ecosystem/))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.mangrovesystems.com/))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

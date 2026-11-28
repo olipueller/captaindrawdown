@@ -5,7 +5,7 @@ type: "directory"
 description: "Writes insurance products (invalidation, delivery and Article 6 corresponding-adjustment cover) for carbon credits, including CDR credits such as biochar, through a Lloyd's service company and…"
 url: "/directory/oka-the-carbon-insurance-company/"
 pathway: "CDR in general"
-liveliness: "🟡 Moderate"
+liveliness: "🟢 Active"
 seo_title: "Oka, The Carbon Insurance Company: carbon removal services across pathways, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://carboninsurance.co"
@@ -19,7 +19,7 @@ company_country: "United States"
   <tr><th>Method</th><td>Rating and insurance<br><small>Rates removal projects or insures their delivery.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://carboninsurance.co" target="_blank" rel="noopener">https://carboninsurance.co</a></td></tr>
-  <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-17)</small><br><small>Rests on a post dated 2026-11-17 on its website. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
@@ -33,6 +33,7 @@ Oka, The Carbon Insurance Company is a carbon-credit insurer that sells cover to
 
 ## History
 
+- **2026-11-28** — Status: No recent evidence → Active. Rests on a post dated 2026-11-17 on its website.
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Rating and insurance ([source](https://carboninsurance.co))
 - **2026-11-16** — Status Active → Moderate
@@ -41,4 +42,4 @@ Oka, The Carbon Insurance Company is a carbon-credit insurer that sells cover to
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

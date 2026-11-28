@@ -31,9 +31,6 @@ company_country: "United States"
 Thalo Labs is a New York City-based climate-tech startup founded in 2021 whose primary website and commercial focus has pivoted to Thalo Copilot, a hardware + AI platform for predictive HVAC maintenance and leak detection in commercial and residential buildings. The company also continues to operate its Thalo Capture indoor direct air capture + mineralization product, with deployments at Newark Liberty Airport Terminal B and the Empire State Building, but DAC is now an adjacent product line rather than the main business.
 
 
-## Registry Memberships
-
-- Cdrjobsearth
 
 ## History
 
@@ -46,4 +43,4 @@ Thalo Labs is a New York City-based climate-tech startup founded in 2021 whose p
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

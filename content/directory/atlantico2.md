@@ -21,7 +21,7 @@ company_country: "Brazil"
   <tr><th>Country</th><td>Brazil</td></tr>
   <tr><th>Website</th><td><a href="https://atlantico2.com/" target="_blank" rel="noopener">https://atlantico2.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/atlantico2/" target="_blank" rel="noopener">atlantico2</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 70/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-10)</small><br><small>Rests on a public mention on 2026-08-10. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
@@ -36,6 +36,7 @@ AtlantiCO2 is a Brazilian carbon removal startup that has built in-house pyrolys
 
 ## History
 
+- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://atlantico2.com/))
 - **2026-11-28** — Method set to Biochar production ([source](https://atlantico2.com/))
 - **2026-08-15** — Status Moderate → Active
 - **2026-08-10** — News: AtlantiCO2: As we head into the year ahead, we're excited to expand the reach of our Charm Duo. We… ([source](https://www.linkedin.com/company/atlantico2/#post-110d190586ac))
@@ -49,4 +50,4 @@ AtlantiCO2 is a Brazilian carbon removal startup that has built in-house pyrolys
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

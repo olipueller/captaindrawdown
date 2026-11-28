@@ -5,7 +5,7 @@ type: "directory"
 description: "Uses a German Carbo-FORCE pyrolysis unit to turn forest biomass (beetle-kill and pinyon-juniper) into biochar, and uses the process heat to generate electricity."
 url: "/directory/co2-sync/"
 pathway: "Biochar"
-liveliness: "🟡 Moderate"
+liveliness: "🟢 Active"
 seo_title: "CO2-Sync: biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_linkedin: "https://www.linkedin.com/company/co2-sync/"
@@ -19,7 +19,7 @@ company_country: "United States"
   <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/co2-sync/" target="_blank" rel="noopener">co2-sync</a></td></tr>
-  <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-17)</small><br><small>Rests on a public mention on 2026-11-17. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
@@ -32,6 +32,7 @@ CO2-Sync is a biochar producer based in Utah's Wasatch Back and led by CEO Darre
 
 ## History
 
+- **2026-11-28** — Status: No recent evidence → Active. Rests on a public mention on 2026-11-17.
 - **2026-11-28** — Method set to Biochar production
 - **2026-11-17** — News: CO2-Sync: https://lnkd.in/grH_sxNf A major milestone for CO2-Sync, Carbo-FORCE—and what we believe... ([source](https://www.linkedin.com/company/co2-sync/#post-7cdf002df5be))
 - **2026-11-16** — Status Active → Moderate
@@ -40,4 +41,4 @@ CO2-Sync is a biochar producer based in Utah's Wasatch Back and led by CEO Darre
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

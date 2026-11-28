@@ -21,8 +21,9 @@ company_country: "Canada"
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://carbonengineering.com/" target="_blank" rel="noopener">https://carbonengineering.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonengineering/" target="_blank" rel="noopener">carbonengineering</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-25)</small><br><small>Rests on a public mention on 2026-11-25. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Also listed</th><td><a href="/directory/oxy/">Oxy</a>, <a href="/directory/1pointfive/">1PointFive</a><br><small>Entries that belong together (one group, four entries); each is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>division of a larger company</td></tr>
 </table>
 
@@ -36,6 +37,7 @@ Carbon Engineering is a Canadian DAC technology developer headquartered in Squam
 
 ## History
 
+- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://carbonengineering.com/))
 - **2026-11-28** — Method set to Liquid solvent ([source](https://carbonengineering.com/))
 - **2026-11-25** — News: “Carbon Engineering ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7531031312103706624/))
 - **2026-10-27** — News: Carbon Capture Market Trends And Forecast Analysis Reveal Strong Long-Term Potential ([source](https://www.einpresswire.com/article/951776681/carbon-capture-market-trends-and-forecast-analysis-reveal-strong-long-term-potential))
@@ -65,8 +67,7 @@ Carbon Engineering is a Canadian DAC technology developer headquartered in Squam
 - **2026-04-21** — News: Direct Air Capture Market (2026-2033) | Carbon Removal Technology, CO2 Capture Systems & Net Zero… ([source](https://www.openpr.com/news/4482183/direct-air-capture-market-2026-2033-carbon-removal))
 - **2026-04-19** — Classified as DAC, division, 🟢 Active ([source](https://carbonengineering.com/news-updates/carbon-engineering-to-invest-in-technology-development-and-research-facilities/))
 - **2026-04-19** — Merged a duplicate entry: Carbon Engineering/Occidental Petroleum
-- **2026-04-19** — Status Active → Moderate ([source](https://carbonengineering.com/news-updates/carbon-engineering-to-invest-in-technology-development-and-research-facilities/))
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

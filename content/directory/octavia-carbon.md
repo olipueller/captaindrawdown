@@ -22,9 +22,8 @@ company_country: "Kenya"
   <tr><th>Country</th><td>Kenya</td></tr>
   <tr><th>Website</th><td><a href="https://www.octaviacarbon.com/" target="_blank" rel="noopener">https://www.octaviacarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/octavia-carbon/" target="_blank" rel="noopener">octavia-carbon</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-19)</small><br><small>Rests on a public mention on 2026-11-19. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
   <tr><th>CDI Portfolio</th><td>yes</td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
@@ -36,9 +35,6 @@ Octavia Carbon is a Nairobi-based direct air capture startup founded in 2022 by 
 ![Octavia Carbon website](/screenshots/octavia-carbon.png)
 
 
-## Registry Memberships
-
-- Cdrjobsearth
 
 ## History
 
@@ -58,7 +54,6 @@ Octavia Carbon is a Nairobi-based direct air capture startup founded in 2022 by 
 - **2026-09-21** — News: Octavia Carbon: ð We won the Everything and the Carbon Sink carbon credit RFP. Thanks a ton… ([source](https://www.linkedin.com/company/octavia-carbon/#post-85b43b796553))
 - **2026-09-11** — News: Kenya&amp;#39;s Direct Air Capture story is still being written, and last week, we brought the… ([source](https://www.linkedin.com/feed/update/urn:li:share:7503777106515128320/))
 - **2026-09-05** — News: PyroCCS: Happy news from our alumni community! During London Climate Action Week, four remove… ([source](https://www.linkedin.com/company/pyroccs/#post-9c412fcfa15e))
-- **2026-09-05** — News: Flux: From Lab to Scale.....CarbonX 2.0 Winners of $30M are in. We at CDR.fyi are thrilled to… ([source](https://www.linkedin.com/company/flux-carbon/#post-04a10797fc3a))
 - **2026-09-03** — News: Officials once surveyed this land and called it bare and worthless; today, the community that ca ([source](https://www.linkedin.com/feed/update/urn:li:share:7501233617239449600/))
 - **2026-08-29** — News: Flux: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of its… ([source](https://www.linkedin.com/company/flux-carbon/#post-8e9257525ee9))
 - **2026-08-29** — News: Flux: Big things are happening across the Global South. In the past week alone: Kenya's Octavia ([source](https://www.linkedin.com/company/flux-carbon/#post-52e2184f265a))
@@ -67,12 +62,13 @@ Octavia Carbon is a Nairobi-based direct air capture startup founded in 2022 by 
 - **2026-08-21** — News: Hosting the UK High Commissioner in the Rift Valley This week, we had the honor of welcomi ([source](https://www.linkedin.com/feed/update/urn:li:share:7496163730007904256/))
 - **2026-08-20** — News: Events ([source](https://www.fraunhofer.org/en/media/events.html))
 - **2026-08-15** — News: Tamu group: Happy news from our alumni community! During London Climate Action Week, four remove… ([source](https://www.linkedin.com/company/tamugroup/#post-a0bd3a473e47))
-- **2026-08-14** — News: PyroCCS: From Lab to Scale.....CarbonX 2.0 Winners of $30M are in. We at CDR.fyi are thrilled… ([source](https://www.linkedin.com/company/pyroccs/#post-04a10797fc3a))
 - **2026-08-14** — News: Where will Africa&amp;#39;s green jobs come from, and what will it take to make them real? Thi ([source](https://www.linkedin.com/feed/update/urn:li:share:7493610012531933185/))
 - **2026-08-06** — News: Cella Mineral Storage: Grateful to Frontier , Stripe , Shopify , and Google for continued… ([source](https://www.linkedin.com/company/cellamineral/#post-d32136400c45))
 - **2026-08-03** — News: ZEN Carbon: Nairobi's Walkway That Eats Carbon A quiet stretch of pavement in Upper Hill is… ([source](https://www.linkedin.com/company/clitruct/#post-a6d66524bd17))
 - **2026-08-03** — News: Octavia Carbon: ð We are proud to have unveiled Africa's first real-world green concrete… ([source](https://www.linkedin.com/company/octavia-carbon/#post-f9410da87b28))
+- **2026-07-31** — News: Great engineering rarely announces itself. Meet Nathalie Wati, one of our Process Engineers… ([source](https://www.linkedin.com/feed/update/urn:li:share:7488551750455701505/))
+- **2026-07-31** — News: PyroCCS: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of… ([source](https://www.linkedin.com/company/pyroccs/#post-8e9257525ee9))
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

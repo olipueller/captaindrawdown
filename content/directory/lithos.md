@@ -21,11 +21,11 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.lithoscarbon.com/" target="_blank" rel="noopener">https://www.lithoscarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/lithoscarbon/" target="_blank" rel="noopener">lithoscarbon</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 80/100) <small>— verified via isometric issuance on 2026-05-22</small></td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-19)</small><br><small>Rests on a public mention on 2026-11-19 and 3 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>CDI Portfolio</th><td>yes</td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
-  <tr><th>Registry-verified</th><td>Isometric <small>(last issuance: 2026-05-22)</small></td></tr>
+  <tr><th>Listed on registries</th><td>Isometric <small>(last issuance: 2026-05-22)</small></td></tr>
 </table>
 
 ## About
@@ -36,7 +36,7 @@ Lithos Carbon is a San Francisco-based pure-play CDR supplier using Enhanced Roc
 
 ## Registry Activity
 
-Independently verified by carbon-credit registries:
+Projects that carbon-credit registries list under this company's name:
 
 **Isometric**
 - 1 project · Rock Weathering · 1,602 tCO₂ issued · first issued 2026-05-22 &nbsp;[↗](https://to.isometric.com/prj_1JY1YXDBS1S01Y05)
@@ -46,7 +46,6 @@ Independently verified by carbon-credit registries:
 ## Registry Memberships
 
 - Puro.earth
-- Cdrjobsearth
 
 ## History
 
@@ -70,7 +69,6 @@ Independently verified by carbon-credit registries:
 - **2026-08-17** — News: Megatrends One Year Later – #9: Climate-Positive Technologies – What I Predicted, and What’s… ([source](https://jimcarroll.com/2026/08/megatrends-one-year-later-9-climate-positive-technologies/))
 - **2026-08-14** — News: Pol Knops (@polknops.bsky.social) at the Carbon Drawdown Initiative ran basalt-amended plots for… ([source](https://bsky.app/profile/captaindrawdown.bsky.social/post/3mszeyqycjk2n))
 - **2026-08-13** — News: Graphyte: Midway through the year and happy to report that the Frontier portfolio has removed… ([source](https://www.linkedin.com/company/graphytecarbon/#post-98b280ac61ac))
-- **2026-08-12** — News: CDR.fyi: A slow July with ~22,000 tonnes contracted. Following a step down in June, July saw a… ([source](https://www.linkedin.com/company/cdr-fyi/#post-5b25ffb6f69d))
 - **2026-08-01** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/nulife-greentech/#post-47656d726774))
 - **2026-07-30** — News: Graphyte: Midway through the year and happy to report that the Frontier portfolio has removed… ([source](https://www.linkedin.com/company/graphytecarbon/#post-e5a51d894b02))
 - **2026-07-29** — News: Lithos Carbon: Four years ago, it was still an open question whether rocks would weather fast… ([source](https://www.linkedin.com/company/lithoscarbon/#post-60f4d9b90568))
@@ -80,7 +78,8 @@ Independently verified by carbon-credit registries:
 - **2026-07-24** — News: Frontier Climate: Four years ago, it was still an open question whether rocks would weather fast… ([source](https://www.linkedin.com/company/frontierclimate/#post-60f4d9b90568))
 - **2026-07-24** — News: Frontier Climate: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/frontierclimate/#post-38d7c2844441))
 - **2026-07-22** — News: Lithos: Lithos has issued our first batch of Isometric -verified carbon removal credits from the… ([source](https://www.linkedin.com/company/lithoscarbon/#post-c72d5d77bc8c))
+- **2026-07-22** — News: Lithos: Today we’re announcing that Frontier has raised an additional $915M for carbon removal… ([source](https://www.linkedin.com/company/lithoscarbon/#post-e3e7a0ff2985))
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

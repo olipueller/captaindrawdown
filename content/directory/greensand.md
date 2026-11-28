@@ -6,7 +6,7 @@ description: "greenSand mines, grinds and distributes olivine rock as a replacem
 url: "/directory/greensand/"
 pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
-seo_title: "greenSand: enhanced weathering equipment and inputs, Netherlands | Captain Drawdown"
+seo_title: "greenSand: enhanced weathering company, Netherlands | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://greensand.com/en"
 company_linkedin: "https://www.linkedin.com/company/greensand/"
@@ -16,12 +16,12 @@ company_country: "Netherlands"
 
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Rock and input supply<br><small>Quarries, mills, treats or supplies the rock, or products that speed its weathering, and spreads none itself.</small></td></tr>
+  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
+  <tr><th>Method</th><td>Cropland rock application<br><small>Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://greensand.com/en" target="_blank" rel="noopener">https://greensand.com/en</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/greensand/" target="_blank" rel="noopener">greensand</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-20)</small><br><small>Rests on a public mention on 2026-11-20. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
@@ -36,6 +36,8 @@ greenSand is a Netherlands-based enhanced rock weathering supplier in Enkhuizen,
 
 ## History
 
+- **2026-11-28** — Focus changed from ecosystem to supplier: the company is a supplier by its method (Cropland rock application)
+- **2026-11-28** — Method changed from Rock and input supply to Cropland rock application; Role is now supplier ([source](https://greensand.com/en))
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Rock and input supply)
 - **2026-11-28** — Method set to Rock and input supply ([source](https://greensand.com/en))
 - **2026-11-20** — News: greenSand: Carbon dioxide removal made it into the draft COP31 deal Huge news coming from... ([source](https://www.linkedin.com/company/greensand/#post-2648dc31656f))
@@ -64,9 +66,7 @@ greenSand is a Netherlands-based enhanced rock weathering supplier in Enkhuizen,
 - **2026-07-23** — News: Bigadan A/S: VI HAR INDVIET VORES CO2-FANGST ANLÃG. HVAD HAR DET MED FOLKEMÃDET AT GÃRE? Det her ([source](https://www.linkedin.com/company/bigadan-a-s/#post-ffb80e391913))
 - **2026-07-15** — Status Suspect → Active ([source](https://greensand.com/en/blogs/news/greensand-japan))
 - **2026-07-10** — News: Nuada deploys capture facility to advance Europe’s biogenic CO2 market | Carbon Capture | gasworld ([source](https://www.gasworld.com/story/nuada-deploys-capture-facility-to-advance-europes-biogenic-co2-market/2254113.article/))
-- **2026-06-23** — News: First biogenic CO2 rolls out of Denmark biogas CCS facility | Carbon Capture | gasworld ([source](https://www.gasworld.com/story/first-biogenic-co2-rolls-out-of-denmark-biogas-ccs-facility/2252852.article/))
-- **2026-06-15** — Status Active → Suspect ([source](https://greensand.com/en/blogs/news/greensand-japan))
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

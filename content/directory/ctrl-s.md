@@ -5,11 +5,9 @@ type: "directory"
 description: "Buys intellectual property, experimental data and engineering know-how from DAC startups that are in trouble or shutting down, then licenses that knowledge to organizations that can develop and…"
 url: "/directory/ctrl-s/"
 pathway: "DAC"
-liveliness: "🟢 Active"
+liveliness: "🟡 Moderate"
 seo_title: "Ctrl-S: direct air capture services, United States | Captain Drawdown"
 lastmod: "2026-11-28"
-company_url: "https://heatmap.news/carbon-removal/ctrl-s-direct-air-capture"
-company_linkedin: "https://www.linkedin.com/company/heatmap-news/"
 company_country: "United States"
 ---
 
@@ -17,13 +15,9 @@ company_country: "United States"
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
   <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://heatmap.news/carbon-removal/ctrl-s-direct-air-capture" target="_blank" rel="noopener">https://heatmap.news/carbon-removal/ctrl-s-direct-air-capture</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/heatmap-news/" target="_blank" rel="noopener">heatmap-news</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 70/100)</td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
@@ -35,6 +29,10 @@ CTRL-S (Climate Tech Rescue, License, & Scale) is an early-stage US platform fou
 
 ## History
 
+- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
+- **2026-11-28** — Secondary pathways set to none
+- **2026-11-28** — Website address removed: heatmap.news is not a website of the company
+- **2026-11-28** — LinkedIn link removed: it led to the page of the news site Heatmap; the size class read from it is removed with it
 - **2026-11-28** — Pathway changed from Enabling Tech to DAC; Method set to Services and field building ([source](https://heatmap.news/carbon-removal/ctrl-s-direct-air-capture))
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://heatmap.news/carbon-removal/ctrl-s-direct-air-capture))
 - **2026-11-16** — Reactivated: website reachable again
@@ -45,4 +43,4 @@ CTRL-S (Climate Tech Rescue, License, & Scale) is an early-stage US platform fou
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

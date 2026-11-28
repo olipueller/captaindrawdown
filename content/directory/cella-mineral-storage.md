@@ -21,7 +21,7 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.cellamineralstorage.com/" target="_blank" rel="noopener">https://www.cellamineralstorage.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cellamineral/" target="_blank" rel="noopener">cellamineral</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-10)</small><br><small>Rests on a public mention on 2026-10-10 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>CDI Portfolio</th><td>yes</td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
@@ -41,12 +41,9 @@ Cella Mineral Storage is a New York-based carbon mineralization startup operatin
 - **2026-10-10** — News: Flux: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of its… ([source](https://www.linkedin.com/company/flux-carbon/#post-275de1ef31e9))
 - **2026-10-05** — News: Flux Carbon: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners… ([source](https://www.linkedin.com/company/flux-earth/#post-275de1ef31e9))
 - **2026-09-16** — News: Carbon Dioxide Removal Market - A Global and Regional Analysis: Focus on Technology Type, Carbon… ([source](https://bisresearch.com/industry-report/carbon-dioxide-removal-market.html))
-- **2026-09-05** — News: Flux: From Lab to Scale.....CarbonX 2.0 Winners of $30M are in. We at CDR.fyi are thrilled to… ([source](https://www.linkedin.com/company/flux-carbon/#post-04a10797fc3a))
 - **2026-08-29** — News: Flux: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of its… ([source](https://www.linkedin.com/company/flux-carbon/#post-8e9257525ee9))
-- **2026-08-14** — News: PyroCCS: From Lab to Scale.....CarbonX 2.0 Winners of $30M are in. We at CDR.fyi are thrilled… ([source](https://www.linkedin.com/company/pyroccs/#post-04a10797fc3a))
 - **2026-08-13** — News: Cella Mineral Storage: Frontier has facilitated $3.05M of carbon removal prepurchases from PRONOE… ([source](https://www.linkedin.com/company/cellamineral/#post-03e89769440b))
 - **2026-08-06** — News: Cella Mineral Storage: Grateful to Frontier , Stripe , Shopify , and Google for continued… ([source](https://www.linkedin.com/company/cellamineral/#post-d32136400c45))
-- **2026-08-03** — News: Flux: From Lab to Scale.....CarbonX 2.0 Winners of $30M are in. We at CDR.fyi are thrilled to… ([source](https://www.linkedin.com/company/flux-earth/#post-04a10797fc3a))
 - **2026-07-31** — News: PyroCCS: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of… ([source](https://www.linkedin.com/company/pyroccs/#post-8e9257525ee9))
 - **2026-07-30** — News: Cella Mineral Storage: We’re pleased to announce a Research &amp; Technology collaboration with Tot ([source](https://www.linkedin.com/company/cellamineral/#post-2eadd8c1eb6c))
 - **2026-07-27** — News: Flux: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of its… ([source](https://www.linkedin.com/company/flux-earth/#post-8e9257525ee9))
@@ -54,7 +51,6 @@ Cella Mineral Storage is a New York-based carbon mineralization startup operatin
 - **2026-07-23** — News: Cella Mineral Storage: Big milestone for us at Cella: We’ve completed our first CO2 injection test… ([source](https://www.linkedin.com/company/cellamineral/#post-72428974b093))
 - **2026-07-23** — News: Cella Mineral Storage: We’re pleased to share that Cella has entered into an agreement with… ([source](https://www.linkedin.com/company/cellamineral/#post-0ed059b15df3))
 - **2026-07-23** — News: Cella Mineral Storage: We’re thrilled to announce that Cella is among the winners of Tencent 's… ([source](https://www.linkedin.com/company/cellamineral/#post-7ef151d1a8b9))
-- **2026-07-23** — News: Aircapture: From Lab to Scale.....CarbonX 2.0 Winners of $30M are in. We at CDR.fyi are… ([source](https://www.linkedin.com/company/aircapture-llc/#post-cab7b79b16ad))
 - **2026-05-12** — News: Octavia Carbon And Cella Celebrate First Underground CO2 Injection ([source](https://carbonherald.com/octavia-carbon-and-cella-celebrate-first-underground-co2-injection/?utm_source=rss&utm_medium=rss&utm_campaign=octavia-carbon-and-cella-celebrate-first-underground-co2-injection))
 - **2026-05-01** — Status Moderate → Active ([source](registry_activity))
 - **2026-05-01** — Status Active → Moderate ([source](registry_activity))
@@ -69,4 +65,4 @@ Cella Mineral Storage is a New York-based carbon mineralization startup operatin
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

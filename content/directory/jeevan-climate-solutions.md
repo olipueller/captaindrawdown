@@ -5,7 +5,7 @@ type: "directory"
 description: "Solid-sorbent DAC using a novel Cu(II)-coordinated chelating weak-base ion exchange resin (DeCarbonHIX) that adsorbs CO2 from air and releases it via low-temperature heat or seawater regeneration…"
 url: "/directory/jeevan-climate-solutions/"
 pathway: "DAC"
-liveliness: "🟠 Suspect"
+liveliness: "🟢 Active"
 seo_title: "Jeevan Climate Solutions: direct air capture company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://jeevanclimate.com/"
@@ -20,7 +20,7 @@ company_country: "United States"
   <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://jeevanclimate.com/" target="_blank" rel="noopener">https://jeevanclimate.com/</a></td></tr>
-  <tr><th>Status</th><td>Suspect (score: 40/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2025-12-16)</small><br><small>Rests on a funding announcement of 2025-12-16. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
@@ -34,6 +34,7 @@ Jeevan Climate Solutions (also operating as Jeevan Technology) is a U.S. DAC sta
 
 ## History
 
+- **2026-11-28** — Status: Suspect → Active. Rests on a funding announcement of 2025-12-16.
 - **2026-11-28** — Method set to Solid sorbent ([source](https://jeevanclimate.com/))
 - **2026-06-15** — Status Moderate → Suspect ([source](https://startup-seeker.com/company/jeevanclimate~com))
 - **2026-05-01** — Status Active → Moderate ([source](https://startup-seeker.com/company/jeevanclimate~com))
@@ -45,4 +46,4 @@ Jeevan Climate Solutions (also operating as Jeevan Technology) is a U.S. DAC sta
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

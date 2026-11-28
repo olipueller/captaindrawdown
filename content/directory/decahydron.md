@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Injects supersaturated CO2 into ultramafic rock to simultaneously mineralize the CO2 into stone and displace/extract naturally occurring hydrogen (serpentinization), co-producing natural H2 and…"
 url: "/directory/decahydron/"
-pathway: "Mineralization"
-liveliness: "🟡 Moderate"
-seo_title: "Decahydron: mineralization as a side business, Ireland | Captain Drawdown"
+pathway: "CDR in general"
+liveliness: "🟢 Active"
+seo_title: "Decahydron: carbon removal services across pathways, Ireland | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.decahydron.com/"
 company_linkedin: "https://www.linkedin.com/company/decahydron/"
@@ -17,14 +17,13 @@ company_country: "Ireland"
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the mineralisation of biogenic or air-captured CO2 would count as removal. The storage of fossil and process CO2 from cement plants and other emitters, such as the PITHOS pilot with Holcim's HERACLES plant, does not count, and neither does natural hydrogen production, the company's other main product.</p></div>
 
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
-  <tr><th>Method</th><td>In-situ mineralization<br><small>Injects CO2 into reactive rock (basalt, peridotite) where it turns to carbonate.</small></td></tr>
+  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Method</th><td>CO2 transport and storage<br><small>Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</small></td></tr>
   <tr><th>Country</th><td>Ireland</td></tr>
   <tr><th>Website</th><td><a href="https://www.decahydron.com/" target="_blank" rel="noopener">https://www.decahydron.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/decahydron/" target="_blank" rel="noopener">decahydron</a></td></tr>
-  <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-08)</small><br><small>Rests on a public mention on 2026-08-08. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
@@ -39,6 +38,10 @@ Decahydron is an Irish startup developing an integrated natural hydrogen extract
 
 ## History
 
+- **2026-11-28** — Status: No recent evidence → Active. Rests on a public mention on 2026-08-08.
+- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.decahydron.com/))
+- **2026-11-28** — Pathway changed from Mineralization to CDR in general; Method changed from In-situ mineralization to CO2 transport and storage; Role is now… ([source](https://www.decahydron.com/co2-mineralisation.html))
+- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to In-situ mineralization ([source](https://www.decahydron.com/))
 - **2026-11-15** — Status Active → Moderate
 - **2026-08-15** — Status Moderate → Active
@@ -50,9 +53,9 @@ Decahydron is an Irish startup developing an integrated natural hydrogen extract
 - **2026-04-19** — Classified as Mineralization, side business, 🟢 Active ([source](https://www.decahydron.com/))
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://www.decahydron.com/))
-- **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/decahydron))
-- **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/decahydron))
+- **2026-04-19** — Website address added
+- **2026-04-19** — Added to the directory
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

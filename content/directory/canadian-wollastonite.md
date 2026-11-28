@@ -5,7 +5,7 @@ type: "directory"
 description: "Mines and crushes wollastonite (calcium silicate); supplies the fast-weathering mineral to UNDO for spreading on Ontario farmland to enable enhanced rock weathering CDR."
 url: "/directory/canadian-wollastonite/"
 pathway: "Enhanced Weathering"
-liveliness: "🟡 Moderate"
+liveliness: "🟢 Active"
 seo_title: "Canadian Wollastonite: enhanced weathering equipment and inputs, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://canadianwollastonite.com"
@@ -21,7 +21,7 @@ company_country: "Canada"
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://canadianwollastonite.com" target="_blank" rel="noopener">https://canadianwollastonite.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/canadian-wollastonite/" target="_blank" rel="noopener">canadian-wollastonite</a></td></tr>
-  <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-07-26)</small><br><small>Rests on a public mention on 2026-07-26. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
@@ -36,6 +36,8 @@ Canadian Wollastonite is an Ontario-based industrial minerals mine near Seeley's
 
 ## History
 
+- **2026-11-28** — Status: No recent evidence → Active. Rests on a public mention on 2026-07-26.
+- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://canadianwollastonite.com))
 - **2026-11-28** — Method set to Rock and input supply ([source](https://canadianwollastonite.com))
 - **2026-11-15** — Status Active → Moderate
 - **2026-07-26** — News: Canadian Wollastonite: Kingston leads Ontario in climate action The City of Kingston has announced… ([source](https://www.linkedin.com/company/canadian-wollastonite/#post-5a7da33a9d98))
@@ -46,9 +48,9 @@ Canadian Wollastonite is an Ontario-based industrial minerals mine near Seeley's
 - **2026-04-19** — Classified as Enhanced Weathering, side business, 🟢 Active ([source](https://canadianwollastonite.com/a-deep-dive-into-the-science-of-proving-carbon-capture/))
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://canadianwollastonite.com/a-deep-dive-into-the-science-of-proving-carbon-capture/))
-- **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/canadian-wollastonite))
-- **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/canadian-wollastonite))
+- **2026-04-19** — Website address added
+- **2026-04-19** — Added to the directory
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

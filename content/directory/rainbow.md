@@ -11,6 +11,7 @@ lastmod: "2026-11-28"
 company_url: "https://rainbowstandard.io/"
 company_linkedin: "https://www.linkedin.com/company/rainbowstandard/"
 company_country: "France"
+aliases: ["/directory/riverse/"]
 ---
 
 
@@ -21,8 +22,9 @@ company_country: "France"
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://rainbowstandard.io/" target="_blank" rel="noopener">https://rainbowstandard.io/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/rainbowstandard/" target="_blank" rel="noopener">rainbowstandard</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 3 open roles on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
@@ -36,7 +38,10 @@ Rainbow (formerly Riverse) is a France-based carbon credit standard and registry
 
 ## History
 
+- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://rainbowstandard.io/))
+- **2026-11-28** — Merged a duplicate entry: Riverse renamed its standard and company to Rainbow
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
+- **2026-11-28** — Method set to Registry and standard ([source](https://www.riverse.io/))
 - **2026-11-28** — Method set to Registry and standard ([source](https://rainbowstandard.io/))
 - **2026-11-26** — News: What does it actually take to get a biochar project from production to issued carbon credits? Our... ([source](https://www.linkedin.com/feed/update/urn:li:share:7531637007408656384/))
 - **2026-11-24** — News: Niloufar (Nilou) Sarvian has joined our team as a Science Expert. Nilou will develop and maintain... ([source](https://www.linkedin.com/feed/update/urn:li:share:7530918159558647810/))
@@ -63,10 +68,7 @@ Rainbow (formerly Riverse) is a France-based carbon credit standard and registry
 - **2026-10-22** — News: Swiss start-up Timber Carbon launches AI platform to trade carbon stored in buildings | Panels &… ([source](https://panelsfurnitureasia.com/swiss-start-up-timber-carbon-launches-ai-platform-to-trade-carbon-stored-in-buildings/))
 - **2026-10-21** — News: Timber Carbon Launches AI-Powered Infrastructure for Carbon Removals in Buildings - Akron Beacon… ([source](https://www.beaconjournal.com/press-release/story/251746/timber-carbon-launches-ai-powered-infrastructure-for-carbon-removals-in-buildings/))
 - **2026-10-21** — News: International launch of the world's first AI-powered infrastructure for carbon removals in the… ([source](https://carbonmarketnetwork.com/news/international-launch-of-the-worlds-first-ai-powered-infrastructure-for-carbon-removals-in-the-building-sector/))
-- **2026-10-20** — News: Timber Carbon Launches AI-Powered Infrastructure for Carbon Removals in Buildings - The Columbus… ([source](https://www.dispatch.com/press-release/story/256197/timber-carbon-launches-ai-powered-infrastructure-for-carbon-removals-in-buildings/))
-- **2026-10-20** — News: Timber Carbon Launches AI-Powered Infrastructure for Carbon Removals in Buildings ([source](https://www.einpresswire.com/article/950925458/timber-carbon-launches-ai-powered-infrastructure-for-carbon-removals-in-buildings))
-- **2026-10-20** — News: Internationaler Launch der weltweit ersten KI-gestützten Infrastruktur für Carbon Removals im… ([source](https://immofokus.at/a/internationaler-launch-der-weltweit-ersten-ki-gestuetzten-infrastruktur-fuer-carbon-removals-im-gebaeudesektor))
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

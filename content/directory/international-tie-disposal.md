@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolyzes legacy creosote-treated railroad ties into biochar using Biochar Now kiln technology at a Hamlet, NC facility."
 url: "/directory/international-tie-disposal/"
 pathway: "Biochar"
-liveliness: "🔴 Likely Dead"
+liveliness: "🟡 Moderate"
 seo_title: "International Tie Disposal: biochar division, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://tiedisposal.com/"
@@ -21,7 +21,7 @@ company_country: "United States"
   <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://tiedisposal.com/" target="_blank" rel="noopener">https://tiedisposal.com/</a></td></tr>
-  <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
+  <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Carbon removal is</th><td>division of a larger company</td></tr>
 </table>
 
@@ -35,6 +35,7 @@ International Tie Disposal (ITD) is a subsidiary of Polivka International, a Nor
 
 ## History
 
+- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The…
 - **2026-11-28** — Method set to Biochar production ([source](https://tiedisposal.com/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://www.wbtv.com/2024/03/27/nc-community-battles-against-controversial-railroad-project/))
 - **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://tiedisposal.com/))
@@ -46,4 +47,4 @@ International Tie Disposal (ITD) is a subsidiary of Polivka International, a Nor
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

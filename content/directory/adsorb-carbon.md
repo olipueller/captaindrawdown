@@ -5,7 +5,7 @@ type: "directory"
 description: "Pyrolyzes wood-chip waste at 1,000°C to produce biochar and steam-activated charcoal, with pyrolysis gas incinerated for thermal energy."
 url: "/directory/adsorb-carbon/"
 pathway: "Biochar"
-liveliness: "🔴 Likely Dead"
+liveliness: "🟡 Moderate"
 seo_title: "Adsorb Carbon: biochar company, South Africa | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://adsorb.co.za/"
@@ -23,7 +23,7 @@ company_country: "South Africa"
   <tr><th>Country</th><td>South Africa</td></tr>
   <tr><th>Website</th><td><a href="https://adsorb.co.za/" target="_blank" rel="noopener">https://adsorb.co.za/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/adsorb-technologies-pty-ltd/" target="_blank" rel="noopener">adsorb-technologies-pty-ltd</a></td></tr>
-  <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
+  <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
@@ -38,6 +38,7 @@ Adsorb is a South African manufacturer of activated carbon operating a plant in 
 
 ## History
 
+- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
 - **2026-11-28** — Method set to Biochar production ([source](https://adsorb.co.za/))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://adsorb.co.za/))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://adsorb.co.za/))
@@ -50,4 +51,4 @@ Adsorb is a South African manufacturer of activated carbon operating a plant in 
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

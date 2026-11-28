@@ -5,7 +5,7 @@ type: "directory"
 description: "Operates off-grid pyrolysis kilns at 400–600°C producing high-carbon, low H/C biochar from agricultural biomass for soil application."
 url: "/directory/carbono-capital/"
 pathway: "Biochar"
-liveliness: "🟠 Suspect"
+liveliness: "🟢 Active"
 seo_title: "Carbono Capital: biochar company, Chile | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.carbono.capital/"
@@ -19,9 +19,9 @@ company_country: "Chile"
   <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Chile</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbono.capital/" target="_blank" rel="noopener">https://www.carbono.capital/</a></td></tr>
-  <tr><th>Status</th><td>Suspect (score: 40/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-01-22)</small><br><small>Rests on a dated post on its website of 2026-01-22. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
-  <tr><th>Registry-verified</th><td>Isometric</td></tr>
+  <tr><th>Listed on registries</th><td>Isometric</td></tr>
 </table>
 
 ## About
@@ -32,7 +32,7 @@ Carbono Capital SpA is a Chile-based biochar producer that uses off-grid kilns t
 
 ## Registry Activity
 
-Independently verified by carbon-credit registries:
+Projects that carbon-credit registries list under this company's name:
 
 **Isometric**
 - 1 project · Biochar &nbsp;[↗](https://to.isometric.com/prj_1K1T6SHXE1S0F3H4)
@@ -42,6 +42,7 @@ Independently verified by carbon-credit registries:
 
 ## History
 
+- **2026-11-28** — Status: Suspect → Active. Rests on a dated post on its website of 2026-01-22.
 - **2026-11-28** — Method set to Biochar production ([source](https://www.carbono.capital/))
 - **2026-08-15** — Status Moderate → Suspect ([source](https://www.carbono.capital/))
 - **2026-05-01** — Status Active → Moderate ([source](https://www.carbono.capital/))
@@ -52,4 +53,4 @@ Independently verified by carbon-credit registries:
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

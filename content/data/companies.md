@@ -114,7 +114,7 @@ All files of release 2026-12 on GitHub: [folder `v1/2026-12/`](https://github.co
 - **name, slug, profile_url, url, linkedin_url**: identity and links; the profile page lists the evidence behind every assessment.
 - **country, country_code, region**: head office; ISO 3166-1 alpha-2; region as used in my EU-versus-world tables.
 - **pathway_primary, pathway_secondary, category, cdr_focus**: what the company does; cdr_focus is supplier, division, ecosystem or side_business.
-- **liveliness_tier, liveliness_score**: Active, Moderate, Suspect or Likely Dead, with a 0 to 100 score from public signals (news, hiring, registry issuance, website). An estimate, not a verified fact.
+- **liveliness_tier, liveliness_score**: the status of the company and, in this release, a 0 to 100 score that the next release drops; see [how the status is set](#status).
 - **size_class**: EU SME staff class (micro under 10, small 10 to 49, medium 50 to 249, large 250 and more), derived from the company's LinkedIn size band and headcount signals.
 - **registries, puro_issued_tco2, offsetsdb_issued_tco2**: registry presence and issued tonnes where I ingest the registry.
 - **last_evidence_date, date_added, date_updated**: when I last saw evidence, when the row entered, when it last changed.
@@ -122,7 +122,19 @@ All files of release 2026-12 on GitHub: [folder `v1/2026-12/`](https://github.co
 
 ## Method
 
-The directory started from Grant Faber's public list of CDR companies (January 2026, CC BY-NC-SA 4.0) and is extended once a month by a search across CDR.fyi's supplier list, the Puro.earth and OffsetsDB registries, the cdrjobs board, CDR news, and web searches. A company is added when one of these lists names it or two independent sources do, and it is published once its classification confirms a carbon removal business. The search of 16 November 2026 was the first since the directory was built in April 2026, so release 2026-11.5 holds what was found since then. Each company is classified by pathway and focus, screened for liveliness, and refreshed monthly; readers' corrections are applied nightly. The per-company evidence is on the [directory pages](/directory/). Counts are counts of companies, not tonnes; many entries are early-stage firms.
+The directory started from Grant Faber's public list of CDR companies (January 2026, CC BY-NC-SA 4.0) and is extended once a month from carbon registries (Puro.earth, OffsetsDB), public supplier lists, the cdrjobs board, CDR news and web searches. A name found there is a pointer, not an entry: a company is published once its own website, a registry or its own public posts confirm it and its classification shows a carbon removal business. Each company carries a role (supplier or enabling), one pathway and one method from a fixed list; readers' corrections are applied nightly. Two entries that are one company are merged, and entries that belong to one group (parent, subsidiary, plant) name each other. Counts are counts of companies, not tonnes; many entries are early-stage firms.
+
+## How the status is set {#status}
+
+The status says something about the company, not about how recently I looked. The rule below is in force on the [directory](/directory/) since 28 November 2026; the files of release 2026-12 still carry the earlier tiers (Active, Moderate, Suspect, Likely Dead) and a score, and the next release brings the files in line.
+
+- **Active**: a dated sign of activity from the last 12 months that is about the company itself: credits issued on a registry or a registry project whose crediting period is running, a public mention in the news or on the company's own channels, a dated post on its website, or an open role on the cdrjobs board seen in the last 90 days.
+- **No recent evidence**: I hold nothing dated from the last 12 months. That says nothing against the company; many small firms publish little.
+- **Suspect**: the company's website did not answer or shows a parked domain on the day I looked, although there is a dated sign of activity from the last 12 months; or its removal project is paused.
+- **Likely dead**: the website did not answer or shows a parked domain, and there is no dated sign of activity from the last 12 months.
+
+A company whose end is documented (insolvency, shutdown, takeover) carries no status: it is on the list of [closed companies](/directory/closed/). For a company that runs removal as a division or side business, the status describes the removal activity only; the website and job postings of the wider company do not count. Each company page names the evidence its status rests on and the date. A status changes only when the facts change.
+
 
 ## Versions
 

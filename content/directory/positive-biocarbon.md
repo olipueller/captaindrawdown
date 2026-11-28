@@ -5,7 +5,7 @@ type: "directory"
 description: "Manufactures and distributes FSC-accredited biochar from virgin waste-stream biomass (including invasive species clearance), graded 0–20mm, for agriculture, horticulture and industrial use."
 url: "/directory/positive-biocarbon/"
 pathway: "Biochar"
-liveliness: "🔴 Likely Dead"
+liveliness: "🟡 Moderate"
 seo_title: "Positive Biocarbon: biochar as a side business, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://positivebiocarbon.com/gb/"
@@ -21,7 +21,7 @@ company_country: "United Kingdom"
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://positivebiocarbon.com/gb/" target="_blank" rel="noopener">https://positivebiocarbon.com/gb/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/rectella-international-ltd-positive-biocarbon/" target="_blank" rel="noopener">rectella-international-ltd-positive-biocarbon</a></td></tr>
-  <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
+  <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
@@ -36,6 +36,7 @@ Positive BioCarbon is a biochar brand launched in 2021 by Rectella International
 
 ## History
 
+- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The…
 - **2026-11-28** — Method set to Biochar production ([source](https://positivebiocarbon.com/gb/))
 - **2026-09-15** — Status Active → Likely Dead ([source](https://positivebiocarbon.com/gb/))
 - **2026-05-01** — Status Moderate → Active ([source](https://positivebiocarbon.com/gb/))
@@ -47,4 +48,4 @@ Positive BioCarbon is a biochar brand launched in 2021 by Rectella International
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

@@ -21,11 +21,10 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.graphyte.com/" target="_blank" rel="noopener">https://www.graphyte.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/graphytecarbon/" target="_blank" rel="noopener">graphytecarbon</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-18)</small><br><small>Rests on a public mention on 2026-11-18 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Open roles</th><td>2 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
-  <tr><th>Registry-verified</th><td>Isometric <small>(last issuance: 2024-11-07)</small></td></tr>
+  <tr><th>Listed on registries</th><td>Isometric <small>(last issuance: 2024-11-07)</small></td></tr>
 </table>
 
 ## About
@@ -36,7 +35,7 @@ Graphyte is a US carbon removal startup founded in 2023 and based in Pine Bluff,
 
 ## Registry Activity
 
-Independently verified by carbon-credit registries:
+Projects that carbon-credit registries list under this company's name:
 
 **Isometric**
 - 1 project · Biomass Burial · 16,605 tCO₂ issued · 10,824 retired · first issued 2024-11-07 &nbsp;[↗](https://to.isometric.com/prj_1J4P33N6W1S0RKE2)
@@ -46,7 +45,6 @@ Independently verified by carbon-credit registries:
 ## Registry Memberships
 
 - [Isometric](https://registry.isometric.com/)
-- Cdrjobsearth
 
 ## History
 
@@ -83,4 +81,4 @@ Independently verified by carbon-credit registries:
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

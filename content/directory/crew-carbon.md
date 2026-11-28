@@ -22,12 +22,12 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://crewcarbon.com/" target="_blank" rel="noopener">https://crewcarbon.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/crew-carbon/" target="_blank" rel="noopener">crew-carbon</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 5 open roles on the cdrjobs board on 2026-11-28 and 4 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Open roles</th><td>8 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
+  <tr><th>Open roles</th><td>5 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
   <tr><th>CDI Portfolio</th><td>yes</td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
-  <tr><th>Registry-verified</th><td>Isometric <small>(last issuance: 2025-12-18)</small></td></tr>
+  <tr><th>Listed on registries</th><td>Isometric <small>(last issuance: 2025-12-18)</small></td></tr>
 </table>
 
 ## About
@@ -38,17 +38,16 @@ CREW Carbon is a US-based CDR startup founded in 2022 by Joachim Katchinoff and 
 
 ## Registry Activity
 
-Independently verified by carbon-credit registries:
+Projects that carbon-credit registries list under this company's name:
 
 **Isometric**
-- 2 projects · Unknown · 526 tCO₂ issued · 166 retired · first issued 2025-04-30 &nbsp;[↗](https://to.isometric.com/prj_1K3S0527T1S0KYXT)
+- 2 projects · 526 tCO₂ issued · 166 retired · first issued 2025-04-30 &nbsp;[↗](https://to.isometric.com/prj_1K3S0527T1S0KYXT)
 
 <small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). Refreshed monthly.</small>
 
 ## Registry Memberships
 
 - [Isometric](https://registry.isometric.com/)
-- Cdrjobsearth
 
 ## History
 
@@ -57,7 +56,7 @@ Independently verified by carbon-credit registries:
 - **2026-11-13** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has... ([source](https://www.linkedin.com/company/nulife-greentech/#post-e66e2e377376))
 - **2026-10-19** — News: CREW Carbon: PARC Spotlight | CREW Carbon How can we improve wastewater treatment while reducing… ([source](https://www.linkedin.com/company/crew-carbon/#post-cab200f52e4f))
 - **2026-10-12** — News: NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has… ([source](https://www.linkedin.com/company/nulife-greentech/#post-5e4eb86cc6d0))
-- **2026-09-25** — News: Big CDR Deal Alert! CREW Carbon &lt;&gt; Microsoft ([source](https://www.cdr.fyi/blog/cdr-deal-alert-2026-08-04))
+- **2026-09-25** — News: Big CDR Deal Alert! CREW Carbon &lt;&gt; Microsoft
 - **2026-09-25** — News: #weftec2026 #weftec2026 #processintensification #intensification #bnr #decarbonization #wastewater… ([source](https://www.linkedin.com/feed/update/urn:li:share:7508897661589209089/))
 - **2026-09-23** — News: We had a great time at WaterJAM last week! It&amp;#39;s always fantastic to catch up with old… ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7508212029195870208/))
 - **2026-09-18** — News: Ocean Alkalinity Enhancement ([source](https://doi.org/10.17226/29342/8.1.0))
@@ -76,13 +75,13 @@ Independently verified by carbon-credit registries:
 - **2026-08-13** — News: Graphyte: Midway through the year and happy to report that the Frontier portfolio has removed… ([source](https://www.linkedin.com/company/graphytecarbon/#post-98b280ac61ac))
 - **2026-08-12** — News: Microsoft Signs Carbon Removal Deal With Crew Carbon ([source](https://impakter.com/microsoft-signs-carbon-removal-deal-with-crew-carbon/))
 - **2026-08-12** — News: Microsoft Purchases Carbon Removal Units from Crew Carbon - COINTURK FINANCE ([source](https://finance.coin-turk.com/microsoft-purchases-carbon-removal-units-from-crew-carbon/))
-- **2026-08-12** — News: CDR.fyi: This week saw some huge developments in durable CDR, as Microsoft bought 23,602 tonnes… ([source](https://www.linkedin.com/company/cdr-fyi/#post-9bb0bb24022d))
 - **2026-08-11** — News: Microsoft Backs CREW Carbon Wastewater Removal Deal - ESG News ([source](https://esgnews.com/microsoft-backs-crew-carbon-wastewater-removal-deal/))
 - **2026-08-10** — News: CREW Carbon: Frontier just committed an additional $915M to carbon dioxide removal — bringing their ([source](https://www.linkedin.com/company/crew-carbon/#post-0b276c342221))
 - **2026-08-10** — News: CREW Carbon: CREW has signed a long-term CO2 removal offtake agreement with Microsoft ! When some ([source](https://www.linkedin.com/company/crew-carbon/#post-ea42e8b16d24))
 - **2026-08-08** — News: Microsoft Secures 23,602 Carbon Removal Credits from CREW Carbon to Diversify Portfolio &#8211… ([source](https://biochartoday.com/news/microsoft-secures-23602-carbon-removal-credits-from-crew-carbon-to-diversify-portfolio/?utm_source=bluesky&utm_medium=jetpack_social))
 - **2026-08-07** — News: Microsoft inks wastewater carbon removal deal with Crew Carbon | BusinessGreen News ([source](https://www.businessgreen.com/news/4534043/microsoft-inks-wastewater-carbon-removal-deal-crew-carbon))
+- **2026-08-07** — News: Why Wastewater Carbon Removal Matters for Oceans - CREW Carbon ([source](https://crewcarbon.com/why-wastewater-carbon-removal-matters-for-oceans/))
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

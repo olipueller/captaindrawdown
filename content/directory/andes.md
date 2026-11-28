@@ -22,8 +22,9 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.andes.bio/" target="_blank" rel="noopener">https://www.andes.bio/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/andesbio/" target="_blank" rel="noopener">andesbio</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 1 open role on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
@@ -40,16 +41,12 @@ Andes is a climate tech startup headquartered in Alameda, California that uses b
 - **2026-11-28** — Method set to Biological mineralization ([source](https://www.andes.bio/))
 - **2026-11-07** — News: Andes: New carbon dioxide removal methodology published! Gold Standard has released a Microbial... ([source](https://www.linkedin.com/company/andesbio/#post-84deb749fb05))
 - **2026-10-03** — News: Andes: We are proud to share that Andes has been selected as a winner of CarbonX Program 2.0… ([source](https://www.linkedin.com/company/andesbio/#post-e08aaae53a65))
-- **2026-09-05** — News: Flux: From Lab to Scale.....CarbonX 2.0 Winners of $30M are in. We at CDR.fyi are thrilled to… ([source](https://www.linkedin.com/company/flux-carbon/#post-04a10797fc3a))
 - **2026-08-29** — News: Andes: We’re excited to share that Gold Standard’s Microbial Carbon Dioxide Mineralisation… ([source](https://www.linkedin.com/company/andesbio/#post-7b4f2165608b))
-- **2026-08-14** — News: PyroCCS: From Lab to Scale.....CarbonX 2.0 Winners of $30M are in. We at CDR.fyi are thrilled… ([source](https://www.linkedin.com/company/pyroccs/#post-04a10797fc3a))
 - **2026-08-12** — News: Andes: Weâre excited to share that Gold Standardâs Microbial Carbon Dioxide Mineralisation… ([source](https://www.linkedin.com/company/andesag/#post-cfd693e3273f))
 - **2026-08-07** — News: River dissolved inorganic carbon losses from the Andes to lowland Amazon via cryptic sedimentary… ([source](https://doi.org/10.31223/x5wj68))
-- **2026-08-03** — News: Flux: From Lab to Scale.....CarbonX 2.0 Winners of $30M are in. We at CDR.fyi are thrilled to… ([source](https://www.linkedin.com/company/flux-earth/#post-04a10797fc3a))
 - **2026-07-29** — News: Andes: New carbon dioxide removal methodology published! Gold Standard has released a Microbial… ([source](https://www.linkedin.com/company/andesag/#post-b196a23ec4b5))
 - **2026-07-29** — News: Andes: We’re excited to share that Gold Standard’s Microbial Carbon Dioxide Mineralisation… ([source](https://www.linkedin.com/company/andesag/#post-183b4a500557))
 - **2026-07-29** — News: Andes: We are proud to share that Andes has been selected as a winner of CarbonX Program 2.0… ([source](https://www.linkedin.com/company/andesag/#post-f4c5b13f79c5))
-- **2026-07-23** — News: Aircapture: From Lab to Scale.....CarbonX 2.0 Winners of $30M are in. We at CDR.fyi are… ([source](https://www.linkedin.com/company/aircapture-llc/#post-cab7b79b16ad))
 - **2026-07-21** — News: Synergistic Effects of a Microbial Amendment and Crushed Basalt: Soil Geochemical and Microbial… ([source](https://cdrxiv.org/preprint/369))
 - **2026-07-21** — News: Bacillus subtilis-mediated weathering of basalt revealed through sporulation ([source](https://cdrxiv.org/preprint/480))
 - **2026-07-15** — Status Suspect → Active ([source](https://www.andes.bio/carbon-removals))
@@ -65,4 +62,4 @@ Andes is a climate tech startup headquartered in Alameda, California that uses b
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

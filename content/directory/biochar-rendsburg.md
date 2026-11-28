@@ -9,7 +9,6 @@ liveliness: "🟠 Suspect"
 seo_title: "Biochar Rendsburg: biochar company, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://biochar-rd.de/"
-company_linkedin: "https://www.linkedin.com/company/biochar-zero/"
 company_country: "Germany"
 ---
 
@@ -20,9 +19,7 @@ company_country: "Germany"
   <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://biochar-rd.de/" target="_blank" rel="noopener">https://biochar-rd.de/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biochar-zero/" target="_blank" rel="noopener">biochar-zero</a></td></tr>
-  <tr><th>Status</th><td>Suspect (score: 40/100)</td></tr>
-  <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Status</th><td>Suspect <small>(newest dated evidence: 2026-01-24)</small><br><small>Has a registry entry of 2026-01-24, but its website address no longer resolves (2026-11-28). <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
@@ -34,6 +31,7 @@ Biochar Rendsburg GmbH (HRB 21733 KI, Kiel) was registered in May 2020 in Borgst
 
 ## History
 
+- **2026-11-28** — LinkedIn link removed: it led to the page of a biochar directory; the size class read from it is removed with it
 - **2026-11-28** — Method set to Biochar production ([source](https://biochar-rd.de/))
 - **2026-11-16** — Status Moderate → Suspect ([source](https://tracxn.com/d/legal-entities/germany/biochar-rendsburg-gmbh/__PlDl7oZjxuGT43ozFF94nLmG0Kg7oP7G9heBS_Lmp4s))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://biochar-zero.com/company/biochar-rendsburg-gmbh/))
@@ -46,4 +44,4 @@ Biochar Rendsburg GmbH (HRB 21733 KI, Kiel) was registered in May 2020 in Borgst
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

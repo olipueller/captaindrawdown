@@ -5,7 +5,7 @@ type: "directory"
 description: "Aqueous electrochemical DAC using earth-abundant electroactive capturing agents (e.g., Alizarin Red S) in a redox flow cell, with storage via natural mineral carbonation."
 url: "/directory/dac-labs/"
 pathway: "DAC"
-liveliness: "🔴 Likely Dead"
+liveliness: "🟡 Moderate"
 seo_title: "DAC Labs: direct air capture company, Australia | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.daclaboratories.com/"
@@ -22,7 +22,7 @@ company_country: "Australia"
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Website</th><td><a href="https://www.daclaboratories.com/" target="_blank" rel="noopener">https://www.daclaboratories.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/dac-laboratories/" target="_blank" rel="noopener">dac-laboratories</a></td></tr>
-  <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
+  <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
@@ -37,6 +37,7 @@ Dac Labs (Dac Laboratories) is a University of Sydney spinout developing a low-c
 
 ## History
 
+- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
 - **2026-11-28** — Method set to Electrochemical ([source](https://www.daclaboratories.com/))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://www.daclaboratories.com/media))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://www.daclaboratories.com/media))
@@ -46,10 +47,10 @@ Dac Labs (Dac Laboratories) is a University of Sydney spinout developing a low-c
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.daclaboratories.com/))
 - **2026-04-19** — Merged a duplicate entry: Dac Laboratories
 - **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.daclaboratories.com/))
-- **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/dac-laboratories))
+- **2026-04-19** — Added to the directory
 - **2026-04-19** — Status Active → Likely Dead ([source](https://www.daclaboratories.com/media))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

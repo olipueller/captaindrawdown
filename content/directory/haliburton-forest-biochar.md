@@ -5,7 +5,7 @@ type: "directory"
 description: "Slow pyrolysis of sustainably harvested hardwood sawmill residues (chips, sawdust, bark) producing high-carbon (70-95%) biochar, including a micronized/exfoliated grade for industrial applications."
 url: "/directory/haliburton-forest-biochar/"
 pathway: "Biochar"
-liveliness: "🟠 Suspect"
+liveliness: "🟢 Active"
 seo_title: "Haliburton Forest Biochar: biochar division, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.haliburtonforestbiochar.com/"
@@ -19,7 +19,7 @@ company_country: "Canada"
   <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://www.haliburtonforestbiochar.com/" target="_blank" rel="noopener">https://www.haliburtonforestbiochar.com/</a></td></tr>
-  <tr><th>Status</th><td>Suspect (score: 40/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2025-12-09)</small><br><small>Rests on a registry entry of 2025-12-09. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Carbon removal is</th><td>division of a larger company</td></tr>
 </table>
 
@@ -33,6 +33,7 @@ Haliburton Forest Biochar (HFB) is a subsidiary of Haliburton Forest & Wild Life
 
 ## History
 
+- **2026-11-28** — Status: Suspect → Active. Rests on a registry entry of 2025-12-09.
 - **2026-11-28** — Method set to Biochar production ([source](https://www.haliburtonforestbiochar.com/))
 - **2026-06-15** — Status Moderate → Suspect ([source](https://www.ontario.ca/page/2025-interim-report-forest-biomass-action-plan))
 - **2026-05-01** — Status Active → Moderate ([source](https://www.ontario.ca/page/2025-interim-report-forest-biomass-action-plan))
@@ -43,4 +44,4 @@ Haliburton Forest Biochar (HFB) is a subsidiary of Haliburton Forest & Wild Life
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

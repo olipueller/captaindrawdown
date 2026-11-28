@@ -71,7 +71,7 @@ _Note on the striped bars: the most recent ~3 years are visibly understated. Sta
 
 ## Liveliness by size
 
-Share of liveliness tiers within each size class. Liveliness is a composite signal (job postings, hiring, news matches in the last 90 days, a live homepage), re-evaluated monthly: one credible heartbeat puts a company in Active; companies with no positive signal and no fresh news drift into Suspect or the bottom tier.
+Share of the status tiers within each size class. A company is Active with a dated sign of activity from the last 12 months (a registry entry, news, a dated post on its website, an open role); without one it stands under No recent evidence, which says nothing against it. Suspect and Likely dead need a website that no longer answers or is parked ([the rule](/data/companies/#status)).
 
 Read it as: where do the likely-dead companies sit by size? Micro firms going quiet is the normal churn of a startup field and mostly noise; medium or large companies in the lower tiers would be a real warning about the pathways they belong to.
 
@@ -129,4 +129,4 @@ The same view, one pathway at a time; a researcher who works on two pathways app
 
 ---
 
-> **Sources.** LinkedIn size bands and other staff signals for the EU SME size classes (per-company headcounts are licensed and not published); WHOIS for domain-registration years as the founding proxy; OpenAlex and ORCID behind the CDR Researcher Census; and the [CDR Company Directory](/directory/) for every company under every chart. Liveliness tiers are re-evaluated monthly from the stored signals. The same data, versioned and citable: [captaindrawdown.com/data](/data/). Corrections: [info@carbon-drawdown.de](mailto:info@carbon-drawdown.de); they appear in the next data release.
+> **Sources.** LinkedIn size bands and other staff signals for the EU SME size classes (per-company headcounts are licensed and not published); WHOIS for domain-registration years as the founding proxy; OpenAlex and ORCID behind the CDR Researcher Census; and the [CDR Company Directory](/directory/) for every company under every chart. The status of a company rests on dated evidence ([the rule](/data/companies/#status)). The same data, versioned and citable: [captaindrawdown.com/data](/data/). Corrections: [info@carbon-drawdown.de](mailto:info@carbon-drawdown.de); they appear in the next data release.

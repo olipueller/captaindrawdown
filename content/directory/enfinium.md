@@ -21,7 +21,7 @@ company_country: "United Kingdom"
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://enfinium.co.uk/" target="_blank" rel="noopener">https://enfinium.co.uk/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/enfiniumuk/" target="_blank" rel="noopener">enfiniumuk</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-09)</small><br><small>Rests on a public mention on 2026-11-09. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Large (250+) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
@@ -54,13 +54,13 @@ enfinium is one of the UK's largest energy-from-waste operators, running six fac
 - **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://enfinium.co.uk/nuadas-next-generation-carbon-capture-technology-goes-live-at-enfiniums-energy-from-waste-plant/))
 - **2026-04-19** — Merged a duplicate entry: enfinium limited
 - **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://enfinium.co.uk/nuadas-next-generation-carbon-capture-technology-goes-live-at-enfiniums-energy-from-waste-plant/))
-- **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/enfinium-limited))
+- **2026-04-19** — Website address added
 - **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://enfinium.co.uk/))
-- **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/enfinium-limited))
+- **2026-04-19** — Added to the directory
 - **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.letsrecycle.com/news/enfinium-submits-plan-for-full-scale-carbon-capture-at-parc-adfer-efw/))
 - **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://enfinium.co.uk/enfinium-announces-next-phase-of-carbon-capture-technology-programme-trialling-next-generation-british-technology-and-accelerating-carbon-capture-in-wales/))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

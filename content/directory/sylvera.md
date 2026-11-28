@@ -21,10 +21,10 @@ company_country: "United Kingdom"
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.sylvera.com/" target="_blank" rel="noopener">https://www.sylvera.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sylveracarbon/" target="_blank" rel="noopener">sylveracarbon</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a public mention on 2026-11-16 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Open roles</th><td>7 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Open roles</th><td>6 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About
@@ -34,12 +34,10 @@ Sylvera is a UK-based carbon credit ratings and data platform that independently
 ![Sylvera website](/screenshots/sylvera.png)
 
 
-## Registry Memberships
-
-- Cdrjobsearth
 
 ## History
 
+- **2026-11-28** — Focus set to side business ([source](https://www.linkedin.com/company/deep-sky-climate/#post-a9c652e34be2))
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Rating and insurance ([source](https://www.sylvera.com/))
 - **2026-11-16** — News: Truecoco Ghana: We are pleased to announce that Truecoco Ghana, Tikobo One has been assigned a... ([source](https://www.linkedin.com/company/truecoco-ghana-ltd/#post-7443e0f8705d))
@@ -69,8 +67,7 @@ Sylvera is a UK-based carbon credit ratings and data platform that independently
 - **2026-08-04** — News: Sylvera: Today is Earth Overshoot Day, the day humanity's used up what nature can regenerate this… ([source](https://www.linkedin.com/company/sylveracarbon/#post-9cf34604b259))
 - **2026-08-04** — News: Sylvera: Alternate Wetting and Drying (AWD) reduces methane emissions and water consumption through ([source](https://www.linkedin.com/company/sylveracarbon/#post-d06eb1d1a2d7))
 - **2026-07-31** — News: Sylvera Launches First-Of-Its-Kind Open Carbon Data Project Backed By The Rockefeller Foundation… ([source](https://carbonherald.com/sylvera-launches-first-of-its-kind-open-carbon-data-project-backed-by-the-rockefeller-foundation-and-meta/?utm_source=rss&utm_medium=rss&utm_campaign=sylvera-launches-first-of-its-kind-open-carbon-data-project-backed-by-the-rockefeller-foundation-and-meta))
-- **2026-07-31** — News: Tera Carbon Pte Ltd: An exciting update as we focus on transparency and quality as an impact… ([source](https://www.linkedin.com/company/teracarbon/#post-9db35c156663))
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

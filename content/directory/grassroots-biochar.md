@@ -5,7 +5,7 @@ type: "directory"
 description: "Kon-Tiki flame-curtain pyrolysis of biomass producing EBC-certified biochar for Swedish agriculture, horticulture, and soil management."
 url: "/directory/grassroots-biochar/"
 pathway: "Biochar"
-liveliness: "🔴 Likely Dead"
+liveliness: "🟡 Moderate"
 seo_title: "Grassroots Biochar: biochar company, Sweden | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://grassrootsbiochar.nu/"
@@ -21,7 +21,7 @@ company_country: "Sweden"
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://grassrootsbiochar.nu/" target="_blank" rel="noopener">https://grassrootsbiochar.nu/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/grassroots-biochar-ab/" target="_blank" rel="noopener">grassroots-biochar-ab</a></td></tr>
-  <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
+  <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
@@ -36,6 +36,7 @@ Grassroots Biochar AB is a small Swedish biochar producer based on Öland/Kalmar
 
 ## History
 
+- **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
 - **2026-11-28** — Method set to Biochar production ([source](https://grassrootsbiochar.nu/))
 - **2026-07-15** — Status Suspect → Likely Dead ([source](https://biochartoday.com/blog/context-is-everything-lessons-from-small-scale-biochar-production/))
 - **2026-05-01** — Status Moderate → Suspect ([source](https://biochartoday.com/blog/context-is-everything-lessons-from-small-scale-biochar-production/))
@@ -46,4 +47,4 @@ Grassroots Biochar AB is a small Swedish biochar producer based on Öland/Kalmar
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

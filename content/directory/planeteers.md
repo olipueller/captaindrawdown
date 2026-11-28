@@ -4,9 +4,9 @@ layout: "single"
 type: "directory"
 description: "Reactor-based ocean alkalinity enhancement: captures CO2 from point sources (e.g."
 url: "/directory/planeteers/"
-pathway: "Ocean CDR"
+pathway: "Enhanced Weathering"
 liveliness: "🟢 Active"
-seo_title: "Planeteers: ocean CDR company, Germany | Captain Drawdown"
+seo_title: "Planeteers: enhanced weathering company, Germany | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://planeteers.de/"
 company_linkedin: "https://www.linkedin.com/company/planeteersgmbh/"
@@ -14,20 +14,21 @@ company_country: "Germany"
 ---
 
 
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Biogenic CO₂, for example from wastewater treatment, that Planeteers converts with limestone into dissolved bicarbonate and stores in water counts as removal; CO₂ captured from fossil or process sources such as cement or lime plants does not.</p></div>
+
 <table class="company-facts">
-  <tr><th>Pathway</th><td>Ocean CDR</td></tr>
+  <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
   <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Secondary pathways</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Ocean alkalinity enhancement<br><small>Adds alkaline minerals or solutions directly to seawater or the coast.</small></td></tr>
+  <tr><th>Method</th><td>Wastewater alkalinity enhancement<br><small>Doses alkaline minerals in wastewater treatment plants.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://planeteers.de/" target="_blank" rel="noopener">https://planeteers.de/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/planeteersgmbh/" target="_blank" rel="noopener">planeteersgmbh</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 2 open roles on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Open roles</th><td>2 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
+  <tr><th>Open roles</th><td>2 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
   <tr><th>CDI Portfolio</th><td>yes</td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
-  <tr><th>Registry-verified</th><td>Isometric</td></tr>
+  <tr><th>Listed on registries</th><td>Isometric</td></tr>
 </table>
 
 ## About
@@ -38,19 +39,18 @@ Planeteers is a Hamburg-based climate-tech company founded in December 2022 by e
 
 ## Registry Activity
 
-Independently verified by carbon-credit registries:
+Projects that carbon-credit registries list under this company's name:
 
 **Isometric**
-- 1 project · Unknown &nbsp;[↗](https://to.isometric.com/prj_1K4SN1CT61S0NZ7N)
+- 1 project &nbsp;[↗](https://to.isometric.com/prj_1K4SN1CT61S0NZ7N)
 
 <small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). Refreshed monthly.</small>
 
-## Registry Memberships
-
-- Cdrjobsearth
 
 ## History
 
+- **2026-11-28** — Secondary pathways set to none
+- **2026-11-28** — Pathway changed from Ocean CDR to Enhanced Weathering; Method changed from Ocean alkalinity enhancement to Wastewater alkalinity enhancement ([source](https://planeteers.de/))
 - **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://planeteers.de/))
 - **2026-11-25** — News: Planeteers | 35 likes · 2 comments | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:share:7524060327618084864/))
 - **2026-11-18** — News: Please join us in welcoming Eugene Collins, our newest Planeteer! Eugene brings over eight... ([source](https://www.linkedin.com/feed/update/urn:li:share:7526653731229253632/))
@@ -79,9 +79,7 @@ Independently verified by carbon-credit registries:
 - **2026-08-14** — News: #climatefinance #climateinfrastructure #climatetech #mrv | Planeteers ([source](https://www.linkedin.com/feed/update/urn:li:share:7490042511680319488/))
 - **2026-08-07** — News: #carboncapture #carbonstorage #climatetech #industrialpartnerships #wastewatertreatment #mrv |… ([source](https://www.linkedin.com/feed/update/urn:li:share:7490035124017971200/))
 - **2026-07-31** — News: #carbonremoval #carboncaptureandstorage #ccs #mrv #climatetech | Planeteers ([source](https://www.linkedin.com/feed/update/urn:li:share:7487770657439739904/))
-- **2026-07-27** — News: Please join us in welcoming Léo Tambourgi, our newest Planeteer! Having recently completed his ([source](https://www.linkedin.com/feed/update/urn:li:share:7487468124733259776/))
-- **2026-07-23** — News: #carbonremoval #cdr #carbonmanagement #climatetech | Planeteers ([source](https://www.linkedin.com/feed/update/urn:li:share:7485967332159406082/))
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

@@ -17,12 +17,11 @@ company_country: "Germany"
 <table class="company-facts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
   <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Secondary pathways</th><td>CDR in general</td></tr>
   <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</small></td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbon-drawdown.de" target="_blank" rel="noopener">https://www.carbon-drawdown.de</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-drawdown-initiative/" target="_blank" rel="noopener">carbon-drawdown-initiative</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-25)</small><br><small>Rests on a post dated 2026-11-25 on its website and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
@@ -37,6 +36,7 @@ Carbon Drawdown Initiative GmbH is a philanthropically-funded German organizatio
 
 ## History
 
+- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Services and field building ([source](https://www.carbon-drawdown.de))
 - **2026-11-19** — News: Laboratoire de Météorologie Dynamique: Great things come in waves. For months, we've been building... ([source](https://www.linkedin.com/company/laboratoire-des-sciences-du-climat-et-de-l-environnement/#post-ffe2840483dc))
 - **2026-11-19** — News: Carbon Drawdown Initiative: Carbon dioxide removal made it into the draft COP31 deal Huge news... ([source](https://www.linkedin.com/company/carbon-drawdown-initiative/#post-ee9dc01caf9f))
@@ -66,8 +66,7 @@ Carbon Drawdown Initiative GmbH is a philanthropically-funded German organizatio
 - **2026-08-22** — News: Carbon Drawdown Initiative: Alkalinity is the number we actually care about, and it's slow and… ([source](https://www.linkedin.com/company/carbon-drawdown-initiative/#post-add698a7f645))
 - **2026-08-21** — News: Alkalinity is the number we actually care about, and it&amp;#39;s slow and expensive: pump the… ([source](https://www.linkedin.com/feed/update/urn:li:share:7496189729466572801/))
 - **2026-08-19** — News: Part 2 of our XXL Lysimeter Experiment left the leachate data flat. Part 3 turns to the buried… ([source](https://www.linkedin.com/feed/update/urn:li:share:7495826821377200130/))
-- **2026-08-19** — News: The soil breathes: how temperature and CO2 drive the weathering signal &mdash; Carbon Drawdown… ([source](https://www.carbon-drawdown.de/blog/2026-7-19-the-soil-breathes-how-temperature-and-co-drive-the-weathering-signal))
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

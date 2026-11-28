@@ -5,7 +5,7 @@ type: "directory"
 description: "Cultivates native diatoms in photobioreactors and releases them into nutrient-polluted coastal dead zones so their silica shells sink and sequester carbon in marine sediments."
 url: "/directory/lillianah-technologies/"
 pathway: "Ocean CDR"
-liveliness: "🟠 Suspect"
+liveliness: "🟢 Active"
 seo_title: "Lillianah Technologies: ocean CDR as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.lillianah.com/"
@@ -21,7 +21,7 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.lillianah.com/" target="_blank" rel="noopener">https://www.lillianah.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/lillianah-technologies/" target="_blank" rel="noopener">lillianah-technologies</a></td></tr>
-  <tr><th>Status</th><td>Suspect (score: 40/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-03-11)</small><br><small>Rests on a registry entry of 2026-03-11. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
@@ -36,6 +36,7 @@ Lillianah Technologies is a Houston-based ocean CDR startup that cultivates nati
 
 ## History
 
+- **2026-11-28** — Status: Suspect → Active. Rests on a registry entry of 2026-03-11.
 - **2026-11-28** — Focus set to side business: No named project or registry entry in the text read; the website describes self-manufactured photobioreactors… ([source](https://www.lillianah.com/buy-carbon-contact))
 - **2026-11-28** — Method set to Ocean fertilisation ([source](https://www.lillianah.com/))
 - **2026-11-15** — Status Active → Suspect ([source](registry_activity))
@@ -47,4 +48,4 @@ Lillianah Technologies is a Houston-based ocean CDR startup that cultivates nati
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

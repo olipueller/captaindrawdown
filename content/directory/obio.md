@@ -21,7 +21,7 @@ company_country: "Norway"
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Website</th><td><a href="https://www.obio.no/" target="_blank" rel="noopener">https://www.obio.no/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/obio-norge/" target="_blank" rel="noopener">obio-norge</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-05)</small><br><small>Rests on a public mention on 2026-10-05. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
@@ -48,12 +48,12 @@ OBIO AS is a Norwegian biochar company that built and operates the first industr
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.obio.no/about-us))
 - **2026-04-19** — Merged a duplicate entry: Oplandske Bioenergi (OBIO)
 - **2026-04-19** — Status Active → Moderate
-- **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/oplandske-bio-rudshogda))
-- **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/oplandske-bio-rudshogda))
+- **2026-04-19** — Website address added
+- **2026-04-19** — Added to the directory
 - **2026-04-19** — Status Active → Suspect ([source](https://biochartoday.com/news/norwegian-startup-obiochar-uses-biochar-for-healthier-livestock-richer-soil-and-carbon-removal/))
 - **2026-04-18** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.obio.no/about-us))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

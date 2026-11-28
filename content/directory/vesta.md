@@ -22,7 +22,7 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.vesta.earth/" target="_blank" rel="noopener">https://www.vesta.earth/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/vestaearth/" target="_blank" rel="noopener">vestaearth</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-25)</small><br><small>Rests on a public mention on 2026-11-25 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
@@ -56,8 +56,8 @@ Vesta (formerly Project Vesta) is a San Francisco-based Public Benefit Corporati
 - **2026-04-19** — Merged a duplicate entry: Project Vesta
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as Enhanced Weathering, supplier, 🟢 Active ([source](https://www.vesta.earth/))
-- **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/project-vesta))
-- **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/project-vesta))
+- **2026-04-19** — Website address added
+- **2026-04-19** — Added to the directory
 - **2026-04-19** — Status Active → Moderate ([source](https://en.wikipedia.org/wiki/Project_Vesta))
 - **2026-04-19** — Classified as ?, supplier, 🟢 Active ([source](https://www.vesta.earth/))
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://www.vesta.earth/))
@@ -65,4 +65,4 @@ Vesta (formerly Project Vesta) is a San Francisco-based Public Benefit Corporati
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

@@ -21,7 +21,7 @@ company_country: "Netherlands"
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://www.seao2.com/" target="_blank" rel="noopener">https://www.seao2.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/seao2-io/" target="_blank" rel="noopener">seao2-io</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-08)</small><br><small>Rests on a public mention on 2026-11-08 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
@@ -44,7 +44,6 @@ SeaO2 is a Dutch TU Delft spin-off founded in 2021 offering direct ocean capture
 - **2026-10-02** — News: CarbonBlue And CTRL-S To Carry On SeaO2’s Legacy ([source](https://carbonherald.com/carbonblue-and-ctrl-s-to-carry-on-seao2s-legacy/?utm_source=rss&utm_medium=rss&utm_campaign=carbonblue-and-ctrl-s-to-carry-on-seao2s-legacy))
 - **2026-09-03** — News: SeaO2: We need your help! In one week, SeaO2 will cease to exist. Not because the technology… ([source](https://www.linkedin.com/company/seao2-io/#post-001a20d5fa03))
 - **2026-08-27** — News: SeaO2: A month ago, we raised the alarm and last week, the outcome we fought so hard to avoid… ([source](https://www.linkedin.com/company/seao2-io/#post-e94b8ae057f3))
-- **2026-08-19** — News: CDR.fyi: It's August 2026. How confident are you in the durable CDR market right now? July was… ([source](https://www.linkedin.com/company/cdr-fyi/#post-a0c497a2cd45))
 - **2026-07-26** — News: Supporting data for: Using the Seasonal Cycle for Monitoring and Guiding Ocean Alkalinity… ([source](https://doi.org/10.5281/zenodo.21474671))
 - **2026-07-22** — News: SeaO2: A month ago, we raised the alarm and last week, the outcome we fought so hard to avoid… ([source](https://www.linkedin.com/company/seao2-io/#post-9a45fd4a0b40))
 - **2026-07-17** — News: Commercial and logistical considerations for MCDR implementation ([source](https://www.openaccessgovernment.org/article/commercial-and-logistical-considerations-for-mcdr-implementation/211961/))
@@ -54,4 +53,4 @@ SeaO2 is a Dutch TU Delft spin-off founded in 2021 offering direct ocean capture
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

@@ -5,7 +5,7 @@ type: "directory"
 description: "Online searchable database and dashboard that tracks CDR deals, projects, policies and research papers, with every record dated and linked to its source."
 url: "/directory/carbon-curve-intelligence/"
 pathway: "CDR in general"
-liveliness: "🟡 Moderate"
+liveliness: "🟢 Active"
 seo_title: "Carbon Curve Intelligence: carbon removal services across pathways, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://intelligence.carboncurve.co"
@@ -19,7 +19,7 @@ company_country: "Canada"
   <tr><th>Method</th><td>Software and data<br><small>Software, data or analytics for the removal market that is not MRV.</small></td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://intelligence.carboncurve.co" target="_blank" rel="noopener">https://intelligence.carboncurve.co</a></td></tr>
-  <tr><th>Status</th><td>Moderate (score: 55/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on a public mention on 2026-11-28 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
@@ -33,6 +33,7 @@ Carbon Curve Intelligence is a carbon removal market-intelligence platform launc
 
 ## History
 
+- **2026-11-28** — Status: No recent evidence → Active. Rests on a public mention on 2026-11-28 and 1 more dated sign.
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Software and data ([source](https://intelligence.carboncurve.co))
 - **2026-11-28** — News: The Rock Paradox: New Studies Warn Enhanced Weathering May Undermine Crop Yields ([source](https://www.scitech.top/en/news/the-rock-paradox-new-studies-warn-enhanced-weathering-may-undermine-crop-yields))
@@ -62,8 +63,7 @@ Carbon Curve Intelligence is a carbon removal market-intelligence platform launc
 - **2026-11-22** — News: Стандарты ERW в ЕС: индустриализация удаления углерода ([source](https://ecowise.report/ru/news/eu-drafts-erw-standards-to-industrialize-geological-carbon-removal))
 - **2026-11-22** — News: The Canadian federal government announced a national carbon removal credit standing offer under... ([source](https://nglobenews.com/article/canada-carbon-dioxide-removal-credits-standing-offers-2026-11-19))
 - **2026-11-21** — News: Indonesia urges fair coastal gains in blue carbon trading push ([source](https://en.antaranews.com/news/443979/indonesia-urges-fair-coastal-gains-in-blue-carbon-trading-push))
-- **2026-11-21** — News: The Carbon at Risk measure for managing carbon removal risk and guiding portfolio construction ([source](https://www.lse.ac.uk/granthaminstitute/publication/the-carbon-at-risk-measure-for-managing-carbon-removal-risk-and-guiding-portfolio-construction))
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

@@ -21,10 +21,10 @@ company_country: "Bolivia"
   <tr><th>Country</th><td>Bolivia</td></tr>
   <tr><th>Website</th><td><a href="https://www.exomadgreen.com/" target="_blank" rel="noopener">https://www.exomadgreen.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/exomadgreen/" target="_blank" rel="noopener">exomadgreen</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 80/100) <small>— in active puro crediting window through 2029-07-16</small></td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-27)</small><br><small>Rests on a public mention on 2026-11-27 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>division of a larger company</td></tr>
-  <tr><th>Registry-verified</th><td>Puro.earth <small>(active crediting window through 2029-07-16)</small></td></tr>
+  <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2029-07-16)</small></td></tr>
 </table>
 
 ## About
@@ -35,7 +35,7 @@ Exomad Green is a specialized division of Exomad, the largest wood exporter in B
 
 ## Registry Activity
 
-Independently verified by carbon-credit registries:
+Projects that carbon-credit registries list under this company's name:
 
 **Puro.earth**
 - 2 projects · Biochar, 2022 · crediting period 2023-04-03 → 2029-07-16 (active) &nbsp;[↗](https://my.puro.earth/CORC-co2-removal-certificate/supplier-listing/concepcion-1-51)
@@ -44,7 +44,6 @@ Independently verified by carbon-credit registries:
 
 ## Registry Memberships
 
-- [CDR.fyi](https://www.cdr.fyi/supplier/exomad-green)
 - [Puro.earth](https://registry.puro.earth/)
 
 ## History
@@ -58,7 +57,6 @@ Independently verified by carbon-credit registries:
 - **2026-10-12** — News: Biochar Market Size, Share, Trends, Competitive Landscape, Regional Analysis and Forecast 2026–2035 ([source](https://www.marketbusinessinsights.com/biochar-market))
 - **2026-10-10** — News: Exomad Green, Riberalta - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/exomad-green-riberalta/))
 - **2026-10-08** — News: Carbon Business Council: Carbon removal buyers include everything from airlines to appliance… ([source](https://www.linkedin.com/company/carbonbusinesscouncil/#post-d91caa0c8e1f))
-- **2026-10-08** — News: CDR.fyi: September soars with 1M tonnes contracted Following a relatively slow August (128Kt)… ([source](https://www.linkedin.com/company/cdr-fyi/#post-e181fd75f501))
 - **2026-10-05** — News: Inspiratus Technology: Biochar in Latin America will not scale through isolated projects alone. The ([source](https://www.linkedin.com/company/inspiratus-tech/#post-8a15371071ec))
 - **2026-10-02** — News: Exomad Green, Concepción - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/exomad-green-concepcion/))
 - **2026-09-24** — News: #purocdrsummit #climateweeknyc #carbonremoval #cdr #corcs #newyork | Puro.earth ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7508518044885757953/))
@@ -79,7 +77,8 @@ Independently verified by carbon-credit registries:
 - **2026-07-27** — News: Tierra Prieta: Latin America Gets A New Carbon Removal Investment Roadmap Carbon Business… ([source](https://www.linkedin.com/company/tierra-prieta/#post-c00fd4911a62))
 - **2026-06-24** — News: #climateweeknyc #carbonremoval #cdr #corcs #newyork #purocdrsummit | Puro.earth ([source](https://www.linkedin.com/feed/update/urn:li:share:7473721490056609793/))
 - **2026-05-22** — News: Senken | Senken Signs Multi-Year Offtake for Tech- and Nature-Based Carbon Removal with Lufthansa… ([source](https://www.finanzwire.com/press-release/senken-etr-senken-signs-multi-year-offtake-for-tech-and-nature-based-carbon-removal-with-lufthansa-group-europes-largest-airline-QwmoFEP258J))
+- **2026-05-02** — News: Exomad Green and Supercritical taped a 10-min podcast announcing a 3-year, up-to-500k-tonne biochar ([source](https://x.com/CaptainDrawdown/status/2050590646575006137))
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

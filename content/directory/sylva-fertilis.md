@@ -5,7 +5,7 @@ type: "directory"
 description: "Slow pyrolysis of French wood pellets from sustainably-managed forests to produce high-carbon biochar (>90% C) sold as soil amendment, with Puro.earth CORC credits."
 url: "/directory/sylva-fertilis/"
 pathway: "Biochar"
-liveliness: "🔴 Likely Dead"
+liveliness: "🟢 Active"
 seo_title: "Sylva Fertilis: biochar company, France | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://terrafertilis.com/"
@@ -21,7 +21,7 @@ company_country: "France"
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://terrafertilis.com/" target="_blank" rel="noopener">https://terrafertilis.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/terra-fertilis/" target="_blank" rel="noopener">terra-fertilis</a></td></tr>
-  <tr><th>Status</th><td>Likely Dead (score: 15/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-18)</small><br><small>Rests on a public mention on 2026-11-18. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
@@ -39,6 +39,7 @@ Sylva Fertilis is a French biochar producer based in Argentan, Normandy, operati
 
 ## History
 
+- **2026-11-28** — Status: Likely dead → Active. Rests on a public mention on 2026-11-18.
 - **2026-11-28** — Method set to Biochar production ([source](https://terrafertilis.com/))
 - **2026-11-18** — News: Sylva Fertilis: ’ADEME vient de publier son avis d’experts sur les biochars. Voici ce qu’il faut… ([source](https://www.linkedin.com/company/terra-fertilis/#post-7995b128d3e6))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://terrafertilis.com/qui-sommes-nous/))
@@ -51,8 +52,8 @@ Sylva Fertilis is a French biochar producer based in Argentan, Normandy, operati
 - **2026-04-19** — Merged duplicate entries: Terra fertilis, Terra Fertilis | Sylva Fertilis
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://terrafertilis.com/))
-- **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/terrafertillis))
-- **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/terrafertillis))
+- **2026-04-19** — Website address added
+- **2026-04-19** — Added to the directory
 - **2026-04-19** — Status Active → Likely Dead ([source](https://terrafertilis.com/produit/biochar-fertilisant-sols-special-pro-5-kg/))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
 - **2026-04-19** — Status Active → Likely Dead ([source](https://terrafertilis.com/qui-sommes-nous/))
@@ -60,4 +61,4 @@ Sylva Fertilis is a French biochar producer based in Argentan, Normandy, operati
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

@@ -19,12 +19,12 @@ company_country: "Netherlands"
 <table class="company-facts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Secondary pathways</th><td>CDR in general, DAC</td></tr>
+  <tr><th>Secondary pathways</th><td>DAC</td></tr>
   <tr><th>Method</th><td>Capture technology<br><small>Supplies capture equipment for biogenic CO2 sources and runs no storage project of its own.</small></td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Website</th><td><a href="https://hovyu.com/" target="_blank" rel="noopener">https://hovyu.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/hovyu-bv/" target="_blank" rel="noopener">hovyu-bv</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-30)</small><br><small>Rests on a public mention on 2026-08-30 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
@@ -39,6 +39,7 @@ Hovyu is a small Netherlands-based carbon capture engineering firm developing th
 
 ## History
 
+- **2026-11-28** — Secondary pathways set to DAC
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Capture technology)
 - **2026-11-28** — Pathway changed from DAC to BECCS; Method set to Capture technology and project development ([source](https://hovyu.com/))
 - **2026-08-30** — News: Hovyu: Looking forward to a nice collaboration in this interesting project where we will… ([source](https://www.linkedin.com/company/hovyu-bv/#post-656b5276f998))
@@ -52,4 +53,4 @@ Hovyu is a small Netherlands-based carbon capture engineering firm developing th
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

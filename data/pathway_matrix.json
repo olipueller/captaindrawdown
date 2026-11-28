@@ -19,7 +19,7 @@
    "growth": "×6.4",
    "growth_factor": 6.4,
    "researchers": 7466,
-   "companies": 112,
+   "companies": 97,
    "shops": 4,
    "subline": "",
    "note": "",
@@ -36,8 +36,8 @@
    },
    "bar_works": 85,
    "bar_researchers": 86,
-   "bar_companies": 31,
-   "enabling": 12,
+   "bar_companies": 27,
+   "enabling": 18,
    "url_enabling": "/directory/dac/?role=enabling"
   },
   {
@@ -53,7 +53,7 @@
    "growth": "×3.8",
    "growth_factor": 3.8,
    "researchers": 8679,
-   "companies": 363,
+   "companies": 357,
    "shops": 3,
    "subline": "",
    "note": "",
@@ -71,7 +71,7 @@
    "bar_works": 100,
    "bar_researchers": 100,
    "bar_companies": 100,
-   "enabling": 80,
+   "enabling": 64,
    "url_enabling": "/directory/biochar/?role=enabling"
   },
   {
@@ -87,7 +87,7 @@
    "growth": "×13.1",
    "growth_factor": 13.1,
    "researchers": 3034,
-   "companies": 32,
+   "companies": 27,
    "shops": 0,
    "subline": "",
    "note": "",
@@ -104,8 +104,8 @@
    },
    "bar_works": 31,
    "bar_researchers": 35,
-   "bar_companies": 9,
-   "enabling": 10,
+   "bar_companies": 8,
+   "enabling": 9,
    "url_enabling": "/directory/ocean-cdr/?role=enabling"
   },
   {
@@ -121,7 +121,7 @@
    "growth": "×1.5",
    "growth_factor": 1.5,
    "researchers": 2593,
-   "companies": 87,
+   "companies": 83,
    "shops": 0,
    "subline": "",
    "note": "",
@@ -138,7 +138,7 @@
    },
    "bar_works": 42,
    "bar_researchers": 30,
-   "bar_companies": 24,
+   "bar_companies": 23,
    "enabling": 8,
    "url_enabling": "/directory/beccs/?role=enabling"
   },
@@ -155,7 +155,7 @@
    "growth": "×9.2",
    "growth_factor": 9.2,
    "researchers": 2064,
-   "companies": 35,
+   "companies": 37,
    "shops": 2,
    "subline": "",
    "note": "",
@@ -173,7 +173,7 @@
    "bar_works": 23,
    "bar_researchers": 24,
    "bar_companies": 10,
-   "enabling": 8,
+   "enabling": 7,
    "url_enabling": "/directory/enhanced-weathering/?role=enabling"
   },
   {
@@ -189,7 +189,7 @@
    "growth": "×6.2",
    "growth_factor": 6.2,
    "researchers": 2035,
-   "companies": 38,
+   "companies": 37,
    "shops": 0,
    "subline": "",
    "note": "",
@@ -223,7 +223,7 @@
    "growth": "0 → 24",
    "growth_factor": 0,
    "researchers": 381,
-   "companies": 33,
+   "companies": 32,
    "shops": 3,
    "subline": "",
    "note": "",
@@ -241,7 +241,7 @@
    "bar_works": 3,
    "bar_researchers": 4,
    "bar_companies": 9,
-   "enabling": 1,
+   "enabling": 0,
    "url_enabling": "/directory/biomass-burial/?role=enabling"
   },
   {
@@ -275,21 +275,21 @@
    "bar_works": 39,
    "bar_researchers": 27,
    "bar_companies": 0,
-   "enabling": 174,
+   "enabling": 148,
    "url_enabling": "/directory/cdr-in-general/"
   }
  ],
  "totals": {
   "works": 10294,
   "researchers": 25050,
-  "companies": 700,
+  "companies": 670,
   "shops": 14,
   "url_papers": "/cdr-researcher-census/pathways/",
   "url_researchers": "/cdr-researcher-census/",
   "url_companies": "/directory/",
   "url_shops": "/data/shops/",
-  "enabling": 293,
+  "enabling": 254,
   "url_enabling": "/directory/?role=enabling",
-  "company_countries": 70
+  "company_countries": 68
  }
 }

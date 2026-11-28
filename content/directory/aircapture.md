@@ -14,6 +14,8 @@ company_country: "United States"
 ---
 
 
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only atmospheric CO2 that Aircapture's units deliver for durable storage, such as mineralization with 44.01 in Project Hajar or binding in concrete, counts as removal; CO2 sold for beverages, food, greenhouses and other short-lived uses does not.</p></div>
+
 <table class="company-facts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
@@ -22,9 +24,9 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.aircapture.com/" target="_blank" rel="noopener">https://www.aircapture.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aircapture-llc/" target="_blank" rel="noopener">aircapture-llc</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 4 open roles on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
+  <tr><th>Open roles</th><td>4 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
@@ -35,9 +37,6 @@ Aircapture, headquartered in Berkeley, CA, is a direct air capture company found
 ![Aircapture website](/screenshots/aircapture.png)
 
 
-## Registry Memberships
-
-- Cdrjobsearth
 
 ## History
 
@@ -45,19 +44,13 @@ Aircapture, headquartered in Berkeley, CA, is a direct air capture company found
 - **2026-10-27** — News: Carbon Capture Market Trends And Forecast Analysis Reveal Strong Long-Term Potential ([source](https://www.einpresswire.com/article/951776681/carbon-capture-market-trends-and-forecast-analysis-reveal-strong-long-term-potential))
 - **2026-10-10** — News: Flux: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of its… ([source](https://www.linkedin.com/company/flux-carbon/#post-275de1ef31e9))
 - **2026-10-05** — News: Flux Carbon: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners… ([source](https://www.linkedin.com/company/flux-earth/#post-275de1ef31e9))
-- **2026-09-05** — News: Flux: From Lab to Scale.....CarbonX 2.0 Winners of $30M are in. We at CDR.fyi are thrilled to… ([source](https://www.linkedin.com/company/flux-carbon/#post-04a10797fc3a))
-- **2026-09-02** — News: CDR.fyi: This week saw some key developments in durable CDR, Höganäs signed a 10-year agreement… ([source](https://www.linkedin.com/company/cdr-fyi/#post-c875aec5ecec))
 - **2026-08-29** — News: Flux: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of its… ([source](https://www.linkedin.com/company/flux-carbon/#post-8e9257525ee9))
 - **2026-08-27** — News: Climate Impact X, Carbonplace To Merge As Carbon Markets Seek Greater Scale - Carbon Herald ([source](https://carbonherald.com/climate-impact-x-and-carbonplace-to-merge-as-carbon-markets-seek-greater-scale/))
 - **2026-08-27** — News: Aircapture And NGK Launch New DAC Demonstration Project In Japan ([source](https://carbonherald.com/aircapture-and-ngk-launch-new-dac-demonstration-project-in-japan/?utm_source=rss&utm_medium=rss&utm_campaign=aircapture-and-ngk-launch-new-dac-demonstration-project-in-japan))
 - **2026-08-20** — News: Aircapture: In a new feature, The Brewer Magazine takes a closer look at how Almanac is bringing… ([source](https://www.linkedin.com/company/aircapture-llc/#post-34101a64d964))
-- **2026-08-14** — News: PyroCCS: From Lab to Scale.....CarbonX 2.0 Winners of $30M are in. We at CDR.fyi are thrilled… ([source](https://www.linkedin.com/company/pyroccs/#post-04a10797fc3a))
-- **2026-08-03** — News: Flux: From Lab to Scale.....CarbonX 2.0 Winners of $30M are in. We at CDR.fyi are thrilled to… ([source](https://www.linkedin.com/company/flux-earth/#post-04a10797fc3a))
 - **2026-07-31** — News: PyroCCS: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of… ([source](https://www.linkedin.com/company/pyroccs/#post-8e9257525ee9))
 - **2026-07-27** — News: Flux: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of its… ([source](https://www.linkedin.com/company/flux-earth/#post-8e9257525ee9))
 - **2026-07-24** — News: PyroCCS: Direct Air Capture (DAC) wins big for ð°ða Kenya!! ð¢ Tencent has announced the… ([source](https://www.linkedin.com/company/pyroccs/#post-94e66063f6cb))
-- **2026-07-23** — News: Aircapture: From Lab to Scale.....CarbonX 2.0 Winners of $30M are in. We at CDR.fyi are… ([source](https://www.linkedin.com/company/aircapture-llc/#post-cab7b79b16ad))
-- **2026-07-23** — News: Aircapture: CDR.fyi broke down Tencent ’s CarbonX 2.0 program: • 16 winners • 660 applicants • 54… ([source](https://www.linkedin.com/company/aircapture-llc/#post-3c9a31ad6a40))
 - **2026-07-23** — News: Aircapture: The Carbon Herald recently covered Aircapture’s selection as a winner in Tencent ’s… ([source](https://www.linkedin.com/company/aircapture-llc/#post-83b23b021fab))
 - **2026-06-25** — News: Aircapture's Patented Microwave Direct Air Capture Technology Wins Tencent CarbonX 2.0 Award ([source](https://www.prnewswire.com/news-releases/aircaptures-patented-microwave-direct-air-capture-technology-wins-tencent-carbonx-2-0-award-302809973.html))
 - **2026-05-12** — News: Aircapture and Almanac Beer Co. Launch World&#039;s First Commercial Beer Carbonated with CO2… ([source](https://renewable-carbon.eu/news/?p=176646))
@@ -68,4 +61,4 @@ Aircapture, headquartered in Berkeley, CA, is a direct air capture company found
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

@@ -21,9 +21,8 @@ company_country: "United Kingdom"
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Website</th><td><a href="https://www.abatable.com/" target="_blank" rel="noopener">https://www.abatable.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/abatable/" target="_blank" rel="noopener">abatable</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-09)</small><br><small>Rests on a post dated 2026-11-09 on its website and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
@@ -34,9 +33,6 @@ Abatable is a London-based carbon intelligence and procurement platform for the 
 ![Abatable website](/screenshots/abatable.png)
 
 
-## Registry Memberships
-
-- Cdrjobsearth
 
 ## History
 
@@ -49,7 +45,6 @@ Abatable is a London-based carbon intelligence and procurement platform for the 
 - **2026-08-30** — News: Ground Up: ð° This week key developments in durable CDR, as Google launched a $6M R&amp;D funding ([source](https://www.linkedin.com/company/ground-up-in/#post-ad9e2d1f2f43))
 - **2026-08-30** — News: Accend AS: Proud to have supported Brodie Biomass along this journey, from early feasibility… ([source](https://www.linkedin.com/company/accend-conusulting/#post-2b823706ecf9))
 - **2026-08-27** — News: Carbon Business Council: New open calls for carbon removal are currently accepting applications.… ([source](https://www.linkedin.com/company/carbonbusinesscouncil/#post-7cc8111b5ce2))
-- **2026-08-19** — News: CDR.fyi: This week key developments in durable CDR, as Google launched a $6M R&amp;D funding… ([source](https://www.linkedin.com/company/cdr-fyi/#post-eb2f00f07a45))
 - **2026-08-15** — News: VodafoneThree Partners with Abatable to Launch Carbon Removal RFP Sourcing 24,000 Tonnes &#8211… ([source](https://biochartoday.com/news/vodafonethree-partners-with-abatable-to-launch-carbon-removal-rfp-sourcing-24000-tonnes/))
 - **2026-08-15** — News: Ground Up: This week key developments in durable CDR, as Google launched a $6M R&amp;D funding… ([source](https://www.linkedin.com/company/ground-up-in/#post-0640bb086bc2))
 - **2026-08-13** — News: In A New RFP, VodafoneThree Is Seeking UK Tech And Nature-Based Removals Via Abatable ([source](https://carbonherald.com/in-a-new-rfp-vodafonethree-is-seeking-uk-tech-and-nature-based-removals-via-abatable/?utm_source=rss&utm_medium=rss&utm_campaign=in-a-new-rfp-vodafonethree-is-seeking-uk-tech-and-nature-based-removals-via-abatable))
@@ -60,9 +55,9 @@ Abatable is a London-based carbon intelligence and procurement platform for the 
 - **2026-07-10** — News: Greenhouses in hot-desert climates deliver high yields with minimal water and land footprint but… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mqchlbizt22k))
 - **2026-04-19** — Merged a duplicate entry: Zero Imprint Limited
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://abatable.com/))
-- **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/marketplace/zero-imprint-limited))
+- **2026-04-19** — Added to the directory
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

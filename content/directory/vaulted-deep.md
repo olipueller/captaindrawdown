@@ -21,11 +21,11 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://vaulteddeep.com/" target="_blank" rel="noopener">https://vaulteddeep.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/vaulted-deep/" target="_blank" rel="noopener">vaulted-deep</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 5 open roles on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Open roles</th><td>8 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
+  <tr><th>Open roles</th><td>5 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
-  <tr><th>Registry-verified</th><td>Isometric <small>(last issuance: 2023-12-23)</small></td></tr>
+  <tr><th>Listed on registries</th><td>Isometric <small>(last issuance: 2023-12-23)</small></td></tr>
 </table>
 
 ## About
@@ -36,7 +36,7 @@ Vaulted Deep is a Houston-based carbon removal company that injects organic wast
 
 ## Registry Activity
 
-Independently verified by carbon-credit registries:
+Projects that carbon-credit registries list under this company's name:
 
 **Isometric**
 - 2 projects · Biomass Injection · 59,083 tCO₂ issued · 13,372 retired · first issued 2023-12-23 &nbsp;[↗](https://to.isometric.com/prj_1HHYZFVGW1S044ZY)
@@ -46,7 +46,6 @@ Independently verified by carbon-credit registries:
 ## Registry Memberships
 
 - [Isometric](https://registry.isometric.com/)
-- Cdrjobsearth
 
 ## History
 
@@ -56,7 +55,6 @@ Independently verified by carbon-credit registries:
 - **2026-11-01** — News: ClimeFi: Lenders are increasingly willing to provide debt financing to carbon removal projects… ([source](https://www.linkedin.com/company/carbonx-world/#post-a8fe4eb97a13))
 - **2026-10-16** — News: Houston-based Coflux, DexMat named to 2026 Cleantech 50 to Watch list - Energy Capital ([source](https://energycapitalhtx.com/2026-cleantech-50-to-watch-list))
 - **2026-10-16** — News: Stardust Power, Power Electronics expand to Houston and more top energy news ([source](https://energycapitalhtx.com/stardust-power-houston-trending-news))
-- **2026-10-08** — News: CDR.fyi: September soars with 1M tonnes contracted Following a relatively slow August (128Kt)… ([source](https://www.linkedin.com/company/cdr-fyi/#post-e181fd75f501))
 - **2026-10-02** — News: Vaulted Deep secures $35M in financing for carbon removal expansion - Energy Capital ([source](https://energycapitalhtx.com/vaulted-deep-35m-debt-financing))
 - **2026-09-25** — News: Vaulted Deep: We’re all about scale. That’s why we’re thrilled to announce a $35 million debt… ([source](https://www.linkedin.com/company/vaulted-deep/#post-ca8e4d3544ea))
 - **2026-09-23** — News: Sidley Represents CFP in Innovative Carbon Removal Financing for Vaulted Deep ([source](https://legaldesire.com/sidley-represents-cfp-in-innovative-carbon-removal-financing-for-vaulted-deep/))
@@ -67,7 +65,6 @@ Independently verified by carbon-credit registries:
 - **2026-09-21** — News: Vaulted Deep gets $35M debt deal to expand bio-waste CDR | ESG Dive ([source](https://www.esgdive.com/news/vaulted-deep-gets-35m-debt-deal-to-expand-bio-waste-cdr-frontier-climate/830912/))
 - **2026-09-21** — News: Vaulted Deep Secures $35 Million in Debt Financing to Expand Nationwide ([source](https://finance.yahoo.com/energy/articles/vaulted-deep-secures-35-million-130500483.html))
 - **2026-09-21** — News: Vaulted Deep Lands $35 Million As Big Tech Bets On Turning Waste Into Carbon Removal ([source](https://carbonherald.com/vaulted-deep-lands-35-million-as-big-tech-bets-on-turning-waste-into-carbon-removal/?utm_source=rss&utm_medium=rss&utm_campaign=vaulted-deep-lands-35-million-as-big-tech-bets-on-turning-waste-into-carbon-removal))
-- **2026-08-12** — News: CDR.fyi: A slow July with ~22,000 tonnes contracted. Following a step down in June, July saw a… ([source](https://www.linkedin.com/company/cdr-fyi/#post-5b25ffb6f69d))
 - **2026-08-10** — News: Flux: Isometric has reached a major milestone—signing our 100th carbon removal supplier, Flux .… ([source](https://www.linkedin.com/company/flux-earth/#post-a3091f3c0857))
 - **2026-08-04** — News: Varaha Climate AG: Google . PayPal . Airbnb . And now, Varaha has been named a 2026 Technology… ([source](https://www.linkedin.com/company/meta-carbontech/#post-ab2dc39d21c7))
 - **2026-06-30** — News: Based on data from May, the French people appear to not intend to stop purchasing ICE vehicles… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mpizwtko6k2b))
@@ -79,4 +76,4 @@ Independently verified by carbon-credit registries:
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

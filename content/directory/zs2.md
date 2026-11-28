@@ -5,7 +5,7 @@ type: "directory"
 description: "Manufactures magnesium-oxide cement building products (boards, panels, sheathing, tiles) that mineralize CO2, and is developing a proprietary solid-sorbent DAC unit to feed captured CO2 into the…"
 url: "/directory/zs2/"
 pathway: "Mineralization"
-liveliness: "🟢 Active"
+liveliness: "🟡 Moderate"
 seo_title: "ZS2: mineralization as a side business, Canada | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://zs2technologies.com/"
@@ -22,7 +22,7 @@ company_country: "Canada"
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Website</th><td><a href="https://zs2technologies.com/" target="_blank" rel="noopener">https://zs2technologies.com/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/zs2-technologies/" target="_blank" rel="noopener">zs2-technologies</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 70/100)</td></tr>
+  <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
@@ -34,12 +34,10 @@ ZS2 Technologies is a Calgary-based building-materials manufacturer whose core b
 ![ZS2 website](/screenshots/zs2.png)
 
 
-## Registry Memberships
-
-- Cdrjobsearth
 
 ## History
 
+- **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
 - **2026-11-28** — Method set to CO2 in concrete and building materials ([source](https://zs2technologies.com/))
 - **2026-05-01** — Status Suspect → Active ([source](https://zs2technologies.com/zs2-scales-first-domestic-production-of-magnesium-cement-in-north-america/))
 - **2026-05-01** — Status Active → Suspect ([source](https://zs2technologies.com/zs2-scales-first-domestic-production-of-magnesium-cement-in-north-america/))
@@ -47,12 +45,12 @@ ZS2 Technologies is a Calgary-based building-materials manufacturer whose core b
 - **2026-04-19** — Merged a duplicate entry: ZS2 Technologies
 - **2026-04-19** — Status Active → Moderate
 - **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://zs2technologies.com/))
-- **2026-04-19** — Website address added (from the CDR.fyi supplier page) ([source](https://www.cdr.fyi/supplier/zs2-technologies))
-- **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/zs2-technologies))
+- **2026-04-19** — Website address added
+- **2026-04-19** — Added to the directory
 - **2026-04-19** — Status Active → Suspect ([source](https://zs2technologies.com/zs2-scales-first-domestic-production-of-magnesium-cement-in-north-america/))
 - **2026-04-18** — Classified as Mineralization, supplier, 🟢 Active ([source](https://zs2technologies.com/))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

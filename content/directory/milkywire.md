@@ -17,18 +17,19 @@ company_country: "Sweden"
 <table class="company-facts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
   <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
+  <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.milkywire.com" target="_blank" rel="noopener">https://www.milkywire.com</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/milkywire/" target="_blank" rel="noopener">milkywire</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 1 open role on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
+  <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
 
 ## About
 
-Stockholm-based Milkywire is an impact platform that channels corporate funding into durable CDR pre-purchases through its Climate Transformation Fund, backed by companies like Klarna, Spotify, Salesforce, Bolt and Future Energy Ventures. Their 2025 round added 15 new suppliers bringing total CTF-supported CDR suppliers to 40 — second only to Shopify and Stripe per CDR.fyi. Milkywire does not remove CO2 itself; it is a facilitator/broker in the CDR ecosystem.
+Stockholm-based Milkywire is an impact platform that channels corporate funding into durable CDR pre-purchases through its Climate Transformation Fund, backed by companies like Klarna, Spotify, Salesforce, Bolt and Future Energy Ventures. Milkywire does not remove CO2 itself; it is a facilitator/broker in the CDR ecosystem.
 
 ![Milkywire website](/screenshots/milkywire.png)
 
@@ -36,6 +37,7 @@ Stockholm-based Milkywire is an impact platform that channels corporate funding 
 
 ## History
 
+- **2026-11-28** — Method changed from Advisory and project development to Finance and investment ([source](https://www.milkywire.com/carbon-removal/get-started))
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Advisory and project development ([source](https://www.milkywire.com))
 - **2026-11-27** — News: Yama: A photo in front of Salesforce Tower for a carbon removal deal backed by Salesforce! YAMA… ([source](https://www.linkedin.com/company/yamacarbon/#post-bb216bc645fe))
@@ -46,7 +48,6 @@ Stockholm-based Milkywire is an impact platform that channels corporate funding 
 - **2026-10-26** — News: Yama: A photo in front of Salesforce Tower for a carbon removal deal backed by Salesforce! YAMA has ([source](https://www.linkedin.com/company/yamacarbon/#post-1fcdfac4c30b))
 - **2026-10-10** — News: Carba: Great news to share for the Carba team! Carba earned the largest allocation in Milkywire's… ([source](https://www.linkedin.com/company/carbainc/#post-2089ebb73691))
 - **2026-10-09** — News: Cowboy Clean Fuels Sells First CDR Credits | iGrowNews ([source](https://igrownews.com/cowboy-clean-fuels-latest-news/))
-- **2026-10-08** — News: CDR.fyi: September soars with 1M tonnes contracted Following a relatively slow August (128Kt)… ([source](https://www.linkedin.com/company/cdr-fyi/#post-e181fd75f501))
 - **2026-10-05** — News: Cowboy Clean Fuels: Milkywire has completed a new round of Salesforce-backed pre-purchases of… ([source](https://www.linkedin.com/company/cowboy-clean-fuels/#post-05a730c5a28a))
 - **2026-10-04** — News: Brineworks: We are very proud to be one of the eight suppliers in Milkywire 's latest round of… ([source](https://www.linkedin.com/company/brine-works/#post-a3b5512cd1af))
 - **2026-10-03** — News: Pronoe: ### BREAKING NEWS ### PRONOE is thrilled to announce the signing of a catalytic, Salesforce ([source](https://www.linkedin.com/company/pronoe-earth/#post-bd31ecf5a1ed))
@@ -69,4 +70,4 @@ Stockholm-based Milkywire is an impact platform that channels corporate funding 
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

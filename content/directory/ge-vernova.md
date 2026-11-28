@@ -9,7 +9,6 @@ liveliness: "🟢 Active"
 seo_title: "GE Vernova: direct air capture as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.gevernova.com/gas-power/future-of-energy/direct-air-capture"
-company_linkedin: "https://www.linkedin.com/company/hitachi-gevernova-nuclear-energy-ltd/"
 company_country: "United States"
 ---
 
@@ -20,10 +19,7 @@ company_country: "United States"
   <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Website</th><td><a href="https://www.gevernova.com/gas-power/future-of-energy/direct-air-capture" target="_blank" rel="noopener">https://www.gevernova.com/gas-power/future-of-energy/direct-air-capture</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/hitachi-gevernova-nuclear-energy-ltd/" target="_blank" rel="noopener">hitachi-gevernova-nuclear-energy-ltd</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 100/100)</td></tr>
-  <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a></td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-07-03)</small><br><small>Rests on a public mention on 2026-07-03 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
@@ -34,12 +30,10 @@ GE Vernova Inc. (NYSE: GEV) is a global energy technology company headquartered 
 ![GE Vernova website](/screenshots/ge-vernova.png)
 
 
-## Registry Memberships
-
-- Cdrjobsearth
 
 ## History
 
+- **2026-11-28** — LinkedIn link removed: it led to the page of a nuclear joint venture; the size class read from it is removed with it
 - **2026-11-28** — Method set to Solid sorbent ([source](https://www.gevernova.com/gas-power/future-of-energy/direct-air-capture))
 - **2026-07-03** — News: GE Vernova doubles down on nuclear, direct air capture, and grid AI at Aspen Ideas Festival ([source](https://www.marketscale.com/industries/energy/ge-vernova-doubles-down-on-nuclear-direct-air-capture-and-grid-ai-at-aspen-ideas-festival))
 - **2026-06-29** — News: GE Vernova Sustainability Report 2025: $11 bn Investment Accelerates Net Zero, Renewable Energy and ([source](https://greentechlead.com/sustainability/ge-vernova-sustainability-report-2025-11-bn-investment-accelerates-net-zero-renewable-energy-and-grid-modernization-53971))
@@ -50,4 +44,4 @@ GE Vernova Inc. (NYSE: GEV) is a global energy technology company headquartered 
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

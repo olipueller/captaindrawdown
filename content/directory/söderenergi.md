@@ -21,7 +21,7 @@ company_country: "Sweden"
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Website</th><td><a href="https://www.soderenergi.se/" target="_blank" rel="noopener">https://www.soderenergi.se/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/s%C3%B6derenergi-ab/" target="_blank" rel="noopener">s%C3%B6derenergi-ab</a></td></tr>
-  <tr><th>Status</th><td>Suspect (score: 70/100)</td></tr>
+  <tr><th>Status</th><td>Suspect <small>(newest dated evidence: 2026-03-02)</small><br><small>Its removal project is paused. In February 2026 Söderenergi&#x27;s Board paused its BECCS project at the Igelsta CHP plant, which had targeted 500,000 t/yr of biogenic CO2 removals by 2030, and kept the option to revisit it if conditions improve. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
@@ -43,7 +43,7 @@ Söderenergi is a Swedish municipal energy utility jointly owned by the municipa
 - **2026-04-19** — Merged a duplicate entry: Söderenergi AB
 - **2026-04-19** — Status Suspect → Active
 - **2026-04-19** — Classified as BECCS, supplier, 🟠 Suspect ([source](https://carbonherald.com/soderenergi-freezes-carbon-capture-plans-amid-market-uncertainty/))
-- **2026-04-19** — Added to the directory ([source](https://www.cdr.fyi/supplier/Söderenergi-ab))
+- **2026-04-19** — Added to the directory
 - **2026-04-19** — Status Suspect → Active ([source](https://storageterminalsmag.com/soderenergi-pauses-carbon-capture-project/))
 - **2026-04-19** — Classified as BECCS, supplier, 🟠 Suspect ([source](https://www.soderenergi.se/english/))
 - **2026-04-18** — Classified as BECCS, supplier, 🟠 Suspect ([source](https://bioenergyinternational.com/soderenergi-pauses-beccs-project/))
@@ -51,4 +51,4 @@ Söderenergi is a Swedish municipal energy utility jointly owned by the municipa
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

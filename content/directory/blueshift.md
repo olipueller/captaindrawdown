@@ -31,9 +31,6 @@ company_country: "United States"
 BlueShift is a Cambridge, Massachusetts startup founded in 2024 developing a membrane-free redox-based electrochemical system that extracts critical minerals and rare earth elements from industrial waste (mine tailings, coal fly ash) while simultaneously mineralizing CO2 from seawater into carbonates. The company exited stealth in March 2025 with $2.1M pre-seed funding from ConocoPhillips, Ridgeline, and MassCEC, and is building a pilot facility at Boston Harbor with a one-ton-per-year nickel/REE target by Q2 2026.
 
 
-## Registry Memberships
-
-- Cdrjobsearth
 
 ## History
 
@@ -48,4 +45,4 @@ BlueShift is a Cambridge, Massachusetts startup founded in 2024 developing a mem
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

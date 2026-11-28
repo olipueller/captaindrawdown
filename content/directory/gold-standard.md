@@ -21,9 +21,9 @@ company_country: "Switzerland"
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Website</th><td><a href="https://www.goldstandard.org/" target="_blank" rel="noopener">https://www.goldstandard.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/gold-standard/" target="_blank" rel="noopener">gold-standard</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-22)</small><br><small>Rests on a public mention on 2026-11-22. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Medium (50 to 249) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>core business</td></tr>
+  <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
 
 ## About
@@ -36,6 +36,8 @@ Gold Standard is a non-profit carbon credit certification standard and registry 
 
 ## History
 
+- **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.goldstandard.org/))
+- **2026-11-28** — Focus set to side business ([source](https://www.goldstandard.org/))
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Registry and standard ([source](https://www.goldstandard.org/))
 - **2026-11-22** — News: Removall Carbon: A new partnership to advance agroforestry in Rwanda! We’re pleased to… ([source](https://www.linkedin.com/company/removall-carbon/#post-f0765e80a291))
@@ -64,9 +66,7 @@ Gold Standard is a non-profit carbon credit certification standard and registry 
 - **2026-10-07** — News: Gold Standard: Without healthy soil, life on our planet cannot thrive. It is not only a critical… ([source](https://www.linkedin.com/company/gold-standard/#post-1d2a7c299ecb))
 - **2026-09-21** — News: Columbia University: Carbon Markets Are Entering a New Regulatory Era ([source](https://carbonherald.com/columbia-university-carbon-markets-are-entering-a-new-regulatory-era/))
 - **2026-09-08** — News: South Pole: ð Carbon Check (India) Private Limited is proud to announce the successful… ([source](https://www.linkedin.com/company/south-pole-/#post-1f1164ba99f7))
-- **2026-09-04** — News: CarbonMeld: Green hydrogen just got its first dedicated carbon credit pathway from a major… ([source](https://www.linkedin.com/company/carbonmeld/#post-8b41be930acd))
-- **2026-09-03** — News: Removall Carbon: ð§ A new milestone for the Pungue Clean Water Project, the project has… ([source](https://www.linkedin.com/company/removall-carbon/#post-de6632070f34))
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

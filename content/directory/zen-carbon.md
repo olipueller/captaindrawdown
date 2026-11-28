@@ -14,6 +14,8 @@ company_country: "Kenya"
 ---
 
 
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> CO2 that Zen Carbon mineralizes in concrete counts as removal only where it was captured from the air or from biogenic sources; CO2 from fossil industrial sources and the cement savings count as avoided emissions, not removal.</p></div>
+
 <table class="company-facts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
   <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
@@ -21,7 +23,7 @@ company_country: "Kenya"
   <tr><th>Country</th><td>Kenya</td></tr>
   <tr><th>Website</th><td><a href="https://www.zencarbon.org/" target="_blank" rel="noopener">https://www.zencarbon.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/zencarbon/" target="_blank" rel="noopener">zencarbon</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-18)</small><br><small>Rests on a public mention on 2026-11-18. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>CDI Portfolio</th><td>yes</td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
@@ -41,7 +43,6 @@ ZEN Carbon is a Nairobi-based startup developing reactor-driven CO₂ mineraliza
 - **2026-11-18** — News: The question is no longer just whether we can turn captured CO2 into construction materials. It is... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528825428707348482/))
 - **2026-09-16** — News: Building climate technology takes more than good ideas. It takes an ecosystem that can execute. At ([source](https://www.linkedin.com/feed/update/urn:li:share:7505911997990010880/))
 - **2026-09-02** — News: When science meets deployment, the conversation changes. We recently had the privilege of hosting r ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7500602750380957696/))
-- **2026-08-26** — News: CDR.fyi: This week saw some key developments in durable CDR, Senken and Carbonsate signed a… ([source](https://www.linkedin.com/company/cdr-fyi/#post-820fc0e77248))
 - **2026-08-15** — News: ZEN Carbon: On 12th August 2026, the Kenya Green Building Society (KGBS) joined KGBS member Zen… ([source](https://www.linkedin.com/company/zencarbon/#post-49a9704bd36d))
 - **2026-08-14** — News: Yesterday, we took another step toward changing how Africa builds. We officially launched the Flami ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7493604533898661888/))
 - **2026-08-03** — News: ZEN Carbon: Nairobi's Walkway That Eats Carbon A quiet stretch of pavement in Upper Hill is… ([source](https://www.linkedin.com/company/clitruct/#post-a6d66524bd17))
@@ -65,4 +66,4 @@ ZEN Carbon is a Nairobi-based startup developing reactor-driven CO₂ mineraliza
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

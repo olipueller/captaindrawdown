@@ -1,16 +1,17 @@
 ---
-title: "EcoFix"
+title: "EcoFix Kenya"
 layout: "single"
 type: "directory"
 description: "Pyrolysis of croton nut-processing residues into biochar via a Terraton-operated facility, stacked onto EcoFix's core croton biofuel/feed/fertilizer production."
 url: "/directory/ecofix/"
 pathway: "Biochar"
 liveliness: "🟢 Active"
-seo_title: "EcoFix: biochar as a side business, Kenya | Captain Drawdown"
+seo_title: "EcoFix Kenya: biochar as a side business, Kenya | Captain Drawdown"
 lastmod: "2026-11-28"
 company_url: "https://www.efk.co.ke/"
 company_linkedin: "https://www.linkedin.com/company/ecofix-kenya/"
 company_country: "Kenya"
+aliases: ["/directory/ecofix-kenya/"]
 ---
 
 
@@ -21,7 +22,7 @@ company_country: "Kenya"
   <tr><th>Country</th><td>Kenya</td></tr>
   <tr><th>Website</th><td><a href="https://www.efk.co.ke/" target="_blank" rel="noopener">https://www.efk.co.ke/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ecofix-kenya/" target="_blank" rel="noopener">ecofix-kenya</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-27)</small><br><small>Rests on a public mention on 2026-11-27. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Small (10 to 49) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>side business</td></tr>
 </table>
@@ -30,14 +31,19 @@ company_country: "Kenya"
 
 EcoFix Kenya Ltd (formerly Eco Fuels Kenya) is a Nanyuki-based social enterprise that processes Croton megalocarpus nuts into biofuel, animal feed, organic fertilizer, and cosmetics, sourcing from ~6,000 smallholder farmers. Through a 2025 partnership with Terraton, its nut-processing residues are being converted into biochar, with a facility currently under review with Isometric. Biochar/CDR is an adjacent activity layered onto EcoFix's core agribusiness, which would continue to exist without the CDR stream.
 
-![EcoFix website](/screenshots/ecofix.png)
+![EcoFix Kenya website](/screenshots/ecofix.png)
 
 
 
 ## History
 
+- **2026-11-28** — Merged a duplicate entry: the same Kenyan company under two names
+- **2026-11-28** — Method set to Biochar production
 - **2026-11-28** — Method set to Biochar production ([source](https://www.efk.co.ke/))
 - **2026-11-27** — News: Offstream: Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal... ([source](https://www.linkedin.com/company/useoffstream/#post-b19f0a7b7d90))
+- **2026-11-16** — Status Active → Moderate
+- **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://carboncredits.com/terratons-first-biochar-credits-boost-carbon-removal-expansion-across-africa/))
+- **2026-11-16** — Added to the directory ([source](https://www.linkedin.com/company/sanbrafoods/#post-f788c2bc9d89))
 - **2026-11-03** — News: Terraton: Big news: Isometric has issued Terraton’s first carbon removal credits, from our facility ([source](https://www.linkedin.com/company/terraton/#post-7f7eb454f249))
 - **2026-10-26** — News: Offstream: Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal… ([source](https://www.linkedin.com/company/useoffstream/#post-208cf8b9f2c3))
 - **2026-10-23** — News: Terraton Issues First Verified Biochar Carbon Removal Credits And Signs Agreements Covering Up To… ([source](https://www.ccarbon.info/news/terraton-issues-first-verified-biochar-carbon-removal-credits-and-signs-agreements-covering-up-to-97240-tonnes/))
@@ -60,4 +66,4 @@ EcoFix Kenya Ltd (formerly Eco Fuels Kenya) is a Nanyuki-based social enterprise
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>

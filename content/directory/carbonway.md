@@ -22,7 +22,7 @@ company_country: "France"
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Website</th><td><a href="https://www.carbonway.org/" target="_blank" rel="noopener">https://www.carbonway.org/</a></td></tr>
   <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonwayorg/" target="_blank" rel="noopener">carbonwayorg</a></td></tr>
-  <tr><th>Status</th><td>Active (score: 75/100)</td></tr>
+  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-08)</small><br><small>Rests on a post dated 2026-09-08 on its website and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Company size</th><td>Micro (under 10) <small>(EU SME size class, derived from the LinkedIn size band)</small></td></tr>
   <tr><th>Carbon removal is</th><td>core business</td></tr>
 </table>
@@ -42,7 +42,6 @@ Carbonway is a France-based CDR project developer focused on mineralizing biogen
 - **2026-08-16** — News: Stack Carbon: ð° This week saw some huge developments in durable CDR, as Microsoft bought 23,602… ([source](https://www.linkedin.com/company/stackcarbon/#post-c541c578511b))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://www.carbonway.org/news))
 - **2026-08-13** — News: remove: Pre-purchase announcement: remove has signed a pre-purchase agreement with Carbonway . At… ([source](https://www.linkedin.com/company/cdr-accelerator/#post-818d569495e0))
-- **2026-08-12** — News: CDR.fyi: This week saw some huge developments in durable CDR, as Microsoft bought 23,602 tonnes… ([source](https://www.linkedin.com/company/cdr-fyi/#post-9bb0bb24022d))
 - **2026-08-09** — News: Carbonway: Pre-purchase announcement: remove has signed a pre-purchase agreement with Carbonway .… ([source](https://www.linkedin.com/company/carbonwayorg/#post-9feebbc7ae67))
 - **2026-08-09** — News: Carbonway: Thrilled to share that remove has signed a pre-purchase agreement for Carbonway’s carbon ([source](https://www.linkedin.com/company/carbonwayorg/#post-06f39b1cf783))
 - **2026-07-26** — News: Carbonway: [Communiqué de presse FR] - Carbonaide et Carbonway ont conclu un partenariat pour… ([source](https://www.linkedin.com/company/carbonwayorg/#post-588f6dc5efd3))
@@ -55,4 +54,4 @@ Carbonway is a France-based CDR project developer focused on mineralizing biogen
 
 ---
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status and the description are estimates, not verified facts. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
