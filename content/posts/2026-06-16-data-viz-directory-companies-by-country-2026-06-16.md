@@ -7,7 +7,7 @@ draft: false
 tags: ["data-viz", "cdr", "directory"]
 categories: ["data-viz"]
 cover:
-  image: "/charts/directory-companies-by-country.png"
+  image: "/charts/posts/data-viz-directory-companies-by-country-2026-06-16/directory-companies-by-country.png"
   alt: "directory-companies-by-country"
   hidden: false
 ---
@@ -25,3 +25,5 @@ Read it as a count, not a capability score. A country with forty small startups 
 ---
 
 _Chart refreshed from our [CDR Company Directory](https://captaindrawdown.com/directory/). We publish a data-viz read like this twice a week._
+
+_Chart as published on 16 June 2026. Current data: [CDR Company Directory](/directory/)._

@@ -8,7 +8,7 @@ series: "census-2026"
 series_part: "4"
 hand_written: "true"
 cover:
-  image: "/charts/census-scale-vs-industry.png"
+  image: "/charts/posts/soil-carbon-paradox/census-scale-vs-industry.png"
   alt: "The soil carbon paradox: most researchers, least industry"
   hidden: false
 ---
@@ -21,7 +21,7 @@ air capture. Yet only 1.7% of them work in the corporate sector, the
 lowest share of any pathway. Most researchers, least commercialization.
 That is the paradox.
 
-![Research scale vs industry, by CDR pathway](/charts/census-scale-vs-industry.png)
+![Research scale vs industry, by CDR pathway](/charts/posts/soil-carbon-paradox/census-scale-vs-industry.png)
 
 The chart makes the inversion plain. Direct air capture has a tenth of soil
 carbon's researchers but four times its corporate share (6.9%). As the
@@ -71,3 +71,5 @@ It can say the reservoir is there, and it is the biggest one in carbon removal.
 *Figures come from the July 2026 CDR Researcher Census: researchers by
 primary pathway, sector, and trajectory, queried from the census database.
 Data at [captaindrawdown.com/cdr-researcher-census](/cdr-researcher-census/).*
+
+_Chart as published on 12 July 2026. Current data: [CDR Researcher Census](/cdr-researcher-census/)._

@@ -6,7 +6,7 @@ draft: false
 tags: ["cdr", "making-of", "directory", "methodology", "captain-history"]
 categories: ["making-of"]
 cover:
-  image: "/charts/directory-pathway-focus-alluvial.png"
+  image: "/charts/posts/cdr-industry-making-of-2026-04/directory-pathway-focus-alluvial.png"
   alt: "Alluvial diagram showing how the 9 CDR pathways split across pure-play, ecosystem, side-business and division focus types"
   hidden: false
 ---
@@ -75,3 +75,5 @@ A few things are worth being upfront about.
 ## Tell us when we are wrong
 
 If we have miscategorised your company, missed a launch, or counted you wrong, write to us. We are [@captaindrawdown on Bluesky](https://bsky.app/profile/captaindrawdown.bsky.social) and [@CaptainDrawdown on X](https://x.com/CaptainDrawdown). Corrections land in the next monthly refresh, and the material ones get a note in the following update.
+
+_Chart as published on 23 April 2026. Current data: [CDR Company Directory](/directory/)._

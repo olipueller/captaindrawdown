@@ -14,19 +14,21 @@ url: "/cdr-researcher-census/pathways/dac/"
 
 624 works appeared in 2025, against 106 in 2020. 2026 stands at 674 up to 28 Nov, 108 % of the whole of 2025.
 
-![Works per year on direct air capture, 2010 to 2026](/charts/pathways/dac-works-per-year.png)
+![Works per year on direct air capture, 2010 to 2026; 2026 is striped because it runs to 28 Nov, with the projection for the whole year as a dashed outline](/charts/pathways/dac-works-per-year.png)
+
+*Striped: 2026 runs to 28 Nov and still gains works. Dashed outline: about 850 works expected for all of 2026 (810 to 920), scaled from how much of earlier years was visible on the same day. The same calculation missed 2025 by 4.3 % ([how the projection works](/cdr-researcher-census/method/#how-the-projection-works)).*
 
 ## Researchers
 
 2,473 researchers published on direct air capture in 2025; 1,702 of them had not published in the field before. In 2020 it was 341 researchers.
 
-![Researchers publishing per year on direct air capture](/charts/pathways/dac-researchers-per-year.png)
+![Researchers publishing per year on direct air capture; 2026 is striped because it runs to 28 Nov](/charts/pathways/dac-researchers-per-year.png)
 
 ## Works per quarter
 
-Quarters show the recent course more finely than years. The last quarters still gain works, because indexing lags by weeks to months.
+Quarters show the recent course more finely than years. The striped quarters still gain works. In earlier years a quarter held 92 % of its works 59 days after it ended, and I draw a quarter striped until that share reaches 95 %: today the running quarter and 4 before it ([how the stripes are set](/cdr-researcher-census/method/#how-the-projection-works)).
 
-![Works per quarter on direct air capture](/charts/pathways/dac-works-per-quarter.png)
+![Works per quarter on direct air capture; the newest quarters are striped](/charts/pathways/dac-works-per-quarter.png)
 
 ## Kind of work
 

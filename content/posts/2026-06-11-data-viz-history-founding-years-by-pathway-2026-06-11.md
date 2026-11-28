@@ -7,7 +7,7 @@ draft: false
 tags: ["data-viz", "cdr", "directory"]
 categories: ["data-viz"]
 cover:
-  image: "/charts/history-founding-years-by-pathway.png"
+  image: "/charts/posts/data-viz-history-founding-years-by-pathway-2026-06-11/history-founding-years-by-pathway.png"
   alt: "history-founding-years-by-pathway"
   hidden: false
 ---
@@ -25,3 +25,5 @@ Biochar dominates the directory at 377 companies, three times the DAC count of 1
 ---
 
 _Chart refreshed from our [CDR Company Directory](https://captaindrawdown.com/directory/). We publish a data-viz read like this twice a week._
+
+_Chart as published on 11 June 2026. Current data: [CDR industry history](/directory/history/)._

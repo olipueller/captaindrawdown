@@ -45,3 +45,5 @@ Changes include re-listed records, so they can exceed new-entry counts.
 | DeCarbo Cleantech Private Limited | Biochar | India |
 
 206 existing records changed: 100 in activity rating alone, 40 in classification alone, 23 in listing status alone.
+
+_Chart as published on 18 November 2026. Current data: [CDR Company Directory](/directory/)._

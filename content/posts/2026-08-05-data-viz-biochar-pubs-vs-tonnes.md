@@ -7,7 +7,7 @@ draft: false
 tags: ["data-viz", "cdr", "biochar"]
 categories: ["data-viz"]
 cover:
-  image: "/charts/biochar-pubs-vs-tonnes.png"
+  image: "/charts/posts/data-viz-biochar-pubs-vs-tonnes/biochar-pubs-vs-tonnes.png"
   alt: "Biochar publications per year over biochar carbon-removal credits issued per year, 2005 to 2025"
   hidden: false
 ---
@@ -29,3 +29,5 @@ A caveat I will state once: credits are counted by issuance year, not by the vin
 ---
 
 _Publications: OpenAlex articles and reviews matching "biochar". Credits: Puro.earth biochar issuances plus Isometric, Verra, CAR and Gold Standard biochar projects via CarbonPlan OffsetsDB. Chart regenerated from source on 2026-08-05._
+
+_Chart as published on 5 August 2026. Current data: [Research on biochar carbon removal](/cdr-researcher-census/pathways/biochar/)._

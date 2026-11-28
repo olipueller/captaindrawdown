@@ -8,7 +8,7 @@ series: "census-2026"
 series_part: "6"
 hand_written: "true"
 cover:
-  image: "/charts/census-corporate-by-pathway.png"
+  image: "/charts/posts/where-cdr-industry-recruits/census-corporate-by-pathway.png"
   alt: "Where the CDR industry recruits"
   hidden: false
 ---
@@ -20,7 +20,7 @@ capture researchers work in the corporate sector - the highest share of
 any pathway. Soil carbon, the largest field with 41,118 researchers, sits
 at the bottom: 1.7%.
 
-![Corporate share of researchers, by CDR pathway](/charts/census-corporate-by-pathway.png)
+![Corporate share of researchers, by CDR pathway](/charts/posts/where-cdr-industry-recruits/census-corporate-by-pathway.png)
 
 The order down the chart is a map of how far each pathway has crossed from
 science into business. Direct air capture (6.9%) and enhanced weathering
@@ -68,3 +68,5 @@ It can tell you exactly where the two curves have not yet met.
 share by primary pathway, queried from the census database; company counts
 from Captain Drawdown's CDR Company Directory. Data at
 [captaindrawdown.com/cdr-researcher-census](/cdr-researcher-census/).*
+
+_Chart as published on 12 July 2026. Current data: [CDR Researcher Census](/cdr-researcher-census/)._

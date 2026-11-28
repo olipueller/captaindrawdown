@@ -8,7 +8,7 @@ series: "census-2026"
 series_part: "2"
 hand_written: "true"
 cover:
-  image: "/charts/census-trajectory-all.png"
+  image: "/charts/posts/census-active-core-workforce/census-trajectory-all.png"
   alt: "The active core of CDR research is a third of the head-count"
   hidden: false
 ---
@@ -25,7 +25,7 @@ each year into active (published that year) or dormant (did not). Drawn
 on a diverging axis - active stacked upward, dormant downward - the whole
 field looks like this:
 
-![CDR researcher trajectories, all pathways, 2021-2025](/charts/census-trajectory-all.png)
+![CDR researcher trajectories, all pathways, 2021-2025](/charts/posts/census-active-core-workforce/census-trajectory-all.png)
 
 The top envelope is the number that matters: researchers actually
 publishing that year. It grew from 10,612 in 2021 to 32,047 in 2025 -
@@ -47,7 +47,7 @@ The dormant floor is not evenly spread. Here is the 2025 active workforce
 for each pathway, with the share of that pathway's all-time members it
 represents:
 
-![Active researchers per pathway, 2025](/charts/census-active-by-pathway.png)
+![Active researchers per pathway, 2025](/charts/posts/census-active-core-workforce/census-active-by-pathway.png)
 
 Soil Carbon dominates in absolute terms - 15,794 active researchers, nearly
 half the entire active workforce and more than double the next pathway - because it sits closest to
@@ -78,3 +78,5 @@ climb, not the cumulative pile, is the thing worth watching.
 pathway; dormant split by whether the previous year had a paper. 2026 is
 excluded (indexing incomplete). Query and method:
 [captaindrawdown.com/cdr-researcher-census](/cdr-researcher-census/).*
+
+_Charts as published on 13 July 2026. Current data: [CDR industry history](/directory/history/) and [CDR Researcher Census](/cdr-researcher-census/)._

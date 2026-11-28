@@ -7,7 +7,7 @@ draft: false
 tags: ["data-viz", "cdr", "directory"]
 categories: ["data-viz"]
 cover:
-  image: "/charts/history-pathway-scatter.png"
+  image: "/charts/posts/data-viz-history-pathway-scatter-2026-10-17/history-pathway-scatter.png"
   alt: "history-pathway-scatter"
   hidden: false
 ---
@@ -25,3 +25,5 @@ Biochar sits far out on the right of the scatter at 269 pure-play companies and 
 ---
 
 _Chart refreshed from our [CDR Company Directory](https://captaindrawdown.com/directory/). We publish a data-viz read like this twice a week._
+
+_Chart as published on 17 October 2026. Current data: [CDR industry history](/directory/history/)._

@@ -14,19 +14,21 @@ url: "/cdr-researcher-census/pathways/ocean-cdr/"
 
 251 works appeared in 2025, against 17 in 2020. 2026 stands at 296 up to 28 Nov, 118 % of the whole of 2025.
 
-![Works per year on ocean carbon removal, 2010 to 2026](/charts/pathways/ocean-cdr-works-per-year.png)
+![Works per year on ocean carbon removal, 2010 to 2026; 2026 is striped because it runs to 28 Nov, with the projection for the whole year as a dashed outline](/charts/pathways/ocean-cdr-works-per-year.png)
+
+*Striped: 2026 runs to 28 Nov and still gains works. Dashed outline: about 370 works expected for all of 2026 (350 to 400), scaled from how much of earlier years was visible on the same day. The same calculation missed 2025 by 4.7 % ([how the projection works](/cdr-researcher-census/method/#how-the-projection-works)).*
 
 ## Researchers
 
 1,115 researchers published on ocean carbon removal in 2025; 765 of them had not published in the field before. In 2020 it was 64 researchers.
 
-![Researchers publishing per year on ocean carbon removal](/charts/pathways/ocean-cdr-researchers-per-year.png)
+![Researchers publishing per year on ocean carbon removal; 2026 is striped because it runs to 28 Nov](/charts/pathways/ocean-cdr-researchers-per-year.png)
 
 ## Works per quarter
 
-Quarters show the recent course more finely than years. The last quarters still gain works, because indexing lags by weeks to months.
+Quarters show the recent course more finely than years. The striped quarters still gain works. In earlier years a quarter held 92 % of its works 59 days after it ended, and I draw a quarter striped until that share reaches 95 %: today the running quarter and 4 before it ([how the stripes are set](/cdr-researcher-census/method/#how-the-projection-works)).
 
-![Works per quarter on ocean carbon removal](/charts/pathways/ocean-cdr-works-per-quarter.png)
+![Works per quarter on ocean carbon removal; the newest quarters are striped](/charts/pathways/ocean-cdr-works-per-quarter.png)
 
 ## Kind of work
 

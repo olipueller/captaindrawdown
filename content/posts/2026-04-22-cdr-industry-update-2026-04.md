@@ -6,7 +6,7 @@ draft: false
 tags: ["cdr", "industry-update", "directory"]
 categories: ["industry-update"]
 cover:
-  image: "/charts/directory-companies-by-pathway.png"
+  image: "/charts/posts/cdr-industry-update-2026-04/directory-companies-by-pathway.png"
   alt: "directory-companies-by-pathway"
   hidden: false
 ---
@@ -48,3 +48,5 @@ So-what for the field: if you have been citing total directory counts as a proxy
 - [Browse the full CDR Company Directory →](/directory/) — search and filter all 970 organisations by pathway, country and focus type.
 - [See the history & structure view →](/directory/history/) — founding waves, academic attention, country and pathway scatter, and the new pathway × focus alluvial.
 - [Read the Making-of companion post →](/posts/cdr-industry-making-of-2026-04/) — how we find companies, classify them, and decide what counts as "pure-play".
+
+_Chart as published on 23 April 2026. Current data: [CDR Company Directory](/directory/)._

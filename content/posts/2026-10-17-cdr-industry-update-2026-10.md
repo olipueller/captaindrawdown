@@ -43,3 +43,5 @@ Pathway counts: no pathway deltas recorded this month.
 Top 5 new entries: none. No companies entered the directory in this snapshot.
 
 Seven monthly snapshots are on record since April 18, 2026.
+
+_Chart as published on 17 October 2026. Current data: [CDR Company Directory](/directory/)._

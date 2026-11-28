@@ -7,7 +7,7 @@ draft: false
 tags: ["data-viz", "cdr", "directory"]
 categories: ["data-viz"]
 cover:
-  image: "/charts/directory-liveliness-by-pathway.png"
+  image: "/charts/posts/data-viz-directory-liveliness-by-pathway-2026-11-03/directory-liveliness-by-pathway.png"
   alt: "directory-liveliness-by-pathway"
   hidden: false
 ---
@@ -25,3 +25,5 @@ Biochar holds 46 of the 76 likely-dead companies on this chart, and with 246 dot
 ---
 
 _Chart refreshed from our [CDR Company Directory](https://captaindrawdown.com/directory/). We publish a data-viz read like this twice a week._
+
+_Chart as published on 3 November 2026. Current data: [CDR Company Directory](/directory/)._

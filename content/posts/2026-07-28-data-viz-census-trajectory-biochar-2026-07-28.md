@@ -7,7 +7,7 @@ draft: false
 tags: ["data-viz", "cdr", "directory"]
 categories: ["data-viz"]
 cover:
-  image: "/charts/census-trajectory-biochar.png"
+  image: "/charts/posts/data-viz-census-trajectory-biochar-2026-07-28/census-trajectory-biochar.png"
   alt: "census-trajectory-biochar"
   hidden: false
 ---
@@ -25,3 +25,5 @@ Read the active envelope, not the total height. At yearly resolution a skipped p
 ---
 
 _Chart refreshed from our [CDR Company Directory](https://captaindrawdown.com/directory/). We publish a data-viz read like this twice a week._
+
+_Chart as published on 28 July 2026. Current data: [CDR industry history](/directory/history/)._

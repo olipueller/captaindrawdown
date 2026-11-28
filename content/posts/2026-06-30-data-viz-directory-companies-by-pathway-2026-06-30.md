@@ -7,7 +7,7 @@ draft: false
 tags: ["data-viz", "cdr", "directory"]
 categories: ["data-viz"]
 cover:
-  image: "/charts/directory-companies-by-pathway.png"
+  image: "/charts/posts/data-viz-directory-companies-by-pathway-2026-06-30/directory-companies-by-pathway.png"
   alt: "directory-companies-by-pathway"
   hidden: false
 ---
@@ -25,3 +25,5 @@ Biochar leads the directory with 377 companies, nearly triple the next-largest p
 ---
 
 _Chart refreshed from our [CDR Company Directory](https://captaindrawdown.com/directory/). We publish a data-viz read like this twice a week._
+
+_Chart as published on 30 June 2026. Current data: [CDR Company Directory](/directory/)._

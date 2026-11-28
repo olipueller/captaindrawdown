@@ -7,7 +7,7 @@ draft: false
 tags: ["data-viz", "cdr", "directory"]
 categories: ["data-viz"]
 cover:
-  image: "/charts/history-pathway-scatter.png"
+  image: "/charts/posts/data-viz-history-pathway-scatter-2026-06-02/history-pathway-scatter.png"
   alt: "history-pathway-scatter"
   hidden: false
 ---
@@ -25,3 +25,5 @@ Read it carefully. Employee counts are self-reported and mix full-time scientist
 ---
 
 _Chart refreshed from our [CDR Company Directory](https://captaindrawdown.com/directory/). We publish a data-viz read like this twice a week._
+
+_Chart as published on 2 June 2026. Current data: [CDR industry history](/directory/history/)._

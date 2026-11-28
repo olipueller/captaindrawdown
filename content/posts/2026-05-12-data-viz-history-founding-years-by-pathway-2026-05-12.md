@@ -7,7 +7,7 @@ draft: false
 tags: ["data-viz", "cdr", "directory"]
 categories: ["data-viz"]
 cover:
-  image: "/charts/history-founding-years-by-pathway.png"
+  image: "/charts/posts/data-viz-history-founding-years-by-pathway-2026-05-12/history-founding-years-by-pathway.png"
   alt: "history-founding-years-by-pathway"
   hidden: false
 ---
@@ -25,3 +25,5 @@ Of the 969 companies in our database, 377 are Biochar companies, making it the l
 ---
 
 _Chart refreshed from our [CDR Company Directory](https://captaindrawdown.com/directory/). We publish a data-viz read like this twice a week._
+
+_Chart as published on 12 May 2026. Current data: [CDR industry history](/directory/history/)._

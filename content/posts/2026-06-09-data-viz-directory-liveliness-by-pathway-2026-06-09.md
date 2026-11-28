@@ -7,7 +7,7 @@ draft: false
 tags: ["data-viz", "cdr", "directory"]
 categories: ["data-viz"]
 cover:
-  image: "/charts/directory-liveliness-by-pathway.png"
+  image: "/charts/posts/data-viz-directory-liveliness-by-pathway-2026-06-09/directory-liveliness-by-pathway.png"
   alt: "directory-liveliness-by-pathway"
   hidden: false
 ---
@@ -25,3 +25,5 @@ Read it as a snapshot of signal strength, not a verdict on the science. "Likely 
 ---
 
 _Chart refreshed from our [CDR Company Directory](https://captaindrawdown.com/directory/). We publish a data-viz read like this twice a week._
+
+_Chart as published on 9 June 2026. Current data: [CDR Company Directory](/directory/)._

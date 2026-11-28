@@ -7,7 +7,7 @@ draft: false
 tags: ["data-viz", "cdr", "directory"]
 categories: ["data-viz"]
 cover:
-  image: "/charts/history-fte-growth.png"
+  image: "/charts/posts/data-viz-history-fte-growth-2026-05-19/history-fte-growth.png"
   alt: "history-fte-growth"
   hidden: false
 ---
@@ -25,3 +25,5 @@ Read it as a structural snapshot, not a momentum signal. Founding year is a doma
 ---
 
 _Chart refreshed from our [CDR Company Directory](https://captaindrawdown.com/directory/). We publish a data-viz read like this twice a week._
+
+_Chart as published on 19 May 2026. Current data: [CDR industry history](/directory/history/)._

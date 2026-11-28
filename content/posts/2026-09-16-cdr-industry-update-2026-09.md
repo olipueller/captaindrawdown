@@ -37,3 +37,5 @@ For the CDR field, a flat month is not bad news. It is the first breather in a s
 Pathway-level deltas and top-5 new entries are unavailable this month, as no companies were added or removed and the snapshot did not surface pathway shifts.
 
 For methodology notes and a breakdown of the 114 edits by category, see the companion Making-of post. <!-- making-of-link -->
+
+_Chart as published on 16 September 2026. Current data: [CDR Company Directory](/directory/)._

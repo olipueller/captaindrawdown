@@ -14,19 +14,21 @@ url: "/cdr-researcher-census/pathways/biochar/"
 
 510 works appeared in 2025, against 134 in 2020. 2026 stands at 641 up to 28 Nov, 126 % of the whole of 2025.
 
-![Works per year on biochar carbon removal, 2010 to 2026](/charts/pathways/biochar-works-per-year.png)
+![Works per year on biochar carbon removal, 2010 to 2026; 2026 is striped because it runs to 28 Nov, with the projection for the whole year as a dashed outline](/charts/pathways/biochar-works-per-year.png)
+
+*Striped: 2026 runs to 28 Nov and still gains works. Dashed outline: about 810 works expected for all of 2026 (770 to 870), scaled from how much of earlier years was visible on the same day. The same calculation missed 2025 by 1.3 % ([how the projection works](/cdr-researcher-census/method/#how-the-projection-works)).*
 
 ## Researchers
 
 2,497 researchers published on biochar carbon removal in 2025; 1,984 of them had not published in the field before. In 2020 it was 633 researchers.
 
-![Researchers publishing per year on biochar carbon removal](/charts/pathways/biochar-researchers-per-year.png)
+![Researchers publishing per year on biochar carbon removal; 2026 is striped because it runs to 28 Nov](/charts/pathways/biochar-researchers-per-year.png)
 
 ## Works per quarter
 
-Quarters show the recent course more finely than years. The last quarters still gain works, because indexing lags by weeks to months.
+Quarters show the recent course more finely than years. The striped quarters still gain works. In earlier years a quarter held 92 % of its works 59 days after it ended, and I draw a quarter striped until that share reaches 95 %: today the running quarter and 4 before it ([how the stripes are set](/cdr-researcher-census/method/#how-the-projection-works)).
 
-![Works per quarter on biochar carbon removal](/charts/pathways/biochar-works-per-quarter.png)
+![Works per quarter on biochar carbon removal; the newest quarters are striped](/charts/pathways/biochar-works-per-quarter.png)
 
 ## Kind of work
 

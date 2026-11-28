@@ -7,7 +7,7 @@ draft: false
 tags: ["data-viz", "cdr", "directory"]
 categories: ["data-viz"]
 cover:
-  image: "/charts/census-trajectory-soil-carbon.png"
+  image: "/charts/posts/data-viz-census-trajectory-soil-carbon-2026-08-04/census-trajectory-soil-carbon.png"
   alt: "census-trajectory-soil-carbon"
   hidden: false
 ---
@@ -25,3 +25,5 @@ Read the active envelope, not the total height. At yearly resolution a skipped p
 ---
 
 _Chart refreshed from our [CDR Company Directory](https://captaindrawdown.com/directory/). We publish a data-viz read like this twice a week._
+
+_Chart as published on 4 August 2026. Soil carbon is no longer a published pathway of the census. Current data: [CDR research by pathway](/cdr-researcher-census/pathways/)._
