@@ -1,0 +1,43 @@
+{{- /*
+  Citation box under a data page or a pathway page: for each dataset the page
+  shows, how to name it in the text, the full reference with the DOI Zenodo holds,
+  and BibTeX to copy. Texts from data/release_facts.json (lib/release_facts.py);
+  which datasets a page cites is decided in partial data-page.html.
+  Call: partial "cite-box.html" .
+*/ -}}
+{{- $d := partial "data-page.html" . }}
+{{- $facts := site.Data.release_facts }}
+{{- if and $facts $d.cite }}
+<aside class="cd-cite" id="cite" aria-label="How to cite this data">
+  <h2>Cite this data</h2>
+  {{- range $i, $key := $d.cite }}
+  {{- with index $facts.cite $key }}
+  <div class="cd-cite-item">
+    <h3>{{ .title }}, release {{ $facts.version }} <span class="lic">{{ .license }}</span></h3>
+    <dl>
+      <dt>In the text</dt><dd>{{ .short }}</dd>
+      <dt>Reference</dt><dd class="ref">{{ .full }}</dd>
+      <dt>DOI</dt><dd>{{ .doi_note }}{{ with .doi }} <a href="https://doi.org/{{ . }}">doi.org/{{ . }}</a>{{ end }}</dd>
+    </dl>
+    <details>
+      <summary>BibTeX</summary>
+      <pre id="cd-bib-{{ $key }}">{{ .bibtex }}</pre>
+      <button type="button" class="cd-copy" data-copy="cd-bib-{{ $key }}">Copy</button>
+    </details>
+  </div>
+  {{- end }}
+  {{- end }}
+  <p class="note">Data to {{ (time $facts.as_of).Format "2 Jan 2006" }}. A chart or a number from this page is cited the same way; the address of the page says where it stood.</p>
+</aside>
+<script>
+document.querySelectorAll('.cd-copy').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var el = document.getElementById(b.getAttribute('data-copy'));
+    if (!el || !navigator.clipboard) return;
+    navigator.clipboard.writeText(el.textContent).then(function () {
+      b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1600);
+    });
+  });
+});
+</script>
+{{- end }}

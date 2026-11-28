@@ -1,7 +1,7 @@
 ---
 title: "Mario Grosso"
 description: "Mario Grosso, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 175 by activity, 23 by citations; Europe rank 79 by activity, 15 by citations). 329 publications, h-index 43, 5,646 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/mario-grosso-a5082273/"
 layout: "researcher"
 pathway: "Ocean CDR"

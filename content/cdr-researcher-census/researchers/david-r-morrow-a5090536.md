@@ -1,7 +1,7 @@
 ---
 title: "David R. Morrow"
 description: "David R. Morrow, American University, United States. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 59 by activity, 42 by citations). 57 publications, h-index 22, 1,400 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/david-r-morrow-a5090536/"
 layout: "researcher"
 pathway: "CDR in general"

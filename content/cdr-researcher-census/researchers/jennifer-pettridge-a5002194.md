@@ -1,10 +1,11 @@
 ---
 title: "Jennifer Pett‐Ridge"
 description: "Jennifer Pett‐Ridge, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 198 by activity, 95 by citations). 25637 publications, h-index 77, 19,573 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
+pathway_row: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

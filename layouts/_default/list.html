@@ -28,6 +28,10 @@
   </div>
   {{- end }}
 </header>
+{{- /* A section page that is a page of data (the collaboration atlas) carries the pill row of its
+       database, the status line and the citation box like the pages with their own layout. */}}
+{{ partial "section-subnav.html" . }}
+{{ partial "as-of.html" . }}
 {{- end }}
 
 {{- if .Content }}
@@ -36,6 +40,7 @@
   {{- partial "anchored_headings.html" (.Content | replaceRE "<h1([^>]*)>" "<h2$1>" | replaceRE "</h1>" "</h2>" | safeHTML) -}}
   {{- else }}{{ .Content | replaceRE "<h1([^>]*)>" "<h2$1>" | replaceRE "</h1>" "</h2>" | safeHTML }}{{ end }}
 </div>
+{{- if not .IsHome }}{{ partial "cite-box.html" . }}{{ end }}
 {{- end }}
 
 {{- $pages := union .RegularPages .Sections }}

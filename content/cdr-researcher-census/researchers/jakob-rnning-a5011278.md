@@ -1,7 +1,7 @@
 ---
 title: "Jakob Rønning"
 description: "Jakob Rønning, University of Southern Denmark, Denmark. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 356 by activity, 72 by citations; Europe rank 153 by activity, 32 by citations). 10 publications, h-index 3, 165 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/jakob-rnning-a5011278/"
 layout: "researcher"
 pathway: "Ocean CDR"

@@ -1,10 +1,11 @@
 ---
 title: "Lawrence C. Murdoch"
 description: "Lawrence C. Murdoch, Clemson University, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 95 by activity, 207 by citations). 178 publications, h-index 27, 2,435 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/lawrence-c-murdoch-a5015981/"
 layout: "researcher"
 pathway: "BECCS"
+pathway_row: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Federico Viganò"
 description: "Federico Viganò, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 83 by activity, 941 by citations). 43 publications, h-index 11, 656 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/federico-vigano-a5050500/"
 layout: "researcher"
 pathway: "BECCS"

@@ -1,7 +1,7 @@
 ---
 title: "Gonzalo Guillén‐Gosálbez"
 description: "Gonzalo Guillén‐Gosálbez, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 124 by activity, 57 by citations; Europe rank 84 by activity, 32 by citations), CDR in general (worldwide rank 62 by activity, 228 by citations; Europe rank 43 by activity, 147 by citations). 468 publications, h-index 63, 13,833 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/"
 layout: "researcher"
 pathway: "CDR in general"

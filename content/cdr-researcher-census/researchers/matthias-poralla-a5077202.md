@@ -1,7 +1,7 @@
 ---
 title: "Matthias Poralla"
 description: "Matthias Poralla, Perspectives Climate Research gGmbH. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 277 by activity, 55 by citations). 17 publications, h-index 5, 253 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/matthias-poralla-a5077202/"
 layout: "researcher"
 pathway: "CDR in general"

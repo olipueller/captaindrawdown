@@ -1,7 +1,7 @@
 ---
 title: "Adrian Stănică"
 description: "Adrian Stănică, GeoEcoMar, Romania. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 47 by activity, 136 by citations; Europe rank 23 by activity, 44 by citations). 86 publications, h-index 20, 1,507 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/adrian-stanica-a5081011/"
 layout: "researcher"
 pathway: "Biomass Burial"

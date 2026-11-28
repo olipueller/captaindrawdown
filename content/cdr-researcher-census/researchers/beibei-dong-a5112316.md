@@ -1,7 +1,7 @@
 ---
 title: "Beibei Dong"
 description: "Beibei Dong, Hebei University of Technology, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 51 by activity, 423 by citations; Europe rank 37 by activity, 220 by citations). 32 publications, h-index 6, 106 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/beibei-dong-a5112316/"
 layout: "researcher"
 pathway: "BECCS"

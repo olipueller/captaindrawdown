@@ -1,10 +1,11 @@
 ---
 title: "Paul J. Dauenhauer"
 description: "Paul J. Dauenhauer, University of Minnesota, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 323 by activity, 36 by citations). 231 publications, h-index 53, 9,737 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/paul-j-dauenhauer-a5003718/"
 layout: "researcher"
 pathway: "DAC"
+pathway_row: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

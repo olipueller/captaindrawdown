@@ -1,7 +1,7 @@
 ---
 title: "Elmar Kriegler"
 description: "Elmar Kriegler, University of Potsdam, Germany. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 111 by activity, 39 by citations; Europe rank 80 by activity, 30 by citations). 279 publications, h-index 86, 54,837 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/elmar-kriegler-a5023849/"
 layout: "researcher"
 pathway: "CDR in general"

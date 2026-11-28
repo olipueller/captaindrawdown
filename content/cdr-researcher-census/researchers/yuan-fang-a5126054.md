@@ -1,10 +1,11 @@
 ---
 title: "Yuan Fang"
 description: "Yuan Fang, Soochow University, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 87 by activity, 933 by citations). 4 publications, h-index 1, 3 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/yuan-fang-a5126054/"
 layout: "researcher"
 pathway: "Ocean CDR"
+pathway_row: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

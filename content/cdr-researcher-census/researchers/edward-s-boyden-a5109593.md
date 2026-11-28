@@ -1,10 +1,11 @@
 ---
 title: "Edward S. Boyden"
 description: "Edward S. Boyden, Howard Hughes Medical Institute, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1015 by activity, 61 by citations). 507 publications, h-index 104, 50,940 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/edward-s-boyden-a5109593/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
+pathway_row: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

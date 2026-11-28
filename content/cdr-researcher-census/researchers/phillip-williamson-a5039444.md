@@ -1,7 +1,7 @@
 ---
 title: "Phillip Williamson"
 description: "Phillip Williamson, University of East Anglia, United Kingdom. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 112 by activity, 57 by citations; Europe rank 59 by activity, 27 by citations), BECCS (worldwide rank 2366 by activity, 94 by citations). 93 publications, h-index 32, 4,523 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/phillip-williamson-a5039444/"
 layout: "researcher"
 pathway: "Ocean CDR"

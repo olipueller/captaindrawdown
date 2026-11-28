@@ -1,7 +1,7 @@
 ---
 title: "Eva Thorin"
 description: "Eva Thorin, Mälardalen University, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 75 by activity, 424 by citations). 227 publications, h-index 36, 4,711 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/eva-thorin-a5052844/"
 layout: "researcher"
 pathway: "BECCS"

@@ -1,10 +1,11 @@
 ---
 title: "Yihong Tang"
 description: "Yihong Tang, Hong Kong University of Science and Technology, Hong Kong. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 42 by activity, 226 by citations). 18 publications, h-index 7, 476 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/yihong-tang-a5066451/"
 layout: "researcher"
 pathway: "Biochar"
+pathway_row: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

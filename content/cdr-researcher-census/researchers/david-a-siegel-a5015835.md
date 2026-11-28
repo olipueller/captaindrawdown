@@ -1,7 +1,7 @@
 ---
 title: "David A. Siegel"
 description: "David A. Siegel, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 21 by activity, 49 by citations). 680 publications, h-index 96, 38,393 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/david-a-siegel-a5015835/"
 layout: "researcher"
 pathway: "Ocean CDR"

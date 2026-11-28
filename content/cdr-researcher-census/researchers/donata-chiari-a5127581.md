@@ -1,7 +1,7 @@
 ---
 title: "Donata Chiari"
 description: "Donata Chiari, University of Bologna, Italy. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 62 by activity, 1952 by citations; Europe rank 47 by activity, 836 by citations). 5 publications, h-index n/a, 0 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/donata-chiari-a5127581/"
 layout: "researcher"
 pathway: "BECCS"

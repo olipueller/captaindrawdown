@@ -1,7 +1,7 @@
 ---
 title: "Gordon Southam"
 description: "Gordon Southam, The University of Queensland, Australia. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 9 by activity, 84 by citations). 467 publications, h-index 69, 17,306 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/gordon-southam-a5051582/"
 layout: "researcher"
 pathway: "Mineralization"

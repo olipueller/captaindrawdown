@@ -1,7 +1,7 @@
 ---
 title: "Jianheng Zhao"
 description: "Jianheng Zhao, University of Maine, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 185 by activity, 31 by citations). 27 publications, h-index 9, 225 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/jianheng-zhao-a5004142/"
 layout: "researcher"
 pathway: "Biomass Burial"

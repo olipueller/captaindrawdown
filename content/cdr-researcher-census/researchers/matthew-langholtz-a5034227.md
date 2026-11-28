@@ -1,7 +1,7 @@
 ---
 title: "Matthew Langholtz"
 description: "Matthew Langholtz, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 78 by activity, 867 by citations), Biomass Burial (worldwide rank 96 by activity, 208 by citations). 90 publications, h-index 26, 3,599 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/matthew-langholtz-a5034227/"
 layout: "researcher"
 pathway: "BECCS"

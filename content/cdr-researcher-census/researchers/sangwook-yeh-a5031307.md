@@ -1,7 +1,7 @@
 ---
 title: "Sang‐Wook Yeh"
 description: "Sang‐Wook Yeh, Hanyang University, South Korea. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 54 by activity, 122 by citations). 442 publications, h-index 51, 14,545 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/sangwook-yeh-a5031307/"
 layout: "researcher"
 pathway: "CDR in general"

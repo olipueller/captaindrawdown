@@ -1,7 +1,7 @@
 ---
 title: "Patrick Frings"
 description: "Patrick Frings, GFZ Helmholtz Centre for Geosciences, Germany. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 29 by activity, 104 by citations; Europe rank 18 by activity, 67 by citations). 109 publications, h-index 28, 2,151 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/patrick-frings-a5066536/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

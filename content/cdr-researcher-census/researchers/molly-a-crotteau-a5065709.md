@@ -1,7 +1,7 @@
 ---
 title: "Molly A. Crotteau"
 description: "Molly A. Crotteau, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 295 by activity, 74 by citations). 12 publications, h-index 3, 45 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/molly-a-crotteau-a5065709/"
 layout: "researcher"
 pathway: "Biomass Burial"

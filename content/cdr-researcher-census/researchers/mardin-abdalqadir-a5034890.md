@@ -1,10 +1,11 @@
 ---
 title: "Mardin Abdalqadir"
 description: "Mardin Abdalqadir, Teesside University, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 60 by activity, 522 by citations; Europe rank 13 by activity, 119 by citations). 31 publications, h-index 10, 312 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/mardin-abdalqadir-a5034890/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
+pathway_row: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Abdelkarim Aït‐Mokhtar"
 description: "Abdelkarim Aït‐Mokhtar, Centre National de la Recherche Scientifique, France. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 160 by activity, 89 by citations; Europe rank 30 by activity, 31 by citations). 233 publications, h-index 42, 5,081 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/abdelkarim-aitmokhtar-a5078366/"
 layout: "researcher"
 pathway: "Mineralization"

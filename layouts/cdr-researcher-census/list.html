@@ -8,6 +8,7 @@
 </header>
 
 {{ partial "section-subnav.html" . }}
+{{ partial "as-of.html" . }}
 {{- /* The pathway overview opens with the navigation table (navigation concept 2026-11-28). */}}
 {{- if eq .RelPermalink "/cdr-researcher-census/pathways/" }}
 {{ partial "pathway-matrix.html" . }}
@@ -17,6 +18,7 @@
 <div class="post-content">
   {{ .Content }}
 </div>
+{{ partial "cite-box.html" . }}
 {{- end }}
 
 {{- end }}{{/* end main */}}

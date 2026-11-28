@@ -4,9 +4,9 @@ description: "3,224 scientific works on biochar as a store of carbon since 2010,
 url: "/cdr-researcher-census/pathways/biochar/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--biochar" aria-hidden="true"></span>Biochar</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **3,224 scientific works** on biochar as a store of carbon published since 2010, written by **11,115 researchers**. A work counts when biochar carbon removal is its subject, judged from title and abstract ([method](/cdr-researcher-census/method/)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<span class="cd-pwchip"><span class="cd-pw cd-pw--biochar" aria-hidden="true"></span>Biochar</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **3,224 scientific works** on biochar as a store of carbon published since 2010, written by **11,115 researchers**. 8,679 of them have a work since 2021: that is the number in the row above and the base of the [top lists](/data/researchers/biochar/). A work counts when biochar carbon removal is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
 
-- **510** works in 2025, **134** in 2020 (factor ×3.8)
+- **510** works in 2025, **134** in 2020 ([factor](/cdr-researcher-census/method/#growth-factor) ×3.8)
 - **641** works in 2026 up to 28 Nov
 - **2,497** researchers publishing in 2025, **1,984** of them with their first work in the field
 

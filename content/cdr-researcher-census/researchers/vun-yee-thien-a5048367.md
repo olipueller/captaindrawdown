@@ -1,7 +1,7 @@
 ---
 title: "Vun Yee Thien"
 description: "Vun Yee Thien, Xiamen University Malaysia, Malaysia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 2824 by activity, 86 by citations). 19 publications, h-index 10, 923 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/vun-yee-thien-a5048367/"
 layout: "researcher"
 pathway: "Ocean CDR"

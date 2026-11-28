@@ -1,7 +1,7 @@
 ---
 title: "Mijndert van der Spek"
 description: "Mijndert van der Spek, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 16 by activity, 17 by citations; Europe rank 7 by activity, 3 by citations). 118 publications, h-index 29, 3,745 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/mijndert-van-der-spek-a5062642/"
 layout: "researcher"
 pathway: "DAC"

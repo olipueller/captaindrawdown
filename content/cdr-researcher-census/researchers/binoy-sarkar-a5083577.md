@@ -1,10 +1,11 @@
 ---
 title: "Binoy Sarkar"
 description: "Binoy Sarkar, University of South Australia, Australia. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 2014 by activity, 80 by citations). 310 publications, h-index 90, 26,731 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/binoy-sarkar-a5083577/"
 layout: "researcher"
 pathway: "Biochar"
+pathway_row: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

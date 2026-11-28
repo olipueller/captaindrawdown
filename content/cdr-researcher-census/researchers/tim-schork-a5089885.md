@@ -1,10 +1,11 @@
 ---
 title: "Tim Schork"
 description: "Tim Schork, Queensland University of Technology, Australia. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 328 by activity, 70 by citations). 52 publications, h-index 8, 309 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/tim-schork-a5089885/"
 layout: "researcher"
 pathway: "Ocean CDR"
+pathway_row: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "A.L. Villanueva Perales"
 description: "A.L. Villanueva Perales, Universidad de Sevilla, Spain. CDR Researcher Census top lists (2026-12): Biomass Burial (Europe rank 127 by activity, 35 by citations). 42 publications, h-index 20, 1,068 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/al-villanueva-perales-a5047884/"
 layout: "researcher"
 pathway: "Biomass Burial"

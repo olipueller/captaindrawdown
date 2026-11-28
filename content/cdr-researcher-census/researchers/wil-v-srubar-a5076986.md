@@ -1,10 +1,11 @@
 ---
 title: "Wil V. Srubar"
 description: "Wil V. Srubar, University of Colorado Boulder, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 292 by activity, 58 by citations). 176 publications, h-index 37, 5,589 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/wil-v-srubar-a5076986/"
 layout: "researcher"
 pathway: "Biochar"
+pathway_row: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

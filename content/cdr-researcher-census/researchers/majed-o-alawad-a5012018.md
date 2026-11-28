@@ -1,7 +1,7 @@
 ---
 title: "Majed O. Alawad"
 description: "Majed O. Alawad, King Abdulaziz City for Science and Technology, Saudi Arabia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 5230 by activity, 59 by citations). 42 publications, h-index 18, 1,338 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/majed-o-alawad-a5012018/"
 layout: "researcher"
 pathway: "DAC"

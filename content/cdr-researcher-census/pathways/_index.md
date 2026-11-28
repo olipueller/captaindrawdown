@@ -4,7 +4,7 @@ description: "How research on each carbon removal pathway grew since 2010: works
 url: "/cdr-researcher-census/pathways/"
 ---
 
-How much research there is on each carbon removal pathway, how fast it grows, what kind of work it is and who funds it. The numbers come from the [CDR Researcher Census](/cdr-researcher-census/): every work is read, title and abstract, and counts for a pathway when that pathway is its subject ([method](/cdr-researcher-census/method/)). The time series start in 2010; 2026 runs up to 28 Nov.
+How much research there is on each carbon removal pathway, how fast it grows, what kind of work it is and who funds it. The numbers come from the [CDR Researcher Census](/cdr-researcher-census/): every work is read, title and abstract, and counts for a pathway when that pathway is its subject ([method](/cdr-researcher-census/method/)). The time series start in 2010; 2026 runs up to 28 Nov. How the columns are counted: [works](/cdr-researcher-census/method/#work), [growth factor](/cdr-researcher-census/method/#growth-factor), [researchers of a year](/cdr-researcher-census/method/#active-researcher).
 
 | Pathway | Works since 2010 | Works 2025 | Factor 2020 to 2025 | Researchers 2025 |
 |---|---:|---:|---:|---:|

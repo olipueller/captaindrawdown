@@ -1,7 +1,7 @@
 ---
 title: "Kees Jan van Groenigen"
 description: "Kees Jan van Groenigen, University of Exeter, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 298 by activity, 32 by citations). 190 publications, h-index 61, 20,052 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/kees-jan-van-groenigen-a5048463/"
 layout: "researcher"
 pathway: "Biochar"

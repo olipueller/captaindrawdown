@@ -1,10 +1,11 @@
 ---
 title: "Michael A. Urynowicz"
 description: "Michael A. Urynowicz, University of Wyoming, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 97 by activity, 209 by citations). 105 publications, h-index 30, 2,478 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/michael-a-urynowicz-a5058209/"
 layout: "researcher"
 pathway: "BECCS"
+pathway_row: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

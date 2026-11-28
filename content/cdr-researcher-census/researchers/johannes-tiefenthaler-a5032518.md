@@ -1,10 +1,11 @@
 ---
 title: "Johannes Tiefenthaler"
 description: "Johannes Tiefenthaler, Neustark AG, Switzerland. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 385 by activity, 48 by citations). 11 publications, h-index 6, 228 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/johannes-tiefenthaler-a5032518/"
 layout: "researcher"
 pathway: "BECCS"
+pathway_row: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

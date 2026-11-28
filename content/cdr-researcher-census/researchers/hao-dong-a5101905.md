@@ -1,7 +1,7 @@
 ---
 title: "Hao Dong"
 description: "Hao Dong, Zhejiang University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 84 by activity, 184 by citations). 25 publications, h-index 12, 469 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/hao-dong-a5101905/"
 layout: "researcher"
 pathway: "DAC"

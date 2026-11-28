@@ -1,7 +1,7 @@
 ---
 title: "Lening Hu"
 description: "Lening Hu, Guangxi Normal University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 12 by activity, 455 by citations). 52 publications, h-index 13, 407 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/lening-hu-a5025163/"
 layout: "researcher"
 pathway: "Biochar"

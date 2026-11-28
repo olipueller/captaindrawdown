@@ -1,10 +1,11 @@
 ---
 title: "Andrew Jones"
 description: "Andrew Jones, North Carolina State University, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 72 by activity, 177 by citations). 2 publications, h-index 2, 16 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/andrew-jones-a5147801/"
 layout: "researcher"
 pathway: "Biochar"
+pathway_row: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

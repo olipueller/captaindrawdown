@@ -1,10 +1,11 @@
 ---
 title: "Hannah Goldstein"
 description: "Hannah Goldstein, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 320 by activity, 24 by citations). 15 publications, h-index 6, 369 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/hannah-goldstein-a5078253/"
 layout: "researcher"
 pathway: "BECCS"
+pathway_row: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

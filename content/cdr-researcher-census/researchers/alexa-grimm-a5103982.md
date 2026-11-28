@@ -1,7 +1,7 @@
 ---
 title: "Alexa Grimm"
 description: "Alexa Grimm, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 814 by activity, 41 by citations; Europe rank 198 by activity, 14 by citations). 12 publications, h-index 8, 1,161 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/alexa-grimm-a5103982/"
 layout: "researcher"
 pathway: "DAC"

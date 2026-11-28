@@ -2,6 +2,7 @@
 title: "CDR industry history"
 description: "Historical and structural view of the carbon dioxide removal industry: founding waves, academic attention, country + pathway structure. Updated monthly."
 url: "/directory/history/"
+data_as_of: "2026-11-28"
 ---
 
 _Last refreshed 2026-11-28; updated monthly. Every chart on this page is computed from my [CDR Company Directory](/directory/), the 1,062 published companies across 8 pathways, and carries a 'Created' stamp in its bottom-right corner with the sampling date._

@@ -1,7 +1,7 @@
 ---
 title: "Christian Groves"
 description: "Christian Groves, Fraunhofer Institute for Environmental, Safety and Energy Technology UMSICHT, Germany. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 59 by activity, 1949 by citations; Europe rank 44 by activity, 833 by citations). 25 publications, h-index 3, 113 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/christian-groves-a5029536/"
 layout: "researcher"
 pathway: "BECCS"

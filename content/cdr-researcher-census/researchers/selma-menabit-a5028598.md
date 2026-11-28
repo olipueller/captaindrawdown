@@ -1,7 +1,7 @@
 ---
 title: "Selma Menabit"
 description: "Selma Menabit, GeoEcoMar, Romania. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 66 by activity, 155 by citations; Europe rank 38 by activity, 59 by citations). 29 publications, h-index 7, 122 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/selma-menabit-a5028598/"
 layout: "researcher"
 pathway: "Biomass Burial"

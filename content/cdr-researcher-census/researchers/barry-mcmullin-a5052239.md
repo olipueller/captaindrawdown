@@ -1,7 +1,7 @@
 ---
 title: "Barry McMullin"
 description: "Barry McMullin, Dublin City University, Ireland. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 2233 by activity, 91 by citations). 114 publications, h-index 14, 1,118 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/barry-mcmullin-a5052239/"
 layout: "researcher"
 pathway: "CDR in general"

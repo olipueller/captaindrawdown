@@ -1,0 +1,35 @@
+{{- /*
+  Images in page text. A chart on a page of data carries the status line of its
+  data underneath: census charts (/charts/pathways/, /charts/census-*) the line
+  of the release ("Data to 28 Nov 2026 · next update 15 Dec 2026", the words of
+  partial as-of.html), directory charts the day the page was last generated
+  (front matter data_as_of). Posts keep their charts as they were published
+  (frozen copies under /charts/posts/), so they get no line.
+*/ -}}
+{{- $u := urls.Parse .Destination -}}
+{{- $src := $u.String -}}
+{{- if not $u.IsAbs -}}
+  {{- $path := strings.TrimPrefix "./" $u.Path }}
+  {{- with or (.PageInner.Resources.Get $path) (resources.Get $path) -}}
+    {{- $src = .RelPermalink -}}
+    {{- with $u.RawQuery -}}{{- $src = printf "%s?%s" $src . -}}{{- end -}}
+    {{- with $u.Fragment -}}{{- $src = printf "%s#%s" $src . -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $attributes := merge .Attributes (dict "alt" .Text "src" $src "title" (.Title | transform.HTMLEscape) "loading" "lazy") -}}
+<img
+  {{- range $k, $v := $attributes -}}
+    {{- if $v -}}
+      {{- printf " %s=%q" $k $v | safeHTMLAttr -}}
+    {{- end -}}
+  {{- end -}}>
+{{- $line := "" -}}
+{{- if and (ne .Page.Section "posts") (hasPrefix $src "/charts/") (not (hasPrefix $src "/charts/posts/")) -}}
+  {{- if or (hasPrefix $src "/charts/pathways/") (hasPrefix $src "/charts/census-") -}}
+    {{- with site.Data.release_facts }}{{ $line = .asof_line }}{{ end -}}
+  {{- else -}}
+    {{- with .Page.Params.data_as_of }}{{ $line = printf "Data to %s · updated with the directory" ((time .).Format "2 Jan 2006") }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- with $line }}<span class="cd-asof cd-asof--fig">{{ . }}</span>{{ end -}}
+{{- /**/ -}}

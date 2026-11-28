@@ -1,10 +1,11 @@
 ---
 title: "Shuilong Kang"
 description: "Shuilong Kang, Soochow University, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 84 by activity, 930 by citations). 18 publications, h-index 7, 162 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/shuilong-kang-a5104688/"
 layout: "researcher"
 pathway: "Ocean CDR"
+pathway_row: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

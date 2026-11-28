@@ -1,0 +1,10 @@
+{{- /*
+  The status line of a data page: "Data to 28 Nov 2026 · next update 15 Dec 2026",
+  from data/release_facts.json (lib/release_facts.py, written with each release).
+  The same words stand under every chart (_markup/render-image.html).
+  Call: partial "as-of.html" .
+*/ -}}
+{{- $d := partial "data-page.html" . }}
+{{- with site.Data.release_facts }}{{ if $d.asof }}
+<p class="cd-asof">{{ .asof_line }} · <a href="/data/changelog/">release {{ .version }}</a></p>
+{{- end }}{{ end }}

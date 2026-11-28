@@ -4,7 +4,39 @@ description: "How the CDR Researcher Census decides which scientific works are a
 url: "/cdr-researcher-census/method/"
 ---
 
-The [CDR Researcher Census](/cdr-researcher-census/) and the [pathway pages](/cdr-researcher-census/pathways/) rest on one decision per work: is carbon dioxide removal its subject, and which pathway. This page says how I make it.
+The [CDR Researcher Census](/cdr-researcher-census/) and the [pathway pages](/cdr-researcher-census/pathways/) rest on one decision per work: is carbon dioxide removal its subject, and which pathway. This page says how I make it, and how every number on the site is counted.
+
+## How each number is counted
+
+The numbers on the [homepage](/), the pathway pages and the data pages link to their paragraph here.
+
+### Work {#work}
+
+A scientific work with carbon removal as its subject (level "core", [below](#reading-every-work)): article, review, preprint, thesis, book chapter, report or conference paper. A preprint and its journal version are one work. "Papers" and "works" mean the same count. The table of the homepage and the pathway pages count works since 2010; the data release and the top lists count works since 2021. A work on two pathways counts for both and once in "all pathways". More: [what a work is](#what-a-work-is).
+
+### Researcher {#researcher}
+
+Every author of a counted work. Author records of the same person count once; organisations that appear as authors and records OpenAlex deleted are left out. Two spans are in use and each number says which: the table of the homepage, the row of a pathway and the top lists count researchers **with a work since 2021**; a pathway page counts everyone with a work **since 2010**, so its total is larger. More: [who is a researcher](#who-is-a-researcher).
+
+### Active researcher {#active-researcher}
+
+A researcher with at least one counted work in the year named. "Researchers 2025" in a table, the chart of active researchers and the last column of the flow charts all mean: an author of a work of 2025, the last complete year. Someone who published in 2023 and not since is a researcher of the census and not active in 2025.
+
+### Company {#company}
+
+A company in the published part of the [CDR Company Directory](/directory/): active, and a supplier, a corporate division, an ecosystem company (verification, brokers, software) or a side business in carbon removal. Not counted: buyers, entries under review, academic institutions, companies whose only pathway is afforestation, and companies whose captured carbon goes back into the atmosphere (CO2 for fuels, greenhouses, beverages or food). A company counts once, under its primary pathway. The directory is updated daily, so its count can run ahead of the last release. More: [company data](/data/companies/).
+
+### Shop {#shop}
+
+A shop where a person can buy third-party certified carbon removal through a live checkout, as listed on [cdr-shops.com](https://www.cdr-shops.com/). Self-certification and registries without issuance are not accepted. More: [shop data](/data/shops/).
+
+### Growth factor {#growth-factor}
+
+Works of the last complete year divided by the works of the year five years earlier: ×9.2 means 9.2 times as many works in 2025 as in 2020. Without a work in the earlier year there is no factor, and both counts are shown instead (0 → 26). The running year never enters a factor.
+
+### Projection {#projection}
+
+An estimate of what the running year will hold twelve months after the cut-off day, drawn as a dashed outline on the yearly chart of a pathway and nowhere else. Tables, key numbers and headlines carry the counted number. More: [how the projection works](#how-the-projection-works).
 
 ## What carbon dioxide removal means here
 
@@ -90,7 +122,17 @@ Years that are over still grow: 2024 held 1,452 works twelve months after its cu
 
 ## How the quality is checked
 
-A fixed benchmark runs before every release: 761 sampled works with a verdict that two strong readings agree on, and the works of T. J. Suhrhoff's [Bibliography of Enhanced Weathering literature](https://doi.org/10.5281/zenodo.15797187) (CC BY 4.0) that the census holds, which must never come out as "none". The run fails below fixed thresholds.
+A fixed benchmark runs before every release: 761 sampled works with a verdict that two strong readings agree on, and the works of T. J. Suhrhoff's [Bibliography of Enhanced Weathering literature](https://doi.org/10.5281/zenodo.15797187) (CC BY 4.0) that the census holds, which must never come out as "none". The run fails below fixed thresholds. The census as it stands, against that benchmark:
+
+| Check | Result | Must reach |
+|---|---:|---:|
+| Removal or not: same verdict as the reference (759 works) | 95.7 % | 93 % |
+| Same level (core, peripheral, none) | 92.6 % | 88 % |
+| Same main pathway, where both readings see removal | 98.0 % | 90 % |
+| Of the works counted as core, core in the reference too | 95.9 % | no threshold |
+| Of the core works of the reference, counted as core | 96.4 % | no threshold |
+| Works of the enhanced weathering bibliography not rejected (466 works) | 98.9 % | 95 % |
+| Benchmark works that carry a verdict | 99.7 % | 98 % |
 
 ## Limits
 

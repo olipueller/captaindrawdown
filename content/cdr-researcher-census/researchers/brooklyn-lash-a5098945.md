@@ -1,10 +1,11 @@
 ---
 title: "Brooklyn Lash"
 description: "Brooklyn Lash, University of Colorado Boulder, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 290 by activity, 56 by citations). 1 publications, h-index 1, 34 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/brooklyn-lash-a5098945/"
 layout: "researcher"
 pathway: "Biochar"
+pathway_row: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

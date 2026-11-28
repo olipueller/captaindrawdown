@@ -1,10 +1,11 @@
 ---
 title: "Emily A. Heaton"
 description: "Emily A. Heaton, University of Illinois Urbana-Champaign, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 91 by activity, 203 by citations). 150 publications, h-index 33, 6,218 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/emily-a-heaton-a5062408/"
 layout: "researcher"
 pathway: "BECCS"
+pathway_row: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,10 +1,11 @@
 ---
 title: "Jiahao Sun"
 description: "Jiahao Sun, Southern University of Science and Technology, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1657 by activity, 45 by citations). 39 publications, h-index 8, 328 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/jiahao-sun-a5107209/"
 layout: "researcher"
 pathway: "Biochar"
+pathway_row: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

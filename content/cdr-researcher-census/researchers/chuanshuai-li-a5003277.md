@@ -1,7 +1,7 @@
 ---
 title: "Chuanshuai Li"
 description: "Chuanshuai Li, Lund University, Sweden. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 5228 by activity, 57 by citations; Europe rank 1090 by activity, 19 by citations). 13 publications, h-index 8, 844 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/chuanshuai-li-a5003277/"
 layout: "researcher"
 pathway: "DAC"

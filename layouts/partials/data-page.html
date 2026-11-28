@@ -1,0 +1,26 @@
+{{- /*
+  What a page owes its reader as a page of data: the status line of the release
+  (partial as-of.html) and the citation of the dataset it shows (partial
+  cite-box.html). One rule for the whole site, by address; front matter can
+  override it (`asof: false`, `cite: ["researchers"]`).
+
+  The company directory and its company pages are updated daily and carry their
+  own dates, so they get neither. Researcher profiles show ranks of the release:
+  status line, no citation box.
+  Call: {{ $d := partial "data-page.html" . }} -> dict "asof" bool "cite" slice
+*/ -}}
+{{- $rel := .RelPermalink }}{{ $asof := false }}{{ $cite := slice }}
+{{- if eq $rel "/data/" }}{{ $asof = true }}{{ $cite = slice "companies" "researchers" "shops" }}
+{{- else if eq $rel "/data/changelog/" }}
+{{- else if hasPrefix $rel "/data/companies/" }}{{ $asof = true }}{{ $cite = slice "companies" }}
+{{- else if hasPrefix $rel "/data/shops/" }}{{ $asof = true }}{{ $cite = slice "shops" }}
+{{- else if hasPrefix $rel "/data/" }}{{ $asof = true }}{{ $cite = slice "researchers" }}
+{{- else if hasPrefix $rel "/cdr-researcher-census/researchers/" }}{{ $asof = .IsPage }}
+{{- else if eq $rel "/cdr-researcher-census/lookup/" }}{{ $asof = true }}
+{{- else if hasPrefix $rel "/cdr-researcher-census/" }}{{ $asof = true }}{{ $cite = slice "researchers" }}
+{{- else if eq $rel "/directory/history/" }}{{ $cite = slice "companies" "researchers" }}
+{{- else if eq $rel "/api/" }}{{ $asof = true }}
+{{- end }}
+{{- if isset .Params "asof" }}{{ $asof = .Params.asof }}{{ end }}
+{{- if isset .Params "cite" }}{{ $cite = .Params.cite }}{{ end }}
+{{- return (dict "asof" $asof "cite" $cite) }}

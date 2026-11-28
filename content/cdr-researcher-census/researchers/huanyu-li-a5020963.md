@@ -1,7 +1,7 @@
 ---
 title: "Huanyu Li"
 description: "Huanyu Li, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 223 by activity, 95 by citations). 101 publications, h-index 34, 3,739 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/huanyu-li-a5020963/"
 layout: "researcher"
 pathway: "Biochar"

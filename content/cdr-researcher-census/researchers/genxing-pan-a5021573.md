@@ -1,7 +1,7 @@
 ---
 title: "Genxing Pan"
 description: "Genxing Pan, Nanjing Agricultural University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 54 by activity, 121 by citations). 433 publications, h-index 86, 32,291 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/genxing-pan-a5021573/"
 layout: "researcher"
 pathway: "Biochar"

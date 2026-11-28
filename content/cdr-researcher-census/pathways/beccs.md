@@ -4,9 +4,9 @@ description: "1,376 scientific works on bioenergy with CO2 capture and storage s
 url: "/cdr-researcher-census/pathways/beccs/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--beccs" aria-hidden="true"></span>BECCS</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **1,376 scientific works** on bioenergy with CO2 capture and storage published since 2010, written by **3,426 researchers**. A work counts when BECCS is its subject, judged from title and abstract ([method](/cdr-researcher-census/method/)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<span class="cd-pwchip"><span class="cd-pw cd-pw--beccs" aria-hidden="true"></span>BECCS</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **1,376 scientific works** on bioenergy with CO2 capture and storage published since 2010, written by **3,426 researchers**. 2,593 of them have a work since 2021: that is the number in the row above and the base of the [top lists](/data/researchers/beccs/). A work counts when BECCS is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
 
-- **174** works in 2025, **108** in 2020 (factor ×1.6)
+- **174** works in 2025, **108** in 2020 ([factor](/cdr-researcher-census/method/#growth-factor) ×1.6)
 - **178** works in 2026 up to 28 Nov
 - **693** researchers publishing in 2025, **525** of them with their first work in the field
 

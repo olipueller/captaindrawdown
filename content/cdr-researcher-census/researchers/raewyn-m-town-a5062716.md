@@ -1,7 +1,7 @@
 ---
 title: "Raewyn M. Town"
 description: "Raewyn M. Town, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 570 by activity, 88 by citations; Europe rank 222 by activity, 36 by citations). 207 publications, h-index 38, 4,973 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/raewyn-m-town-a5062716/"
 layout: "researcher"
 pathway: "Ocean CDR"

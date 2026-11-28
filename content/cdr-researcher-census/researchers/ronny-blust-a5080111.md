@@ -1,7 +1,7 @@
 ---
 title: "Ronny Blust"
 description: "Ronny Blust, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 571 by activity, 89 by citations; Europe rank 223 by activity, 37 by citations). 365 publications, h-index 83, 20,310 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/ronny-blust-a5080111/"
 layout: "researcher"
 pathway: "Ocean CDR"

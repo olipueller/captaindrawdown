@@ -1,7 +1,7 @@
 ---
 title: "Carlos M. Duarte"
 description: "Carlos M. Duarte, King Abdullah University of Science and Technology, Saudi Arabia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 415 by activity, 48 by citations), BECCS (worldwide rank 2364 by activity, 92 by citations). 1595 publications, h-index 181, 157,864 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/carlos-m-duarte-a5087569/"
 layout: "researcher"
 pathway: "Ocean CDR"

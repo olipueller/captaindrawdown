@@ -1,7 +1,7 @@
 ---
 title: "Frank Venmans"
 description: "Frank Venmans, London School of Economics and Political Science, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 89 by activity, 784 by citations). 107 publications, h-index 19, 2,271 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/frank-venmans-a5029232/"
 layout: "researcher"
 pathway: "CDR in general"

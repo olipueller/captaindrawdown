@@ -1,7 +1,7 @@
 ---
 title: "Bilal Kazmi"
 description: "Bilal Kazmi, University of Karachi, Pakistan. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 94 by activity, 775 by citations). 51 publications, h-index 20, 1,022 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/bilal-kazmi-a5024008/"
 layout: "researcher"
 pathway: "BECCS"

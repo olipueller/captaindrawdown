@@ -1,7 +1,7 @@
 ---
 title: "Julia Pongratz"
 description: "Julia Pongratz, Ludwig-Maximilians-Universität München, Germany. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 28 by activity, 269 by citations; Europe rank 21 by activity, 169 by citations). 434 publications, h-index 86, 44,787 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/julia-pongratz-a5054849/"
 layout: "researcher"
 pathway: "CDR in general"

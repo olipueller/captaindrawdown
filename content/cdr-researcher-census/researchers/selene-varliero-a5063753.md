@@ -1,7 +1,7 @@
 ---
 title: "Selene Varliero"
 description: "Selene Varliero, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 78 by activity, 433 by citations; Europe rank 41 by activity, 154 by citations). 20 publications, h-index 6, 127 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/selene-varliero-a5063753/"
 layout: "researcher"
 pathway: "Ocean CDR"

@@ -1,7 +1,7 @@
 ---
 title: "Yunting Fang"
 description: "Yunting Fang, Chinese Academy of Sciences, China. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 24 by activity, 42 by citations). 283 publications, h-index 60, 12,473 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/yunting-fang-a5012369/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

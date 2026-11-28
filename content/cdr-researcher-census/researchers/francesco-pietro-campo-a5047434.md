@@ -1,7 +1,7 @@
 ---
 title: "Francesco Pietro Campo"
 description: "Francesco Pietro Campo, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 309 by activity, 69 by citations; Europe rank 131 by activity, 30 by citations). 23 publications, h-index 7, 335 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/francesco-pietro-campo-a5047434/"
 layout: "researcher"
 pathway: "Ocean CDR"

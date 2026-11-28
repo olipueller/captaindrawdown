@@ -1,7 +1,7 @@
 ---
 title: "Henrik Wenzel"
 description: "Henrik Wenzel, SDU, Denmark. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 67 by activity, 1540 by citations; Europe rank 22 by activity, 384 by citations). 232 publications, h-index 45, 9,797 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/henrik-wenzel-a5006510/"
 layout: "researcher"
 pathway: "DAC"

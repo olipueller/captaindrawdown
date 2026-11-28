@@ -1,7 +1,7 @@
 ---
 title: "Klaus Wallmann"
 description: "Klaus Wallmann, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 172 by activity, 46 by citations; Europe rank 77 by activity, 24 by citations). 819 publications, h-index 67, 14,173 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/klaus-wallmann-a5062527/"
 layout: "researcher"
 pathway: "Ocean CDR"

@@ -1,7 +1,7 @@
 ---
 title: "Chihiro Kayo"
 description: "Chihiro Kayo, Tokyo University of Agriculture and Technology, Japan. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 362 by activity, 88 by citations). 76 publications, h-index 18, 832 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/chihiro-kayo-a5062913/"
 layout: "researcher"
 pathway: "Biomass Burial"

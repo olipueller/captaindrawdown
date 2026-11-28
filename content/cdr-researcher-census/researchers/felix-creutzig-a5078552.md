@@ -1,10 +1,11 @@
 ---
 title: "Felix Creutzig"
 description: "Felix Creutzig, University of Sussex, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (Europe rank 1482 by activity, 46 by citations), BECCS (worldwide rank 2369 by activity, 98 by citations). 327 publications, h-index 81, 33,489 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/felix-creutzig-a5078552/"
 layout: "researcher"
 pathway: "CDR in general"
+pathway_row: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

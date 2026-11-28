@@ -1,7 +1,7 @@
 ---
 title: "Shane R. O'Neill"
 description: "Shane R. O'Neill, University of Maine, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 361 by activity, 65 by citations). 6 publications, h-index 5, 134 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/shane-r-oneill-a5018182/"
 layout: "researcher"
 pathway: "Biomass Burial"

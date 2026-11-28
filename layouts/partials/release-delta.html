@@ -1,0 +1,22 @@
+{{- /*
+  Change of the totals against the release this one is compared with, under the
+  navigation table of the homepage. Numbers and reasons from
+  data/release_facts.json (lib/release_facts.delta): a difference that comes from
+  a change of method is marked and explained, with the way to the changelog.
+  Call: partial "release-delta.html" .
+*/ -}}
+{{- with site.Data.release_facts }}{{ $v := .version }}{{ with .delta }}
+{{- $items := .items }}
+<p class="cd-delta"><b>Change since release {{ .against }}</b> <span class="when">of {{ .against_date }}</span>
+  {{- range $i, $key := slice "companies" "shops" "researchers" "papers" }}
+  {{- with index $items $key }}
+  <span class="it">{{ if .delta }}<span class="v">{{ .text }}</span> {{ .label }}{{ else }}{{ .label }} <span class="v">unchanged</span>{{ end }}{{ if .method }}<a class="mark" href="#cd-delta-method" aria-label="change of method, see note">*</a>{{ end }}</span>
+  {{- end }}
+  {{- end }}
+  {{- with .method_change }}
+  <span class="why" id="cd-delta-method">* A change of method, not of the field: {{ delimit . "; " }}. <a href="/data/changelog/">What changed in {{ $v }}</a></span>
+  {{- else }}
+  <span class="why"><a href="/data/changelog/">What changed in {{ $v }}</a></span>
+  {{- end }}
+</p>
+{{- end }}{{ end }}

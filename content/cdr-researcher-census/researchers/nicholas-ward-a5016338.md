@@ -1,7 +1,7 @@
 ---
 title: "Nicholas Ward"
 description: "Nicholas Ward, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 59 by activity, 332 by citations). 5648 publications, h-index 36, 5,621 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/nicholas-ward-a5016338/"
 layout: "researcher"
 pathway: "Ocean CDR"

@@ -1,7 +1,7 @@
 ---
 title: "Sophie Claude"
 description: "Sophie Claude, LMDC, France. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 354 by activity, 11 by citations; Europe rank 140 by activity, 5 by citations). 22 publications, h-index 7, 286 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/sophie-claude-a5074749/"
 layout: "researcher"
 pathway: "Biomass Burial"

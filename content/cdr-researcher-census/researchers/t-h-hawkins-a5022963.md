@@ -1,10 +1,11 @@
 ---
 title: "T. H. Hawkins"
 description: "T. H. Hawkins, Argonne National Laboratory, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 193 by activity, 81 by citations). 5 publications, h-index 2, 19 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/t-h-hawkins-a5022963/"
 layout: "researcher"
 pathway: "BECCS"
+pathway_row: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

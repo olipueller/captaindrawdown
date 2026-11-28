@@ -1,7 +1,7 @@
 ---
 title: "Jaime B. Palter"
 description: "Jaime B. Palter, University of Rhode Island, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 193 by activity, 47 by citations). 115 publications, h-index 33, 3,507 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/jaime-b-palter-a5056289/"
 layout: "researcher"
 pathway: "Ocean CDR"

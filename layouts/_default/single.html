@@ -34,6 +34,8 @@
          companies and shops of the pathway are one click away from every one of them. */}}
   {{ partial "pathway-row.html" (dict "page" .) }}
   {{ partial "section-subnav.html" . }}
+  {{- /* Pages of data say how fresh they are, and how to cite them (partials/data-page.html decides which). */}}
+  {{ partial "as-of.html" . }}
   {{- $isHidden := (.Param "cover.hiddenInSingle") | default (.Param "cover.hidden") | default false }}
   {{- partial "cover.html" (dict "cxt" . "IsSingle" true "isHidden" $isHidden) }}
   {{- if (.Param "ShowToc") }}
@@ -58,6 +60,8 @@
     {{- else }}{{ .Content | replaceRE "<h1([^>]*)>" "<h2$1>" | replaceRE "</h1>" "</h2>" | safeHTML }}{{ end }}
   </div>
   {{- end }}
+
+  {{ partial "cite-box.html" . }}
 
   <footer class="post-footer">
     {{- $tags := .Language.Params.Taxonomies.tag | default "tags" }}

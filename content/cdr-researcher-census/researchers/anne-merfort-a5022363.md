@@ -1,7 +1,7 @@
 ---
 title: "Anne Merfort"
 description: "Anne Merfort, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 100 by activity, 649 by citations). 31 publications, h-index 6, 394 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/anne-merfort-a5022363/"
 layout: "researcher"
 pathway: "CDR in general"

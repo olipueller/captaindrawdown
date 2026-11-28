@@ -1,7 +1,7 @@
 ---
 title: "Quirina Rodriguez Mendez"
 description: "Quirina Rodriguez Mendez, Leibniz Association, Germany. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 63 by activity, 162 by citations; Europe rank 44 by activity, 108 by citations). 15 publications, h-index 3, 113 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/quirina-rodriguez-mendez-a5092806/"
 layout: "researcher"
 pathway: "CDR in general"

@@ -1,7 +1,7 @@
 ---
 title: "Benjamin M. Tutolo"
 description: "Benjamin M. Tutolo, University of Calgary, Canada. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 57 by activity, 53 by citations). 202 publications, h-index 32, 3,305 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/benjamin-m-tutolo-a5058264/"
 layout: "researcher"
 pathway: "Mineralization"

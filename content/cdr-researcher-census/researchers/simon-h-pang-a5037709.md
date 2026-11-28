@@ -1,7 +1,7 @@
 ---
 title: "Simon H. Pang"
 description: "Simon H. Pang, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 3 by activity, 90 by citations). 93 publications, h-index 28, 3,476 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/simon-h-pang-a5037709/"
 layout: "researcher"
 pathway: "DAC"

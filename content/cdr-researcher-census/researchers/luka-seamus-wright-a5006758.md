@@ -1,7 +1,7 @@
 ---
 title: "Luka Seamus Wright"
 description: "Luka Seamus Wright, Oceans Institute, Australia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 725 by activity, 73 by citations). 25 publications, h-index 6, 599 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/luka-seamus-wright-a5006758/"
 layout: "researcher"
 pathway: "Ocean CDR"

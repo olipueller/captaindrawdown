@@ -1,7 +1,7 @@
 ---
 title: "Shaoqin Ruan"
 description: "Shaoqin Ruan, Zhejiang University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 5705 by activity, 87 by citations). 112 publications, h-index 38, 5,216 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/shaoqin-ruan-a5007188/"
 layout: "researcher"
 pathway: "Biochar"

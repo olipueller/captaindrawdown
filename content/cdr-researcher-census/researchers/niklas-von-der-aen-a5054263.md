@@ -1,7 +1,7 @@
 ---
 title: "Niklas von der Aßen"
 description: "Niklas von der Aßen, RWTH Aachen University, Germany. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 29 by activity, 348 by citations; Europe rank 11 by activity, 120 by citations). 101 publications, h-index 21, 2,808 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/niklas-von-der-aen-a5054263/"
 layout: "researcher"
 pathway: "DAC"

@@ -1,7 +1,7 @@
 ---
 title: "Marco Mazzotti"
 description: "Marco Mazzotti, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 123 by activity, 1 by citations; Europe rank 83 by activity, 1 by citations), DAC (worldwide rank 10 by activity, 18 by citations; Europe rank 4 by activity, 4 by citations), Mineralization (worldwide rank 1353 by activity, 32 by citations; Europe rank 258 by activity, 13 by citations), CDR in general (worldwide rank 151 by activity, 20 by citations; Europe rank 101 by activity, 17 by citations). 657 publications, h-index 89, 31,177 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/marco-mazzotti-a5038211/"
 layout: "researcher"
 pathway: "DAC"

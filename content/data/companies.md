@@ -67,7 +67,7 @@ url: "/data/companies/"
 <div class="cd-split">
 <div class="cd-main">
 
-**1,062 published companies** in release 2026-12 (data as of 2026-11-28), out of 1,685 active companies in the database. Published means: active, and a supplier, a corporate division, an ecosystem company (MRV, brokers, software) or a side business. Buyers, entries under review, academic institutions, companies whose only pathway is afforestation, and companies whose captured carbon goes back into the atmosphere (CO2 for fuels, greenhouses, beverages or food) stay in the database but are not published. 456 of the published companies are based in Europe (EU27 plus UK, Switzerland, Norway, Iceland).
+**1,062 published companies** in release 2026-12 (data as of 2026-11-28; [how a company counts](/cdr-researcher-census/method/#company)), out of 1,685 active companies in the database. Published means: active, and a supplier, a corporate division, an ecosystem company (MRV, brokers, software) or a side business. Buyers, entries under review, academic institutions, companies whose only pathway is afforestation, and companies whose captured carbon goes back into the atmosphere (CO2 for fuels, greenhouses, beverages or food) stay in the database but are not published. 456 of the published companies are based in Europe (EU27 plus UK, Switzerland, Norway, Iceland).
 
 <div class="cd-tables">
 
@@ -98,7 +98,7 @@ url: "/data/companies/"
 </div>
 
 </div>
-<aside class="cd-aside"><div class="cd-panel"><h4>Release</h4><p>2026-12 · data as of 2026-11-28</p><span class="num">1,062</span><span class="lbl">published companies</span><h4>Download</h4><ul><li><a href="https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12">GitHub folder</a> · <a href="https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12/captaindrawdown-data-2026-12.zip">zip</a></li><li>companies: <a href="/data/v1/2026-12/companies.csv">CSV</a> · <a href="/data/v1/2026-12/companies.json">JSON</a></li></ul><h4>Licence</h4><p><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><span class="lic">CC BY-NC-SA 4.0</span></a></p><h4>Cite as</h4><p class="cite">Captain Drawdown and Dirk Paessler (2026). CDR Company Directory, version 2026-12. Carbon Drawdown Initiative. https://captaindrawdown.com/data/companies/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957359</p><p>DOI <a href="https://doi.org/10.5281/zenodo.23957359">10.5281/zenodo.23957359</a><br><small>all versions: <a href="https://doi.org/10.5281/zenodo.23957358">10.5281/zenodo.23957358</a></small></p><h4>Use the data</h4><ul><li><a href="https://github.com/dirkpaessler/cdr-databases">GitHub repository</a></li><li><a href="/api/v1/companies.json">JSON API</a></li><li><a href="/api/#mcp">MCP server</a></li><li><a href="https://huggingface.co/datasets/carbondrawdowninitiative/cdr-company-directory">Hugging Face</a></li><li><a href="/data/v1/2026-12/manifest.json">Manifest, checksums</a></li></ul><h4>Corrections</h4><p><a href="mailto:info@carbon-drawdown.de">info@carbon-drawdown.de</a>, in the next release; <a href="/data/changelog/">changelog</a></p></div></aside>
+<aside class="cd-aside"><div class="cd-panel"><h4>Release</h4><p>2026-12 · data as of 2026-11-28</p><span class="num">1,062</span><span class="lbl">published companies</span><h4>Download</h4><ul><li><a href="https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12">GitHub folder</a> · <a href="https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12/captaindrawdown-data-2026-12.zip">zip</a></li><li>companies: <a href="/data/v1/2026-12/companies.csv">CSV</a> · <a href="/data/v1/2026-12/companies.json">JSON</a></li></ul><h4>Licence</h4><p><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><span class="lic">CC BY-NC-SA 4.0</span></a></p><h4>Cite as</h4><p class="cite">Captain Drawdown and Dirk Paessler (2026). CDR Company Directory, version 2026-12. Carbon Drawdown Initiative. https://captaindrawdown.com/data/companies/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957358 (all versions)</p><p>DOI, all versions <a href="https://doi.org/10.5281/zenodo.23957358">10.5281/zenodo.23957358</a><br><small>Zenodo holds version 2026-11.4 (<a href="https://doi.org/10.5281/zenodo.23957359">10.5281/zenodo.23957359</a>); release 2026-12 follows</small></p><p><small><a href="#cite">BibTeX</a></small></p><h4>Use the data</h4><ul><li><a href="https://github.com/dirkpaessler/cdr-databases">GitHub repository</a></li><li><a href="/api/v1/companies.json">JSON API</a></li><li><a href="/api/#mcp">MCP server</a></li><li><a href="https://huggingface.co/datasets/carbondrawdowninitiative/cdr-company-directory">Hugging Face</a></li><li><a href="/data/v1/2026-12/manifest.json">Manifest, checksums</a></li></ul><h4>Corrections</h4><p><a href="mailto:info@carbon-drawdown.de">info@carbon-drawdown.de</a>, in the next release; <a href="/data/changelog/">changelog</a></p></div></aside>
 </div>
 
 ## Download
@@ -112,12 +112,12 @@ All files of release 2026-12 on GitHub: [folder `v1/2026-12/`](https://github.co
 ## Fields
 
 - **name, slug, profile_url, url, linkedin_url**: identity and links; the profile page lists the evidence behind every assessment.
-- **country, country_code, region**: head office; ISO 3166-1 alpha-2; region as used in our EU-versus-world tables.
+- **country, country_code, region**: head office; ISO 3166-1 alpha-2; region as used in my EU-versus-world tables.
 - **pathway_primary, pathway_secondary, category, cdr_focus**: what the company does; cdr_focus is supplier, division, ecosystem or side_business.
 - **liveliness_tier, liveliness_score**: Active, Moderate, Suspect or Likely Dead, with a 0 to 100 score from public signals (news, hiring, registry issuance, website). An estimate, not a verified fact.
 - **size_class**: EU SME staff class (micro under 10, small 10 to 49, medium 50 to 249, large 250 and more), derived from the company's LinkedIn size band and headcount signals.
-- **registries, puro_issued_tco2, offsetsdb_issued_tco2**: registry presence and issued tonnes where we ingest the registry.
-- **last_evidence_date, date_added, date_updated**: when we last saw evidence, when the row entered, when it last changed.
+- **registries, puro_issued_tco2, offsetsdb_issued_tco2**: registry presence and issued tonnes where I ingest the registry.
+- **last_evidence_date, date_added, date_updated**: when I last saw evidence, when the row entered, when it last changed.
 - **description, description_source**: a short description; `ai_generated` means it was written by a model from public web pages and may contain errors.
 
 ## Method
@@ -130,13 +130,13 @@ This page describes release **2026-12** (data as of 2026-11-28). Every release i
 
 ## Licence and citation
 
-Licence: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). DOI: [10.5281/zenodo.23957359](https://doi.org/10.5281/zenodo.23957359) (Zenodo, one DOI for all versions). Cite as:
+Licence: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). DOI of all versions: [10.5281/zenodo.23957358](https://doi.org/10.5281/zenodo.23957358) (Zenodo; the archive holds version 2026-11.4, release 2026-12 follows). Cite as:
 
-> Captain Drawdown and Dirk Paessler (2026). CDR Company Directory, version 2026-12. Carbon Drawdown Initiative. https://captaindrawdown.com/data/companies/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957359
+> Captain Drawdown and Dirk Paessler (2026). CDR Company Directory, version 2026-12. Carbon Drawdown Initiative. https://captaindrawdown.com/data/companies/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957358 (all versions)
 
 ## Corrections and removal
 
-Found an error, or want an entry about you or your company corrected or removed? Write to [info@carbon-drawdown.de](mailto:info@carbon-drawdown.de?subject=Captain%20Drawdown%20data%20correction) with the row and the correction. We answer within five working days and list the change in the next release. How we handle personal data is explained in the [privacy notice](/privacy/).
+Found an error, or want an entry about you or your company corrected or removed? Write to [info@carbon-drawdown.de](mailto:info@carbon-drawdown.de?subject=Captain%20Drawdown%20data%20correction) with the row and the correction. I answer within five working days and list the change in the next release. How we handle personal data is explained in the [privacy notice](/privacy/).
 
 <script>
 document.addEventListener('click', function (e) {

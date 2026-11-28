@@ -1,7 +1,7 @@
 ---
 title: "Lennart T. Bach"
 description: "Lennart T. Bach, University of Tasmania, Australia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 2 by activity, 1 by citations). 255 publications, h-index 49, 7,360 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/lennart-t-bach-a5044360/"
 layout: "researcher"
 pathway: "Ocean CDR"

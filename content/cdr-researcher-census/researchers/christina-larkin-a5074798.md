@@ -1,7 +1,7 @@
 ---
 title: "Christina Larkin"
 description: "Christina Larkin, InPlanet GmbH, Germany. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 204 by activity, 92 by citations). 27 publications, h-index 10, 690 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/christina-larkin-a5074798/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

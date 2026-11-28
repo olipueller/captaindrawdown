@@ -1,0 +1,11 @@
+{{- /*
+  How many researchers have a profile page, on how many pathways, in which release:
+  "eight pathways, 1,339 people in release 2026-12". Counted from the pages and the
+  navigation table, so the two pages that say it (profile index, lookup) follow the
+  data. They said "six pathways, about 1,000 people" until 2026-11-28.
+  Call: {{< profile-scope >}}
+*/ -}}
+{{- $n := len (where site.RegularPages "Params.layout" "researcher") -}}
+{{- $p := 0 }}{{ with site.Data.pathway_matrix }}{{ $p = len .rows }}{{ end -}}
+{{- $words := slice "no" "one" "two" "three" "four" "five" "six" "seven" "eight" "nine" "ten" "eleven" "twelve" -}}
+{{- if lt $p (len $words) }}{{ index $words $p }}{{ else }}{{ $p }}{{ end }} pathways, {{ lang.FormatNumber 0 $n }} people{{ with site.Data.release }} in release {{ .version }}{{ end -}}

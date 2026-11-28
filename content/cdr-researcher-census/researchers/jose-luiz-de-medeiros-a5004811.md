@@ -1,7 +1,7 @@
 ---
 title: "José Luiz de Medeiros"
 description: "José Luiz de Medeiros, Universidade Federal do Rio de Janeiro, Brazil. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 43 by activity, 123 by citations). 198 publications, h-index 33, 3,261 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/jose-luiz-de-medeiros-a5004811/"
 layout: "researcher"
 pathway: "BECCS"

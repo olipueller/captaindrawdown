@@ -1,10 +1,11 @@
 ---
 title: "Surendra P. Shah"
 description: "Surendra P. Shah, The University of Texas at Arlington, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 264 by activity, 38 by citations). 733 publications, h-index 122, 44,952 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/surendra-p-shah-a5046452/"
 layout: "researcher"
 pathway: "Biochar"
+pathway_row: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Yong‐Guan Zhu"
 description: "Yong‐Guan Zhu, University of Nottingham Ningbo China, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 3907 by activity, 93 by citations). 1232 publications, h-index 168, 109,113 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/yongguan-zhu-a5100434/"
 layout: "researcher"
 pathway: "Biochar"

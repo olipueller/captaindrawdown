@@ -1,10 +1,11 @@
 ---
 title: "Wei Wang"
 description: "Wei Wang, Shaoxing University, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 78 by activity, 878 by citations). 163 publications, h-index 30, 2,555 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/wei-wang-a5100779/"
 layout: "researcher"
 pathway: "Biochar"
+pathway_row: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

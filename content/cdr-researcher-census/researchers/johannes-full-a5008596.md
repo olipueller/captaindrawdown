@@ -1,7 +1,7 @@
 ---
 title: "Johannes Full"
 description: "Johannes Full, Fraunhofer Institute for Manufacturing Engineering and Automation, Germany. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 109 by activity, 82 by citations; Europe rank 75 by activity, 46 by citations). 29 publications, h-index 16, 810 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/johannes-full-a5008596/"
 layout: "researcher"
 pathway: "BECCS"

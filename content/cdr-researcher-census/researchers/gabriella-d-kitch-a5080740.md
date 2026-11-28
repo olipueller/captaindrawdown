@@ -1,7 +1,7 @@
 ---
 title: "Gabriella D. Kitch"
 description: "Gabriella D. Kitch, National Oceanic and Atmospheric Administration, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 44 by activity, 804 by citations). 88 publications, h-index 8, 127 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/gabriella-d-kitch-a5080740/"
 layout: "researcher"
 pathway: "Ocean CDR"

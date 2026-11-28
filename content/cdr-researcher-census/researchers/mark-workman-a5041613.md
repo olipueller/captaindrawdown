@@ -1,7 +1,7 @@
 ---
 title: "Mark Workman"
 description: "Mark Workman, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 50 by activity, 79 by citations; Europe rank 37 by activity, 53 by citations). 56 publications, h-index 21, 1,570 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/mark-workman-a5041613/"
 layout: "researcher"
 pathway: "CDR in general"

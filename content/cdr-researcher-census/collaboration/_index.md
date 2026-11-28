@@ -4,7 +4,7 @@ hiddenInHomeList: true
 title: "CDR Collaboration Atlas"
 date: 2026-03-22T13:00:00+00:00
 url: "/cdr-researcher-census/collaboration/"
-description: "Interactive map of collaboration networks across 25,050+ CDR researchers — who works with whom, which institutions connect, and how CDR methods cross-pollinate."
+description: "Collaboration networks across the 25,050 researchers of the CDR Researcher Census: who works with whom, which institutions connect, and where the pathways meet."
 type: "page"
 build:
   render: always
@@ -23,7 +23,7 @@ This atlas maps the co-authorship network of the **25,050 researchers** in my CD
 1. **Co-authorship networks**: Every paper co-authored by CDR researchers creates a connection in the network
 2. **Louvain community detection**: Algorithmic clustering identified 74 distinct research communities that frequently publish together
 3. **Pathway of a community**: the most common pathway among its members. A researcher's pathway comes from the census, where every paper is read, title and abstract, before it counts ([method](/cdr-researcher-census/method/))
-4. **Bridge scoring**: Researchers with high network betweenness centrality — spanning multiple methods and geographies — are flagged as "bridge researchers"
+4. **Bridge scoring**: Researchers with high network betweenness centrality, who span several methods and countries, are flagged as "bridge researchers"
 
 ### What the Data Means
 
@@ -37,10 +37,10 @@ This atlas maps the co-authorship network of the **25,050 researchers** in my CD
 <p style="margin:0.5rem 0 0">This collaboration analysis is <strong>highly experimental</strong>. Key limitations:</p>
 <ul style="margin:0.4rem 0 0;padding-left:1.5rem;font-size:0.92em">
 <li>Based on co-authorship data from <strong>OpenAlex</strong>, which has known disambiguation issues</li>
-<li>Community detection is <strong>algorithmic</strong> — detected clusters are approximate, not ground truth</li>
+<li>Community detection is <strong>algorithmic</strong>: detected clusters are approximate, not ground truth</li>
 <li>"Bridge researcher" scores use <strong>network metrics</strong> (betweenness centrality), not editorial judgment</li>
 <li>CDR pathway assignment is <strong>automated</strong>: a language model reads the title and abstract of every paper</li>
-<li>Data is from the <strong>latest census snapshot</strong> — updated monthly</li>
+<li>Data is from the <strong>latest census snapshot</strong>, updated monthly</li>
 </ul>
 </div>
 
@@ -59,7 +59,7 @@ This atlas maps the co-authorship network of the **25,050 researchers** in my CD
 
 ## CDR Method Collaboration Chord
 
-How do CDR research methods connect through co-authorship? This chord diagram shows the flow of collaboration between pathways — thicker ribbons mean more co-authored papers linking researchers across methods.
+How do CDR research methods connect through co-authorship? This chord diagram shows the flow of collaboration between pathways; thicker ribbons mean more co-authored papers linking researchers across methods.
 
 <div id="chord-container" style="max-width:640px;margin:1.5rem auto;position:relative">
 <svg id="chord-svg" viewBox="0 0 640 640" style="width:100%;height:auto"></svg>
@@ -276,7 +276,7 @@ The strongest international research partnerships in CDR, measured by co-authore
 
 ## Bridge Researchers
 
-These researchers connect the most CDR methods through their co-authorship network — the rare people who span biochar, DAC, ocean CDR, and more. Click names to visit their researcher profile.
+These researchers connect the most CDR methods through their co-authorship network: the people who span biochar, DAC, ocean CDR and more. Click names to visit their researcher profile.
 
 <div style="overflow-x:auto;margin:1.5rem 0">
 <table style="width:100%;border-collapse:collapse;font-size:0.88em">

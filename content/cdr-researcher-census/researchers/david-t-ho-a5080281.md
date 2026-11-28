@@ -1,7 +1,7 @@
 ---
 title: "David T. Ho"
 description: "David T. Ho, University of Hawaiʻi at Mānoa, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 18 by activity, 11 by citations), CDR in general (worldwide rank 61 by activity, 168 by citations). 154 publications, h-index 40, 5,513 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/david-t-ho-a5080281/"
 layout: "researcher"
 pathway: "Ocean CDR"

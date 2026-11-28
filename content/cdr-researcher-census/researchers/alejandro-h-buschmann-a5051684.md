@@ -1,7 +1,7 @@
 ---
 title: "Alejandro H. Buschmann"
 description: "Alejandro H. Buschmann, Universidad de Los Lagos, Chile. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 722 by activity, 81 by citations). 196 publications, h-index 60, 18,575 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/alejandro-h-buschmann-a5051684/"
 layout: "researcher"
 pathway: "Ocean CDR"

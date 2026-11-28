@@ -1,7 +1,7 @@
 ---
 title: "Emily Pidgeon"
 description: "Emily Pidgeon, Conservation International, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 865 by activity, 39 by citations). 34 publications, h-index 15, 4,158 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/emily-pidgeon-a5090618/"
 layout: "researcher"
 pathway: "Ocean CDR"

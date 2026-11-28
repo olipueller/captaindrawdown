@@ -1,7 +1,7 @@
 ---
 title: "Tom Kuppens"
 description: "Tom Kuppens, Hasselt University, Belgium. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 429 by activity, 82 by citations; Europe rank 117 by activity, 24 by citations). 145 publications, h-index 23, 2,108 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/tom-kuppens-a5074860/"
 layout: "researcher"
 pathway: "Biochar"

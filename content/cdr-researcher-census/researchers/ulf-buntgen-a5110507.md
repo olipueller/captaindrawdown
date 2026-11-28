@@ -1,7 +1,7 @@
 ---
 title: "Ulf Büntgen"
 description: "Ulf Büntgen, Czech Academy of Sciences, Czech Republic. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 85 by activity, 190 by citations; Europe rank 49 by activity, 75 by citations). 848 publications, h-index 91, 42,331 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/ulf-buntgen-a5110507/"
 layout: "researcher"
 pathway: "Biomass Burial"

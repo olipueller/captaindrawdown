@@ -1,7 +1,7 @@
 ---
 title: "Mark R. Lomas"
 description: "Mark R. Lomas, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 467 by activity, 45 by citations; Europe rank 213 by activity, 32 by citations). 65 publications, h-index 35, 15,244 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/mark-r-lomas-a5108505/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

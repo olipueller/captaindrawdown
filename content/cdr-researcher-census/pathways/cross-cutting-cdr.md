@@ -4,9 +4,9 @@ description: "1,255 scientific works on carbon removal as a whole: comparisons o
 url: "/cdr-researcher-census/pathways/cross-cutting-cdr/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--cross-cutting-cdr" aria-hidden="true"></span>CDR in general</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **1,255 scientific works** on carbon removal as a whole: comparisons of methods, policy, markets, verification published since 2010, written by **2,786 researchers**. A work counts when carbon removal in general is its subject, judged from title and abstract ([method](/cdr-researcher-census/method/)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<span class="cd-pwchip"><span class="cd-pw cd-pw--cross-cutting-cdr" aria-hidden="true"></span>CDR in general</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **1,255 scientific works** on carbon removal as a whole: comparisons of methods, policy, markets, verification published since 2010, written by **2,786 researchers**. 2,379 of them have a work since 2021: that is the number in the row above and the base of the [top lists](/data/researchers/cross-cutting-cdr/). A work counts when carbon removal in general is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
 
-- **219** works in 2025, **64** in 2020 (factor ×3.4)
+- **219** works in 2025, **64** in 2020 ([factor](/cdr-researcher-census/method/#growth-factor) ×3.4)
 - **267** works in 2026 up to 28 Nov
 - **613** researchers publishing in 2025, **407** of them with their first work in the field
 

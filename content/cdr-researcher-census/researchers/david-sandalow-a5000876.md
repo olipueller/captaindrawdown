@@ -1,10 +1,11 @@
 ---
 title: "David Sandalow"
 description: "David Sandalow, Center on Global Energy Policy, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 376 by activity, 28 by citations). 21 publications, h-index 11, 1,457 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/david-sandalow-a5000876/"
 layout: "researcher"
 pathway: "BECCS"
+pathway_row: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Mohammad Sadr"
 description: "Mohammad Sadr, Helmholtz Centre for Environmental Research, Germany. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 48 by activity, 599 by citations; Europe rank 34 by activity, 288 by citations). 13 publications, h-index 6, 77 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/mohammad-sadr-a5038945/"
 layout: "researcher"
 pathway: "BECCS"

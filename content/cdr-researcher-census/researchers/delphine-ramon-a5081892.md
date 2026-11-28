@@ -1,10 +1,11 @@
 ---
 title: "Delphine Ramon"
 description: "Delphine Ramon, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 90 by activity, 202 by citations; Europe rank 50 by activity, 80 by citations). 60 publications, h-index 10, 511 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/delphine-ramon-a5081892/"
 layout: "researcher"
 pathway: "Mineralization"
+pathway_row: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

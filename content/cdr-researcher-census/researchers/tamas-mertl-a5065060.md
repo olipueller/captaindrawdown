@@ -1,7 +1,7 @@
 ---
 title: "Tamás Mertl"
 description: "Tamás Mertl, University of Sopron, Hungary. CDR Researcher Census top lists (2026-12): Biomass Burial (Europe rank 120 by activity, 28 by citations). 16 publications, h-index 6, 88 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/tamas-mertl-a5065060/"
 layout: "researcher"
 pathway: "Biomass Burial"

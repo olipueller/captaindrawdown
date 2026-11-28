@@ -1,7 +1,7 @@
 ---
 title: "Aaron R. Weiskittel"
 description: "Aaron R. Weiskittel, University of Maine, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 357 by activity, 61 by citations). 372 publications, h-index 47, 8,003 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/aaron-r-weiskittel-a5011502/"
 layout: "researcher"
 pathway: "Biomass Burial"

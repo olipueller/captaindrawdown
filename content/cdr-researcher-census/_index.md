@@ -4,7 +4,7 @@ description: "25,050 researchers who published on carbon dioxide removal since 2
 url: "/cdr-researcher-census/"
 ---
 
-**Who is working on carbon dioxide removal?** The census lists every researcher with at least one paper or preprint since 2021 that has carbon removal as its subject, on one of 8 pathways. Every paper is read, title and abstract, before it counts ([method](/cdr-researcher-census/method/)). Built from [OpenAlex](https://openalex.org/) and [ORCID](https://orcid.org/) (both CC0). Release **2026-12** (data as of 2026-11-28): **25,050 researchers listed**, from 8,755 papers, 5,286 institutions and 126 countries; 5,843 are based in Europe. The database was last refreshed on 2026-11-28 (1,505 new papers, 5,616 new researchers in the database); it refreshes on the 11th of every month and the data release follows around the 15th.
+**Who is working on carbon dioxide removal?** The census lists every researcher with at least one paper or preprint since 2021 that has carbon removal as its subject, on one of 8 pathways. Every paper is read, title and abstract, before it counts (how I count [a paper](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher), full [method](/cdr-researcher-census/method/)). Built from [OpenAlex](https://openalex.org/) and [ORCID](https://orcid.org/) (both CC0). Release **2026-12** (data as of 2026-11-28): **25,050 researchers listed**, from 8,755 papers, 5,286 institutions and 126 countries; 5,843 are based in Europe. The database was last refreshed on 2026-11-28 (1,505 new papers, 5,616 new researchers in the database); it refreshes on the 11th of every month and the data release follows around the 15th.
 
 <p style="font-size:.9rem;color:var(--secondary)">Names, ORCID iDs, institutions and publication counts come from OpenAlex and ORCID. Person-level data is published only for the researchers in the top lists (1,339 people); everyone else is counted in aggregates. If you are listed and want your entry corrected or removed, write to <a href="mailto:info@carbon-drawdown.de?subject=Census%20removal%20request">info@carbon-drawdown.de</a>; it is done within five working days. Details in the <a href="/privacy/">privacy notice</a>.</p>
 
@@ -118,7 +118,7 @@ The version history of the census (v1 in March 2026 to v3.4 in July 2026, the mo
 
 ---
 
-*Built by [Captain Drawdown](/about/), part of the [Carbon Drawdown Initiative](https://www.carbon-drawdown.de/). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, version 2026-12. Carbon Drawdown Initiative. https://captaindrawdown.com/data/researchers/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957367*
+*Built by [Captain Drawdown](/about/), part of the [Carbon Drawdown Initiative](https://www.carbon-drawdown.de/). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, version 2026-12. Carbon Drawdown Initiative. https://captaindrawdown.com/data/researchers/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957366 (all versions)*
 
 <script>
 document.addEventListener('click', function (e) {

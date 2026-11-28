@@ -1,10 +1,11 @@
 ---
 title: "Maria S. Konsta-Gdoutos"
 description: "Maria S. Konsta-Gdoutos, The University of Texas at Arlington, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1662 by activity, 50 by citations). 124 publications, h-index 26, 5,041 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/maria-s-konsta-gdoutos-a5072463/"
 layout: "researcher"
 pathway: "Biochar"
+pathway_row: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

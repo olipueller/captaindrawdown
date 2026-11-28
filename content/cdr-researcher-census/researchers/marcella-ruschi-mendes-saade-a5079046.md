@@ -1,7 +1,7 @@
 ---
 title: "Marcella Ruschi Mendes Saade"
 description: "Marcella Ruschi Mendes Saade, Graz University of Technology, Austria. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 12 by activity, 173 by citations; Europe rank 3 by activity, 65 by citations), Mineralization (Europe rank 45 by activity, 226 by citations). 89 publications, h-index 25, 3,538 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/marcella-ruschi-mendes-saade-a5079046/"
 layout: "researcher"
 pathway: "Biomass Burial"

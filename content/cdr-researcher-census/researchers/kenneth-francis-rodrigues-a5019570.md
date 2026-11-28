@@ -1,7 +1,7 @@
 ---
 title: "Kenneth Francis Rodrigues"
 description: "Kenneth Francis Rodrigues, Universiti of Malaysia Sabah, Malaysia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 2822 by activity, 84 by citations). 110 publications, h-index 21, 1,847 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/kenneth-francis-rodrigues-a5019570/"
 layout: "researcher"
 pathway: "Ocean CDR"

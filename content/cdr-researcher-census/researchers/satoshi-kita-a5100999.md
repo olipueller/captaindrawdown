@@ -1,7 +1,7 @@
 ---
 title: "Satoshi Kita"
 description: "Satoshi Kita, Sumitomo Forestry Co., Ltd. (Japan), Japan. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 367 by activity, 93 by citations). 12 publications, h-index 4, 238 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/satoshi-kita-a5100999/"
 layout: "researcher"
 pathway: "Biomass Burial"

@@ -1,7 +1,7 @@
 ---
 title: "Thomas Schöb"
 description: "Thomas Schöb, Forschungszentrum Jülich, Germany. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 13 by activity, 1324 by citations; Europe rank 6 by activity, 322 by citations). 33 publications, h-index 5, 103 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/thomas-schob-a5057352/"
 layout: "researcher"
 pathway: "DAC"

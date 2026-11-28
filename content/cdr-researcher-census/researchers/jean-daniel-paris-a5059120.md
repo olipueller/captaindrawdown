@@ -1,7 +1,7 @@
 ---
 title: "Jean-Daniel Paris"
 description: "Jean-Daniel Paris, Centre National de la Recherche Scientifique, France. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 58 by activity, 147 by citations; Europe rank 31 by activity, 52 by citations). 197 publications, h-index 35, 3,465 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/jean-daniel-paris-a5059120/"
 layout: "researcher"
 pathway: "Biomass Burial"

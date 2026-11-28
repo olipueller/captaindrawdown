@@ -1,7 +1,7 @@
 ---
 title: "Ethan Woods"
 description: "Ethan Woods, North Carolina State University, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 319 by activity, 23 by citations), BECCS (worldwide rank 57 by activity, 256 by citations). 11 publications, h-index 3, 94 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/ethan-woods-a5055067/"
 layout: "researcher"
 pathway: "BECCS"

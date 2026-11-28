@@ -1,7 +1,7 @@
 ---
 title: "Hans Joachim Schellnhuber"
 description: "Hans Joachim Schellnhuber, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12): Biomass Burial (Europe rank 121 by activity, 34 by citations). 413 publications, h-index 88, 66,197 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/hans-joachim-schellnhuber-a5010661/"
 layout: "researcher"
 pathway: "Biomass Burial"

@@ -1,7 +1,7 @@
 ---
 title: "Yasmeen Saleem"
 description: "Yasmeen Saleem, University of Sargodha, Pakistan. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 7717 by activity, 54 by citations). 11 publications, h-index 5, 626 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/yasmeen-saleem-a5058643/"
 layout: "researcher"
 pathway: "Biochar"

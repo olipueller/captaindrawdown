@@ -1,7 +1,7 @@
 ---
 title: "Subhajit Bhattacharjee"
 description: "Subhajit Bhattacharjee, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (Europe rank 378 by activity, 50 by citations). 44 publications, h-index 17, 1,825 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/subhajit-bhattacharjee-a5006546/"
 layout: "researcher"
 pathway: "DAC"

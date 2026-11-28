@@ -1,7 +1,7 @@
 ---
 title: "Fan Yang"
 description: "Fan Yang, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 1530 by activity, 65 by citations). 125 publications, h-index 35, 4,540 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/fan-yang-a5050265/"
 layout: "researcher"
 pathway: "DAC"

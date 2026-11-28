@@ -1,7 +1,7 @@
 ---
 title: "Kunlei Liu"
 description: "Kunlei Liu, University of Kentucky, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 65 by activity, 1679 by citations). 303 publications, h-index 44, 6,409 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/kunlei-liu-a5055349/"
 layout: "researcher"
 pathway: "DAC"

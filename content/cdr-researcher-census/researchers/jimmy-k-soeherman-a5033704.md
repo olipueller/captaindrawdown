@@ -1,10 +1,11 @@
 ---
 title: "Jimmy K. Soeherman"
 description: "Jimmy K. Soeherman, University of Minnesota, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 322 by activity, 35 by citations). 7 publications, h-index 5, 152 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/jimmy-k-soeherman-a5033704/"
 layout: "researcher"
 pathway: "DAC"
+pathway_row: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

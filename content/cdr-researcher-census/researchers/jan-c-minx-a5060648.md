@@ -1,7 +1,7 @@
 ---
 title: "Jan C. Minx"
 description: "Jan C. Minx, University of Leeds, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 7 by activity, 5 by citations; Europe rank 6 by activity, 4 by citations). 235 publications, h-index 77, 34,917 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/jan-c-minx-a5060648/"
 layout: "researcher"
 pathway: "CDR in general"

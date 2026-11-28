@@ -1,7 +1,7 @@
 ---
 title: "H. Damon Matthews"
 description: "H. Damon Matthews, Concordia University, Canada. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 148 by activity, 58 by citations). 257 publications, h-index 58, 18,623 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/h-damon-matthews-a5051571/"
 layout: "researcher"
 pathway: "CDR in general"

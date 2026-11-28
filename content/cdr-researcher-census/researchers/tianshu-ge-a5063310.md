@@ -1,7 +1,7 @@
 ---
 title: "Tianshu Ge"
 description: "Tianshu Ge, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 21 by activity, 33 by citations). 192 publications, h-index 55, 9,529 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:43+00:00
+date: 2026-11-28T17:21:28+00:00
 url: "/cdr-researcher-census/researchers/tianshu-ge-a5063310/"
 layout: "researcher"
 pathway: "DAC"

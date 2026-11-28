@@ -1,10 +1,11 @@
 ---
 title: "Sam Chen"
 description: "Sam Chen, University of Newcastle Australia, Australia. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 97 by activity, 1028 by citations). 1 publications, h-index 1, 2 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/sam-chen-a5127848/"
 layout: "researcher"
 pathway: "DAC"
+pathway_row: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

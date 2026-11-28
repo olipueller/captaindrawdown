@@ -1,10 +1,11 @@
 ---
 title: "Yalun Zhao"
 description: "Yalun Zhao, University of Surrey, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 44 by activity, 225 by citations). 14 publications, h-index 4, 60 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:58:44+00:00
+date: 2026-11-28T17:21:29+00:00
 url: "/cdr-researcher-census/researchers/yalun-zhao-a5002498/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
+pathway_row: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
