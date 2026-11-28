@@ -1,54 +1,35 @@
 {{- /*
-  Captain Drawdown's CDR Databases — homepage head (2026-11-04 relaunch plan,
-  section 6): H1 with the full name, a lead, the number strip from
-  data/release.json, three dataset cards, then the stream of the newest
-  posts (list.html renders it compactly below this partial).
+  Captain Drawdown's CDR Databases — homepage head (navigation concept of
+  2026-11-28, option B): H1, one sentence, the sender line, the navigation
+  table (pathways × databases, partials/pathway-matrix.html), six questions as
+  a second way in for visitors who do not think in pathways, the hero band,
+  then the stream of the newest posts (list.html renders it compactly below
+  this partial). Every number comes from data/release.json or
+  data/pathway_matrix.json, both written with each release.
 */ -}}
 {{- $r := site.Data.release }}
+{{- $m := site.Data.pathway_matrix }}
 <section class="cd-home">
-  <h1 class="cd-h1">Captain Drawdown's CDR Databases</h1>
+  <h1 class="cd-h1">Carbon removal in data</h1>
+  <p class="cd-lead">Who researches it, who builds it, who sells it. Eight pathways, three databases, every number a link.</p>
+  <p class="cd-by"><a href="https://www.carbon-drawdown.de/" aria-label="Carbon Drawdown Initiative"><img src="/images/cdi-logo-320.png" alt="Carbon Drawdown Initiative" width="69" height="34"></a><span>A project of the Carbon Drawdown Initiative{{ with $r }} · Release {{ .version }} · data to {{ (time .as_of).Format "2 Jan 2006" }}{{ end }} · open data</span></p>
+  {{ partial "pathway-matrix.html" . }}
+  <h2 class="cd-q-title">Start with a question</h2>
+  {{- $fast := slice }}
+  {{- with $m }}{{ $fast = first 2 (sort (where .rows "growth_factor" "gt" 0) "growth_factor" "desc") }}{{ end }}
+  {{- $profiles := len (where site.RegularPages "Params.layout" "researcher") }}
+  <div class="cd-qgrid">
+    <a class="cd-qcard" href="/cdr-researcher-census/pathways/"><b>How fast is the research growing?</b><span>{{ range $i, $p := $fast }}{{ if $i }} and {{ lower $p.label }}{{ else }}{{ $p.label }}{{ end }} {{ $p.growth }}{{ end }}{{ with $m }} between {{ .base_year }} and {{ .year_to }}{{ end }}.</span><em>Compare the pathways</em></a>
+    <a class="cd-qcard" href="/data/researchers/"><b>Who are the leading researchers?</b><span>The 100 most active and the 100 most cited per pathway, {{ lang.FormatNumber 0 $profiles }} profiles.</span><em>Top researchers</em></a>
+    <a class="cd-qcard" href="/cdr-researcher-census/"><b>Where is the research done?</b><span>{{ with $r }}{{ lang.FormatNumber 0 .headline.researchers.total }} researchers in {{ .headline.researchers.countries }} countries and {{ lang.FormatNumber 0 .headline.researchers.institutions }} institutions.{{ end }}</span><em>Researcher census</em></a>
+    <a class="cd-qcard" href="/directory/"><b>Which companies are active?</b><span>{{ with $r }}{{ lang.FormatNumber 0 .headline.companies.published }} companies in {{ .headline.companies.countries }} countries, each checked for signs of life.{{ end }}</span><em>Company directory</em></a>
+    <a class="cd-qcard" href="/data/shops/"><b>Where can I buy removal?</b><span>{{ with $r }}{{ .headline.shops.count }} shops with a live checkout, with the price per tonne and the certifier.{{ end }}</span><em>Shops</em></a>
+    <a class="cd-qcard" href="/data/"><b>Can I use the data?</b><span>CSV, JSON, API and MCP server. Open licences, a DOI per release.</span><em>Data and API</em></a>
+  </div>
   {{- /* Hero band: present only when static/images/hero.jpg exists (scripts/set-hero.py <variant>, Dirk's choice) */ -}}
   {{- if fileExists "static/images/hero.jpg" }}
-  <figure class="cd-hero-band"><img src="/images/hero.jpg" alt="Captain Drawdown, a globe wearing sunglasses, at a control desk in front of three panels: a grid of company tiles, a network of researchers, a row of shop price tags; small carbon removal scenes around the desk" width="2100" height="467" fetchpriority="high"></figure>
+  <figure class="cd-hero-band cd-hero-band--slim"><img src="/images/hero.jpg" alt="Captain Drawdown, a globe wearing sunglasses, at a control desk in front of three panels: a grid of company tiles, a network of researchers, a row of shop price tags; small carbon removal scenes around the desk" width="2100" height="467" loading="lazy"></figure>
   {{- end }}
-  <p class="cd-lead">Open, versioned data on carbon dioxide removal: the companies, the researchers and the shops that sell removal to individuals. Every file carries a version, a licence and a citation; a weekly summary tells what moved.{{ with $r }} <span class="cd-release">Release {{ .version }}, data as of {{ .as_of }}.</span>{{ end }}</p>
-  {{- with $r }}
-  {{- $c := .headline.companies }}{{- $s := .headline.researchers }}{{- $h := .headline.shops }}
-  <div class="cd-hero">
-    <a class="cd-stat" href="/data/companies/">
-      <span class="num">{{ lang.FormatNumber 0 $c.published }}</span>
-      <span class="label">published carbon removal companies</span>
-      <span class="sub">{{ lang.FormatNumber 0 $c.active_total }} active in the database · {{ $c.countries }} countries · {{ lang.FormatNumber 0 $c.europe }} in Europe</span>
-    </a>
-    <a class="cd-stat" href="/data/researchers/">
-      <span class="num">{{ lang.FormatNumber 0 $s.total }}</span>
-      <span class="label">researchers with CDR papers since 2021</span>
-      <span class="sub">{{ lang.FormatNumber 0 $s.papers_total }} papers · top 100 per pathway</span>
-    </a>
-    <a class="cd-stat" href="/data/shops/">
-      <span class="num">{{ $h.count }}</span>
-      <span class="label">shops selling certified removal</span>
-      <span class="sub">live prices, checked monthly</span>
-    </a>
-  </div>
-  {{- end }}
-  <div class="cd-cards">
-    <a class="cd-card" href="/directory/" style="--c: var(--petrol)">
-      <span class="t">CDR Company Directory</span>
-      <span class="d">Every published company with pathway, country, liveliness tier, EU SME size class, registries and evidence dates, searchable and filterable.</span>
-      <span class="l">Browse the directory</span>
-    </a>
-    <a class="cd-card" href="/cdr-researcher-census/" style="--c: var(--seafoam)">
-      <span class="t">CDR Researcher Census</span>
-      <span class="d">Who publishes on carbon removal, by country, pathway and sector; the most active and the most cited researchers per pathway with profile pages.</span>
-      <span class="l">Explore the census</span>
-    </a>
-    <a class="cd-card" href="/data/" style="--c: var(--signal)">
-      <span class="t">Data, API, MCP</span>
-      <span class="d">Download every release as CSV and JSON, query the read-only API, or give Claude, ChatGPT and Cursor the MCP server. Mirrors on Hugging Face.</span>
-      <span class="l">Use the data</span>
-    </a>
-  </div>
   <p class="cd-links"><a href="/data/changelog/">What changed</a> · <a href="/data/v1/latest/manifest.json">Manifest and downloads</a> · <a href="/about/">Who runs this</a> · <a href="/privacy/">Privacy and removal</a></p>
 </section>
 <h2 class="cd-stream-title">Latest: CDR Week, release notes, essays</h2>

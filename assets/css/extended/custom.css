@@ -452,6 +452,70 @@ body.cd-lightbox-open { overflow: hidden; }
 .cd-subnav a:hover { border-color: var(--petrol); text-decoration: none; }
 .cd-subnav a[aria-current="page"] { background: var(--ink); border-color: var(--ink); color: var(--surface-0); }
 
+/* — sender line under the homepage lead — */
+.cd-by { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; font-family: var(--font-sans); font-size: 13px; line-height: 20px; color: var(--ink-muted); margin: 0 0 var(--space-5); max-width: none; }
+.cd-by img { display: block; height: 34px; width: auto; }
+
+/* — navigation table — */
+.cd-mx-wrap { margin: 0 0 var(--space-6); }
+.cd-mx { display: table; width: 100%; border-collapse: separate; border-spacing: 0; background: var(--surface-1); border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden; font-family: var(--font-sans); font-size: 15px; line-height: 22px; margin: 0; }
+.cd-mx th { font-size: 11.5px; line-height: 15px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-muted); font-weight: 600; text-align: right; padding: 10px 14px 9px; border-bottom: 1px solid var(--line); vertical-align: bottom; background: transparent; }
+.cd-mx th small { display: block; font-size: 11px; font-weight: 400; letter-spacing: 0; text-transform: none; margin-top: 3px; }
+.cd-mx tr.grp th, .cd-mx tr.grp td { border-bottom: 0; padding-bottom: 0; color: var(--petrol); }
+.cd-mx tr.grp th.g { text-align: center; border-left: 1px solid var(--line); }
+.cd-mx td { position: relative; padding: 9px 14px; border-bottom: 1px solid var(--line); text-align: right; font-variant-numeric: tabular-nums; vertical-align: middle; }
+.cd-mx th:first-child, .cd-mx td:first-child { text-align: left; }
+.cd-mx tbody tr:last-child td { border-bottom: 0; }
+.cd-mx td.gl { border-left: 1px solid var(--line); }
+.cd-mx td.pw { font-weight: 600; white-space: nowrap; }
+.cd-mx td.pw a { color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; gap: 9px; }
+.cd-mx td.pw a:hover { color: var(--petrol); }
+.cd-mx td.pw small { display: block; font-size: 12px; line-height: 16px; font-weight: 400; color: var(--ink-muted); margin-left: 19px; }
+.cd-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--c); flex: none; display: inline-block; }
+.cd-mx td.sp { padding-top: 5px; padding-bottom: 5px; }
+.cd-mx td.sp a { display: block; }
+.cd-mx td.sp svg { display: block; margin-left: auto; }
+.cd-spark .l { fill: none; stroke: var(--c); stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+.cd-spark .a { fill: var(--c); opacity: 0.15; }
+.cd-spark circle { fill: var(--c); }
+/* the bar behind a number: a tint of the pathway colour, as wide as the value is of the column's largest */
+.cd-mx td.bar::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: var(--w); background: var(--c); opacity: 0.16; pointer-events: none; }
+.cd-mx td a { position: relative; color: var(--petrol); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: rgba(14, 90, 106, .3); }
+.cd-mx td a:hover { text-decoration-color: var(--petrol); }
+.cd-mx tbody tr:hover td { background-color: var(--surface-2); }
+.cd-mx tr.tot td { background-color: var(--surface-2); font-weight: 600; border-top: 1px solid var(--line); }
+.cd-mx .zero { color: var(--ink-muted); }
+.cd-mx-note { font-family: var(--font-sans); font-size: 12.5px; line-height: 19px; color: var(--ink-muted); margin: var(--space-3) 0 0; max-width: none; display: flex; flex-wrap: wrap; gap: 2px var(--space-4); }
+.cd-mx-cards { display: none; }
+.cd-pcard { background: var(--surface-1); border: 1px solid var(--line); border-top: 4px solid var(--c); border-radius: var(--radius-md); margin: 0 0 var(--space-3); overflow: hidden; font-family: var(--font-sans); }
+.cd-pcard .top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); padding: 12px 14px 8px; text-decoration: none; color: var(--ink); }
+.cd-pcard .top b { display: block; font-size: 16px; line-height: 21px; font-weight: 600; }
+.cd-pcard .top small { display: block; font-size: 12px; line-height: 16px; color: var(--ink-muted); margin-top: 2px; }
+.cd-pcard .top svg { flex: none; }
+.cd-pcard .grid { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); }
+.cd-pcard .grid > * { padding: 9px 2px 10px; text-align: center; border-left: 1px solid var(--line); text-decoration: none; min-width: 0; }
+.cd-pcard .grid > *:first-child { border-left: 0; }
+.cd-pcard .grid b { display: block; font-size: 15px; line-height: 20px; font-weight: 600; color: var(--petrol); font-variant-numeric: tabular-nums; }
+.cd-pcard .grid span span, .cd-pcard .grid a span { display: block; font-size: 11px; line-height: 14px; color: var(--ink-muted); }
+.cd-pcard .grid .none b { color: var(--ink-muted); }
+.cd-pcard.tot { border-top-color: var(--ink); background: var(--surface-2); }
+/* the table needs about 840 px; below that one card per pathway, two side by side while there is room */
+@media (max-width: 900px) { .cd-mx, .cd-mx-note .tbl { display: none; } .cd-mx-cards { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3); } .cd-pcard { margin: 0; } }
+@media (max-width: 640px) { .cd-mx-cards { grid-template-columns: 1fr; } }
+
+/* — six questions under the navigation table — */
+.cd-q-title { font-family: var(--font-sans); font-size: 21px; line-height: 28px; font-weight: 700; letter-spacing: -0.01em; margin: var(--space-6) 0 var(--space-3); }
+.cd-qgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-3); margin: 0 0 var(--space-6); }
+.cd-qcard { display: flex; flex-direction: column; gap: 6px; background: var(--surface-1); border: 1px solid var(--line); border-radius: var(--radius-md); padding: var(--space-4); text-decoration: none; color: var(--ink); font-family: var(--font-sans); }
+.cd-qcard:hover { border-color: var(--petrol); text-decoration: none; }
+.cd-qcard b { font-size: 16px; line-height: 22px; font-weight: 600; }
+.cd-qcard span { font-size: 14px; line-height: 21px; color: var(--ink-muted); }
+.cd-qcard em { font-style: normal; font-size: 14px; font-weight: 600; color: var(--petrol); margin-top: auto; padding-top: 4px; }
+.cd-qcard em::after { content: " →"; }
+@media (max-width: 860px) { .cd-qgrid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .cd-qgrid { grid-template-columns: 1fr; } }
+.cd-hero-band--slim img { height: clamp(110px, 16vw, 176px); object-fit: cover; object-position: center 30%; }
+
 /* — footer: the sender as a band of its own above five link columns — */
 .cd-footer, .cd-footer .cols, .cd-footer .fine { text-align: left; }
 .cd-brought { display: flex; align-items: center; gap: var(--space-5); max-width: calc(var(--main-width) + var(--gap) * 2); margin: 0 auto var(--space-6); padding: 0 var(--gap) var(--space-6); border-bottom: 1px solid var(--line); font-family: var(--font-sans); box-sizing: border-box; }
