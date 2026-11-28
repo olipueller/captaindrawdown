@@ -1,9 +1,10 @@
 ---
 title: "David Reiner"
 description: "David Reiner, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 2022 by activity, 25 by citations; Europe rank 427 by activity, 8 by citations). 271 publications, h-index 42, 11,697 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/david-reiner-a5085217/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

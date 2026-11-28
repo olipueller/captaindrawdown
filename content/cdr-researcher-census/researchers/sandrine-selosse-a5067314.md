@@ -1,9 +1,10 @@
 ---
 title: "Sandrine Selosse"
 description: "Sandrine Selosse, Mines Paris, Université PSL, Centre de Mathématiques Appliquées (CMA), France. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 3 by activity, 182 by citations; Europe rank 2 by activity, 102 by citations). 269 publications, h-index 20, 1,250 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/sandrine-selosse-a5067314/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

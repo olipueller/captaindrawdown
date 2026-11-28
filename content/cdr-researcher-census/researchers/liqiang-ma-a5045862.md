@@ -1,9 +1,10 @@
 ---
 title: "Liqiang Ma"
 description: "Liqiang Ma, China University of Mining and Technology, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 94 by activity, 1025 by citations). 317 publications, h-index 36, 4,446 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/liqiang-ma-a5045862/"
 layout: "researcher"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Olivier Massol"
 description: "Olivier Massol, CentraleSupélec, France. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 91 by activity, 798 by citations). 114 publications, h-index 15, 789 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/olivier-massol-a5063901/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

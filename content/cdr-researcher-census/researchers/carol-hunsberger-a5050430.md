@@ -1,9 +1,10 @@
 ---
 title: "Carol Hunsberger"
 description: "Carol Hunsberger, Western University, Canada. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2367 by activity, 96 by citations). 56 publications, h-index 22, 1,804 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/carol-hunsberger-a5050430/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

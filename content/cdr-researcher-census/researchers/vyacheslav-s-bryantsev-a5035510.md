@@ -1,9 +1,10 @@
 ---
 title: "Vyacheslav S. Bryantsev"
 description: "Vyacheslav S. Bryantsev, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 31 by activity, 262 by citations). 303 publications, h-index 52, 10,143 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/vyacheslav-s-bryantsev-a5035510/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

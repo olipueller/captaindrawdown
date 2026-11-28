@@ -1,9 +1,10 @@
 ---
 title: "Shareq Mohd Nazir"
 description: "Shareq Mohd Nazir, KTH Royal Institute of Technology, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 97 by activity, 1750 by citations). 49 publications, h-index 16, 972 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/shareq-mohd-nazir-a5033121/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

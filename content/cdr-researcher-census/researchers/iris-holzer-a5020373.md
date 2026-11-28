@@ -1,9 +1,10 @@
 ---
 title: "Iris Holzer"
 description: "Iris Holzer, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 96 by activity, 94 by citations). 20 publications, h-index 7, 235 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/iris-holzer-a5020373/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Haozhe Li"
 description: "Haozhe Li, King Abdulaziz City for Science and Technology, Saudi Arabia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 1774 by activity, 36 by citations). 8 publications, h-index 6, 1,152 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/haozhe-li-a5013634/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

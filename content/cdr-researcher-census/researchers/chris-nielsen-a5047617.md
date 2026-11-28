@@ -1,9 +1,10 @@
 ---
 title: "Chris Nielsen"
 description: "Chris Nielsen, Harvard University, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 8216 by activity, 71 by citations). 120 publications, h-index 52, 9,802 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/chris-nielsen-a5047617/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

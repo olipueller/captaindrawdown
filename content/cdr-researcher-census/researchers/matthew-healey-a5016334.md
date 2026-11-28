@@ -1,9 +1,10 @@
 ---
 title: "Matthew Healey"
 description: "Matthew Healey, UNDO Carbon Ltd, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 64 by activity, 197 by citations; Europe rank 41 by activity, 104 by citations). 15 publications, h-index 3, 90 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/matthew-healey-a5016334/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

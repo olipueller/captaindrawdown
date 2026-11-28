@@ -1,9 +1,10 @@
 ---
 title: "Yuanfei Wang"
 description: "Yuanfei Wang, Qingdao University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 43 by activity, 1122 by citations). 143 publications, h-index 34, 3,708 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/yuanfei-wang-a5101455/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

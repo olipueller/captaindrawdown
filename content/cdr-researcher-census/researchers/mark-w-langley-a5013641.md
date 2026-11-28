@@ -1,9 +1,10 @@
 ---
 title: "Mark W. Langley"
 description: "Mark W. Langley, University of Michigan, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 67 by activity, 1957 by citations). 10 publications, h-index 5, 77 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/mark-w-langley-a5013641/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

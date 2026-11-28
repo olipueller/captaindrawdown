@@ -1,9 +1,10 @@
 ---
 title: "Robert A. Rioux"
 description: "Robert A. Rioux, Yale University, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 48 by activity, 592 by citations). 6 publications, h-index 2, 9 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/robert-a-rioux-a5065762/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

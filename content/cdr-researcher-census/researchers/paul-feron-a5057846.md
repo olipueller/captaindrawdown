@@ -1,9 +1,10 @@
 ---
 title: "Paul Feron"
 description: "Paul Feron, Commonwealth Scientific and Industrial Research Organisation, Australia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 26 by activity, 204 by citations), Mineralization (worldwide rank 45 by activity, 300 by citations). 213 publications, h-index 57, 11,908 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/paul-feron-a5057846/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

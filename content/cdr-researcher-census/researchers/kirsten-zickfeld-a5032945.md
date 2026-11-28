@@ -1,9 +1,10 @@
 ---
 title: "Kirsten Zickfeld"
 description: "Kirsten Zickfeld, Simon Fraser University, Canada. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 72 by activity, 47 by citations). 191 publications, h-index 49, 9,529 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/kirsten-zickfeld-a5032945/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

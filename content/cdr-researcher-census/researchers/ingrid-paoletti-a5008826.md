@@ -1,9 +1,10 @@
 ---
 title: "Ingrid Paoletti"
 description: "Ingrid Paoletti, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 351 by activity, 8 by citations; Europe rank 138 by activity, 3 by citations). 154 publications, h-index 13, 874 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/ingrid-paoletti-a5008826/"
 layout: "researcher"
+pathway: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Elisabeth Van Roijen"
 description: "Elisabeth Van Roijen, University of California, Davis, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 18 by activity, 2 by citations), Mineralization (worldwide rank 217 by activity, 18 by citations). 18 publications, h-index 10, 622 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/elisabeth-van-roijen-a5053381/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

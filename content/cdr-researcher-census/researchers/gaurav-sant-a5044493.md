@@ -1,9 +1,10 @@
 ---
 title: "Gaurav Sant"
 description: "Gaurav Sant, University of California, Los Angeles, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 26 by activity, 7 by citations), Ocean CDR (worldwide rank 95 by activity, 61 by citations). 309 publications, h-index 64, 13,052 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/gaurav-sant-a5044493/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

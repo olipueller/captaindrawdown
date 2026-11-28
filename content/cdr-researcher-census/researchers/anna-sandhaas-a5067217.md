@@ -1,9 +1,10 @@
 ---
 title: "Anna Sandhaas"
 description: "Anna Sandhaas, Offenburg University of Applied Sciences, Germany. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 84 by activity, 2209 by citations; Europe rank 33 by activity, 439 by citations). 22 publications, h-index 3, 43 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/anna-sandhaas-a5067217/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

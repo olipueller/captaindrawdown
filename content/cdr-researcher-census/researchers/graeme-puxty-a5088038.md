@@ -1,9 +1,10 @@
 ---
 title: "Graeme Puxty"
 description: "Graeme Puxty, Commonwealth Scientific and Industrial Research Organisation, Australia. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 10 by activity, 285 by citations), DAC (worldwide rank 69 by activity, 510 by citations). 154 publications, h-index 38, 10,026 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/graeme-puxty-a5088038/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

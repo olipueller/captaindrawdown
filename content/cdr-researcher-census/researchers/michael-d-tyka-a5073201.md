@@ -1,9 +1,10 @@
 ---
 title: "Michael D. Tyka"
 description: "Michael D. Tyka, Google (United States), United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 8 by activity, 10 by citations). 48 publications, h-index 23, 6,043 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/michael-d-tyka-a5073201/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

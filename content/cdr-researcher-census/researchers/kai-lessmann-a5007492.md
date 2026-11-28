@@ -1,9 +1,10 @@
 ---
 title: "Kai Lessmann"
 description: "Kai Lessmann, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 37 by activity, 193 by citations; Europe rank 28 by activity, 122 by citations). 96 publications, h-index 21, 2,512 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/kai-lessmann-a5007492/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Patrick Muldoon"
 description: "Patrick Muldoon, National Energy Technology Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 57 by activity, 1391 by citations). 39 publications, h-index 9, 603 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/patrick-muldoon-a5073694/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

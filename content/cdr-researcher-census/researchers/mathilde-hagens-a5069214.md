@@ -1,9 +1,10 @@
 ---
 title: "Mathilde Hagens"
 description: "Mathilde Hagens, Wageningen University & Research, Netherlands. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 12 by activity, 28 by citations; Europe rank 8 by activity, 20 by citations), Biochar (Europe rank 39 by activity, 441 by citations). 98 publications, h-index 19, 1,705 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/mathilde-hagens-a5069214/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Yihe Miao"
 description: "Yihe Miao, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 18 by activity, 9 by citations). 25 publications, h-index 14, 1,133 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/yihe-miao-a5086130/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

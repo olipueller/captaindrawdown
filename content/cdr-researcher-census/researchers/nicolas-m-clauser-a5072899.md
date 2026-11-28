@@ -1,9 +1,10 @@
 ---
 title: "Nicolás M. Clauser"
 description: "Nicolás M. Clauser, Consejo Nacional de Investigaciones Científicas y Técnicas, Argentina. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 199 by activity, 96 by citations). 50 publications, h-index 15, 1,009 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/nicolas-m-clauser-a5072899/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

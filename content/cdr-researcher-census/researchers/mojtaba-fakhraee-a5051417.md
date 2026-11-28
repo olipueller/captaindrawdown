@@ -1,9 +1,10 @@
 ---
 title: "Mojtaba Fakhraee"
 description: "Mojtaba Fakhraee, University of Connecticut, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 43 by activity, 83 by citations). 69 publications, h-index 22, 1,574 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/mojtaba-fakhraee-a5051417/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

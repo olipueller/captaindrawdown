@@ -1,9 +1,10 @@
 ---
 title: "Oliver Geden"
 description: "Oliver Geden, Stiftung Wissenschaft und Politik, German Institute for International and Security Affairs, Germany. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 4 by activity, 2 by citations; Europe rank 3 by activity, 1 by citations). 212 publications, h-index 35, 14,328 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/oliver-geden-a5016996/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

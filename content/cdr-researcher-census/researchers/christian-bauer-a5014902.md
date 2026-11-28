@@ -1,9 +1,10 @@
 ---
 title: "Christian Bauer"
 description: "Christian Bauer, Paul Scherrer Institute, Switzerland. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 2228 by activity, 21 by citations; Europe rank 907 by activity, 18 by citations), DAC (Europe rank 1480 by activity, 32 by citations), Mineralization (Europe rank 384 by activity, 47 by citations). 129 publications, h-index 55, 18,988 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/christian-bauer-a5014902/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

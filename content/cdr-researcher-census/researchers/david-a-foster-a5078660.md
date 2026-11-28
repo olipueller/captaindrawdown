@@ -1,9 +1,10 @@
 ---
 title: "David A. Foster"
 description: "David A. Foster, University of Florida, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 94 by activity, 783 by citations). 352 publications, h-index 59, 11,659 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/david-a-foster-a5078660/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

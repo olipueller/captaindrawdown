@@ -1,9 +1,10 @@
 ---
 title: "Siqing Xu"
 description: "Siqing Xu, Abu Dhabi National Oil (United Arab Emirates), United Arab Emirates. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 372 by activity, 33 by citations). 30 publications, h-index 9, 254 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/siqing-xu-a5101093/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

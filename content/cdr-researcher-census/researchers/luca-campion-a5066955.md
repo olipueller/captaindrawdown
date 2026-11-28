@@ -1,9 +1,10 @@
 ---
 title: "Luca Campion"
 description: "Luca Campion, Hasselt University, Belgium. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 49 by activity, 33 by citations). 35 publications, h-index 4, 677 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/luca-campion-a5066955/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

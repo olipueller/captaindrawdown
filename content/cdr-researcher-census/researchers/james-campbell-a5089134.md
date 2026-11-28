@@ -1,9 +1,10 @@
 ---
 title: "James Campbell"
 description: "James Campbell, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 76 by activity, 15 by citations; Europe rank 39 by activity, 8 by citations), Mineralization (worldwide rank 260 by activity, 57 by citations; Europe rank 55 by activity, 17 by citations), Enhanced Weathering (worldwide rank 146 by activity, 57 by citations; Europe rank 79 by activity, 40 by citations). 56 publications, h-index 10, 717 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/james-campbell-a5089134/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

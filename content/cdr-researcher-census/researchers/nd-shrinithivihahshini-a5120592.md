@@ -1,9 +1,10 @@
 ---
 title: "N.D. Shrinithivihahshini"
 description: "N.D. Shrinithivihahshini, Bharathidasan University, India. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 37 by activity, 5906 by citations). 14 publications, h-index 1, 1 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/nd-shrinithivihahshini-a5120592/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

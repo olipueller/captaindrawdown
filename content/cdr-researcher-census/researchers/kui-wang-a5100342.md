@@ -1,9 +1,10 @@
 ---
 title: "Kui Wang"
 description: "Kui Wang, West China School of Basic Medical Sciences & Forensic Medicine, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 81 by activity, 927 by citations). 112 publications, h-index 38, 7,867 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/kui-wang-a5100342/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

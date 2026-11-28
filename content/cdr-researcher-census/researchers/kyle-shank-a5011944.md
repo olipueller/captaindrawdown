@@ -1,9 +1,10 @@
 ---
 title: "Kyle Shank"
 description: "Kyle Shank, The Ohio State University, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 75 by activity, 797 by citations). 23 publications, h-index 8, 356 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/kyle-shank-a5011944/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

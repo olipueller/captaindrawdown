@@ -1,9 +1,10 @@
 ---
 title: "Margarita de Las Obras Loscertales"
 description: "Margarita de Las Obras Loscertales, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 56 by activity, 261 by citations; Europe rank 42 by activity, 143 by citations). 69 publications, h-index 15, 789 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/margarita-de-las-obras-loscertales-a5057397/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Chris Jones"
 description: "Chris Jones, Met Office, United Kingdom. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 58 by activity, 41 by citations; Europe rank 41 by activity, 32 by citations). 499 publications, h-index 97, 61,233 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/chris-jones-a5025928/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Fatima Dargam"
 description: "Fatima Dargam, REACH Innovation GmbH, Germany. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 63 by activity, 1953 by citations; Europe rank 48 by activity, 837 by citations). 8 publications, h-index 2, 13 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/fatima-dargam-a5127711/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

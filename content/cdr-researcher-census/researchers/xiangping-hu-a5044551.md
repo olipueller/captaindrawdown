@@ -1,9 +1,10 @@
 ---
 title: "Xiangping Hu"
 description: "Xiangping Hu, Norwegian University of Science and Technology, Norway. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 392 by activity, 84 by citations; Europe rank 216 by activity, 48 by citations). 127 publications, h-index 28, 2,576 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/xiangping-hu-a5044551/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

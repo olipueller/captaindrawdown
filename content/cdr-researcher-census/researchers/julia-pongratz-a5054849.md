@@ -1,9 +1,10 @@
 ---
 title: "Julia Pongratz"
 description: "Julia Pongratz, Ludwig-Maximilians-Universität München, Germany. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 28 by activity, 269 by citations; Europe rank 21 by activity, 169 by citations). 434 publications, h-index 86, 44,787 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/julia-pongratz-a5054849/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

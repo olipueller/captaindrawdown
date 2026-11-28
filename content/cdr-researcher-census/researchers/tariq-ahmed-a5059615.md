@@ -1,9 +1,10 @@
 ---
 title: "Tariq Ahmed"
 description: "Tariq Ahmed, Teesside University, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 322 by activity, 39 by citations). 44 publications, h-index 14, 905 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/tariq-ahmed-a5059615/"
 layout: "researcher"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

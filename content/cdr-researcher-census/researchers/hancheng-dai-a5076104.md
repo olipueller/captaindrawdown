@@ -1,9 +1,10 @@
 ---
 title: "Hancheng Dai"
 description: "Hancheng Dai, Peking University, China. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 1084 by activity, 79 by citations). 156 publications, h-index 57, 10,303 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/hancheng-dai-a5076104/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

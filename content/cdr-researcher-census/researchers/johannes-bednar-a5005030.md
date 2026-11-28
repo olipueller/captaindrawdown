@@ -1,9 +1,10 @@
 ---
 title: "Johannes Bednar"
 description: "Johannes Bednar, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 76 by activity, 69 by citations; Europe rank 51 by activity, 47 by citations). 23 publications, h-index 4, 448 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/johannes-bednar-a5005030/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

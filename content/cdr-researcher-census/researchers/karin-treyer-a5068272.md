@@ -1,9 +1,10 @@
 ---
 title: "Karin Treyer"
 description: "Karin Treyer, Paul Scherrer Institute, Switzerland. CDR Researcher Census top lists (2026-12): DAC (Europe rank 1481 by activity, 33 by citations). 40 publications, h-index 15, 2,513 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/karin-treyer-a5068272/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

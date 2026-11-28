@@ -1,9 +1,10 @@
 ---
 title: "Simon J. Kemp"
 description: "Simon J. Kemp, British Geological Survey, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 619 by activity, 52 by citations; Europe rank 248 by activity, 36 by citations). 125 publications, h-index 26, 2,234 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/simon-j-kemp-a5080505/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

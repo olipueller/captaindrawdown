@@ -1,9 +1,10 @@
 ---
 title: "Robert W. Brown"
 description: "Robert W. Brown, Bangor University, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 35 by activity, 1223 by citations; Europe rank 19 by activity, 236 by citations). 39 publications, h-index 18, 1,336 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/robert-w-brown-a5003791/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Quirina Rodriguez Mendez"
 description: "Quirina Rodriguez Mendez, Leibniz Association, Germany. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 63 by activity, 162 by citations; Europe rank 44 by activity, 108 by citations). 15 publications, h-index 3, 113 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/quirina-rodriguez-mendez-a5092806/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

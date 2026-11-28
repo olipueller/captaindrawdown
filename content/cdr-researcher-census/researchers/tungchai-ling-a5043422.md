@@ -1,9 +1,10 @@
 ---
 title: "Tung‐Chai Ling"
 description: "Tung‐Chai Ling, Hunan University, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 208 by activity, 2 by citations). 240 publications, h-index 82, 20,329 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/tungchai-ling-a5043422/"
 layout: "researcher"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

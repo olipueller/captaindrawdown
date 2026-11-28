@@ -1,9 +1,10 @@
 ---
 title: "Fabrice Pernet"
 description: "Fabrice Pernet, Ifremer Centre de Bretagne, France. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 26 by activity, 860 by citations; Europe rank 13 by activity, 291 by citations). 197 publications, h-index 46, 5,248 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/fabrice-pernet-a5076989/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

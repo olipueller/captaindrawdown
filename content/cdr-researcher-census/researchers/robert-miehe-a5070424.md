@@ -1,9 +1,10 @@
 ---
 title: "Robert Miehe"
 description: "Robert Miehe, Fraunhofer Institute for Manufacturing Engineering and Automation, Germany. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 110 by activity, 83 by citations; Europe rank 76 by activity, 47 by citations). 176 publications, h-index 22, 1,996 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/robert-miehe-a5070424/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

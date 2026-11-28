@@ -1,9 +1,10 @@
 ---
 title: "Francesco Sabatino"
 description: "Francesco Sabatino, Eindhoven University of Technology, Netherlands. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 1718 by activity, 64 by citations; Europe rank 366 by activity, 21 by citations). 9 publications, h-index 6, 826 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/francesco-sabatino-a5010085/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Michael S. Shafer"
 description: "Michael S. Shafer, Rutgers, The State University of New Jersey, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 51 by activity, 5401 by citations). 22 publications, h-index 6, 375 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/michael-s-shafer-a5101963/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

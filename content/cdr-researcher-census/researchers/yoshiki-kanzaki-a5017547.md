@@ -1,9 +1,10 @@
 ---
 title: "Yoshiki Kanzaki"
 description: "Yoshiki Kanzaki, Georgia Institute of Technology, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 10 by activity, 21 by citations). 75 publications, h-index 17, 874 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/yoshiki-kanzaki-a5017547/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

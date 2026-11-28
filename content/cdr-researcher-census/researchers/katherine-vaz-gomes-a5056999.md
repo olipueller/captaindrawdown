@@ -1,9 +1,10 @@
 ---
 title: "Katherine Vaz Gomes"
 description: "Katherine Vaz Gomes, University of Pennsylvania, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 7209 by activity, 23 by citations). 7 publications, h-index 5, 817 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/katherine-vaz-gomes-a5056999/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

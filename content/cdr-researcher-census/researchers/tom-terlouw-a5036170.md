@@ -1,9 +1,10 @@
 ---
 title: "Tom Terlouw"
 description: "Tom Terlouw, PSI, Switzerland. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 2230 by activity, 23 by citations; Europe rank 908 by activity, 19 by citations), DAC (worldwide rank 502 by activity, 80 by citations; Europe rank 127 by activity, 24 by citations). 52 publications, h-index 16, 3,198 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/tom-terlouw-a5036170/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Eli Yablonovitch"
 description: "Eli Yablonovitch, University of California, Berkeley, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 355 by activity, 53 by citations). 628 publications, h-index 92, 60,479 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/eli-yablonovitch-a5017829/"
 layout: "researcher"
+pathway: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

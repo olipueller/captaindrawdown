@@ -1,9 +1,10 @@
 ---
 title: "Fredrik Normann"
 description: "Fredrik Normann, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 54 by activity, 61 by citations; Europe rank 40 by activity, 33 by citations). 189 publications, h-index 34, 3,394 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/fredrik-normann-a5037319/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

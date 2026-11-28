@@ -1,9 +1,10 @@
 ---
 title: "Matthias Kalkuhl"
 description: "Matthias Kalkuhl, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 22 by activity, 87 by citations; Europe rank 16 by activity, 58 by citations). 223 publications, h-index 37, 5,809 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/matthias-kalkuhl-a5069718/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

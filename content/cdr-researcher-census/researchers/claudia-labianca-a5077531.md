@@ -1,9 +1,10 @@
 ---
 title: "Claudia Labianca"
 description: "Claudia Labianca, The Hong Kong Polytechnic University, Hong Kong. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 378 by activity, 90 by citations). 38 publications, h-index 17, 1,363 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/claudia-labianca-a5077531/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

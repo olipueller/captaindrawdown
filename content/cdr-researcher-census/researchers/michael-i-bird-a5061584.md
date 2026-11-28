@@ -1,9 +1,10 @@
 ---
 title: "Michael I. Bird"
 description: "Michael I. Bird, James Cook University, Australia. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 517 by activity, 49 by citations). 458 publications, h-index 88, 28,606 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/michael-i-bird-a5061584/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Philip D. Weyman"
 description: "Philip D. Weyman, Andes Ag, Inc. (United States), United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 71 by activity, 605 by citations). 48 publications, h-index 22, 1,742 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/philip-d-weyman-a5019645/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

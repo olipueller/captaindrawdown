@@ -1,9 +1,10 @@
 ---
 title: "Yalan Chen"
 description: "Yalan Chen, Beijing Normal University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 10 by activity, 35 by citations). 77 publications, h-index 26, 2,167 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/yalan-chen-a5007453/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

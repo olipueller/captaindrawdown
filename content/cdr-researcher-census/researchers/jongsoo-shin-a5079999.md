@@ -1,9 +1,10 @@
 ---
 title: "Jongsoo Shin"
 description: "Jongsoo Shin, Woods Hole Oceanographic Institution, United States. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 52 by activity, 75 by citations). 71 publications, h-index 19, 1,080 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/jongsoo-shin-a5079999/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

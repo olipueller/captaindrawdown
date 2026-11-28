@@ -1,9 +1,10 @@
 ---
 title: "Rebecca V. McQuillan"
 description: "Rebecca V. McQuillan, The University of Melbourne, Australia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 97 by activity, 351 by citations). 20 publications, h-index 10, 441 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/rebecca-v-mcquillan-a5088801/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

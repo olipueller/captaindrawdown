@@ -1,9 +1,10 @@
 ---
 title: "Tim DeVries"
 description: "Tim DeVries, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 209 by activity, 63 by citations). 143 publications, h-index 46, 8,421 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/tim-devries-a5063318/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

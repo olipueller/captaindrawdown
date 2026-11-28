@@ -1,9 +1,10 @@
 ---
 title: "Olga Beatrice Carcassi"
 description: "Olga Beatrice Carcassi, Columbia University, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 352 by activity, 9 by citations). 34 publications, h-index 8, 407 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/olga-beatrice-carcassi-a5020135/"
 layout: "researcher"
+pathway: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

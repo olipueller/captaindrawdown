@@ -1,9 +1,10 @@
 ---
 title: "Fabian Wagner"
 description: "Fabian Wagner, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 1175 by activity, 73 by citations). 209 publications, h-index 48, 13,439 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/fabian-wagner-a5009773/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

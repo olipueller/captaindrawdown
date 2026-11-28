@@ -1,9 +1,10 @@
 ---
 title: "Zhe Weng"
 description: "Zhe Weng, The University of Adelaide, Australia. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 262 by activity, 10 by citations). 62 publications, h-index 22, 3,398 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/zhe-weng-a5005076/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

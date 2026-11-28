@@ -1,9 +1,10 @@
 ---
 title: "Jaswanth Yaddala"
 description: "Jaswanth Yaddala, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 21 by activity, 221 by citations). 11 publications, h-index 2, 6 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/jaswanth-yaddala-a5116659/"
 layout: "researcher"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

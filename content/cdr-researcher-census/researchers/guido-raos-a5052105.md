@@ -1,9 +1,10 @@
 ---
 title: "Guido Raos"
 description: "Guido Raos, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 46 by activity, 604 by citations; Europe rank 23 by activity, 217 by citations). 160 publications, h-index 33, 4,207 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/guido-raos-a5052105/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

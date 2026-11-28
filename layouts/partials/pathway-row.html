@@ -1,0 +1,42 @@
+{{- /*
+  The row of one pathway from the navigation table (partials/pathway-matrix.html),
+  shown under the header of every page that belongs to a pathway: growth, papers,
+  researchers, companies, shops, each a link. Nine of ten visits do not start on
+  the homepage (GoatCounter, November 2026), so the way to the rest of a pathway
+  has to stand on the page a visitor lands on.
+
+  Which row, and which cell is the page's own:
+    company page            front matter `pathway` (directory name)   -> companies
+    researcher profile      front matter `pathway` (census label)     -> researchers
+    /directory/<slug>/      the list of the pathway's companies       -> companies
+    /data/researchers/<slug>/  the top lists of the pathway           -> researchers
+    /cdr-researcher-census/pathways/<slug>/  the research page        -> the pathway itself
+  Call: partial "pathway-row.html" (dict "page" .)
+*/ -}}
+{{- $p := .page }}{{ $row := false }}{{ $here := "" }}{{ $one := false }}
+{{- with site.Data.pathway_matrix }}
+  {{- $rel := $p.RelPermalink }}
+  {{- range .rows }}
+    {{- if and $p.IsPage $p.Params.pathway }}
+      {{- if and (eq $p.Type "directory") (eq .directory_name $p.Params.pathway) }}{{ $row = . }}{{ $here = "companies" }}{{ $one = true }}{{ end }}
+      {{- if and (eq $p.Params.layout "researcher") (eq .census_name $p.Params.pathway) }}{{ $row = . }}{{ $here = "researchers" }}{{ $one = true }}{{ end }}
+    {{- else if eq $rel .url_companies }}{{ $row = . }}{{ $here = "companies" }}
+    {{- else if eq $rel .url_researchers }}{{ $row = . }}{{ $here = "researchers" }}
+    {{- else if eq $rel .url_pathway }}{{ $row = . }}{{ $here = "pathway" }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+{{- with $row }}
+{{- $mark := cond $one "incl. this one" "this page" }}
+{{- $paired := ne .directory_label .label }}
+{{- $name := .label }}{{ $sub := "pathway overview →" }}
+{{- if and $paired (eq $here "companies") }}{{ $name = .directory_label }}{{ $sub = "research across methods →" }}{{ end }}
+<nav class="cd-pwrow" style="--c: var(--pathway-{{ .token }})" aria-label="More on {{ $name }}">
+  <a class="name{{ if eq $here "pathway" }} here{{ end }}" href="{{ .url_pathway }}"{{ if eq $here "pathway" }} aria-current="page"{{ end }}><span class="cd-dot" aria-hidden="true"></span><span><b>{{ $name }}</b><small>{{ if eq $here "pathway" }}<span class="yh">this page</span>{{ else }}{{ $sub }}{{ end }}</small></span></a>
+  <a class="trend" href="{{ .url_pathway }}">{{ partial "pathway-spark.html" (dict "s" .spark "w" 132 "h" 28) }}<span><b>{{ .growth }}</b><small>{{ if .growth_factor }}research growth{{ else }}works per year{{ end }}<br>{{ site.Data.pathway_matrix.base_year }} to {{ site.Data.pathway_matrix.year_to }}</small></span></a>
+  <a class="cell" href="{{ .url_papers }}"><b>{{ lang.FormatNumber 0 .works }}</b><small>papers since {{ site.Data.pathway_matrix.year_from }}</small></a>
+  <a class="cell{{ if eq $here "researchers" }} here{{ end }}" href="{{ .url_researchers }}"><b>{{ lang.FormatNumber 0 .researchers }}</b><small>researchers since 2021</small>{{ if eq $here "researchers" }}<small class="yh">{{ $mark }}</small>{{ end }}</a>
+  <a class="cell{{ if eq $here "companies" }} here{{ end }}" href="{{ .url_companies }}"><b>{{ lang.FormatNumber 0 .companies }}</b><small>{{ if $paired }}enabling-tech companies{{ else }}companies{{ end }}</small>{{ if eq $here "companies" }}<small class="yh">{{ $mark }}</small>{{ end }}</a>
+  {{ if .shops }}<a class="cell" href="{{ .url_shops }}"><b>{{ .shops }}</b><small>{{ if $paired }}portfolio shops{{ else }}shops{{ end }}</small></a>{{ else }}<span class="cell none"><b>0</b><small>shops</small></span>{{ end }}
+</nav>
+{{- end }}

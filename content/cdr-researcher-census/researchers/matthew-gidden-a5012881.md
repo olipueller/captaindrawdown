@@ -1,9 +1,10 @@
 ---
 title: "Matthew Gidden"
 description: "Matthew Gidden, Climate Analytics, Germany. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 2 by activity, 9 by citations; Europe rank 1 by activity, 8 by citations). 170 publications, h-index 41, 11,292 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/matthew-gidden-a5012881/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

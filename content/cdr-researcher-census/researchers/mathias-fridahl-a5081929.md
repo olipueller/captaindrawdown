@@ -1,9 +1,10 @@
 ---
 title: "Mathias Fridahl"
 description: "Mathias Fridahl, Linköping University, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 15 by activity, 47 by citations; Europe rank 12 by activity, 26 by citations), Cross-cutting CDR (worldwide rank 96 by activity, 16 by citations; Europe rank 66 by activity, 14 by citations). 85 publications, h-index 29, 2,303 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/mathias-fridahl-a5081929/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

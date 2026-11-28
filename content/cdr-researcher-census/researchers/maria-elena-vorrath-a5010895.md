@@ -1,9 +1,10 @@
 ---
 title: "Maria-Elena Vorrath"
 description: "Maria-Elena Vorrath, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 40 by activity, 1816 by citations; Europe rank 20 by activity, 366 by citations), Enhanced Weathering (worldwide rank 58 by activity, 392 by citations; Europe rank 37 by activity, 170 by citations). 64 publications, h-index 13, 467 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/maria-elena-vorrath-a5010895/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Radu Custelcean"
 description: "Radu Custelcean, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 5 by activity, 50 by citations). 446 publications, h-index 48, 9,104 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/radu-custelcean-a5064099/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

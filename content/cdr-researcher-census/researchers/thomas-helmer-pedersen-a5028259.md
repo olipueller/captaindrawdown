@@ -1,9 +1,10 @@
 ---
 title: "Thomas Helmer Pedersen"
 description: "Thomas Helmer Pedersen, Aalborg University, Denmark. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 77 by activity, 677 by citations; Europe rank 24 by activity, 201 by citations). 135 publications, h-index 32, 3,503 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/thomas-helmer-pedersen-a5028259/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

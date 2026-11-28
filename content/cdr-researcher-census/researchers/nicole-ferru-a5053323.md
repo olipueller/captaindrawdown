@@ -1,9 +1,10 @@
 ---
 title: "Nicole Ferru"
 description: "Nicole Ferru, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 51 by activity, 1216 by citations; Europe rank 19 by activity, 310 by citations). 7 publications, h-index 5, 167 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/nicole-ferru-a5053323/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

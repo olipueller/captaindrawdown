@@ -1,9 +1,10 @@
 ---
 title: "Rachel Silcox"
 description: "Rachel Silcox, University of Michigan, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 64 by activity, 1173 by citations). 24 publications, h-index 5, 104 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/rachel-silcox-a5014181/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Viola Becattini"
 description: "Viola Becattini, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 483 by activity, 37 by citations; Europe rank 256 by activity, 19 by citations), Mineralization (worldwide rank 1880 by activity, 74 by citations; Europe rank 371 by activity, 26 by citations), DAC (Europe rank 105 by activity, 37 by citations). 56 publications, h-index 19, 2,153 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/viola-becattini-a5055416/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

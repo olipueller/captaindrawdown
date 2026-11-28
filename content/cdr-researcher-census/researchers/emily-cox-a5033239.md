@@ -1,9 +1,10 @@
 ---
 title: "Emily Cox"
 description: "Emily Cox, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 57 by activity, 161 by citations; Europe rank 40 by activity, 107 by citations). 48 publications, h-index 19, 1,206 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/emily-cox-a5033239/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

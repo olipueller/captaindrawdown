@@ -1,9 +1,10 @@
 ---
 title: "Etienne Schneider"
 description: "Etienne Schneider, University of Vienna, Austria. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 86 by activity, 117 by citations). 41 publications, h-index 13, 746 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/etienne-schneider-a5089196/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

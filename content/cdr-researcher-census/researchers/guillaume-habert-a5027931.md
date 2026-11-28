@@ -1,9 +1,10 @@
 ---
 title: "Guillaume Habert"
 description: "Guillaume Habert, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 33 by activity, 6 by citations; Europe rank 11 by activity, 1 by citations). 487 publications, h-index 71, 22,272 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/guillaume-habert-a5027931/"
 layout: "researcher"
+pathway: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

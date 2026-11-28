@@ -1,9 +1,10 @@
 ---
 title: "Brahim Aïssa"
 description: "Brahim Aïssa, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 6883 by activity, 97 by citations). 299 publications, h-index 36, 5,431 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/brahim-aissa-a5078722/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

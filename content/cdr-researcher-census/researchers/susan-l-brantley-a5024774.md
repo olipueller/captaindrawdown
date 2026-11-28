@@ -1,9 +1,10 @@
 ---
 title: "Susan L. Brantley"
 description: "Susan L. Brantley, Pennsylvania State University, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 97 by activity, 366 by citations). 309 publications, h-index 80, 20,487 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/susan-l-brantley-a5024774/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

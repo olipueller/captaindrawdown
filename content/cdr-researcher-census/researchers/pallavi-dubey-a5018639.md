@@ -1,9 +1,10 @@
 ---
 title: "Pallavi Dubey"
 description: "Pallavi Dubey, Iowa State University, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 22 by activity, 104 by citations). 19 publications, h-index 5, 66 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/pallavi-dubey-a5018639/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

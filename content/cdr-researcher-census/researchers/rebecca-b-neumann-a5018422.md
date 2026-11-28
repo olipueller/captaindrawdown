@@ -1,9 +1,10 @@
 ---
 title: "Rebecca B. Neumann"
 description: "Rebecca B. Neumann, University of Washington, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 85 by activity, 462 by citations). 144 publications, h-index 27, 4,255 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/rebecca-b-neumann-a5018422/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

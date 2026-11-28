@@ -1,9 +1,10 @@
 ---
 title: "Thomas D. Bucheli"
 description: "Thomas D. Bucheli, Agroscope, Switzerland. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 75 by activity, 37 by citations; Europe rank 29 by activity, 13 by citations). 284 publications, h-index 69, 19,057 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/thomas-d-bucheli-a5078159/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Danial Esmaeili Aliabadi"
 description: "Danial Esmaeili Aliabadi, Helmholtz Centre for Environmental Research, Germany. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 40 by activity, 683 by citations; Europe rank 31 by activity, 326 by citations). 85 publications, h-index 16, 723 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/danial-esmaeili-aliabadi-a5029647/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

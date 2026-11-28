@@ -1,9 +1,10 @@
 ---
 title: "Foster A. Agblevor"
 description: "Foster A. Agblevor, Utah State University, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 8218 by activity, 73 by citations). 152 publications, h-index 50, 6,542 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/foster-a-agblevor-a5001408/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

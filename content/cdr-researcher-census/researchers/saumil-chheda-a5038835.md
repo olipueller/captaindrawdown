@@ -1,9 +1,10 @@
 ---
 title: "Saumil Chheda"
 description: "Saumil Chheda, University of Minnesota, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 5232 by activity, 61 by citations). 54 publications, h-index 17, 2,139 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/saumil-chheda-a5038835/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Juanita von Rothkirch"
 description: "Juanita von Rothkirch, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 74 by activity, 661 by citations; Europe rank 49 by activity, 310 by citations). 7 publications, h-index 5, 66 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/juanita-von-rothkirch-a5030232/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Samar Elkhalifa"
 description: "Samar Elkhalifa, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2357 by activity, 24 by citations). 13 publications, h-index 10, 974 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/samar-elkhalifa-a5009498/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

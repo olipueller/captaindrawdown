@@ -1,9 +1,10 @@
 ---
 title: "Jonathan Doelman"
 description: "Jonathan Doelman, Netherlands Environmental Assessment Agency, Netherlands. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 165 by activity, 73 by citations; Europe rank 111 by activity, 41 by citations). 205 publications, h-index 50, 24,848 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/jonathan-doelman-a5006446/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

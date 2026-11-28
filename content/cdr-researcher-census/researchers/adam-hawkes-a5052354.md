@@ -1,9 +1,10 @@
 ---
 title: "Adam Hawkes"
 description: "Adam Hawkes, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 622 by activity, 64 by citations; Europe rank 323 by activity, 43 by citations). 270 publications, h-index 60, 17,856 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/adam-hawkes-a5052354/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Erik S. Button"
 description: "Erik S. Button, Land and Soil. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 1209 by activity, 100 by citations). 8 publications, h-index 5, 404 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/erik-s-button-a5016544/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

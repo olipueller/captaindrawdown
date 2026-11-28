@@ -1,9 +1,10 @@
 ---
 title: "Julieta Schneider"
 description: "Julieta Schneider, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 88 by activity, 22 by citations; Europe rank 48 by activity, 14 by citations). 16 publications, h-index 5, 355 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/julieta-schneider-a5032139/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

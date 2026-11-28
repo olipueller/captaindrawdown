@@ -1,9 +1,10 @@
 ---
 title: "Daniel S. Goll"
 description: "Daniel S. Goll, Laboratoire des Sciences du Climat et de l’Environnement, France. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 51 by activity, 9 by citations; Europe rank 32 by activity, 7 by citations), BECCS (worldwide rank 105 by activity, 64 by citations; Europe rank 73 by activity, 35 by citations). 276 publications, h-index 60, 17,972 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/daniel-s-goll-a5063381/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

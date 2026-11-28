@@ -1,9 +1,10 @@
 ---
 title: "Janice A. Steckel"
 description: "Janice A. Steckel, National Energy Technology Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 11 by activity, 448 by citations). 84 publications, h-index 19, 2,813 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/janice-a-steckel-a5088747/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

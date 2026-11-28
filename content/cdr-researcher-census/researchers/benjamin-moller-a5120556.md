@@ -1,9 +1,10 @@
 ---
 title: "Benjamin Möller"
 description: "Benjamin Möller, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 67 by activity, 103 by citations; Europe rank 44 by activity, 66 by citations). 4 publications, h-index 1, 26 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/benjamin-moller-a5120556/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

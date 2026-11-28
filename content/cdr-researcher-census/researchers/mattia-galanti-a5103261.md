@@ -1,9 +1,10 @@
 ---
 title: "Mattia Galanti"
 description: "Mattia Galanti, Eindhoven University of Technology, Netherlands. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 87 by activity, 1488 by citations; Europe rank 27 by activity, 366 by citations). 17 publications, h-index 4, 41 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/mattia-galanti-a5103261/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

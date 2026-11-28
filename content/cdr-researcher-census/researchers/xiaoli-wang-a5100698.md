@@ -1,9 +1,10 @@
 ---
 title: "Xiaoli Wang"
 description: "Xiaoli Wang, Yantai Institute of Coastal Zone Research, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1870 by activity, 24 by citations). 117 publications, h-index 22, 1,676 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/xiaoli-wang-a5100698/"
 layout: "researcher"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

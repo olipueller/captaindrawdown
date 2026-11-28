@@ -1,9 +1,10 @@
 ---
 title: "Ahmed AlNouss"
 description: "Ahmed AlNouss, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 438 by activity, 19 by citations). 98 publications, h-index 28, 2,785 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/ahmed-alnouss-a5082948/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

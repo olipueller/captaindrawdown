@@ -1,9 +1,10 @@
 ---
 title: "Jianmin Chen"
 description: "Jianmin Chen, Fudan University, China. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 369 by activity, 30 by citations). 1685 publications, h-index 118, 66,655 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/jianmin-chen-a5100665/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Tomas van Haasterecht"
 description: "Tomas van Haasterecht, Wageningen University & Research, Netherlands. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 35 by activity, 607 by citations; Europe rank 15 by activity, 181 by citations). 67 publications, h-index 12, 563 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/tomas-van-haasterecht-a5013459/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

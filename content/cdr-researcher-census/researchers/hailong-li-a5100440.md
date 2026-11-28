@@ -1,9 +1,10 @@
 ---
 title: "Hailong Li"
 description: "Hailong Li, Mälardalen University, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 37 by activity, 416 by citations; Europe rank 28 by activity, 213 by citations). 457 publications, h-index 75, 21,306 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/hailong-li-a5100440/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

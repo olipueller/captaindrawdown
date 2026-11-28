@@ -1,9 +1,10 @@
 ---
 title: "Luping Tang"
 description: "Luping Tang, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 374 by activity, 44 by citations), Biochar (Europe rank 763 by activity, 50 by citations). 264 publications, h-index 44, 6,886 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/luping-tang-a5049775/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Kadambot H. M. Siddique"
 description: "Kadambot H. M. Siddique, The University of Western Australia, Australia. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 30 by activity, 418 by citations). 1429 publications, h-index 139, 76,253 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/kadambot-h-m-siddique-a5082109/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

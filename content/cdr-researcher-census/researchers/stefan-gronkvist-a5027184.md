@@ -1,9 +1,10 @@
 ---
 title: "Stefan Grönkvist"
 description: "Stefan Grönkvist, KTH Royal Institute of Technology, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 201 by activity, 88 by citations; Europe rank 125 by activity, 50 by citations). 81 publications, h-index 22, 2,768 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/stefan-gronkvist-a5027184/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

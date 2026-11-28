@@ -1,9 +1,10 @@
 ---
 title: "Xianxian Zhang"
 description: "Xianxian Zhang, Shenyang Pharmaceutical University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 64 by activity, 965 by citations). 133 publications, h-index 22, 1,770 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/xianxian-zhang-a5082681/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

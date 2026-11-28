@@ -1,9 +1,10 @@
 ---
 title: "Abhijeet Singh"
 description: "Abhijeet Singh, Uppsala University, Sweden. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 34 by activity, 362 by citations; Europe rank 22 by activity, 160 by citations). 44 publications, h-index 14, 724 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/abhijeet-singh-a5044155/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

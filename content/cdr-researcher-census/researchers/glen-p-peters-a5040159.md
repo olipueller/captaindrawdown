@@ -1,9 +1,10 @@
 ---
 title: "Glen P. Peters"
 description: "Glen P. Peters, CICERO Center for International Climate Research, Norway. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 272 by activity, 40 by citations; Europe rank 168 by activity, 31 by citations). 386 publications, h-index 109, 70,015 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/glen-p-peters-a5040159/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

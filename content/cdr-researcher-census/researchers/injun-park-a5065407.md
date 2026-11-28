@@ -1,9 +1,10 @@
 ---
 title: "Injun Park"
 description: "Injun Park, Korea Advanced Institute of Science and Technology, South Korea. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 89 by activity, 1541 by citations). 31 publications, h-index 12, 464 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/injun-park-a5065407/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

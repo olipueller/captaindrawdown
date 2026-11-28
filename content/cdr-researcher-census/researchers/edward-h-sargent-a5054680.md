@@ -1,9 +1,10 @@
 ---
 title: "Edward H. Sargent"
 description: "Edward H. Sargent, Northwestern University, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 39 by activity, 250 by citations). 1248 publications, h-index 227, 198,066 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/edward-h-sargent-a5054680/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

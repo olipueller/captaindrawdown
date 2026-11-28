@@ -1,9 +1,10 @@
 ---
 title: "Jun Meng"
 description: "Jun Meng, Shenyang Agricultural University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 23 by activity, 205 by citations). 140 publications, h-index 45, 6,545 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/jun-meng-a5100619/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

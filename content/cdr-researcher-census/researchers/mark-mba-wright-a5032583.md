@@ -1,9 +1,10 @@
 ---
 title: "Mark Mba Wright"
 description: "Mark Mba Wright, Iowa State University, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 21 by activity, 103 by citations). 167 publications, h-index 42, 7,012 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/mark-mba-wright-a5032583/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

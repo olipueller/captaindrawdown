@@ -1,9 +1,10 @@
 ---
 title: "Chad M. Baum"
 description: "Chad M. Baum, Aarhus University, Denmark. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 3 by activity, 3 by citations; Europe rank 2 by activity, 2 by citations). 85 publications, h-index 26, 1,980 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/chad-m-baum-a5057828/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "András Polgár"
 description: "András Polgár, University of Sopron, Hungary. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 36 by activity, 47 by citations; Europe rank 13 by activity, 16 by citations). 68 publications, h-index 7, 145 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/andras-polgar-a5047465/"
 layout: "researcher"
+pathway: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

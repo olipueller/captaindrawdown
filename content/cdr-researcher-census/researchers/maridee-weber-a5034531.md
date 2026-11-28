@@ -1,9 +1,10 @@
 ---
 title: "Maridee Weber"
 description: "Maridee Weber, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 1845 by activity, 62 by citations). 18 publications, h-index 6, 297 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/maridee-weber-a5034531/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

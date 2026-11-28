@@ -1,9 +1,10 @@
 ---
 title: "Aidong Yang"
 description: "Aidong Yang, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 52 by activity, 128 by citations; Europe rank 11 by activity, 41 by citations). 216 publications, h-index 42, 6,192 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/aidong-yang-a5067371/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

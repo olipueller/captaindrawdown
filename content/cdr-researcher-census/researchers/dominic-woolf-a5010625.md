@@ -1,9 +1,10 @@
 ---
 title: "Dominic Woolf"
 description: "Dominic Woolf, Cornell University, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 217 by activity, 11 by citations). 60 publications, h-index 26, 6,526 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/dominic-woolf-a5010625/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

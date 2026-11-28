@@ -1,9 +1,10 @@
 ---
 title: "Michael Kempf"
 description: "Michael Kempf, University of Basel, Switzerland. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 80 by activity, 185 by citations; Europe rank 45 by activity, 71 by citations). 110 publications, h-index 14, 560 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/michael-kempf-a5071472/"
 layout: "researcher"
+pathway: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Maximilian Schulte"
 description: "Maximilian Schulte, Wageningen University & Research, Netherlands. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 300 by activity, 98 by citations; Europe rank 117 by activity, 25 by citations). 22 publications, h-index 7, 270 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/maximilian-schulte-a5053884/"
 layout: "researcher"
+pathway: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

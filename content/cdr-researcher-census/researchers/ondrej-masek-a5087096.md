@@ -1,9 +1,10 @@
 ---
 title: "Ondřej Mašek"
 description: "Ondřej Mašek, University of Edinburgh, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 9 by activity, 28 by citations; Europe rank 7 by activity, 9 by citations). 254 publications, h-index 67, 15,376 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/ondrej-masek-a5087096/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

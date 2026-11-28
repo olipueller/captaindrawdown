@@ -1,9 +1,10 @@
 ---
 title: "James E. Amonette"
 description: "James E. Amonette, Battelle, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 3944 by activity, 25 by citations). 194 publications, h-index 54, 18,322 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/james-e-amonette-a5047097/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

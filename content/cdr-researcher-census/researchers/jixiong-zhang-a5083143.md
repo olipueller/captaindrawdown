@@ -1,9 +1,10 @@
 ---
 title: "Jixiong Zhang"
 description: "Jixiong Zhang, China University of Mining and Technology, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 71 by activity, 634 by citations). 269 publications, h-index 52, 8,488 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/jixiong-zhang-a5083143/"
 layout: "researcher"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

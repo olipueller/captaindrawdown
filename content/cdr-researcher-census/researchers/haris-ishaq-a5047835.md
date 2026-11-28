@@ -1,9 +1,10 @@
 ---
 title: "Haris Ishaq"
 description: "Haris Ishaq, University of Victoria, Canada. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 71 by activity, 657 by citations). 87 publications, h-index 31, 4,753 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/haris-ishaq-a5047835/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

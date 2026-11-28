@@ -1,9 +1,10 @@
 ---
 title: "Zoltán Börcsök"
 description: "Zoltán Börcsök, University of Sopron, Hungary. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 39 by activity, 50 by citations; Europe rank 16 by activity, 19 by citations). 65 publications, h-index 16, 1,036 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/zoltan-borcsok-a5060725/"
 layout: "researcher"
+pathway: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Yi Wai Chiang"
 description: "Yi Wai Chiang, University of Guelph, Canada. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 28 by activity, 105 by citations). 124 publications, h-index 30, 3,350 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/yi-wai-chiang-a5024380/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

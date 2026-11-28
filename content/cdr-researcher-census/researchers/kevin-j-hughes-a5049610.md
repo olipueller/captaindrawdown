@@ -1,9 +1,10 @@
 ---
 title: "Kevin J. Hughes"
 description: "Kevin J. Hughes, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 85 by activity, 45 by citations; Europe rank 62 by activity, 24 by citations). 247 publications, h-index 43, 5,777 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/kevin-j-hughes-a5049610/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

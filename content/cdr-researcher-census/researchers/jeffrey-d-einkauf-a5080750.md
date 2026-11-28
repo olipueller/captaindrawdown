@@ -1,9 +1,10 @@
 ---
 title: "Jeffrey D. Einkauf"
 description: "Jeffrey D. Einkauf, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 68 by activity, 723 by citations). 122 publications, h-index 13, 618 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/jeffrey-d-einkauf-a5080750/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

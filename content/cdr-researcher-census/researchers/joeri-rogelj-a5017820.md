@@ -1,9 +1,10 @@
 ---
 title: "Joeri Rogelj"
 description: "Joeri Rogelj, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 11 by activity, 10 by citations; Europe rank 9 by activity, 9 by citations). 547 publications, h-index 98, 49,549 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/joeri-rogelj-a5017820/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

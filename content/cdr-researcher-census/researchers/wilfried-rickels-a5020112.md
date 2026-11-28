@@ -1,9 +1,10 @@
 ---
 title: "Wilfried Rickels"
 description: "Wilfried Rickels, Kiel Institute for the World Economy, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 9 by activity, 443 by citations; Europe rank 6 by activity, 156 by citations), Cross-cutting CDR (worldwide rank 16 by activity, 35 by citations; Europe rank 12 by activity, 28 by citations). 175 publications, h-index 28, 2,484 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/wilfried-rickels-a5020112/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

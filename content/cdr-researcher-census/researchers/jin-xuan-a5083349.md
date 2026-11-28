@@ -1,9 +1,10 @@
 ---
 title: "Jin Xuan"
 description: "Jin Xuan, University of Surrey, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 41 by activity, 222 by citations). 262 publications, h-index 58, 13,190 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/jin-xuan-a5083349/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

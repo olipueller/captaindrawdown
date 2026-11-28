@@ -1,9 +1,10 @@
 ---
 title: "Junye Wu"
 description: "Junye Wu, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 82 by activity, 35 by citations). 19 publications, h-index 12, 1,101 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/junye-wu-a5008602/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

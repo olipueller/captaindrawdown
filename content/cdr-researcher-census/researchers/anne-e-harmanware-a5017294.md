@@ -1,9 +1,10 @@
 ---
 title: "Anne E. Harman‐Ware"
 description: "Anne E. Harman‐Ware, National Laboratory of the Rockies, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 27 by activity, 175 by citations). 101 publications, h-index 24, 1,652 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/anne-e-harmanware-a5017294/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

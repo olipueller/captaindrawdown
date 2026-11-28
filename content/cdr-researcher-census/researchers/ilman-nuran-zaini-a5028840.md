@@ -1,9 +1,10 @@
 ---
 title: "Ilman Nuran Zaini"
 description: "Ilman Nuran Zaini, Bandung Institute of Technology, Indonesia. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 261 by activity, 75 by citations). 68 publications, h-index 29, 2,101 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/ilman-nuran-zaini-a5028840/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

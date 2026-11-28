@@ -1,9 +1,10 @@
 ---
 title: "Gordon McKay"
 description: "Gordon McKay, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2355 by activity, 22 by citations). 991 publications, h-index 124, 84,440 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/gordon-mckay-a5022819/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

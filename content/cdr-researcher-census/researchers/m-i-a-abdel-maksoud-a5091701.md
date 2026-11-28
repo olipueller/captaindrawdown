@@ -1,9 +1,10 @@
 ---
 title: "M. I. A. Abdel Maksoud"
 description: "M. I. A. Abdel Maksoud, Egyptian Atomic Energy Authority, Egypt. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 7712 by activity, 49 by citations). 79 publications, h-index 38, 6,117 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/m-i-a-abdel-maksoud-a5091701/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

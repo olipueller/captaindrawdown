@@ -1,9 +1,10 @@
 ---
 title: "Philip B. Holden"
 description: "Philip B. Holden, The Open University, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 261 by activity, 32 by citations; Europe rank 134 by activity, 24 by citations). 146 publications, h-index 38, 7,641 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/philip-b-holden-a5000461/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

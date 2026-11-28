@@ -1,9 +1,10 @@
 ---
 title: "Helene Muri"
 description: "Helene Muri, Norwegian University of Science and Technology, Norway. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 56 by activity, 1172 by citations; Europe rank 28 by activity, 403 by citations). 124 publications, h-index 36, 4,452 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/helene-muri-a5010735/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

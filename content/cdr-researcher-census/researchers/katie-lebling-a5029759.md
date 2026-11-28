@@ -1,9 +1,10 @@
 ---
 title: "Katie Lebling"
 description: "Katie Lebling, World Resources Institute, United States. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 64 by activity, 494 by citations). 53 publications, h-index 10, 311 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/katie-lebling-a5029759/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

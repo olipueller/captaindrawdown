@@ -1,9 +1,10 @@
 ---
 title: "Brendan Ledwig"
 description: "Brendan Ledwig, Christian-Albrechts-Universität zu Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (Europe rank 745 by activity, 41 by citations). 4 publications, h-index 3, 195 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/brendan-ledwig-a5083366/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

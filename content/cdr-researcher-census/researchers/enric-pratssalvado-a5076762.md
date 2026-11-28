@@ -1,9 +1,10 @@
 ---
 title: "Enric Prats‐Salvado"
 description: "Enric Prats‐Salvado, Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR), Germany. CDR Researcher Census top lists (2026-12): DAC (Europe rank 43 by activity, 160 by citations). 33 publications, h-index 5, 154 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/enric-pratssalvado-a5076762/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

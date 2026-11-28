@@ -1,9 +1,10 @@
 ---
 title: "Ali Kiani"
 description: "Ali Kiani, Commonwealth Scientific and Industrial Research Organisation, Australia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 33 by activity, 161 by citations). 23 publications, h-index 9, 717 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/ali-kiani-a5070604/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

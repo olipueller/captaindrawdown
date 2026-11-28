@@ -1,9 +1,10 @@
 ---
 title: "Euripides P. Kantzas"
 description: "Euripides P. Kantzas, Leverhulme Centre for Climate Change Mitigation, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 145 by activity, 26 by citations; Europe rank 78 by activity, 18 by citations). 42 publications, h-index 17, 2,228 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/euripides-p-kantzas-a5051479/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

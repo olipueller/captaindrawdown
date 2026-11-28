@@ -1,9 +1,10 @@
 ---
 title: "Melissa J. Murphy"
 description: "Melissa J. Murphy, Carbon Drawdown Initiative, Germany. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 75 by activity, 199 by citations; Europe rank 47 by activity, 105 by citations). 49 publications, h-index 15, 1,278 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/melissa-j-murphy-a5075982/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

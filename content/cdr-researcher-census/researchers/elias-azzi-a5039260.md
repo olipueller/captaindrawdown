@@ -1,9 +1,10 @@
 ---
 title: "Elias Azzi"
 description: "Elias Azzi, Swedish University of Agricultural Sciences, Sweden. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 19 by activity, 63 by citations; Europe rank 12 by activity, 18 by citations). 32 publications, h-index 14, 873 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/elias-azzi-a5039260/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

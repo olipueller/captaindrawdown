@@ -1,9 +1,10 @@
 ---
 title: "Patricia Grasse"
 description: "Patricia Grasse, German Centre for Integrative Biodiversity Research, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 72 by activity, 68 by citations; Europe rank 37 by activity, 29 by citations). 118 publications, h-index 25, 1,796 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/patricia-grasse-a5066845/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

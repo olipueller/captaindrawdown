@@ -1,9 +1,10 @@
 ---
 title: "R. Vecchi"
 description: "R. Vecchi, University of Milan, Italy. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 37 by activity, 182 by citations). 251 publications, h-index 52, 8,812 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/r-vecchi-a5016545/"
 layout: "researcher"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

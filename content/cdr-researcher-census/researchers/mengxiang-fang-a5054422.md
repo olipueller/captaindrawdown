@@ -1,9 +1,10 @@
 ---
 title: "Mengxiang Fang"
 description: "Mengxiang Fang, Zhejiang University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 99 by activity, 412 by citations). 332 publications, h-index 51, 9,716 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/mengxiang-fang-a5054422/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

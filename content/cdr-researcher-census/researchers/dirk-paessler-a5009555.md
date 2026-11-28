@@ -1,9 +1,10 @@
 ---
 title: "Dirk Paessler"
 description: "Dirk Paessler, Carbon Drawdown Initiative, Germany. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 37 by activity, 639 by citations; Europe rank 24 by activity, 257 by citations). 26 publications, h-index 3, 26 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/dirk-paessler-a5009555/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

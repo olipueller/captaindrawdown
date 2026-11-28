@@ -1,9 +1,10 @@
 ---
 title: "Jessica Strefler"
 description: "Jessica Strefler, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 32 by activity, 24 by citations; Europe rank 24 by activity, 20 by citations). 115 publications, h-index 35, 14,540 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/jessica-strefler-a5056511/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

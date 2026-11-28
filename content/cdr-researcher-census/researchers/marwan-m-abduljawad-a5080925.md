@@ -1,9 +1,10 @@
 ---
 title: "Marwan M. Abduljawad"
 description: "Marwan M. Abduljawad, King Abdulaziz City for Science and Technology, Saudi Arabia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 5231 by activity, 60 by citations). 31 publications, h-index 13, 1,197 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/marwan-m-abduljawad-a5080925/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

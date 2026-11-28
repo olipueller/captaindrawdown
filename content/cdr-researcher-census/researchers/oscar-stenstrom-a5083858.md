@@ -1,9 +1,10 @@
 ---
 title: "Oscar Stenström"
 description: "Oscar Stenström, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 58 by activity, 741 by citations; Europe rank 43 by activity, 349 by citations). 10 publications, h-index 2, 26 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/oscar-stenstrom-a5083858/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

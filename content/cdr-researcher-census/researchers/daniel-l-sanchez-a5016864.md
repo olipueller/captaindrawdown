@@ -1,9 +1,10 @@
 ---
 title: "Daniel L. Sanchez"
 description: "Daniel L. Sanchez, University of California, Berkeley, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 2 by activity, 1 by citations), BECCS (worldwide rank 6 by activity, 13 by citations), Biochar (worldwide rank 50 by activity, 164 by citations), Cross-cutting CDR (worldwide rank 461 by activity, 50 by citations). 96 publications, h-index 29, 4,937 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

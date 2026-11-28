@@ -1,9 +1,10 @@
 ---
 title: "Alexandre Magnan"
 description: "Alexandre Magnan, Cawthron Institute, New Zealand. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2363 by activity, 91 by citations). 196 publications, h-index 33, 7,336 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/alexandre-magnan-a5090450/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

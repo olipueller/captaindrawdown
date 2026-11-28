@@ -1,9 +1,10 @@
 ---
 title: "D.A.H. Teagle"
 description: "D.A.H. Teagle, University of Southampton, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 137 by activity, 91 by citations; Europe rank 26 by activity, 33 by citations). 477 publications, h-index 56, 9,834 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/dah-teagle-a5086777/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Brendan R. Carter"
 description: "Brendan R. Carter, CICOES, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 89 by activity, 29 by citations). 115 publications, h-index 36, 5,804 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/brendan-r-carter-a5008670/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Dominik Maierhofer"
 description: "Dominik Maierhofer, Graz University of Technology, Austria. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 7 by activity, 171 by citations; Europe rank 1 by activity, 63 by citations). 26 publications, h-index 8, 344 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/"
 layout: "researcher"
+pathway: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Abbas Abdullah Ajlan"
 description: "Abbas Abdullah Ajlan, Taiz University, YE. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 7710 by activity, 47 by citations). 4 publications, h-index 2, 592 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/abbas-abdullah-ajlan-a5070433/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

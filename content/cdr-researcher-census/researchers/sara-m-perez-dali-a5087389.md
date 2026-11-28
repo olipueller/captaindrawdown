@@ -1,9 +1,10 @@
 ---
 title: "Sara M. Pérez-Dalí"
 description: "Sara M. Pérez-Dalí, Instituto de Recursos Naturales y Agrobiología de Sevilla, Spain. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 44 by activity, 634 by citations). 27 publications, h-index 4, 44 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/sara-m-perez-dali-a5087389/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Carl‐Friedrich Schleussner"
 description: "Carl‐Friedrich Schleussner, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 92 by activity, 48 by citations; Europe rank 64 by activity, 36 by citations). 363 publications, h-index 61, 15,762 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/carlfriedrich-schleussner-a5033036/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

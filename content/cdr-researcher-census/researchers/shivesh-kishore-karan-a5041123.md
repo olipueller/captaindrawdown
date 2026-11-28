@@ -1,9 +1,10 @@
 ---
 title: "Shivesh Kishore Karan"
 description: "Shivesh Kishore Karan, Norwegian Institute of Bioeconomy Research, Norway. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 277 by activity, 76 by citations; Europe rank 113 by activity, 22 by citations). 39 publications, h-index 16, 797 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/shivesh-kishore-karan-a5041123/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

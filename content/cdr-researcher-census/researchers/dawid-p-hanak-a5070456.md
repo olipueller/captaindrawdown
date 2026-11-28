@@ -1,9 +1,10 @@
 ---
 title: "Dawid P. Hanak"
 description: "Dawid P. Hanak, Teesside University, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 1726 by activity, 16 by citations; Europe rank 369 by activity, 2 by citations). 95 publications, h-index 37, 4,212 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/dawid-p-hanak-a5070456/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

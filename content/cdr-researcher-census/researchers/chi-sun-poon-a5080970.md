@@ -1,9 +1,10 @@
 ---
 title: "Chi Sun Poon"
 description: "Chi Sun Poon, Hong Kong Polytechnic University, Hong Kong. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 16 by activity, 79 by citations). 923 publications, h-index 147, 74,364 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/chi-sun-poon-a5080970/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

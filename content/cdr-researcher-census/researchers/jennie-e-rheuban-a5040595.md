@@ -1,9 +1,10 @@
 ---
 title: "Jennie E. Rheuban"
 description: "Jennie E. Rheuban, Woods Hole Oceanographic Institution, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 51 by activity, 480 by citations). 61 publications, h-index 17, 1,180 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/jennie-e-rheuban-a5040595/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

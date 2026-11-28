@@ -1,9 +1,10 @@
 ---
 title: "Jennifer Howard"
 description: "Jennifer Howard, Conservation International, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 866 by activity, 40 by citations). 44 publications, h-index 21, 3,401 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/jennifer-howard-a5029102/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Annette Cowie"
 description: "Annette Cowie, University of New England, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 86 by activity, 3 by citations). 285 publications, h-index 69, 23,571 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/annette-cowie-a5018651/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

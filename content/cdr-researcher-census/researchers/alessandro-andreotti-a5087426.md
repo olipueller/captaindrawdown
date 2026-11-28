@@ -1,9 +1,10 @@
 ---
 title: "Alessandro Andreotti"
 description: "Alessandro Andreotti, Istituto Superiore per la Protezione e la Ricerca Ambientale, Italy. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1877 by activity, 71 by citations; Europe rank 370 by activity, 25 by citations). 51 publications, h-index 12, 509 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/alessandro-andreotti-a5087426/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

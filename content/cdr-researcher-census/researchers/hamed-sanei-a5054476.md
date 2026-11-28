@@ -1,9 +1,10 @@
 ---
 title: "Hamed Sanei"
 description: "Hamed Sanei, Aarhus University, Denmark. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 3 by activity, 88 by citations; Europe rank 2 by activity, 27 by citations). 316 publications, h-index 50, 8,297 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/hamed-sanei-a5054476/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Jorge A. R. Navarro"
 description: "Jorge A. R. Navarro, Universidad de Granada, Spain. CDR Researcher Census top lists (2026-12): DAC (Europe rank 1093 by activity, 39 by citations). 328 publications, h-index 52, 11,010 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/jorge-a-r-navarro-a5000234/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

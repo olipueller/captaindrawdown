@@ -1,9 +1,10 @@
 ---
 title: "Yoga Wienda Pratama"
 description: "Yoga Wienda Pratama, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 80 by activity, 98 by citations). 34 publications, h-index 12, 602 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/yoga-wienda-pratama-a5074877/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

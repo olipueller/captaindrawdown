@@ -1,9 +1,10 @@
 ---
 title: "Sílvia Poblador"
 description: "Sílvia Poblador, Universitat de Barcelona, Spain. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 161 by activity, 34 by citations; Europe rank 86 by activity, 25 by citations). 66 publications, h-index 14, 857 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/silvia-poblador-a5084556/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

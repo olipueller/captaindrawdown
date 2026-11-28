@@ -1,9 +1,10 @@
 ---
 title: "Haifeng Liu"
 description: "Haifeng Liu, Tianjin University, China. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 40 by activity, 120 by citations). 547 publications, h-index 68, 16,774 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/haifeng-liu-a5100325/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

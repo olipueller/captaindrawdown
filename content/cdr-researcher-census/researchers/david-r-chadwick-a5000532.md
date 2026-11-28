@@ -1,9 +1,10 @@
 ---
 title: "David R. Chadwick"
 description: "David R. Chadwick, Bangor University, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 46 by activity, 83 by citations; Europe rank 22 by activity, 25 by citations). 486 publications, h-index 76, 19,032 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/david-r-chadwick-a5000532/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

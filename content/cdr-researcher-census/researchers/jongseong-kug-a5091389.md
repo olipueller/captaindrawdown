@@ -1,9 +1,10 @@
 ---
 title: "Jong‐Seong Kug"
 description: "Jong‐Seong Kug, Seoul National University, South Korea. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 26 by activity, 51 by citations). 543 publications, h-index 65, 22,032 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/jongseong-kug-a5091389/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Hector Pollitt"
 description: "Hector Pollitt, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 299 by activity, 35 by citations; Europe rank 142 by activity, 26 by citations). 170 publications, h-index 36, 7,131 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/hector-pollitt-a5034117/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

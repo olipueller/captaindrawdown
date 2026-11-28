@@ -1,9 +1,10 @@
 ---
 title: "Johannes Lehmann"
 description: "Johannes Lehmann, Cornell University, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 57 by activity, 1 by citations). 1187 publications, h-index 127, 102,653 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/johannes-lehmann-a5042699/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

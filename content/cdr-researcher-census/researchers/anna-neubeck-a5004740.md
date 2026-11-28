@@ -1,9 +1,10 @@
 ---
 title: "Anna Neubeck"
 description: "Anna Neubeck, Uppsala University, Sweden. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 30 by activity, 61 by citations; Europe rank 19 by activity, 42 by citations). 117 publications, h-index 18, 1,508 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/anna-neubeck-a5004740/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

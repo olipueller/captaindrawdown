@@ -1,9 +1,10 @@
 ---
 title: "Marta Camps Arbestain"
 description: "Marta Camps Arbestain, Massey University, New Zealand. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 1412 by activity, 24 by citations). 208 publications, h-index 37, 10,302 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/marta-camps-arbestain-a5001884/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

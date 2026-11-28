@@ -1,9 +1,10 @@
 ---
 title: "Mathieu Lucquiaud"
 description: "Mathieu Lucquiaud, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 30 by activity, 228 by citations; Europe rank 22 by activity, 127 by citations). 138 publications, h-index 29, 2,383 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/mathieu-lucquiaud-a5084791/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "David Jassby"
 description: "David Jassby, University of California, Los Angeles, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 21 by activity, 9 by citations), Ocean CDR (worldwide rank 126 by activity, 62 by citations). 163 publications, h-index 50, 8,048 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/david-jassby-a5039178/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

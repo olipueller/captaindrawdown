@@ -1,9 +1,10 @@
 ---
 title: "Aaron Ferderer"
 description: "Aaron Ferderer, Institute for Marine and Antarctic Studies. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 214 by activity, 25 by citations). 19 publications, h-index 7, 383 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/aaron-ferderer-a5058513/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Éva Király"
 description: "Éva Király, University of Sopron, Hungary. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 41 by activity, 52 by citations; Europe rank 18 by activity, 21 by citations). 39 publications, h-index 9, 202 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/eva-kiraly-a5070609/"
 layout: "researcher"
+pathway: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

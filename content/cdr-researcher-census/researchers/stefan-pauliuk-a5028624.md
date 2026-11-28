@@ -1,9 +1,10 @@
 ---
 title: "Stefan Pauliuk"
 description: "Stefan Pauliuk, University of Freiburg, Germany. CDR Researcher Census top lists (2026-12): DAC (Europe rank 1484 by activity, 48 by citations). 177 publications, h-index 47, 9,381 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/stefan-pauliuk-a5028624/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

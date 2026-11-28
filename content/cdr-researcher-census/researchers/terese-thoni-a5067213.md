@@ -1,9 +1,10 @@
 ---
 title: "Terese Thoni"
 description: "Terese Thoni, Lund University, Sweden. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 424 by activity, 92 by citations). 31 publications, h-index 9, 381 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/terese-thoni-a5067213/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

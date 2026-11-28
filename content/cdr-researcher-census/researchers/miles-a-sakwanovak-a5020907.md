@@ -1,9 +1,10 @@
 ---
 title: "Miles A. Sakwa‐Novak"
 description: "Miles A. Sakwa‐Novak, Global Thermostat (United States), United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 73 by activity, 87 by citations). 36 publications, h-index 24, 2,325 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/miles-a-sakwanovak-a5020907/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "David W. Rooney"
 description: "David W. Rooney, Queen's University Belfast, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 1410 by activity, 27 by citations; Europe rank 324 by activity, 8 by citations). 354 publications, h-index 95, 36,912 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/david-w-rooney-a5103043/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

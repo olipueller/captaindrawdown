@@ -1,9 +1,10 @@
 ---
 title: "Can Wang"
 description: "Can Wang, Tsinghua University, China. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 1590 by activity, 52 by citations). 351 publications, h-index 69, 13,354 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/can-wang-a5100428/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

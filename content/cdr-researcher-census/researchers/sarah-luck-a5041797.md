@@ -1,9 +1,10 @@
 ---
 title: "Sarah Lück"
 description: "Sarah Lück, Mercator Research Institute on Global Commons and Climate Change, Germany. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 46 by activity, 67 by citations; Europe rank 34 by activity, 46 by citations). 27 publications, h-index 11, 644 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/sarah-luck-a5041797/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

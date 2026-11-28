@@ -1,9 +1,10 @@
 ---
 title: "Barbara Neumann"
 description: "Barbara Neumann, Research Institute for Sustainability at GFZ, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 40 by activity, 477 by citations; Europe rank 22 by activity, 168 by citations). 67 publications, h-index 17, 5,178 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/barbara-neumann-a5026993/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

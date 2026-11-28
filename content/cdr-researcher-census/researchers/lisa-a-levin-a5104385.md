@@ -1,9 +1,10 @@
 ---
 title: "Lisa A. Levin"
 description: "Lisa A. Levin, Scripps Institution of Oceanography, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 55 by activity, 339 by citations). 651 publications, h-index 106, 47,976 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/lisa-a-levin-a5104385/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

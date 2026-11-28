@@ -1,9 +1,10 @@
 ---
 title: "Andreas Leemann"
 description: "Andreas Leemann, Empa, Switzerland. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1868 by activity, 21 by citations; Europe rank 364 by activity, 9 by citations). 193 publications, h-index 49, 7,642 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/andreas-leemann-a5084088/"
 layout: "researcher"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

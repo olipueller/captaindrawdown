@@ -1,9 +1,10 @@
 ---
 title: "Daniel Rezo"
 description: "Daniel Rezo, RWTH Aachen University, Germany. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 32 by activity, 349 by citations; Europe rank 13 by activity, 121 by citations). 24 publications, h-index 6, 140 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/daniel-rezo-a5093964/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

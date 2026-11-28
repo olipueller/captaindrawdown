@@ -1,9 +1,10 @@
 ---
 title: "Péter Kottek"
 description: "Péter Kottek, Ministry of Agriculture, Hungary. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 302 by activity, 100 by citations; Europe rank 119 by activity, 27 by citations). 20 publications, h-index 6, 91 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/peter-kottek-a5091263/"
 layout: "researcher"
+pathway: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

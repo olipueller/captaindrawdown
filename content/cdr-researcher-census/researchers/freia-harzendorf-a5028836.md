@@ -1,9 +1,10 @@
 ---
 title: "Freia Harzendorf"
 description: "Freia Harzendorf, Forschungszentrum Jülich, Germany. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 23 by activity, 805 by citations; Europe rank 10 by activity, 238 by citations). 56 publications, h-index 7, 190 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/freia-harzendorf-a5028836/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

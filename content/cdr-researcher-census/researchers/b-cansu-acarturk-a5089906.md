@@ -1,9 +1,10 @@
 ---
 title: "B. Cansu Acarturk"
 description: "B. Cansu Acarturk, University of Colorado Boulder, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 289 by activity, 55 by citations). 13 publications, h-index 8, 199 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/b-cansu-acarturk-a5089906/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

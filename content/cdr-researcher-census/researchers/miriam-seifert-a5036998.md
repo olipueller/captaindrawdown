@@ -1,9 +1,10 @@
 ---
 title: "Miriam Seifert"
 description: "Miriam Seifert, Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 77 by activity, 773 by citations; Europe rank 40 by activity, 268 by citations). 34 publications, h-index 9, 378 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/miriam-seifert-a5036998/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

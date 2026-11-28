@@ -1,9 +1,10 @@
 ---
 title: "Saran Sohi"
 description: "Saran Sohi, University of Edinburgh, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 42 by activity, 143 by citations). 155 publications, h-index 55, 14,724 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/saran-sohi-a5082861/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

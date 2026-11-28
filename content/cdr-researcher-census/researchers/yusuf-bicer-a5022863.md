@@ -1,9 +1,10 @@
 ---
 title: "Yusuf Biçer"
 description: "Yusuf Biçer, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 100 by activity, 260 by citations). 323 publications, h-index 51, 9,889 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/yusuf-bicer-a5022863/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

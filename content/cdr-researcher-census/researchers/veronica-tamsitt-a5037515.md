@@ -1,9 +1,10 @@
 ---
 title: "Veronica Tamsitt"
 description: "Veronica Tamsitt, University of South Florida St. Petersburg, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 157 by activity, 30 by citations). 69 publications, h-index 19, 1,520 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/veronica-tamsitt-a5037515/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

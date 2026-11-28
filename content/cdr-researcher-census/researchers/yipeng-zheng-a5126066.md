@@ -1,9 +1,10 @@
 ---
 title: "Yipeng Zheng"
 description: "Yipeng Zheng, Shanxi University, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 86 by activity, 932 by citations). 2 publications, h-index 1, 3 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/yipeng-zheng-a5126066/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

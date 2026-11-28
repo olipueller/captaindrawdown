@@ -1,9 +1,10 @@
 ---
 title: "Rohini Bala Chandran"
 description: "Rohini Bala Chandran, University of Michigan, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 98 by activity, 1175 by citations). 91 publications, h-index 15, 826 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/rohini-bala-chandran-a5016393/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

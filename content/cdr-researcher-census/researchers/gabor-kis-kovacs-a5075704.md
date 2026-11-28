@@ -1,9 +1,10 @@
 ---
 title: "Gábor Kis-Kovács"
 description: "Gábor Kis-Kovács, HungaroMet Zrt, Hungary. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 299 by activity, 97 by citations; Europe rank 116 by activity, 24 by citations). 10 publications, h-index 3, 48 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/gabor-kis-kovacs-a5075704/"
 layout: "researcher"
+pathway: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

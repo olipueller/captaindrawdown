@@ -1,9 +1,10 @@
 ---
 title: "Eric Struyf"
 description: "Eric Struyf, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 187 by activity, 46 by citations; Europe rank 93 by activity, 33 by citations). 168 publications, h-index 40, 5,558 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/eric-struyf-a5029778/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

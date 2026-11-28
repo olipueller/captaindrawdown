@@ -1,9 +1,10 @@
 ---
 title: "David Dempsey"
 description: "David Dempsey, University of Canterbury, New Zealand. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 13 by activity, 557 by citations). 201 publications, h-index 23, 1,770 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/david-dempsey-a5023515/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

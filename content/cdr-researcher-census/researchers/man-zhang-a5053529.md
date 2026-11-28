@@ -1,9 +1,10 @@
 ---
 title: "Man Zhang"
 description: "Man Zhang, Research Center of Solar Power & Refrigeration, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 220 by activity, 63 by citations). 4 publications, h-index 4, 540 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/man-zhang-a5053529/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

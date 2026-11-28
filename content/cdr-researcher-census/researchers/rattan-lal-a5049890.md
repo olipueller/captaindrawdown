@@ -1,9 +1,10 @@
 ---
 title: "Rattan Lal"
 description: "Rattan Lal, The Ohio State University, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 97 by activity, 60 by citations). 1417 publications, h-index 176, 132,258 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/rattan-lal-a5049890/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

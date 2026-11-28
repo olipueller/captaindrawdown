@@ -1,9 +1,10 @@
 ---
 title: "Xavier Dupla"
 description: "Xavier Dupla, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 13 by activity, 58 by citations; Europe rank 9 by activity, 41 by citations). 23 publications, h-index 9, 365 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/xavier-dupla-a5010537/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

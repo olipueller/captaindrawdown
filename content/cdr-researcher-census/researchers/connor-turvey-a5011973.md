@@ -1,9 +1,10 @@
 ---
 title: "Connor Turvey"
 description: "Connor Turvey, University of Alberta, Canada. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 35 by activity, 78 by citations). 54 publications, h-index 16, 878 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/connor-turvey-a5011973/"
 layout: "researcher"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

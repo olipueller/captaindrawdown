@@ -1,9 +1,10 @@
 ---
 title: "Tania Timmermann"
 description: "Tania Timmermann, Andes Ag, Inc. (United States), United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 46 by activity, 352 by citations). 28 publications, h-index 16, 1,157 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/tania-timmermann-a5054841/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

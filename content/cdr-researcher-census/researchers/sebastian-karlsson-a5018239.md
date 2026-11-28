@@ -1,9 +1,10 @@
 ---
 title: "Sebastian Karlsson"
 description: "Sebastian Karlsson, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 52 by activity, 281 by citations; Europe rank 38 by activity, 154 by citations). 12 publications, h-index 5, 97 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/sebastian-karlsson-a5018239/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

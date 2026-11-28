@@ -1,9 +1,10 @@
 ---
 title: "Francesco Fantozzi"
 description: "Francesco Fantozzi, University of Perugia, Italy. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 8219 by activity, 74 by citations; Europe rank 1486 by activity, 19 by citations), BECCS (worldwide rank 92 by activity, 243 by citations). 267 publications, h-index 47, 6,744 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/francesco-fantozzi-a5081259/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

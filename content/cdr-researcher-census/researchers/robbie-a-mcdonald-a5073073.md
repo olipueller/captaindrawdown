@@ -1,9 +1,10 @@
 ---
 title: "Robbie A. McDonald"
 description: "Robbie A. McDonald, University of Exeter, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 48 by activity, 87 by citations). 264 publications, h-index 56, 10,675 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/robbie-a-mcdonald-a5073073/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

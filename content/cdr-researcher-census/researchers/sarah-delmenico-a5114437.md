@@ -1,9 +1,10 @@
 ---
 title: "Sarah Delmenico"
 description: "Sarah Delmenico, HES-SO Genève, Switzerland. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 44 by activity, 116 by citations; Europe rank 20 by activity, 31 by citations). 3 publications, h-index 1, 9 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/sarah-delmenico-a5114437/"
 layout: "researcher"
+pathway: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

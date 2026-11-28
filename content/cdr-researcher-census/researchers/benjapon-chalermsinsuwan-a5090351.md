@@ -1,9 +1,10 @@
 ---
 title: "Benjapon Chalermsinsuwan"
 description: "Benjapon Chalermsinsuwan, Chulalongkorn University, Thailand. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 63 by activity, 608 by citations). 243 publications, h-index 30, 3,495 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/benjapon-chalermsinsuwan-a5090351/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

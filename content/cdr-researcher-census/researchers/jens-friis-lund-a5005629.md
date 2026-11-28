@@ -1,9 +1,10 @@
 ---
 title: "Jens Friis Lund"
 description: "Jens Friis Lund, University of Copenhagen, Denmark. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 208 by activity, 7 by citations; Europe rank 134 by activity, 6 by citations). 179 publications, h-index 38, 4,810 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/jens-friis-lund-a5005629/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

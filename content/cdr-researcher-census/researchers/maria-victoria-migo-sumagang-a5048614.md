@@ -1,9 +1,10 @@
 ---
 title: "Maria Victoria Migo-Sumagang"
 description: "Maria Victoria Migo-Sumagang, University of the Philippines Los Baños, Philippines. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 45 by activity, 189 by citations). 52 publications, h-index 10, 517 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/maria-victoria-migo-sumagang-a5048614/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

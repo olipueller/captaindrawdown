@@ -1,9 +1,10 @@
 ---
 title: "Phil Renforth"
 description: "Phil Renforth, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 3 by activity, 2 by citations; Europe rank 2 by activity, 1 by citations), Mineralization (worldwide rank 3 by activity, 3 by citations; Europe rank 1 by activity, 1 by citations), Enhanced Weathering (worldwide rank 26 by activity, 7 by citations; Europe rank 16 by activity, 5 by citations), DAC (Europe rank 79 by activity, 34 by citations), Cross-cutting CDR (worldwide rank 77 by activity, 204 by citations). 150 publications, h-index 45, 10,655 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/phil-renforth-a5011758/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

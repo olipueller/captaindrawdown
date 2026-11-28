@@ -1,9 +1,10 @@
 ---
 title: "Stefano Caserini"
 description: "Stefano Caserini, University of Parma, Italy. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 62 by activity, 8 by citations; Europe rank 32 by activity, 5 by citations). 161 publications, h-index 23, 2,010 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/stefano-caserini-a5070147/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

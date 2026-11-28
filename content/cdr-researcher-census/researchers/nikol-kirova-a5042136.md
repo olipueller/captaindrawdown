@@ -1,9 +1,10 @@
 ---
 title: "Nikol Kirova"
 description: "Nikol Kirova, Institute for Advanced Architecture of Catalonia, Spain. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 90 by activity, 3607 by citations; Europe rank 36 by activity, 725 by citations). 10 publications, h-index 3, 11 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/nikol-kirova-a5042136/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

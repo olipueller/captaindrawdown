@@ -1,9 +1,10 @@
 ---
 title: "Souradeep Gupta"
 description: "Souradeep Gupta, Indian Institute of Science Bangalore, India. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1964 by activity, 98 by citations). 43 publications, h-index 18, 1,785 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/souradeep-gupta-a5026780/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

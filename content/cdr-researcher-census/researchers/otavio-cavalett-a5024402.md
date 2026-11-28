@@ -1,9 +1,10 @@
 ---
 title: "Otávio Cavalett"
 description: "Otávio Cavalett, Brazilian Center for Research in Energy and Materials, Brazil. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 374 by activity, 17 by citations), BECCS (worldwide rank 276 by activity, 48 by citations). 120 publications, h-index 46, 7,023 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/otavio-cavalett-a5024402/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

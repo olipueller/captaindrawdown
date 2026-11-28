@@ -1,9 +1,10 @@
 ---
 title: "Mirjam Röder"
 description: "Mirjam Röder, Aston University, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 38 by activity, 4 by citations; Europe rank 29 by activity, 3 by citations). 202 publications, h-index 27, 3,101 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/mirjam-roder-a5033669/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

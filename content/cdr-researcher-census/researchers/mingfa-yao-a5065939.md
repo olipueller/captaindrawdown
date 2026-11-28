@@ -1,9 +1,10 @@
 ---
 title: "Mingfa Yao"
 description: "Mingfa Yao, Tianjin University, China. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 87 by activity, 347 by citations). 454 publications, h-index 64, 16,003 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/mingfa-yao-a5065939/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

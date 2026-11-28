@@ -1,9 +1,10 @@
 ---
 title: "Stephen Stokreef"
 description: "Stephen Stokreef, Queen's University, Canada. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1006 by activity, 95 by citations). 3 publications, h-index 1, 91 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/stephen-stokreef-a5088588/"
 layout: "researcher"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Arianna Azzellino"
 description: "Arianna Azzellino, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 74 by activity, 415 by citations; Europe rank 38 by activity, 139 by citations). 235 publications, h-index 30, 3,254 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/arianna-azzellino-a5025068/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

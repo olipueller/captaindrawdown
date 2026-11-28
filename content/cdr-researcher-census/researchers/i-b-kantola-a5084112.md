@@ -1,9 +1,10 @@
 ---
 title: "I. B. Kantola"
 description: "I. B. Kantola, University of Illinois Urbana-Champaign, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 68 by activity, 11 by citations). 66 publications, h-index 20, 2,001 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/i-b-kantola-a5084112/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

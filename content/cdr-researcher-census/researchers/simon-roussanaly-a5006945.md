@@ -1,9 +1,10 @@
 ---
 title: "Simon Roussanaly"
 description: "Simon Roussanaly, SINTEF Energy Research, Norway. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 18 by activity, 811 by citations; Europe rank 15 by activity, 390 by citations). 156 publications, h-index 39, 5,402 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/simon-roussanaly-a5006945/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Karen Filbee‐Dexter"
 description: "Karen Filbee‐Dexter, University of Western Australia, Australia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 231 by activity, 35 by citations). 162 publications, h-index 46, 7,976 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/karen-filbeedexter-a5008910/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

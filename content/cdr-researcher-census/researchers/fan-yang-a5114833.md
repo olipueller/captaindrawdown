@@ -1,9 +1,10 @@
 ---
 title: "Fan Yang"
 description: "Fan Yang, Southwest Petroleum University, China. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 1067 by activity, 62 by citations). 25 publications, h-index 12, 664 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/fan-yang-a5114833/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

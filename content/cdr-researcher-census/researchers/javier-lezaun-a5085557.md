@@ -1,9 +1,10 @@
 ---
 title: "Javier Lezaun"
 description: "Javier Lezaun, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 60 by activity, 134 by citations; Europe rank 30 by activity, 53 by citations). 118 publications, h-index 32, 4,830 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/javier-lezaun-a5085557/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

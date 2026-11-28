@@ -1,9 +1,10 @@
 ---
 title: "Nikita Hanikel"
 description: "Nikita Hanikel, University of Washington, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 6881 by activity, 85 by citations). 68 publications, h-index 24, 10,611 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/nikita-hanikel-a5062979/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

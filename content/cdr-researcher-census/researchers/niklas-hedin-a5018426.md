@@ -1,9 +1,10 @@
 ---
 title: "Niklas Hedin"
 description: "Niklas Hedin, Stockholm University, Sweden. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 86 by activity, 1153 by citations; Europe rank 26 by activity, 296 by citations). 248 publications, h-index 49, 8,879 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/niklas-hedin-a5018426/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

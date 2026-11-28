@@ -1,9 +1,10 @@
 ---
 title: "Jens Hammes"
 description: "Jens Hammes, Carbon Drawdown Initiative, Germany. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 36 by activity, 347 by citations; Europe rank 23 by activity, 156 by citations). 3 publications, h-index 2, 10 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/jens-hammes-a5108549/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

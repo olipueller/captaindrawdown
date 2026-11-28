@@ -1,9 +1,10 @@
 ---
 title: "Ayanne de Oliveira Maciel"
 description: "Ayanne de Oliveira Maciel, Luleå University of Technology, Sweden. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 33 by activity, 144 by citations). 12 publications, h-index 5, 215 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/ayanne-de-oliveira-maciel-a5088560/"
 layout: "researcher"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

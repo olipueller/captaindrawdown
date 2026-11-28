@@ -1,9 +1,10 @@
 ---
 title: "Dariia Atamanchuk"
 description: "Dariia Atamanchuk, Dalhousie University, Canada. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 41 by activity, 265 by citations). 67 publications, h-index 14, 745 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/dariia-atamanchuk-a5022141/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

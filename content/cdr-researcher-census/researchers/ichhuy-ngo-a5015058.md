@@ -1,9 +1,10 @@
 ---
 title: "Ichhuy Ngo"
 description: "Ichhuy Ngo, China University of Mining and Technology, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 93 by activity, 1024 by citations). 47 publications, h-index 13, 507 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/ichhuy-ngo-a5015058/"
 layout: "researcher"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

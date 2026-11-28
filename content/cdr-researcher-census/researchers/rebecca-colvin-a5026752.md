@@ -1,9 +1,10 @@
 ---
 title: "Rebecca Colvin"
 description: "Rebecca Colvin, Australian National University, Australia. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 1510 by activity, 81 by citations). 67 publications, h-index 24, 2,720 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/rebecca-colvin-a5026752/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

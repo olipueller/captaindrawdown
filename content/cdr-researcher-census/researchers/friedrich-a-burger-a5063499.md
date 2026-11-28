@@ -1,9 +1,10 @@
 ---
 title: "Friedrich A. Burger"
 description: "Friedrich A. Burger, University of Bern, Switzerland. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 82 by activity, 1137 by citations; Europe rank 43 by activity, 393 by citations). 59 publications, h-index 16, 1,270 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/friedrich-a-burger-a5063499/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Henry Hausmann"
 description: "Henry Hausmann, University of Maryland, College Park, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 29 by activity, 33 by citations). 5 publications, h-index 1, 65 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/henry-hausmann-a5020125/"
 layout: "researcher"
+pathway: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

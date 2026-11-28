@@ -1,9 +1,10 @@
 ---
 title: "Haiping Yang"
 description: "Haiping Yang, State Key Laboratory of Coal Combustion, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 164 by activity, 29 by citations). 571 publications, h-index 90, 38,093 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/haiping-yang-a5024934/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

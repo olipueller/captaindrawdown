@@ -1,9 +1,10 @@
 ---
 title: "Edward Young"
 description: "Edward Young, The University of Adelaide, Australia. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 76 by activity, 181 by citations). 5 publications, h-index 1, 2 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/edward-young-a5135212/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

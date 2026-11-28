@@ -1,9 +1,10 @@
 ---
 title: "Feifei Zhu"
 description: "Feifei Zhu, Chinese Academy of Sciences, China. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 92 by activity, 304 by citations). 59 publications, h-index 24, 1,694 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/feifei-zhu-a5055232/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Jens Leifeld"
 description: "Jens Leifeld, Agroscope, Switzerland. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 18 by activity, 30 by citations; Europe rank 11 by activity, 10 by citations). 344 publications, h-index 71, 19,667 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/jens-leifeld-a5078135/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

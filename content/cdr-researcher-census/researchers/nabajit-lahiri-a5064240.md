@@ -1,9 +1,10 @@
 ---
 title: "Nabajit Lahiri"
 description: "Nabajit Lahiri, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 22 by activity, 180 by citations). 115 publications, h-index 20, 1,829 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/nabajit-lahiri-a5064240/"
 layout: "researcher"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

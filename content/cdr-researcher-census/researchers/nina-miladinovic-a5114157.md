@@ -1,9 +1,10 @@
 ---
 title: "Nina Miladinović"
 description: "Nina Miladinović, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 32 by activity, 552 by citations; Europe rank 8 by activity, 126 by citations). 10 publications, h-index 4, 33 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/nina-miladinovic-a5114157/"
 layout: "researcher"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

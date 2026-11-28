@@ -1,9 +1,10 @@
 ---
 title: "Amanda Stubbs"
 description: "Amanda Stubbs, University of Glasgow, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 7 by activity, 22 by citations; Europe rank 3 by activity, 10 by citations), Enhanced Weathering (worldwide rank 50 by activity, 115 by citations; Europe rank 31 by activity, 72 by citations). 40 publications, h-index 7, 290 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/amanda-stubbs-a5041395/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

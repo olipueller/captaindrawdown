@@ -1,9 +1,10 @@
 ---
 title: "Hyowon Seo"
 description: "Hyowon Seo, Stony Brook University, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 530 by activity, 74 by citations). 29 publications, h-index 15, 1,797 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/hyowon-seo-a5085437/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

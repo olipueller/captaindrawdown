@@ -1,9 +1,10 @@
 ---
 title: "Dilyara Karimova"
 description: "Dilyara Karimova. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 95 by activity, 6610 by citations). 3 publications, h-index n/a, 0 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/dilyara-karimova-a5139726/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

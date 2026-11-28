@@ -1,9 +1,10 @@
 ---
 title: "Serena De Marco"
 description: "Serena De Marco, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12): Ocean CDR (Europe rank 217 by activity, 45 by citations). 8 publications, h-index 5, 206 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/serena-de-marco-a5004353/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

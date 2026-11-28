@@ -1,9 +1,10 @@
 ---
 title: "Norhuda Abdul Manaf"
 description: "Norhuda Abdul Manaf, University of Technology Malaysia, Malaysia. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 76 by activity, 1341 by citations). 77 publications, h-index 15, 740 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/norhuda-abdul-manaf-a5042262/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

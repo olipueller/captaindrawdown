@@ -1,9 +1,10 @@
 ---
 title: "Shigenori Fujikawa"
 description: "Shigenori Fujikawa, Kyushu University, Japan. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 37 by activity, 141 by citations). 251 publications, h-index 32, 3,905 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/shigenori-fujikawa-a5053164/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

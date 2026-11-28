@@ -1,9 +1,10 @@
 ---
 title: "Steven J. Davis"
 description: "Steven J. Davis, Stanford University, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 188 by activity, 4 by citations), Mineralization (worldwide rank 188 by activity, 35 by citations). 388 publications, h-index 97, 46,954 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/steven-j-davis-a5021527/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

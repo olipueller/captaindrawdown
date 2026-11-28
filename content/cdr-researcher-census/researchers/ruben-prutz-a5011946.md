@@ -1,9 +1,10 @@
 ---
 title: "Ruben Prütz"
 description: "Ruben Prütz, Leibniz Association, Germany. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 33 by activity, 119 by citations; Europe rank 25 by activity, 80 by citations). 44 publications, h-index 8, 437 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/ruben-prutz-a5011946/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Alexandra A. Phillips"
 description: "Alexandra A. Phillips, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 32 by activity, 114 by citations). 32 publications, h-index 9, 318 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/alexandra-a-phillips-a5079772/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

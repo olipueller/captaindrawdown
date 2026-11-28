@@ -1,9 +1,10 @@
 ---
 title: "Emilio Borrego-Marin"
 description: "Emilio Borrego-Marin, Universidad de Granada, Spain. CDR Researcher Census top lists (2026-12): DAC (Europe rank 1092 by activity, 38 by citations). 22 publications, h-index 5, 357 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/emilio-borrego-marin-a5093417/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

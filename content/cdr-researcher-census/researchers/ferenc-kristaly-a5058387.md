@@ -1,9 +1,10 @@
 ---
 title: "Ferenc Kristály"
 description: "Ferenc Kristály, University of Miskolc, Hungary. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1873 by activity, 67 by citations; Europe rank 366 by activity, 21 by citations). 150 publications, h-index 22, 2,014 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/ferenc-kristaly-a5058387/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

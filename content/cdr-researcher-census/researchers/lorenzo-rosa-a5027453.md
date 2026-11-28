@@ -1,9 +1,10 @@
 ---
 title: "Lorenzo Rosa"
 description: "Lorenzo Rosa, Carnegie Institution for Science, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 164 by activity, 2 by citations), Cross-cutting CDR (worldwide rank 2229 by activity, 22 by citations), Mineralization (worldwide rank 1878 by activity, 72 by citations). 185 publications, h-index 41, 9,161 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/lorenzo-rosa-a5027453/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

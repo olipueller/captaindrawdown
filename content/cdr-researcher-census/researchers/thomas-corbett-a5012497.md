@@ -1,9 +1,10 @@
 ---
 title: "Thomas Corbett"
 description: "Thomas Corbett, Uppsala University, Sweden. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 66 by activity, 266 by citations; Europe rank 43 by activity, 127 by citations). 17 publications, h-index 5, 80 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/thomas-corbett-a5012497/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

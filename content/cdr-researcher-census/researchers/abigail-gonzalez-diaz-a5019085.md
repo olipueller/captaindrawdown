@@ -1,9 +1,10 @@
 ---
 title: "Abigail González-Díaz"
 description: "Abigail González-Díaz, El Colegio de Puebla, A.C., Mexico. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 1923 by activity, 88 by citations). 33 publications, h-index 15, 1,247 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/abigail-gonzalez-diaz-a5019085/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

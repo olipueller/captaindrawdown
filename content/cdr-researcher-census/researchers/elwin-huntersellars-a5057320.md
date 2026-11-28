@@ -1,9 +1,10 @@
 ---
 title: "Elwin Hunter‐Sellars"
 description: "Elwin Hunter‐Sellars, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 50 by activity, 453 by citations). 29 publications, h-index 14, 786 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/elwin-huntersellars-a5057320/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

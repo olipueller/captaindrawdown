@@ -1,9 +1,10 @@
 ---
 title: "Rosalind E. M. Rickaby"
 description: "Rosalind E. M. Rickaby, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): Ocean CDR (Europe rank 225 by activity, 47 by citations). 329 publications, h-index 57, 11,686 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/rosalind-e-m-rickaby-a5082449/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Daniel C.W. Tsang"
 description: "Daniel C.W. Tsang, Hong Kong University of Science and Technology, Hong Kong. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 2 by activity, 15 by citations). 913 publications, h-index 162, 90,120 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

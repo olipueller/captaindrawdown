@@ -1,9 +1,10 @@
 ---
 title: "Masood S. Alivand"
 description: "Masood S. Alivand, The University of Melbourne, Australia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 53 by activity, 263 by citations). 54 publications, h-index 26, 2,006 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/masood-s-alivand-a5010731/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

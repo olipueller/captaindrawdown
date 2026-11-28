@@ -1,9 +1,10 @@
 ---
 title: "Arka Rudra"
 description: "Arka Rudra, Aarhus University, Denmark. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 22 by activity, 176 by citations; Europe rank 14 by activity, 42 by citations). 68 publications, h-index 16, 945 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/arka-rudra-a5091328/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

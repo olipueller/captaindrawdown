@@ -1,9 +1,10 @@
 ---
 title: "Eelco J. Rohling"
 description: "Eelco J. Rohling, Universiteit Utrecht, Netherlands. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 288 by activity, 47 by citations). 597 publications, h-index 91, 32,709 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/eelco-j-rohling-a5076761/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

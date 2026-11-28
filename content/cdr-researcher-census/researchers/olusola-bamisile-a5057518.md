@@ -1,9 +1,10 @@
 ---
 title: "Olusola Bamisile"
 description: "Olusola Bamisile, Chengdu University of Technology, China. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 82 by activity, 82 by citations). 211 publications, h-index 46, 5,850 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/olusola-bamisile-a5057518/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

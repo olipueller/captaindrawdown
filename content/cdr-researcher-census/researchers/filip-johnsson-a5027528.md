@@ -1,9 +1,10 @@
 ---
 title: "Filip Johnsson"
 description: "Filip Johnsson, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 12 by activity, 20 by citations; Europe rank 10 by activity, 12 by citations). 578 publications, h-index 74, 18,436 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/filip-johnsson-a5027528/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Fengming Xi"
 description: "Fengming Xi, Institute of Applied Ecology, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 58 by activity, 127 by citations). 80 publications, h-index 27, 5,767 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/fengming-xi-a5031813/"
 layout: "researcher"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

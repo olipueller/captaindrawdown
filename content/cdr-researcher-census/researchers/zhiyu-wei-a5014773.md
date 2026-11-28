@@ -1,9 +1,10 @@
 ---
 title: "Zhiyu Wei"
 description: "Zhiyu Wei, China-EU Institute for Clean and Renewable Energy, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 8223 by activity, 78 by citations). 3 publications, h-index 3, 481 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/zhiyu-wei-a5014773/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

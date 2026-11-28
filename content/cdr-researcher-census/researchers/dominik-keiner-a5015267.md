@@ -1,9 +1,10 @@
 ---
 title: "Dominik Keiner"
 description: "Dominik Keiner, Lappeenranta-Lahti University of Technology, Finland. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 47 by activity, 79 by citations). 52 publications, h-index 20, 1,989 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/dominik-keiner-a5015267/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

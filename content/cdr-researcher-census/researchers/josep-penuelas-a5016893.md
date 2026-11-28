@@ -1,9 +1,10 @@
 ---
 title: "Josep Peñuelas"
 description: "Josep Peñuelas, Consejo Superior de Investigaciones Científicas, Spain. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 251 by activity, 18 by citations; Europe rank 131 by activity, 13 by citations), BECCS (worldwide rank 370 by activity, 31 by citations; Europe rank 204 by activity, 17 by citations), Biochar (worldwide rank 49 by activity, 152 by citations; Europe rank 24 by activity, 38 by citations). 2563 publications, h-index 196, 169,515 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/josep-penuelas-a5016893/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

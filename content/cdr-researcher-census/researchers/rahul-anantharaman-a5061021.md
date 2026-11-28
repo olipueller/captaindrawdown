@@ -1,9 +1,10 @@
 ---
 title: "Rahul Anantharaman"
 description: "Rahul Anantharaman, SINTEF Energy Research, Norway. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 45 by activity, 866 by citations; Europe rank 32 by activity, 415 by citations). 166 publications, h-index 36, 4,734 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/rahul-anantharaman-a5061021/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

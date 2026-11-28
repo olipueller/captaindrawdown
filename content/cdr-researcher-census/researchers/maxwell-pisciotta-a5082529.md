@@ -1,9 +1,10 @@
 ---
 title: "Maxwell Pisciotta"
 description: "Maxwell Pisciotta, University of Pennsylvania, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 299 by activity, 13 by citations). 22 publications, h-index 8, 1,268 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/maxwell-pisciotta-a5082529/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

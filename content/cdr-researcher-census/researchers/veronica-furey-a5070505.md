@@ -1,9 +1,10 @@
 ---
 title: "Veronica Furey"
 description: "Veronica Furey, InPlanet, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1018 by activity, 64 by citations; Europe rank 194 by activity, 19 by citations). 3 publications, h-index 3, 114 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/veronica-furey-a5070505/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

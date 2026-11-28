@@ -1,9 +1,10 @@
 ---
 title: "Weihong Yang"
 description: "Weihong Yang, KTH Royal Institute of Technology, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 262 by activity, 76 by citations; Europe rank 152 by activity, 43 by citations). 328 publications, h-index 59, 11,354 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/weihong-yang-a5052836/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Katie Chong"
 description: "Katie Chong, Aston University, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 486 by activity, 10 by citations; Europe rank 259 by activity, 9 by citations). 93 publications, h-index 17, 1,317 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/katie-chong-a5068103/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Kwon Rausis"
 description: "Kwon Rausis, Trent University, Canada. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 13 by activity, 34 by citations). 27 publications, h-index 9, 431 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/kwon-rausis-a5026373/"
 layout: "researcher"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

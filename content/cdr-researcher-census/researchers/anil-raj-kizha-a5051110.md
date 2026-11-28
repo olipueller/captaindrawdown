@@ -1,9 +1,10 @@
 ---
 title: "Anil Raj Kizha"
 description: "Anil Raj Kizha, University of Maine, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 359 by activity, 63 by citations). 39 publications, h-index 19, 816 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/anil-raj-kizha-a5051110/"
 layout: "researcher"
+pathway: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

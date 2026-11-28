@@ -1,9 +1,10 @@
 ---
 title: "Harry William Deckman"
 description: "Harry William Deckman, University of California, Berkeley, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 356 by activity, 54 by citations). 106 publications, h-index 33, 5,553 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/harry-william-deckman-a5113995/"
 layout: "researcher"
+pathway: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

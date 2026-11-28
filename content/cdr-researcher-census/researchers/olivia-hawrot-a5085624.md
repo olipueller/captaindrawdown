@@ -1,9 +1,10 @@
 ---
 title: "Olivia Hawrot"
 description: "Olivia Hawrot, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 126 by activity, 42 by citations; Europe rank 25 by activity, 16 by citations), Ocean CDR (worldwide rank 572 by activity, 41 by citations; Europe rank 224 by activity, 20 by citations), DAC (Europe rank 109 by activity, 36 by citations). 11 publications, h-index 7, 540 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/olivia-hawrot-a5085624/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

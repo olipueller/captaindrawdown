@@ -1,9 +1,10 @@
 ---
 title: "Åke Nordberg"
 description: "Åke Nordberg, Swedish University of Agricultural Sciences, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 79 by activity, 1412 by citations). 110 publications, h-index 31, 2,830 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/ake-nordberg-a5086900/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

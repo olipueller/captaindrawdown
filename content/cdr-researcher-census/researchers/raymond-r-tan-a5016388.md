@@ -1,9 +1,10 @@
 ---
 title: "Raymond R. Tan"
 description: "Raymond R. Tan, De La Salle University, Philippines. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 38 by activity, 95 by citations), Biochar (worldwide rank 68 by activity, 933 by citations), Enhanced Weathering (worldwide rank 72 by activity, 127 by citations). 642 publications, h-index 68, 19,771 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/raymond-r-tan-a5016388/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

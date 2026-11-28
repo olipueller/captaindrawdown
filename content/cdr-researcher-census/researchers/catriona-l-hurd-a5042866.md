@@ -1,9 +1,10 @@
 ---
 title: "Catriona L. Hurd"
 description: "Catriona L. Hurd, University of Tasmania, Australia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 153 by activity, 13 by citations). 255 publications, h-index 65, 14,315 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/catriona-l-hurd-a5042866/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Ben Groom"
 description: "Ben Groom, University of Exeter, United Kingdom. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 88 by activity, 783 by citations). 160 publications, h-index 33, 4,286 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/ben-groom-a5005991/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

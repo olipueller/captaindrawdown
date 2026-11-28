@@ -1,9 +1,10 @@
 ---
 title: "Frank Winnefeld"
 description: "Frank Winnefeld, Empa, Switzerland. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1000 by activity, 17 by citations; Europe rank 189 by activity, 8 by citations). 260 publications, h-index 77, 25,592 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/frank-winnefeld-a5014761/"
 layout: "researcher"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

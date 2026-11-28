@@ -1,9 +1,10 @@
 ---
 title: "Erwin Reisner"
 description: "Erwin Reisner, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (Europe rank 97 by activity, 43 by citations). 615 publications, h-index 103, 33,750 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/erwin-reisner-a5026491/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

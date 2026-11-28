@@ -1,9 +1,10 @@
 ---
 title: "Kamil Niesporek"
 description: "Kamil Niesporek, Silesian University of Technology, Poland. CDR Researcher Census top lists (2026-12): DAC (Europe rank 42 by activity, 245 by citations). 29 publications, h-index 7, 259 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/kamil-niesporek-a5093792/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

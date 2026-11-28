@@ -1,9 +1,10 @@
 ---
 title: "Avishek Goel"
 description: "Avishek Goel, Tampere University, Finland. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2105 by activity, 66 by citations; Europe rank 844 by activity, 37 by citations). 12 publications, h-index 6, 387 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/avishek-goel-a5019326/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

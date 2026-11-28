@@ -1,9 +1,10 @@
 ---
 title: "Judith Hauck"
 description: "Judith Hauck, Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 53 by activity, 177 by citations; Europe rank 27 by activity, 70 by citations). 256 publications, h-index 46, 23,369 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/judith-hauck-a5068651/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

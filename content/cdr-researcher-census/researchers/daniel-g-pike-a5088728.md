@@ -1,9 +1,10 @@
 ---
 title: "Daniel G. Pike"
 description: "Daniel G. Pike, NAMMCO – North Atlantic Marine Mammal Commission, Norway. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1013 by activity, 59 by citations; Europe rank 193 by activity, 18 by citations). 32 publications, h-index 14, 607 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/daniel-g-pike-a5088728/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

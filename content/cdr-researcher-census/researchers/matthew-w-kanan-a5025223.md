@@ -1,9 +1,10 @@
 ---
 title: "Matthew W. Kanan"
 description: "Matthew W. Kanan, Stanford University, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 62 by activity, 122 by citations). 105 publications, h-index 38, 20,923 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/matthew-w-kanan-a5025223/"
 layout: "researcher"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

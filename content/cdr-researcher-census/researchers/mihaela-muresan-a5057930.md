@@ -1,9 +1,10 @@
 ---
 title: "Mihaela Mureșan"
 description: "Mihaela Mureșan, GeoEcoMar, Romania. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 60 by activity, 149 by citations; Europe rank 33 by activity, 54 by citations). 47 publications, h-index 10, 1,671 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/mihaela-muresan-a5057930/"
 layout: "researcher"
+pathway: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

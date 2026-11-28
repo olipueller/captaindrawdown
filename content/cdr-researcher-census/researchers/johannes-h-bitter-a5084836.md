@@ -1,9 +1,10 @@
 ---
 title: "Johannes H. Bitter"
 description: "Johannes H. Bitter, Wageningen University & Research, Netherlands. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 34 by activity, 606 by citations; Europe rank 14 by activity, 180 by citations). 457 publications, h-index 66, 17,933 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/johannes-h-bitter-a5084836/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

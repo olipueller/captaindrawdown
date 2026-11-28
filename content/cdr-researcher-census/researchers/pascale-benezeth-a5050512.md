@@ -1,9 +1,10 @@
 ---
 title: "Pascale Bénézeth"
 description: "Pascale Bénézeth, Centre National de la Recherche Scientifique, France. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 43 by activity, 224 by citations). 164 publications, h-index 44, 5,247 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/pascale-benezeth-a5050512/"
 layout: "researcher"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

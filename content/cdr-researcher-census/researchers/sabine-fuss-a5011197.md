@@ -1,9 +1,10 @@
 ---
 title: "Sabine Fuss"
 description: "Sabine Fuss, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 5 by activity, 17 by citations; Europe rank 4 by activity, 15 by citations). 271 publications, h-index 51, 21,982 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/sabine-fuss-a5011197/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

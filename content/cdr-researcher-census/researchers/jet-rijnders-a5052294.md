@@ -1,9 +1,10 @@
 ---
 title: "Jet Rijnders"
 description: "Jet Rijnders, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 18 by activity, 37 by citations; Europe rank 11 by activity, 28 by citations). 34 publications, h-index 10, 451 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/jet-rijnders-a5052294/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

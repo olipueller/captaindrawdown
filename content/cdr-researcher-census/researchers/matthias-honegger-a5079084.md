@@ -1,9 +1,10 @@
 ---
 title: "Matthias Honegger"
 description: "Matthias Honegger, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 67 by activity, 19 by citations; Europe rank 46 by activity, 16 by citations). 82 publications, h-index 16, 1,121 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/matthias-honegger-a5079084/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

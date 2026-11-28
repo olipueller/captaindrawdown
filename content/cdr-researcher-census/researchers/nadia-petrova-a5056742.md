@@ -1,9 +1,10 @@
 ---
 title: "Nadia Petrova"
 description: "Nadia Petrova, Bulgarian Academy of Sciences, Bulgaria. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 50 by activity, 43 by citations). 95 publications, h-index 15, 971 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/nadia-petrova-a5056742/"
 layout: "researcher"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

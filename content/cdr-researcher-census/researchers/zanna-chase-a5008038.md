@@ -1,9 +1,10 @@
 ---
 title: "﻿Zanna Chase"
 description: "﻿Zanna Chase, University of Tasmania, Australia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 434 by activity, 60 by citations). 215 publications, h-index 42, 5,584 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/zanna-chase-a5008038/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

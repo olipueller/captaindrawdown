@@ -1,9 +1,10 @@
 ---
 title: "Harry Smith"
 description: "Harry Smith, University of East Anglia, United Kingdom. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 117 by activity, 56 by citations; Europe rank 84 by activity, 38 by citations). 14 publications, h-index 4, 277 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/harry-smith-a5074711/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

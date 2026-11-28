@@ -1,9 +1,10 @@
 ---
 title: "Chunfei Wu"
 description: "Chunfei Wu, Queen's University Belfast, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 1386 by activity, 35 by citations). 285 publications, h-index 80, 20,508 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/chunfei-wu-a5032589/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

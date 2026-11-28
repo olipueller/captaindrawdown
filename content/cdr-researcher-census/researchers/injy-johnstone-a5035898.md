@@ -1,9 +1,10 @@
 ---
 title: "Injy Johnstone"
 description: "Injy Johnstone, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 39 by activity, 240 by citations; Europe rank 29 by activity, 152 by citations). 37 publications, h-index 9, 442 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/injy-johnstone-a5035898/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

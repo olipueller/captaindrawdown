@@ -1,9 +1,10 @@
 ---
 title: "Friedemann Gruner"
 description: "Friedemann Gruner, University of Potsdam, Germany. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 43 by activity, 344 by citations; Europe rank 32 by activity, 177 by citations). 16 publications, h-index 5, 70 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/friedemann-gruner-a5075025/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

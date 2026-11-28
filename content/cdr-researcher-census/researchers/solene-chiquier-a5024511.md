@@ -1,9 +1,10 @@
 ---
 title: "Solène Chiquier"
 description: "Solène Chiquier, Massachusetts Institute of Technology, United States. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 84 by activity, 74 by citations). 17 publications, h-index 6, 352 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/solene-chiquier-a5024511/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

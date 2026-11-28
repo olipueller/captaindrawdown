@@ -1,9 +1,10 @@
 ---
 title: "Ottmar Edenhofer"
 description: "Ottmar Edenhofer, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 8 by activity, 37 by citations; Europe rank 7 by activity, 29 by citations). 620 publications, h-index 81, 31,943 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/ottmar-edenhofer-a5056597/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

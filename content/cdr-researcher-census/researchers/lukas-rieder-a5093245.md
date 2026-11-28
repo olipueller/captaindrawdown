@@ -1,9 +1,10 @@
 ---
 title: "Lukas Rieder"
 description: "Lukas Rieder, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 42 by activity, 193 by citations; Europe rank 26 by activity, 101 by citations). 19 publications, h-index 5, 80 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/lukas-rieder-a5093245/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

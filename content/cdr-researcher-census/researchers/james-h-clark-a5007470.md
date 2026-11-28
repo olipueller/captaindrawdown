@@ -1,9 +1,10 @@
 ---
 title: "James H. Clark"
 description: "James H. Clark, University of York, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 1586 by activity, 40 by citations; Europe rank 660 by activity, 21 by citations). 974 publications, h-index 108, 48,821 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/james-h-clark-a5007470/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Mark E. Hodson"
 description: "Mark E. Hodson, University of York, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 2015 by activity, 81 by citations). 278 publications, h-index 54, 10,732 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/mark-e-hodson-a5023190/"
 layout: "researcher"
+pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

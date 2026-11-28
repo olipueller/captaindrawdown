@@ -1,9 +1,10 @@
 ---
 title: "Daniela Basso"
 description: "Daniela Basso, University of Milano-Bicocca, Italy. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 17 by activity, 144 by citations; Europe rank 9 by activity, 59 by citations). 350 publications, h-index 32, 3,677 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/daniela-basso-a5026560/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

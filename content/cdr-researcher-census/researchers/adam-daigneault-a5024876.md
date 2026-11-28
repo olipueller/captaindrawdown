@@ -1,9 +1,10 @@
 ---
 title: "Adam Daigneault"
 description: "Adam Daigneault, University of Maine, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 358 by activity, 62 by citations). 148 publications, h-index 29, 3,136 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/adam-daigneault-a5024876/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

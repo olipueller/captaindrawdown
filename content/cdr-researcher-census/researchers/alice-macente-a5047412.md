@@ -1,9 +1,10 @@
 ---
 title: "Alice Macente"
 description: "Alice Macente, University of Leeds, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 190 by activity, 37 by citations). 45 publications, h-index 10, 562 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/alice-macente-a5047412/"
 layout: "researcher"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

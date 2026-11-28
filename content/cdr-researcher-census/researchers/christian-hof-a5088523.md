@@ -1,9 +1,10 @@
 ---
 title: "Christian Hof"
 description: "Christian Hof, University of Würzburg, Germany. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2368 by activity, 97 by citations). 116 publications, h-index 41, 8,754 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/christian-hof-a5088523/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

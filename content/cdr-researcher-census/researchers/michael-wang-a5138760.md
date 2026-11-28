@@ -1,9 +1,10 @@
 ---
 title: "Michael Wang"
 description: "Michael Wang. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 192 by activity, 80 by citations). 1 publications, h-index 1, 17 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/michael-wang-a5138760/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

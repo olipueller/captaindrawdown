@@ -1,9 +1,10 @@
 ---
 title: "Simon Harvey"
 description: "Simon Harvey, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 9 by activity, 127 by citations; Europe rank 7 by activity, 78 by citations). 218 publications, h-index 32, 2,913 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/simon-harvey-a5109635/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

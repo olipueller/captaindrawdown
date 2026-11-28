@@ -1,9 +1,10 @@
 ---
 title: "Romain Sacchi"
 description: "Romain Sacchi, Paul Scherrer Institute, Switzerland. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 387 by activity, 50 by citations). 300 publications, h-index 28, 3,994 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/romain-sacchi-a5027573/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

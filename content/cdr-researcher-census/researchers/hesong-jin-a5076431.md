@@ -1,9 +1,10 @@
 ---
 title: "Hesong Jin"
 description: "Hesong Jin, The University of Melbourne, Australia. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 206 by activity, 30 by citations). 86 publications, h-index 36, 2,999 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/hesong-jin-a5076431/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

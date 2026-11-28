@@ -1,9 +1,10 @@
 ---
 title: "Yuwei Weng"
 description: "Yuwei Weng, Tsinghua University, China. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 1591 by activity, 53 by citations). 9 publications, h-index 7, 546 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/yuwei-weng-a5044770/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Dong‐Yeun Koh"
 description: "Dong‐Yeun Koh, Korea Advanced Institute of Science and Technology, South Korea. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 20 by activity, 424 by citations). 136 publications, h-index 33, 3,544 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/dongyeun-koh-a5082658/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

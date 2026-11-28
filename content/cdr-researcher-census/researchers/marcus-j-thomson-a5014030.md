@@ -1,9 +1,10 @@
 ---
 title: "Marcus J. Thomson"
 description: "Marcus J. Thomson, Sequoia Climate Foundation, United States. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 2231 by activity, 83 by citations). 18 publications, h-index 8, 357 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/marcus-j-thomson-a5014030/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

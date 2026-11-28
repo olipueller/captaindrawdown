@@ -1,9 +1,10 @@
 ---
 title: "Klaus Butterbach‐Bahl"
 description: "Klaus Butterbach‐Bahl, Aarhus University, Denmark. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 122 by activity, 31 by citations). 799 publications, h-index 102, 42,279 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/klaus-butterbachbahl-a5011061/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

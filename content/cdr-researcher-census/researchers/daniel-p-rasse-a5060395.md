@@ -1,9 +1,10 @@
 ---
 title: "Daniel P. Rasse"
 description: "Daniel P. Rasse, Norwegian Institute of Bioeconomy Research, Norway. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 371 by activity, 14 by citations; Europe rank 144 by activity, 8 by citations), Biochar (worldwide rank 20 by activity, 254 by citations; Europe rank 13 by activity, 56 by citations). 173 publications, h-index 44, 14,947 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/daniel-p-rasse-a5060395/"
 layout: "researcher"
+pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

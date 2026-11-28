@@ -1,9 +1,10 @@
 ---
 title: "Kate Scardifield"
 description: "Kate Scardifield, University of Technology Sydney, Australia. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 325 by activity, 67 by citations). 10 publications, h-index 2, 38 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:55+00:00
 url: "/cdr-researcher-census/researchers/kate-scardifield-a5081874/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Tom Van Gerven"
 description: "Tom Van Gerven, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 33 by activity, 553 by citations; Europe rank 9 by activity, 127 by citations). 470 publications, h-index 70, 20,063 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/tom-van-gerven-a5030147/"
 layout: "researcher"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

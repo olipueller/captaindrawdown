@@ -1,9 +1,10 @@
 ---
 title: "William F. Lamb"
 description: "William F. Lamb, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 6 by activity, 14 by citations; Europe rank 5 by activity, 12 by citations). 107 publications, h-index 43, 14,577 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/william-f-lamb-a5002742/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Bill Hare"
 description: "Bill Hare, Murdoch University, Australia. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 1154 by activity, 76 by citations). 124 publications, h-index 38, 11,621 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/bill-hare-a5009552/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

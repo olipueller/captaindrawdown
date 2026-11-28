@@ -1,9 +1,10 @@
 ---
 title: "Keywan Riahi"
 description: "Keywan Riahi, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 27 by activity, 12 by citations; Europe rank 20 by activity, 11 by citations). 642 publications, h-index 120, 103,690 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/keywan-riahi-a5035238/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

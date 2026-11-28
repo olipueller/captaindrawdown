@@ -1,9 +1,10 @@
 ---
 title: "Ralf Peters"
 description: "Ralf Peters, Forschungszentrum Jülich, Germany. CDR Researcher Census top lists (2026-12): DAC (Europe rank 50 by activity, 574 by citations). 263 publications, h-index 36, 4,452 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/ralf-peters-a5047193/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

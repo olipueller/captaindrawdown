@@ -1,9 +1,10 @@
 ---
 title: "Jim W. Hall"
 description: "Jim W. Hall, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 404 by activity, 72 by citations; Europe rank 226 by activity, 50 by citations). 790 publications, h-index 90, 36,572 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:06+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/jim-w-hall-a5071289/"
 layout: "researcher"
+pathway: "Cross-cutting CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

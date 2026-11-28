@@ -1,9 +1,10 @@
 ---
 title: "Magnus Rydén"
 description: "Magnus Rydén, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 53 by activity, 260 by citations; Europe rank 39 by activity, 142 by citations). 147 publications, h-index 46, 6,394 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/magnus-ryden-a5041687/"
 layout: "researcher"
+pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

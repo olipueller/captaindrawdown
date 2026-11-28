@@ -1,9 +1,10 @@
 ---
 title: "Gang Kevin Li"
 description: "Gang Kevin Li, The University of Melbourne, Australia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 49 by activity, 293 by citations). 148 publications, h-index 36, 4,357 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/gang-kevin-li-a5055340/"
 layout: "researcher"
+pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
 ---

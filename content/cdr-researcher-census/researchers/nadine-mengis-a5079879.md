@@ -1,9 +1,10 @@
 ---
 title: "Nadine Mengis"
 description: "Nadine Mengis, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 29 by activity, 92 by citations; Europe rank 16 by activity, 39 by citations), Cross-cutting CDR (worldwide rank 35 by activity, 113 by citations; Europe rank 27 by activity, 74 by citations). 141 publications, h-index 25, 2,009 citations (OpenAlex, all fields)."
-date: 2026-11-28T13:45:07+00:00
+date: 2026-11-28T16:39:54+00:00
 url: "/cdr-researcher-census/researchers/nadine-mengis-a5079879/"
 layout: "researcher"
+pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
