@@ -16,13 +16,13 @@ sitemap:
 
 ## What This Page Shows
 
-This atlas maps the co-authorship network of the **25,050 researchers** in my CDR Researcher Census (public scope: DAC, BECCS, enhanced weathering, ocean CDR, biochar and cross-cutting CDR papers since 2021), built from OpenAlex. The 88,459 co-authorship links show who publishes with whom across institutions and countries, and which communities bridge different carbon dioxide removal methods. Names appear only for researchers in the public top lists; everyone else is counted, not named.
+This atlas maps the co-authorship network of the **25,050 researchers** in my CDR Researcher Census (public scope: papers since 2021 on DAC, BECCS, enhanced weathering, ocean CDR, biochar, mineralization, biomass burial and cross-cutting CDR), built from OpenAlex. The 88,459 co-authorship links show who publishes with whom across institutions and countries, and which communities bridge different carbon dioxide removal methods. Names appear only for researchers in the public top lists; everyone else is counted, not named.
 
 ### How It Was Built
 
 1. **Co-authorship networks**: Every paper co-authored by CDR researchers creates a connection in the network
 2. **Louvain community detection**: Algorithmic clustering identified 74 distinct research communities that frequently publish together
-3. **Pathway classification**: Each community's dominant method was determined by OpenAlex classification + LLM filtering
+3. **Pathway of a community**: the most common pathway among its members. A researcher's pathway comes from the census, where every paper is read, title and abstract, before it counts ([method](/cdr-researcher-census/method/))
 4. **Bridge scoring**: Researchers with high network betweenness centrality — spanning multiple methods and geographies — are flagged as "bridge researchers"
 
 ### What the Data Means
@@ -39,7 +39,7 @@ This atlas maps the co-authorship network of the **25,050 researchers** in my CD
 <li>Based on co-authorship data from <strong>OpenAlex</strong>, which has known disambiguation issues</li>
 <li>Community detection is <strong>algorithmic</strong> — detected clusters are approximate, not ground truth</li>
 <li>"Bridge researcher" scores use <strong>network metrics</strong> (betweenness centrality), not editorial judgment</li>
-<li>CDR pathway assignment uses <strong>automated classification</strong> (code-based patterns + LLM filtering)</li>
+<li>CDR pathway assignment is <strong>automated</strong>: a language model reads the title and abstract of every paper</li>
 <li>Data is from the <strong>latest census snapshot</strong> — updated monthly</li>
 </ul>
 </div>

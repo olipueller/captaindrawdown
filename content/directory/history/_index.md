@@ -26,13 +26,13 @@ Three patterns in my data: DAC and mineralization have a long shoulder back to t
 
 _Note on the grey-shaded zone: the most recent ~3 years are visibly understated. Startups that registered their domains in 2024–2026 are often still too small to show up in my discovery sources, so they are not in the database yet. Do not read the recent dip as a real slowdown._
 
-## Academic attention: papers per pathway
+## Academic attention: works per pathway
 
-Yearly count of CDR-relevant papers per pathway from my [CDR Researcher Census](/cdr-researcher-census/), not from a keyword query. The census classifier tags each paper with the pathway it contributes to (keyword candidates, then a language model filter), which keeps out the thousands of agricultural biochar papers that never mention removal. Coverage starts in 2021 with the census; the current year is left out because OpenAlex indexes with a lag. Read it as where research attention goes, pathway by pathway.
+Scientific works per year that have the pathway as their subject, from my [CDR Researcher Census](/cdr-researcher-census/). Every work is read, title and abstract, before it counts ([method](/cdr-researcher-census/method/)), which keeps out the thousands of agricultural biochar papers that never mention removal. A preprint and its journal version count once, a work on two pathways counts for both. The series start in 2010 and end with the last complete year. Growth, kind of work, evidence and funders of each pathway are on [research by pathway](/cdr-researcher-census/pathways/).
 
-![Papers per pathway](/charts/history-papers-per-pathway.png)
+![Works per year by pathway since 2010](/charts/pathways/all-works-per-year.png)
 
-_The census counts six pathways (DAC, BECCS, enhanced weathering, ocean CDR, biochar, cross-cutting CDR); the company directory uses eight. Mineralization, biomass burial and enabling technology have no census tag, so the two views do not match pathway by pathway._
+_The census and the company directory share seven pathways: DAC, BECCS, enhanced weathering, ocean CDR, biochar, mineralization and biomass burial. Only the census has cross-cutting CDR (work on removal across methods). Only the directory has enabling tech (companies that serve the others)._
 
 ## Companies and staff per country
 
@@ -82,11 +82,11 @@ Read it as: where do the likely-dead companies sit by size? Micro firms going qu
 
 The charts above track companies; this section tracks people, the researchers in my [CDR Researcher Census](/cdr-researcher-census/). Each researcher is placed, year by year, above the line when they published a CDR-relevant paper that year (active) and below it when they did not (dormant, split by whether they published the year before). The top envelope is the working research workforce each year; the pool below is the accumulation of one-paper-and-gone researchers. New entrants join at the base of the active band (teal block, no incoming ribbon).
 
-**Active researchers per pathway over time.** The current-state chart on the census page is the last point of these lines. Here is the whole run, 2021 to 2025, on a log scale so growth rates compare across pathways of very different size.
+**Researchers publishing per pathway since 2010.** Everyone who is an author of a work counted for the pathway in that year. Many publish once and move on, so each point is the working community of one year and not a cumulative headcount.
 
-![Active CDR researchers per pathway, 2021–2025](/charts/census-active-by-pathway-timeseries.png)
+![Researchers publishing per year by pathway since 2010](/charts/pathways/all-researchers-per-year.png)
 
-**All pathways combined.** The active workforce roughly tripled from 2021 to 2025 while the dormant pool grew faster underneath. The current active workforce per pathway is on the [census page](/cdr-researcher-census/).
+**All pathways combined.** The active workforce roughly tripled from 2021 to 2025 while the dormant pool grew faster underneath. The current active workforce per pathway is on the [census page](/cdr-researcher-census/). The flow charts count the 18,183 researchers with a counted paper in 2021 to 2025; the census lists 25,050. Nearly all the others (6,863) published their first counted paper after 2025, in a year the charts leave out because it is not complete.
 
 ![Researcher trajectories, all pathways](/charts/census-trajectory-all.png)
 
