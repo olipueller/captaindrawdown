@@ -35,7 +35,6 @@ CPL Industries (Coal Products Limited), now part of the Invica Industries group,
 ## History
 
 - **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The…
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Hydrothermal carbonisation ([source](https://cplindustries.co.uk/))
 - **2026-11-16** — Status Moderate → Likely Dead ([source](https://cplrefractories.co.uk/about/))
 - **2026-11-16** — Classified as Biochar, side business, 🟡 Moderate ([source](https://uk.linkedin.com/company/cpl-products))

@@ -38,7 +38,6 @@ Syncraft is an Austrian high-tech company based in Schwaz, Tyrol that builds pat
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.syncraft.at/en/))
 - **2026-11-26** — News: SYNCRAFT | 13 likes | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7531658164530913280/))
@@ -68,6 +67,7 @@ Syncraft is an Austrian high-tech company based in Schwaz, Tyrol that builds pat
 - **2026-07-21** — News: #wärme #strom #pflanzenkohle #klimapositiver #syncraft #rückwärtskraftwerk #klimapositiv… ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7484982477392977920/))
 - **2026-07-08** — News: #teamsyncraft #gemeinsamen #syncraft #teamsyncraft #dienstjubiläum #10jahre | SYNCRAFT ([source](https://www.linkedin.com/feed/update/urn:li:share:7480280849477799936/))
 - **2026-06-24** — News: #biocharsummit2026 #biochar #carbonremoval #syncraft #reversepowerplant #gänserndorf #networking… ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7473362437627453440/))
+- **2026-06-24** — News: #syncraft #biochar #ebc #carbonremoval #kreislaufwirtschaft #energiewende #biokohle | SYNCRAFT ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7475467721971974144/))
 
 ---
 

@@ -38,7 +38,6 @@ Climate Action Reserve (CAR) is a Los Angeles-based environmental nonprofit carb
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.climateactionreserve.org/))
-- **2026-11-28** — Secondary pathways set to Biochar
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Registry and standard ([source](https://www.climateactionreserve.org/))
 - **2026-10-15** — Status Moderate → Active

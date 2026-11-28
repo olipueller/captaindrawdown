@@ -36,7 +36,6 @@ Dotz Nano (ASX: DTZ) is an Israeli-Australian nanomaterials and specialty chemis
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Sorbents and components ([source](https://dotz.tech/))
 - **2026-10-11** — News: Dotz Nano: From lab to commercial reality. We just signed a 2-year supply agreement with Soletair ([source](https://www.linkedin.com/company/dotznano/#post-e54861e20334))
 - **2026-09-15** — News: Scheduled to begin operations in 2028, this BECCS facility will capture, liquefy, and permanently… ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mvktgho3wc2n))

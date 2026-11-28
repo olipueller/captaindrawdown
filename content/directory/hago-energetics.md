@@ -38,7 +38,6 @@ Hago Energetics is a California-based benefit corporation (HQ Camarillo) that us
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar as a co-product ([source](https://hagoenergetics.com/))
 - **2026-10-15** — Status Likely Dead → Active ([source](https://hagoenergetics.com/about/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://hagoenergetics.com/about/))

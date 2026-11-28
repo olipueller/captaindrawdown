@@ -37,7 +37,6 @@ Renewables Plus Sdn Bhd (R+) is a Malaysian biomass gasification specialist and 
 ## History
 
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.renewablesplus.com/))
 - **2026-09-15** — Status Likely Dead → Active ([source](https://www.greenstories.org.uk/anthology-for-cop27/solutions/biochar/))
 - **2026-06-15** — Status Active → Likely Dead ([source](https://www.greenstories.org.uk/anthology-for-cop27/solutions/biochar/))

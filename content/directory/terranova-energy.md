@@ -38,7 +38,6 @@ TerraNova Energy is a Düsseldorf-based technology provider and licensor that bu
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.terranova-energy.com/))
 - **2026-08-31** — News: TerraNova Energy: TerraNovaÂ®ultra HTC plant receives Japanese JS certification ð for sewage… ([source](https://www.linkedin.com/company/terranova-energy/#post-bdce17702e6c))

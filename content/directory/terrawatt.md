@@ -36,7 +36,6 @@ TerraWatt SAS is a French technology startup (founded 2014, based in Meslay-du-M
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://terrawatt.earth/))
 - **2026-09-01** — News: Carbon Fields on Earth SL: After years of hard work, we are so proud to announce the launch of… ([source](https://www.linkedin.com/company/carbon-fields/#post-21015f8bedb3))
 - **2026-07-27** — News: TerraWatt: After years of hard work, we are so proud to announce the launch of CARBON-4-LIFE… ([source](https://www.linkedin.com/company/terrawatt-sas/#post-b6a8f9aef9ca))

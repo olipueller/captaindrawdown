@@ -46,7 +46,6 @@ Projects that carbon-credit registries list under this company's name:
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: a carbon registry lists the company
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — LinkedIn link removed: it led to the page of its parent Alcom; the size class read from it is removed with it
 - **2026-11-28** — Method set to Biochar production ([source](https://alcomcm.com))
 - **2026-11-20** — News: Alcom Carbon Markets: Fertilizers support the hands that feed the world. The next step is making... ([source](https://www.linkedin.com/company/alcom-pte-ltd/#post-0aa69f489b73))

@@ -36,7 +36,6 @@ Carbon America is a Colorado-based vertically integrated CCS developer that fina
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://www.carbonamerica.com/))
 - **2026-11-15** — Status Suspect → Active ([source](https://www.climatory.com/company/carbon-america))
 - **2026-10-15** — Status Active → Suspect ([source](https://www.climatory.com/company/carbon-america))

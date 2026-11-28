@@ -38,7 +38,6 @@ ADNOC (Abu Dhabi National Oil Company) is the UAE's state-owned oil, gas, and pe
 
 - **2026-11-28** — Status: Suspect → Active. Rests on a public mention on 2026-08-18.
 - **2026-11-28** — Pathway changed from DAC to CDR in general; Method changed from Project developer to Finance and investment; Role is now enabling ([source](https://www.oxy.com/news/news-releases/occidental-and-adnocs-xrg-agree-to-evaluate-joint-venture-to-develop-south-texas-direct-air-capture-hub/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Project developer ([source](https://www.adnoc.ae))
 - **2026-11-16** — Status Active → Suspect ([source](https://www.pravasinewsdaily.com/2026/03/08/adnoc-careers-2025-adnoc-hiring-now-view-the-latest-2025-vacancy-list-and-employee-benefits/))
 - **2026-08-18** — News: Holcim: Marking a milestone in industrial decarbonization, Holcim UAE and carbon storage innovator… ([source](https://www.linkedin.com/company/lafargeholcim/#post-25cc7b80c6d0))

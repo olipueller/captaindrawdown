@@ -38,7 +38,6 @@ Frichs Pyrolysis ApS is a Danish development company based in Horsens that build
 
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://frichs-pyrolysis.com/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://frichs-pyrolysis.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://energywatch.com/EnergyNews/Utilities/article18369276.ece))

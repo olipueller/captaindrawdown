@@ -47,7 +47,6 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to Ocean CDR
 - **2026-11-28** — Method set to Project developer ([source](https://www.deepskyclimate.com/))
 - **2026-11-26** — News: US non-profit, agri-tech company partner to scale African biochar ([source](https://www.qcintel.com/carbon/article/us-non-profit-agri-tech-company-partner-to-scale-african-biochar-78205.html))
 - **2026-11-21** — News: Isometric: 14 projects from developers certified by Isometric have been selected to supply carbon... ([source](https://www.linkedin.com/company/exponential-hq/#post-6e07c8396890))
@@ -77,6 +76,7 @@ Projects that carbon-credit registries list under this company's name:
 - **2026-09-03** — News: Deep Sky One Labeled AAA-A In Sylvera’s First-Ever Pre-Issuance DAC Rating ([source](https://carbonherald.com/deep-sky-one-labeled-aaa-a-in-sylveras-first-ever-pre-issuance-dac-rating/?utm_source=rss&utm_medium=rss&utm_campaign=deep-sky-one-labeled-aaa-a-in-sylveras-first-ever-pre-issuance-dac-rating))
 - **2026-08-31** — News: DACLAB: Exciting milestone for DACLAB . Our first carbon sequestration project is on the horizon.… ([source](https://www.linkedin.com/company/daclab-us/#post-3744a19beb75))
 - **2026-08-10** — News: Flux: Isometric has reached a major milestone—signing our 100th carbon removal supplier, Flux .… ([source](https://www.linkedin.com/company/flux-earth/#post-a3091f3c0857))
+- **2026-08-10** — News: DACworx Engineering: Coming soon to Deep Sky Alpha. Deep Sky Alpha is welcoming DACLAB and its… ([source](https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-b68bdbc18fe2))
 
 ---
 

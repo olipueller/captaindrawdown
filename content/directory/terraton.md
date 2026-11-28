@@ -45,7 +45,6 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://www.linkedin.com/company/terraton/#post-7f7eb454f249))
 - **2026-11-28** — Method set to Services and field building ([source](https://terraton.ai/))
 - **2026-11-27** — News: Offstream: Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal... ([source](https://www.linkedin.com/company/useoffstream/#post-b19f0a7b7d90))
@@ -75,6 +74,7 @@ Projects that carbon-credit registries list under this company's name:
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://terraton.ai/))
 - **2026-04-19** — Merged a duplicate entry: Terraton Industrial Inc
 - **2026-04-19** — Website address added
+- **2026-04-19** — Added to the directory
 
 ---
 

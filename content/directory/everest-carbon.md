@@ -37,7 +37,6 @@ Everest Carbon is a San Francisco- and Linz, Austria-based company that develops
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Services and field building)
 - **2026-11-28** — Pathway changed from Enabling Tech to Enhanced Weathering; Method set to Services and field building ([source](https://www.everestcarbon.com/))
 - **2026-11-07** — News: Everest Carbon: Everest Carbon is now Nordran. We built deep expertise in chemical sensing and are... ([source](https://www.linkedin.com/company/everest-carbon/#post-57026af0ac66))

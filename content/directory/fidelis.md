@@ -37,7 +37,6 @@ Fidelis New Energy, LLC is a Houston-based energy infrastructure developer focus
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://fidelisinfra.com/))
 - **2026-09-19** — News: Fidelis: Weâre thrilled to announce that AtmosClear BR, LLC has partnered with ExxonMobil for CO2 ([source](https://www.linkedin.com/company/fidelisenergy/#post-ffcff4aa994b))
 - **2026-08-15** — News: Fidelis: We’re thrilled to announce that AtmosClear BR, LLC has partnered with ExxonMobil for CO2… ([source](https://www.linkedin.com/company/fidelisenergy/#post-2a044b74c6f7))

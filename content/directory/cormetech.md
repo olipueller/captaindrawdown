@@ -38,7 +38,6 @@ CORMETECH is a North Carolina-based manufacturer of Selective Catalytic Reductio
 ## History
 
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Pathway changed from Enabling Tech to DAC; Method set to Sorbents and components ([source](https://www.cormetech.com/))
 - **2026-04-19** — Classified as Enabling Tech, side business, 🟢 Active ([source](https://www.cormetech.com/))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.cormetech.com/carbon-capture/))

@@ -34,7 +34,6 @@ company_country: "Austria"
 ## History
 
 - **2026-11-28** — Status: Likely dead → Active. Rests on a public mention on 2026-06-26.
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar as a co-product ([source](http://www.purenergy.at/))
 - **2026-10-15** — Status Active → Likely Dead ([source](https://www.wirtschaft.at/u/553028b))
 - **2026-07-15** — Status Likely Dead → Active ([source](https://www.wirtschaft.at/u/553028b))

@@ -30,7 +30,6 @@ CTRL-S (Climate Tech Rescue, License, & Scale) is an early-stage US platform fou
 ## History
 
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Website address removed: heatmap.news is not a website of the company
 - **2026-11-28** — LinkedIn link removed: it led to the page of the news site Heatmap; the size class read from it is removed with it
 - **2026-11-28** — Pathway changed from Enabling Tech to DAC; Method set to Services and field building ([source](https://heatmap.news/carbon-removal/ctrl-s-direct-air-capture))

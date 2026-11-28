@@ -38,7 +38,6 @@ Omiti Biochar is a Namibian company developing community-based biochar carbon re
 
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://omitibiochar.com/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://omitibiochar.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://omitibiochar.com/))
 - **2026-04-19** — Status Moderate → Active

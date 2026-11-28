@@ -38,7 +38,6 @@ SCW Systems is a Dutch energy-services company in Alkmaar that operates an indus
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Pathway changed from BECCS to DAC; Method changed from Biomass to hydrogen or fuels with CCS to Not disclosed ([source](https://www.scwsystems.com/))
 - **2026-11-28** — Method set to Biomass to hydrogen or fuels with CCS ([source](https://www.scwsystems.com/))
 - **2026-09-04** — News: SCW Systems: For the past years, SCW Systems has been building quietly. Now, we are ready to share… ([source](https://www.linkedin.com/company/scw-systems/#post-3347ef9aa658))

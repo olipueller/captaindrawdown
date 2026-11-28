@@ -37,7 +37,6 @@ company_country: "United States"
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Liquid solvent ([source](https://www.1pointfive.com/))
 - **2026-11-11** — News: These fast-growing energy cos. are finalists for Houston Scaleup of the Year ([source](https://energycapitalhtx.com/these-fast-growing-energy-cos-are-finalists-for-houston-scaleup-of-the-year))
 - **2026-11-03** — News: Liverpool FC ↔ 1PointFive — dac ([source](https://www.1pointfive.com/news/lfc-and-1pointfive-extend-pioneering-product-collaboration-for-fans))

@@ -37,7 +37,6 @@ InnoSepra LLC is a New Jersey-based R&D company founded by Dr. Ravi Jain that de
 ## History
 
 - **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Solid sorbent ([source](https://www.innosepra.com/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://nationalcarboncapturecenter.com/developers-direct-air-capture-technologies/))
 - **2026-04-19** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.innosepra.com/))

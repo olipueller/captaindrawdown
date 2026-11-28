@@ -34,7 +34,6 @@ Wilson Biochar, LLC is a small Oregon business led by mechanical engineer and au
 ## History
 
 - **2026-11-28** — Status: No recent evidence → Active. Rests on a post dated 2026-06 on its website.
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Services and field building ([source](https://wilsonbiochar.com))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, ecosystem, 🟢 Active ([source](https://wilsonbiochar.com/about/))

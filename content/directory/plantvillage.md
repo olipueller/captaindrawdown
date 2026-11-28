@@ -37,7 +37,6 @@ PlantVillage+ is a worker-owned cooperative spun out of Penn State's PlantVillag
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://plantvillageplus.coop/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Smallholder kiln projects ([source](https://plantvillageplus.coop/))
 - **2026-05-01** — Status Moderate → Active
 - **2026-05-01** — Status Active → Moderate

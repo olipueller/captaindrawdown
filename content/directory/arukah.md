@@ -45,7 +45,6 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://www.arukahcapital.com/))
 - **2026-10-07** — News: Foundation 1 - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/foundation-1/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.arukahcapital.com/))

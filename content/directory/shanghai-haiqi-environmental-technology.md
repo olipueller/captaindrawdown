@@ -39,7 +39,6 @@ Shanghai Haiqi Environmental Protection Technology is a Chinese biomass gasifica
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
 - **2026-11-28** — Back on the published directory, confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.haiqienvtech.com/))
 - **2026-11-28** — Taken off the published directory until confirmed: no website of its own that carries its name, no registry entry
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.haiqienvtech.com/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.haiqienvtech.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.haiqienvtech.com/))

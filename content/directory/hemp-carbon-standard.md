@@ -39,7 +39,6 @@ Hemp Carbon Standard (HCS) is a Calgary-based wholly-owned subsidiary of Hempalt
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://hempcarbonstandard.org))
 - **2026-11-28** — Method changed from Measurement and verification to Registry and standard ([source](https://hempcarbonstandard.org))
-- **2026-11-28** — Secondary pathways set to Biomass Burial, Biochar
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own; Focus…
 - **2026-11-28** — Pathway changed from Biochar to Enabling Tech; Method set to Measurement and verification ([source](https://hempcarbonstandard.org))
 - **2026-05-01** — Status Active → Moderate

@@ -41,7 +41,6 @@ Decahydron is an Irish startup developing an integrated natural hydrogen extract
 - **2026-11-28** — Status: No recent evidence → Active. Rests on a public mention on 2026-08-08.
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.decahydron.com/))
 - **2026-11-28** — Pathway changed from Mineralization to CDR in general; Method changed from In-situ mineralization to CO2 transport and storage; Role is now… ([source](https://www.decahydron.com/co2-mineralisation.html))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to In-situ mineralization ([source](https://www.decahydron.com/))
 - **2026-11-15** — Status Active → Moderate
 - **2026-08-15** — Status Moderate → Active

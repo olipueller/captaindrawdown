@@ -37,7 +37,6 @@ GECA Environnement is a Quebec City-based consulting firm specializing in biocha
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://gecaenviro.com/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Services and field building ([source](https://gecaenviro.com/))
 - **2026-08-15** — Status Moderate → Active
 - **2026-08-13** — News: GECA Environment: Stop venting the surplus pyrolysis syngas from your biochar facility — turn it… ([source](https://www.linkedin.com/company/geca-environnement/#post-84e4aab4a7c5))

@@ -36,7 +36,6 @@ BioFlux is a consultancy focused on biochar carbon removal project development. 
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Services and field building ([source](https://www.bioflux.earth/))
 - **2026-10-17** — News: #carbonremoval #carbonmarkets #enhancedrockweathering #brusselsclimateweek | Mati Carbon ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7516726775444361216/))
 - **2026-10-12** — News: EU’s Carbon Removal Push Opens New Opportunities In Emerging Markets ([source](https://carbonherald.com/eus-carbon-removal-push-opens-new-opportunities-emerging-markets/?utm_source=rss&utm_medium=rss&utm_campaign=eus-carbon-removal-push-opens-new-opportunities-emerging-markets))

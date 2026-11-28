@@ -40,7 +40,6 @@ Nordic DAC Group AB is a Swedish company (est. 2021) that markets and sells Dire
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Services and field building)
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.nordicdacgroup.com/))
 - **2026-11-28** — Method changed from Project developer to Services and field building; Role is now enabling ([source](https://www.directaircapture.com/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Focus changed from ecosystem to supplier: the company is a supplier by its method (Project developer)
 - **2026-11-28** — Method set to Project developer ([source](https://www.nordicdacgroup.com/))
 - **2026-04-19** — Status Active → Moderate

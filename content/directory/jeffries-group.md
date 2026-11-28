@@ -48,7 +48,6 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://jeffries.com.au/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://jeffries.com.au/home-gardening/jeffries-culchar/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://registry.puro.earth/projects/114352))

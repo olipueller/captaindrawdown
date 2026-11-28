@@ -37,7 +37,6 @@ CarbonPilot (now Valorize Systems) is a software platform that helps biochar and
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.valorizesystems.com))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Pathway changed from Enabling Tech to Biochar; Method set to Biochar products ([source](https://www.valorizesystems.com))
 - **2026-09-15** — Status Moderate → Active
 - **2026-08-22** — News: CarbonPilot: It's Biochar Trial Tuesday and we're excited for this one: 52% less ammonia in the… ([source](https://www.linkedin.com/company/valorizesystems/#post-33d3ebabde6c))

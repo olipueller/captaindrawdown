@@ -37,7 +37,6 @@ Cascade Climate is a philanthropically-backed US nonprofit (launched June 2023) 
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Services and field building ([source](https://cascadeclimate.org/))
 - **2026-11-07** — News: ABREFEN ITMOS | Terradot ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7524529012992397312/))
 - **2026-11-01** — News: Cascade Climate: We’re launching an open call for research funding for carbon removals and… ([source](https://www.linkedin.com/company/cascade-climate/#post-8207a4d791d9))

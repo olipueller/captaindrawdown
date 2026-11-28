@@ -36,7 +36,6 @@ Clo Carbon Cymru Ltd is a Welsh CDR startup (incorporated 2021, based in Llandei
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Smallholder kiln projects ([source](https://clocarbon.cymru/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://clocarbon.cymru/))
 - **2026-04-18** — Added to the directory ([source](https://clocarbon.cymru/))

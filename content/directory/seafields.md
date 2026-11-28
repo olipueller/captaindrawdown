@@ -38,7 +38,6 @@ Seafields is a UK-based aquaculture carbon-removal company that intercepts, farm
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Status: Likely dead → Active. Rests on a public mention on 2026-08-07.
 - **2026-11-28** — Pathway changed from Ocean CDR to Biochar; Method changed from Other to Biochar products ([source](https://www.seafields.eco))
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Other)

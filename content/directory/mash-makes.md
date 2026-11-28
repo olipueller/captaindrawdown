@@ -36,7 +36,6 @@ MASH Makes is an Indo-Danish cleantech company that operates India's first large
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://www.mashmakes.com/))
 - **2026-09-15** — News: MASH Makes: Seven seasons. One biochar application. And the crops are STILL outperforming the… ([source](https://www.linkedin.com/company/mashmakes/#post-61420ad5b7e9))
 - **2026-08-30** — News: Ground Up: ð° This week key developments in durable CDR, as Google launched a $6M R&amp;D funding ([source](https://www.linkedin.com/company/ground-up-in/#post-ad9e2d1f2f43))

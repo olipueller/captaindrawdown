@@ -36,7 +36,6 @@ Hourglass Climate is a US nonprofit that studies how safe and effective mineral-
 ## History
 
 - **2026-11-28** — Status: No recent evidence → Active. Rests on 1 open role on the cdrjobs board on 2026-11-28 and 1 more dated sign.
-- **2026-11-28** — Secondary pathways set to Enhanced Weathering
 - **2026-11-28** — Pathway changed from Enabling Tech to Ocean CDR; Method set to Services and field building ([source](https://www.hourglassclimate.org))
 - **2026-11-26** — News: Olivine-based marine carbon dioxide removal field trial shows no adverse effects on the benthic... ([source](https://cdrxiv.org/preprint/327))
 - **2026-11-25** — News: The effects of silicate mineral dissolution on seagrass functioning: Assessing olivine-based... ([source](https://cdrxiv.org/preprint/568))

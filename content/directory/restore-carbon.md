@@ -37,7 +37,6 @@ Restore Carbon is a Netherlands-based CDR startup developing a patented peatland
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://restorecarbon.eu/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biomass burial on land ([source](https://restorecarbon.eu/))
 - **2026-11-15** — Status Moderate → Active
 - **2026-10-18** — News: Weathering-derived calcium supports carbon storage in grassland soils ([source](https://doi.org/10.1038/s43247-026-04142-2))

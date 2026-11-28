@@ -36,7 +36,6 @@ Origen (Origen Power Limited) is a UK/US climate-technology company headquartere
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Mineral looping ([source](https://www.origencarbon.com/))
 - **2026-11-22** — News: Origen: Today we’re pleased to announce a $1 million award from the Colorado Energy Office... ([source](https://www.linkedin.com/company/origen-carbon-solution/#post-f09fbd91ecf1))
 - **2026-10-21** — News: Origen: We’re excited to share that Origen has been selected for Colorado’s Industrial Tax Credit… ([source](https://www.linkedin.com/company/origen-carbon-solution/#post-f1dc2c413e7f))

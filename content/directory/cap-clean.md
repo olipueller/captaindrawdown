@@ -39,7 +39,6 @@ Cap Clean Energy Corp. is a Calgary, Alberta-based clean energy development star
 ## History
 
 - **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The…
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biomass to hydrogen or fuels with CCS ([source](https://capclean.com/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://advancedbiofuelsusa.info/raven-sr-and-cap-clean-energy-to-collaborate-on-canadian-saf-and-renewable-diesel-projects/))
 - **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://capclean.com/))

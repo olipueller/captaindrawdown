@@ -39,7 +39,6 @@ Nova Pangaea Technologies is a UK cleantech company headquartered in Wilton Inte
 ## History
 
 - **2026-11-28** — Method changed from Biochar production to Biochar as a co-product ([source](https://www.novapangaea.com/technology/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://www.novapangaea.com/))
 - **2026-09-15** — Status Suspect → Active ([source](https://www.novapangaea.com/about/))
 - **2026-08-28** — News: Nova Pangaea Technologies: Nova Pangaea Technologies continues to make significant progress towards ([source](https://www.linkedin.com/company/nova-pangaea-technologies-uk-limited/#post-55ea1f06a392))

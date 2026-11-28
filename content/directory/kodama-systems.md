@@ -39,7 +39,6 @@ Kodama Systems is a Sonora, California-based forest management startup, operatin
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biomass burial on land ([source](https://kodama.ai/))
 - **2026-11-27** — News: Kodama Systems: Kodama is proud to announce our oversubscribed $7M round! This funding expands our... ([source](https://www.linkedin.com/company/kodama-systems/#post-fabc6a721a76))
 - **2026-08-07** — News: Kodama Systems: Last week at Weyerhaeuser 's Investor Day, SVP of Timberlands Travis Keatley spoke… ([source](https://www.linkedin.com/company/kodama-systems/#post-67732b839070))

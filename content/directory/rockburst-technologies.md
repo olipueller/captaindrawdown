@@ -36,7 +36,6 @@ Rockburst Technologies is a Vancouver-based cleantech startup developing CoreBur
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://www.rockburst.tech/))
 - **2026-09-07** — News: Rockburst Technologies: In a recent Rockburst Technologies webinar, CEO Oscar Malpica shared… ([source](https://www.linkedin.com/company/rockburst-technologies/#post-74bfc32a60ff))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://foresightcac.com/article/rockburst-technologies-spotlight))

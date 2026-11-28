@@ -37,7 +37,6 @@ EP Carbon (Ecological Carbon Offset Partners LLC) is a US-based carbon project d
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.epcarbon.com/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Focus set to side business: Carbon Yards HCO2 Mississippi, granted Future Facility status on the Puro.earth Supplier Listing (July 2026) ([source](https://www.epcarbon.com/blogs-and-articles/))
 - **2026-11-28** — Method set to Biomass burial on land ([source](https://www.epcarbon.com/))
 - **2026-10-29** — News: Ecological Carbon Offset Partners: The carbon removal market showed up in force at the Puro.earth… ([source](https://www.linkedin.com/company/ep-carbon/#post-108532950bcf))

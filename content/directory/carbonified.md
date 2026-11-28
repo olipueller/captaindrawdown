@@ -37,7 +37,6 @@ Carbonified is a Canadian company providing "high-integrity carbon solutions" as
 ## History
 
 - **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Services and field building)
 - **2026-11-28** — Method set to Services and field building ([source](https://www.carbonified.ca/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.carbonified.ca/))

@@ -49,7 +49,6 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://equilibriumearth.com/))
 - **2026-11-23** — News: Integrated assessment models overestimate carbon removal from enhanced weathering ([source](https://cdrxiv.org/preprint/501))
 - **2026-11-20** — News: Equilibrium Earth project — Biochar ([source](https://frontiertech.niti.gov.in/story/farms-being-restored-a-frontier-technology-for-carbon-removal-cleaner-agriculture-farmer-empowerment))
@@ -79,6 +78,7 @@ Projects that carbon-credit registries list under this company's name:
 - **2026-08-02** — News: Engrow: Announcing Cohort 2 of our India CDR Startup #Accelerator Program We continued to be… ([source](https://www.linkedin.com/company/engrow-group/#post-58e84bdaa764))
 - **2026-08-01** — News: Altitude Carbon: India has the potential to become one of the world's most important biochar… ([source](https://www.linkedin.com/company/altitude-sustainable/#post-f4a3374c27af))
 - **2026-08-01** — News: Altitude Carbon Capture 2026, 965k Tonne Equilibrium Deal ([source](https://enkiai.com/carbon-capture/altitude-equilibrium-biochar-india/))
+- **2026-07-26** — News: A framework for understanding efficiency losses of Ocean Alkalinity Enhancement ([source](https://cdrxiv.org/preprint/517))
 
 ---
 

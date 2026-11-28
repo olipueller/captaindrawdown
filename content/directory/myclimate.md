@@ -38,7 +38,6 @@ myclimate is a Swiss non-profit climate protection foundation, spun out of ETH Z
 ## History
 
 - **2026-11-28** — Focus set to side business ([source](https://www.myclimate.org/))
-- **2026-11-28** — Secondary pathways set to Biochar
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Pathway changed from Biochar to Enabling Tech; Method set to Advisory and project development ([source](https://www.myclimate.org/))
 - **2026-09-02** — News: myclimate: Ab dem 1. Januar 2027 müssen Anbieter von Flugreisen die CO2e-Emissionen für alle Flüge… ([source](https://www.linkedin.com/company/myclimate---the-climate-protection-partnership/#post-6277207a263e))

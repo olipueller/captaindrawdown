@@ -37,7 +37,6 @@ GreenCarbonFactory is an Arnhem-based Dutch startup that installs, owns, and ope
 ## History
 
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.greencarbonfactory.com/))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://www.greencarbonfactory.com/contact-us/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://www.greencarbonfactory.com/contact-us/))

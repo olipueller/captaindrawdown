@@ -36,7 +36,6 @@ Catch 23 AB is a Swedish reseller/broker of carbon removal certificates (CRCs), 
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Services and field building ([source](https://catch23.se/))
 - **2026-10-04** — News: Catch 23: Historic day for carbon removals in Europe! The European Commission today proposed… ([source](https://www.linkedin.com/company/catch-23se/#post-54c56eac8ff8))
 - **2026-09-02** — News: Catch 23: Historic day for carbon removals in Europe! The European Commission today proposed… ([source](https://www.linkedin.com/company/catch-23se/#post-d1f013eec339))

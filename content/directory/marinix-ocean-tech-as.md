@@ -36,7 +36,6 @@ MARINIX Ocean Tech AS is a Norwegian early-stage ocean CDR startup developing te
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Other ([source](https://marinix.org/))
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active

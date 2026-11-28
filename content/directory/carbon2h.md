@@ -34,7 +34,6 @@ Based in Berlin, Germany, Carbon2H specializes in advanced biomass gasification 
 ## History
 
 - **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.carbon2h.com/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.carbon2h.com/blog/how-biomass-gasification-can-help-companies-reduce-pollution))

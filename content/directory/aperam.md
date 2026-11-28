@@ -39,7 +39,6 @@ Aperam BioEnergia is the Brazilian forestry and renewable-energy unit of Luxembo
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://aperambioenergia.com.br/en/biochar/))
 - **2026-11-18** — News: Circle Carbon: Aperam BioEnergia and Circle Carbon partnering to advance circular innovation and... ([source](https://www.linkedin.com/company/circlecarbon/#post-dea2f83e47a1))
 - **2026-10-05** — News: Inspiratus Technology: Biochar in Latin America will not scale through isolated projects alone. The ([source](https://www.linkedin.com/company/inspiratus-tech/#post-8a15371071ec))

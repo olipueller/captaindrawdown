@@ -37,7 +37,6 @@ Carbon180 is a Washington, D.C.-based nonprofit, nonpartisan climate NGO founded
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to DAC, Enhanced Weathering
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Research and field building ([source](https://carbon180.org))
 - **2026-11-22** — News: What Is Carbon Removal? | Carbon180 ([source](https://carbon180.org/what-is-carbon-removal/))

@@ -37,7 +37,6 @@ Enchar is a B2B biochar market-maker with a biochar supply database and expertis
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://enchar.co/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Services and field building ([source](https://enchar.co/))
 - **2026-04-19** — Classified as Biochar, ecosystem, 🟡 Moderate ([source](https://enchar.co/))
 - **2026-04-19** — Website address added

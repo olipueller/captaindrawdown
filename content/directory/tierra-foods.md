@@ -37,7 +37,6 @@ Tierra Foods is a UK-based climate tech startup developing agroforestry projects
 ## History
 
 - **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biological mineralization ([source](https://tierra-foods.com/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://www.leadsontrees.com/news/tierrasphere-fuels-tierra-foods-vision-520k-grant-ignites-climate-tech-innovation-for-permanent-carbon-capture-and-restoration))
 - **2026-04-19** — Classified as Mineralization, supplier, 🟢 Active ([source](https://tierra-foods.com/about-us))

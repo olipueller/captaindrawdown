@@ -34,7 +34,6 @@ Aeon Blue is an early-stage startup in Sydney, Nova Scotia, founded in 2018 by s
 ## History
 
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — LinkedIn link removed: it led to the page of a software firm of the same name; the size class read from it is removed with it
 - **2026-11-28** — Method set to Electrochemical ([source](https://www.aeonbluetechnologies.com/))
 - **2026-11-16** — Status Moderate → Active ([source](https://green.simpliflying.com/p/aeon-blue-canadian-sibling-duo-saf-efuels))

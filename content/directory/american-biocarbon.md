@@ -48,7 +48,6 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://americanbiocarbon.com/))
 - **2026-10-16** — News: American BioCarbon CT, LLC - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/american-biocarbon-ct-llc/))
 - **2026-08-29** — News: BBI International and Biomass Magazine Co-Locate the North American Biocarbon Conference to Expand… ([source](https://biochartoday.com/news/bbi-international-and-biomass-magazine-co-locate-the-north-american-biocarbon-conference-to-expand-commercial-synergies/?utm_source=bluesky&utm_medium=jetpack_social))

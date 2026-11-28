@@ -35,7 +35,6 @@ PyroGenesys is a Birmingham, UK pyrolysis technology developer. It builds, owns 
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://pyrogenesys.com/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://pyrogenesys.com/))
 - **2026-11-16** — Classified as Biochar, side business, 🟡 Moderate ([source](https://carbonherald.com/carbonfuture-signs-prepurchase-agreement-with-pyrogenesys/))
 - **2026-11-16** — Reactivated: website reachable again

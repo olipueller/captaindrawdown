@@ -36,7 +36,6 @@ pyropower GmbH is a German cleantech company based in Cottbus, Lusatia, founded 
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://pyro-power.com/))
 - **2026-11-22** — News: pyropower: Six months of construction in 18 seconds. Three Pyro-ClinX are going up at one site in... ([source](https://www.linkedin.com/company/pyropowergmbh/#post-6bd08886dcaf))

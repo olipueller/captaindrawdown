@@ -38,7 +38,6 @@ Aerial is a San Francisco-based consumer carbon-footprint tracking and offset ap
 - **2026-11-28** — Back on the published directory, confirmed by hand on 2026-11-28: aerial.is is its own domain; the page sits behind a bot check ([source](https://aerial.is/))
 - **2026-11-28** — Taken off the published directory until confirmed: no website of its own that carries its name, no registry entry
 - **2026-11-28** — Focus set to side business
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://aerial.is/))
 - **2026-11-19** — News: Cop31: the world is heading for climate ‘overshoot’ – the UN summit must start planning for what... ([source](https://www.europesays.com/us/1199601/))

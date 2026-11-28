@@ -34,7 +34,6 @@ Bakz4ever (OPC) Pvt. Ltd. is a very small, unfunded startup in Noida, India. Par
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Cryogenic ([source](https://bakz4ever.in/))
 - **2026-11-16** — Status Moderate → Likely Dead ([source](https://tracxn.com/d/companies/bakz4ever/__Df-5NcSAYAvDvuE2fMTmo1zGMw-uqg4GaKj85cfp17Q))
 - **2026-11-16** — Classified as DAC, supplier, 🟡 Moderate ([source](https://www.startinup.up.gov.in/crm/Welcome/startup_user_details/NDYz))

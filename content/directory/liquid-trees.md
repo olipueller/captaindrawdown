@@ -38,7 +38,6 @@ Liquid Trees is a seed-stage CDR company founded in 2022 by Daniel Neetzel, head
 
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Services and field building)
 - **2026-11-28** — Method changed from Ocean fertilisation to Services and field building; Role is now enabling ([source](https://www.liquidtrees.org/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Ocean fertilisation ([source](https://www.liquidtrees.org/))
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://www.liquidtrees.org/))
 - **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))

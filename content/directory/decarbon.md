@@ -37,7 +37,6 @@ Decarbontek, Inc. is a Massachusetts-based climate tech startup founded by Dr. Y
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Sorbents and components)
 - **2026-11-28** — Method set to Sorbents and components ([source](https://www.decarbon.tech/))
 - **2026-11-26** — News: InPlanet | 12 likes | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7531713231648780288/))

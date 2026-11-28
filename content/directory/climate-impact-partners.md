@@ -37,7 +37,6 @@ Climate Impact Partners is a UK/US-based voluntary carbon market specialist form
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.climateimpact.com))
 - **2026-11-03** — News: Terraton: Big news: Isometric has issued Terraton’s first carbon removal credits, from our facility ([source](https://www.linkedin.com/company/terraton/#post-7f7eb454f249))

@@ -38,7 +38,6 @@ Parallel South, formerly Deep Carbon Africa Pvt Ltd, is an early-stage carbon re
 
 - **2026-11-28** — Back on the published directory, confirmed on 2026-11-28: the company's own website carries its name ([source](https://parallelsouth.earth/))
 - **2026-11-28** — Taken off the published directory until confirmed: no website of its own that carries its name, no registry entry
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Smallholder kiln projects ([source](https://parallelsouth.earth/))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://parallelsouth.earth/about-2/))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://deepcarbonafrica.com/))

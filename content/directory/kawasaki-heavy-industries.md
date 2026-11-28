@@ -32,7 +32,6 @@ Kawasaki Heavy Industries is a large Japanese industrial conglomerate that makes
 ## History
 
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — LinkedIn link removed: it led to the page of Kawasaki Motors Corp. U.S.A.; the size class read from it is removed with it
 - **2026-11-28** — Method set to Solid sorbent ([source](https://global.kawasaki.com/en/energy/equipment/co2sr/index.html))
 - **2026-11-16** — Status Moderate → Active ([source](https://carbonherald.com/kawasaki-heavy-industries-completes-one-of-japans-largest-dac-pilots/))

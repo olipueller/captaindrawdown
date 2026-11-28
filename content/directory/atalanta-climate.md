@@ -37,7 +37,6 @@ Atalanta Climate is a Vancouver-based startup co-founded by Sally Chen and Lucas
 ## History
 
 - **2026-11-28** — Status: Suspect → Active. Rests on a dated post on its website of 2026-01-22.
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Solid sorbent ([source](https://www.atalantaclimate.co/))
 - **2026-08-15** — Status Active → Suspect ([source](https://atalantaclimate.co/))
 - **2026-04-19** — Classified as DAC, supplier, 🟢 Active ([source](https://www.atalantaclimate.co/))

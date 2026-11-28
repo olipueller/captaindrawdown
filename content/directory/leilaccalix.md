@@ -37,7 +37,6 @@ Leilac is a 93%-owned subsidiary of ASX-listed Calix Limited that develops indir
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Sorbents and components ([source](https://www.leilac.com/))
 - **2026-10-18** — News: Leilac/Calix: A major step forward for low-carbon cement production. Leilac and Adani Cement 's ([source](https://www.linkedin.com/company/leilac/#post-4449b24d8f12))
 - **2026-08-29** — News: Leilac/Calix: Another step towards commercial deployment. #Leilac has signed a paid engineering… ([source](https://www.linkedin.com/company/leilac/#post-9d76a8670eab))

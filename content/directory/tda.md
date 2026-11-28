@@ -37,7 +37,6 @@ TDA Research, Inc. is a Wheat Ridge, Colorado-based contract R&D company founded
 ## History
 
 - **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The…
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Sorbents and components ([source](https://www.tda.com))
 - **2026-11-15** — Status Active → Likely Dead ([source](https://tdainc.com/careers/))
 - **2026-09-15** — Status Likely Dead → Active ([source](https://tdainc.com/careers/))

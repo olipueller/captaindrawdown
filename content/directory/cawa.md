@@ -38,7 +38,6 @@ Cawa is an Amsterdam-based software startup (founded 2022) that provides API inf
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.cawa.tech/))
-- **2026-11-28** — Secondary pathways set to Biochar, DAC, Enhanced Weathering
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.cawa.tech/))
 - **2026-08-30** — News: CAWA: Cawa has been endorsed as a C-Sink Trader. ð Cawa is a carbon removal platform built on… ([source](https://www.linkedin.com/company/cawa-tech/#post-446b2cca8591))

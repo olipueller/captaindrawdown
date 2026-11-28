@@ -36,7 +36,6 @@ Qualterra is a Washington State-based agricultural technology company that produ
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://www.qualterraag.com/))
 - **2026-09-15** — News: Qualterra: ð± Weâre thrilled to share that Qualterra and Plantd have joined forces to advance a ([source](https://www.linkedin.com/company/qualterra/#post-55a5ba9b385c))
 - **2026-09-15** — Status Suspect → Active ([source](https://www.qualterraag.com/what-we-do/biomass-processing-and-biochar-production/))

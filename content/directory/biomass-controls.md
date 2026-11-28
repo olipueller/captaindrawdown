@@ -38,7 +38,6 @@ Biomass Controls PBC is a Connecticut-based manufacturer of the Biogenic Refiner
 
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://biomasscontrols.com/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://biomasscontrols.com/))
 - **2026-10-15** — Status Moderate → Active

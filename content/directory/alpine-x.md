@@ -37,7 +37,6 @@ Alpine X is a French deeptech startup based in Val d'Isère developing high-alti
 ## History
 
 - **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Solid sorbent ([source](https://alpinex.tech/))
 - **2026-11-15** — Status Suspect → Likely Dead ([source](https://carbonherald.com/remove-announces-the-new-cdr-startups-to-join-its-european-accelerator-program/))
 - **2026-05-11** — Status Moderate → Suspect ([source](https://carbonherald.com/remove-announces-the-new-cdr-startups-to-join-its-european-accelerator-program/))

@@ -49,7 +49,6 @@ Projects that carbon-credit registries list under this company's name:
 
 - **2026-11-28** — Focus changed from ecosystem to supplier: the company is a supplier by its method (Biochar production)
 - **2026-11-28** — Method changed from Pyrolysis equipment to Biochar production; Role is now supplier ([source](https://green-carbon.co.jp/en/enindias-largest-biochar-carbon-removal-project/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://varhad.in/))
 - **2026-11-24** — News: Varhad: Biochar is officially recognized under India’s Fertiliser (Control) Order—and Gramkalyan... ([source](https://www.linkedin.com/company/the-varhad-group/#post-3322631ea617))

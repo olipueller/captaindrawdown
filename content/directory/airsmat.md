@@ -37,7 +37,6 @@ AirSmat is a Lagos-based climate-tech company that produces biochar from agricul
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://airsmat.com))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://airsmat.com))
 - **2026-11-26** — News: AIRSMAT: Agriculture can be part of the climate solution. Through BROWNTM, we're connecting... ([source](https://www.linkedin.com/company/airsmat/#post-7816354c0add))
 - **2026-11-23** — News: AirSmat Secures Carbon Removal Purchase Agreement from VP Capital to Scale Biochar Fertilizer... ([source](https://biochartoday.com/news/airsmat-secures-carbon-removal-purchase-agreement-from-vp-capital-to-scale-biochar-fertilizer-production-in-nigeria/?utm_source=bluesky&utm_medium=jetpack_social))

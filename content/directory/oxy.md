@@ -37,7 +37,6 @@ Occidental Petroleum (Oxy) is one of the largest U.S. oil and gas producers, wit
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Liquid solvent ([source](https://www.oxy.com/))
 - **2026-04-19** — Classified as DAC, side business, 🟢 Active ([source](https://www.ogj.com/energy-transition/news/55361290/oxys-1pointfive-expects-stratos-dac-plant-online-in-second-quarter-2026))
 - **2026-04-19** — Merged a duplicate entry: Occidental Petroleum

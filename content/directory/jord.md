@@ -36,7 +36,6 @@ Jord AB (formerly Skymining) is a Swedish company founded in 2017 and headquarte
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://www.jord.one/))
 - **2026-10-05** — News: OBIO: Det er svært positivt å se at både Bondeorganisasjonene og Statsforvaltere i 5 fylker velger… ([source](https://www.linkedin.com/company/obio-norge/#post-e6d176589867))
 - **2026-09-03** — News: Oplandske Bioenergi (OBIO): Det er svÃ¦rt positivt Ã¥ se at bÃ¥de Bondeorganisasjonene og… ([source](https://www.linkedin.com/company/obio-norge/#post-79e1921bbc30))

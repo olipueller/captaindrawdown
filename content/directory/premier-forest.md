@@ -40,7 +40,6 @@ Premier Forest Products is a Newport (South Wales) based timber importer, sawmil
 ## History
 
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://premierforest.co.uk/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://premierforest.co.uk/))
 - **2026-04-19** — Status Moderate → Active ([source](https://www.regreener.earth/blog/the-5-best-biochar-carbon-credit-and-offset-projects-of-2026))

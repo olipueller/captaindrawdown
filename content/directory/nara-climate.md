@@ -33,7 +33,6 @@ NARA Climate is a Scottish agro-ecology startup founded in 2021. It restores sal
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Smallholder kiln projects ([source](https://naraclimate.com))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, supplier, 🟢 Active ([source](https://biochartoday.com/news/the-nara-climate-community-biochar-project-criou-energy-ltd-and-planboo-issue-and-sell-initial-carbon-dioxide-removal-credits/))

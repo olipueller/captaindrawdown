@@ -38,7 +38,6 @@ CrbnFix is an India-based climate-tech company that produces biochar and bio-car
 
 - **2026-11-28** — Status: No recent evidence → Active. Rests on a post dated 2026-08-18 on its website.
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://crbnfix.com/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://crbnfix.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://crbnfix.com/services/))
 - **2026-04-19** — Status Suspect → Moderate

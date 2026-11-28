@@ -37,7 +37,6 @@ BioC is a Singapore-based biochar carbon removal supplier that operates PyroCCS 
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://bio-c.com/))
 - **2026-08-01** — News: Ibero Massa Florestal, S.A.: Novo artigo científico publicado pela equipa de I&amp;D da Ibero Massa ([source](https://www.linkedin.com/company/imflorestal/#post-3a5156800d05))
 - **2026-07-30** — News: Meva Energy AB: How IKEA’s furniture waste is becoming biochar At this year’s Biochar Summit… ([source](https://www.linkedin.com/company/meva-energy/#post-edc5b0d7ba7a))

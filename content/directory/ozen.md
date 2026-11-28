@@ -39,7 +39,6 @@ OZEN Sp. z o.o. (OZEN Plus) is a Polish charcoal manufacturer in Wałcz operatin
 ## History
 
 - **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The…
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://ozen.pl/en/homepage/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://nowa.ozen.pl/wp-content/uploads/2022/11/EBC-C-Sink_2021_OZEN.pdf))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://ozen.pl/en/homepage/))

@@ -36,7 +36,6 @@ Bhumi Sewa Networks is a Pokhara, Nepal-based for-purpose, profit-not-distributi
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Smallholder kiln projects ([source](https://bhumi.earth/))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://bhumi.earth/?page_id=87))
 - **2026-06-15** — Status Active → Likely Dead ([source](https://bhumi.earth/?page_id=87))

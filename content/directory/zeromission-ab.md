@@ -38,7 +38,6 @@ ZeroMission AB is a Stockholm-based climate strategy consultancy and carbon cred
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://zeromission.se/))
-- **2026-11-28** — Secondary pathways set to Biochar
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://zeromission.se/))
 - **2026-08-21** — News: ZeroMission AB: New quality milestone for Plan Vivo on the voluntary carbon market Plan Vivo , a… ([source](https://www.linkedin.com/company/zeromission-ab/#post-9de7ac65cb33))

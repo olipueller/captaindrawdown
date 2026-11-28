@@ -39,7 +39,6 @@ Rubicon Carbon is a US-based carbon credit management and investment platform ba
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://rubiconcarbon.com/))
-- **2026-11-28** — Secondary pathways set to Biochar, DAC, Enhanced Weathering
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://rubiconcarbon.com/))
 - **2026-10-01** — News: Last week, Isometric brought together over 270 buyers, developers, investors and other leaders for… ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7511081317418180610/))

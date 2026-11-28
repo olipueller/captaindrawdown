@@ -39,7 +39,6 @@ Energie 360° AG is a Zurich-based energy utility, 96% owned by the City of Zuri
 
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.energie360.ch/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.energie360.ch/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.energie360.ch/de/leistungen/co2-entfernung/))
 - **2026-04-19** — Classified as Biochar, division, 🟢 Active ([source](https://www.bioenergie-frauenfeld.ch/))

@@ -37,7 +37,6 @@ Midori Climate Partner Pte. Ltd. is a Singapore-based carbon credit developer sp
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Smallholder kiln projects ([source](https://midori-partner.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://midori-partner.com/))
 - **2026-04-19** — Merged a duplicate entry: Midori Climate Partner Pre. Ltd

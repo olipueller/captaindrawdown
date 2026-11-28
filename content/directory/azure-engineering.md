@@ -35,7 +35,6 @@ Azure Engineering is a US power-generation engineering consultancy founded by Ke
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://azure-eng.com/))
 - **2026-11-28** — Method changed from Pyrolysis equipment to Services and field building ([source](https://azure-eng.com/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://azure-eng.com/))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://azure-eng.com/))

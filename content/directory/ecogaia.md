@@ -37,7 +37,6 @@ EcoGaia is an Argentina-based sustainability consultancy and carbon project deve
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.ecogaia.earth/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://www.ecogaia.earth/))
 - **2026-08-15** — Status Moderate → Active
 - **2026-07-25** — News: EcoGaia: Carbon credits are only as good as the measurement behind them. Most soil carbon programs… ([source](https://www.linkedin.com/company/eco2gaia/#post-e6aad02e0cc8))

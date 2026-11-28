@@ -38,7 +38,6 @@ EDAC Labs is a Baltimore-based Johns Hopkins spin-out founded in July 2022 that 
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to DAC
 - **2026-11-28** — Method set to Carbonation of waste and tailings ([source](https://edaclabs.com/))
 - **2026-11-15** — Status Likely Dead → Active ([source](https://tracxn.com/d/companies/edac-labs/__M0SdvT2c4Zmc4AU5oeGjM6ENTnBhCGSjD30X_47lbXA))
 - **2026-10-15** — Status Active → Likely Dead ([source](https://tracxn.com/d/companies/edac-labs/__M0SdvT2c4Zmc4AU5oeGjM6ENTnBhCGSjD30X_47lbXA))

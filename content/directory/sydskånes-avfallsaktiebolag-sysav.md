@@ -39,7 +39,6 @@ Sysav (Sydskånes avfallsaktiebolag) is a waste management utility owned by 14 m
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
 - **2026-11-28** — Back on the published directory, confirmed by hand on 2026-11-28: sysav.se carries its short name Sysav ([source](https://www.sysav.se))
 - **2026-11-28** — Taken off the published directory until confirmed: no website of its own that carries its name, no registry entry
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Waste-to-energy with CCS ([source](https://www.sysav.se))
 - **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://www.energimyndigheten.se/en/news/2025/228-million-sek-to-oresundskraft-major-investment-ccs-helsingborg/))
 - **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://www.mynewsdesk.com/se/sysav/pressreleases/sysav-och-polykemi-tecknar-avsiktsfoerklaring-foer-permanenta-minusutslaepp-3340257))

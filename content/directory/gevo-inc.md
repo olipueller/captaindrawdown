@@ -41,7 +41,6 @@ Gevo, Inc. (NASDAQ: GEVO) is a US renewable fuels and chemicals company headquar
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://gevo.com))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://gevo.com))
 - **2026-06-15** — Status Active → Moderate
 - **2026-05-01** — Status Moderate → Active

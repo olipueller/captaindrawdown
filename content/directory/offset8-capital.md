@@ -38,7 +38,6 @@ Offset8 Capital is an Abu Dhabi-based proprietary asset management and emissions
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://offset8capital.com/))
-- **2026-11-28** — Secondary pathways set to Biochar
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Finance and investment ([source](https://offset8capital.com/))
 - **2026-11-26** — News: ABII, Ministry of Environment, Offset8 Capital, Puro.earth, and BlueLayer Advance Carbon… ([source](https://biochartoday.com/news/abii-ministry-of-environment-offset8-capital-puro-earth-and-bluelayer-advance-carbon-governance-and-pilot-projects-in-indonesia/?utm_source=bluesky&utm_medium=jetpack_social))

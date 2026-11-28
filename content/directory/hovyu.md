@@ -39,7 +39,6 @@ Hovyu is a small Netherlands-based carbon capture engineering firm developing th
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to DAC
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Capture technology)
 - **2026-11-28** — Pathway changed from DAC to BECCS; Method set to Capture technology and project development ([source](https://hovyu.com/))
 - **2026-08-30** — News: Hovyu: Looking forward to a nice collaboration in this interesting project where we will… ([source](https://www.linkedin.com/company/hovyu-bv/#post-656b5276f998))

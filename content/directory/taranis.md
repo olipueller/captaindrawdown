@@ -38,7 +38,6 @@ Taranis is a France-based investment and asset management company owned by the P
 ## History
 
 - **2026-11-28** — Focus set to side business ([source](https://taranis.eu/carbon-ventures/))
-- **2026-11-28** — Secondary pathways set to DAC
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Finance and investment ([source](https://taranis.eu))
 - **2026-11-09** — News: Taranis: Project announcement: Taranis launches Carraco ARR+, a landscape-scale nature-based... ([source](https://www.linkedin.com/company/taranis-investment/#post-14bc99d8a632))

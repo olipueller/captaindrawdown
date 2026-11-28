@@ -37,7 +37,6 @@ The International Biochar Initiative (IBI) is a U.S.-based 501(c)(3) nonprofit m
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://biochar-international.org/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Services and field building ([source](https://biochar-international.org/))
 - **2026-11-21** — News: Gasification Biochar Combined with Humanure Enhances Early Radish Growth ([source](https://bioengineer.org/gasification-biochar-combined-with-humanure-enhances-early-radish-growth-without-phytotoxicity/))
 - **2026-10-10** — News: BlueLayer: The International Biochar Initiative 's recent “Guide to Digital MRV for Biochar” covers ([source](https://www.linkedin.com/company/getbluelayer/#post-a8ca5316fa9a))

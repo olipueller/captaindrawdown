@@ -35,7 +35,6 @@ Pennsaco Technologies is a Radnor, Pennsylvania company (founded 2018) developin
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar as a co-product ([source](https://pennsaco.com/))
 - **2026-05-01** — Status Suspect → Moderate
 - **2026-04-19** — Classified as Biochar, supplier, 🟠 Suspect ([source](https://pennsaco.com/))

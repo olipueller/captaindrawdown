@@ -36,7 +36,6 @@ Soletair Power is a Finnish direct air capture company (founded 2016, HQ Lappeen
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Solid sorbent ([source](https://www.soletairpower.fi/))
 - **2026-11-26** — News: Soletair Power: We won't get to net zero by reductions alone. We also need industry players… ([source](https://www.linkedin.com/company/soletair/#post-f7cfc2db5de0))
 - **2026-10-18** — News: Soletair Power: EN FANTASTISK GRAND OPENING I går indviede vi verdens første CO2-fangstanlæg i en ([source](https://www.linkedin.com/company/soletair/#post-05e8258d3cbe))

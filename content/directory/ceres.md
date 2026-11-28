@@ -36,9 +36,7 @@ CERES (CERtification of Environmental Standards GmbH) is a German inspection and
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Pathway changed from CDR in general to Biochar; Method changed from Measurement and verification to Services and field building ([source](https://www.ceres-cert.de/en/services))
-- **2026-11-28** — Secondary pathways set to Biochar
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Measurement and verification ([source](https://www.ceres-cert.de))
 - **2026-10-31** — News: Biodiversal: 2026 Q1: 6 clusters. 560 families. 72 production sites. From Pitalito (Huila) to… ([source](https://www.linkedin.com/company/biodiversal/#post-a2497b8e5fe9))

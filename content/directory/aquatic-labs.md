@@ -36,7 +36,6 @@ Aquatic Labs is a Cambridge, Massachusetts-based ocean sensing startup founded i
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.aquatic-labs.com/))
 - **2026-11-28** — Pathway changed from CDR in general to Ocean CDR; Method changed from Measurement and verification to Services and field building ([source](https://www.aquatic-labs.com/technology))

@@ -32,7 +32,6 @@ The Carbon Contract is a Swedish marketplace that connects companies with certif
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://thecarboncontract.com/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Pathway changed from Enabling Tech to Biochar; Method set to Services and field building ([source](https://thecarboncontract.com/))
 - **2026-11-16** — Classified as Enabling Tech, ecosystem, 🟡 Moderate ([source](https://thecarboncontract.com/))
 - **2026-11-16** — Classified as Enabling Tech, review needed, 🟡 Moderate

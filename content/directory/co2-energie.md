@@ -35,7 +35,6 @@ CO2 Energie AG is a Swiss joint-venture subsidiary of Regionalwerke AG Baden (RW
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — LinkedIn link removed: it led to the page of another organisation; the size class read from it is removed with it
 - **2026-11-28** — Method set to Biogas and biomethane with CCS ([source](https://www.co2-energie.ch/))
 - **2026-09-15** — Status Suspect → Active ([source](https://carbonherald.com/swiss-beccs-project-secures-cross-border-co2-storage-deal/))

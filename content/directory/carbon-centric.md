@@ -38,7 +38,6 @@ Carbon Centric is a Norwegian carbon-capture developer founded in 2021 that buil
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://www.carboncentric.no/en))
 - **2026-11-13** — News: BECCS Kirkenær — Other emerging ([source](https://puro.earth/cdr-credit-suppliers/facilities/beccs-kirkenaer))
 - **2026-11-02** — News: Carbon Centric: A year of operational success in carbon capture at Rakkestad. The first Canopy by ([source](https://www.linkedin.com/company/carboncentric/#post-c33dabafb4c3))

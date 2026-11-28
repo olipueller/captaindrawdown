@@ -39,7 +39,6 @@ United Earth Energy LLC is a US waste-to-energy technology company that markets 
 ## History
 
 - **2026-11-28** — Status: Likely dead → Suspect. No dated sign of the removal activity in the last 12 months, and its website shows a parked or abandoned…
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://unitedearth.energy/))
 - **2026-11-16** — Status Moderate → Likely Dead ([source](https://unitedearth.energy/%E2%99%BB%EF%B8%8F-from-trash-to-treasure-the-hidden-power-of-pyrolysis-technology/))
 - **2026-11-16** — Classified as Biochar, side business, 🟡 Moderate ([source](https://unitedearth.energy/united-earth-energy-turning-tires-into-terawatts-for-ai-data-centers/))

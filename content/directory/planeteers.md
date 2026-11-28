@@ -49,7 +49,6 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Pathway changed from Ocean CDR to Enhanced Weathering; Method changed from Ocean alkalinity enhancement to Wastewater alkalinity enhancement ([source](https://planeteers.de/))
 - **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://planeteers.de/))
 - **2026-11-25** — News: Planeteers | 35 likes · 2 comments | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:share:7524060327618084864/))
@@ -79,6 +78,7 @@ Projects that carbon-credit registries list under this company's name:
 - **2026-08-14** — News: #climatefinance #climateinfrastructure #climatetech #mrv | Planeteers ([source](https://www.linkedin.com/feed/update/urn:li:share:7490042511680319488/))
 - **2026-08-07** — News: #carboncapture #carbonstorage #climatetech #industrialpartnerships #wastewatertreatment #mrv |… ([source](https://www.linkedin.com/feed/update/urn:li:share:7490035124017971200/))
 - **2026-07-31** — News: #carbonremoval #carboncaptureandstorage #ccs #mrv #climatetech | Planeteers ([source](https://www.linkedin.com/feed/update/urn:li:share:7487770657439739904/))
+- **2026-07-27** — News: Please join us in welcoming Léo Tambourgi, our newest Planeteer! Having recently completed his ([source](https://www.linkedin.com/feed/update/urn:li:share:7487468124733259776/))
 
 ---
 

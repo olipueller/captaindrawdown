@@ -38,7 +38,6 @@ Carbonauten GmbH is a German cleantech company founded in 2017 and headquartered
 ## History
 
 - **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://carbonauten.com/en/))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://ambivation.com/2024/12/26/fuck-co2-carbonauten-and-arburg-cooperate-in-the-production-of-co2-negative-materials/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://ndion.de/en/carbonauten-biochar/))

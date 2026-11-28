@@ -34,7 +34,6 @@ Ag Carbon Solutions (ACS) is a small family-run Orlando, Florida operator that b
 ## History
 
 - **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — LinkedIn link removed: it led to the page of Agricultural Fuels Corp.; the size class read from it is removed with it
 - **2026-11-28** — Method set to Biomass burial on land ([source](https://agcarbonsolutions.com/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://agcarbonsolutions.com/wp-content/uploads/2024/03/ACS-THE-Climate-Change-Solution-10-X-Part-I-2020-10-27-Jenny-1.docx-1.pdf))

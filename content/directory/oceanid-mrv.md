@@ -34,7 +34,6 @@ Oceanid MRV (Oceanid Climate and Carbon Solutions) is a US-based public benefit 
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.oceanidmrv.com/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Pathway changed from Enabling Tech to Ocean CDR; Method set to Services and field building ([source](https://www.oceanidmrv.com/))
 - **2026-04-19** — Status Suspect → Moderate
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟠 Suspect ([source](https://www.oceanidmrv.com/))

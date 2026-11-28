@@ -33,7 +33,6 @@ ANDRITZ is a listed industrial technology group based in Graz, Austria. It suppl
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Capture technology ([source](https://www.metsagroup.com/news-and-publications/news/2025/metsa-groups-carbon-capture-pilot-underway--investigation-of-a-demo-plant-beginning/))
 - **2026-11-28** — Method set to Capture technology and project development ([source](https://www.andritz.com))
 - **2026-11-16** — Status Active → Moderate

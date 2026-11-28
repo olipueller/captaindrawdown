@@ -36,7 +36,6 @@ Super Biochar is a South Norwalk, Connecticut-based climate-tech startup founded
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Biochar products)
 - **2026-11-28** — Method set to Biochar products ([source](https://www.superbiochar.com/))
 - **2026-10-22** — News: Super Biochar: Biochar’s next rulebook runs on proof. The U.S. Department of Agriculture pays… ([source](https://www.linkedin.com/company/superbiochar/#post-e839c6b14c8a))

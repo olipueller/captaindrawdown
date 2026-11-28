@@ -36,7 +36,6 @@ Skyrenu Technologies is a Quebec-based direct air capture company developing com
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Solid sorbent ([source](https://skyrenu.com/))
 - **2026-11-05** — News: Skyrenu: Some of this month's most interesting DAC news came from a tire plant. CarpeCarbon and Mi ([source](https://www.linkedin.com/company/skyrenu-technologies/#post-e671e0cd3d56))
 - **2026-10-05** — News: Skyrenu: 250 million allowances is not the same as 250 million tonnes removed. In July, the Europe ([source](https://www.linkedin.com/company/skyrenu-technologies/#post-46fd8a853546))

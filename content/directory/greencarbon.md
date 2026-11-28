@@ -38,7 +38,6 @@ Greencarbon is a Dutch broker/marketplace for CO2 removal certificates based in 
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.greencarbon.nl))
-- **2026-11-28** — Secondary pathways set to Biochar
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.greencarbon.nl))
 - **2026-09-15** — Status Moderate → Active

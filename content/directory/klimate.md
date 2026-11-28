@@ -38,7 +38,6 @@ Klimate is a Copenhagen-based carbon asset management platform founded in 2020 t
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to Biochar, BECCS
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.klimate.co/))
 - **2026-11-19** — News: What’s stopping companies buying more carbon removal? At COP31, buyers told us it’s not just price... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7529173037703671809/))

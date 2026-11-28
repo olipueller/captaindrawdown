@@ -37,7 +37,6 @@ Solör Bioenergy Group is a major Scandinavian renewable energy utility operatin
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://solorbioenergi.com/))
 - **2026-09-14** — News: Solör Bioenergy: https://lnkd.in/e7muktQE Solör Bioenergi Utility Solutions förvärvar Trosabygdens… ([source](https://www.linkedin.com/company/sol%c3%b6r-bioenergi-ab/#post-3e3d727cb22c))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://solorbioenergi.com/about-solor-bioenergi/))

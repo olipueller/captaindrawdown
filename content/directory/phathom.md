@@ -37,7 +37,6 @@ pHathom Technologies is a Halifax, Nova Scotia cleantech startup founded in 2024
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to Enhanced Weathering
 - **2026-11-28** — Pathway changed from BECCS to Ocean CDR; Method changed from Project developer to Ocean alkalinity enhancement ([source](https://phathom.tech/our-technology/))
 - **2026-11-28** — Method set to Project developer ([source](https://phathom.tech/our-technology/))
 - **2026-11-28** — Method set to Capture technology and project development ([source](https://phathom.tech/))

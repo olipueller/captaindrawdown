@@ -37,7 +37,6 @@ Terrafront Ventures develops carbon removal infrastructure in South Asia and Afr
 ## History
 
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Smallholder kiln projects ([source](https://terrafront.com/))
 - **2026-09-15** — Status Likely Dead → Active ([source](https://climateimpactx.com/perspectives/biochar-unlocked-a-buyers-roadmap-to-high-integrity-carbon-removal-credits/))
 - **2026-08-15** — Status Suspect → Likely Dead ([source](https://climateimpactx.com/perspectives/biochar-unlocked-a-buyers-roadmap-to-high-integrity-carbon-removal-credits/))

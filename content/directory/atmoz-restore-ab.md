@@ -36,7 +36,6 @@ Atmoz Restore AB is the carbon-credit/offset arm of the Swedish Atmoz group (par
 
 - **2026-11-28** — Status: No recent evidence → Active. Rests on a post dated 2026-11-28 on its website.
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.atmozrestore.earth/))
-- **2026-11-28** — Secondary pathways set to Biochar
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.atmozrestore.earth/))
 - **2026-04-19** — Status Active → Moderate

@@ -36,7 +36,6 @@ APChemi is a Navi Mumbai-based pyrolysis technology company that designs and del
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.apchemi.com/))
 - **2026-09-19** — News: APChemi: Driving #CircularInnovation : reinforcing DRIIV’s commitment to bridge innovators… ([source](https://www.linkedin.com/company/apchemi/#post-ab00236c6110))
 - **2026-09-07** — News: Tapovanam Organic Farming Systems: Announcing Cohort 2 of our India CDR Startup #Accelerator… ([source](https://www.linkedin.com/company/tapovanam-organic-farming-systems-sustainable-business-regenerative-agriculture/#post-965deb7d47d8))

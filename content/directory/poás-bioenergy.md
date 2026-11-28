@@ -36,7 +36,6 @@ Poás Bioenergy is a University of Michigan spinout (founded 2021, HQ Ann Arbor,
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.poasbioenergy.com/))
 - **2026-10-07** — News: Poás Bioenergy: We are excited to announce that we signed a carbon removal funding agreement with… ([source](https://www.linkedin.com/company/po%C3%A1s-bioenergy/#post-76712a089b66))
 - **2026-08-09** — News: Poás Bioenergy: Biochar hits pineapple fields in Costa Rica Our CEO Jose Alfaro visited NICOVERDE… ([source](https://www.linkedin.com/company/po%c3%a1s-bioenergy/#post-7f461ce00701))

@@ -38,7 +38,6 @@ Altitude is a Switzerland-based carbon removal financier that provides structure
 ## History
 
 - **2026-11-28** — Pathway changed from CDR in general to Biochar; Method changed from Finance and investment to Services and field building ([source](https://www.altitudecarbon.com/news))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Finance and investment ([source](https://www.altitudecarbon.com/))
 - **2026-11-08** — News: Equilibrium: #1 globally in Biochar Carbon Removal deliveries A defining milestone for our... ([source](https://www.linkedin.com/company/equilibrium-earth/#post-ff623d3b2e28))

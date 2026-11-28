@@ -38,7 +38,6 @@ Ecologi Action Ltd (trading as Ecologi) is a UK-based all-in-one climate action 
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://ecologi.com/))
-- **2026-11-28** — Secondary pathways set to Biochar, Enhanced Weathering
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://ecologi.com/))
 - **2026-08-11** — News: Ecologi Action Ltd: ISO 14060 is the new draft ISO standard for organisational net-zero. It sets… ([source](https://www.linkedin.com/company/offset-earth/#post-461f4ea6be4a))

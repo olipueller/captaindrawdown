@@ -39,7 +39,6 @@ DeCarbon Tech is a climate governance company focused on new-generation CO2 capt
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.de-carbon.com.cn/en))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Solid sorbent ([source](https://www.de-carbon.com.cn/en))
 - **2026-11-20** — News: GreenChar Climate Solutions: Isometric has signed its first project developers in China, providing... ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-304decc0732f))
 - **2026-09-17** — News: GreenChar Climate Solutions: Isometric has signed its first project developers in China, providing… ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-f29efe144e74))

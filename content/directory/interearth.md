@@ -48,7 +48,6 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biomass burial on land ([source](https://www.inter.earth/))
 - **2026-04-19** — Classified as Biomass Burial, supplier, 🟢 Active ([source](https://www.inter.earth/whatwedo))
 - **2026-04-19** — Status Moderate → Active

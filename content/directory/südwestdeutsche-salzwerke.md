@@ -37,7 +37,6 @@ As part of its 2045 climate-neutrality strategy, it commissioned a SYNCRAFT wood
 ## History
 
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.salzwerke.de/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.syncraft.at/en/references/heilbronn/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.syncraft.at/news/rueckwaertskraftwerk-in-heilbronn/))

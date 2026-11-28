@@ -36,7 +36,6 @@ Super6 Carbon is a U.S. engineered-CDR project developer that aggregates concent
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Project developer ([source](https://www.super6carbon.com/))
 - **2026-11-28** — Method set to Capture technology and project development ([source](https://www.super6carbon.com/))
 - **2026-09-01** — News: Super6 Carbon: Excited to share some big news: Super6 Carbon, Inc. and ADM have signed an MOU to… ([source](https://www.linkedin.com/company/super6-carbon-inc/#post-0d3ba0d48e01))

@@ -36,7 +36,6 @@ Accend advises companies with carbon-negative products on the CORC markets and o
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Services and field building ([source](https://www.accend.earth/))
 - **2026-08-30** — News: Accend AS: Proud to have supported Brodie Biomass along this journey, from early feasibility… ([source](https://www.linkedin.com/company/accend-conusulting/#post-2b823706ecf9))
 - **2026-08-29** — News: Brodie Biomass: Like many others, we are sure, it has been an incredibly busy few months and there… ([source](https://www.linkedin.com/company/brodiebiomass/#post-fbb821afd66f))

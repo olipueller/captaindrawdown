@@ -36,7 +36,6 @@ Energnist CaptureCo A/S is the dedicated carbon-capture subsidiary of Energnist,
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Waste-to-energy with CCS ([source](https://energnist.dk))
 - **2026-07-25** — News: Energnist CaptureCo: Energnist har bestået den indledende vurdering hos Puro.earth ! Vi er stolte… ([source](https://www.linkedin.com/company/energnist/#post-1416cbf894ed))
 - **2026-04-19** — Classified as BECCS, division, 🟢 Active ([source](https://carbonherald.com/carbon-circle-and-energnist-advance-carbon-capture-plans-in-denmark/))

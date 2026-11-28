@@ -37,7 +37,6 @@ EcoChar is a France-based company that develops projects in agroforestry and reg
 ## History
 
 - **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://www.ecochar.tech/))
 - **2026-05-01** — Status Moderate → Likely Dead ([source](https://www.ecoverse.net/brands/ecochar/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://www.ecochar.tech/))

@@ -34,7 +34,6 @@ KWS Ökokraft GmbH is a small Austrian district-heating and electricity utility 
 ## History
 
 - **2026-11-28** — Status: Likely dead → Suspect. No dated sign of the removal activity in the last 12 months, and its website shows a parked or abandoned…
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.oekokraft.at))
 - **2026-05-01** — Status Active → Likely Dead ([source](https://www.biomasseverband.at/wp-content/uploads/Holzenergiepreis2023SiegerHACKGUT.pdf))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://www.syncraft.at/en/references/ternitz/))

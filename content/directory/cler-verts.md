@@ -36,7 +36,6 @@ CLER VERTS is an organic waste valorization group established in Occitanie, Fran
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://www.cler-verts.fr))
 - **2026-08-15** — Status Suspect → Active ([source](https://lesjourneesterritoriales.fr/portfolio/cler-verts-terre-dantan/))
 - **2026-08-14** — News: Cler-Verts: Une nouvelle avancée pour notre filière biochar ! Notre unité de production de… ([source](https://www.linkedin.com/company/cler-verts/#post-78924112fe52))

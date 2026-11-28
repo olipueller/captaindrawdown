@@ -37,7 +37,6 @@ London-based Standard Gas Technologies is commercialising its carbon-negative en
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Merged a duplicate entry: Carbon Char Store is the sales arm of Standard Gas Technologies, not a second company
 - **2026-11-28** — Method set to Biochar as a co-product ([source](https://standardgas.com/))
 - **2026-11-28** — Method set to Biochar as a co-product ([source](https://carboncharstore.com/))

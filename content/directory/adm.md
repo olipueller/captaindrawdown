@@ -37,7 +37,6 @@ Its CCS operation at Decatur is one of the few commercial-scale BECCS projects i
 ## History
 
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://www.adm.com/en-us/standalone-pages/adm-and-carbon-capture-and-storage/))
 - **2026-04-19** — Classified as BECCS, side business, 🟢 Active ([source](https://www.adm.com/en-us/news/news-releases/2025/10/adm-super6-carbon-announce-plans-to-produce-cdr-credits-in-decatur/))
 - **2026-04-19** — Classified as BECCS, division, 🟢 Active ([source](https://www.adm.com/en-us/news/news-releases/2025/10/adm-super6-carbon-announce-plans-to-produce-cdr-credits-in-decatur/))

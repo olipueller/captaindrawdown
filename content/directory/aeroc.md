@@ -37,7 +37,6 @@ AEROC (Aeroc GmbH) is a Cologne, Germany-based startup founded in 2024 by Felix 
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Cropland rock application ([source](https://www.aeroc.earth/))
 - **2026-08-07** — News: Portfolio Spotlight: AEROC — Giving Enhanced Rock Weathering Its Eyes ([source](https://carbondrawdown.substack.com/p/portfolio-spotlight-aeroc-giving))
 - **2026-06-26** — News: A Tour of Our CDR Greenhouse Experiment ([source](https://carbondrawdown.substack.com/p/a-tour-of-our-cdr-greenhouse-experiment))

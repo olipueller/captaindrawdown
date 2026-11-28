@@ -36,7 +36,6 @@ EGoS was founded in 2002 by Theo Houy and has been based at its current site in 
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://www.pflanzenkohle24.de/))
 - **2026-10-15** — Status Likely Dead → Active ([source](https://gutschein.coupert.com/store/pflanzenkohle24.de))
 - **2026-08-15** — Status Active → Likely Dead ([source](https://gutschein.coupert.com/store/pflanzenkohle24.de))

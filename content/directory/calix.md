@@ -35,7 +35,6 @@ Calix Limited is an Australian industrial technology company listed on the ASX a
 ## History
 
 - **2026-11-28** — Status: No recent evidence → Active. Rests on a public mention on 2026-11-18.
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Sorbents and components ([source](https://calix.global))
 - **2026-11-18** — News: Leilac/Calix: A major step forward for low-carbon cement production. Leilac and Adani Cement 's... ([source](https://www.linkedin.com/company/leilac/#post-a20ba15e3da1))
 - **2026-11-16** — Status Active → Moderate

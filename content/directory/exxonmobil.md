@@ -38,7 +38,6 @@ ExxonMobil is one of the world's largest integrated oil and gas companies. Its L
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Solid sorbent ([source](https://lowcarbon.exxonmobil.com/))
 - **2026-10-27** — News: Carbon Capture Market Trends And Forecast Analysis Reveal Strong Long-Term Potential ([source](https://www.einpresswire.com/article/951776681/carbon-capture-market-trends-and-forecast-analysis-reveal-strong-long-term-potential))
 - **2026-09-22** — News: ExxonMobil: Another #CCS project starts up this year! We’ve started operations at Nucor Corporation ([source](https://www.linkedin.com/company/exxonmobil/#post-1fa4c581a6c1))

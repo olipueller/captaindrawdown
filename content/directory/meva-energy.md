@@ -36,7 +36,6 @@ Meva Energy is a Swedish cleantech company (founded 2008, HQ Gothenburg) that bu
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar as a co-product ([source](https://mevaenergy.com/))
 - **2026-09-19** — News: Meva Energy: Meva Energy's biochar verified for carbon credits! Meva Energy’s #biochar has been… ([source](https://www.linkedin.com/company/meva-energy/#post-41d948b61194))
 - **2026-07-30** — News: Meva Energy AB: How IKEA’s furniture waste is becoming biochar At this year’s Biochar Summit… ([source](https://www.linkedin.com/company/meva-energy/#post-edc5b0d7ba7a))

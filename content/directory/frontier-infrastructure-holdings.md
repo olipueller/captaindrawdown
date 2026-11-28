@@ -40,7 +40,6 @@ Frontier Infrastructure Holdings (formerly Frontier Carbon Solutions) is a Tailw
 ## History
 
 - **2026-11-28** — Method changed from Fermentation CO2 with storage to Project developer ([source](https://frontierholdings.com/who-we-are/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Merged a duplicate entry: Frontier Carbon Solutions now operates as Frontier Infrastructure Holdings
 - **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://frontierholdings.com/))
 - **2026-11-28** — Method set to Fermentation CO2 with storage ([source](https://frontierccus.com/))
@@ -69,6 +68,7 @@ Frontier Infrastructure Holdings (formerly Frontier Carbon Solutions) is a Tailw
 - **2026-04-19** — Classified as BECCS, supplier, 🟢 Active ([source](https://frontierholdings.com/))
 - **2026-04-19** — Added to the directory
 - **2026-04-18** — Classified as BECCS, supplier, 🟢 Active ([source](https://frontierccus.com/news/frontier-infrastructure-holdings-and-wild-assets-announce-major-offtake-agreement-for-high-quality-beccs-carbon-removal-credits))
+- **2026-04-18** — Imported from the first version of the directory ([source](/posts/how-we-built-the-cdr-directory/))
 
 ---
 

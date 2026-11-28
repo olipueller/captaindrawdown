@@ -46,7 +46,6 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Merged a duplicate entry: one biomass plant in Livermore Falls, Maine, listed twice
 - **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.regenerate-energy.com/))
 - **2026-11-28** — Method set to Biochar as a co-product

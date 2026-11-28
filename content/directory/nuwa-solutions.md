@@ -37,7 +37,6 @@ NuWa Solutions was founded in 2025 and is headquartered in Dover, DE, with 1 tot
 ## History
 
 - **2026-11-28** — Status: Suspect → Active. Rests on a public mention on 2026-08-02 and 1 more dated sign.
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://www.nuwasolutions.org/))
 - **2026-11-15** — Status Active → Suspect ([source](https://www.carbontosea.org/2026-hill-day/))
 - **2026-08-15** — Status Moderate → Active ([source](https://www.carbontosea.org/2026-hill-day/))

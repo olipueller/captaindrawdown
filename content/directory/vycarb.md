@@ -36,7 +36,6 @@ Vycarb is a Brooklyn-based ocean alkalinity enhancement startup founded in 2022 
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://www.vy-carb.com/))
 - **2026-11-19** — News: Colorado grants $2.7M to show idea of capturing carbon isn’t dead yet | HPPR ([source](https://www.hppr.org/hppr-news/2026-11-19/colorado-grants-2-7m-to-show-idea-of-capturing-carbon-isnt-dead-yet))
 - **2026-11-06** — News: Vycarb Secures A $2.7M Govt Grant For Carbon Capture And Storage In Colorado ([source](https://carbonherald.com/vycarb-secures-a-2-7m-govt-grant-for-carbon-capture-and-storage-in-colorado/?utm_source=rss&utm_medium=rss&utm_campaign=vycarb-secures-a-2-7m-govt-grant-for-carbon-capture-and-storage-in-colorado))

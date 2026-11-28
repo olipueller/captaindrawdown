@@ -36,7 +36,6 @@ Gaia is a Danish joint venture (Gaia ProjectCo P/S) between Copenhagen Infrastru
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Waste-to-energy with CCS ([source](https://www.gaia-ccs.dk/))
 - **2026-11-02** — News: Applied Gaia: Biochar is a shovel-ready climate solution, but regulatory frameworks were built for… ([source](https://www.linkedin.com/company/appliedgaia-corporation/#post-b467342fc1b5))
 - **2026-10-17** — News: Treeconomy: Today we’re announcing a new contract with the European Space Agency. Project GAIA-M… ([source](https://www.linkedin.com/company/treeconomyltd/#post-d79ce7d68800))

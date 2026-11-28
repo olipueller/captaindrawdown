@@ -38,7 +38,6 @@ High Plains Biochar designs and manufactures small scale biochar equipment and h
 
 - **2026-11-28** — Back on the published directory, confirmed by hand on 2026-11-28: hpbiochar.com is its site under the short name HP Biochar ([source](https://www.hpbiochar.com/))
 - **2026-11-28** — Taken off the published directory until confirmed: no website of its own that carries its name, no registry entry
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://www.hpbiochar.com/))
 - **2026-08-30** — News: Climate Coffee brews up world’s first carbon-negative roasting process ([source](https://www.climatecoffee.shop/post/regenerative-coffee-brewing-for-a-sustainable-future))

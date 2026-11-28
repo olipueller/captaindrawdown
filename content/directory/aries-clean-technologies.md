@@ -36,7 +36,6 @@ Aries Clean Technologies, based in Franklin, Tennessee, designs, builds, and ope
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar as a co-product ([source](https://ariescleantech.com/))
 - **2026-08-15** — News: Aries Clean Technologies: PFAS was detected in biosolids from all 15 states studied. A… ([source](https://www.linkedin.com/company/aries-clean-tech/#post-369ed21be3f7))
 - **2026-08-15** — Status Moderate → Active ([source](https://www.mainepublic.org/environment-and-outdoors/2026-02-24/sanford-could-host-sludge-processing-plant))

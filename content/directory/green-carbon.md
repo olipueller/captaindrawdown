@@ -46,7 +46,6 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Focus set to side business: Most of Green Carbon's credit business is nature-based or avoidance, but its website lists biochar among the… ([source](https://green-carbon.co.jp/))
 - **2026-11-28** — Method set to Biochar production ([source](https://green-carbon.co.jp/))
 - **2026-10-17** — News: Green Carbon: Selected for the Tokyo Bay eSG Project | Advancing Direct Ocean Capture in Tokyo… ([source](https://www.linkedin.com/company/green-carbon-inc/#post-187fe1f50c14))

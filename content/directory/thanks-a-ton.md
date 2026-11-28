@@ -39,7 +39,6 @@ Thanks a Ton is a B2C/B2B platform that pairs custom digital greeting cards with
 
 - **2026-11-28** — Back on the published directory, confirmed on 2026-11-28: the company's own website carries its name ([source](https://thanksaton.earth/))
 - **2026-11-28** — Taken off the published directory until confirmed: no website of its own that carries its name, no registry entry
-- **2026-11-28** — Secondary pathways set to DAC, Biochar, Mineralization, Ocean CDR
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://thanksaton.earth/))
 - **2026-10-15** — Status Moderate → Active

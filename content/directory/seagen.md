@@ -36,7 +36,6 @@ SeaGen (Seaweed Generation Ltd), based in Falmouth, UK and founded in 2021, buil
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Macroalgae cultivation and sinking ([source](https://www.seagen.io/))
 - **2026-04-19** — Classified as Ocean CDR, supplier, 🟢 Active ([source](https://www.seagen.io/))
 - **2026-04-19** — Reactivated: website reachable again

@@ -33,7 +33,6 @@ Inherit Carbon Solutions is a Norwegian carbon removal company founded in 2021 a
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — LinkedIn link removed: it led to the page of Agero Carbon Solutions; the size class read from it is removed with it
 - **2026-11-28** — Method set to Biogas and biomethane with CCS ([source](https://www.inheritcarbonsolutions.com/))
 - **2026-11-18** — News: VEAS wastewater treatment plant BECCS value chain — BECCS ([source](https://www.inheritcs.com/insight/what-is-a-carbon-removal-credit))

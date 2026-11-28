@@ -37,7 +37,6 @@ First Climate is a German/Swiss carbon asset manager and climate services firm f
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to Biochar
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Pathway changed from Biochar to Enabling Tech; Method set to Advisory and project development ([source](https://www.firstclimate.com/))
 - **2026-11-21** — News: First Climate: #Kenya and #Switzerland grant first-ever Article 6.2 authorisation for landmark... ([source](https://www.linkedin.com/company/first-climate/#post-319bfa58b3d4))

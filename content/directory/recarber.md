@@ -36,7 +36,6 @@ ReCarber is a Stockholm-based startup founded in 2024 that operates a platform t
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Focus changed from ecosystem to supplier: the company is a supplier by its method (Project developer)
 - **2026-11-28** — Method set to Project developer ([source](https://recarber.com/emitters))
 - **2026-11-28** — Method set to Capture technology and project development ([source](https://recarber.com/))

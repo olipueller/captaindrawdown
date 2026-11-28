@@ -39,7 +39,6 @@ atdepth MRV is an MIT spin-off based in Cambridge, Massachusetts that provides M
 
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.atdepth.org))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Merged a duplicate entry: atdepth
 - **2026-11-28** — Pathway changed from Enabling Tech to Ocean CDR; Method set to Services and field building ([source](https://atdepthmrv.com/))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.atdepth.org/deepsky-pressrelease))

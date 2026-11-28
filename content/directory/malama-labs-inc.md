@@ -37,7 +37,6 @@ Mālama Labs is a Hawaii-based carbon removal startup founded in 2024 that produ
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.malamalabs.com/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://www.malamalabs.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.malamalabs.com/))
 - **2026-04-19** — Website address added

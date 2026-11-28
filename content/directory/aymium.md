@@ -38,7 +38,6 @@ Aymium is a U.S. biocarbon producer headquartered in Minnesota with 600+ patents
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Focus set to side business: Most of Aymium's biocarbon replaces coal and coke in metals and energy production, where the carbon is released… ([source](https://aymium.com/))
 - **2026-11-28** — Method set to Biochar production ([source](https://aymium.com/))
 - **2026-05-17** — News: CREW Carbon Secures $25M To Scale Its Wastewater Treatment Optimization Technology CREW Carbon has ([source](https://x.com/CaptainDrawdown/status/2055903220996714671))

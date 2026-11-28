@@ -50,7 +50,6 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to Enhanced Weathering
 - **2026-11-28** — Method set to Biochar production ([source](https://www.varaha.earth/))
 - **2026-11-21** — News: District Manager, Andhra Pradesh at Varaha in Andhra Pradesh, India | Dreamwork ([source](https://www.dreamworkhq.com/job/9200371c-b806-4c1e-9e94-26b5bd702475))
 - **2026-11-21** — News: Territory Manager, Andhra Pradesh and Telangana at Varaha in Andhra Pradesh, India | Dreamwork ([source](https://www.dreamworkhq.com/job/70a3578f-23cb-40f4-bbe6-46391c19da65))
@@ -80,6 +79,7 @@ Projects that carbon-credit registries list under this company's name:
 - **2026-08-15** — News: Ground Up: Boeing has procured 20,000 tonnes of permanent carbon removal through Supercritical. Six ([source](https://www.linkedin.com/company/ground-up-in/#post-24799c8b585b))
 - **2026-08-10** — News: Flux: Isometric has reached a major milestone—signing our 100th carbon removal supplier, Flux .… ([source](https://www.linkedin.com/company/flux-earth/#post-a3091f3c0857))
 - **2026-08-04** — News: Varaha Climate AG: Google . PayPal . Airbnb . And now, Varaha has been named a 2026 Technology… ([source](https://www.linkedin.com/company/meta-carbontech/#post-ab2dc39d21c7))
+- **2026-08-03** — News: Equilibrium Carbon Capture 2026, $25.2M Altitude Deal - EnkiAI ([source](https://enkiai.com/carbon-capture/equilibrium-biochar-project-india/))
 
 ---
 

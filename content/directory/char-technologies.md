@@ -39,7 +39,6 @@ CHAR Technologies Ltd. (TSXV:YES) is a Toronto-based cleantech company operating
 ## History
 
 - **2026-11-28** — Focus set to side business ([source](https://www.chartechnologies.com/solutions))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://www.chartechnologies.com))
 - **2026-10-23** — News: CHAR Technologies wins price target raise from this analyst - Cantech Letter ([source](https://www.cantechletter.com/2026/10/char-technologies-wins-price-target-raise-from-this-analyst/))
 - **2026-10-10** — News: CHAR Technologies: CHAR Technologies completes Phase 1 at its Thorold Renewable Energy Facility.… ([source](https://www.linkedin.com/company/char-technologies/#post-ac749d0acc2d))

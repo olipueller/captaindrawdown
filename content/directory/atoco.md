@@ -37,7 +37,6 @@ Atoco is a California-based deep-tech company founded in 2020 by Professor Omar 
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Sorbents and components)
 - **2026-11-28** — Method set to Sorbents and components ([source](https://atoco.com/))
 - **2026-07-22** — News: Built-In Direct Air Capture: The Data Center Opportunity | Atoco ([source](https://atoco.com/white-papers/built-in-direct-air-capture-the-data-center-opportunity/))

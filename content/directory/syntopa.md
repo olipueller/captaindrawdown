@@ -38,7 +38,6 @@ Founded in 2023 by Hans Holtan, Syntopa develops microbial products addressing t
 ## History
 
 - **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Rock and input supply)
 - **2026-11-28** — Method set to Rock and input supply ([source](https://syntopa.com/))
 - **2026-08-15** — Status Suspect → Likely Dead ([source](https://www.carbon-drawdown.de/blog/2025-4-22-portfolio-spotlight-syntopa))

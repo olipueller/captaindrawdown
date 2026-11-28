@@ -36,7 +36,6 @@ Submarine Scientific (now branded as "Submarine") is a marine consulting firm pr
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Pathway changed from Enabling Tech to Ocean CDR; Method set to Services and field building ([source](https://www.submarine.earth))
 - **2026-11-16** — News: Submarine Scientific: We’re excited to announce the launch of the OAE Data Commons, developed by... ([source](https://www.linkedin.com/company/submarinescientific/#post-a8135d664b19))
 - **2026-11-09** — News: Limenet: On October 6, the OAE Data Commons officially went live, and Limenet is part of it.... ([source](https://www.linkedin.com/company/limenet-tech/#post-9aab59545724))

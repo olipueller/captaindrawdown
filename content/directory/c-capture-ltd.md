@@ -37,7 +37,6 @@ C-Capture is a 2009 University of Leeds spinout based in Leeds, UK, developing a
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://c-capture.co.uk/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Capture technology)
 - **2026-11-28** — Method set to Capture technology ([source](https://c-capture.co.uk/))
 - **2026-11-28** — Method set to Capture technology and project development ([source](https://c-capture.co.uk/))

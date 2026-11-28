@@ -39,7 +39,6 @@ Climate Cleanup Foundation is an Amsterdam-based non-profit (founded 2018) that 
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://climatecleanup.org))
-- **2026-11-28** — Secondary pathways set to Biomass Burial, Ocean CDR
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Registry and standard ([source](https://climatecleanup.org))
 - **2026-09-18** — News: Climate Cleanup Foundation: Met koolstofcertificaten kunnen overheden effectief beleid voeren. We… ([source](https://www.linkedin.com/company/climatecleanup/#post-f13c00b0b584))

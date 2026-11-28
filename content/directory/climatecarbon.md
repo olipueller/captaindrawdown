@@ -35,7 +35,6 @@ ClimateCarbon Eberswalde GmbH & Co. KG is a dedicated biochar subsidiary/SPV of 
 ## History
 
 - **2026-11-28** — Status: Likely dead → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The…
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://www.climatecarbon.de/))
 - **2026-05-01** — Status Suspect → Likely Dead ([source](https://www.climatecarbon.de/))
 - **2026-04-19** — Classified as Biochar, division, 🟠 Suspect ([source](https://www.climatecarbon.de/ueber-uns/))

@@ -36,7 +36,6 @@ Carbon to Sea Initiative is a non-profit research and development effort launche
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Services and field building ([source](https://carbontosea.org/))
 - **2026-11-17** — News: Is Anthropogenic Climate Change Reversible? Results from CDRMIP on transient Earth system response... ([source](https://doi.org/10.5194/egusphere-2026-5520))
 - **2026-11-16** — News: Submarine Scientific: We’re excited to announce the launch of the OAE Data Commons, developed by... ([source](https://www.linkedin.com/company/submarinescientific/#post-a8135d664b19))
@@ -66,6 +65,7 @@ Carbon to Sea Initiative is a non-profit research and development effort launche
 - **2026-07-23** — News: Carbon to Sea Initiative: Today at the 11th Our Ocean Conference in Kenya, Carbon to Sea… ([source](https://www.linkedin.com/company/carbontosea/#post-3bdae23ae046))
 - **2026-05-06** — News: #mcdr #oae #mrv #carbonremoval #oceanscience #responsibleinnovation | Planeteers ([source](https://www.linkedin.com/feed/update/urn:li:share:7457447545053704192/))
 - **2026-04-19** — Classified as Ocean CDR, ecosystem, 🟢 Active ([source](https://www.carbontosea.org/))
+- **2026-04-18** — Classified as Ocean CDR, ecosystem, 🟢 Active ([source](https://www.carbontosea.org/))
 
 ---
 

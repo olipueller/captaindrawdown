@@ -37,7 +37,6 @@ Tapovanam is a Bangalore-based regenerative agriculture company founded in 2021,
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.tapovanam.earth/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://www.tapovanam.earth/))
 - **2026-09-07** — News: Tapovanam Organic Farming Systems: Tapovanam Biochar —a supplier transforming agricultural residues ([source](https://www.linkedin.com/company/tapovanam-organic-farming-systems-sustainable-business-regenerative-agriculture/#post-c210db083d07))
 - **2026-09-07** — News: Tapovanam Organic Farming Systems: Announcing Cohort 2 of our India CDR Startup #Accelerator… ([source](https://www.linkedin.com/company/tapovanam-organic-farming-systems-sustainable-business-regenerative-agriculture/#post-965deb7d47d8))

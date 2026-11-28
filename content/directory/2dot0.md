@@ -32,7 +32,6 @@ company_country: "India"
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://2dot0farms.com/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://2dot0farms.com/))
 - **2026-11-16** — Classified as Biochar, supplier, 🟡 Moderate ([source](https://2dot0farms.com/))
 - **2026-11-16** — Classified as Enabling Tech, review needed, 🟡 Moderate

@@ -37,7 +37,6 @@ HyveGeo is a climate-tech startup with operations in Cambridge, England and Abu 
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.hyvegeo.com/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://www.hyvegeo.com/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://www.cnn.com/2025/03/30/business/hyvegeo-green-desert-microalgae-charcoal-spc))
 - **2026-04-19** — Merged a duplicate entry: HyveGeo

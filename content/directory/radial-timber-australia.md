@@ -35,7 +35,6 @@ Radial Timber is a Victorian (Australia) hardwood timber company founded in 2001
 
 - **2026-11-28** — Back on the published directory, confirmed on 2026-11-28: the company's own website carries its name ([source](https://radialtimbers.com.au/))
 - **2026-11-28** — Taken off the published directory until confirmed: no website of its own that carries its name, no registry entry
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://radialtimbers.com.au/))
 - **2026-11-16** — Status Active → Moderate
 - **2026-11-16** — Classified as Biochar, side business, 🟢 Active ([source](https://radialtimbers.com.au/))

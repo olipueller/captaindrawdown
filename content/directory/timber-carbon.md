@@ -36,7 +36,6 @@ Timber Carbon (Timber Carbon Solutions AG) is a Zurich-based Swiss firm that dev
 
 - **2026-11-28** — Focus changed from ecosystem to supplier: the company is a supplier by its method (Biomass in building materials)
 - **2026-11-28** — Method changed from Services and field building to Biomass in building materials; Role is now supplier ([source](https://timbercarbon.ch/technology))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Services and field building ([source](https://timbercarbon.ch/))
 - **2026-11-17** — News: Timber Carbon: A building made of concrete and steel still contains wood. A credible baseline has... ([source](https://www.linkedin.com/company/timbercarbon/#post-77c4c8a63049))
 - **2026-11-16** — company correction: Timber Carbon is the carbon entity (timbercarbon.ch, linkedin timbercarbon); reactivated, Timber Finance record merged…

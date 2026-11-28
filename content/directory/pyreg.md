@@ -38,7 +38,6 @@ PYREG GmbH is a German cleantech company founded in 2009 as a TH Bingen Universi
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://pyreg.com/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://pyreg.com/))
 - **2026-11-24** — News: Pyreg: Industrial-scale data is essential when evaluating how PFAS treatment performs under real... ([source](https://www.linkedin.com/company/pyreg-gmbh/#post-f925f4595ba5))

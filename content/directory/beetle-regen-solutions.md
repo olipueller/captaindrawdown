@@ -37,7 +37,6 @@ Beetle Regen Solutions is an India-based regenerative agriculture startup founde
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.beetleregen.com/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Smallholder kiln projects ([source](https://www.beetleregen.com/))
 - **2026-09-19** — News: Beetle Regen Solutions: Beetle Regen Solutions has partnered with IDH India and BESTSELLER on a new ([source](https://www.linkedin.com/company/beetle-regen-solutions/#post-ef3208ce8351))
 - **2026-09-07** — News: Tapovanam Organic Farming Systems: Announcing Cohort 2 of our India CDR Startup #Accelerator… ([source](https://www.linkedin.com/company/tapovanam-organic-farming-systems-sustainable-business-regenerative-agriculture/#post-965deb7d47d8))

@@ -37,7 +37,6 @@ company_country: "United States"
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Pathway changed from Enabling Tech to Ocean CDR; Method set to Services and field building ([source](https://cworthy.org/))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.cworthy.org/media))
 - **2026-04-18** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://cworthy.org/))

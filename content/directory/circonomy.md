@@ -37,7 +37,6 @@ Circonomy is a Singapore-based climate tech startup specialized in carbon remova
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Smallholder kiln projects ([source](https://www.circonomy.co/))
 - **2026-11-26** — News: Circonomy: Introducing the first biochar standard with real-time digital monitoring. Today, Carbon... ([source](https://www.linkedin.com/company/circonomy/#post-dad7580b9d9b))
 - **2026-10-26** — News: Circonomy: Introducing the first biochar standard with real-time digital monitoring. Today, Carbon… ([source](https://www.linkedin.com/company/circonomy/#post-59df8384859d))

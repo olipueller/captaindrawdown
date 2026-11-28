@@ -38,7 +38,6 @@ The Direct Air Capture Coalition was founded in 2022 as a non-profit, multi-stak
 
 - **2026-11-28** — Status: No recent evidence → Active. Rests on a public mention on 2026-07-23.
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://daccoalition.org/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Services and field building ([source](https://daccoalition.org/))
 - **2026-11-15** — Status Active → Moderate
 - **2026-08-15** — Status Moderate → Active

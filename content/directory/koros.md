@@ -37,7 +37,6 @@ Koros is a Philippines-based biochar venture, spun out of Freya (a Spanish-Filip
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://koros.earth/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://koros.earth/))
 - **2026-08-15** — Status Moderate → Active
 - **2026-07-26** — News: Koros: On November 28th, Koros reached a key R&amp;D milestone by formalizing a research and… ([source](https://www.linkedin.com/company/koros-biochar/#post-d6c24a9c700b))

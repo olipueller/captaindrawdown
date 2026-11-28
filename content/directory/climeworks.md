@@ -51,7 +51,6 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Solid sorbent ([source](https://climeworks.com/))
 - **2026-11-27** — News: Climeworks | LinkedIn ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7532064541539749888/))
 - **2026-11-26** — News: US non-profit, agri-tech company partner to scale African biochar ([source](https://www.qcintel.com/carbon/article/us-non-profit-agri-tech-company-partner-to-scale-african-biochar-78205.html))
@@ -81,6 +80,7 @@ Projects that carbon-credit registries list under this company's name:
 - **2026-10-20** — News: Terraton Issues First Carbon Removal Credits from Agricultural Waste, Signs Agreements with… ([source](https://www.voiceofalexandria.com/news/national_business_news/terraton-issues-first-carbon-removal-credits-from-agricultural-waste-signs-agreements-with-climeworks-solutions-climate/article_d96a7803-8de9-5177-9ccd-3379327b6784.html))
 - **2026-10-20** — News: Terraton Issues First Carbon Removal Credits from Agricultural Waste, Signs Agreements with… ([source](https://www.finanzwire.com/press-release/terraton-issues-first-carbon-removal-credits-from-agricultural-waste-signs-agreements-with-climeworks-solutions-climate-impact-partners-carbonfuture-cur8-and-terraset-PEWExVWMRQY))
 - **2026-10-20** — News: Terraton Issues First Carbon Removal Credits from Agricultural Waste, Signs Agreements with… ([source](https://lifestyle.middletownlifemagazine.com/story/771038/terraton-issues-first-carbon-removal-credits-from-agricultural-waste-signs-agreements-with-climeworks-solutions-climate-impact-partners-carbonfuture-cur8-and-terraset/))
+- **2026-10-20** — News: EXCLUSIVE: Terraton Signs Offtakes With Climeworks And Climate Impact Partners ([source](https://carbonherald.com/exclusive-terraton-signs-offtakes-with-climeworks-climate-impact-partners/?utm_source=rss&utm_medium=rss&utm_campaign=exclusive-terraton-signs-offtakes-with-climeworks-climate-impact-partners))
 
 ---
 

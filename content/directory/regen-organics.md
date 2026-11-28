@@ -37,7 +37,6 @@ Regen Organics is a Nairobi-based social venture and founding member of The Sane
 ## History
 
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://www.regenorganics.co/))
 - **2026-09-15** — Status Suspect → Active ([source](https://www.regenorganics.co/))
 - **2026-06-15** — Status Active → Suspect ([source](https://www.regenorganics.co/))

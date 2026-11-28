@@ -37,7 +37,6 @@ Nature Broking is a UK-based natural capital brokerage that builds and manages t
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.naturebroking.com/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.naturebroking.com/))
 - **2026-11-27** — News: Nature Broking: In the first half of 2026, UK companies spent £1.8m on carbon credits from UK... ([source](https://www.linkedin.com/company/nature-broking/#post-817efd30df45))

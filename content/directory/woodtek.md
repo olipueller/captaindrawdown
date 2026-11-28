@@ -34,7 +34,6 @@ Woodtek Engineering Ltd is a family-run engineering and fabrication company in W
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — LinkedIn link removed: it led to the page of the sister company Carbon Hill; the size class read from it is removed with it
 - **2026-11-28** — Merged a duplicate entry: Woodtek Engineering and its biochar business are one family firm in Welshpool
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)

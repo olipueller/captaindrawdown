@@ -37,7 +37,6 @@ The European Biochar Industry Consortium (EBI), now operating as Biochar Europe,
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company posts under its name on its own LinkedIn page ([source](https://www.linkedin.com/company/biochareurope/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Services and field building ([source](https://www.biochareurope.eu/))
 - **2026-08-30** — News: CarStorCon: „Decarbonizing the Built Environment with Biochar: A Blueprint“ - das Whitepaper von ([source](https://www.linkedin.com/company/carstorcon-technologies/#post-3c105b05636a))
 - **2026-08-15** — Status Moderate → Active

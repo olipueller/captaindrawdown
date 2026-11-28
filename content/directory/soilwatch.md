@@ -40,7 +40,6 @@ SoilWatch is a climate tech company that helps nature-based carbon removal proje
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://soilwatch.eu/))
 - **2026-11-28** — Pathway changed from CDR in general to Biochar; Method changed from Advisory and project development to Biochar production; Role is now… ([source](https://soilwatch.eu/carbon-removals))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Advisory and project development ([source](https://soilwatch.eu/))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://soilwatch.eu/))

@@ -37,7 +37,6 @@ As an adjacent activity, it operates a biochar production line using Pyreg pyrol
 ## History
 
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status…
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://skanefro.se/))
 - **2026-04-19** — Classified as Biochar, side business, 🟢 Active ([source](https://skanefro.se/om-oss/))
 - **2026-04-19** — Classified as Biochar, supplier, 🟢 Active ([source](https://skanefro.se/biokol/))

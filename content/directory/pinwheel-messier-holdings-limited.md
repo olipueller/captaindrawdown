@@ -39,7 +39,6 @@ Pinwheel (trading name of Messier Holdings Limited) is a UK-based climate engage
 
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.pinwheel.earth/))
-- **2026-11-28** — Secondary pathways set to Biochar, Mineralization, Biomass Burial
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://www.pinwheel.earth/))
 - **2026-04-19** — Classified as Enabling Tech, ecosystem, 🟢 Active ([source](https://www.pinwheel.earth/))

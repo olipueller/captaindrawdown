@@ -49,7 +49,6 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar production ([source](https://fasera.com/))
 - **2026-05-11** — Status Moderate → Active ([source](https://fasera.com/products/biochar/))
 - **2026-05-01** — Status Active → Moderate ([source](https://fasera.com/products/biochar/))

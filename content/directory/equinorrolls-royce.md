@@ -36,7 +36,6 @@ In April 2024 it acquired Rolls-Royce's amine-based liquid-solvent DAC intellect
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Liquid solvent ([source](https://www.equinor.com/))
 - **2026-09-01** — News: Equinor/Rolls Royce: More gas for Troll A and Kollsnes Thirty years after the Troll A platform… ([source](https://www.linkedin.com/company/equinor/#post-1a19db08e55e))
 - **2026-05-01** — Status Moderate → Active ([source](https://www.gov.uk/government/publications/direct-air-capture-and-greenhouse-gas-removal-innovation-programme-selected-projects/direct-air-capture-and-greenhouse-gas-removal-innovation-programme-phase-2-projects))

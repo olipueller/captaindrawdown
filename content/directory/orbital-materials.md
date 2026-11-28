@@ -34,7 +34,6 @@ Orbital Materials is an AI-for-materials company founded in late 2022, headquart
 ## History
 
 - **2026-11-28** — Status: Suspect → Active. Rests on a registry entry of 2025-12-02.
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Solid sorbent ([source](https://www.orbitalmaterials.com))
 - **2026-06-15** — Status Moderate → Suspect ([source](https://tracxn.com/d/companies/orbital-materials/__BnXe7XTnvbT8EtTO5E13os14IjecGZGmscLm-cFWR3Q))
 - **2026-05-01** — Status Active → Moderate ([source](https://tracxn.com/d/companies/orbital-materials/__BnXe7XTnvbT8EtTO5E13os14IjecGZGmscLm-cFWR3Q))

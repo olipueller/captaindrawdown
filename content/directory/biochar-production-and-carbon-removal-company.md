@@ -36,7 +36,6 @@ CapChar is a UK carbon removal company developing on-farm biochar production tec
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Focus changed from supplier to ecosystem: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28** — Method set to Pyrolysis equipment ([source](https://capchar.com/))
 - **2026-11-16** — renamed: 'Biochar Production and Carbon Removal Company' was the page title, the company is CapChar ([source](https://capchar.com/))

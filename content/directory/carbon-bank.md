@@ -37,7 +37,6 @@ Carbon Bank is a UK CDR project developer based in Stroud, Gloucestershire and p
 ## History
 
 - **2026-11-28** — Status: Suspect → Active. Rests on a public mention on 2026-07-29.
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Cropland rock application ([source](https://www.carbonbank.co.uk/))
 - **2026-11-15** — Status Active → Suspect ([source](https://www.carbonbank.co.uk/))
 - **2026-08-15** — Status Suspect → Active ([source](https://www.carbonbank.co.uk/))

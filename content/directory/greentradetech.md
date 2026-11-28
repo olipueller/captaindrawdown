@@ -37,7 +37,6 @@ GreenTrade (GreenTrade Impact GmbH) is a Berlin-based marketplace founded in 202
 ## History
 
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://greentrade.tech/))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Pathway renamed from Enabling Tech to CDR in general: serving several pathways is a role (enabling), not a pathway of its own
 - **2026-11-28** — Method set to Marketplace and broker ([source](https://greentrade.tech/))
 - **2026-10-15** — Status Moderate → Active

@@ -36,7 +36,6 @@ Clean Energy Systems develops patented oxy-fuel combustion systems derived from 
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://globalenergynetwork.net/news-item/schlumberger-new-energy-chevron-and-microsoft-develop-bioenergy-project/))
 - **2026-11-28** — Method set to Capture technology and project development ([source](https://www.cleanenergysystems.com/))
 - **2026-08-15** — Status Likely Dead → Active ([source](https://globalenergynetwork.net/news-item/schlumberger-new-energy-chevron-and-microsoft-develop-bioenergy-project/))

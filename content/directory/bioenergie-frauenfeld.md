@@ -38,7 +38,6 @@ Bioenergie Frauenfeld AG is a Swiss wood CHP plant operator jointly owned by Ene
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.bioenergie-frauenfeld.ch/))
 - **2026-11-13** — News: Bioenergie Frauenfeld: More than 70% of all biochar carbon removal delivered worldwide in… ([source](https://www.linkedin.com/company/bioenergie-frauenfeld/#post-542926d6ae99))
 - **2026-10-12** — News: Bioenergie Frauenfeld: Bioenergie Frauenfeld AG issues first Credits into Isometric registry We… ([source](https://www.linkedin.com/company/bioenergie-frauenfeld/#post-d3b934415a1f))

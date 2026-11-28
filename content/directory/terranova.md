@@ -37,7 +37,6 @@ Terranova (formerly Levitree) is a San Francisco/Berkeley-based terraforming rob
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Merged a duplicate entry: Terranova is the new name of Levitree
 - **2026-11-28** — Method set to Biomass burial on land ([source](https://www.terranova.inc/))
 - **2026-11-28** — Method set to Biomass burial on land ([source](https://www.levitree.com/))

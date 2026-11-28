@@ -36,7 +36,6 @@ Strategic Biofuels is a US project development company building a flagship BECCS
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biomass power and heat with CCS ([source](https://strategicbiofuels.com/))
 - **2026-11-01** — News: Louisiana Green Fuels — other-emerging ([source](https://strategicbiofuels.com/news/new-carbon-cycle-from-louisiana-forests-to-reliable-power))
 - **2026-10-04** — News: Strategic Biofuels: Valmet has been selected to provide biomass power generation and flue gas… ([source](https://www.linkedin.com/company/strategic-biofuels/#post-41c9d00dbfb4))

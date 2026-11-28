@@ -38,7 +38,6 @@ The U.S. Biochar Coalition (USBC) is a Washington, DC-based industry trade assoc
 
 - **2026-11-28** — Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company.
 - **2026-11-28** — Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://usbiocharcoalition.org))
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Services and field building ([source](https://usbiocharcoalition.org))
 - **2026-10-15** — Status Moderate → Active
 - **2026-06-15** — Status Active → Moderate

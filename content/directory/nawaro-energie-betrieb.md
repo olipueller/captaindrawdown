@@ -36,7 +36,6 @@ NAWARO ENERGIE Betrieb GmbH is an Austrian bioenergy producer headquartered in Z
 
 ## History
 
-- **2026-11-28** — Secondary pathways set to none
 - **2026-11-28** — Method set to Biochar as a co-product ([source](https://www.nawaro-energie.at))
 - **2026-11-06** — News: #gemeinsam #syncraft #rückwärtskraftwerk #bioenergie | SYNCRAFT ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7524391316571619328/))
 - **2026-09-15** — Status Likely Dead → Active ([source](https://www.nawaro-energie.at/willkommen-auf-der-website-von-nawaro-energie/))
