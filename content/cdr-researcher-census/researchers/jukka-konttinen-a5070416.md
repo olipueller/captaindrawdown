@@ -1,7 +1,7 @@
 ---
 title: "Jukka Konttinen"
 description: "Jukka Konttinen, Tampere University, Finland. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2108 by activity, 69 by citations; Europe rank 847 by activity, 40 by citations). 87 publications, h-index 29, 2,707 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/jukka-konttinen-a5070416/"
 layout: "researcher"
 pathway: "BECCS"

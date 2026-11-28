@@ -1,7 +1,7 @@
 ---
 title: "Leah K. Clayton"
 description: "Leah K. Clayton, Yale University, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 3 by activity, 169 by citations). 14 publications, h-index 6, 197 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/leah-k-clayton-a5040720/"
 layout: "researcher"
 pathway: "Biomass Burial"

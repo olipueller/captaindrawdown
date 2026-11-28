@@ -1,7 +1,7 @@
 ---
 title: "Yan Yang"
 description: "Yan Yang, Beijing Forestry University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 353 by activity, 59 by citations). 124 publications, h-index 36, 4,907 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/yan-yang-a5101582/"
 layout: "researcher"
 pathway: "Biochar"

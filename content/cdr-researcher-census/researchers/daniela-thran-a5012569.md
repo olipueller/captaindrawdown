@@ -1,7 +1,7 @@
 ---
 title: "Daniela Thrän"
 description: "Daniela Thrän, Helmholtz Centre for Environmental Research, Germany. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 5 by activity, 588 by citations; Europe rank 4 by activity, 279 by citations), CDR in general (worldwide rank 42 by activity, 78 by citations; Europe rank 31 by activity, 52 by citations). 473 publications, h-index 52, 8,895 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/daniela-thran-a5012569/"
 layout: "researcher"
 pathway: "CDR in general"

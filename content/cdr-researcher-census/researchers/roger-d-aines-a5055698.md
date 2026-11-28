@@ -1,7 +1,7 @@
 ---
 title: "Roger D. Aines"
 description: "Roger D. Aines, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 378 by activity, 30 by citations). 173 publications, h-index 37, 5,068 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/roger-d-aines-a5055698/"
 layout: "researcher"
 pathway: "CDR in general"

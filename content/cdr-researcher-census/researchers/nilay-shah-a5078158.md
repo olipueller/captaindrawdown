@@ -1,7 +1,7 @@
 ---
 title: "Nilay Shah"
 description: "Nilay Shah, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 22 by activity, 128 by citations; Europe rank 9 by activity, 42 by citations), BECCS (worldwide rank 11 by activity, 863 by citations; Europe rank 9 by activity, 412 by citations). 779 publications, h-index 94, 45,594 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/nilay-shah-a5078158/"
 layout: "researcher"
 pathway: "DAC"

@@ -1,7 +1,7 @@
 ---
 title: "Daniel Goodwin"
 description: "Daniel Goodwin, McGovern Institute, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1014 by activity, 60 by citations). 25 publications, h-index 13, 2,453 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/daniel-goodwin-a5039142/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

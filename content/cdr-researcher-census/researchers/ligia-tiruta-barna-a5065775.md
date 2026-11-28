@@ -1,7 +1,7 @@
 ---
 title: "Ligia Tiruta-Barna"
 description: "Ligia Tiruta-Barna, INSA Toulouse, France. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 34 by activity, 27 by citations; Europe rank 12 by activity, 13 by citations). 182 publications, h-index 33, 3,839 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/ligia-tiruta-barna-a5065775/"
 layout: "researcher"
 pathway: "Biomass Burial"

@@ -1,7 +1,7 @@
 ---
 title: "Jiliang Ma"
 description: "Jiliang Ma, Southeast University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 95 by activity, 807 by citations). 153 publications, h-index 26, 2,342 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/jiliang-ma-a5056033/"
 layout: "researcher"
 pathway: "DAC"

@@ -1,7 +1,7 @@
 ---
 title: "Baolin Wang"
 description: "Baolin Wang, Qilu University of Technology, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 34 by activity, 19 by citations). 42 publications, h-index 14, 499 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/baolin-wang-a5100648/"
 layout: "researcher"
 pathway: "Mineralization"

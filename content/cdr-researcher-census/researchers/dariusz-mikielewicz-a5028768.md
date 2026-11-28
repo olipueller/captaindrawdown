@@ -1,7 +1,7 @@
 ---
 title: "Dariusz Mikielewicz"
 description: "Dariusz Mikielewicz, Gdańsk University of Technology, Poland. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 24 by activity, 279 by citations; Europe rank 17 by activity, 152 by citations). 253 publications, h-index 29, 2,747 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/dariusz-mikielewicz-a5028768/"
 layout: "researcher"
 pathway: "BECCS"

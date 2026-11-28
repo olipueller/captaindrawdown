@@ -1,7 +1,7 @@
 ---
 title: "Christopher T. Reinhard"
 description: "Christopher T. Reinhard, Georgia Institute of Technology, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 3 by activity, 4 by citations), Ocean CDR (worldwide rank 177 by activity, 95 by citations). 246 publications, h-index 59, 15,527 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

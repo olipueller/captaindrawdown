@@ -1,7 +1,7 @@
 ---
 title: "Christopher R. Pearce"
 description: "Christopher R. Pearce, National Oceanography Centre, United Kingdom. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 52 by activity, 141 by citations; Europe rank 27 by activity, 48 by citations), Enhanced Weathering (worldwide rank 111 by activity, 38 by citations; Europe rank 62 by activity, 29 by citations). 117 publications, h-index 35, 4,619 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/christopher-r-pearce-a5070628/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

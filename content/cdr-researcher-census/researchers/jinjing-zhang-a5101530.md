@@ -1,7 +1,7 @@
 ---
 title: "Jinjing Zhang"
 description: "Jinjing Zhang, Jilin Agricultural University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 100 by activity, 797 by citations). 81 publications, h-index 28, 2,217 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/jinjing-zhang-a5101530/"
 layout: "researcher"
 pathway: "Biochar"

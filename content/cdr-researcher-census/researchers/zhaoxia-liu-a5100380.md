@@ -1,7 +1,7 @@
 ---
 title: "Zhaoxia Liu"
 description: "Zhaoxia Liu, Shandong University of Science and Technology, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1660 by activity, 48 by citations). 59 publications, h-index 18, 1,537 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/zhaoxia-liu-a5100380/"
 layout: "researcher"
 pathway: "Biochar"

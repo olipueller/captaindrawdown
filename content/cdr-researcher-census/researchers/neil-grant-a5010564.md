@@ -1,7 +1,7 @@
 ---
 title: "Neil Grant"
 description: "Neil Grant, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 1515 by activity, 85 by citations). 25 publications, h-index 12, 819 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/neil-grant-a5010564/"
 layout: "researcher"
 pathway: "CDR in general"

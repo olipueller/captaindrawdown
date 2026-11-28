@@ -1,7 +1,7 @@
 ---
 title: "Miguel Portillo‐Estrada"
 description: "Miguel Portillo‐Estrada, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 262 by activity, 88 by citations). 70 publications, h-index 24, 2,090 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/miguel-portilloestrada-a5038713/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

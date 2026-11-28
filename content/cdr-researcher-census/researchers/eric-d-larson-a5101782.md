@@ -1,7 +1,7 @@
 ---
 title: "Eric D. Larson"
 description: "Eric D. Larson, Princeton University, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 72 by activity, 304 by citations). 134 publications, h-index 44, 8,149 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/eric-d-larson-a5101782/"
 layout: "researcher"
 pathway: "BECCS"

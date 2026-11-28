@@ -1,7 +1,7 @@
 ---
 title: "Daniele Molognoni"
 description: "Daniele Molognoni, Leitat Technological Center, Spain. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 60 by activity, 1950 by citations; Europe rank 45 by activity, 834 by citations). 59 publications, h-index 20, 1,567 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/daniele-molognoni-a5004963/"
 layout: "researcher"
 pathway: "BECCS"

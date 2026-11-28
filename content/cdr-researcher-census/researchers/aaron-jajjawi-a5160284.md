@@ -1,7 +1,7 @@
 ---
 title: "Aaron Jajjawi"
 description: "Aaron Jajjawi, Forschungszentrum Jülich, Germany. CDR Researcher Census top lists (2026-12): DAC (Europe rank 49 by activity, 573 by citations). h-index n/a, 0 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/aaron-jajjawi-a5160284/"
 layout: "researcher"
 pathway: "DAC"

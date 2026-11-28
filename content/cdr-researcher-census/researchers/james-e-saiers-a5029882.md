@@ -1,7 +1,7 @@
 ---
 title: "James E. Saiers"
 description: "James E. Saiers, Yale University, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 38 by activity, 513 by citations). 194 publications, h-index 48, 6,968 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/james-e-saiers-a5029882/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

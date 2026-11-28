@@ -1,7 +1,7 @@
 ---
 title: "Claudia Kammann"
 description: "Claudia Kammann, Hochschule Geisenheim University, Germany. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 7 by activity, 7 by citations; Europe rank 6 by activity, 3 by citations), Enhanced Weathering (worldwide rank 98 by activity, 616 by citations). 188 publications, h-index 56, 16,379 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/claudia-kammann-a5061014/"
 layout: "researcher"
 pathway: "Biochar"

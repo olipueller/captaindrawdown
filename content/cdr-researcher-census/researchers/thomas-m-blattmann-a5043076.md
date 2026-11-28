@@ -1,7 +1,7 @@
 ---
 title: "Thomas M. Blattmann"
 description: "Thomas M. Blattmann, Nanyang Technological University, Singapore. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 67 by activity, 156 by citations). 119 publications, h-index 23, 1,821 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/thomas-m-blattmann-a5043076/"
 layout: "researcher"
 pathway: "Biomass Burial"

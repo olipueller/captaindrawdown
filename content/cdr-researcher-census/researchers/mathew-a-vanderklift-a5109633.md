@@ -1,7 +1,7 @@
 ---
 title: "Mathew A. Vanderklift"
 description: "Mathew A. Vanderklift, CSIRO Environment, Australia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 2600 by activity, 75 by citations). 96 publications, h-index 38, 8,357 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/mathew-a-vanderklift-a5109633/"
 layout: "researcher"
 pathway_row: "Ocean CDR"

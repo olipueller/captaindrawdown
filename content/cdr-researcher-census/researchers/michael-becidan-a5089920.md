@@ -1,7 +1,7 @@
 ---
 title: "Michaël Becidan"
 description: "Michaël Becidan, SINTEF Energy Research, Norway. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 14 by activity, 649 by citations; Europe rank 11 by activity, 309 by citations). 68 publications, h-index 21, 1,563 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/michael-becidan-a5089920/"
 layout: "researcher"
 pathway: "BECCS"

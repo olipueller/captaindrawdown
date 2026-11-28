@@ -1,7 +1,7 @@
 ---
 title: "Onno Cramer"
 description: "Onno Cramer. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 69 by activity, 1959 by citations). 6 publications, h-index n/a, 0 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/onno-cramer-a5107153/"
 layout: "researcher"
 pathway: "BECCS"

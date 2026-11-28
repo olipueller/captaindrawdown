@@ -1,7 +1,7 @@
 ---
 title: "Raynald Giovine"
 description: "Raynald Giovine, University of California, Berkeley, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 767 by activity, 53 by citations). 93 publications, h-index 24, 2,329 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/raynald-giovine-a5041154/"
 layout: "researcher"
 pathway: "DAC"

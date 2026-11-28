@@ -1,7 +1,7 @@
 ---
 title: "Lucilla Boito"
 description: "Lucilla Boito, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 20 by activity, 171 by citations; Europe rank 13 by activity, 93 by citations). 30 publications, h-index 5, 101 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/lucilla-boito-a5094096/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

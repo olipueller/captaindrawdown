@@ -1,7 +1,7 @@
 ---
 title: "Frances Wang"
 description: "Frances Wang, United States. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 519 by activity, 33 by citations). 177 publications, h-index 39, 8,193 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/frances-wang-a5008163/"
 layout: "researcher"
 pathway: "CDR in general"

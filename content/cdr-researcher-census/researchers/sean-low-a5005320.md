@@ -1,7 +1,7 @@
 ---
 title: "Sean Low"
 description: "Sean Low, Aarhus University, Denmark. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 10 by activity, 4 by citations; Europe rank 8 by activity, 3 by citations), Ocean CDR (worldwide rank 821 by activity, 90 by citations; Europe rank 315 by activity, 38 by citations). 77 publications, h-index 25, 2,028 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/sean-low-a5005320/"
 layout: "researcher"
 pathway: "CDR in general"

@@ -1,7 +1,7 @@
 ---
 title: "Selene Cobo"
 description: "Selene Cobo, Universidad de Cantabria, Spain. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 75 by activity, 242 by citations; Europe rank 50 by activity, 154 by citations). 37 publications, h-index 13, 827 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/selene-cobo-a5082806/"
 layout: "researcher"
 pathway: "DAC"

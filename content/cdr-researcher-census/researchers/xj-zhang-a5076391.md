@@ -1,7 +1,7 @@
 ---
 title: "X.J. Zhang"
 description: "X.J. Zhang, Zhejiang University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 271 by activity, 54 by citations). 25 publications, h-index 16, 670 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/xj-zhang-a5076391/"
 layout: "researcher"
 pathway: "DAC"

@@ -1,7 +1,7 @@
 ---
 title: "Helen S. Findlay"
 description: "Helen S. Findlay, Plymouth Marine Laboratory, United Kingdom. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 52 by activity, 418 by citations; Europe rank 26 by activity, 142 by citations). 145 publications, h-index 35, 6,018 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/helen-s-findlay-a5034359/"
 layout: "researcher"
 pathway: "Ocean CDR"

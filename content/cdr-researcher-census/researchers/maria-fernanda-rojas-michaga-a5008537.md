@@ -1,7 +1,7 @@
 ---
 title: "Maria Fernanda Rojas Michaga"
 description: "Maria Fernanda Rojas Michaga, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 6193 by activity, 99 by citations; Europe rank 1277 by activity, 30 by citations). 16 publications, h-index 5, 718 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/maria-fernanda-rojas-michaga-a5008537/"
 layout: "researcher"
 pathway: "BECCS"

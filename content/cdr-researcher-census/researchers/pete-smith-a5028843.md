@@ -1,7 +1,7 @@
 ---
 title: "Pete Smith"
 description: "Pete Smith, University of Aberdeen, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 29 by activity, 41 by citations; Europe rank 17 by activity, 15 by citations), Enhanced Weathering (worldwide rank 205 by activity, 98 by citations). 1,254 publications, h-index 177, 135,884 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/pete-smith-a5028843/"
 layout: "researcher"
 pathway: "Biochar"

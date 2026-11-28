@@ -1,7 +1,7 @@
 ---
 title: "Lina Röschel"
 description: "Lina Röschel, Research Institute for Sustainability at GFZ, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 15 by activity, 448 by citations; Europe rank 8 by activity, 157 by citations). 32 publications, h-index 7, 442 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/lina-roschel-a5025340/"
 layout: "researcher"
 pathway: "Ocean CDR"

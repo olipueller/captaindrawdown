@@ -1,7 +1,7 @@
 ---
 title: "Sezai Erċışlı"
 description: "Sezai Erċışlı, Atatürk University, Turkey. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 1251 by activity, 45 by citations). 876 publications, h-index 71, 23,222 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/sezai-ercsl-a5005566/"
 layout: "researcher"
 pathway: "Biochar"

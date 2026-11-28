@@ -1,7 +1,7 @@
 ---
 title: "Cai Liang"
 description: "Cai Liang, Southeast University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 94 by activity, 806 by citations). 156 publications, h-index 24, 2,058 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/cai-liang-a5109707/"
 layout: "researcher"
 pathway: "DAC"

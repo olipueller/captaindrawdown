@@ -1,7 +1,7 @@
 ---
 title: "Ahmed M. Elgarahy"
 description: "Ahmed M. Elgarahy, Port Said University, Egypt. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 7711 by activity, 48 by citations). 106 publications, h-index 47, 11,415 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/ahmed-m-elgarahy-a5076554/"
 layout: "researcher"
 pathway: "Biochar"

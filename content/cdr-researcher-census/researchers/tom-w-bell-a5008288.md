@@ -1,7 +1,7 @@
 ---
 title: "Tom W. Bell"
 description: "Tom W. Bell, Woods Hole Oceanographic Institution, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 822 by activity, 74 by citations). 258 publications, h-index 32, 3,925 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/tom-w-bell-a5008288/"
 layout: "researcher"
 pathway: "Ocean CDR"

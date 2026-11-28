@@ -1,7 +1,7 @@
 ---
 title: "Peter Psarras"
 description: "Peter Psarras, University of Pennsylvania, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 129 by activity, 68 by citations). 63 publications, h-index 19, 3,102 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/peter-psarras-a5075179/"
 layout: "researcher"
 pathway: "DAC"

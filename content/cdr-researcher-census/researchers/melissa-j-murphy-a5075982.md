@@ -1,7 +1,7 @@
 ---
 title: "Melissa J. Murphy"
 description: "Melissa J. Murphy, Carbon Drawdown Initiative, Germany. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 75 by activity, 199 by citations; Europe rank 47 by activity, 105 by citations). 49 publications, h-index 15, 1,278 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/melissa-j-murphy-a5075982/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -37,9 +37,7 @@ robots: "index, follow"
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-0921-1467">ORCID</a> · <a href="https://openalex.org/A5075982781">OpenAlex</a></td></tr>
 </table>
 
-<p class="cd-note-line"><strong>Disclosure:</strong> Carbon Drawdown Initiative publishes this website. Its researchers are counted and ranked by the same rules as everyone else.</p>
-
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<p class="cd-note-line"><strong>Disclosure:</strong> Carbon Drawdown Initiative publishes this website; its researchers are counted and ranked by the same rules as everyone else. Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 

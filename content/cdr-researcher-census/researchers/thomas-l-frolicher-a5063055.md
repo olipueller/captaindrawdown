@@ -1,7 +1,7 @@
 ---
 title: "Thomas L. Frölicher"
 description: "Thomas L. Frölicher, University of Bern, Switzerland. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 84 by activity, 1139 by citations; Europe rank 45 by activity, 395 by citations). 402 publications, h-index 67, 18,236 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/thomas-l-frolicher-a5063055/"
 layout: "researcher"
 pathway: "Ocean CDR"

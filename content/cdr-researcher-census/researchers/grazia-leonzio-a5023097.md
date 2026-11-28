@@ -1,7 +1,7 @@
 ---
 title: "Grazia Leonzio"
 description: "Grazia Leonzio, University of Cagliari, Italy. CDR Researcher Census top lists (2026-12): DAC (Europe rank 37 by activity, 45 by citations). 89 publications, h-index 29, 2,450 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/grazia-leonzio-a5023097/"
 layout: "researcher"
 pathway: "DAC"

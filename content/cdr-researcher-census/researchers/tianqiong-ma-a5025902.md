@@ -1,7 +1,7 @@
 ---
 title: "Tianqiong Ma"
 description: "Tianqiong Ma, King Abdulaziz City for Science and Technology, Saudi Arabia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 766 by activity, 31 by citations). 56 publications, h-index 19, 4,410 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/tianqiong-ma-a5025902/"
 layout: "researcher"
 pathway: "DAC"

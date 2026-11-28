@@ -1,7 +1,7 @@
 ---
 title: "Hanna Lee"
 description: "Hanna Lee, Norwegian University of Science and Technology, Norway. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 69 by activity, 124 by citations; Europe rank 47 by activity, 81 by citations). 145 publications, h-index 35, 7,336 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/hanna-lee-a5044293/"
 layout: "researcher"
 pathway: "CDR in general"

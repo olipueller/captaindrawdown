@@ -1,7 +1,7 @@
 ---
 title: "Lorie Hamelin"
 description: "Lorie Hamelin, INSA Toulouse, France. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 30 by activity, 25 by citations; Europe rank 10 by activity, 12 by citations). 173 publications, h-index 33, 4,241 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/lorie-hamelin-a5085714/"
 layout: "researcher"
 pathway: "CDR in general"

@@ -1,7 +1,7 @@
 ---
 title: "Miranda Boettcher"
 description: "Miranda Boettcher, Stiftung Wissenschaft und Politik, German Institute for International and Security Affairs, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 5 by activity, 70 by citations; Europe rank 4 by activity, 31 by citations), CDR in general (worldwide rank 137 by activity, 65 by citations; Europe rank 94 by activity, 44 by citations). 86 publications, h-index 18, 1,027 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/miranda-boettcher-a5061263/"
 layout: "researcher"
 pathway: "Ocean CDR"

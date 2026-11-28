@@ -1,7 +1,7 @@
 ---
 title: "Ruey‐an Doong"
 description: "Ruey‐an Doong, National Tsing Hua University, Taiwan. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 298 by activity, 87 by citations). 372 publications, h-index 72, 16,396 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/rueyan-doong-a5014552/"
 layout: "researcher"
 pathway: "BECCS"

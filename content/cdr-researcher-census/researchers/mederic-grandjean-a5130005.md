@@ -1,7 +1,7 @@
 ---
 title: "Médéric Grandjean"
 description: "Médéric Grandjean. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 96 by activity, 6611 by citations). 4 publications, h-index n/a, 0 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/mederic-grandjean-a5130005/"
 layout: "researcher"
 pathway: "Biochar"

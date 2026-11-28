@@ -1,7 +1,7 @@
 ---
 title: "Sergey Paltsev"
 description: "Sergey Paltsev, Massachusetts Institute of Technology, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 380 by activity, 16 by citations). 381 publications, h-index 60, 12,367 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/sergey-paltsev-a5010348/"
 layout: "researcher"
 pathway: "DAC"

@@ -1,7 +1,7 @@
 ---
 title: "Sebastian Haas"
 description: "Sebastian Haas, Austria. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 65 by activity, 154 by citations; Europe rank 37 by activity, 58 by citations). 4 publications, h-index 3, 60 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/sebastian-haas-a5031323/"
 layout: "researcher"
 pathway: "Biomass Burial"

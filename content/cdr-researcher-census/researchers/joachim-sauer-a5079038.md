@@ -1,7 +1,7 @@
 ---
 title: "Joachim Sauer"
 description: "Joachim Sauer, Humboldt-Universität zu Berlin, Germany. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 5229 by activity, 58 by citations; Europe rank 1091 by activity, 20 by citations). 588 publications, h-index 99, 32,355 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/joachim-sauer-a5079038/"
 layout: "researcher"
 pathway: "DAC"

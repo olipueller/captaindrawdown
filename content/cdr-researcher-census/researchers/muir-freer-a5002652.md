@@ -1,7 +1,7 @@
 ---
 title: "Muir Freer"
 description: "Muir Freer, Tyndall Centre for Climate Change Research, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 254 by activity, 25 by citations; Europe rank 145 by activity, 13 by citations). 11 publications, h-index 6, 470 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/muir-freer-a5002652/"
 layout: "researcher"
 pathway: "BECCS"

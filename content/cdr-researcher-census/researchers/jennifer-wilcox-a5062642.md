@@ -1,7 +1,7 @@
 ---
 title: "Jennifer Wilcox"
 description: "Jennifer Wilcox, University of Pennsylvania, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 251 by activity, 6 by citations). 244 publications, h-index 67, 23,105 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/jennifer-wilcox-a5062642/"
 layout: "researcher"
 pathway: "DAC"

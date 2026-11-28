@@ -1,7 +1,7 @@
 ---
 title: "Charlotte Levy"
 description: "Charlotte Levy, Carbon180, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 88 by activity, 200 by citations). 12 publications, h-index 5, 220 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/charlotte-levy-a5052055/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

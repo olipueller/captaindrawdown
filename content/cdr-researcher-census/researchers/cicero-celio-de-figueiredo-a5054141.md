@@ -1,7 +1,7 @@
 ---
 title: "Cícero Célio de Figueiredo"
 description: "Cícero Célio de Figueiredo, Universidade de Brasília, Brazil. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 45 by activity, 1507 by citations). 158 publications, h-index 33, 3,648 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/cicero-celio-de-figueiredo-a5054141/"
 layout: "researcher"
 pathway: "Biochar"

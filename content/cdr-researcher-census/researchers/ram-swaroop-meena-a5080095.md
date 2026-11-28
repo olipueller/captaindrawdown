@@ -1,7 +1,7 @@
 ---
 title: "Ram Swaroop Meena"
 description: "Ram Swaroop Meena, Banaras Hindu University, India. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 67 by activity, 2606 by citations). 377 publications, h-index 70, 13,947 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/ram-swaroop-meena-a5080095/"
 layout: "researcher"
 pathway: "Biochar"

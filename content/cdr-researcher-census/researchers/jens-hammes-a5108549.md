@@ -1,7 +1,7 @@
 ---
 title: "Jens Hammes"
 description: "Jens Hammes, Carbon Drawdown Initiative, Germany. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 36 by activity, 347 by citations; Europe rank 23 by activity, 156 by citations). h-index 2, 10 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/jens-hammes-a5108549/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -36,9 +36,7 @@ robots: "index, follow"
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-4502-3789">ORCID</a> · <a href="https://openalex.org/A5108549613">OpenAlex</a></td></tr>
 </table>
 
-<p class="cd-note-line"><strong>Disclosure:</strong> Carbon Drawdown Initiative publishes this website. Its researchers are counted and ranked by the same rules as everyone else.</p>
-
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<p class="cd-note-line"><strong>Disclosure:</strong> Carbon Drawdown Initiative publishes this website; its researchers are counted and ranked by the same rules as everyone else. Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 

@@ -1,7 +1,7 @@
 ---
 title: "Annette Eschenbach"
 description: "Annette Eschenbach, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 70 by activity, 2088 by citations; Europe rank 27 by activity, 413 by citations). 138 publications, h-index 19, 1,292 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/annette-eschenbach-a5006233/"
 layout: "researcher"
 pathway: "Biochar"

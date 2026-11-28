@@ -1,7 +1,7 @@
 ---
 title: "Youssef Belmabkhout"
 description: "Youssef Belmabkhout, Université Mohammed VI Polytechnique, Morocco. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 80 by activity, 140 by citations). 336 publications, h-index 80, 25,008 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/youssef-belmabkhout-a5067990/"
 layout: "researcher"
 pathway: "DAC"

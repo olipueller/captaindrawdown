@@ -1,7 +1,7 @@
 ---
 title: "Cecilia Sundberg"
 description: "Cecilia Sundberg, Swedish University of Agricultural Sciences, Sweden. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 16 by activity, 58 by citations; Europe rank 10 by activity, 17 by citations). 152 publications, h-index 42, 5,284 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/cecilia-sundberg-a5031213/"
 layout: "researcher"
 pathway: "Biochar"

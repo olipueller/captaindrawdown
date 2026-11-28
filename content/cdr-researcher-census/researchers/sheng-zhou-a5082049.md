@@ -1,7 +1,7 @@
 ---
 title: "Sheng Zhou"
 description: "Sheng Zhou, Shanghai Academy of Agricultural Sciences, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 63 by activity, 964 by citations). 258 publications, h-index 34, 3,663 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/sheng-zhou-a5082049/"
 layout: "researcher"
 pathway: "Biochar"

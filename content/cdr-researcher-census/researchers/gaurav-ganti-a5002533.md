@@ -1,7 +1,7 @@
 ---
 title: "Gaurav Ganti"
 description: "Gaurav Ganti, Humboldt-Universität zu Berlin, Germany. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 97 by activity, 186 by citations). 48 publications, h-index 11, 853 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/gaurav-ganti-a5002533/"
 layout: "researcher"
 pathway: "CDR in general"

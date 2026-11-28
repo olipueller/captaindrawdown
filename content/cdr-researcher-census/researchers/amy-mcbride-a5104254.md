@@ -1,7 +1,7 @@
 ---
 title: "Amy McBride"
 description: "Amy McBride, Independent Researcher. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 93 by activity, 205 by citations), Mineralization (worldwide rank 99 by activity, 1124 by citations). 15 publications, h-index 3, 73 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/amy-mcbride-a5104254/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

@@ -1,7 +1,7 @@
 ---
 title: "Dániel Koncz‐Horváth"
 description: "Dániel Koncz‐Horváth, University of Miskolc, Hungary. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1871 by activity, 65 by citations; Europe rank 365 by activity, 20 by citations). 53 publications, h-index 10, 434 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/daniel-konczhorvath-a5070239/"
 layout: "researcher"
 pathway: "DAC"

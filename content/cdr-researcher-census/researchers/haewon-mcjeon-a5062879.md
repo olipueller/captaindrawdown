@@ -1,7 +1,7 @@
 ---
 title: "Haewon McJeon"
 description: "Haewon McJeon, Korea Advanced Institute of Science and Technology, South Korea. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 12 by activity, 18 by citations). 186 publications, h-index 47, 8,249 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/haewon-mcjeon-a5062879/"
 layout: "researcher"
 pathway: "CDR in general"

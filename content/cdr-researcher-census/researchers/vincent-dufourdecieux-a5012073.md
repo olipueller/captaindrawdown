@@ -1,7 +1,7 @@
 ---
 title: "Vincent Dufour‐Décieux"
 description: "Vincent Dufour‐Décieux, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): DAC (Europe rank 48 by activity, 193 by citations). 23 publications, h-index 6, 143 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/vincent-dufourdecieux-a5012073/"
 layout: "researcher"
 pathway: "DAC"

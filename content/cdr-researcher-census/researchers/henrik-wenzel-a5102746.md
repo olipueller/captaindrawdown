@@ -1,7 +1,7 @@
 ---
 title: "Henrik Wenzel"
 description: "Henrik Wenzel, Forschungszentrum Jülich, Germany. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 12 by activity, 1009 by citations; Europe rank 5 by activity, 271 by citations). 26 publications, h-index 3, 62 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/henrik-wenzel-a5102746/"
 layout: "researcher"
 pathway: "DAC"

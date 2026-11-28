@@ -1,7 +1,7 @@
 ---
 title: "John M. Andrésen"
 description: "John M. Andrésen, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (Europe rank 755 by activity, 41 by citations). 199 publications, h-index 34, 5,031 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/john-m-andresen-a5054622/"
 layout: "researcher"
 pathway: "DAC"

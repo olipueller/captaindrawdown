@@ -1,7 +1,7 @@
 ---
 title: "Ian Power"
 description: "Ian Power, Trent University, Canada. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1 by activity, 1 by citations), Enhanced Weathering (worldwide rank 22 by activity, 39 by citations). 363 publications, h-index 51, 8,877 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/ian-power-a5058336/"
 layout: "researcher"
 pathway: "Mineralization"

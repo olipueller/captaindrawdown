@@ -1,7 +1,7 @@
 ---
 title: "Oliviér Boucher"
 description: "Oliviér Boucher, Institut Pierre-Simon Laplace, France. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 87 by activity, 14 by citations; Europe rank 64 by activity, 11 by citations). 798 publications, h-index 112, 59,572 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/olivier-boucher-a5077051/"
 layout: "researcher"
 pathway: "BECCS"

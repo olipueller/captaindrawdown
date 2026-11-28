@@ -1,7 +1,7 @@
 ---
 title: "Sara Vicca"
 description: "Sara Vicca, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 2 by activity, 2 by citations; Europe rank 1 by activity, 2 by citations), Mineralization (worldwide rank 36 by activity, 633 by citations; Europe rank 10 by activity, 153 by citations). 271 publications, h-index 60, 18,245 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/sara-vicca-a5006929/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

@@ -1,7 +1,7 @@
 ---
 title: "Peter W. Reiners"
 description: "Peter W. Reiners, University of Arizona, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 82 by activity, 187 by citations). 401 publications, h-index 70, 18,532 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/peter-w-reiners-a5041248/"
 layout: "researcher"
 pathway: "Biochar"

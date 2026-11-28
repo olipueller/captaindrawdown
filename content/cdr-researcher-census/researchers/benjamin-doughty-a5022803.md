@@ -1,7 +1,7 @@
 ---
 title: "Benjamin Doughty"
 description: "Benjamin Doughty, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 92 by activity, 370 by citations). 122 publications, h-index 25, 2,064 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/benjamin-doughty-a5022803/"
 layout: "researcher"
 pathway: "DAC"

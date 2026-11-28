@@ -1,7 +1,7 @@
 ---
 title: "Karolina Petela"
 description: "Karolina Petela, Silesian University of Technology, Poland. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 65 by activity, 1955 by citations; Europe rank 49 by activity, 838 by citations). 28 publications, h-index 8, 222 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/karolina-petela-a5018426/"
 layout: "researcher"
 pathway: "BECCS"

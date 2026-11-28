@@ -1,7 +1,7 @@
 ---
 title: "Camille Petit"
 description: "Camille Petit, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (Europe rank 44 by activity, 51 by citations). 191 publications, h-index 53, 15,768 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/camille-petit-a5051539/"
 layout: "researcher"
 pathway: "DAC"

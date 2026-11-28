@@ -1,7 +1,7 @@
 ---
 title: "Niklas Hartmann"
 description: "Niklas Hartmann, Offenburg University of Applied Sciences, Germany. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 85 by activity, 2210 by citations; Europe rank 34 by activity, 440 by citations). 71 publications, h-index 11, 967 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/niklas-hartmann-a5005409/"
 layout: "researcher"
 pathway: "Biochar"

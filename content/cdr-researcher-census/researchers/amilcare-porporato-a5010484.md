@@ -1,7 +1,7 @@
 ---
 title: "Amilcare Porporato"
 description: "Amilcare Porporato, Princeton University, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 110 by activity, 44 by citations). 569 publications, h-index 82, 30,178 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/amilcare-porporato-a5010484/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

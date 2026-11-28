@@ -1,7 +1,7 @@
 ---
 title: "Ippei Maruyama"
 description: "Ippei Maruyama, The University of Tokyo, Japan. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 70 by activity, 206 by citations). 379 publications, h-index 44, 7,009 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/ippei-maruyama-a5025611/"
 layout: "researcher"
 pathway: "Mineralization"

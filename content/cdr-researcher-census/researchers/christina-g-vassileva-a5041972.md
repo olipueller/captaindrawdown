@@ -1,7 +1,7 @@
 ---
 title: "Christina G. Vassileva"
 description: "Christina G. Vassileva, Bulgarian Academy of Sciences, Bulgaria. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 382 by activity, 45 by citations). 62 publications, h-index 33, 11,294 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/christina-g-vassileva-a5041972/"
 layout: "researcher"
 pathway: "Mineralization"

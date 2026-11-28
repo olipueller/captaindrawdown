@@ -1,7 +1,7 @@
 ---
 title: "Martin Junginger"
 description: "Martin Junginger, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 39 by activity, 229 by citations; Europe rank 30 by activity, 128 by citations). 383 publications, h-index 70, 16,335 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/martin-junginger-a5070296/"
 layout: "researcher"
 pathway: "BECCS"

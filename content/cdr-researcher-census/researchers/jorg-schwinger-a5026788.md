@@ -1,7 +1,7 @@
 ---
 title: "Jörg Schwinger"
 description: "Jörg Schwinger, NORCE Research AS, Norway. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 44 by activity, 166 by citations; Europe rank 33 by activity, 112 by citations). 207 publications, h-index 44, 26,637 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/jorg-schwinger-a5026788/"
 layout: "researcher"
 pathway: "CDR in general"

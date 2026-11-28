@@ -1,7 +1,7 @@
 ---
 title: "Jiayin Yuan"
 description: "Jiayin Yuan, Stockholm University, Sweden. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 56 by activity, 1120 by citations; Europe rank 20 by activity, 288 by citations). 376 publications, h-index 72, 20,234 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/jiayin-yuan-a5045716/"
 layout: "researcher"
 pathway: "DAC"

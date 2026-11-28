@@ -1,7 +1,7 @@
 ---
 title: "Maya Almaraz"
 description: "Maya Almaraz, Yale University, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 80 by activity, 72 by citations). 51 publications, h-index 19, 1,369 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/maya-almaraz-a5087006/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

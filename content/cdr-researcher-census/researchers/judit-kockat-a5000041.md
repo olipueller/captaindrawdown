@@ -1,7 +1,7 @@
 ---
 title: "Judit Kockat"
 description: "Judit Kockat, Buildings Performance Institute Europe, Belgium. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 94 by activity, 206 by citations). 52 publications, h-index 5, 142 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/judit-kockat-a5000041/"
 layout: "researcher"
 pathway: "Mineralization"

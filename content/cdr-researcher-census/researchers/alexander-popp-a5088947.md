@@ -1,7 +1,7 @@
 ---
 title: "Alexander Popp"
 description: "Alexander Popp, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 431 by activity, 66 by citations; Europe rank 242 by activity, 45 by citations). 344 publications, h-index 95, 43,263 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/alexander-popp-a5088947/"
 layout: "researcher"
 pathway: "CDR in general"

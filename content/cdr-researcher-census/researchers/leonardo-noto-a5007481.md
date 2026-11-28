@@ -1,7 +1,7 @@
 ---
 title: "Leonardo Noto"
 description: "Leonardo Noto, University of Palermo, Italy. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 114 by activity, 67 by citations; Europe rank 65 by activity, 47 by citations). 283 publications, h-index 40, 5,220 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/leonardo-noto-a5007481/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

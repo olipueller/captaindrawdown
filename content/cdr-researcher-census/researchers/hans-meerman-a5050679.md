@@ -1,7 +1,7 @@
 ---
 title: "Hans Meerman"
 description: "Hans Meerman, Hogeschool van Arnhem en Nijmegen, Netherlands. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 1068 by activity, 63 by citations; Europe rank 489 by activity, 34 by citations). 38 publications, h-index 22, 1,521 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/hans-meerman-a5050679/"
 layout: "researcher"
 pathway: "BECCS"

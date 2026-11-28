@@ -1,7 +1,7 @@
 ---
 title: "Ming-Zhi Guo"
 description: "Ming-Zhi Guo, Shaoxing University, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1869 by activity, 23 by citations). 169 publications, h-index 45, 7,266 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/ming-zhi-guo-a5044427/"
 layout: "researcher"
 pathway: "Mineralization"

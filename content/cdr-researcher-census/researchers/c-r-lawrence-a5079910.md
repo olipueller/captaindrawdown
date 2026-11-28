@@ -1,7 +1,7 @@
 ---
 title: "C. R. Lawrence"
 description: "C. R. Lawrence, Andes Ag, Inc. (United States), United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 88 by activity, 808 by citations). 116 publications, h-index 29, 5,120 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/c-r-lawrence-a5079910/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

@@ -1,7 +1,7 @@
 ---
 title: "Yimin Zhang"
 description: "Yimin Zhang. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 196 by activity, 84 by citations). 1 publications, h-index 1, 17 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/yimin-zhang-a5138799/"
 layout: "researcher"
 pathway: "BECCS"

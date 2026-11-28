@@ -1,7 +1,7 @@
 ---
 title: "Maria C. Iliuta"
 description: "Maria C. Iliuta, Université Laval, Canada. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2360 by activity, 60 by citations). 148 publications, h-index 44, 5,596 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/maria-c-iliuta-a5076481/"
 layout: "researcher"
 pathway: "BECCS"

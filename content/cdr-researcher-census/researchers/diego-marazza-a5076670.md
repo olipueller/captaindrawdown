@@ -1,7 +1,7 @@
 ---
 title: "Diego Marazza"
 description: "Diego Marazza, University of Bologna, Italy. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 42 by activity, 962 by citations; Europe rank 21 by activity, 186 by citations), BECCS (worldwide rank 61 by activity, 1951 by citations; Europe rank 46 by activity, 835 by citations). 76 publications, h-index 16, 833 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/diego-marazza-a5076670/"
 layout: "researcher"
 pathway: "Biochar"

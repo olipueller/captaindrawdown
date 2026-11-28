@@ -1,7 +1,7 @@
 ---
 title: "Andrew G. Stack"
 description: "Andrew G. Stack, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 38 by activity, 99 by citations). 181 publications, h-index 37, 3,929 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/andrew-g-stack-a5031389/"
 layout: "researcher"
 pathway: "DAC"

@@ -1,7 +1,7 @@
 ---
 title: "Carsten Sievers"
 description: "Carsten Sievers, Georgia Institute of Technology, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 78 by activity, 110 by citations). 189 publications, h-index 55, 9,375 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/carsten-sievers-a5088976/"
 layout: "researcher"
 pathway: "DAC"

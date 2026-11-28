@@ -1,7 +1,7 @@
 ---
 title: "John MacDonald"
 description: "John MacDonald, University of Glasgow, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 30 by activity, 87 by citations; Europe rank 7 by activity, 29 by citations). 155 publications, h-index 18, 821 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/john-macdonald-a5040851/"
 layout: "researcher"
 pathway: "Mineralization"

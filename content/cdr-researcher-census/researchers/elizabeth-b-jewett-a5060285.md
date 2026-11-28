@@ -1,7 +1,7 @@
 ---
 title: "Elizabeth B. Jewett"
 description: "Elizabeth B. Jewett, Office of Oceanic and Atmospheric Research, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 92 by activity, 870 by citations). 26 publications, h-index 13, 944 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/elizabeth-b-jewett-a5060285/"
 layout: "researcher"
 pathway: "Ocean CDR"

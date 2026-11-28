@@ -1,7 +1,7 @@
 ---
 title: "Jining Zhang"
 description: "Jining Zhang, Shanghai Academy of Agricultural Sciences, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 62 by activity, 963 by citations). 90 publications, h-index 22, 2,418 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/jining-zhang-a5051152/"
 layout: "researcher"
 pathway: "Biochar"

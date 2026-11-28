@@ -1,7 +1,7 @@
 ---
 title: "Elin Svensson"
 description: "Elin Svensson, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 33 by activity, 242 by citations; Europe rank 25 by activity, 135 by citations). 78 publications, h-index 16, 714 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/elin-svensson-a5078271/"
 layout: "researcher"
 pathway: "BECCS"

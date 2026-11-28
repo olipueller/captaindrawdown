@@ -1,7 +1,7 @@
 ---
 title: "David L. Valentine"
 description: "David L. Valentine, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 294 by activity, 73 by citations). 272 publications, h-index 55, 14,141 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/david-l-valentine-a5054505/"
 layout: "researcher"
 pathway: "Ocean CDR"

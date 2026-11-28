@@ -1,7 +1,7 @@
 ---
 title: "Jihye Jhun"
 description: "Jihye Jhun, Nanyang Technological University, Singapore. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 91 by activity, 4282 by citations). 9 publications, h-index 2, 44 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/jihye-jhun-a5098581/"
 layout: "researcher"
 pathway: "Biochar"

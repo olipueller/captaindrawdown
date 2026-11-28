@@ -1,7 +1,7 @@
 ---
 title: "Stephen M. Smith"
 description: "Stephen M. Smith, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 24 by activity, 8 by citations; Europe rank 18 by activity, 7 by citations). 575 publications, h-index 156, 213,994 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/stephen-m-smith-a5066553/"
 layout: "researcher"
 pathway: "CDR in general"

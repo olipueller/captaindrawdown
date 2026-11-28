@@ -1,7 +1,7 @@
 ---
 title: "Millie Dobson"
 description: "Millie Dobson, UNDO Carbon Ltd, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 100 by activity, 889 by citations). 9 publications, h-index 1, 4 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/millie-dobson-a5113068/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

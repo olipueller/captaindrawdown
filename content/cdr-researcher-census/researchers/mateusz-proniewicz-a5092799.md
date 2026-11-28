@@ -1,7 +1,7 @@
 ---
 title: "Mateusz Proniewicz"
 description: "Mateusz Proniewicz, Silesian University of Technology, Poland. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 68 by activity, 1958 by citations). 10 publications, h-index 3, 50 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/mateusz-proniewicz-a5092799/"
 layout: "researcher"
 pathway: "BECCS"

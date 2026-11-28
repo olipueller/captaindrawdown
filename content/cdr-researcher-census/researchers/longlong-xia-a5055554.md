@@ -1,7 +1,7 @@
 ---
 title: "Longlong Xia"
 description: "Longlong Xia, State Key Laboratory of Soil and Sustainable Agriculture, Germany. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 206 by activity, 98 by citations; Europe rank 72 by activity, 29 by citations). 119 publications, h-index 42, 7,739 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/longlong-xia-a5055554/"
 layout: "researcher"
 pathway: "Biochar"

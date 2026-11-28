@@ -1,7 +1,7 @@
 ---
 title: "Yunying Fang"
 description: "Yunying Fang, Griffith University, Australia. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 52 by activity, 45 by citations). 154 publications, h-index 43, 5,702 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/yunying-fang-a5005260/"
 layout: "researcher"
 pathway: "Biochar"

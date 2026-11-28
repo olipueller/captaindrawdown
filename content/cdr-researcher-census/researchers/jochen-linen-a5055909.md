@@ -1,7 +1,7 @@
 ---
 title: "Jochen Linßen"
 description: "Jochen Linßen, Forschungszentrum Jülich, Germany. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 17 by activity, 3922 by citations; Europe rank 8 by activity, 846 by citations). 193 publications, h-index 34, 5,492 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:32+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/jochen-linen-a5055909/"
 layout: "researcher"
 pathway: "DAC"

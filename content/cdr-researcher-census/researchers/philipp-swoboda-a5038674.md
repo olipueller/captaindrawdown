@@ -1,7 +1,7 @@
 ---
 title: "Philipp Swoboda"
 description: "Philipp Swoboda, InPlanet GmbH, Germany. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 291 by activity, 51 by citations; Europe rank 141 by activity, 35 by citations). 18 publications, h-index 4, 545 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/philipp-swoboda-a5038674/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

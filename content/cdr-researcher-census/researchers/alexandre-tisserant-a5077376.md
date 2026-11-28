@@ -1,7 +1,7 @@
 ---
 title: "Alexandre Tisserant"
 description: "Alexandre Tisserant, Norwegian University of Science and Technology, Norway. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 370 by activity, 13 by citations; Europe rank 143 by activity, 7 by citations). 18 publications, h-index 10, 1,249 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/alexandre-tisserant-a5077376/"
 layout: "researcher"
 pathway: "Biochar"

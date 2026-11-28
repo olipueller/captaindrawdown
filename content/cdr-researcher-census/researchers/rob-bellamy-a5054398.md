@@ -1,7 +1,7 @@
 ---
 title: "Rob Bellamy"
 description: "Rob Bellamy, University of Manchester, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 31 by activity, 108 by citations; Europe rank 23 by activity, 70 by citations). 72 publications, h-index 26, 2,551 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:25:33+00:00
+date: 2026-11-28T23:33:54+00:00
 url: "/cdr-researcher-census/researchers/rob-bellamy-a5054398/"
 layout: "researcher"
 pathway: "CDR in general"
