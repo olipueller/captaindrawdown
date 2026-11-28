@@ -403,14 +403,54 @@ body.cd-lightbox-open { overflow: hidden; }
 .cd-shot { display: block; margin: var(--space-4) 0 var(--space-5); border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden; background: var(--surface-1); box-shadow: var(--shadow-card); }
 .cd-shot img { display: block; width: 100%; height: auto; }
 
-/* — phone menu: wrap instead of a hidden horizontal scroll (seven entries since History joined) — */
-@media (max-width: 768px) { #menu { flex-wrap: wrap; overflow-x: visible; white-space: normal; row-gap: 2px; } }
 /* ============================================================
    Navigation concept of 2026-11-28, option B: the navigation table
    (pathways × databases), the row of a pathway on every page that
    belongs to one, the sender band in the footer, a search field in
    the header, the site map.
    ============================================================ */
+
+/* — header: menu right of the wordmark, search field behind it; on phones both sit behind a "Menu" switch — */
+#menu { margin-inline: auto var(--space-4); }
+#menu li + li { margin-inline-start: var(--space-5); }
+/* The field is 132 px on wide pages (extend_head.html sets --hsearch-w with --main-width) and a round
+   button with the magnifier where the header is as narrow as the reading column; there it opens over
+   the menu on focus, so nothing in the header moves. */
+.cd-hsearch { position: relative; flex: none; width: var(--hsearch-w, 34px); height: 34px; margin: auto var(--gap) auto 0; line-height: 1; }
+.cd-hsearch::before { content: ""; position: absolute; z-index: 1; left: 10px; top: 50%; width: 14px; height: 14px; margin-top: -7px; background-color: var(--ink-muted); pointer-events: none;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M21 21l-4.3-4.3'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M21 21l-4.3-4.3'/%3E%3C/svg%3E") center / contain no-repeat; }
+.cd-hsearch input { position: absolute; right: 0; top: 0; width: 100%; height: 34px; cursor: pointer; box-sizing: border-box; margin: 0; padding: 0 10px 0 31px; border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--surface-1); color: var(--ink); font: 500 14px/1 var(--font-sans); -webkit-appearance: none; appearance: none; }
+.cd-hsearch input::placeholder { color: var(--ink-muted); opacity: 1; }
+.cd-hsearch input:focus { width: max(100%, 190px); cursor: text; border-color: var(--petrol); outline: 2px solid var(--focus); outline-offset: 1px; z-index: 3; }
+.cd-hsearch:focus-within::before { z-index: 4; left: auto; right: calc(max(100%, 190px) - 24px); }
+@media (max-width: 1000px) { :root { --hsearch-w: 34px !important; } }
+.cd-navt, .cd-navbtn { display: none; }
+/* below 860 px six entries and the wordmark no longer fit on one line */
+@media (max-width: 860px) {
+  .nav { position: relative; min-height: var(--header-height); align-items: center; }
+  .cd-hsearch:focus-within::before { left: 10px; right: auto; }
+  .cd-navbtn { display: inline-flex; align-items: center; gap: 9px; height: 38px; margin: auto var(--gap) auto auto; padding: 0 12px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface-1); color: var(--ink); font: 600 14px/1 var(--font-sans); cursor: pointer; }
+  .cd-navbtn .bars, .cd-navbtn .bars::before, .cd-navbtn .bars::after { content: ""; display: block; width: 16px; height: 2px; background: var(--ink); border-radius: 1px; }
+  .cd-navbtn .bars { position: relative; }
+  .cd-navbtn .bars::before { position: absolute; top: -5px; } .cd-navbtn .bars::after { position: absolute; top: 5px; }
+  /* the checkbox lies invisible over the button: a tap or Space toggles it, the focus ring shows on the button */
+  .cd-navt { display: block; position: absolute; top: calc((var(--header-height) - 38px) / 2); right: var(--gap); width: 88px; height: 38px; margin: 0; opacity: 0; cursor: pointer; z-index: 2; }
+  .cd-navt:focus-visible + .cd-navbtn { outline: 2px solid var(--focus); outline-offset: 2px; }
+  .cd-navt:checked + .cd-navbtn { background: var(--surface-2); border-color: var(--ink-muted); }
+  #menu, .cd-hsearch { display: none; }
+  .cd-navt:checked ~ #menu { display: flex; flex-direction: column; flex-basis: 100%; margin: 0 var(--gap); overflow: visible; white-space: normal; border-top: 1px solid var(--line); }
+  .cd-navt:checked ~ #menu li + li { margin-inline-start: 0; border-top: 1px solid var(--line); }
+  .cd-navt:checked ~ #menu a { font-size: 17px; line-height: 46px; color: var(--ink); }
+  .cd-navt:checked ~ .cd-hsearch { display: block; flex: 1 1 100%; width: auto; height: 44px; margin: var(--space-2) var(--gap) var(--space-4); }
+  .cd-navt:checked ~ .cd-hsearch input, .cd-navt:checked ~ .cd-hsearch input:focus { width: 100%; height: 44px; font-size: 16px; cursor: text; }
+}
+
+/* — sub-navigation of a section (Companies: directory, industry history, data) — */
+.cd-subnav { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0 0 var(--space-5); font-family: var(--font-sans); }
+.cd-subnav a { display: inline-block; padding: 6px 14px; border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--surface-1); color: var(--ink); font-size: 14px; line-height: 20px; font-weight: 500; text-decoration: none; }
+.cd-subnav a:hover { border-color: var(--petrol); text-decoration: none; }
+.cd-subnav a[aria-current="page"] { background: var(--ink); border-color: var(--ink); color: var(--surface-0); }
 
 /* — footer: the sender as a band of its own above five link columns — */
 .cd-footer, .cd-footer .cols, .cd-footer .fine { text-align: left; }

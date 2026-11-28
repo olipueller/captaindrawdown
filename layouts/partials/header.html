@@ -1,5 +1,9 @@
-{{- /* Captain Drawdown's CDR Databases — header override (2026-11-04):
-       two-tier wordmark (brand over product), the main menu, theme toggle. */ -}}
+{{- /* Captain Drawdown's CDR Databases — header override (2026-11-04; navigation
+       concept of 2026-11-28): two-tier wordmark (brand over product), the main
+       menu, a search field that sends its query to /search/?q=… (the Pagefind
+       page reads q). On phones menu and search sit behind a "Menu" switch: a
+       checkbox and its label, so it works without JavaScript and from the
+       keyboard (Tab to the switch, Space toggles it). */ -}}
 <header class="header">
     <nav class="nav">
         <div class="logo">
@@ -32,6 +36,8 @@
                 {{- end }}
             </div>
         </div>
+        <input type="checkbox" id="cd-navt" class="cd-navt" aria-label="Show the menu">
+        <label for="cd-navt" class="cd-navbtn" aria-hidden="true"><span class="bars"></span>Menu</label>
         {{- $currentPage := . }}
         {{- $page_url := $currentPage.Permalink | absLangURL }}
         {{- /* The longest menu URL that prefixes the page wins, so /data/shops/ lights
@@ -54,5 +60,8 @@
             </li>
             {{- end }}
         </ul>
+        <form class="cd-hsearch" action="{{ "search/" | absLangURL }}" method="get" role="search">
+            <input type="search" name="q" placeholder="Search" aria-label="Search companies, researchers and pages" autocomplete="off" enterkeyhint="search">
+        </form>
     </nav>
 </header>

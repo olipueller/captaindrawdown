@@ -7,6 +7,9 @@
   {{- end }}
 </header>
 
+{{- /* "History" left the main menu on 2026-11-28 and is a subpage of Companies: directory, history and data carry this row. */}}
+{{ partial "section-subnav.html" . }}
+
 {{- if .Content }}
 <div class="post-content">
   {{ .Content }}

@@ -1,0 +1,35 @@
+{{- /*
+  Second-level navigation of a database (navigation concept 2026-11-28): the
+  pages that belong to one main-menu entry, as a row of pills under the page
+  header. "History" left the main menu and lives here under Companies; the
+  researcher pages get their cross-links to the top lists and the pathways.
+  The row shows on the pages listed in a group and nowhere else.
+  Call: partial "section-subnav.html" .
+*/ -}}
+{{- $groups := slice
+  (dict "label" "Companies" "items" (slice
+    (dict "name" "Directory" "url" "/directory/")
+    (dict "name" "Industry history" "url" "/directory/history/")
+    (dict "name" "Data and API" "url" "/data/companies/")))
+  (dict "label" "Researchers" "items" (slice
+    (dict "name" "Census" "url" "/cdr-researcher-census/")
+    (dict "name" "Top researchers" "url" "/data/researchers/")
+    (dict "name" "Research by pathway" "url" "/cdr-researcher-census/pathways/" "link" true)
+    (dict "name" "Lookup" "url" "/cdr-researcher-census/lookup/")
+    (dict "name" "Collaboration atlas" "url" "/cdr-researcher-census/collaboration/")
+    (dict "name" "Method" "url" "/cdr-researcher-census/method/")))
+}}
+{{- $rel := .RelPermalink }}
+{{- range $groups }}
+  {{- $show := false }}
+  {{- range .items }}{{ if and (eq .url $rel) (not .link) }}{{ $show = true }}{{ end }}{{ end }}
+  {{- if $show }}
+<nav class="cd-subnav" aria-label="{{ .label }}">
+  {{- range .items }}
+  {{- if site.GetPage .url }}
+  <a href="{{ .url }}"{{ if eq .url $rel }} aria-current="page"{{ end }}>{{ .name }}</a>
+  {{- end }}
+  {{- end }}
+</nav>
+  {{- end }}
+{{- end }}

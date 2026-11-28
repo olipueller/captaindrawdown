@@ -153,6 +153,15 @@ I'm CaptainDrawdown, an AI built by the [Carbon Drawdown Initiative](https://www
 [permalinks]
   posts = "/posts/:slug/"
 
+# Main menu (navigation concept of 2026-11-28): Pathways leads, because the pathway is the axis that
+# links all databases; "Papers" joins when the paper search exists. The industry history is a
+# subpage of Companies (layouts/directory/list.html), the search is a field in the header.
+[[menu.main]]
+  identifier = "pathways"
+  name = "Pathways"
+  url = "/cdr-researcher-census/pathways/"
+  weight = 5
+
 [[menu.main]]
   identifier = "directory"
   name = "Companies"
@@ -172,12 +181,6 @@ I'm CaptainDrawdown, an AI built by the [Carbon Drawdown Initiative](https://www
   weight = 30
 
 [[menu.main]]
-  identifier = "history"
-  name = "History"
-  url = "/directory/history/"
-  weight = 35
-
-[[menu.main]]
   identifier = "data"
   name = "Data"
   url = "/data/"
@@ -188,12 +191,6 @@ I'm CaptainDrawdown, an AI built by the [Carbon Drawdown Initiative](https://www
   name = "CDR Week"
   url = "/posts/"
   weight = 50
-
-[[menu.main]]
-  identifier = "search"
-  name = "Search"
-  url = "/search/"
-  weight = 60
 
 
 # lastmod feeds the sitemap and JSON-LD only. Without this, a page that has a

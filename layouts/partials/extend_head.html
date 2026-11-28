@@ -15,8 +15,8 @@
 {{- /* Content width: data pages are wide (--width-data), reading pages narrow (--width-read).
        A page can force it with `wide: true` / `wide: false` in its front matter. */ -}}
 {{- $dataSections := slice "data" "directory" "cdr-researcher-census" "api" }}
-{{- $wide := or (in $dataSections .Section) (and .IsHome true) }}
+{{- $wide := or (in $dataSections .Section) (and .IsHome true) (eq .Kind "404") }}
 {{- with .Params.wide }}{{ $wide = . }}{{ end }}
 {{- if $wide }}
-<style>:root { --main-width: var(--width-data); }</style>
+<style>:root { --main-width: var(--width-data); --hsearch-w: 132px; }</style>
 {{- end }}
