@@ -1,7 +1,7 @@
 ---
 title: "Jordi Sardans"
 description: "Jordi Sardans, CREAF - Centre de Recerca Ecològica i Aplicacions Forestals, Spain. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 48 by activity, 151 by citations; Europe rank 23 by activity, 37 by citations), Enhanced Weathering (worldwide rank 178 by activity, 65 by citations; Europe rank 91 by activity, 45 by citations). 864 publications, h-index 92, 34,400 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:02+00:00
 url: "/cdr-researcher-census/researchers/jordi-sardans-a5061849/"
 layout: "researcher"
 pathway: "Biochar"

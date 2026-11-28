@@ -1,7 +1,7 @@
 ---
 title: "Claudio Mondini"
 description: "Claudio Mondini, CREA Research Centre for Viticulture and Enology, Italy. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 82 by activity, 435 by citations; Europe rank 32 by activity, 81 by citations). 111 publications, h-index 40, 5,661 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/claudio-mondini-a5039901/"
 layout: "researcher"
 pathway: "Biochar"

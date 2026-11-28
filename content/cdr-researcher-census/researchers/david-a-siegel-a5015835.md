@@ -1,7 +1,7 @@
 ---
 title: "David A. Siegel"
 description: "David A. Siegel, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 21 by activity, 49 by citations). 680 publications, h-index 96, 38,393 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:02+00:00
 url: "/cdr-researcher-census/researchers/david-a-siegel-a5015835/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,13 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-12 CDR-relevant works since 2021, by pathway: Ocean CDR 12, Biomass Burial 1, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+12 CDR-relevant works since 2021, by pathway: Ocean CDR 12, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [The case for ocean iron fertilization field trials](https://doi.org/10.1177/29768659261420631)<br><small>Dialogues on climate change. · with Ken O. Buesseler, Angelicque White, [Benjamin S. Twining](/cdr-researcher-census/researchers/benjamin-s-twining-a5088517/), Christine Klaas, Daniele Bianchi and 21 more</small> | Ocean CDR | 12 |
 | 2026 | [A Research Strategy for Ocean-based Carbon Dioxide Removal and Sequestration](https://openalex.org/W7238923857)<br><small>with [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/), Adam Subhas, David M. Karl, [Elizabeth B. Jewett](/cdr-researcher-census/researchers/elizabeth-b-jewett-a5060285/), [Gabriella D. Kitch](/cdr-researcher-census/researchers/gabriella-d-kitch-a5080740/), Galen A. McKinley and 11 more</small> | Ocean CDR | 5 |
-| 2026 | [On the Efficiency and Durability of Purposefully Sinking Seaweed Biomass as a Marine Carbon Dioxide Removal Strategy](https://doi.org/10.22541/essoar.176306401.14802254/v1)<br><small>with Michaela Sten, K. Yamamoto, Sebastian J. E. Krause, [Tim DeVries](/cdr-researcher-census/researchers/tim-devries-a5063318/)</small> | Biomass Burial; Ocean CDR | 4 |
+| 2026 | [On the Efficiency and Durability of Purposefully Sinking Seaweed Biomass as a Marine Carbon Dioxide Removal Strategy](https://doi.org/10.22541/essoar.176306401.14802254/v1)<br><small>with Michaela Sten, K. Yamamoto, Sebastian J. E. Krause, [Tim DeVries](/cdr-researcher-census/researchers/tim-devries-a5063318/)</small> | Ocean CDR | 4 |
 | 2026 | [A Research Strategy for Ocean-based Carbon Dioxide Removal and Sequestration: Governance: Legal, Policy, Justice, and Social Considerations](https://openalex.org/W7213989323)<br><small>with [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/), ADAM SUBHAS, David M. Karl, [Elizabeth B. Jewett](/cdr-researcher-census/researchers/elizabeth-b-jewett-a5060285/), [Gabriella D. Kitch](/cdr-researcher-census/researchers/gabriella-d-kitch-a5080740/), Galen A. McKinley and 13 more</small> | Ocean CDR | 0 |
 | 2026 | [On the Efficiency and Durability of Ocean Iron Fertilization as a Carbon Dioxide Removal Solution](https://doi.org/10.31223/x51v6m)<br><small>preprint · with Kana Yamamoto, [Tim DeVries](/cdr-researcher-census/researchers/tim-devries-a5063318/)</small> | Ocean CDR | 0 |
 | 2024 | [Next steps for assessing ocean iron fertilization for marine carbon dioxide removal](https://doi.org/10.3389/fclim.2024.1430957)<br><small>Frontiers in Climate · with Ken O. Buesseler, Angelicque White, Anh L. D. Pham, [Benjamin S. Twining](/cdr-researcher-census/researchers/benjamin-s-twining-a5088517/), Daniele Bianchi, Deborah Lynn Steinberg and 16 more</small> | Ocean CDR | 30 |

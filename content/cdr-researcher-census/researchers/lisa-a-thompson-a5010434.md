@@ -1,7 +1,7 @@
 ---
 title: "Lisa A. Thompson"
 description: "Lisa A. Thompson, Arizona Geological Survey, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 47 by activity, 519 by citations). 23 publications, h-index 2, 14 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/lisa-a-thompson-a5010434/"
 layout: "researcher"
 pathway: "Mineralization"

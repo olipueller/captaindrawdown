@@ -1,7 +1,7 @@
 ---
 title: "Frances M. Wang"
 description: "Frances M. Wang, Quadrature Climate Foundation, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 594 by activity, 45 by citations; Europe rank 311 by activity, 35 by citations). 2 publications, h-index n/a, 0 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/frances-m-wang-a5001180/"
 layout: "researcher"
 pathway: "CDR in general"

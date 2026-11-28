@@ -1,7 +1,7 @@
 ---
 title: "Yi Jiang"
 description: "Yi Jiang, Hong Kong Polytechnic University, Hong Kong. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1963 by activity, 77 by citations). 64 publications, h-index 28, 4,760 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/yi-jiang-a5010788/"
 layout: "researcher"
 pathway: "Mineralization"

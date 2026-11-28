@@ -1,7 +1,7 @@
 ---
 title: "Attila Borovics"
 description: "Attila Borovics, University of Sopron, Hungary. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 37 by activity, 48 by citations; Europe rank 14 by activity, 17 by citations). 101 publications, h-index 14, 659 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/attila-borovics-a5070492/"
 layout: "researcher"
 pathway: "Biomass Burial"

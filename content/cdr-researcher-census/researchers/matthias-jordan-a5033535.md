@@ -1,7 +1,7 @@
 ---
 title: "Matthias Jordan"
 description: "Matthias Jordan, Helmholtz Centre for Environmental Research, Germany. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 47 by activity, 598 by citations; Europe rank 33 by activity, 287 by citations). 33 publications, h-index 11, 401 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/matthias-jordan-a5033535/"
 layout: "researcher"
 pathway: "BECCS"

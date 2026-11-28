@@ -1,10 +1,10 @@
 ---
 title: "Olivia Hawrot"
 description: "Olivia Hawrot, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 126 by activity, 42 by citations; Europe rank 25 by activity, 16 by citations), Ocean CDR (worldwide rank 572 by activity, 41 by citations; Europe rank 224 by activity, 20 by citations), DAC (Europe rank 109 by activity, 36 by citations). 11 publications, h-index 7, 540 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/olivia-hawrot-a5085624/"
 layout: "researcher"
-pathway: "DAC"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
@@ -26,7 +26,7 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>Heriot-Watt University</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
   <tr><th>Top lists, Mineralization</th><td>worldwide: rank 126 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 42 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 25 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 16 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 572 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 41 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 224 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 20 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Top lists, DAC</th><td>Europe: rank 109 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 36 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
@@ -43,12 +43,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: DAC 4, Mineralization 4, Ocean CDR 3, Enhanced Weathering 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: Mineralization 4, DAC 3, Ocean CDR 3, Enhanced Weathering 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [A systematic comparison of calcium carbonate quantification techniques for the monitoring of carbon dioxide removal via lime carbonation direct air capture](https://doi.org/10.1017/cat.2026.10010)<br><small>Cambridge Prisms Carbon Technologies · with Aimee Titche, Jack Shield, [James Campbell](/cdr-researcher-census/researchers/james-campbell-a5089134/), [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/)</small> | DAC | 0 |
-| 2025 | [Atmospheric carbon dioxide removal using layers of lime](https://doi.org/10.1016/j.scitotenv.2025.179761)<br><small>The Science of The Total Environment · with [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/)</small> | DAC; Mineralization | 10 |
+| 2025 | [Atmospheric carbon dioxide removal using layers of lime](https://doi.org/10.1016/j.scitotenv.2025.179761)<br><small>The Science of The Total Environment · with [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/)</small> | Mineralization | 10 |
 | 2023 | [The cost of direct air capture and storage can be reduced via strategic deployment but is unlikely to fall below stated cost targets](https://doi.org/10.1016/j.oneear.2023.06.004)<br><small>One Earth · with [John F. Young](/cdr-researcher-census/researchers/john-f-young-a5108406/), [Charithea Charalambous](/cdr-researcher-census/researchers/charithea-charalambous-a5040855/), Hélène Pilorgé, [John M. Andrésen](/cdr-researcher-census/researchers/john-m-andresen-a5054622/), [Manuel Ojeda](/cdr-researcher-census/researchers/manuel-ojeda-a5051569/), [Noah McQueen](/cdr-researcher-census/researchers/noah-mcqueen-a5036880/) and 5 more</small> | DAC | 274 |
 | 2023 | [Assessing the technical aspects of ocean-alkalinity-enhancement approaches](https://doi.org/10.5194/sp-2-oae2023-3-2023)<br><small>State of the Planet · with [Matthew D. Eisaman](/cdr-researcher-census/researchers/matthew-d-eisaman-a5005365/), [Andrew W. Dale](/cdr-researcher-census/researchers/andrew-w-dale-a5042262/), [Carolin R. Löscher](/cdr-researcher-census/researchers/carolin-r-loscher-a5003302/), [Greg H. Rau](/cdr-researcher-census/researchers/greg-h-rau-a5035528/), [James Campbell](/cdr-researcher-census/researchers/james-campbell-a5089134/), [Laura Bastianini](/cdr-researcher-census/researchers/laura-bastianini-a5025578/) and 5 more</small> | Ocean CDR | 191 |
 | 2022 | [Geochemical Negative Emissions Technologies: Part I. Review](https://doi.org/10.3389/fclim.2022.879133)<br><small>Frontiers in Climate · with [James Campbell](/cdr-researcher-census/researchers/james-campbell-a5089134/), [Cara Nichole Maesano](/cdr-researcher-census/researchers/cara-nichole-maesano-a5016028/), [Daniel G. Pike](/cdr-researcher-census/researchers/daniel-g-pike-a5088728/), [Daniel Goodwin](/cdr-researcher-census/researchers/daniel-goodwin-a5039142/), [Edward S. Boyden](/cdr-researcher-census/researchers/edward-s-boyden-a5109593/), [Loren L. Looger](/cdr-researcher-census/researchers/loren-l-looger-a5054436/) and 5 more</small> | Enhanced Weathering; Mineralization; Ocean CDR | 92 |

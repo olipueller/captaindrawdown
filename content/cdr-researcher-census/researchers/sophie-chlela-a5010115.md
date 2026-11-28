@@ -1,7 +1,7 @@
 ---
 title: "Sophie Chlela"
 description: "Sophie Chlela, Centre de Mathématiques Appliquées - CMA, France. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 7 by activity, 682 by citations; Europe rank 5 by activity, 325 by citations). 25 publications, h-index 5, 53 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/sophie-chlela-a5010115/"
 layout: "researcher"
 pathway: "BECCS"

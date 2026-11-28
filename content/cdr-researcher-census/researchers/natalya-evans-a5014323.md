@@ -1,7 +1,7 @@
 ---
 title: "Natalya Evans"
 description: "Natalya Evans, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 6 by activity, 60 by citations). 31 publications, h-index 9, 363 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/natalya-evans-a5014323/"
 layout: "researcher"
 pathway: "Biomass Burial"

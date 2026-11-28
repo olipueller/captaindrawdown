@@ -1,7 +1,7 @@
 ---
 title: "David Hughes"
 description: "David Hughes, Teesside University, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 27 by activity, 80 by citations; Europe rank 5 by activity, 27 by citations). 123 publications, h-index 18, 1,139 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/david-hughes-a5060863/"
 layout: "researcher"
 pathway: "Mineralization"

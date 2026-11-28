@@ -1,7 +1,7 @@
 ---
 title: "Harris J Anderson"
 description: "Harris J Anderson, Commonwealth Scientific and Industrial Research Organisation, Australia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 91 by activity, 637 by citations). 38 publications, h-index 6, 119 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/harris-j-anderson-a5054535/"
 layout: "researcher"
 pathway: "Ocean CDR"

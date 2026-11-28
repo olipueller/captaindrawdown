@@ -1,7 +1,7 @@
 ---
 title: "Hyewon Kim"
 description: "Hyewon Kim, Woods Hole Oceanographic Institution, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 50 by activity, 479 by citations). 127 publications, h-index 23, 1,530 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/hyewon-kim-a5100600/"
 layout: "researcher"
 pathway: "Ocean CDR"

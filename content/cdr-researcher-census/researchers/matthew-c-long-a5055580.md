@@ -1,7 +1,7 @@
 ---
 title: "Matthew C. Long"
 description: "Matthew C. Long, [C]Worthy, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 32 by activity, 19 by citations). 225 publications, h-index 50, 15,060 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/matthew-c-long-a5055580/"
 layout: "researcher"
 pathway: "Ocean CDR"

@@ -1,7 +1,7 @@
 ---
 title: "Shivesh Kishore Karan"
 description: "Shivesh Kishore Karan, Norwegian Institute of Bioeconomy Research, Norway. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 277 by activity, 76 by citations; Europe rank 113 by activity, 22 by citations). 39 publications, h-index 16, 797 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/shivesh-kishore-karan-a5041123/"
 layout: "researcher"
 pathway: "Biochar"
@@ -45,13 +45,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant works since 2021, by pathway: Biochar 2, Biomass Burial 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Biochar 2, Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2023 | [Potential for biochar carbon sequestration from crop residues: A global spatially explicit assessment](https://doi.org/10.1111/gcbb.13102)<br><small>GCB Bioenergy · with [Cecilia Sundberg](/cdr-researcher-census/researchers/cecilia-sundberg-a5031213/), [Dominic Woolf](/cdr-researcher-census/researchers/dominic-woolf-a5010625/), [Elias Azzi](/cdr-researcher-census/researchers/elias-azzi-a5039260/), Stephen A. Wood</small> | Biochar | 69 |
 | 2022 | [A spatial framework for prioritizing biochar application to arable land: A case study for Sweden](https://doi.org/10.1016/j.resconrec.2022.106769)<br><small>Resources Conservation and Recycling · with [Elias Azzi](/cdr-researcher-census/researchers/elias-azzi-a5039260/), [Erik Karltun](/cdr-researcher-census/researchers/erik-karltun-a5078282/), Fabian Osslund, [Cecilia Sundberg](/cdr-researcher-census/researchers/cecilia-sundberg-a5031213/)</small> | Biochar | 18 |
-| 2021 | [Simultaneous carbon storage in arable land and anthropogenic products (CSAAP): Demonstrating an integrated concept towards well below 2°C](https://doi.org/10.1016/j.resconrec.2022.106293)<br><small>Resources Conservation and Recycling · with [Zhou Shen](/cdr-researcher-census/researchers/zhou-shen-a5063784/), [Ligia Tiruta-Barna](/cdr-researcher-census/researchers/ligia-tiruta-barna-a5065775/), [Lorie Hamelin](/cdr-researcher-census/researchers/lorie-hamelin-a5085714/)</small> | Biomass Burial | 21 |
 | 2021 | [Simultaneous Carbon Storage in Arable land and Anthropogenic Products (CSAAP): demonstrating a new concept towards well below 2°C](https://doi.org/10.31224/osf.io/cmvtu)<br><small>preprint · with [Zhou Shen](/cdr-researcher-census/researchers/zhou-shen-a5063784/), Ligia Barna, [Lorie Hamelin](/cdr-researcher-census/researchers/lorie-hamelin-a5085714/)</small> | Biomass Burial | 0 |
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Luke Plante"
 description: "Luke Plante, Cornell University, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 8 by activity, 438 by citations). 18 publications, h-index 6, 93 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/luke-plante-a5041316/"
 layout: "researcher"
 pathway: "Mineralization"

@@ -1,7 +1,7 @@
 ---
 title: "Pedro Rochedo"
 description: "Pedro Rochedo, Khalifa University of Science and Technology, United Arab Emirates. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 19 by activity, 491 by citations). 127 publications, h-index 35, 4,327 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/pedro-rochedo-a5013873/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: BECCS 6, CDR in general 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: BECCS 5, CDR in general 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Probabilistic assessment of uncertainty of carbon capture and storage for achieving Paris-Aligned goals](https://doi.org/10.21203/rs.3.rs-9159548/v1)<br><small>preprint · with Luis Felipe Sivolella, Alexandre Szklo, Gerd Brantes Angelkorte, Luiz Bernardo Baptista, Roberto Schaeffer</small> | BECCS | 0 |
+| 2026 | [Probabilistic assessment of uncertainty of carbon capture and storage for achieving Paris-Aligned goals](https://doi.org/10.21203/rs.3.rs-9159548/v1)<br><small>preprint · with Luis Felipe Sivolella, Alexandre Szklo, Gerd Brantes Angelkorte, Luiz Bernardo Baptista, Roberto Schaeffer</small> | CDR in general | 0 |
 | 2026 | [Carbon dioxide removal deployment and sustainability assessment in the low emission scenarios for CMIP7](https://doi.org/10.5281/zenodo.23210746)<br><small>preprint · with Osamu Nishiura, [Alexander Popp](/cdr-researcher-census/researchers/alexander-popp-a5088947/), [Anne Merfort](/cdr-researcher-census/researchers/anne-merfort-a5022363/), [Candelaria Bergero](/cdr-researcher-census/researchers/candelaria-bergero-a5081360/), Christoph Bertram, Cindy G. Azuero-Pedraza and 42 more</small> | CDR in general | 0 |
 | 2026 | [From waste management to carbon removal: Assessing municipal solid waste-based BECCS options in the UAE](https://doi.org/10.1016/j.seta.2026.105614)<br><small>with Malik Mansoor Ali Khalfan, Reem E. Shbeeb</small> | BECCS | 0 |
 | 2025 | [A just transition pathway for the coal industry from its ashes](https://doi.org/10.1016/j.rset.2025.100117)<br><small>Renewable and Sustainable Energy Transition · with Fábio da Silva, Fernando Zancan, Roberto Schaeffer, Thiago Fernandes de Aquino, Alexandre Szklo</small> | BECCS | 3 |

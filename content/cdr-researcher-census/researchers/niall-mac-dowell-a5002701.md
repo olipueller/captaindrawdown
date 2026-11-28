@@ -1,7 +1,7 @@
 ---
 title: "Niall Mac Dowell"
 description: "Niall Mac Dowell, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 16 by activity, 3 by citations; Europe rank 13 by activity, 2 by citations), CDR in general (worldwide rank 19 by activity, 26 by citations; Europe rank 14 by activity, 22 by citations), DAC (worldwide rank 83 by activity, 138 by citations; Europe rank 25 by activity, 44 by citations). 215 publications, h-index 58, 20,858 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:02+00:00
 url: "/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/"
 layout: "researcher"
 pathway: "CDR in general"

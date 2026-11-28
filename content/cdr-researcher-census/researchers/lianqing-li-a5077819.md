@@ -1,7 +1,7 @@
 ---
 title: "Lianqing Li"
 description: "Lianqing Li, Nanjing Agricultural University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 53 by activity, 214 by citations). 409 publications, h-index 68, 18,057 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/lianqing-li-a5077819/"
 layout: "researcher"
 pathway: "Biochar"

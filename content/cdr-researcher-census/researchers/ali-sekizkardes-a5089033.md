@@ -1,7 +1,7 @@
 ---
 title: "Ali Sekizkardes"
 description: "Ali Sekizkardes, National Energy Technology Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 48 by activity, 152 by citations). 48 publications, h-index 21, 2,452 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/ali-sekizkardes-a5089033/"
 layout: "researcher"
 pathway: "DAC"

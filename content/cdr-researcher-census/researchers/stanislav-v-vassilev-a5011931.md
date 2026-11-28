@@ -1,7 +1,7 @@
 ---
 title: "Stanislav V. Vassilev"
 description: "Stanislav V. Vassilev, Bulgarian Academy of Sciences, Bulgaria. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 383 by activity, 46 by citations). 106 publications, h-index 45, 13,453 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/stanislav-v-vassilev-a5011931/"
 layout: "researcher"
 pathway: "Mineralization"

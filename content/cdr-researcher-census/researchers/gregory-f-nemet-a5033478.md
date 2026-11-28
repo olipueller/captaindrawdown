@@ -1,7 +1,7 @@
 ---
 title: "Gregory F. Nemet"
 description: "Gregory F. Nemet, University of Wisconsin–Madison, United States. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 17 by activity, 30 by citations). 197 publications, h-index 44, 12,250 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/"
 layout: "researcher"
 pathway: "CDR in general"

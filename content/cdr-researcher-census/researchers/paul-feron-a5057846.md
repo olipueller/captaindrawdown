@@ -1,7 +1,7 @@
 ---
 title: "Paul Feron"
 description: "Paul Feron, Commonwealth Scientific and Industrial Research Organisation, Australia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 26 by activity, 204 by citations), Mineralization (worldwide rank 45 by activity, 300 by citations). 213 publications, h-index 57, 11,908 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/paul-feron-a5057846/"
 layout: "researcher"
 pathway: "DAC"
@@ -45,7 +45,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-14 CDR-relevant works since 2021, by pathway: DAC 14, Mineralization 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+13 CDR-relevant works since 2021, by pathway: DAC 13, Mineralization 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -62,7 +62,6 @@ robots: "index, follow"
 | 2024 | [The effects of counter ion on CO2 capture performance of amino acid salt solutions for direct air capture applications](https://doi.org/10.1016/j.seppur.2024.130390)<br><small>Separation and Purification Technology · with Mohamed H. Abdellah, [Ali Kiani](/cdr-researcher-census/researchers/ali-kiani-a5070604/), [Graeme Puxty](/cdr-researcher-census/researchers/graeme-puxty-a5088038/), William Conway</small> | DAC | 15 |
 | 2022 | [Reclaiming water from a direct air capture plant using vacuum membrane distillation – A bench-scale study](https://doi.org/10.1016/j.seppur.2022.122418)<br><small>Separation and Purification Technology · with [Nouman Rafique Mirza](/cdr-researcher-census/researchers/nouman-rafique-mirza-a5036697/), Amr Omar, [Debra Fernandes](/cdr-researcher-census/researchers/debra-fernandes-a5004143/), Jessica Allen, Qiyuan Li, Robert A. Taylor and 2 more</small> | DAC | 12 |
 | 2022 | [Direct Air Capture of CO2 using Amine-based Capture Technology](https://doi.org/10.2139/ssrn.4283785)<br><small>with [Ali Kiani](/cdr-researcher-census/researchers/ali-kiani-a5070604/), Ali Mohammad Pourkhesalian, Chen Rong Neoh, David Grillmeier, [Robert D. Bennett](/cdr-researcher-census/researchers/robert-d-bennett-a5037756/), William Conway and 1 more</small> | DAC | 10 |
-| 2021 | [Liquefied synthetic methane from ambient CO2 and renewable H2 - A technoeconomic study](https://doi.org/10.1016/j.jngse.2021.104079)<br><small>Journal of Natural Gas Science and Engineering · with [Ali Kiani](/cdr-researcher-census/researchers/ali-kiani-a5070604/), Chao’en Li, Jim Patel, Michaël Lejeune</small> | DAC | 91 |
 
 ---
 

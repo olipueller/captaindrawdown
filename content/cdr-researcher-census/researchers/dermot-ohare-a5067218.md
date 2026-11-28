@@ -1,7 +1,7 @@
 ---
 title: "Dermot O’Hare"
 description: "Dermot O’Hare, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 223 by activity, 45 by citations; Europe rank 59 by activity, 15 by citations). 1069 publications, h-index 84, 35,163 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:02+00:00
 url: "/cdr-researcher-census/researchers/dermot-ohare-a5067218/"
 layout: "researcher"
 pathway: "DAC"

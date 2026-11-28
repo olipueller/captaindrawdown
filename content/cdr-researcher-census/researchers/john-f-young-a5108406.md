@@ -1,7 +1,7 @@
 ---
 title: "John F. Young"
 description: "John F. Young, Global Thermostat (United States), United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 72 by activity, 20 by citations; Europe rank 23 by activity, 6 by citations). 78 publications, h-index 26, 2,275 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/john-f-young-a5108406/"
 layout: "researcher"
 pathway: "DAC"

@@ -1,7 +1,7 @@
 ---
 title: "David P. Keller"
 description: "David P. Keller, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 6 by activity, 27 by citations; Europe rank 5 by activity, 17 by citations). 140 publications, h-index 26, 2,633 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/david-p-keller-a5068205/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-26 CDR-relevant works since 2021, by pathway: Ocean CDR 22, CDR in general 4, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+26 CDR-relevant works since 2021, by pathway: Ocean CDR 21, CDR in general 5, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -54,7 +54,7 @@ robots: "index, follow"
 | 2026 | [A metadata template for ocean carbon, ocean acidification, and mCDR data management (Version 4.7)](https://doi.org/10.5281/zenodo.20077835)<br><small>with Li‐Qing Jiang, Anna Madlener, Jackie Long, [Veronica Tamsitt](/cdr-researcher-census/researchers/veronica-tamsitt-a5037515/), Irene Polnyi</small> | Ocean CDR | 0 |
 | 2026 | [Marine Carbon Dioxide Removal under Overshoot Conditions: A Multi-Model Assessment of Efficiency and Carbon Cycle Responses](https://doi.org/10.5194/egusphere-2026-5784)<br><small>preprint · with Anusha Sathyanadh, Antti‐Ilari Partanen, Claudia Eisenring, David Keller, [Judith Hauck](/cdr-researcher-census/researchers/judith-hauck-a5068651/), [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/) and 7 more</small> | Ocean CDR | 0 |
 | 2026 | [Is Anthropogenic Climate Change Reversible? Results from CDRMIP on transient Earth system response under atmospheric CO 2 increase and decrease](https://doi.org/10.5194/egusphere-2026-5520)<br><small>preprint · with A. Yamamoto, Andrew Lenton, Andy Wiltshire, Aurich Jeltsch‐Thömmes, Ben Kravitz, Charles D. Koven and 26 more</small> | CDR in general | 0 |
-| 2025 | [A holistic assessment framework for marine carbon dioxide removal options](https://doi.org/10.1088/1748-9326/adc93f)<br><small>Environmental Research Letters · with Christian Baatz, Christine Merk, Erik van Doorn, Felix Havermann, Hendrikje Wehnert, [Julia Pongratz](/cdr-researcher-census/researchers/julia-pongratz-a5054849/) and 14 more</small> | Ocean CDR | 22 |
+| 2025 | [A holistic assessment framework for marine carbon dioxide removal options](https://doi.org/10.1088/1748-9326/adc93f)<br><small>Environmental Research Letters · with Christian Baatz, Christine Merk, Erik van Doorn, Felix Havermann, Hendrikje Wehnert, [Julia Pongratz](/cdr-researcher-census/researchers/julia-pongratz-a5054849/) and 14 more</small> | CDR in general | 22 |
 | 2025 | [Exploring Site‐Specific Carbon Dioxide Removal Options With Storage or Sequestration in the Marine Environment – The 10 Mt CO<sub>2</sub> yr<sup>−1</sup> Removal Challenge for Germany](https://doi.org/10.1029/2024ef004902)<br><small>Earth s Future · with [Wanxuan Yao](/cdr-researcher-census/researchers/wanxuan-yao-a5069543/), A. S. Chua, Achim Kopf, Alexander Proelß, [Amrita Bhaumik](/cdr-researcher-census/researchers/amrita-bhaumik-a5070177/), Amy J. Anschutz and 59 more</small> | Ocean CDR | 17 |
 | 2025 | [CMIP6 models agree on similar carbon cycle feedbacks between enhancing terrestrial and marine carbon sinks](https://doi.org/10.1088/1748-9326/adc617)<br><small>Environmental Research Letters · with Hao‐Wei Wey, [Andreas Oschlies](/cdr-researcher-census/researchers/andreas-oschlies-a5063745/), [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), Rosie A. Fisher, Spencer Liddicoat, Tilo Ziehn and 4 more</small> | Ocean CDR | 10 |
 | 2025 | [Nearshore Macroalgae Cultivation for Carbon Sequestration by Biomass Harvesting: Evaluating Potential and Impacts With an Earth System Model](https://doi.org/10.1029/2025gl116774)<br><small>Geophysical Research Letters · with Jiajun Wu, [Wanxuan Yao](/cdr-researcher-census/researchers/wanxuan-yao-a5069543/), [Andreas Oschlies](/cdr-researcher-census/researchers/andreas-oschlies-a5063745/)</small> | Ocean CDR | 9 |

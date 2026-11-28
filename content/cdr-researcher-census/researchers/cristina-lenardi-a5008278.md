@@ -1,7 +1,7 @@
 ---
 title: "Cristina Lenardi"
 description: "Cristina Lenardi, Istituto Nazionale di Fisica Nucleare, Italy. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 35 by activity, 180 by citations). 302 publications, h-index 46, 7,598 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/cristina-lenardi-a5008278/"
 layout: "researcher"
 pathway: "Mineralization"

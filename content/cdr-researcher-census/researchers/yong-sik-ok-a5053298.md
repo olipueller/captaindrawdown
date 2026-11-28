@@ -1,7 +1,7 @@
 ---
 title: "Yong Sik Ok"
 description: "Yong Sik Ok, Korea University, South Korea. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 145 by activity, 9 by citations). 1325 publications, h-index 188, 132,336 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:02+00:00
 url: "/cdr-researcher-census/researchers/yong-sik-ok-a5053298/"
 layout: "researcher"
 pathway: "Biochar"

@@ -1,7 +1,7 @@
 ---
 title: "Christian Lauk"
 description: "Christian Lauk, BOKU University, Austria. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 363 by activity, 89 by citations; Europe rank 141 by activity, 23 by citations). 88 publications, h-index 33, 8,042 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/christian-lauk-a5033075/"
 layout: "researcher"
 pathway: "Biomass Burial"

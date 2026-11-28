@@ -1,7 +1,7 @@
 ---
 title: "Costas Tsouris"
 description: "Costas Tsouris, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 90 by activity, 327 by citations). 382 publications, h-index 57, 13,205 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/costas-tsouris-a5032628/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant works since 2021, by pathway: DAC 9, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: DAC 8, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -53,7 +53,6 @@ robots: "index, follow"
 | 2024 | [Effective direct steam regeneration of bis-iminoguanidine solid sorbent used for carbon dioxide capture](https://doi.org/10.1016/j.cej.2024.153469)<br><small>Chemical Engineering Journal · with Gyoung Gug Jang, Abishek Kasturi, [Diāna Stamberga](/cdr-researcher-census/researchers/diana-stamberga-a5070443/), Gang Seob Jung, Pimphan A. Meyer, [Radu Custelcean](/cdr-researcher-census/researchers/radu-custelcean-a5064099/)</small> | DAC | 17 |
 | 2024 | [A multifunctional rooftop unit for direct air capture](https://doi.org/10.1039/d4va00013g)<br><small>Environmental Science Advances · with [Keju An](/cdr-researcher-census/researchers/keju-an-a5040806/), Brian Fricke, Cheng-Min Yang, Christopher J. Janke, Jamieson Brechtl, Joshua A. Thompson and 8 more</small> | DAC | 12 |
 | 2024 | [Sub-Ambient Performance of Potassium Sarcosinate for Direct Air Capture Applications: CO2 Flux and Viscosity Measurements](https://doi.org/10.1016/j.seppur.2024.130026)<br><small>Separation and Purification Technology · with Abishek Kasturi, [David S. Sholl](/cdr-researcher-census/researchers/david-s-sholl-a5031523/), [Diāna Stamberga](/cdr-researcher-census/researchers/diana-stamberga-a5070443/), Gyoung Gug Jang, Jiho Seo, Jorge Gabitto and 3 more</small> | DAC | 11 |
-| 2024 | [Integrated Process for Direct Air Capture of CO&lt;sub&gt;2&lt;/sub&gt; and Electrochemical Conversion to Ethanol](https://doi.org/10.2172/2333761)<br><small>with [Radu Custelcean](/cdr-researcher-census/researchers/radu-custelcean-a5064099/), USDOE, Brandon Iglesias</small> | DAC | 1 |
 | 2023 | [An effective air–liquid contactor for CO2 direct air capture using aqueous solvents](https://doi.org/10.1016/j.seppur.2023.124398)<br><small>Separation and Purification Technology · with Abishek Kasturi, Adeola Dona-Tella Akin, Amiee Jackson, [David S. Sholl](/cdr-researcher-census/researchers/david-s-sholl-a5031523/), [Diāna Stamberga](/cdr-researcher-census/researchers/diana-stamberga-a5070443/), Gyoung Gug Jang and 3 more</small> | DAC | 44 |
 | 2023 | [Determination of the regeneration energy of direct air capture solvents/sorbents using calorimetric methods](https://doi.org/10.1016/j.seppur.2023.123154)<br><small>Separation and Purification Technology · with Abishek Kasturi, [Diāna Stamberga](/cdr-researcher-census/researchers/diana-stamberga-a5070443/), Gyoung Gug Jang, [Radu Custelcean](/cdr-researcher-census/researchers/radu-custelcean-a5064099/), Sotira Yiacoumi</small> | DAC | 28 |
 | 2022 | [Ultra-fast microwave regeneration of CO2 solid sorbents for energy-efficient direct air capture](https://doi.org/10.1016/j.seppur.2022.123053)<br><small>Separation and Purification Technology · with Gyoung Gug Jang, Abishek Kasturi, [Diāna Stamberga](/cdr-researcher-census/researchers/diana-stamberga-a5070443/), Jong K. Keum, [Radu Custelcean](/cdr-researcher-census/researchers/radu-custelcean-a5064099/), Sotira Yiacoumi</small> | DAC | 44 |

@@ -1,7 +1,7 @@
 ---
 title: "James Campbell"
 description: "James Campbell, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 76 by activity, 15 by citations; Europe rank 39 by activity, 8 by citations), Mineralization (worldwide rank 260 by activity, 57 by citations; Europe rank 55 by activity, 17 by citations), Enhanced Weathering (worldwide rank 146 by activity, 57 by citations; Europe rank 79 by activity, 40 by citations). 56 publications, h-index 10, 717 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/james-campbell-a5089134/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -46,7 +46,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-12 CDR-relevant works since 2021, by pathway: Ocean CDR 8, Enhanced Weathering 6, Mineralization 3, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+12 CDR-relevant works since 2021, by pathway: Ocean CDR 7, Enhanced Weathering 6, Mineralization 3, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -61,7 +61,7 @@ robots: "index, follow"
 | 2022 | [Geochemical Negative Emissions Technologies: Part I. Review](https://doi.org/10.3389/fclim.2022.879133)<br><small>Frontiers in Climate · with [Cara Nichole Maesano](/cdr-researcher-census/researchers/cara-nichole-maesano-a5016028/), [Daniel G. Pike](/cdr-researcher-census/researchers/daniel-g-pike-a5088728/), [Daniel Goodwin](/cdr-researcher-census/researchers/daniel-goodwin-a5039142/), [Edward S. Boyden](/cdr-researcher-census/researchers/edward-s-boyden-a5109593/), [Loren L. Looger](/cdr-researcher-census/researchers/loren-l-looger-a5054436/), [Olivia Hawrot](/cdr-researcher-census/researchers/olivia-hawrot-a5085624/) and 5 more</small> | Enhanced Weathering; Mineralization; Ocean CDR | 92 |
 | 2022 | [Geochemical Negative Emissions Technologies: Part II. Roadmap](https://doi.org/10.3389/fclim.2022.945332)<br><small>with [Cara Nichole Maesano](/cdr-researcher-census/researchers/cara-nichole-maesano-a5016028/), [Daniel G. Pike](/cdr-researcher-census/researchers/daniel-g-pike-a5088728/), [Daniel Goodwin](/cdr-researcher-census/researchers/daniel-goodwin-a5039142/), [Edward S. Boyden](/cdr-researcher-census/researchers/edward-s-boyden-a5109593/), [Loren L. Looger](/cdr-researcher-census/researchers/loren-l-looger-a5054436/), [Olivia Hawrot](/cdr-researcher-census/researchers/olivia-hawrot-a5085624/) and 5 more</small> | Enhanced Weathering; Mineralization; Ocean CDR | 21 |
 | 2022 | [Geochemical Negative Emission Technologies](https://doi.org/10.1039/9781839165245-00138)<br><small>with [Olivia Hawrot](/cdr-researcher-census/researchers/olivia-hawrot-a5085624/), Frances Buckingham, [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/)</small> | Enhanced Weathering; Mineralization | 0 |
-| 2021 | [The role of soils in the regulation of ocean acidification](https://doi.org/10.1098/rstb.2020.0174)<br><small>Philosophical Transactions of the Royal Society B Biological Sciences · with [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/)</small> | Enhanced Weathering; Ocean CDR | 41 |
+| 2021 | [The role of soils in the regulation of ocean acidification](https://doi.org/10.1098/rstb.2020.0174)<br><small>Philosophical Transactions of the Royal Society B Biological Sciences · with [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/)</small> | Enhanced Weathering | 41 |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Moritz Baumann"
 description: "Moritz Baumann, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (Europe rank 103 by activity, 50 by citations). 43 publications, h-index 7, 293 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/moritz-baumann-a5008826/"
 layout: "researcher"
 pathway: "Ocean CDR"

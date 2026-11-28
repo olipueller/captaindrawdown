@@ -1,7 +1,7 @@
 ---
 title: "Curran Crawford"
 description: "Curran Crawford, University of Victoria, Canada. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 65 by activity, 523 by citations), DAC (worldwide rank 79 by activity, 566 by citations). 195 publications, h-index 40, 6,410 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/curran-crawford-a5010570/"
 layout: "researcher"
 pathway: "DAC"

@@ -1,7 +1,7 @@
 ---
 title: "Alissa Kendall"
 description: "Alissa Kendall, University of California, Davis, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1364 by activity, 43 by citations). 167 publications, h-index 53, 11,050 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/alissa-kendall-a5004099/"
 layout: "researcher"
 pathway: "Mineralization"

@@ -1,7 +1,7 @@
 ---
 title: "Tomas van Haasterecht"
 description: "Tomas van Haasterecht, Wageningen University & Research, Netherlands. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 35 by activity, 607 by citations; Europe rank 15 by activity, 181 by citations). 67 publications, h-index 12, 563 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/tomas-van-haasterecht-a5013459/"
 layout: "researcher"
 pathway: "DAC"
@@ -41,13 +41,10 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-14 CDR-relevant works since 2021, by pathway: DAC 14. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+11 CDR-relevant works since 2021, by pathway: DAC 11. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Mechanistic understanding of the direct air capture and conversion of CO2 using Ru-K2CO3 based dual functional materials](https://doi.org/10.1016/j.apcatb.2026.126850)<br><small>with F. Karaçoban, Anthony Beauvois, Guanna Li, Juan José Delgado, Leane Gros, [Johannes H. Bitter](/cdr-researcher-census/researchers/johannes-h-bitter-a5084836/)</small> | DAC | 5 |
-| 2026 | [Interaction between alkali metal carbonates and Ru in dual functional materials for the direct air capture and conversion of CO2](https://doi.org/10.1016/j.cej.2026.184508)<br><small>with F. Karaçoban, [Johannes H. Bitter](/cdr-researcher-census/researchers/johannes-h-bitter-a5084836/), Juan José Delgado, M.W.G.M. (Tiny) Verhoeven</small> | DAC | 0 |
-| 2025 | [On the synergy between Ru and K2CO3 supported on carbon nanofibers for the direct air capture and conversion of CO2](https://doi.org/10.1016/j.jcou.2025.103122)<br><small>Journal of CO2 Utilization · with F. Karaçoban, Yara Bonne, [Johannes H. Bitter](/cdr-researcher-census/researchers/johannes-h-bitter-a5084836/)</small> | DAC | 10 |
 | 2025 | [Mechanistic insights into carbon supported K2CO3 sorbents for Direct Air Capture with using in-situ XRD](https://research.wur.nl/en/activities/mechanistic-insights-into-carbon-supported-k2co3-sorbents-for-dir)<br><small>Socio-Environmental Systems Modeling · with Torin de Groot, J.H. Bitter, [Johannes H. Bitter](/cdr-researcher-census/researchers/johannes-h-bitter-a5084836/)</small> | DAC | 0 |
 | 2025 | [Mechanistic insights into Direct Air Capture with carbon supported K2CO3 sorbents using in-situ XRD](https://research.wur.nl/en/publications/mechanistic-insights-into-direct-air-capture-with-carbon-supporte-2)<br><small>Socio-Environmental Systems Modeling · with Torin de Groot, A. Asadi Tashvigh, Akbar Asadi Tashvigh, J.H. Bitter, [Johannes H. Bitter](/cdr-researcher-census/researchers/johannes-h-bitter-a5084836/)</small> | DAC | 0 |
 | 2024 | [Dual Functional Material for Direct Air Capture & Conversion of CO2: Insights into Conversion Pathway](https://research.wur.nl/en/activities/dual-functional-material-for-direct-air-capture-amp-conversion-of-3)<br><small>Socio-Environmental Systems Modeling · with F. Karaçoban, Anthony Beauvois, Juan José Delgado, T. van Haasterecht and 3 more</small> | DAC | 0 |

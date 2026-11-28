@@ -1,7 +1,7 @@
 ---
 title: "Carl Lim"
 description: "Carl Lim, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 260 by activity, 37 by citations; Europe rank 114 by activity, 19 by citations). 8 publications, h-index 4, 343 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/carl-lim-a5015184/"
 layout: "researcher"
 pathway: "Ocean CDR"

@@ -1,7 +1,7 @@
 ---
 title: "Benjamin F. Zaitchik"
 description: "Benjamin F. Zaitchik, Johns Hopkins University, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 279 by activity, 37 by citations). 477 publications, h-index 62, 14,323 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/benjamin-f-zaitchik-a5066304/"
 layout: "researcher"
 pathway: "Biomass Burial"

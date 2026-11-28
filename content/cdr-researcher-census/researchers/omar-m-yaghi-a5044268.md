@@ -1,7 +1,7 @@
 ---
 title: "Omar M. Yaghi"
 description: "Omar M. Yaghi, University of California Berkeley, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 55 by activity, 3 by citations). 945 publications, h-index 201, 256,849 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:02+00:00
 url: "/cdr-researcher-census/researchers/omar-m-yaghi-a5044268/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant works since 2021, by pathway: DAC 10. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: DAC 9. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -52,7 +52,6 @@ robots: "index, follow"
 | 2026 | [Dynamic Hydrogen Bonding Networks Govern CO2 Adsorption in COF-999](https://doi.org/10.26434/chemrxiv.15003518/v1)<br><small>preprint · with Liping Liu, Hilal Daglar, J. Ilja Siepmann, [Zihui Zhou](/cdr-researcher-census/researchers/zihui-zhou-a5066774/), [Laura Gagliardi](/cdr-researcher-census/researchers/laura-gagliardi-a5062631/)</small> | DAC | 1 |
 | 2026 | [Molecular Origins of CO2 Capture Behavior in Amine-Appended Nanoporous Frameworks](https://doi.org/10.26434/chemrxiv.15003518/v3)<br><small>preprint · with Liping Liu, Hilal Daglar, J. Ilja Siepmann, [Zihui Zhou](/cdr-researcher-census/researchers/zihui-zhou-a5066774/), [Laura Gagliardi](/cdr-researcher-census/researchers/laura-gagliardi-a5062631/)</small> | DAC | 1 |
 | 2025 | [Discovery of Stacking Heterogeneity, Layer Buckling, and Residual Water in COF-999-NH <sub>2</sub> and Implications on CO <sub>2</sub> Capture](https://doi.org/10.1021/jacs.5c18608)<br><small>Journal of the American Chemical Society · with Hilal Daglar, J. Ilja Siepmann, [Laura Gagliardi](/cdr-researcher-census/researchers/laura-gagliardi-a5062631/), [Zihui Zhou](/cdr-researcher-census/researchers/zihui-zhou-a5066774/)</small> | DAC | 12 |
-| 2025 | [Direct Air Capture and Electromicrobial Production (DAC-EMP) (Final Technical Report for ARPA-E Project)](https://doi.org/10.2172/2547042)<br><small>with Douglas S. Clark, Peidong Yang, David Moore</small> | DAC | 0 |
 | 2024 | [Carbon dioxide capture from open air using covalent organic frameworks](https://doi.org/10.1038/s41586-024-08080-x)<br><small>with [Zihui Zhou](/cdr-researcher-census/researchers/zihui-zhou-a5066774/), [Ali H. Alawadhi](/cdr-researcher-census/researchers/ali-h-alawadhi-a5032842/), [Chuanshuai Li](/cdr-researcher-census/researchers/chuanshuai-li-a5003277/), [H. Zhang](/cdr-researcher-census/researchers/h-zhang-a5004893/), [Haozhe Li](/cdr-researcher-census/researchers/haozhe-li-a5013634/), [Joachim Sauer](/cdr-researcher-census/researchers/joachim-sauer-a5079038/) and 8 more</small> | DAC | 576 |
 | 2024 | [Water-Enhanced Direct Air Capture of Carbon Dioxide in Metal–Organic Frameworks](https://doi.org/10.1021/jacs.3c14125)<br><small>Journal of the American Chemical Society · with Oscar Iu‐Fan Chen, [Ali H. Alawadhi](/cdr-researcher-census/researchers/ali-h-alawadhi-a5032842/), Cheng-Hsin Liu, [Emilio Borrego-Marin](/cdr-researcher-census/researchers/emilio-borrego-marin-a5093417/), [Haozhe Li](/cdr-researcher-census/researchers/haozhe-li-a5101457/), [Jorge A. R. Navarro](/cdr-researcher-census/researchers/jorge-a-r-navarro-a5000234/) and 1 more</small> | DAC | 299 |
 | 2024 | [Bonding of Polyethylenimine in Covalent Organic Frameworks for CO<sub>2</sub> Capture from Air](https://doi.org/10.1021/jacs.4c14971)<br><small>Journal of the American Chemical Society · with [Haozhe Li](/cdr-researcher-census/researchers/haozhe-li-a5013634/), [Ali H. Alawadhi](/cdr-researcher-census/researchers/ali-h-alawadhi-a5032842/), Heyang Zhang, [Kaiyu Wang](/cdr-researcher-census/researchers/kaiyu-wang-a5100626/), [Tianqiong Ma](/cdr-researcher-census/researchers/tianqiong-ma-a5025902/), [Zihui Zhou](/cdr-researcher-census/researchers/zihui-zhou-a5066774/)</small> | DAC | 147 |

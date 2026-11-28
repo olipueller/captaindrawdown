@@ -1,7 +1,7 @@
 ---
 title: "Guochen Li"
 description: "Guochen Li, Chinese Academy of Sciences, China. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 86 by activity, 79 by citations). 11 publications, h-index 7, 373 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/guochen-li-a5006651/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

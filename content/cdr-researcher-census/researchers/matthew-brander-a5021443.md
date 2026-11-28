@@ -1,7 +1,7 @@
 ---
 title: "Matthew Brander"
 description: "Matthew Brander, University of Edinburgh, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 221 by activity, 93 by citations). 76 publications, h-index 24, 2,025 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/matthew-brander-a5021443/"
 layout: "researcher"
 pathway: "CDR in general"

@@ -1,7 +1,7 @@
 ---
 title: "Junye Wu"
 description: "Junye Wu, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 82 by activity, 35 by citations). 19 publications, h-index 12, 1,101 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/junye-wu-a5008602/"
 layout: "researcher"
 pathway: "DAC"
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant works since 2021, by pathway: DAC 10. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: DAC 9. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -49,7 +49,6 @@ robots: "index, follow"
 | 2026 | [Integrated amine-functionalized carbon nanotube photothermal adsorbents for solar-driven direct air capture with in situ regeneration](https://doi.org/10.1039/d6ta05687c)<br><small>with Yingjie Huo, Jiheng Luan, Kuihua Wang, Yanlin Chen, Yaohui Feng, [Tianshu Ge](/cdr-researcher-census/researchers/tianshu-ge-a5063310/)</small> | DAC | 1 |
 | 2025 | [Cost-effective and water-stable CO2 capture from humid gases via amine-functionalized hollow nanoparticles](https://doi.org/10.1016/j.ces.2025.122174)<br><small>Chemical Engineering Science · with Kuihua Wang, [Fan Yang](/cdr-researcher-census/researchers/fan-yang-a5050265/), Lijun Zhu, [Tianshu Ge](/cdr-researcher-census/researchers/tianshu-ge-a5063310/)</small> | DAC | 8 |
 | 2025 | [Enhancing the feasibility of direct air capture by utilizing environmental variability](https://doi.org/10.1016/j.adapen.2025.100253)<br><small>Advances in Applied Energy · with Kuihua Wang, Lijun Zhu, [Tianshu Ge](/cdr-researcher-census/researchers/tianshu-ge-a5063310/)</small> | DAC | 3 |
-| 2024 | [A direct air capture rotary adsorber for CO2 enrichment in greenhouses](https://doi.org/10.1016/j.device.2024.100510)<br><small>Device · with Chi-Hwa Wang, Chi‐Hwa Wang, Junde Zhao, Kuihua Wang, [R.Z. Wang](/cdr-researcher-census/researchers/rz-wang-a5067004/) and 5 more</small> | DAC | 24 |
 | 2024 | [Feasibility and Effectivity of an Amine-Grafted Alumina Adsorbent for Direct Air Capture](https://doi.org/10.1021/acs.langmuir.4c03673)<br><small>Langmuir · with Yanlin Chen, Kuihua Wang, Lijun Zhu, [Tianshu Ge](/cdr-researcher-census/researchers/tianshu-ge-a5063310/)</small> | DAC | 11 |
 | 2023 | [Facile synthesis of structured adsorbent with enhanced hydrophobicity and low energy consumption for CO2 capture from the air](https://doi.org/10.1016/j.matt.2023.10.019)<br><small>Matter · with Chi‐Hwa Wang, Haotian Lv, [R.Z. Wang](/cdr-researcher-census/researchers/rz-wang-a5067004/), Siyu Chen, [Xuancan Zhu](/cdr-researcher-census/researchers/xuancan-zhu-a5072713/), Yanlin Chen and 3 more</small> | DAC | 56 |
 | 2022 | [Recent advances in direct air capture by adsorption](https://doi.org/10.1039/d1cs00970b)<br><small>Chemical Society Reviews · with [Xuancan Zhu](/cdr-researcher-census/researchers/xuancan-zhu-a5072713/), [Bingyao Ge](/cdr-researcher-census/researchers/bingyao-ge-a5024012/), [Chengjie Xiang](/cdr-researcher-census/researchers/chengjie-xiang-a5036387/), [Chunping Chen](/cdr-researcher-census/researchers/chunping-chen-a5050813/), [Dermot O’Hare](/cdr-researcher-census/researchers/dermot-ohare-a5067218/), [Fan Yang](/cdr-researcher-census/researchers/fan-yang-a5050265/) and 7 more</small> | DAC | 488 |

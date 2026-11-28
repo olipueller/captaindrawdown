@@ -1,7 +1,7 @@
 ---
 title: "Mihrimah Ozkan"
 description: "Mihrimah Ozkan, University of California, Riverside, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 425 by activity, 52 by citations). 196 publications, h-index 46, 6,975 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/mihrimah-ozkan-a5039562/"
 layout: "researcher"
 pathway: "DAC"

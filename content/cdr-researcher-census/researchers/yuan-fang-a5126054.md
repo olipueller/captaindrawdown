@@ -1,7 +1,7 @@
 ---
 title: "Yuan Fang"
 description: "Yuan Fang, Soochow University, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 87 by activity, 933 by citations). 4 publications, h-index 1, 3 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/yuan-fang-a5126054/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -41,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-1 CDR-relevant works since 2021, by pathway: Mineralization 1, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant works since 2021, by pathway: Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Self‐Biased Electro‐Mineralization via Programmable Field Engineering for Energy‐Efficient Ocean Carbon Removal](https://doi.org/10.1002/anie.1737498)<br><small>Angewandte Chemie International Edition · with [Jundong Wang](/cdr-researcher-census/researchers/jundong-wang-a5077000/), [Kui Wang](/cdr-researcher-census/researchers/kui-wang-a5100342/), [Huifang Sun](/cdr-researcher-census/researchers/huifang-sun-a5103071/), [Meng Lin](/cdr-researcher-census/researchers/meng-lin-a5000861/), [Pan Zhu](/cdr-researcher-census/researchers/pan-zhu-a5100583/), [Shuilong Kang](/cdr-researcher-census/researchers/shuilong-kang-a5104688/) and 3 more</small> | Mineralization; Ocean CDR | 3 |
+| 2026 | [Self‐Biased Electro‐Mineralization via Programmable Field Engineering for Energy‐Efficient Ocean Carbon Removal](https://doi.org/10.1002/anie.1737498)<br><small>Angewandte Chemie International Edition · with [Jundong Wang](/cdr-researcher-census/researchers/jundong-wang-a5077000/), [Kui Wang](/cdr-researcher-census/researchers/kui-wang-a5100342/), [Huifang Sun](/cdr-researcher-census/researchers/huifang-sun-a5103071/), [Meng Lin](/cdr-researcher-census/researchers/meng-lin-a5000861/), [Pan Zhu](/cdr-researcher-census/researchers/pan-zhu-a5100583/), [Shuilong Kang](/cdr-researcher-census/researchers/shuilong-kang-a5104688/) and 3 more</small> | Ocean CDR | 3 |
 
 ---
 

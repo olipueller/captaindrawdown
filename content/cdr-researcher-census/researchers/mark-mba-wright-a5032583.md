@@ -1,7 +1,7 @@
 ---
 title: "Mark Mba Wright"
 description: "Mark Mba Wright, Iowa State University, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 21 by activity, 103 by citations). 167 publications, h-index 42, 7,012 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/mark-mba-wright-a5032583/"
 layout: "researcher"
 pathway: "Biochar"
@@ -45,7 +45,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: Biochar 4, Biomass Burial 2, BECCS 1, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Biochar 3, Biomass Burial 2, BECCS 1, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -53,7 +53,6 @@ robots: "index, follow"
 | 2025 | [Enhancing carbon removal via scalable on-site pyrolysis and well-plugging systems](https://doi.org/10.1016/j.enconman.2025.119980)<br><small>Energy Conversion and Management · with [Pallavi Dubey](/cdr-researcher-census/researchers/pallavi-dubey-a5018639/), Samirah Gnangbe</small> | Biochar; Biomass Burial | 12 |
 | 2025 | [Achieving negative emissions through combustion-based bioenergy with carbon capture and storage in China: A plant level techno-economic analysis](https://doi.org/10.1016/j.energy.2025.137641)<br><small>Energy · with Marc Mate, Jing Su, Kaige Wang, Li Zhu, Tan Li, Xiangkun Zhang and 1 more</small> | BECCS | 9 |
 | 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/) and 74 more</small> | CDR in general | 75 |
-| 2022 | [Carbon negative transportation fuels – A techno-economic-environmental analysis of biomass pathways for transportation](https://doi.org/10.1016/j.ecmx.2022.100208)<br><small>with Abolghasem Shahbazi, Fanxing Li, Keith A. Schimmel, Lijun Wang, Micah N. Jasper, Navid Rafati</small> | Biochar | 30 |
 | 2022 | [Investigating the Impacts of Feedstock Variability on a Carbon-Negative Autothermal Pyrolysis System Using Machine Learning](https://doi.org/10.3389/fclim.2022.842650)<br><small>with Arna Ganguly, Robert C. Brown</small> | Biochar | 18 |
 
 ---

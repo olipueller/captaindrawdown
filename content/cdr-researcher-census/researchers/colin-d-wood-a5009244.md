@@ -1,7 +1,7 @@
 ---
 title: "Colin D. Wood"
 description: "Colin D. Wood, Commonwealth Scientific and Industrial Research Organisation, Australia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 98 by activity, 539 by citations). 144 publications, h-index 39, 8,766 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/colin-d-wood-a5009244/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: DAC 8. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: DAC 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -53,7 +53,6 @@ robots: "index, follow"
 | 2026 | [Support-free hydrophobic solid amine polymer for direct air capture of carbon dioxide](https://doi.org/10.1039/d6cc04081k)<br><small>with Zhijian Wan, Cameron White, Durga P. Acharya</small> | DAC | 0 |
 | 2024 | [Representative longevity testing of direct air capture materials](https://doi.org/10.1016/j.cej.2024.148901)<br><small>Chemical Engineering Journal · with Russell Hunt, Caleb Karmelich, Cameron White, Jason Czapla, Jeremy Gillbanks, Zhijian Wan</small> | DAC | 35 |
 | 2024 | [Facile Synthesis of Self‐Supported Solid Amine Sorbents for Direct Air Capture](https://doi.org/10.1002/cssc.202400212)<br><small>ChemSusChem · with Zhijian Wan, Cameron White, Gongkui Xiao, Jason Czapla, Jeremy Gillbanks, Russell Hunt and 1 more</small> | DAC | 25 |
-| 2024 | [Ultra-low volatility solid polyamine CO2 capture materials for greenhouse CO2 enrichment](https://doi.org/10.1016/j.cej.2024.158741)<br><small>Chemical Engineering Journal · with Cameron White, Zhijian Wan, Jason Czapla</small> | DAC | 11 |
 | 2024 | [A Novel Hybrid CO2 Capture System from the Atmosphere (DAC)](https://doi.org/10.4043/34810-ms)<br><small>Offshore Technology Conference Asia · with Arash Aryana</small> | DAC | 1 |
 | 2021 | [Amine-Infused Hydrogels with Nonaqueous Solvents: Facile Platforms to Control CO<sub>2</sub> Capture Performance](https://doi.org/10.1021/acs.iecr.1c02525)<br><small>Industrial & Engineering Chemistry Research · with Cameron White, Bobby Pejcic, Ethan Adam, Matthew Myers, Ylias M. Sabri</small> | DAC | 25 |
 

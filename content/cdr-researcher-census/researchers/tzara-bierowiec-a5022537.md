@@ -1,7 +1,7 @@
 ---
 title: "Tzara Bierowiec"
 description: "Tzara Bierowiec, UNDO Carbon Ltd, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 82 by activity, 201 by citations). 13 publications, h-index 2, 68 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/tzara-bierowiec-a5022537/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

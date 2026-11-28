@@ -1,7 +1,7 @@
 ---
 title: "Abdelghafour Zaabout"
 description: "Abdelghafour Zaabout, Université Mohammed VI Polytechnique, Morocco. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 36 by activity, 277 by citations), DAC (worldwide rank 40 by activity, 165 by citations). 104 publications, h-index 24, 2,030 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/abdelghafour-zaabout-a5089623/"
 layout: "researcher"
 pathway: "DAC"
@@ -45,7 +45,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-15 CDR-relevant works since 2021, by pathway: DAC 10, BECCS 5, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+14 CDR-relevant works since 2021, by pathway: DAC 9, BECCS 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -60,8 +60,7 @@ robots: "index, follow"
 | 2025 | [Achieving negative CO2 emissions through biogenic-driven energy supply for mineral industry decarbonization integrated with carbon capture and storage (CCS)](https://doi.org/10.1016/j.enconman.2025.120345)<br><small>with Mohamed M. Ibrahim</small> | BECCS | 16 |
 | 2025 | [Life cycle assessment of electrochemical pH-swing direct air capture](https://doi.org/10.1016/j.enconman.2025.120134)<br><small>Energy Conversion and Management · with Houssam Bouaboula, [Youssef Belmabkhout](/cdr-researcher-census/researchers/youssef-belmabkhout-a5067990/)</small> | DAC | 13 |
 | 2025 | [Integration of sorbent enhanced in hydrothermal waste transformation for negative CO2 emission fuel production: Techno-economic assessments](https://doi.org/10.1016/j.enconman.2025.119519)<br><small>Energy Conversion and Management · with [M. Sow](/cdr-researcher-census/researchers/m-sow-a5084684/), Mohamed M. Ibrahim</small> | BECCS | 11 |
-| 2025 | [Techno-economic assessment of coupling direct air capture with formic acid value chain in buildings under different scenarios](https://doi.org/10.1016/j.enconman.2025.120257)<br><small>Energy Conversion and Management · with Y. Elaouzy, Layla Oumbarech, Mohamed Bachir El Ghrib, [Youssef Belmabkhout](/cdr-researcher-census/researchers/youssef-belmabkhout-a5067990/)</small> | DAC | 11 |
-| 2025 | [Macro algae to carbon negative methanol: Techno-economic assessment, carbon sequestration potential, and benchmarking through hydrothermal carbonization and sorbent enhanced processing](https://doi.org/10.1016/j.energy.2025.138038)<br><small>with [M. Sow](/cdr-researcher-census/researchers/m-sow-a5084684/)</small> | BECCS; Biochar | 6 |
+| 2025 | [Macro algae to carbon negative methanol: Techno-economic assessment, carbon sequestration potential, and benchmarking through hydrothermal carbonization and sorbent enhanced processing](https://doi.org/10.1016/j.energy.2025.138038)<br><small>with [M. Sow](/cdr-researcher-census/researchers/m-sow-a5084684/)</small> | BECCS | 6 |
 | 2024 | [Comparative review of Direct air capture technologies: From technical, commercial, economic, and environmental aspects](https://doi.org/10.1016/j.cej.2024.149411)<br><small>Chemical Engineering Journal · with Houssam Bouaboula, Jamal Chaouki, [Youssef Belmabkhout](/cdr-researcher-census/researchers/youssef-belmabkhout-a5067990/)</small> | DAC | 160 |
 | 2022 | [Carbon-negative hydrogen from biomass using gas switching integrated gasification: Techno-economic assessment](https://doi.org/10.1016/j.enconman.2022.116248)<br><small>Energy Conversion and Management · with Antonia Helf, Florian Keller, Jan Hendrik Cloete, Schalk Cloete</small> | BECCS | 39 |
 

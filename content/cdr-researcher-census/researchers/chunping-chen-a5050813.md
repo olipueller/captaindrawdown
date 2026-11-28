@@ -1,7 +1,7 @@
 ---
 title: "Chunping Chen"
 description: "Chunping Chen, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 678 by activity, 48 by citations; Europe rank 177 by activity, 17 by citations). 86 publications, h-index 32, 3,894 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/chunping-chen-a5050813/"
 layout: "researcher"
 pathway: "DAC"

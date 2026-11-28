@@ -1,7 +1,7 @@
 ---
 title: "Yves Balkanski"
 description: "Yves Balkanski, Institut Pascal, France. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 1589 by activity, 43 by citations; Europe rank 661 by activity, 22 by citations). 465 publications, h-index 80, 35,730 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:02+00:00
 url: "/cdr-researcher-census/researchers/yves-balkanski-a5011809/"
 layout: "researcher"
 pathway: "BECCS"

@@ -1,7 +1,7 @@
 ---
 title: "Noah J. Planavsky"
 description: "Noah J. Planavsky, Yale University, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 1 by activity, 3 by citations), Ocean CDR (worldwide rank 97 by activity, 91 by citations). 557 publications, h-index 87, 31,118 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:02+00:00
 url: "/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -45,7 +45,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-58 CDR-relevant works since 2021, by pathway: Enhanced Weathering 48, Ocean CDR 6, Biochar 4, CDR in general 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+57 CDR-relevant works since 2021, by pathway: Enhanced Weathering 48, Ocean CDR 5, Biochar 4, CDR in general 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -94,7 +94,6 @@ robots: "index, follow"
 | 2024 | [In silico calculation of soil pH by SCEPTER v1.0](https://doi.org/10.5194/gmd-17-4515-2024)<br><small>Geoscientific model development · with [Yoshiki Kanzaki](/cdr-researcher-census/researchers/yoshiki-kanzaki-a5017547/), Isabella Chiaravalloti, [Shuang Zhang](/cdr-researcher-census/researchers/shuang-zhang-a5100321/), [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/)</small> | Enhanced Weathering | 17 |
 | 2024 | [Enhanced sulfide burial in low-oxygen aquatic environments could offset the carbon footprint of aquaculture production](https://doi.org/10.1038/s43016-024-01077-9)<br><small>with [Mojtaba Fakhraee](/cdr-researcher-census/researchers/mojtaba-fakhraee-a5051417/)</small> | Ocean CDR | 5 |
 | 2023 | [Initial Validation of a Soil-Based Mass-Balance Approach for Empirical Monitoring of Enhanced Rock Weathering Rates](https://doi.org/10.1021/acs.est.3c03609)<br><small>Environmental Science & Technology · with [Tom Reershemius](/cdr-researcher-census/researchers/tom-reershemius-a5008768/), Boriana Kalderon-Asael, [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/), Dan Asael, [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), [Dimitar Z. Epihov](/cdr-researcher-census/researchers/dimitar-z-epihov-a5056786/) and 5 more</small> | Enhanced Weathering | 105 |
-| 2023 | [Ocean alkalinity enhancement through restoration of blue carbon ecosystems](https://doi.org/10.1038/s41893-023-01128-2)<br><small>Nature Sustainability · with [Mojtaba Fakhraee](/cdr-researcher-census/researchers/mojtaba-fakhraee-a5051417/), [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/)</small> | Ocean CDR | 87 |
 | 2023 | [A biogeochemical model of mineral-based ocean alkalinity enhancement: impacts on the biological pump and ocean carbon uptake](https://doi.org/10.1088/1748-9326/acc9d4)<br><small>Environmental Research Letters · with [Mojtaba Fakhraee](/cdr-researcher-census/researchers/mojtaba-fakhraee-a5051417/), Zijian Li, [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/)</small> | Ocean CDR | 86 |
 | 2023 | [Impact of Climate on the Global Capacity for Enhanced Rock Weathering on Croplands](https://doi.org/10.1029/2023ef003698)<br><small>Earth s Future · with Seung H. Baek, [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/), Juan M. Lora, [Yoshiki Kanzaki](/cdr-researcher-census/researchers/yoshiki-kanzaki-a5017547/), [Shuang Zhang](/cdr-researcher-census/researchers/shuang-zhang-a5100321/)</small> | Enhanced Weathering | 70 |
 | 2023 | [Techno-Economic and Life Cycle Assessment of Enhanced Rock Weathering: A Case Study from the Midwestern United States](https://doi.org/10.1021/acs.est.3c01658)<br><small>Environmental Science & Technology · with Bingquan Zhang, J. Kroeger, Yuan Yao</small> | Enhanced Weathering | 55 |

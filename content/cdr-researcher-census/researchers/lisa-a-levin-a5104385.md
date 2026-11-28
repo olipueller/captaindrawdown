@@ -1,7 +1,7 @@
 ---
 title: "Lisa A. Levin"
 description: "Lisa A. Levin, Scripps Institution of Oceanography, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 55 by activity, 339 by citations). 651 publications, h-index 106, 47,976 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:02+00:00
 url: "/cdr-researcher-census/researchers/lisa-a-levin-a5104385/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: Ocean CDR 8. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: Ocean CDR 8, Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -55,7 +55,7 @@ robots: "index, follow"
 | 2025 | [Potential impacts of marine carbon dioxide removal on ocean oxygen](https://doi.org/10.1088/1748-9326/ade0d4)<br><small>Environmental Research Letters · with [Andreas Oschlies](/cdr-researcher-census/researchers/andreas-oschlies-a5063745/), Andrew H. Altieri, Caroline P. Slomp, Kirsten Isensee, Marilaure Grégoire and 2 more</small> | Ocean CDR | 23 |
 | 2025 | [Illuminating deep-sea considerations and experimental approaches for mCDR proposals](https://doi.org/10.1088/1748-9326/add8a6)<br><small>with Natalya D. Gallo, Ana Colaço, Ana Hilário, Andrew R. Thurber, Anna Meta×as, Christine L. Huffard and 18 more</small> | Ocean CDR | 7 |
 | 2025 | [Challenges and opportunities for marine carbon dioxide removal (mCDR)](https://doi.org/10.5194/oos2025-1186)<br><small>preprint · with Victor Brun, [Laurent Bopp](/cdr-researcher-census/researchers/laurent-bopp-a5079839/), Loreley Picourt, Marine Lecerf, Olivia Le Gouvello, Robert C. Steenkamp and 1 more</small> | Ocean CDR | 0 |
-| 2024 | [Laying waste to the deep: parallel narratives of marine carbon dioxide removal and deep-seabed mining](https://doi.org/10.1038/s44183-024-00075-5)<br><small>npj Ocean Sustainability · with Susanna Lidström, Sarah Seabrook</small> | Ocean CDR | 13 |
+| 2024 | [Laying waste to the deep: parallel narratives of marine carbon dioxide removal and deep-seabed mining](https://doi.org/10.1038/s44183-024-00075-5)<br><small>npj Ocean Sustainability · with Susanna Lidström, Sarah Seabrook</small> | Biomass Burial; Ocean CDR | 13 |
 
 ---
 

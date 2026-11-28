@@ -1,7 +1,7 @@
 ---
 title: "Terre Satterfield"
 description: "Terre Satterfield, University of British Columbia, Canada. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 54 by activity, 33 by citations). 231 publications, h-index 51, 14,868 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/terre-satterfield-a5087921/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-13 CDR-relevant works since 2021, by pathway: Ocean CDR 9, DAC 5, Mineralization 2, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+13 CDR-relevant works since 2021, by pathway: Ocean CDR 9, DAC 5, Mineralization 3, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Thinking at the megaton scale: Community reflections across three different marine carbon-dioxide removal strategies](https://doi.org/10.1016/j.erss.2026.104628)<br><small>Energy Research & Social Science · with [Devin Todd](/cdr-researcher-census/researchers/devin-todd-a5001197/), Kendra Jewell, [Sara Nawaz](/cdr-researcher-census/researchers/sara-nawaz-a5083576/), Pieter Romer</small> | DAC; Ocean CDR | 5 |
+| 2026 | [Thinking at the megaton scale: Community reflections across three different marine carbon-dioxide removal strategies](https://doi.org/10.1016/j.erss.2026.104628)<br><small>Energy Research & Social Science · with [Devin Todd](/cdr-researcher-census/researchers/devin-todd-a5001197/), Kendra Jewell, [Sara Nawaz](/cdr-researcher-census/researchers/sara-nawaz-a5083576/), Pieter Romer</small> | DAC; Mineralization; Ocean CDR | 5 |
 | 2026 | [A Research Strategy for Ocean-based Carbon Dioxide Removal and Sequestration](https://openalex.org/W7238923857)<br><small>with [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/), Adam Subhas, [David A. Siegel](/cdr-researcher-census/researchers/david-a-siegel-a5015835/), David M. Karl, [Elizabeth B. Jewett](/cdr-researcher-census/researchers/elizabeth-b-jewett-a5060285/), [Gabriella D. Kitch](/cdr-researcher-census/researchers/gabriella-d-kitch-a5080740/) and 11 more</small> | Ocean CDR | 5 |
 | 2026 | [Measuring what matters for carbon removal](https://doi.org/10.1016/j.envsci.2026.104417)<br><small>with [Sara Nawaz](/cdr-researcher-census/researchers/sara-nawaz-a5083576/), Madison Stevens, Giulia Belotti</small> | CDR in general | 0 |
 | 2026 | [A Research Strategy for Ocean-based Carbon Dioxide Removal and Sequestration: Governance: Legal, Policy, Justice, and Social Considerations](https://openalex.org/W7213989323)<br><small>with [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/), ADAM SUBHAS, [David A. Siegel](/cdr-researcher-census/researchers/david-a-siegel-a5015835/), David M. Karl, [Elizabeth B. Jewett](/cdr-researcher-census/researchers/elizabeth-b-jewett-a5060285/), [Gabriella D. Kitch](/cdr-researcher-census/researchers/gabriella-d-kitch-a5080740/) and 13 more</small> | Ocean CDR | 0 |

@@ -1,7 +1,7 @@
 ---
 title: "Morgan R. Edwards"
 description: "Morgan R. Edwards, University of Wisconsin–Madison, United States. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 29 by activity, 397 by citations). 64 publications, h-index 15, 1,588 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/morgan-r-edwards-a5113308/"
 layout: "researcher"
 pathway: "CDR in general"

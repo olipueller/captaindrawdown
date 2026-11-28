@@ -1,7 +1,7 @@
 ---
 title: "Mallory Ringham"
 description: "Mallory Ringham, Stony Brook University, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 19 by activity, 122 by citations). 28 publications, h-index 9, 306 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/mallory-ringham-a5042898/"
 layout: "researcher"
 pathway: "Ocean CDR"

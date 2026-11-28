@@ -1,7 +1,7 @@
 ---
 title: "Colin McCormick"
 description: "Colin McCormick, Georgetown University, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 3872 by activity, 21 by citations), Biomass Burial (worldwide rank 35 by activity, 21 by citations). 63 publications, h-index 11, 1,197 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/colin-mccormick-a5064487/"
 layout: "researcher"
 pathway: "DAC"

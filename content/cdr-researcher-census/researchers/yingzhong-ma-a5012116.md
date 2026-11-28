@@ -1,7 +1,7 @@
 ---
 title: "Ying‐Zhong Ma"
 description: "Ying‐Zhong Ma, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 74 by activity, 334 by citations). 126 publications, h-index 33, 4,042 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/yingzhong-ma-a5012116/"
 layout: "researcher"
 pathway: "DAC"

@@ -1,7 +1,7 @@
 ---
 title: "Jean-François Mercure"
 description: "Jean-François Mercure, University of Exeter, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 300 by activity, 36 by citations; Europe rank 143 by activity, 27 by citations). 193 publications, h-index 39, 7,390 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/jean-francois-mercure-a5082655/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

@@ -1,7 +1,7 @@
 ---
 title: "Tongtong Xu"
 description: "Tongtong Xu, Northwestern Polytechnical University, China. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 159 by activity, 86 by citations). 35 publications, h-index 16, 724 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/tongtong-xu-a5088061/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

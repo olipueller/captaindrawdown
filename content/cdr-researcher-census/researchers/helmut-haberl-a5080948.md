@@ -1,7 +1,7 @@
 ---
 title: "Helmut Haberl"
 description: "Helmut Haberl, BOKU University, Austria. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2370 by activity, 99 by citations). 462 publications, h-index 93, 33,388 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:02+00:00
 url: "/cdr-researcher-census/researchers/helmut-haberl-a5080948/"
 layout: "researcher"
 pathway: "BECCS"

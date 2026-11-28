@@ -1,7 +1,7 @@
 ---
 title: "Reto Knutti"
 description: "Reto Knutti, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 284 by activity, 61 by citations; Europe rank 174 by activity, 41 by citations). 634 publications, h-index 105, 72,157 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:02+00:00
 url: "/cdr-researcher-census/researchers/reto-knutti-a5063323/"
 layout: "researcher"
 pathway: "CDR in general"

@@ -1,7 +1,7 @@
 ---
 title: "Miranda Boettcher"
 description: "Miranda Boettcher, Stiftung Wissenschaft und Politik, German Institute for International and Security Affairs, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 5 by activity, 70 by citations; Europe rank 4 by activity, 31 by citations), CDR in general (worldwide rank 137 by activity, 65 by citations; Europe rank 94 by activity, 44 by citations). 86 publications, h-index 18, 1,027 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/miranda-boettcher-a5061263/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -45,7 +45,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-23 CDR-relevant works since 2021, by pathway: Ocean CDR 17, CDR in general 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+23 CDR-relevant works since 2021, by pathway: Ocean CDR 16, CDR in general 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -58,7 +58,7 @@ robots: "index, follow"
 | 2026 | [Ambiguity in ocean governance](https://doi.org/10.18449/2026c24) | Ocean CDR | 0 |
 | 2026 | [A Research Strategy for Ocean-based Carbon Dioxide Removal and Sequestration: Governance: Legal, Policy, Justice, and Social Considerations](https://openalex.org/W7213989323)<br><small>with [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/), ADAM SUBHAS, [David A. Siegel](/cdr-researcher-census/researchers/david-a-siegel-a5015835/), David M. Karl, [Elizabeth B. Jewett](/cdr-researcher-census/researchers/elizabeth-b-jewett-a5060285/), [Gabriella D. Kitch](/cdr-researcher-census/researchers/gabriella-d-kitch-a5080740/) and 13 more</small> | Ocean CDR | 0 |
 | 2025 | [A prudent planetary limit for geologic carbon storage](https://doi.org/10.1038/s41586-025-09423-y)<br><small>Nature · with [Matthew Gidden](/cdr-researcher-census/researchers/matthew-gidden-a5012881/), Alexandre C. Köberle, Alina-Berenice Christ, [Carl‐Friedrich Schleussner](/cdr-researcher-census/researchers/carlfriedrich-schleussner-a5033036/), [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), [Hans Joachim Schellnhuber](/cdr-researcher-census/researchers/hans-joachim-schellnhuber-a5010661/) and 4 more</small> | CDR in general | 140 |
-| 2025 | [A holistic assessment framework for marine carbon dioxide removal options](https://doi.org/10.1088/1748-9326/adc93f)<br><small>Environmental Research Letters · with Christian Baatz, Christine Merk, [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), Erik van Doorn, Felix Havermann, Hendrikje Wehnert and 14 more</small> | Ocean CDR | 22 |
+| 2025 | [A holistic assessment framework for marine carbon dioxide removal options](https://doi.org/10.1088/1748-9326/adc93f)<br><small>Environmental Research Letters · with Christian Baatz, Christine Merk, [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), Erik van Doorn, Felix Havermann, Hendrikje Wehnert and 14 more</small> | CDR in general | 22 |
 | 2025 | [Exploring Site‐Specific Carbon Dioxide Removal Options With Storage or Sequestration in the Marine Environment – The 10 Mt CO<sub>2</sub> yr<sup>−1</sup> Removal Challenge for Germany](https://doi.org/10.1029/2024ef004902)<br><small>Earth s Future · with [Wanxuan Yao](/cdr-researcher-census/researchers/wanxuan-yao-a5069543/), A. S. Chua, Achim Kopf, Alexander Proelß, [Amrita Bhaumik](/cdr-researcher-census/researchers/amrita-bhaumik-a5070177/), Amy J. Anschutz and 59 more</small> | Ocean CDR | 17 |
 | 2025 | [Monitoring, Reporting and Verification for Marine Carbon Dioxide Removal](https://doi.org/10.5281/zenodo.17435116)<br><small>Zenodo (CERN European Organization for Nuclear Research) · with [Helene Muri](/cdr-researcher-census/researchers/helene-muri-a5010735/), [Andreas Oschlies](/cdr-researcher-census/researchers/andreas-oschlies-a5063745/), Angela Landolfi, Evin McGovern, Gabriela Argüello, Karol Kuliński and 3 more</small> | Ocean CDR | 5 |
 | 2025 | [CDRmare Insights: New guidelines on the uniform and knowledge-based assessment of marine CO2 removal methods](https://doi.org/10.3289/cdrmare.45)<br><small>with Sina Löschke, Gregor Rehder, Lukas Tank, Matthias Kreuzburg, Christian Baatz</small> | Ocean CDR | 0 |

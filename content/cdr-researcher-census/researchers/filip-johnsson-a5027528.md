@@ -1,7 +1,7 @@
 ---
 title: "Filip Johnsson"
 description: "Filip Johnsson, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 12 by activity, 20 by citations; Europe rank 10 by activity, 12 by citations). 578 publications, h-index 74, 18,436 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/filip-johnsson-a5027528/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,12 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-14 CDR-relevant works since 2021, by pathway: BECCS 12, DAC 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+13 CDR-relevant works since 2021, by pathway: BECCS 11, DAC 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [Integration of sorbent-based direct air capture into combined heat and power plants with post-combustion carbon capture](https://doi.org/10.1016/j.energy.2025.136509)<br><small>Energy · with Sina Hoseinpoori, [Elin Svensson](/cdr-researcher-census/researchers/elin-svensson-a5078271/), [Johanna Beiron](/cdr-researcher-census/researchers/johanna-beiron-a5012902/), Tharun Roshan Kumar, David Pallarès</small> | DAC | 10 |
-| 2025 | [Chemical pulp mills in future energy markets with variable electricity prices and increased demand for biogenic carbon](https://doi.org/10.1016/j.biombioe.2025.107903)<br><small>with Mikael Odenberger, Simon Ingvarsson</small> | BECCS | 2 |
 | 2024 | [Cost-optimal CO2 capture and transport infrastructure—A case study of Sweden](https://doi.org/10.1016/j.ijggc.2023.104055)<br><small>International journal of greenhouse gas control · with [Sebastian Karlsson](/cdr-researcher-census/researchers/sebastian-karlsson-a5018239/), [Fredrik Normann](/cdr-researcher-census/researchers/fredrik-normann-a5037319/)</small> | BECCS | 13 |
 | 2023 | [Carbon capture from combined heat and power plants – Impact on the supply and cost of electricity and district heating in cities](https://doi.org/10.1016/j.ijggc.2023.103973)<br><small>with [Fredrik Normann](/cdr-researcher-census/researchers/fredrik-normann-a5037319/), [Johanna Beiron](/cdr-researcher-census/researchers/johanna-beiron-a5012902/)</small> | BECCS | 22 |
 | 2023 | [A comparative exergy-based assessment of direct air capture technologies](https://doi.org/10.1007/s11027-023-10076-3)<br><small>Mitigation and Adaptation Strategies for Global Change · with Sina Hoseinpoori, David Pallarès, Henrik Thunman</small> | DAC | 15 |

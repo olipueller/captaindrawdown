@@ -1,7 +1,7 @@
 ---
 title: "Ah‐Hyung Alissa Park"
 description: "Ah‐Hyung Alissa Park, University of California, Los Angeles, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 89 by activity, 1020 by citations). 160 publications, h-index 44, 7,679 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/ahhyung-alissa-park-a5046175/"
 layout: "researcher"
 pathway: "DAC"

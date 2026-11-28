@@ -1,7 +1,7 @@
 ---
 title: "Tom Reershemius"
 description: "Tom Reershemius, Newcastle University, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 9 by activity, 10 by citations; Europe rank 6 by activity, 8 by citations). 38 publications, h-index 10, 645 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/tom-reershemius-a5008768/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

@@ -1,7 +1,7 @@
 ---
 title: "Volker Liebetrau"
 description: "Volker Liebetrau, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (Europe rank 747 by activity, 43 by citations). 326 publications, h-index 44, 5,845 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/volker-liebetrau-a5059734/"
 layout: "researcher"
 pathway: "Ocean CDR"

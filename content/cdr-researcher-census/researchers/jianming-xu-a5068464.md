@@ -1,7 +1,7 @@
 ---
 title: "Jianming Xu"
 description: "Jianming Xu, Zhejiang University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 375 by activity, 99 by citations). 812 publications, h-index 106, 45,124 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:02+00:00
 url: "/cdr-researcher-census/researchers/jianming-xu-a5068464/"
 layout: "researcher"
 pathway: "Biochar"

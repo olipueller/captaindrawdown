@@ -1,7 +1,7 @@
 ---
 title: "Joscha N. Becker"
 description: "Joscha N. Becker, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 43 by activity, 467 by citations). 94 publications, h-index 18, 1,534 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/joscha-n-becker-a5012439/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

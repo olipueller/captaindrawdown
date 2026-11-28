@@ -1,7 +1,7 @@
 ---
 title: "Manuel L. Iozzia"
 description: "Manuel L. Iozzia, University of Milan, Italy. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 36 by activity, 181 by citations). 4 publications, h-index 1, 9 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/manuel-l-iozzia-a5100012/"
 layout: "researcher"
 pathway: "Mineralization"

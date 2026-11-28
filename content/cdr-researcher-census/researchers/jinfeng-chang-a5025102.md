@@ -1,7 +1,7 @@
 ---
 title: "Jinfeng Chang"
 description: "Jinfeng Chang, Zhejiang University, China. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 2011 by activity, 62 by citations), BECCS (worldwide rank 88 by activity, 86 by citations). 325 publications, h-index 63, 14,881 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/jinfeng-chang-a5025102/"
 layout: "researcher"
 pathway: "BECCS"

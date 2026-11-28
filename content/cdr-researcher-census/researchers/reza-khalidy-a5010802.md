@@ -1,7 +1,7 @@
 ---
 title: "Reza Khalidy"
 description: "Reza Khalidy, University of Guelph. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 60 by activity, 126 by citations). 27 publications, h-index 9, 301 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/reza-khalidy-a5010802/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

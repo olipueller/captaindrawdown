@@ -1,7 +1,7 @@
 ---
 title: "Andy Reisinger"
 description: "Andy Reisinger, Australian National University, Australia. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 547 by activity, 88 by citations). 104 publications, h-index 34, 10,595 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/andy-reisinger-a5042253/"
 layout: "researcher"
 pathway: "CDR in general"

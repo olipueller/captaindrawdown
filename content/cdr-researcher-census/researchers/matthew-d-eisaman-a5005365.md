@@ -1,7 +1,7 @@
 ---
 title: "Matthew D. Eisaman"
 description: "Matthew D. Eisaman, Yale University, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 22 by activity, 14 by citations). 98 publications, h-index 24, 5,420 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/matthew-d-eisaman-a5005365/"
 layout: "researcher"
 pathway: "Ocean CDR"

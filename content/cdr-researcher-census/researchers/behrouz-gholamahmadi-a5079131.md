@@ -1,7 +1,7 @@
 ---
 title: "Behrouz Gholamahmadi"
 description: "Behrouz Gholamahmadi, University of Aveiro, Portugal. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 33 by activity, 1815 by citations; Europe rank 18 by activity, 365 by citations). 51 publications, h-index 5, 214 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/behrouz-gholamahmadi-a5079131/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-11 CDR-relevant works since 2021, by pathway: Biochar 5, Enhanced Weathering 4, CDR in general 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: Biochar 5, Enhanced Weathering 3, CDR in general 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -57,7 +57,6 @@ robots: "index, follow"
 | 2026 | [Biochar reduces soil thermal conductivity, diffusivity and volumetric heat storage: A global meta-analysis](https://doi.org/10.64898/2026.06.26.734746)<br><small>preprint · with Damien Beillouin, K. Weber, Lukáš Trakal, [Ondřej Mašek](/cdr-researcher-census/researchers/ondrej-masek-a5087096/)</small> | Biochar | 1 |
 | 2026 | [Enhanced rock weathering in the European Union: Certification, monitoring and governance requirements for responsible carbon dioxide removal](https://doi.org/10.26599/ecm.2026.9400040) | Enhanced Weathering | 1 |
 | 2026 | [Stratospheric cooling and accountable carbon dioxide removal](https://doi.org/10.1016/j.eve.2026.100173) | CDR in general | 0 |
-| 2026 | [Enhanced rock weathering for PFAS-contaminated soils](https://doi.org/10.1016/j.hazmo.2026.100042) | Enhanced Weathering | 0 |
 | 2026 | [Enhanced rock weathering increases crop yield: a global meta-analysis](https://doi.org/10.21203/rs.3.rs-11680921/v1)<br><small>preprint</small> | Enhanced Weathering | 0 |
 
 ---

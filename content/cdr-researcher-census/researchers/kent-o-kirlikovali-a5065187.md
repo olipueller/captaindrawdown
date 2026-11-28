@@ -1,7 +1,7 @@
 ---
 title: "Kent O. Kirlikovali"
 description: "Kent O. Kirlikovali, Northwestern University, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 427 by activity, 93 by citations). 248 publications, h-index 48, 8,749 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/kent-o-kirlikovali-a5065187/"
 layout: "researcher"
 pathway: "DAC"

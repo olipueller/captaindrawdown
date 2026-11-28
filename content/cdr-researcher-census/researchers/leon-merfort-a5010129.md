@@ -1,7 +1,7 @@
 ---
 title: "Leon Merfort"
 description: "Leon Merfort, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 55 by activity, 596 by citations; Europe rank 39 by activity, 286 by citations). 51 publications, h-index 12, 1,224 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/leon-merfort-a5010129/"
 layout: "researcher"
 pathway: "CDR in general"

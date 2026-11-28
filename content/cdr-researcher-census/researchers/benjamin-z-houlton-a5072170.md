@@ -1,7 +1,7 @@
 ---
 title: "Benjamin Z. Houlton"
 description: "Benjamin Z. Houlton, Cornell University, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 39 by activity, 60 by citations). 178 publications, h-index 46, 14,039 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/benjamin-z-houlton-a5072170/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

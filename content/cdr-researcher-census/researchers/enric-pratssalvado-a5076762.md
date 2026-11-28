@@ -1,7 +1,7 @@
 ---
 title: "Enric Prats‐Salvado"
 description: "Enric Prats‐Salvado, Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR), Germany. CDR Researcher Census top lists (2026-12): DAC (Europe rank 43 by activity, 160 by citations). 33 publications, h-index 5, 154 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/enric-pratssalvado-a5076762/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: DAC 7, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: DAC 4, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -52,10 +52,7 @@ robots: "index, follow"
 | 2025 | [Powering Direct Air Capture: Overview of Existing Concepts and the Overlooked Role of Concentrated Solar Thermal Technologies](https://doi.org/10.1007/s40518-025-00255-y)<br><small>Current Sustainable/Renewable Energy Reports · with [Nathalie Monnerie](/cdr-researcher-census/researchers/nathalie-monnerie-a5065748/), Christian Sattler</small> | DAC | 2 |
 | 2025 | [Economic and environmental assessment of synergies between direct air capture and solar fuel production](https://doi.org/10.18154/rwth-2025-10058)<br><small>RWTH Publications (RWTH Aachen)</small> | DAC | 0 |
 | 2024 | [Solar-Powered Direct Air Capture: Techno-Economic and Environmental Assessment](https://doi.org/10.1021/acs.est.3c08269)<br><small>Environmental Science & Technology · with [Nathalie Monnerie](/cdr-researcher-census/researchers/nathalie-monnerie-a5065748/), Nipun Jaikrishna Jagtap, Christian Sattler</small> | DAC | 51 |
-| 2024 | [A techno-economic and environmental evaluation of the integration of direct air capture with hydrogen derivatives production](https://doi.org/10.1016/j.ijhydene.2024.10.026)<br><small>International Journal of Hydrogen Energy · with [Nathalie Monnerie](/cdr-researcher-census/researchers/nathalie-monnerie-a5065748/), Christian Sattler</small> | DAC | 7 |
 | 2024 | [Synergies between Direct Air Capture and Solar Hydrogen andFuel Production](https://openalex.org/W7128980604)<br><small>elib (German Aerospace Center) · with [Nathalie Monnerie](/cdr-researcher-census/researchers/nathalie-monnerie-a5065748/), Christian Sattler</small> | DAC | 0 |
-| 2022 | [Techno-Economic Assessment of the Integration of Direct Air Capture and the Production of Solar Fuels](https://doi.org/10.3390/en15145017)<br><small>Energies · with [Nathalie Monnerie](/cdr-researcher-census/researchers/nathalie-monnerie-a5065748/), Christian Sattler</small> | DAC | 25 |
-| 2021 | [Synergies between Direct Air Capture Technologies and Solar Thermochemical Cycles in the Production of Methanol](https://doi.org/10.3390/en14164818)<br><small>Energies · with [Nathalie Monnerie](/cdr-researcher-census/researchers/nathalie-monnerie-a5065748/), Christian Sattler</small> | DAC | 18 |
 
 ---
 

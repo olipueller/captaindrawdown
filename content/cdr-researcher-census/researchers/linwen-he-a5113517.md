@@ -1,7 +1,7 @@
 ---
 title: "Linwen He"
 description: "Linwen He, Hainan University, China. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 2999 by activity, 97 by citations). 42 publications, h-index 15, 1,028 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/linwen-he-a5113517/"
 layout: "researcher"
 pathway: "Ocean CDR"

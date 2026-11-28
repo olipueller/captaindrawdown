@@ -1,7 +1,7 @@
 ---
 title: "Liam A. Bullock"
 description: "Liam A. Bullock, Instituto Geológico y Minero de España, Spain. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 6 by activity, 26 by citations; Europe rank 2 by activity, 11 by citations), Enhanced Weathering (worldwide rank 33 by activity, 106 by citations; Europe rank 21 by activity, 68 by citations). 57 publications, h-index 16, 676 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/liam-a-bullock-a5076444/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -45,7 +45,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-13 CDR-relevant works since 2021, by pathway: Enhanced Weathering 9, Mineralization 8, Ocean CDR 3, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+13 CDR-relevant works since 2021, by pathway: Enhanced Weathering 8, Mineralization 8, Ocean CDR 3, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -61,7 +61,7 @@ robots: "index, follow"
 | 2022 | [Geochemical carbon dioxide removal potential of Spain](https://doi.org/10.1016/j.scitotenv.2022.161287)<br><small>The Science of The Total Environment · with Fernando Tornos, [Juan Alcalde](/cdr-researcher-census/researchers/juan-alcalde-a5059043/), J. L. Fernández-Turiel</small> | Enhanced Weathering; Mineralization; Ocean CDR | 34 |
 | 2021 | [Global Carbon Dioxide Removal Potential of Waste Materials From Metal and Diamond Mining](https://doi.org/10.3389/fclim.2021.694175)<br><small>Frontiers in Climate · with [Juerg Matter](/cdr-researcher-census/researchers/juerg-matter-a5022955/), [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/), [Rachael H. James](/cdr-researcher-census/researchers/rachael-h-james-a5075056/), [D.A.H. Teagle](/cdr-researcher-census/researchers/dah-teagle-a5086777/)</small> | Enhanced Weathering; Mineralization | 91 |
 | 2021 | [Kinetics-informed global assessment of mine tailings for CO2 removal](https://doi.org/10.1016/j.scitotenv.2021.152111)<br><small>The Science of The Total Environment · with [Aidong Yang](/cdr-researcher-census/researchers/aidong-yang-a5067371/), Richard C. Darton</small> | Mineralization | 57 |
-| 2021 | [Potential of enhanced weathering of calcite in packed bubble columns with seawater for carbon dioxide removal](https://doi.org/10.1016/j.cej.2021.134096)<br><small>Chemical Engineering Journal · with [Lei Xing](/cdr-researcher-census/researchers/lei-xing-a5100452/), Huw Pullin, [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/), Richard C. Darton, [Aidong Yang](/cdr-researcher-census/researchers/aidong-yang-a5067371/)</small> | Enhanced Weathering; Ocean CDR | 30 |
+| 2021 | [Potential of enhanced weathering of calcite in packed bubble columns with seawater for carbon dioxide removal](https://doi.org/10.1016/j.cej.2021.134096)<br><small>Chemical Engineering Journal · with [Lei Xing](/cdr-researcher-census/researchers/lei-xing-a5100452/), Huw Pullin, [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/), Richard C. Darton, [Aidong Yang](/cdr-researcher-census/researchers/aidong-yang-a5067371/)</small> | Ocean CDR | 30 |
 
 ---
 

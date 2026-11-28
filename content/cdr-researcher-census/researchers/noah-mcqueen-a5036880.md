@@ -1,7 +1,7 @@
 ---
 title: "Noah McQueen"
 description: "Noah McQueen, Heirloom Carbon Technologies, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 64 by activity, 2 by citations). 27 publications, h-index 13, 2,679 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/noah-mcqueen-a5036880/"
 layout: "researcher"
 pathway: "DAC"

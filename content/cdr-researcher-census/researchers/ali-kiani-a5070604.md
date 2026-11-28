@@ -1,7 +1,7 @@
 ---
 title: "Ali Kiani"
 description: "Ali Kiani, Commonwealth Scientific and Industrial Research Organisation, Australia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 33 by activity, 161 by citations). 23 publications, h-index 9, 717 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/ali-kiani-a5070604/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-13 CDR-relevant works since 2021, by pathway: DAC 13, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+12 CDR-relevant works since 2021, by pathway: DAC 12, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -60,7 +60,6 @@ robots: "index, follow"
 | 2024 | [A study on degradation and CO<sub>2</sub> capture performance of aqueous amino acid salts for direct air capture applications](https://doi.org/10.1002/ghg.2302)<br><small>Greenhouse Gases Science and Technology · with Ann-Joelle Minor, Ann‐Joelle Minor, Gerard Kluivers, [Graeme Puxty](/cdr-researcher-census/researchers/graeme-puxty-a5088038/), Mohamed H. Abdellah, [Robert D. Bennett](/cdr-researcher-census/researchers/robert-d-bennett-a5037756/) and 2 more</small> | DAC | 22 |
 | 2024 | [The effects of counter ion on CO2 capture performance of amino acid salt solutions for direct air capture applications](https://doi.org/10.1016/j.seppur.2024.130390)<br><small>Separation and Purification Technology · with Mohamed H. Abdellah, [Graeme Puxty](/cdr-researcher-census/researchers/graeme-puxty-a5088038/), William Conway, [Paul Feron](/cdr-researcher-census/researchers/paul-feron-a5057846/)</small> | DAC | 15 |
 | 2022 | [Direct Air Capture of CO2 using Amine-based Capture Technology](https://doi.org/10.2139/ssrn.4283785)<br><small>with Ali Mohammad Pourkhesalian, Chen Rong Neoh, David Grillmeier, [Paul Feron](/cdr-researcher-census/researchers/paul-feron-a5057846/), [Robert D. Bennett](/cdr-researcher-census/researchers/robert-d-bennett-a5037756/), William Conway and 1 more</small> | DAC | 10 |
-| 2021 | [Liquefied synthetic methane from ambient CO2 and renewable H2 - A technoeconomic study](https://doi.org/10.1016/j.jngse.2021.104079)<br><small>Journal of Natural Gas Science and Engineering · with Chao’en Li, Jim Patel, Michaël Lejeune, [Paul Feron](/cdr-researcher-census/researchers/paul-feron-a5057846/)</small> | DAC | 91 |
 
 ---
 

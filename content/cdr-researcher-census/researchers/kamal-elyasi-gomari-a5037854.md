@@ -1,7 +1,7 @@
 ---
 title: "Kamal Elyasi Gomari"
 description: "Kamal Elyasi Gomari, Teesside University, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 60 by activity, 38 by citations). 11 publications, h-index 8, 195 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/kamal-elyasi-gomari-a5037854/"
 layout: "researcher"
 pathway: "Mineralization"

@@ -1,7 +1,7 @@
 ---
 title: "Sina Rezaei Gomari"
 description: "Sina Rezaei Gomari, Teesside University, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 28 by activity, 81 by citations; Europe rank 6 by activity, 28 by citations). 131 publications, h-index 25, 2,224 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/sina-rezaei-gomari-a5079253/"
 layout: "researcher"
 pathway: "Mineralization"

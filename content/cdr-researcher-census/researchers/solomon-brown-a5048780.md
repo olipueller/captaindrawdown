@@ -1,7 +1,7 @@
 ---
 title: "Solomon Brown"
 description: "Solomon Brown, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 27 by activity, 865 by citations; Europe rank 20 by activity, 414 by citations). 240 publications, h-index 35, 8,277 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/solomon-brown-a5048780/"
 layout: "researcher"
 pathway: "BECCS"

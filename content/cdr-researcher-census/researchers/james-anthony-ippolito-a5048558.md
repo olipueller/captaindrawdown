@@ -1,7 +1,7 @@
 ---
 title: "James Anthony Ippolito"
 description: "James Anthony Ippolito, The Ohio State University, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 1239 by activity, 16 by citations). 247 publications, h-index 54, 14,288 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/james-anthony-ippolito-a5048558/"
 layout: "researcher"
 pathway: "Biochar"

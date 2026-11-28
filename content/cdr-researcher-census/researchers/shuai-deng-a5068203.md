@@ -1,7 +1,7 @@
 ---
 title: "Shuai Deng"
 description: "Shuai Deng, Tianjin University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 44 by activity, 237 by citations). 334 publications, h-index 56, 10,531 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/shuai-deng-a5068203/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,17 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-13 CDR-relevant works since 2021, by pathway: DAC 12, Ocean CDR 1, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: DAC 9, Ocean CDR 1, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Accelerating widespread adoption of direct air capture based on system perspective: Thermodynamic limits, geographical deployment, and clean energy integration](https://doi.org/10.1016/j.rser.2026.116702)<br><small>Renewable and Sustainable Energy Reviews · with Chunfeng Li, Shihan Deng, Xiangkun Elvis Cao, Shuangjun Li</small> | DAC | 12 |
 | 2026 | [Toward scalable electrochemical CO2 capture from air and oceanwater: a unified techno-economic framework and design guidelines](https://doi.org/10.1016/j.apenergy.2026.127654)<br><small>Applied Energy · with Yaowei Huang, Rong Zhu, [Meng Lin](/cdr-researcher-census/researchers/meng-lin-a5000861/)</small> | DAC; Ocean CDR | 3 |
-| 2026 | [Methane Synthesis from Air via Integrated Direct Air Capture and Electrolysis: A Techno-Economic Analysis](https://doi.org/10.1021/acsenergylett.6c00672)<br><small>with Yaowei Huang, Rong Zhu, [Meng Lin](/cdr-researcher-census/researchers/meng-lin-a5000861/)</small> | DAC | 0 |
 | 2025 | [Methodology for predicting material performance by context-based modeling: A case study on solid amine CO2 adsorbents](https://doi.org/10.1016/j.egyai.2025.100477)<br><small>Energy and AI · with Shuangjun Li, Yuanming Li, Zhixin Huang, Xiangkun Elvis Cao</small> | DAC | 19 |
-| 2025 | [Direct air capture-assisted sustainable fuel solution in maritime sector: a carbon footprint perspective](https://doi.org/10.1007/s44246-025-00209-5)<br><small>Carbon Research · with Shuangjun Li, Hao Wang, Junyao Wang, [Ondřej Mašek](/cdr-researcher-census/researchers/ondrej-masek-a5087096/), Runkai Chen, Xiangkun Elvis Cao and 4 more</small> | DAC | 12 |
 | 2025 | [Mapping innovations in direct air capture: A systematic patent review and literature comparison](https://doi.org/10.1016/j.rser.2025.116491)<br><small>Renewable and Sustainable Energy Reviews · with Junyao Wang, Chao Huang, Jian Song, Runkai Chen, Song He, Xiangkun Elvis Cao and 5 more</small> | DAC | 9 |
-| 2024 | [Solar thermal energy-assisted direct capture of CO2 from ambient air for methanol synthesis](https://doi.org/10.1038/s44296-024-00014-y)<br><small>npj Materials Sustainability · with Shuangjun Li, Hui Zhou, Huiyan Zhang, Junyao Wang, [Mengxiang Fang](/cdr-researcher-census/researchers/mengxiang-fang-a5054422/), Runkai Chen and 1 more</small> | DAC | 41 |
 | 2024 | [Critical review on mobile direct air capture: Concept expansion, characteristic description, and performance evaluation](https://doi.org/10.1016/j.matt.2024.01.003)<br><small>Matter · with Shuangjun Li, Ki Bong Lee, Xiangkun Elvis Cao, Yifang Feng, Yuhan Li, Junyao Wang</small> | DAC | 29 |
 | 2024 | [Benchmarking heat-driven adsorption carbon pumps (HACP): A thermodynamic perspective](https://doi.org/10.1016/j.ccst.2024.100331)<br><small>with Ki Bong Lee, Lijin Chen, Shuangjun Li, Xiangkun Elvis Cao, Xiaolin Wang</small> | DAC | 0 |
 | 2023 | [Can bioenergy with carbon capture and storage deliver negative emissions? A critical review of life cycle assessment](https://doi.org/10.1016/j.jclepro.2023.139839)<br><small>Journal of Cleaner Production · with Junyao Wang, Jiahui Yan, Libin Lei, Shuangjun Li, Song He, Xuelan Zeng and 3 more</small> | BECCS | 51 |

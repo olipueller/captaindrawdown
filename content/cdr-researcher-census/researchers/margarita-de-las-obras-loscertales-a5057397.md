@@ -1,7 +1,7 @@
 ---
 title: "Margarita de Las Obras Loscertales"
 description: "Margarita de Las Obras Loscertales, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 56 by activity, 261 by citations; Europe rank 42 by activity, 143 by citations). 69 publications, h-index 15, 789 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/margarita-de-las-obras-loscertales-a5057397/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,11 +44,10 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: BECCS 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: BECCS 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2024 | [Techno-economic analysis of chemical looping processes with biomass resources for energy production and CO2 utilization. Comparison of CLC and CLOU technologies](https://doi.org/10.1016/j.enconman.2024.118476)<br><small>Energy Conversion and Management · with [Arturo Cabello](/cdr-researcher-census/researchers/arturo-cabello-a5044156/), [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), Yldeney Silva Domingos, [Teresa Mendiara](/cdr-researcher-census/researchers/teresa-mendiara-a5039958/)</small> | BECCS | 26 |
 | 2023 | [Reaction kinetics of a NiO-based oxygen carrier with ethanol to be applied in chemical looping processes](https://doi.org/10.1016/j.fuel.2023.128163)<br><small>Fuel · with [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), Francisco García‐Labiano, Juan A.C. Ruiz, [Juan Adánez](/cdr-researcher-census/researchers/juan-adanez-a5005651/)</small> | BECCS | 17 |
 | 2023 | [Dimensioning Air Reactor and Fuel Reactor of a Pressurized CLC Plant to Be Coupled to a Gas Turbine: Part 2, the Fuel Reactor](https://doi.org/10.3390/en16093850)<br><small>Energies · with Lu Wang, [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), Aldo Bischi, [Arturo Cabello](/cdr-researcher-census/researchers/arturo-cabello-a5044156/), [Haiping Yang](/cdr-researcher-census/researchers/haiping-yang-a5024934/), Mauro Zampilli and 2 more</small> | BECCS | 8 |
 | 2022 | [Bioenergy with Carbon Capture and Storage (BECCS) developed by coupling a Pressurised Chemical Looping combustor with a turbo expander: How to optimize plant efficiency](https://doi.org/10.1016/j.rser.2022.112851)<br><small>Renewable and Sustainable Energy Reviews · with [Pietro Bartocci](/cdr-researcher-census/researchers/pietro-bartocci-a5082211/), [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), Andrea Taiana, Angela Serra, [Arturo Cabello](/cdr-researcher-census/researchers/arturo-cabello-a5044156/), Cristóbal Cortés and 11 more</small> | BECCS | 21 |

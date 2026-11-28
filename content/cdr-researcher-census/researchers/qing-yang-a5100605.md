@@ -1,7 +1,7 @@
 ---
 title: "Qing Yang"
 description: "Qing Yang, Harvard University, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 689 by activity, 68 by citations). 166 publications, h-index 47, 6,764 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/qing-yang-a5100605/"
 layout: "researcher"
 pathway: "Biochar"

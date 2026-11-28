@@ -1,7 +1,7 @@
 ---
 title: "Martin Röck"
 description: "Martin Röck, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 8 by activity, 172 by citations; Europe rank 2 by activity, 64 by citations). 102 publications, h-index 26, 3,902 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/martin-rock-a5022578/"
 layout: "researcher"
 pathway: "Biomass Burial"

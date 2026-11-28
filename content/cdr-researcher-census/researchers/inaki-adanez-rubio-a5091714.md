@@ -1,7 +1,7 @@
 ---
 title: "Iñaki Adánez-Rubio"
 description: "Iñaki Adánez-Rubio, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 49 by activity, 940 by citations; Europe rank 35 by activity, 451 by citations). 71 publications, h-index 26, 2,267 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/inaki-adanez-rubio-a5091714/"
 layout: "researcher"
 pathway: "BECCS"

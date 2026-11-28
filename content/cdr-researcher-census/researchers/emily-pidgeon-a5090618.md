@@ -1,7 +1,7 @@
 ---
 title: "Emily Pidgeon"
 description: "Emily Pidgeon, Conservation International, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 865 by activity, 39 by citations). 34 publications, h-index 15, 4,158 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/emily-pidgeon-a5090618/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -41,12 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant works since 2021, by pathway: Ocean CDR 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant works since 2021, by pathway: Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2024 | [Carbon removal and climate change mitigation by seaweed farming: A state of knowledge review](https://doi.org/10.1016/j.scitotenv.2024.170525)<br><small>The Science of The Total Environment · with [Albert Pessarrodona](/cdr-researcher-census/researchers/albert-pessarrodona-a5008690/), [Jennifer Howard](/cdr-researcher-census/researchers/jennifer-howard-a5029102/), [Thomas Wernberg](/cdr-researcher-census/researchers/thomas-wernberg-a5026692/), [Karen Filbee‐Dexter](/cdr-researcher-census/researchers/karen-filbeedexter-a5008910/)</small> | Ocean CDR | 110 |
-| 2023 | [Carbon sequestration and climate change mitigation using macroalgae: a state of knowledge review](https://doi.org/10.1111/brv.12990)<br><small>Biological reviews/Biological reviews of the Cambridge Philosophical Society · with [Albert Pessarrodona](/cdr-researcher-census/researchers/albert-pessarrodona-a5008690/), [Jennifer Howard](/cdr-researcher-census/researchers/jennifer-howard-a5029102/), [Luka Seamus Wright](/cdr-researcher-census/researchers/luka-seamus-wright-a5006758/), [Mathew A. Vanderklift](/cdr-researcher-census/researchers/mathew-a-vanderklift-a5109633/), [Rita Melo Franco-Santos](/cdr-researcher-census/researchers/rita-melo-franco-santos-a5036415/), [Thomas Wernberg](/cdr-researcher-census/researchers/thomas-wernberg-a5026692/) and 1 more</small> | Ocean CDR | 221 |
 
 ---
 

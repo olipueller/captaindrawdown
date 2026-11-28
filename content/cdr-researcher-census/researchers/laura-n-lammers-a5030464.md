@@ -1,7 +1,7 @@
 ---
 title: "Laura N. Lammers"
 description: "Laura N. Lammers, University of California, Berkeley, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 29 by activity, 238 by citations). 114 publications, h-index 26, 2,497 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/laura-n-lammers-a5030464/"
 layout: "researcher"
 pathway: "Mineralization"

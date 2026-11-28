@@ -1,7 +1,7 @@
 ---
 title: "Barbara Lothenbach"
 description: "Barbara Lothenbach, Empa, Switzerland. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 999 by activity, 16 by citations; Europe rank 188 by activity, 7 by citations). 507 publications, h-index 114, 56,662 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:02+00:00
 url: "/cdr-researcher-census/researchers/barbara-lothenbach-a5073259/"
 layout: "researcher"
 pathway: "Mineralization"

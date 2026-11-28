@@ -1,7 +1,7 @@
 ---
 title: "Bingyao Ge"
 description: "Bingyao Ge, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 163 by activity, 34 by citations). 10 publications, h-index 9, 709 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/bingyao-ge-a5024012/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,11 +44,10 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant works since 2021, by pathway: DAC 9. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: DAC 8. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Integrated power to methanol processes with steam-assisted direct air capture](https://doi.org/10.1016/j.enconman.2025.119505)<br><small>Energy Conversion and Management · with [Man Zhang](/cdr-researcher-census/researchers/man-zhang-a5053529/), Shuai Liu, Shuang Li, Yixiang Shi, [Zhuozhen Gan](/cdr-researcher-census/researchers/zhuozhen-gan-a5020127/), [Xuancan Zhu](/cdr-researcher-census/researchers/xuancan-zhu-a5072713/)</small> | DAC | 13 |
 | 2024 | [3D printing of poly(ethyleneimine)-functionalized Mg-Al mixed metal oxide monoliths for direct air capture of CO2](https://doi.org/10.1016/j.jechem.2024.05.015)<br><small>Journal of Energy Chemistry · with Qingyang Shao, [Chunping Chen](/cdr-researcher-census/researchers/chunping-chen-a5050813/), [Dermot O’Hare](/cdr-researcher-census/researchers/dermot-ohare-a5067218/), Xuyi Liu, [Zhuozhen Gan](/cdr-researcher-census/researchers/zhuozhen-gan-a5020127/), [Xuancan Zhu](/cdr-researcher-census/researchers/xuancan-zhu-a5072713/)</small> | DAC | 34 |
 | 2024 | [Enhancing adsorbent performance for direct air capture of CO2 by in-situ amine-grafting of layered double hydroxides](https://doi.org/10.1016/j.cej.2024.156782)<br><small>Chemical Engineering Journal · with [Chunping Chen](/cdr-researcher-census/researchers/chunping-chen-a5050813/), [Dermot O’Hare](/cdr-researcher-census/researchers/dermot-ohare-a5067218/), [Man Zhang](/cdr-researcher-census/researchers/man-zhang-a5053529/), Qingyang Shao, Samuel Roberts, Yifei Xu and 1 more</small> | DAC | 27 |
 | 2024 | [Single-component and binary H2O and CO2 co-adsorption isotherm model on amine-functionalised Mg-Al mixed metal oxides](https://doi.org/10.1016/j.ccst.2024.100328)<br><small>Carbon Capture Science & Technology · with [Zhuozhen Gan](/cdr-researcher-census/researchers/zhuozhen-gan-a5020127/), Qiang Wang, Qingyang Shao, [Xuancan Zhu](/cdr-researcher-census/researchers/xuancan-zhu-a5072713/)</small> | DAC | 14 |

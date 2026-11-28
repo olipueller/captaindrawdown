@@ -1,7 +1,7 @@
 ---
 title: "Alina Brad"
 description: "Alina Brad, University of Vienna, Austria. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 85 by activity, 116 by citations). 42 publications, h-index 12, 547 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/alina-brad-a5048506/"
 layout: "researcher"
 pathway: "CDR in general"

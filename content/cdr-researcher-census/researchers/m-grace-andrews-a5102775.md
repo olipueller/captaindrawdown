@@ -1,7 +1,7 @@
 ---
 title: "M. Grace Andrews"
 description: "M. Grace Andrews, Montclair Hospital Medical Center, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 35 by activity, 140 by citations). 25 publications, h-index 14, 1,751 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/m-grace-andrews-a5102775/"
 layout: "researcher"
 pathway: "Ocean CDR"

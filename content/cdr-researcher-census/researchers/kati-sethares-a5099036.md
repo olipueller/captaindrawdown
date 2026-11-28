@@ -1,7 +1,7 @@
 ---
 title: "Kati Sethares"
 description: "Kati Sethares, University of California, Davis, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1365 by activity, 44 by citations). 1 publications, h-index 1, 109 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/kati-sethares-a5099036/"
 layout: "researcher"
 pathway: "Mineralization"

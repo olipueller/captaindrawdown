@@ -1,7 +1,7 @@
 ---
 title: "Wanxuan Yao"
 description: "Wanxuan Yao, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 99 by activity, 419 by citations). 20 publications, h-index 8, 185 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/wanxuan-yao-a5069543/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: Ocean CDR 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Ocean CDR 5, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [A holistic assessment framework for marine carbon dioxide removal options](https://doi.org/10.1088/1748-9326/adc93f)<br><small>Environmental Research Letters · with Christian Baatz, Christine Merk, [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), Erik van Doorn, Felix Havermann, Hendrikje Wehnert and 14 more</small> | Ocean CDR | 22 |
+| 2025 | [A holistic assessment framework for marine carbon dioxide removal options](https://doi.org/10.1088/1748-9326/adc93f)<br><small>Environmental Research Letters · with Christian Baatz, Christine Merk, [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), Erik van Doorn, Felix Havermann, Hendrikje Wehnert and 14 more</small> | CDR in general | 22 |
 | 2025 | [Exploring Site‐Specific Carbon Dioxide Removal Options With Storage or Sequestration in the Marine Environment – The 10 Mt CO<sub>2</sub> yr<sup>−1</sup> Removal Challenge for Germany](https://doi.org/10.1029/2024ef004902)<br><small>Earth s Future · with A. S. Chua, Achim Kopf, Alexander Proelß, [Amrita Bhaumik](/cdr-researcher-census/researchers/amrita-bhaumik-a5070177/), Amy J. Anschutz, [Andreas Oschlies](/cdr-researcher-census/researchers/andreas-oschlies-a5063745/) and 59 more</small> | Ocean CDR | 17 |
 | 2025 | [Nearshore Macroalgae Cultivation for Carbon Sequestration by Biomass Harvesting: Evaluating Potential and Impacts With an Earth System Model](https://doi.org/10.1029/2025gl116774)<br><small>Geophysical Research Letters · with Jiajun Wu, [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), [Andreas Oschlies](/cdr-researcher-census/researchers/andreas-oschlies-a5063745/)</small> | Ocean CDR | 9 |
 | 2025 | [Monitoring marine carbon dioxide removal: quantitative analysis of indicators for carbon removed and environmental side-effects](https://doi.org/10.1088/1748-9326/ae1c54)<br><small>Environmental Research Letters · with Teresa Morganti, [Andreas Oschlies](/cdr-researcher-census/researchers/andreas-oschlies-a5063745/), [Nadine Mengis](/cdr-researcher-census/researchers/nadine-mengis-a5079879/), Gregor Rehder</small> | Ocean CDR | 5 |

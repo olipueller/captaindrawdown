@@ -1,7 +1,7 @@
 ---
 title: "Jan Sandstad Næss"
 description: "Jan Sandstad Næss, Norwegian University of Science and Technology, Norway. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 320 by activity, 85 by citations; Europe rank 177 by activity, 49 by citations). 38 publications, h-index 11, 781 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/jan-sandstad-nss-a5009427/"
 layout: "researcher"
 pathway: "BECCS"

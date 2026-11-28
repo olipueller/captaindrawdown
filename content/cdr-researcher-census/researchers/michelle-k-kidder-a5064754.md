@@ -1,7 +1,7 @@
 ---
 title: "Michelle K. Kidder"
 description: "Michelle K. Kidder, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 70 by activity, 150 by citations). 141 publications, h-index 31, 3,536 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/michelle-k-kidder-a5064754/"
 layout: "researcher"
 pathway: "DAC"

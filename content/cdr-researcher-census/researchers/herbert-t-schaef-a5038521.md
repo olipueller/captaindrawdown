@@ -1,7 +1,7 @@
 ---
 title: "Herbert T. Schaef"
 description: "Herbert T. Schaef, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 11 by activity, 55 by citations). 241 publications, h-index 49, 9,319 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/herbert-t-schaef-a5038521/"
 layout: "researcher"
 pathway: "Mineralization"

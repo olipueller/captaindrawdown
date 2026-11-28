@@ -1,7 +1,7 @@
 ---
 title: "Jacopo Giuntoli"
 description: "Jacopo Giuntoli, Joint Research Centre, Italy. CDR Researcher Census top lists (2026-12): Biomass Burial (Europe rank 129 by activity, 37 by citations). 84 publications, h-index 28, 2,779 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/jacopo-giuntoli-a5024962/"
 layout: "researcher"
 pathway: "BECCS"

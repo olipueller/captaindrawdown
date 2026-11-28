@@ -1,7 +1,7 @@
 ---
 title: "Christopher W. Jones"
 description: "Christopher W. Jones, Georgia Institute of Technology, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 1 by activity, 1 by citations). 711 publications, h-index 103, 40,339 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:02+00:00
 url: "/cdr-researcher-census/researchers/christopher-w-jones-a5052807/"
 layout: "researcher"
 pathway: "DAC"

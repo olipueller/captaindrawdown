@@ -1,7 +1,7 @@
 ---
 title: "Tim Jesper Suhrhoff"
 description: "Tim Jesper Suhrhoff, Yale University, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 8 by activity, 22 by citations). 66 publications, h-index 14, 1,108 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-21 CDR-relevant works since 2021, by pathway: Enhanced Weathering 19, Biochar 3, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+21 CDR-relevant works since 2021, by pathway: Enhanced Weathering 19, Biochar 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -56,7 +56,7 @@ robots: "index, follow"
 | 2026 | [Multiple lines of evidence reveal rapid, seasonal watershed responses to enhanced weathering](https://doi.org/10.1038/s44221-026-00716-8)<br><small>with [Fengchao Sun](/cdr-researcher-census/researchers/fengchao-sun-a5138922/), Aaron Macdonald, Boriana Kalderon-Asael, Esmeralda Garcia, J. B. Shanley, [Noah J. Planavsky](/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/) and 6 more</small> | Enhanced Weathering | 2 |
 | 2026 | [Integrated Thermal and Phyto-Remediation of Agricultural Soils Impacted by PFAS](https://doi.org/10.70212/cdrxiv.2025471.v1)<br><small>with Jake T. Thompson, M. J. Thompson, Chloe Kent, [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/), [Ella Milliken](/cdr-researcher-census/researchers/ella-milliken-a5117487/), Lucinda Bryce and 5 more</small> | Biochar; Enhanced Weathering | 1 |
 | 2026 | [Enhanced weathering of glacial rock flour drives coupled inorganic and organic carbon sequestration in a five-year field experiment](https://doi.org/10.5194/bg-23-7727-2026)<br><small>with [Christiana Dietzen](/cdr-researcher-census/researchers/christiana-dietzen-a5050210/), Małgorzata Rizzi, Minik T. Rosing</small> | Enhanced Weathering | 1 |
-| 2026 | [River alkalinity enhancement for scalable and energy-efficient geochemical carbon dioxide removal: potential, costs and risks?](https://doi.org/10.70212/cdrxiv.2026539.v1)<br><small>preprint · with [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), [Harun Niron](/cdr-researcher-census/researchers/harun-niron-a5045276/), Michele Moretti, Tom Cox, [Sara Vicca](/cdr-researcher-census/researchers/sara-vicca-a5006929/)</small> | Enhanced Weathering; Ocean CDR | 1 |
+| 2026 | [River alkalinity enhancement for scalable and energy-efficient geochemical carbon dioxide removal: potential, costs and risks?](https://doi.org/10.70212/cdrxiv.2026539.v1)<br><small>preprint · with [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), [Harun Niron](/cdr-researcher-census/researchers/harun-niron-a5045276/), Michele Moretti, Tom Cox, [Sara Vicca](/cdr-researcher-census/researchers/sara-vicca-a5006929/)</small> | Enhanced Weathering | 1 |
 | 2026 | [Cation trapping by biochar reduces carbon removal efficiency](https://doi.org/10.70212/cdrxiv.2026533.v1)<br><small>with Ayesha Ahmed, [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/), [Noah J. Planavsky](/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/)</small> | Biochar | 0 |
 | 2026 | [Cation incorporation into biochar affects alkalinity-driven carbon dioxide removal accounting](https://doi.org/10.3389/fclim.2026.1918650)<br><small>with Ayesha Ahmed, [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/), [Noah J. Planavsky](/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/)</small> | Biochar | 0 |
 | 2026 | [Enhanced weathering in China’s acidic rice fields offers potential agronomic co-benefits](https://doi.org/10.70212/cdrxiv.2026583.v1)<br><small>preprint · with Li Tan, [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/), Isadora Falkson, [Noah J. Planavsky](/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/)</small> | Enhanced Weathering | 0 |

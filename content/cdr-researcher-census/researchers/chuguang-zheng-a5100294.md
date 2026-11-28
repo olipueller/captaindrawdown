@@ -1,7 +1,7 @@
 ---
 title: "Chuguang Zheng"
 description: "Chuguang Zheng, State Key Laboratory of Coal Combustion, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 8217 by activity, 72 by citations). 469 publications, h-index 76, 30,694 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:02+00:00
 url: "/cdr-researcher-census/researchers/chuguang-zheng-a5100294/"
 layout: "researcher"
 pathway: "Biochar"

@@ -1,7 +1,7 @@
 ---
 title: "Georg Schiller"
 description: "Georg Schiller, Leibniz Institute of Ecological Urban and Regional Development, Germany. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 373 by activity, 42 by citations). 90 publications, h-index 21, 1,802 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/georg-schiller-a5085306/"
 layout: "researcher"
 pathway: "Mineralization"

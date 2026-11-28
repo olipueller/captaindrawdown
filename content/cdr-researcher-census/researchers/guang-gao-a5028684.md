@@ -1,7 +1,7 @@
 ---
 title: "Guang Gao"
 description: "Guang Gao, State Key Laboratory of Marine Environmental Science, China. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 385 by activity, 34 by citations). 119 publications, h-index 38, 4,923 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/guang-gao-a5028684/"
 layout: "researcher"
 pathway: "Ocean CDR"

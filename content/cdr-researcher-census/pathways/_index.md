@@ -8,24 +8,24 @@ How much research there is on each carbon removal pathway, how fast it grows, wh
 
 | Pathway | Works since 2010 | Works 2025 | Factor 2020 to 2025 | Researchers 2025 |
 |---|---:|---:|---:|---:|
-| [<span class="cd-pwchip"><span class="cd-pw cd-pw--dac" aria-hidden="true"></span>DAC</span>](/cdr-researcher-census/pathways/dac/) | 2,998 | 622 | ×5.9 | 2,326 |
-| [<span class="cd-pwchip"><span class="cd-pw cd-pw--biochar" aria-hidden="true"></span>Biochar</span>](/cdr-researcher-census/pathways/biochar/) | 3,193 | 502 | ×3.7 | 2,463 |
-| [<span class="cd-pwchip"><span class="cd-pw cd-pw--ocean-cdr" aria-hidden="true"></span>Ocean CDR</span>](/cdr-researcher-census/pathways/ocean-cdr/) | 1,053 | 226 | ×12.6 | 972 |
-| [<span class="cd-pwchip"><span class="cd-pw cd-pw--cross-cutting-cdr" aria-hidden="true"></span>CDR in general</span>](/cdr-researcher-census/pathways/cross-cutting-cdr/) | 1,218 | 212 | ×3.2 | 578 |
-| [<span class="cd-pwchip"><span class="cd-pw cd-pw--beccs" aria-hidden="true"></span>BECCS</span>](/cdr-researcher-census/pathways/beccs/) | 1,360 | 169 | ×1.6 | 664 |
-| [<span class="cd-pwchip"><span class="cd-pw cd-pw--enhanced-weathering" aria-hidden="true"></span>Enhanced weathering</span>](/cdr-researcher-census/pathways/enhanced-weathering/) | 725 | 156 | ×8.7 | 633 |
-| [<span class="cd-pwchip"><span class="cd-pw cd-pw--mineralization" aria-hidden="true"></span>Mineralisation</span>](/cdr-researcher-census/pathways/mineralization/) | 663 | 105 | ×6.6 | 441 |
-| [<span class="cd-pwchip"><span class="cd-pw cd-pw--biomass-burial" aria-hidden="true"></span>Biomass burial</span>](/cdr-researcher-census/pathways/biomass-burial/) | 111 | 26 | n/a | 105 |
+| [<span class="cd-pwchip"><span class="cd-pw cd-pw--dac" aria-hidden="true"></span>DAC</span>](/cdr-researcher-census/pathways/dac/) | 2,695 | 554 | ×6.4 | 2,036 |
+| [<span class="cd-pwchip"><span class="cd-pw cd-pw--biochar" aria-hidden="true"></span>Biochar</span>](/cdr-researcher-census/pathways/biochar/) | 3,157 | 494 | ×3.8 | 2,430 |
+| [<span class="cd-pwchip"><span class="cd-pw cd-pw--cross-cutting-cdr" aria-hidden="true"></span>CDR in general</span>](/cdr-researcher-census/pathways/cross-cutting-cdr/) | 1,228 | 214 | ×3.2 | 596 |
+| [<span class="cd-pwchip"><span class="cd-pw cd-pw--ocean-cdr" aria-hidden="true"></span>Ocean CDR</span>](/cdr-researcher-census/pathways/ocean-cdr/) | 967 | 210 | ×13.1 | 875 |
+| [<span class="cd-pwchip"><span class="cd-pw cd-pw--beccs" aria-hidden="true"></span>BECCS</span>](/cdr-researcher-census/pathways/beccs/) | 1,324 | 161 | ×1.5 | 647 |
+| [<span class="cd-pwchip"><span class="cd-pw cd-pw--enhanced-weathering" aria-hidden="true"></span>Enhanced weathering</span>](/cdr-researcher-census/pathways/enhanced-weathering/) | 718 | 156 | ×9.2 | 635 |
+| [<span class="cd-pwchip"><span class="cd-pw cd-pw--mineralization" aria-hidden="true"></span>Mineralisation</span>](/cdr-researcher-census/pathways/mineralization/) | 666 | 106 | ×6.2 | 448 |
+| [<span class="cd-pwchip"><span class="cd-pw cd-pw--biomass-burial" aria-hidden="true"></span>Biomass burial</span>](/cdr-researcher-census/pathways/biomass-burial/) | 105 | 24 | n/a | 100 |
 
 ## Works per year
 
-DAC has the most works in 2025 (622), ahead of Biochar (502) and Ocean CDR (226).
+DAC has the most works in 2025 (554), ahead of Biochar (494) and CDR in general (214).
 
 ![Works per year by pathway](/charts/pathways/all-works-per-year.png)
 
 ## Growth in five years
 
-Ocean CDR grew fastest: 12.6 times as many works in 2025 as in 2020. BECCS grew least, by a factor of 1.6.
+Ocean CDR grew fastest: 13.1 times as many works in 2025 as in 2020. BECCS grew least, by a factor of 1.5.
 
 ![Growth of works per year by pathway](/charts/pathways/all-growth-factor.png)
 
@@ -55,14 +55,14 @@ OpenAlex records the funders a work acknowledges, without amounts. Of the core w
 
 | Pathway | Funded works | EU and member states | United States | China | United Kingdom | Other |
 |---|---:|---:|---:|---:|---:|---:|
-| DAC | 1,558 | 21 % | 37 % | 21 % | 6 % | 33 % |
-| Biochar | 1,258 | 21 % | 12 % | 44 % | 4 % | 32 % |
-| Ocean CDR | 538 | 34 % | 34 % | 20 % | 8 % | 31 % |
-| CDR in general | 496 | 53 % | 22 % | 12 % | 18 % | 26 % |
-| BECCS | 486 | 45 % | 20 % | 16 % | 12 % | 28 % |
-| Enhanced weathering | 397 | 25 % | 33 % | 17 % | 20 % | 30 % |
-| Mineralisation | 316 | 19 % | 26 % | 22 % | 8 % | 39 % |
-| Biomass burial | 56 | 29 % | 50 % | 7 % | 5 % | 27 % |
+| DAC | 1,396 | 20 % | 38 % | 21 % | 5 % | 32 % |
+| Biochar | 1,248 | 21 % | 12 % | 45 % | 4 % | 31 % |
+| CDR in general | 495 | 53 % | 22 % | 12 % | 18 % | 26 % |
+| Ocean CDR | 488 | 36 % | 35 % | 18 % | 7 % | 31 % |
+| BECCS | 470 | 45 % | 20 % | 16 % | 12 % | 28 % |
+| Enhanced weathering | 389 | 25 % | 33 % | 17 % | 20 % | 31 % |
+| Mineralisation | 315 | 19 % | 26 % | 21 % | 9 % | 40 % |
+| Biomass burial | 52 | 29 % | 48 % | 6 % | 6 % | 29 % |
 
 ---
 

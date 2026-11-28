@@ -1,7 +1,7 @@
 ---
 title: "Piero Macchi"
 description: "Piero Macchi, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 20 by activity, 585 by citations; Europe rank 10 by activity, 209 by citations). 541 publications, h-index 43, 6,671 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/piero-macchi-a5015826/"
 layout: "researcher"
 pathway: "Ocean CDR"

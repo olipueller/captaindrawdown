@@ -1,7 +1,7 @@
 ---
 title: "Chao Hui He"
 description: "Chao Hui He, Tampere University, Finland. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2106 by activity, 67 by citations; Europe rank 845 by activity, 38 by citations). 221 publications, h-index 45, 8,358 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/chao-hui-he-a5009406/"
 layout: "researcher"
 pathway: "BECCS"

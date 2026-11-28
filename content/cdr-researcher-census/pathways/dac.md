@@ -1,26 +1,26 @@
 ---
 title: "Research on direct air capture"
-description: "2,998 scientific works on capturing CO2 from ambient air since 2010, by 8,221 researchers: growth per year, kind of work, evidence and funders."
+description: "2,695 scientific works on capturing CO2 from ambient air since 2010, by 7,361 researchers: growth per year, kind of work, evidence and funders."
 url: "/cdr-researcher-census/pathways/dac/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--dac" aria-hidden="true"></span>DAC</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **2,998 scientific works** on capturing CO2 from ambient air published since 2010, written by **8,221 researchers**. 7,466 of them have a work since 2021: that is the number in the row above and the base of the [top lists](/data/researchers/dac/). A work counts when direct air capture is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<span class="cd-pwchip"><span class="cd-pw cd-pw--dac" aria-hidden="true"></span>DAC</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **2,695 scientific works** on capturing CO2 from ambient air published since 2010, written by **7,361 researchers**. A work counts when direct air capture is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
 
-- **622** works in 2025, **106** in 2020 ([factor](/cdr-researcher-census/method/#growth-factor) ×5.9)
-- **680** works in 2026 up to 28 Nov
-- **2,326** researchers publishing in 2025, **1,606** of them with their first work in the field
+- **554** works in 2025, **87** in 2020 ([factor](/cdr-researcher-census/method/#growth-factor) ×6.4)
+- **614** works in 2026 up to 28 Nov
+- **2,036** researchers publishing in 2025, **1,413** of them with their first work in the field
 
 ## Works per year
 
-622 works appeared in 2025, against 106 in 2020. 2026 stands at 680 up to 28 Nov, 109 % of the whole of 2025.
+554 works appeared in 2025, against 87 in 2020. 2026 stands at 614 up to 28 Nov, 111 % of the whole of 2025.
 
 ![Works per year on direct air capture, 2010 to 2026; 2026 is striped because it runs to 28 Nov, with the projection for the whole year as a dashed outline](/charts/pathways/dac-works-per-year.png)
 
-*Striped: 2026 runs to 28 Nov and still gains works. Dashed outline: about 840 works expected for all of 2026 (790 to 910), scaled from how much of earlier years was visible on the same day. The same calculation missed 2025 by 2.9 % ([how the projection works](/cdr-researcher-census/method/#how-the-projection-works)).*
+*Striped: 2026 runs to 28 Nov and still gains works. Dashed outline: about 760 works expected for all of 2026 (720 to 820), scaled from how much of earlier years was visible on the same day. The same calculation missed 2025 by 3.0 % ([how the projection works](/cdr-researcher-census/method/#how-the-projection-works)).*
 
 ## Researchers
 
-2,326 researchers published on direct air capture in 2025; 1,606 of them had not published in the field before. In 2020 it was 340 researchers.
+2,036 researchers published on direct air capture in 2025; 1,413 of them had not published in the field before. In 2020 it was 274 researchers.
 
 ![Researchers publishing per year on direct air capture; 2026 is striped because it runs to 28 Nov](/charts/pathways/dac-researchers-per-year.png)
 
@@ -32,7 +32,7 @@ Quarters show the recent course more finely than years. The striped quarters sti
 
 ## Kind of work
 
-Each work with an abstract is sorted by its main kind: field trial, laboratory experiment, model, assessment, policy study or review. In 2024 to 2026 the largest group is "laboratory and greenhouse" with 48 % of 1,559 works.
+Each work with an abstract is sorted by its main kind: field trial, laboratory experiment, model, assessment, policy study or review. In 2024 to 2026 the largest group is "laboratory and greenhouse" with 49 % of 1,377 works.
 
 ![Kind of work on direct air capture per period](/charts/pathways/dac-kind-of-work.png)
 
@@ -44,36 +44,36 @@ The strongest evidence on the removal that a work itself reports: measured in th
 
 ## Variants
 
-What the 2,533 works with an abstract are about, by variant of the method.
+What the 2,243 works with an abstract are about, by variant of the method.
 
 | Variant | Works | Share |
 |---|---:|---:|
-| Solid sorbent | 1,156 | 46 % |
-| Liquid solvent | 261 | 10 % |
-| Electrochemical | 173 | 7 % |
-| Moisture swing | 108 | 4 % |
-| Membrane | 91 | 4 % |
-| Mineral looping | 81 | 3 % |
-| Several variants | 165 | 7 % |
-| Other | 109 | 4 % |
-| Not specified | 389 | 15 % |
+| Solid sorbent | 1,054 | 47 % |
+| Liquid solvent | 221 | 10 % |
+| Electrochemical | 151 | 7 % |
+| Moisture swing | 98 | 4 % |
+| Membrane | 80 | 4 % |
+| Mineral looping | 69 | 3 % |
+| Several variants | 147 | 7 % |
+| Other | 84 | 4 % |
+| Not specified | 339 | 15 % |
 
 ## Funders
 
-1,558 of 2,885 works since 2021 name a funder (54 %). Share of those works that name at least one funder from the region: EU and member states 21 %, United States 37 %, China 21 %, United Kingdom 6 %, Other 33 %. A work with funders from two regions counts for both, so the shares add up to more than 100. The source is the funding acknowledgement as [OpenAlex](https://openalex.org/) records it; it holds no amounts, and a work that names no funder is not necessarily unfunded.
+1,396 of 2,617 works since 2021 name a funder (53 %). Share of those works that name at least one funder from the region: EU and member states 20 %, United States 38 %, China 21 %, United Kingdom 5 %, Other 32 %. A work with funders from two regions counts for both, so the shares add up to more than 100. The source is the funding acknowledgement as [OpenAlex](https://openalex.org/) records it; it holds no amounts, and a work that names no funder is not necessarily unfunded.
 
 | Funder | Works |
 |---|---:|
-| U.S. Department of Energy | 323 |
-| National Natural Science Foundation of China | 234 |
-| Basic Energy Sciences | 136 |
-| Office of Science | 112 |
-| National Science Foundation | 100 |
-| European Commission | 85 |
-| National Key Research and Development Program of China | 65 |
-| National Energy Technology Laboratory | 65 |
-| National Research Foundation of Korea | 63 |
-| Office of Fossil Energy | 54 |
+| U.S. Department of Energy | 301 |
+| National Natural Science Foundation of China | 210 |
+| Basic Energy Sciences | 130 |
+| Office of Science | 109 |
+| National Science Foundation | 88 |
+| European Commission | 79 |
+| National Energy Technology Laboratory | 63 |
+| National Key Research and Development Program of China | 61 |
+| National Research Foundation of Korea | 55 |
+| Office of Fossil Energy | 49 |
 
 ## More
 

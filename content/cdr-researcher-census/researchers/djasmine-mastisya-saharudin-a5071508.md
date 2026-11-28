@@ -1,7 +1,7 @@
 ---
 title: "Djasmine Mastisya Saharudin"
 description: "Djasmine Mastisya Saharudin, University of Manchester, United Kingdom. CDR Researcher Census top lists (2026-12): Biomass Burial (Europe rank 87 by activity, 41 by citations). 6 publications, h-index 5, 261 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/djasmine-mastisya-saharudin-a5071508/"
 layout: "researcher"
 pathway: "BECCS"

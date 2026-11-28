@@ -1,7 +1,7 @@
 ---
 title: "Emilia Jankowska"
 description: "Emilia Jankowska, Montclair Hospital Medical Center, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 63 by activity, 229 by citations). 37 publications, h-index 18, 3,040 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/emilia-jankowska-a5055160/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: Ocean CDR 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Ocean CDR 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -53,7 +53,6 @@ robots: "index, follow"
 | 2026 | [The effects of silicate mineral dissolution on seagrass functioning: Assessing olivine-based approaches to marine carbon dioxide removal](https://doi.org/10.70212/cdrxiv.2026568.v1)<br><small>preprint · with Justin E. Campbell, Carolina Catunda, Cheyenne Moreau, [Devon B. Cole](/cdr-researcher-census/researchers/devon-b-cole-a5006623/), Francesc Montserrat, Jeanette Betke and 7 more</small> | Ocean CDR | 0 |
 | 2026 | [Carbon dioxide removal and environmental impacts from the suspended sediment fraction of a mineral-based ocean alkalinity enhancement field trial](https://doi.org/10.70212/cdrxiv.2026585.v1)<br><small>preprint · with Cheyenne Moreau, Chloe Leach, [Devon B. Cole](/cdr-researcher-census/researchers/devon-b-cole-a5006623/), Hailey Hayes, Jaclyn E.P. Cetiner, [M. Grace Andrews](/cdr-researcher-census/researchers/m-grace-andrews-a5102775/) and 1 more</small> | Ocean CDR | 0 |
 | 2024 | [Metal bioaccumulation and effects of olivine sand exposure on benthic marine invertebrates](https://doi.org/10.1016/j.chemosphere.2024.142195)<br><small>Chemosphere · with Francesc Montserrat, Nathan G. Walworth, Stephen J. Romaniello, [M. Grace Andrews](/cdr-researcher-census/researchers/m-grace-andrews-a5102775/)</small> | Ocean CDR | 16 |
-| 2022 | [Climate benefits from establishing marine protected areas targeted at blue carbon solutions](https://doi.org/10.1073/pnas.2121705119)<br><small>Proceedings of the National Academy of Sciences · with Jimena Alvarez, Mamta Mehra, Robin Pelc, Chad Frischmann</small> | Ocean CDR | 75 |
 
 ---
 

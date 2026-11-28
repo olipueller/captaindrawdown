@@ -1,7 +1,7 @@
 ---
 title: "Katherine Blumanthal"
 description: "Katherine Blumanthal. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 7208 by activity, 22 by citations). 2 publications, h-index 1, 773 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/katherine-blumanthal-a5007121/"
 layout: "researcher"
 pathway: "DAC"

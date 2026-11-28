@@ -1,7 +1,7 @@
 ---
 title: "Debra Fernandes"
 description: "Debra Fernandes, Commonwealth Scientific and Industrial Research Organisation, Australia. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 91 by activity, 1022 by citations). 21 publications, h-index 11, 801 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/debra-fernandes-a5004143/"
 layout: "researcher"
 pathway: "DAC"

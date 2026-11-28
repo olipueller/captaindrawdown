@@ -1,7 +1,7 @@
 ---
 title: "Radu Custelcean"
 description: "Radu Custelcean, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 5 by activity, 50 by citations). 446 publications, h-index 48, 9,104 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/radu-custelcean-a5064099/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-26 CDR-relevant works since 2021, by pathway: DAC 26. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+25 CDR-relevant works since 2021, by pathway: DAC 25. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -62,7 +62,6 @@ robots: "index, follow"
 | 2024 | [Towards Energy‐Efficient Direct Air Capture with Photochemically‐Driven CO<sub>2</sub> Release and Solvent Regeneration](https://doi.org/10.1002/cplu.202300713)<br><small>ChemPlusChem · with [Uvinduni I. Premadasa](/cdr-researcher-census/researchers/uvinduni-i-premadasa-a5025606/), [Benjamin Doughty](/cdr-researcher-census/researchers/benjamin-doughty-a5022803/), [Ying‐Zhong Ma](/cdr-researcher-census/researchers/yingzhong-ma-a5012116/)</small> | DAC | 9 |
 | 2024 | [Polymer Layer-Accelerated CO<sub>2</sub> Absorption in Aqueous Amino Acid Solutions](https://doi.org/10.1021/acsapm.4c02798)<br><small>ACS Applied Polymer Materials · with Zewen Zhu, [Benjamin Doughty](/cdr-researcher-census/researchers/benjamin-doughty-a5022803/), [Diāna Stamberga](/cdr-researcher-census/researchers/diana-stamberga-a5070443/), Joshua T. Damron, Nicholas Oldham, Nitesh Kumar and 5 more</small> | DAC | 8 |
 | 2024 | [<i>In Silico</i> Screening of CO<sub>2</sub>‐Dipeptide Interactions for Bioinspired Carbon Capture](https://doi.org/10.1002/cphc.202400498)<br><small>ChemPhysChem · with Amarachi G. Sylvanus, Grier M. Jones, Konstantinos D. Vogiatzis</small> | DAC | 2 |
-| 2024 | [Integrated Process for Direct Air Capture of CO&lt;sub&gt;2&lt;/sub&gt; and Electrochemical Conversion to Ethanol](https://doi.org/10.2172/2333761)<br><small>with [Costas Tsouris](/cdr-researcher-census/researchers/costas-tsouris-a5032628/), USDOE, Brandon Iglesias</small> | DAC | 1 |
 | 2023 | [Photochemically‐Driven CO<sub>2</sub> Release Using a Metastable‐State Photoacid for Energy Efficient Direct Air Capture](https://doi.org/10.1002/anie.202304957)<br><small>Angewandte Chemie International Edition · with [Uvinduni I. Premadasa](/cdr-researcher-census/researchers/uvinduni-i-premadasa-a5025606/), Adnan Elgattar, Audrey R. Miles, [Benjamin Doughty](/cdr-researcher-census/researchers/benjamin-doughty-a5022803/), [Diāna Stamberga](/cdr-researcher-census/researchers/diana-stamberga-a5070443/), Joshua T. Damron and 6 more</small> | DAC | 54 |
 | 2023 | [An effective air–liquid contactor for CO2 direct air capture using aqueous solvents](https://doi.org/10.1016/j.seppur.2023.124398)<br><small>Separation and Purification Technology · with Abishek Kasturi, Adeola Dona-Tella Akin, Amiee Jackson, [David S. Sholl](/cdr-researcher-census/researchers/david-s-sholl-a5031523/), [Diāna Stamberga](/cdr-researcher-census/researchers/diana-stamberga-a5070443/), Gyoung Gug Jang and 3 more</small> | DAC | 44 |
 | 2023 | [Determination of the regeneration energy of direct air capture solvents/sorbents using calorimetric methods](https://doi.org/10.1016/j.seppur.2023.123154)<br><small>Separation and Purification Technology · with Abishek Kasturi, [Diāna Stamberga](/cdr-researcher-census/researchers/diana-stamberga-a5070443/), Gyoung Gug Jang, Sotira Yiacoumi, [Costas Tsouris](/cdr-researcher-census/researchers/costas-tsouris-a5032628/)</small> | DAC | 28 |

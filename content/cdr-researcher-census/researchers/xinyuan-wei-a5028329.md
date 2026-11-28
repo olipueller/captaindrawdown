@@ -1,7 +1,7 @@
 ---
 title: "Xinyuan Wei"
 description: "Xinyuan Wei, Anhui Science and Technology University, China. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 186 by activity, 32 by citations). 79 publications, h-index 17, 938 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/xinyuan-wei-a5028329/"
 layout: "researcher"
 pathway: "Biomass Burial"
@@ -41,12 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant works since 2021, by pathway: Biomass Burial 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant works since 2021, by pathway: Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2022 | [The potential for storing carbon by harvested wood products](https://doi.org/10.3389/ffgc.2022.1055410)<br><small>with [Jianheng Zhao](/cdr-researcher-census/researchers/jianheng-zhao-a5004142/)</small> | Biomass Burial | 38 |
-| 2022 | [Technological advancement expands carbon storage in harvested wood products in Maine, USA](https://doi.org/10.1016/j.biombioe.2022.106457)<br><small>with [Aaron R. Weiskittel](/cdr-researcher-census/researchers/aaron-r-weiskittel-a5011502/), [Adam Daigneault](/cdr-researcher-census/researchers/adam-daigneault-a5024876/), [Anil Raj Kizha](/cdr-researcher-census/researchers/anil-raj-kizha-a5051110/), [Daniel J. Hayes](/cdr-researcher-census/researchers/daniel-j-hayes-a5034383/), [Jianheng Zhao](/cdr-researcher-census/researchers/jianheng-zhao-a5004142/), [Shane R. O'Neill](/cdr-researcher-census/researchers/shane-r-oneill-a5018182/)</small> | Biomass Burial | 29 |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Zhou Shen"
 description: "Zhou Shen, Shaoxing University, China. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 31 by activity, 26 by citations). 27 publications, h-index 12, 406 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/zhou-shen-a5063784/"
 layout: "researcher"
 pathway: "Biomass Burial"
@@ -44,13 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant works since 2021, by pathway: Biomass Burial 3, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Biomass Burial 2, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Life Cycle Assessment of Carbon Cycling and Environmental Impacts in Mussel Farming](https://doi.org/10.70737/br8pek49)<br><small>with Guo Su, Hao Wen, Kaiwei Xu, Rui Lu, Shaoli Fan</small> | Ocean CDR | 0 |
 | 2022 | [From hemp grown on carbon-vulnerable lands to long-lasting bio-based products: Uncovering trade-offs between overall environmental impacts, sequestration in soil, and dynamic influences on global temperature](https://doi.org/10.1016/j.scitotenv.2022.157331)<br><small>The Science of The Total Environment · with [Ligia Tiruta-Barna](/cdr-researcher-census/researchers/ligia-tiruta-barna-a5065775/), [Lorie Hamelin](/cdr-researcher-census/researchers/lorie-hamelin-a5085714/)</small> | Biomass Burial | 48 |
-| 2021 | [Simultaneous carbon storage in arable land and anthropogenic products (CSAAP): Demonstrating an integrated concept towards well below 2°C](https://doi.org/10.1016/j.resconrec.2022.106293)<br><small>Resources Conservation and Recycling · with [Ligia Tiruta-Barna](/cdr-researcher-census/researchers/ligia-tiruta-barna-a5065775/), [Shivesh Kishore Karan](/cdr-researcher-census/researchers/shivesh-kishore-karan-a5041123/), [Lorie Hamelin](/cdr-researcher-census/researchers/lorie-hamelin-a5085714/)</small> | Biomass Burial | 21 |
 | 2021 | [Simultaneous Carbon Storage in Arable land and Anthropogenic Products (CSAAP): demonstrating a new concept towards well below 2°C](https://doi.org/10.31224/osf.io/cmvtu)<br><small>preprint · with Ligia Barna, [Shivesh Kishore Karan](/cdr-researcher-census/researchers/shivesh-kishore-karan-a5041123/), [Lorie Hamelin](/cdr-researcher-census/researchers/lorie-hamelin-a5085714/)</small> | Biomass Burial | 0 |
 
 ---

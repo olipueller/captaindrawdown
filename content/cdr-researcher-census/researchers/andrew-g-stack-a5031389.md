@@ -1,7 +1,7 @@
 ---
 title: "Andrew G. Stack"
 description: "Andrew G. Stack, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 38 by activity, 99 by citations). 181 publications, h-index 37, 3,929 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/andrew-g-stack-a5031389/"
 layout: "researcher"
 pathway: "DAC"
@@ -45,11 +45,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant works since 2021, by pathway: DAC 9, Mineralization 4, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: DAC 8, Mineralization 4, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [The Effects of Iron and Manganese Doping on the Carbonation of Brucite (Mg(OH) <sub>2</sub> )](https://doi.org/10.1021/acs.jpcc.5c06987)<br><small>The Journal of Physical Chemistry C · with Dong Youn Chung, Barbara R. Evans, Bryan Conyers, George Yumnam, Joanne E. Stubbs, [Juliane Weber](/cdr-researcher-census/researchers/juliane-weber-a5010698/) and 8 more</small> | DAC; Mineralization | 1 |
+| 2026 | [The Effects of Iron and Manganese Doping on the Carbonation of Brucite (Mg(OH) <sub>2</sub> )](https://doi.org/10.1021/acs.jpcc.5c06987)<br><small>The Journal of Physical Chemistry C · with Dong Youn Chung, Barbara R. Evans, Bryan Conyers, George Yumnam, Joanne E. Stubbs, [Juliane Weber](/cdr-researcher-census/researchers/juliane-weber-a5010698/) and 8 more</small> | Mineralization | 1 |
 | 2026 | [Enhanced rock weathering for sustainable carbon capture: advances, challenges, and future prospects in terrestrial ecosystems](https://doi.org/10.1007/s11157-026-09793-3)<br><small>with Jiafu Mao, Dan Lu, Daniel Ricciuto, David McCollum, [David S. Sholl](/cdr-researcher-census/researchers/david-s-sholl-a5031523/), Fengming Yuan and 9 more</small> | Enhanced Weathering | 1 |
 | 2025 | [Carbonation of MgO Single Crystals: Implications for Direct Air Capture of CO<sub>2</sub>](https://doi.org/10.1021/acs.est.4c09713)<br><small>Environmental Science & Technology · with Peng Yang, Albina Y. Borisevich, Anna K. Wanhala, Gabriela Camacho Meneses, Jacquelyn N. Bracco, Joanne E. Stubbs and 9 more</small> | DAC | 32 |
 | 2025 | [Effect of multiple calcination cycles on CO2 capture efficiency during carbonation of MgO in a mineral looping process](https://doi.org/10.1038/s41598-025-23708-2)<br><small>Scientific Reports · with Elena Tajuelo Rodriguez, Dale K. Hensley, Dong Youn Chung, [Ke Yuan](/cdr-researcher-census/researchers/ke-yuan-a5030597/), [Lawrence M. Anovitz](/cdr-researcher-census/researchers/lawrence-m-anovitz-a5035018/), [Matthew G. Boebinger](/cdr-researcher-census/researchers/matthew-g-boebinger-a5088080/) and 2 more</small> | DAC | 6 |

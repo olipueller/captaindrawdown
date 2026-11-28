@@ -40,7 +40,23 @@ An estimate of what the running year will hold twelve months after the cut-off d
 
 ## What carbon dioxide removal means here
 
-Taking CO2 out of the atmosphere, or the surface ocean, and storing it durably. If the carbon ends up back in the air, it is not removal.
+Taking CO2 out of the atmosphere, or the surface ocean, and storing it durably, for decades or longer. If the carbon ends up back in the air, it is not removal. Two tests follow from that, and they hold for every pathway.
+
+### What happens to the carbon {#fate-of-the-carbon}
+
+A work that captures CO2 only to turn it into something that returns it to the air within months or a few years is net zero at best, not removal, and does not count: fuels, e-fuels, methanol, synthetic hydrocarbons, syngas, urea, other short-lived chemicals, carbonated drinks, CO2 for greenhouses. A work goes out on this ground only when it says so itself. When a work does not say what happens to the captured carbon, I assume that negative emissions are the goal and count it. A work that names storage and use side by side counts. Carbon bound in durable products (carbonates, concrete, solid carbon, long-lived building materials) is stored.
+
+- Counts: a study of amine sorbents for direct air capture that never says where the CO2 goes.
+- Does not count: CO2 from air converted into methanol.
+
+### How long it stays stored {#storage-time}
+
+The storage has to last for decades or longer. Carbon in living biomass or in an ecosystem that can release it again within days to years is a temporary store, like a forest. Kelp, seaweed or sargassum that is grown or harvested and then sunk into the deep sea counts, under Ocean CDR. Natural or restored kelp forests, seaweed beds, seagrass meadows, mangroves and salt marshes (blue carbon) are filed with forests and ecosystems, which are classified and not published as a pathway.
+
+- Counts: sinking farmed kelp to the deep seafloor.
+- Does not count: the carbon stocks of kelp forests and seagrass meadows.
+
+Both tests have applied since 28 November 2026. The works they could touch were read again, with one more document where the abstract left the answer open ([below](#reading-every-work)).
 
 ## Finding the works
 
@@ -52,11 +68,13 @@ A language model reads the title and the abstract of every candidate and assigns
 
 | Level | Meaning | Share of the candidates |
 |---|---|---:|
-| Core | Removal is the subject: a method, or removal as a whole, is studied, developed, measured, modelled, assessed, reviewed or governed. | 22 % |
+| Core | Removal is the subject: a method, or removal as a whole, is studied, developed, measured, modelled, assessed, reviewed or governed. | 21 % |
 | Peripheral | Removal is a real part but not the subject: one option among several, or underlying science the work frames as informing a method. | 19 % |
 | None | Not about removal, even when the vocabulary matches. | 59 % |
 
 Only core works count, for the paper numbers, the researchers and the top lists. A small model (Claude Haiku) reads everything first. A strong model (Claude Opus) then reads again every work the first reading called core or peripheral, every verdict the first reading was not sure of, and a fixed 2 % sample of the confident rejections; its verdict stands. So every work that counts carries the strong model's verdict. 87 % of the candidates have an abstract; the rest are judged from the title.
+
+Where an abstract points to a short-lived use of the carbon or to a temporary store and leaves open whether that is all the work is about, the strong model reads again with one more document: the open full text, or else the publisher's page. Where neither can be fetched, the first reading stands. So far 124 works got this second reading. For 3 works the verdict was agreed by hand, by Dirk Paessler and me, where the model read the work differently; the list with date and reason is part of the open code.
 
 ## Pathways
 
@@ -64,16 +82,16 @@ A work gets one to three pathways. A work on two pathways counts for both.
 
 | Pathway | Scope |
 |---|---|
-| DAC | Capture from ambient air, with or without storage |
+| DAC | Capture from ambient air, with storage or with no word on what happens to the CO2 ([test](#fate-of-the-carbon)) |
 | BECCS | Biogenic point sources with capture and geological storage |
 | Biochar | Char and the persistence of its carbon in soil or materials |
-| Enhanced weathering | Rock or alkaline minerals spread on land, rivers included |
+| Enhanced weathering | Rock or alkaline minerals spread on land; alkalinity added to inland waters: rivers, wastewater treatment plants, pit lakes |
 | Mineralisation | Carbonation of rock, tailings, slag or concrete outside the soil, as part of a removal process |
-| Ocean CDR | Alkalinity enhancement, coastal weathering, electrochemistry, fertilisation, macroalgae sinking |
+| Ocean CDR | Only what goes directly into the sea: alkalinity enhancement, minerals such as olivine in the open ocean, on beaches or in coastal waters, electrochemistry, fertilisation, macroalgae sinking ([test](#storage-time)) |
 | Biomass burial | Biomass or bio-oil stored without burning |
 | CDR in general | Removal across methods: comparisons, portfolios, policy, markets, verification, perception |
 
-Soil carbon through management and forests, peatland and blue carbon are classified but not published as pathways.
+Minerals put into the sea are Ocean CDR and not also enhanced weathering. Soil carbon through management and forests, peatland and blue carbon are classified but not published as pathways.
 
 ## What a work is
 
@@ -85,7 +103,7 @@ Every author of a counted work, in the year of that work; a preprint and its jou
 
 ## What is read out of each abstract
 
-For every core work with an abstract, the strong model also notes the main kind of work (field trial, laboratory, model, assessment, policy, review), the strongest evidence on the removal that the work itself reports, and the variant of the method. The pathway pages show these as shares per period. One such label is weak evidence, an abstract advertises its results; the shares over many works are the measure. Read twice by the same model, 850 works got the same kind of work in 96 % and the same evidence class in 94 % of cases.
+For every core work with an abstract, the strong model also notes the main kind of work (field trial, laboratory, model, assessment, policy, review), the strongest evidence on the removal that the work itself reports, and the variant of the method. The pathway pages show these as shares per period. One such label is weak evidence, an abstract advertises its results; the shares over many works are the measure. Read twice by the same model, 838 works got the same kind of work in 96 % and the same evidence class in 94 % of cases.
 
 ## How the projection works
 
@@ -93,32 +111,32 @@ The census runs behind the calendar. OpenAlex adds a work weeks to months after 
 
 **Striped bars.** The running year and the running quarter are always striped. A closed quarter stays striped until, at its age, a quarter used to hold 95 % of its works: 59 days after its end a quarter held 92 % of the works it holds a year or more later, after 424 days 96 %. Today 4 closed quarters are striped. The measure is the median over the quarters since 2022 that have had a year longer to fill.
 
-**The projection.** On 28 Nov of 2022 to 2025 the census would have shown 75 to 86 % of what each of those years held twelve months later:
+**The projection.** On 28 Nov of 2022 to 2025 the census would have shown 74 to 85 % of what each of those years held twelve months later:
 
 | Year | Works seen on 28 Nov | Works twelve months later | Share |
 |---|---:|---:|---:|
-| 2022 | 551 | 736 | 75 % |
-| 2023 | 824 | 958 | 86 % |
-| 2024 | 1,170 | 1,386 | 84 % |
-| 2025 | 1,525 | 1,909 | 80 % |
+| 2022 | 530 | 712 | 74 % |
+| 2023 | 784 | 917 | 85 % |
+| 2024 | 1,120 | 1,323 | 85 % |
+| 2025 | 1,454 | 1,819 | 80 % |
 
-I divide the count of the running year by the mean share (81.3 %); the smallest and the largest share give the range. The projection appears as a dashed outline on the yearly chart of a pathway and nowhere else: tables, key numbers and headlines carry the counted number. A pathway gets the outline only when the same calculation, made on 28 Nov of 2025 with what was known then, came within 5 % of what 2025 held twelve months later, and when 2025 held at least 50 works.
+I divide the count of the running year by the mean share (81.1 %); the smallest and the largest share give the range. The projection appears as a dashed outline on the yearly chart of a pathway and nowhere else: tables, key numbers and headlines carry the counted number. A pathway gets the outline only when the same calculation, made on 28 Nov of 2025 with what was known then, came within 5 % of what 2025 held twelve months later, and when 2025 held at least 50 works.
 
 | | Projection for 2025, made on 28 Nov 2025 | Works twelve months later | Error | Outline for 2026 |
 |---|---:|---:|---:|---|
-| All pathways | 1,865 | 1,909 | −2.3 % | – |
-| DAC | 604 | 622 | −2.9 % | yes |
-| Biochar | 500 | 502 | −0.4 % | yes |
-| Ocean CDR | 236 | 226 | +4.4 % | yes |
-| BECCS | 147 | 169 | −13.2 % | no |
-| Enhanced weathering | 159 | 156 | +1.9 % | yes |
-| Mineralisation | 109 | 105 | +3.7 % | yes |
-| Biomass burial | 24 | 26 | −5.9 % | no |
-| CDR in general | 188 | 212 | −11.2 % | no |
+| All pathways | 1,783 | 1,819 | −2.0 % | – |
+| DAC | 537 | 554 | −3.0 % | yes |
+| Biochar | 494 | 494 | +0.1 % | yes |
+| Ocean CDR | 226 | 210 | +7.5 % | no |
+| BECCS | 141 | 161 | −12.4 % | no |
+| Enhanced weathering | 159 | 156 | +2.2 % | yes |
+| Mineralisation | 110 | 106 | +4.1 % | yes |
+| Biomass burial | 22 | 24 | −8.0 % | no |
+| CDR in general | 191 | 214 | −10.6 % | no |
 
-Over all pathways the same test for the years before: 2023 projected 1,101, held 958 (+14.9 %, from 1 earlier year); 2024 projected 1,455, held 1,386 (+4.9 %, from 2 earlier years).
+Over all pathways the same test for the years before: 2023 projected 1,053, held 917 (+14.9 %, from 1 earlier year); 2024 projected 1,401, held 1,323 (+5.9 %, from 2 earlier years).
 
-Years that are over still grow: 2024 held 1,386 works twelve months after its cut-off day and holds 1,486 today (enhanced weathering: 92 and 100). The projection therefore aims at what a year holds twelve months after the cut-off day, not at a final number.
+Years that are over still grow: 2024 held 1,323 works twelve months after its cut-off day and holds 1,420 today (enhanced weathering: 90 and 98). The projection therefore aims at what a year holds twelve months after the cut-off day, not at a final number.
 
 ## How the quality is checked
 
@@ -126,18 +144,19 @@ A fixed benchmark runs before every release: 761 sampled works with a verdict th
 
 | Check | Result | Must reach |
 |---|---:|---:|
-| Removal or not: same verdict as the reference (759 works) | 95.7 % | 93 % |
-| Same level (core, peripheral, none) | 92.6 % | 88 % |
-| Same main pathway, where both readings see removal | 98.0 % | 90 % |
-| Of the works counted as core, core in the reference too | 95.9 % | no threshold |
-| Of the core works of the reference, counted as core | 96.4 % | no threshold |
+| Removal or not: same verdict as the reference (759 works) | 95.0 % | 93 % |
+| Same level (core, peripheral, none) | 92.1 % | 88 % |
+| Same main pathway, where both readings see removal | 97.8 % | 90 % |
+| Of the works counted as core, core in the reference too | 96.1 % | no threshold |
+| Of the core works of the reference, counted as core | 95.0 % | no threshold |
 | Works of the enhanced weathering bibliography not rejected (466 works) | 98.9 % | 95 % |
 | Benchmark works that carry a verdict | 99.7 % | 98 % |
 
 ## Limits
 
 - OpenAlex is the only source of candidates; a work it does not index, or that no search phrase reaches, is missing. An audit of alternative phrases in November 2026 found about one core work in eight missing; the phrases that found them are now part of the search.
-- The abstract is all the model reads. Abstracts are read and analysed and not republished.
+- The abstract is all the model reads, except where one more document settles what happens to the carbon. Abstracts, publisher pages and full texts are read and analysed and not republished.
+- Some publishers turn every script away; a work behind such a wall whose abstract leaves the fate of the carbon open keeps the verdict of the abstract.
 - The running year and the newest quarters are incomplete because of indexing lag; the charts draw them striped ([how](#how-the-projection-works)).
 - Funders come from the acknowledgements as OpenAlex records them: about half of the works name one, and no amounts are known.
 

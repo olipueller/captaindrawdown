@@ -1,7 +1,7 @@
 ---
 title: "Lei Xing"
 description: "Lei Xing, University of Surrey, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 42 by activity, 223 by citations). 175 publications, h-index 42, 6,168 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/lei-xing-a5100452/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -45,16 +45,16 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: Enhanced Weathering 6, Ocean CDR 3, Mineralization 2, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Enhanced Weathering 3, Mineralization 3, Ocean CDR 2, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Analysis of new strategies integrating bipolar membrane electrodialysis and absorption systems in DAC applications](https://doi.org/10.1016/j.ccst.2026.100579)<br><small>Carbon Capture Science & Technology · with [Grazia Leonzio](/cdr-researcher-census/researchers/grazia-leonzio-a5023097/), [Nilay Shah](/cdr-researcher-census/researchers/nilay-shah-a5078158/)</small> | DAC | 0 |
 | 2025 | [Physics-based and data-driven hybrid modelling and optimisation of stirred-slurry reactors for CO2 capture via enhanced weathering of dolomite mineral](https://doi.org/10.1016/j.ccst.2025.100363)<br><small>Carbon Capture Science & Technology · with [Yalun Zhao](/cdr-researcher-census/researchers/yalun-zhao-a5002498/), Duck Rye Chang, [Jin Xuan](/cdr-researcher-census/researchers/jin-xuan-a5083349/), Mingliang Wang, Shiyu Wang, Xu Wang and 2 more</small> | Enhanced Weathering; Mineralization | 2 |
 | 2025 | [Physics-based and data-driven hybrid modelling and dynamic adaptive multi-objective optimization of chemical reactors for CO2 capture via enhanced weathering](https://doi.org/10.69997/sct.186688)<br><small>Systems and Control Transactions · with [Yalun Zhao](/cdr-researcher-census/researchers/yalun-zhao-a5002498/), [Jin Xuan](/cdr-researcher-census/researchers/jin-xuan-a5083349/)</small> | Enhanced Weathering; Mineralization | 0 |
-| 2023 | [Machine learning based techno-economic process optimisation for CO2 capture via enhanced weathering](https://doi.org/10.1016/j.egyai.2023.100234)<br><small>Energy and AI · with Hai Jiang, Shuo Wang, Valerie J. Pinfield, [Jin Xuan](/cdr-researcher-census/researchers/jin-xuan-a5083349/)</small> | Enhanced Weathering; Ocean CDR | 22 |
-| 2023 | [Surrogate modelling-assisted comparison of reactor schemes for carbon dioxide removal by enhanced weathering of minerals using seawater](https://doi.org/10.1016/j.cej.2023.141804)<br><small>Chemical Engineering Journal · with Jinyuan Zhang, [Aidong Yang](/cdr-researcher-census/researchers/aidong-yang-a5067371/), Richard C. Darton, Adam Vaughan</small> | Enhanced Weathering; Ocean CDR | 8 |
-| 2021 | [Potential of enhanced weathering of calcite in packed bubble columns with seawater for carbon dioxide removal](https://doi.org/10.1016/j.cej.2021.134096)<br><small>Chemical Engineering Journal · with Huw Pullin, [Liam A. Bullock](/cdr-researcher-census/researchers/liam-a-bullock-a5076444/), [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/), Richard C. Darton, [Aidong Yang](/cdr-researcher-census/researchers/aidong-yang-a5067371/)</small> | Enhanced Weathering; Ocean CDR | 30 |
+| 2023 | [Machine learning based techno-economic process optimisation for CO2 capture via enhanced weathering](https://doi.org/10.1016/j.egyai.2023.100234)<br><small>Energy and AI · with Hai Jiang, Shuo Wang, Valerie J. Pinfield, [Jin Xuan](/cdr-researcher-census/researchers/jin-xuan-a5083349/)</small> | Mineralization | 22 |
+| 2023 | [Surrogate modelling-assisted comparison of reactor schemes for carbon dioxide removal by enhanced weathering of minerals using seawater](https://doi.org/10.1016/j.cej.2023.141804)<br><small>Chemical Engineering Journal · with Jinyuan Zhang, [Aidong Yang](/cdr-researcher-census/researchers/aidong-yang-a5067371/), Richard C. Darton, Adam Vaughan</small> | Ocean CDR | 8 |
+| 2021 | [Potential of enhanced weathering of calcite in packed bubble columns with seawater for carbon dioxide removal](https://doi.org/10.1016/j.cej.2021.134096)<br><small>Chemical Engineering Journal · with Huw Pullin, [Liam A. Bullock](/cdr-researcher-census/researchers/liam-a-bullock-a5076444/), [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/), Richard C. Darton, [Aidong Yang](/cdr-researcher-census/researchers/aidong-yang-a5067371/)</small> | Ocean CDR | 30 |
 | 2021 | [Enhanced weathering to capture atmospheric carbon dioxide: Modeling of a trickle‐bed reactor](https://doi.org/10.1002/aic.17202)<br><small>AIChE Journal · with Richard C. Darton, [Aidong Yang](/cdr-researcher-census/researchers/aidong-yang-a5067371/)</small> | Enhanced Weathering | 17 |
 
 ---

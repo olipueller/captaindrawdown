@@ -1,7 +1,7 @@
 ---
 title: "Hamish R. Mackey"
 description: "Hamish R. Mackey, University of Canterbury, New Zealand. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2356 by activity, 23 by citations). 190 publications, h-index 52, 9,582 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/hamish-r-mackey-a5032149/"
 layout: "researcher"
 pathway: "Biochar"

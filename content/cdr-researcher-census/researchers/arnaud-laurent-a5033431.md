@@ -1,7 +1,7 @@
 ---
 title: "﻿Arnaud Laurent"
 description: "﻿Arnaud Laurent, Dalhousie University, Canada. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 81 by activity, 129 by citations). 60 publications, h-index 19, 1,442 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/arnaud-laurent-a5033431/"
 layout: "researcher"
 pathway: "Ocean CDR"

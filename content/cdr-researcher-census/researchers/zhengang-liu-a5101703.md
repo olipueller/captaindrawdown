@@ -1,7 +1,7 @@
 ---
 title: "Zhengang Liu"
 description: "Zhengang Liu, Northwestern Polytechnical University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 1062 by activity, 70 by citations). 120 publications, h-index 35, 4,059 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/zhengang-liu-a5101703/"
 layout: "researcher"
 pathway: "Biochar"

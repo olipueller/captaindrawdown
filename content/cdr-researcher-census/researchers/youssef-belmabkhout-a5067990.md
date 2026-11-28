@@ -1,7 +1,7 @@
 ---
 title: "Youssef Belmabkhout"
 description: "Youssef Belmabkhout, Université Mohammed VI Polytechnique, Morocco. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 80 by activity, 140 by citations). 336 publications, h-index 80, 25,008 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:02+00:00
 url: "/cdr-researcher-census/researchers/youssef-belmabkhout-a5067990/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant works since 2021, by pathway: DAC 9. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: DAC 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -54,8 +54,6 @@ robots: "index, follow"
 | 2025 | [Solid physisorbent-based direct air capture: A regeneration-focused review of processes, sorbent suitability, and energy trade-offs](https://doi.org/10.1016/j.cej.2025.167384)<br><small>Chemical Engineering Journal · with Ismail Filahi, Ayalew H. Assen, Jamal Chaouki</small> | DAC | 34 |
 | 2025 | [Life cycle assessment of electrochemical pH-swing direct air capture](https://doi.org/10.1016/j.enconman.2025.120134)<br><small>Energy Conversion and Management · with Houssam Bouaboula, [Abdelghafour Zaabout](/cdr-researcher-census/researchers/abdelghafour-zaabout-a5089623/)</small> | DAC | 13 |
 | 2025 | [Passive Adsorptive Direct air capture (PADAC) using a Nature-assisted temperature Swing Process: A sustainable solution for residential CO2 emissions](https://doi.org/10.1016/j.enconman.2025.119925)<br><small>Energy Conversion and Management · with Ismail Filahi, Ayalew H. Assen, Jamal Chaouki</small> | DAC | 11 |
-| 2025 | [Techno-economic assessment of coupling direct air capture with formic acid value chain in buildings under different scenarios](https://doi.org/10.1016/j.enconman.2025.120257)<br><small>Energy Conversion and Management · with Y. Elaouzy, Layla Oumbarech, Mohamed Bachir El Ghrib, [Abdelghafour Zaabout](/cdr-researcher-census/researchers/abdelghafour-zaabout-a5089623/)</small> | DAC | 11 |
-| 2025 | [Toward Energy-Efficient Greenhouse CO<sub>2</sub> Enrichment: Advancements and Challenges in Direct Air Capture with Solid Sorbents](https://doi.org/10.1021/acs.energyfuels.5c02235)<br><small>Energy & Fuels · with Ismail Filahi, Ayalew H. Assen, Karim Adil, Mohammed Ouikhalfan</small> | DAC | 10 |
 | 2024 | [Comparative review of Direct air capture technologies: From technical, commercial, economic, and environmental aspects](https://doi.org/10.1016/j.cej.2024.149411)<br><small>Chemical Engineering Journal · with Houssam Bouaboula, Jamal Chaouki, [Abdelghafour Zaabout](/cdr-researcher-census/researchers/abdelghafour-zaabout-a5089623/)</small> | DAC | 160 |
 
 ---

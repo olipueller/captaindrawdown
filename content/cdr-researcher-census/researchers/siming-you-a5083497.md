@@ -1,7 +1,7 @@
 ---
 title: "Siming You"
 description: "Siming You, University of Glasgow, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 163 by activity, 30 by citations). 221 publications, h-index 59, 12,821 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/siming-you-a5083497/"
 layout: "researcher"
 pathway: "Biochar"

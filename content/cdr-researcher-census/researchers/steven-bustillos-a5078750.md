@@ -1,7 +1,7 @@
 ---
 title: "Steven Bustillos"
 description: "Steven Bustillos, University of California, Los Angeles, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 68 by activity, 104 by citations). 14 publications, h-index 7, 190 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/steven-bustillos-a5078750/"
 layout: "researcher"
 pathway: "Ocean CDR"

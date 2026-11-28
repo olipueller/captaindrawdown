@@ -1,7 +1,7 @@
 ---
 title: "Clive Oppenheimer"
 description: "Clive Oppenheimer, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 74 by activity, 179 by citations; Europe rank 42 by activity, 68 by citations). 581 publications, h-index 80, 22,905 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:02+00:00
 url: "/cdr-researcher-census/researchers/clive-oppenheimer-a5081866/"
 layout: "researcher"
 pathway: "Biomass Burial"

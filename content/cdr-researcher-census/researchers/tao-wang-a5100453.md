@@ -1,7 +1,7 @@
 ---
 title: "Tao Wang"
 description: "Tao Wang, Chinese Academy of Geological Sciences, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 41 by activity, 162 by citations). 206 publications, h-index 42, 6,188 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/tao-wang-a5100453/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,14 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-13 CDR-relevant works since 2021, by pathway: DAC 13. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+12 CDR-relevant works since 2021, by pathway: DAC 12. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Inhibitory Effects on the Degradation Behavior of Amine-Functionalized MOF-Based Adsorbents for CO <sub>2</sub> Direct Air Capture](https://doi.org/10.1021/acs.iecr.6c01030)<br><small>with [Hao Dong](/cdr-researcher-census/researchers/hao-dong-a5101905/), Fengsheng Liu, Junlong Wei, Ke Yang, [Mengxiang Fang](/cdr-researcher-census/researchers/mengxiang-fang-a5054422/), Yuehua Chen and 1 more</small> | DAC | 2 |
 | 2026 | [Kinetic analysis in porous moisture-swing adsorbents of CO2 direct air capture based on fractal theory](https://doi.org/10.1016/j.jece.2026.123716)<br><small>with [Hao Dong](/cdr-researcher-census/researchers/hao-dong-a5101905/), [Mengxiang Fang](/cdr-researcher-census/researchers/mengxiang-fang-a5054422/), Zhongyang Luo, Xiang Gao</small> | DAC | 0 |
 | 2025 | [Absorption-desorption properties of porous ionic polymer membrane adsorbents for direct CO2 capture from the simulated atmosphere](https://doi.org/10.1016/j.ces.2025.121930)<br><small>Chemical Engineering Science · with Jun Liu, Bingyu Guo, Kehao Fang, Pengfei Li, Shaokang Li, Xiangxin Zhang and 1 more</small> | DAC | 5 |
-| 2025 | [Challenges of Integrating Direct Air Capture with Methanol Synthesis: A Techno-Economic Analysis](https://doi.org/10.1021/acs.energyfuels.5c02261)<br><small>Energy & Fuels · with Weishan Liu, Fengsheng Liu, [Mengxiang Fang](/cdr-researcher-census/researchers/mengxiang-fang-a5054422/), Muhang He, Xiaoyu Wang, Xin Gu and 2 more</small> | DAC | 4 |
 | 2024 | [Ultra-highly efficient adsorbent for CO2 capture from air by directional deprotonation regulation of MOFs-based amine grafting](https://doi.org/10.1016/j.cej.2024.151426)<br><small>Chemical Engineering Journal · with Fengsheng Liu, [Hao Dong](/cdr-researcher-census/researchers/hao-dong-a5101905/), Shisen Xu, Wenjing Tang, Zhijie Chen, Xiang Gao</small> | DAC | 34 |
 | 2024 | [Unidirectional ice-templating for aerogel adsorbents: Excellent pore structure and high CO2 capture performance for direct air capture](https://doi.org/10.1016/j.seppur.2024.129588)<br><small>Separation and Purification Technology · with [Hao Dong](/cdr-researcher-census/researchers/hao-dong-a5101905/), Fengsheng Liu, Xiang Gao, Zhongyang Luo, Ming Cai</small> | DAC | 24 |
 | 2024 | [Module optimization and array design of moisture swing direct air capture based on 2D-3D coupled analysis](https://doi.org/10.1016/j.enconman.2024.119062)<br><small>Energy Conversion and Management · with Muhang He, Fengsheng Liu, Haiqing Fang, [Hao Dong](/cdr-researcher-census/researchers/hao-dong-a5101905/), Huijian Nie, Weishan Liu and 1 more</small> | DAC | 18 |

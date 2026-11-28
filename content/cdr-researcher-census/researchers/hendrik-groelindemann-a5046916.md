@@ -1,7 +1,7 @@
 ---
 title: "Hendrik Großelindemann"
 description: "Hendrik Großelindemann, University of Bern, Switzerland. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 83 by activity, 1138 by citations; Europe rank 44 by activity, 394 by citations). 16 publications, h-index 3, 67 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/hendrik-groelindemann-a5046916/"
 layout: "researcher"
 pathway: "Ocean CDR"

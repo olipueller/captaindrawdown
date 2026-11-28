@@ -1,7 +1,7 @@
 ---
 title: "Alžbeta Hegedűsová"
 description: "Alžbeta Hegedűsová, Slovak University of Agriculture in Nitra, Slovakia. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 1249 by activity, 43 by citations). 84 publications, h-index 15, 984 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/alzbeta-hegedusova-a5076158/"
 layout: "researcher"
 pathway: "Biochar"

@@ -1,7 +1,7 @@
 ---
 title: "Max Franks"
 description: "Max Franks, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 49 by activity, 97 by citations; Europe rank 36 by activity, 63 by citations). 34 publications, h-index 10, 466 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/max-franks-a5002238/"
 layout: "researcher"
 pathway: "CDR in general"

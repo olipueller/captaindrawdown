@@ -1,7 +1,7 @@
 ---
 title: "Nicklas Forsell"
 description: "Nicklas Forsell, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 301 by activity, 99 by citations; Europe rank 118 by activity, 26 by citations), BECCS (worldwide rank 93 by activity, 684 by citations). 174 publications, h-index 33, 5,436 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/nicklas-forsell-a5027318/"
 layout: "researcher"
 pathway: "BECCS"

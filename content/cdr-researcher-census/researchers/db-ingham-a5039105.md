@@ -1,7 +1,7 @@
 ---
 title: "D.B. Ingham"
 description: "D.B. Ingham, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 84 by activity, 44 by citations; Europe rank 61 by activity, 23 by citations). 834 publications, h-index 69, 20,459 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:02+00:00
 url: "/cdr-researcher-census/researchers/db-ingham-a5039105/"
 layout: "researcher"
 pathway: "BECCS"

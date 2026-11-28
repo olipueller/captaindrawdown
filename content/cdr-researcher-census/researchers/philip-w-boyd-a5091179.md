@@ -1,7 +1,7 @@
 ---
 title: "Philip W. Boyd"
 description: "Philip W. Boyd, University of Tasmania, Australia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 11 by activity, 4 by citations). 511 publications, h-index 105, 45,717 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:02+00:00
 url: "/cdr-researcher-census/researchers/philip-w-boyd-a5091179/"
 layout: "researcher"
 pathway: "Ocean CDR"

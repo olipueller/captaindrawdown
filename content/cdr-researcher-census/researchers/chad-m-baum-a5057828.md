@@ -1,7 +1,7 @@
 ---
 title: "Chad M. Baum"
 description: "Chad M. Baum, Aarhus University, Denmark. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 3 by activity, 3 by citations; Europe rank 2 by activity, 2 by citations). 85 publications, h-index 26, 1,980 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/chad-m-baum-a5057828/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-35 CDR-relevant works since 2021, by pathway: CDR in general 29, DAC 3, Enhanced Weathering 2, Ocean CDR 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+35 CDR-relevant works since 2021, by pathway: CDR in general 30, DAC 3, Enhanced Weathering 1, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -73,7 +73,7 @@ robots: "index, follow"
 | 2023 | [Reviewing the sociotechnical dynamics of carbon removal](https://doi.org/10.1016/j.joule.2022.11.008)<br><small>Joule · with [Benjamin K. Sovacool](/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/), [Sean Low](/cdr-researcher-census/researchers/sean-low-a5005320/)</small> | CDR in general | 74 |
 | 2023 | [Attention, sentiments and emotions towards emerging climate technologies on Twitter](https://doi.org/10.1016/j.gloenvcha.2023.102765)<br><small>with [Benjamin K. Sovacool](/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/), Cameron Roberts, [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/), [Jan C. Minx](/cdr-researcher-census/researchers/jan-c-minx-a5060648/), Max Callaghan and 5 more</small> | CDR in general | 49 |
 | 2023 | [Coupling for climate intervention: Sectoral and sustainability couplings for carbon removal and solar geoengineering pathways](https://doi.org/10.1016/j.techfore.2023.122734)<br><small>Technological Forecasting and Social Change · with [Sean Low](/cdr-researcher-census/researchers/sean-low-a5005320/), [Benjamin K. Sovacool](/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/)</small> | CDR in general | 12 |
-| 2022 | [Taking it outside: Exploring social opposition to 21 early-stage experiments in radical climate interventions](https://doi.org/10.1016/j.erss.2022.102594)<br><small>Energy Research & Social Science · with [Sean Low](/cdr-researcher-census/researchers/sean-low-a5005320/), [Benjamin K. Sovacool](/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/)</small> | Enhanced Weathering; Ocean CDR | 102 |
+| 2022 | [Taking it outside: Exploring social opposition to 21 early-stage experiments in radical climate interventions](https://doi.org/10.1016/j.erss.2022.102594)<br><small>Energy Research & Social Science · with [Sean Low](/cdr-researcher-census/researchers/sean-low-a5005320/), [Benjamin K. Sovacool](/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/)</small> | CDR in general | 102 |
 | 2022 | [The next climate war? Statecraft, security, and weaponization in the geopolitics of a low-carbon future](https://doi.org/10.1016/j.esr.2022.101031)<br><small>with [Benjamin K. Sovacool](/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/), [Sean Low](/cdr-researcher-census/researchers/sean-low-a5005320/)</small> | CDR in general | 102 |
 | 2022 | [Climate policy for a net-zero future: ten recommendations for Direct Air Capture](https://doi.org/10.1088/1748-9326/ac77a4)<br><small>Environmental Research Letters · with [Benjamin K. Sovacool](/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/), Cameron Roberts, [Sean Low](/cdr-researcher-census/researchers/sean-low-a5005320/), [Jan Steinhauser](/cdr-researcher-census/researchers/jan-steinhauser-a5062853/)</small> | DAC | 83 |
 | 2022 | [Risk–risk governance in a low‐carbon future: Exploring institutional, technological, and behavioral tradeoffs in climate geoengineering pathways](https://doi.org/10.1111/risa.13932)<br><small>Risk Analysis · with [Benjamin K. Sovacool](/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/), [Sean Low](/cdr-researcher-census/researchers/sean-low-a5005320/)</small> | CDR in general | 73 |

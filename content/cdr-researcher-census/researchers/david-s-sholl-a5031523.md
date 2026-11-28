@@ -1,7 +1,7 @@
 ---
 title: "David S. Sholl"
 description: "David S. Sholl, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 15 by activity, 73 by citations). 626 publications, h-index 100, 41,774 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:02+00:00
 url: "/cdr-researcher-census/researchers/david-s-sholl-a5031523/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,11 +44,10 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-16 CDR-relevant works since 2021, by pathway: DAC 15, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+15 CDR-relevant works since 2021, by pathway: DAC 14, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Direct air capture enables sustainable methanol production in water-scarce regions](https://doi.org/10.1038/s41467-026-76865-x)<br><small>with [Henrik Wenzel](/cdr-researcher-census/researchers/henrik-wenzel-a5102746/), [Detlef Stolten](/cdr-researcher-census/researchers/detlef-stolten-a5004526/), [Jochen Linßen](/cdr-researcher-census/researchers/jochen-linen-a5055909/), [Thomas Schöb](/cdr-researcher-census/researchers/thomas-schob-a5057352/), [Jann Michael Weinand](/cdr-researcher-census/researchers/jann-michael-weinand-a5064139/)</small> | DAC | 2 |
 | 2026 | [Enhanced rock weathering for sustainable carbon capture: advances, challenges, and future prospects in terrestrial ecosystems](https://doi.org/10.1007/s11157-026-09793-3)<br><small>with Jiafu Mao, [Andrew G. Stack](/cdr-researcher-census/researchers/andrew-g-stack-a5031389/), Dan Lu, Daniel Ricciuto, David McCollum, Fengming Yuan and 9 more</small> | Enhanced Weathering | 1 |
 | 2025 | [Near-cryogenic direct air capture using adsorbents](https://doi.org/10.1039/d5ee01473e)<br><small>Energy & Environmental Science · with Seo-Yul Kim, Akriti Sarswat, Jinsu Kim, [Matthew J. Realff](/cdr-researcher-census/researchers/matthew-j-realff-a5078923/), [Mingyu Song](/cdr-researcher-census/researchers/mingyu-song-a5101603/), Sunghyun Cho and 1 more</small> | DAC | 39 |
 | 2025 | [Comparing Classical and Machine Learning Force Fields for Modeling Deformation of Metal–Organic Frameworks Relevant for Direct Air Capture](https://doi.org/10.1021/acs.jpcc.5c04020)<br><small>The Journal of Physical Chemistry C · with Logan M. Brabson, Andrew J. Medford</small> | DAC | 20 |

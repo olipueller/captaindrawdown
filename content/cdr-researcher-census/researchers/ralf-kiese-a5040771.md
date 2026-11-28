@@ -1,7 +1,7 @@
 ---
 title: "Ralf Kiese"
 description: "Ralf Kiese, Karlsruhe Institute of Technology, Germany. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 1248 by activity, 40 by citations). 411 publications, h-index 63, 16,331 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/ralf-kiese-a5040771/"
 layout: "researcher"
 pathway: "Biochar"

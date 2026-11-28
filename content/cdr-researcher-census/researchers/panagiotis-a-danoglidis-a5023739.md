@@ -1,7 +1,7 @@
 ---
 title: "Panagiotis A. Danoglidis"
 description: "Panagiotis A. Danoglidis, The University of Texas at Arlington, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1663 by activity, 51 by citations). 42 publications, h-index 13, 1,195 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/panagiotis-a-danoglidis-a5023739/"
 layout: "researcher"
 pathway: "Biochar"

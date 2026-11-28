@@ -1,7 +1,7 @@
 ---
 title: "Chunfei Wu"
 description: "Chunfei Wu, Queen's University Belfast, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 1386 by activity, 35 by citations). 285 publications, h-index 80, 20,508 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:02+00:00
 url: "/cdr-researcher-census/researchers/chunfei-wu-a5032589/"
 layout: "researcher"
 pathway: "DAC"
@@ -45,11 +45,10 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: DAC 4, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: DAC 3, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Integrated direct air CO2 capture and utilization via in-situ catalytic conversion to fuels and chemicals using dual functional materials: Recent progresses and perspectives](https://doi.org/10.1007/s11708-025-0977-5)<br><small>Frontiers in Energy · with Yiran Zhang, Jiaqi Feng, Linjia Li, Shu Zhao, [Zhen Huang](/cdr-researcher-census/researchers/zhen-huang-a5100778/) and 1 more</small> | DAC | 16 |
 | 2023 | [Temperature-vacuum swing adsorption for direct air capture by using low-grade heat](https://doi.org/10.1016/j.jclepro.2023.137731)<br><small>Journal of Cleaner Production · with Weiwei Shi, Shen Wei, [X.J. Zhang](/cdr-researcher-census/researchers/xj-zhang-a5076391/), Xinying Liu, Xuefei Shi, [L. Jiang](/cdr-researcher-census/researchers/l-jiang-a5071854/)</small> | DAC | 66 |
 | 2023 | [Direct CO2 capture from air using char from pyrolysis of digestate solid](https://doi.org/10.1016/j.biombioe.2023.106891)<br><small>Biomass and Bioenergy · with Cui Quan, Jiawei Wang, Ningbo Gao, Tianhua Yang, Yuqi Zhou</small> | DAC | 17 |
 | 2022 | [Life-cycle assessment of pyrolysis processes for sustainable production of biochar from agro-residues](https://doi.org/10.1016/j.biortech.2022.127601)<br><small>Bioresource Technology · with Xiefei Zhu, [Claudia Labianca](/cdr-researcher-census/researchers/claudia-labianca-a5077531/), [Mingjing He](/cdr-researcher-census/researchers/mingjing-he-a5068928/), [Siming You](/cdr-researcher-census/researchers/siming-you-a5083497/), Zejun Luo, [Daniel C.W. Tsang](/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/)</small> | Biochar | 290 |

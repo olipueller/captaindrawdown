@@ -1,7 +1,7 @@
 ---
 title: "Mojtaba Fakhraee"
 description: "Mojtaba Fakhraee, University of Connecticut, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 43 by activity, 83 by citations). 69 publications, h-index 22, 1,574 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/mojtaba-fakhraee-a5051417/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant works since 2021, by pathway: Ocean CDR 8, Enhanced Weathering 2, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: Ocean CDR 7, Enhanced Weathering 2, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -56,7 +56,6 @@ robots: "index, follow"
 | 2026 | [Coupling Acid Neutralizationand Resource Recoveryto Scale Ocean Alkalinity Enhancement](https://openalex.org/W7163560965)<br><small>with Rocco D’Ascanio, Joachim Katchinoff, [Matthew D. Eisaman](/cdr-researcher-census/researchers/matthew-d-eisaman-a5005365/), Nicolas Theunissen, Noah J. Planavsky (7006829)</small> | Ocean CDR | 0 |
 | 2026 | [Carbon dioxide removal through manipulation of the ocean carbonate system: Fundamentals, opportunities, and challenges](https://doi.org/10.1016/j.crsus.2026.100858)<br><small>with [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/), Annalisa Bracco, M. Fakhraee, MJ Realff, [Matthew J. Realff](/cdr-researcher-census/researchers/matthew-j-realff-a5078923/), T. Ito and 3 more</small> | Ocean CDR | 0 |
 | 2024 | [Enhanced sulfide burial in low-oxygen aquatic environments could offset the carbon footprint of aquaculture production](https://doi.org/10.1038/s43016-024-01077-9)<br><small>with [Noah J. Planavsky](/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/)</small> | Ocean CDR | 5 |
-| 2023 | [Ocean alkalinity enhancement through restoration of blue carbon ecosystems](https://doi.org/10.1038/s41893-023-01128-2)<br><small>Nature Sustainability · with [Noah J. Planavsky](/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/), [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/)</small> | Ocean CDR | 87 |
 | 2023 | [A biogeochemical model of mineral-based ocean alkalinity enhancement: impacts on the biological pump and ocean carbon uptake](https://doi.org/10.1088/1748-9326/acc9d4)<br><small>Environmental Research Letters · with [Noah J. Planavsky](/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/), Zijian Li, [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/)</small> | Ocean CDR | 86 |
 
 ---

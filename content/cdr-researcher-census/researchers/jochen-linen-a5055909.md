@@ -1,7 +1,7 @@
 ---
 title: "Jochen Linßen"
 description: "Jochen Linßen, Forschungszentrum Jülich, Germany. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 17 by activity, 3922 by citations; Europe rank 8 by activity, 846 by citations). 193 publications, h-index 34, 5,492 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/jochen-linen-a5055909/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,12 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant works since 2021, by pathway: DAC 9. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: DAC 8. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Global strategic deployment of Direct Air Capture technologies](https://doi.org/10.1016/j.ijggc.2026.104743)<br><small>with [Kenneth Okosun](/cdr-researcher-census/researchers/kenneth-okosun-a5118195/), [Detlef Stolten](/cdr-researcher-census/researchers/detlef-stolten-a5004526/), [Freia Harzendorf](/cdr-researcher-census/researchers/freia-harzendorf-a5028836/), [Henrik Wenzel](/cdr-researcher-census/researchers/henrik-wenzel-a5102746/), [Mak Đukan](/cdr-researcher-census/researchers/mak-ukan-a5013904/) and 2 more</small> | DAC | 3 |
-| 2026 | [Direct air capture enables sustainable methanol production in water-scarce regions](https://doi.org/10.1038/s41467-026-76865-x)<br><small>with [Henrik Wenzel](/cdr-researcher-census/researchers/henrik-wenzel-a5102746/), [David S. Sholl](/cdr-researcher-census/researchers/david-s-sholl-a5031523/), [Detlef Stolten](/cdr-researcher-census/researchers/detlef-stolten-a5004526/), [Thomas Schöb](/cdr-researcher-census/researchers/thomas-schob-a5057352/), [Jann Michael Weinand](/cdr-researcher-census/researchers/jann-michael-weinand-a5064139/)</small> | DAC | 2 |
 | 2026 | [Global Cost Drivers of Direct Air Capture: Insights from Interviews and Techno-Economic Assessment](https://juser.fz-juelich.de/record/1055508)<br><small>JuSER (Forschungszentrum Jülich) · with [Mak Đukan](/cdr-researcher-census/researchers/mak-ukan-a5013904/), [Thomas Schöb](/cdr-researcher-census/researchers/thomas-schob-a5057352/), [Kenneth Okosun](/cdr-researcher-census/researchers/kenneth-okosun-a5118195/)</small> | DAC | 0 |
 | 2026 | [Beyond Capture: Global Techno-Economic Potential of Direct Air Carbon Capture and Storage](https://openalex.org/W7167452867)<br><small>with [Henrik Wenzel](/cdr-researcher-census/researchers/henrik-wenzel-a5102746/), [Detlef Stolten](/cdr-researcher-census/researchers/detlef-stolten-a5004526/), [Mak Đukan](/cdr-researcher-census/researchers/mak-ukan-a5013904/), [Thomas Schöb](/cdr-researcher-census/researchers/thomas-schob-a5057352/), [Jann Michael Weinand](/cdr-researcher-census/researchers/jann-michael-weinand-a5064139/)</small> | DAC | 0 |
 | 2026 | [Tracking Direct Air Capture Innovation Patent Analysis through LLM-Driven](https://doi.org/10.34734/fzj-2026-04731)<br><small>with Celine Körner, Jan Göpfert, [Jann Michael Weinand](/cdr-researcher-census/researchers/jann-michael-weinand-a5064139/), [Mak Đukan](/cdr-researcher-census/researchers/mak-ukan-a5013904/)</small> | DAC | 0 |

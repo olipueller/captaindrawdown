@@ -1,7 +1,7 @@
 ---
 title: "Elisabeth Van Roijen"
 description: "Elisabeth Van Roijen, University of California, Davis, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 18 by activity, 2 by citations), Mineralization (worldwide rank 217 by activity, 18 by citations). 18 publications, h-index 10, 622 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/elisabeth-van-roijen-a5053381/"
 layout: "researcher"
 pathway: "Biochar"
@@ -46,12 +46,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant works since 2021, by pathway: Biochar 2, Biomass Burial 2, Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Biochar 1, Biomass Burial 1, CDR in general 1, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Missed Opportunities Forgo One-Third of Mass Timber’s Carbon Storage Potential](https://doi.org/10.1021/acs.est.6c05063)<br><small>with Ahmad Bin Thaneya, Arpad Horvath, Aysegul Petek Gursel, Baishakhi Bose, [Corinne D. Scown](/cdr-researcher-census/researchers/corinne-d-scown-a5018132/), [Sabbie A. Miller](/cdr-researcher-census/researchers/sabbie-a-miller-a5030953/) and 2 more</small> | Biochar; Biomass Burial | 0 |
-| 2025 | [Building materials could store more than 16 billion tonnes of CO <sub>2</sub> annually](https://doi.org/10.1126/science.adq8594)<br><small>Science · with [Sabbie A. Miller](/cdr-researcher-census/researchers/sabbie-a-miller-a5030953/), [Steven J. Davis](/cdr-researcher-census/researchers/steven-j-davis-a5021527/)</small> | Biochar; Biomass Burial; Mineralization | 137 |
+| 2025 | [Building materials could store more than 16 billion tonnes of CO <sub>2</sub> annually](https://doi.org/10.1126/science.adq8594)<br><small>Science · with [Sabbie A. Miller](/cdr-researcher-census/researchers/sabbie-a-miller-a5030953/), [Steven J. Davis](/cdr-researcher-census/researchers/steven-j-davis-a5021527/)</small> | CDR in general | 137 |
 | 2024 | [The climate benefits from cement carbonation are being overestimated](https://doi.org/10.1038/s41467-024-48965-z)<br><small>Nature Communications · with [Alissa Kendall](/cdr-researcher-census/researchers/alissa-kendall-a5004099/), [Kati Sethares](/cdr-researcher-census/researchers/kati-sethares-a5099036/), [Sabbie A. Miller](/cdr-researcher-census/researchers/sabbie-a-miller-a5030953/)</small> | Mineralization | 120 |
 
 ---

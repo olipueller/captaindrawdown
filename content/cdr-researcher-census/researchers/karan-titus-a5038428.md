@@ -1,7 +1,7 @@
 ---
 title: "Karan Titus"
 description: "Karan Titus, University of Canterbury, New Zealand. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 20 by activity, 705 by citations). 13 publications, h-index 3, 31 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/karan-titus-a5038428/"
 layout: "researcher"
 pathway: "BECCS"

@@ -1,7 +1,7 @@
 ---
 title: "Sichi Li"
 description: "Sichi Li, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 24 by activity, 164 by citations). 65 publications, h-index 22, 2,224 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/sichi-li-a5001581/"
 layout: "researcher"
 pathway: "DAC"

@@ -1,7 +1,7 @@
 ---
 title: "John Bistline"
 description: "John Bistline, Electric Power Research Institute, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2362 by activity, 72 by citations). 120 publications, h-index 36, 4,112 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/john-bistline-a5026240/"
 layout: "researcher"
 pathway: "DAC"

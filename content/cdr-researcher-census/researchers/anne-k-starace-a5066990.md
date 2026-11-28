@@ -1,10 +1,10 @@
 ---
 title: "Anne K. Starace"
 description: "Anne K. Starace, National Laboratory of the Rockies, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 73 by activity, 178 by citations). 49 publications, h-index 22, 1,556 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/anne-k-starace-a5066990/"
 layout: "researcher"
-pathway: "DAC"
+pathway: "Biochar"
 pathway_row: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -30,7 +30,7 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>National Laboratory of the Rockies</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
   <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 73 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 178 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>22</td></tr>
@@ -45,12 +45,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant works since 2021, by pathway: Biochar 1, Biomass Burial 1, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant works since 2021, by pathway: Biochar 1, Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Nonenergy Biomass Carbon Removal and Storage (BiCRS): Assessing Durability of Nongaseous Carbon Products Across Terrestrial Storage Fates](https://doi.org/10.1021/acs.chemrev.5c00618)<br><small>with [Sinéad M. Crotty](/cdr-researcher-census/researchers/sinead-m-crotty-a5057400/), [Andrew Jones](/cdr-researcher-census/researchers/andrew-jones-a5147801/), Andrew R. Jones, [Edward Young](/cdr-researcher-census/researchers/edward-young-a5051840/), [Leah K. Clayton](/cdr-researcher-census/researchers/leah-k-clayton-a5040720/) and 3 more</small> | Biochar; Biomass Burial | 3 |
-| 2025 | [Direct Air Reactive Capture and Conversion for Utility-Scale Energy Storage (Final Report)](https://doi.org/10.2172/3012480)<br><small>with [Simon H. Pang](/cdr-researcher-census/researchers/simon-h-pang-a5037709/), USDOE Assistant Secretary for Human Resources and Administration, USDOE National Nuclear Security Administration (NNSA), Alvina Aui, [Hannah Goldstein](/cdr-researcher-census/researchers/hannah-goldstein-a5078253/), James M. Crawford and 12 more</small> | DAC | 0 |
 
 ---
 

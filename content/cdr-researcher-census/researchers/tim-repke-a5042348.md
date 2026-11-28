@@ -1,7 +1,7 @@
 ---
 title: "Tim Repke"
 description: "Tim Repke, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 99 by activity, 174 by citations). 66 publications, h-index 15, 1,097 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/tim-repke-a5042348/"
 layout: "researcher"
 pathway: "CDR in general"

@@ -1,7 +1,7 @@
 ---
 title: "Ahmad Ghahreman"
 description: "Ahmad Ghahreman, Queen's University, Canada. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1004 by activity, 93 by citations). 108 publications, h-index 32, 4,939 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/ahmad-ghahreman-a5079972/"
 layout: "researcher"
 pathway: "Mineralization"

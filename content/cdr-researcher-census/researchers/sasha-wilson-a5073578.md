@@ -1,7 +1,7 @@
 ---
 title: "Sasha Wilson"
 description: "Sasha Wilson, University of Alberta, Canada. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 2 by activity, 8 by citations). 175 publications, h-index 37, 4,470 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/sasha-wilson-a5073578/"
 layout: "researcher"
 pathway: "Mineralization"

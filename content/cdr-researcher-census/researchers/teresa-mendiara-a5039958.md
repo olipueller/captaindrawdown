@@ -1,7 +1,7 @@
 ---
 title: "Teresa Mendiara"
 description: "Teresa Mendiara, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 35 by activity, 183 by citations; Europe rank 27 by activity, 103 by citations). 118 publications, h-index 34, 4,141 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/teresa-mendiara-a5039958/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,12 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: BECCS 7, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: BECCS 6, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [Assessment of the potential of biomass chemical looping combustion with CO2 capture from experimental results at the 20 kWth scale with olive stone](https://doi.org/10.1016/j.jaecs.2025.100346)<br><small>Applications in Energy and Combustion Science · with Alberto Abad, Luis F. de Diego, María Izquierdo, Raúl Pérez-Vega, Francisco García‐Labiano</small> | BECCS | 7 |
-| 2024 | [Techno-economic analysis of chemical looping processes with biomass resources for energy production and CO2 utilization. Comparison of CLC and CLOU technologies](https://doi.org/10.1016/j.enconman.2024.118476)<br><small>Energy Conversion and Management · with [Arturo Cabello](/cdr-researcher-census/researchers/arturo-cabello-a5044156/), [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), [Margarita de Las Obras Loscertales](/cdr-researcher-census/researchers/margarita-de-las-obras-loscertales-a5057397/), Yldeney Silva Domingos</small> | BECCS | 26 |
 | 2024 | [Life Cycle Assessment of Wheat Straw Pyrolysis with Volatile Fractions Chemical Looping Combustion](https://doi.org/10.3390/su16104013)<br><small>Sustainability · with [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), Alberto Navajas, Francisco García‐Labiano, Luis M. Gandía, Mikel Munárriz, Tobias Pröll and 1 more</small> | BECCS; Biochar | 18 |
 | 2024 | [Ash Interaction with Two Cu-Based Magnetic Oxygen Carriers during Biomass Combustion by the Chemical Looping with Oxygen Uncoupling Process](https://doi.org/10.1021/acs.energyfuels.4c02464)<br><small>with [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), [Amirhossein Filsouf](/cdr-researcher-census/researchers/amirhossein-filsouf-a5049241/), [Iñaki Adánez-Rubio](/cdr-researcher-census/researchers/inaki-adanez-rubio-a5091714/), [Juan Adánez](/cdr-researcher-census/researchers/juan-adanez-a5005651/)</small> | BECCS | 12 |
 | 2022 | [Bioenergy with Carbon Capture and Storage (BECCS) developed by coupling a Pressurised Chemical Looping combustor with a turbo expander: How to optimize plant efficiency](https://doi.org/10.1016/j.rser.2022.112851)<br><small>Renewable and Sustainable Energy Reviews · with [Pietro Bartocci](/cdr-researcher-census/researchers/pietro-bartocci-a5082211/), [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), Andrea Taiana, Angela Serra, [Arturo Cabello](/cdr-researcher-census/researchers/arturo-cabello-a5044156/), Cristóbal Cortés and 11 more</small> | BECCS | 21 |

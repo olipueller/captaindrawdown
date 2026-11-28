@@ -1,7 +1,7 @@
 ---
 title: "Åke Nordberg"
 description: "Åke Nordberg, Swedish University of Agricultural Sciences, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 79 by activity, 1412 by citations). 110 publications, h-index 31, 2,830 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/ake-nordberg-a5086900/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,13 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant works since 2021, by pathway: BECCS 3, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: BECCS 2, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [To what extent can small-scale bio-CCS from biogas upgrading contribute with net-negative emissions?](https://doi.org/10.1016/j.egyr.2026.109047)<br><small>with Emma Bromark, Pernilla Tidåker, Per‐Anders Hansson</small> | BECCS | 4 |
 | 2026 | [Biogas-based hydrogen production and carbon dioxide removal: Techno-economic and climate impact assessment](https://doi.org/10.1016/j.ijhydene.2026.156625)<br><small>with Linus Engstam, [Cecilia Sundberg](/cdr-researcher-census/researchers/cecilia-sundberg-a5031213/), Gülru Bulkan, Leandro Janke</small> | BECCS; Biochar | 1 |
-| 2025 | [Reduced life cycle climate impact from manure through catalytic methane conversion and carbon dioxide removal](https://doi.org/10.1038/s41598-025-27609-2)<br><small>Scientific Reports · with Emma Bromark, Devesh Sathya Sri Sairam Sirigina, Pernilla Tidåker, [Shareq Mohd Nazir](/cdr-researcher-census/researchers/shareq-mohd-nazir-a5033121/), Per‐Anders Hansson</small> | BECCS | 5 |
 
 ---
 

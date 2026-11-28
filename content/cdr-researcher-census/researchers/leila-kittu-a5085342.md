@@ -1,7 +1,7 @@
 ---
 title: "Leila Kittu"
 description: "Leila Kittu, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 38 by activity, 1082 by citations; Europe rank 21 by activity, 371 by citations). 33 publications, h-index 6, 245 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/leila-kittu-a5085342/"
 layout: "researcher"
 pathway: "Ocean CDR"

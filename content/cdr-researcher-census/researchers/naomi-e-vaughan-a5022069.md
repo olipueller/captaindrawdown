@@ -1,7 +1,7 @@
 ---
 title: "Naomi E. Vaughan"
 description: "Naomi E. Vaughan, University of East Anglia, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 18 by activity, 44 by citations; Europe rank 13 by activity, 34 by citations). 65 publications, h-index 33, 4,445 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/naomi-e-vaughan-a5022069/"
 layout: "researcher"
 pathway: "CDR in general"

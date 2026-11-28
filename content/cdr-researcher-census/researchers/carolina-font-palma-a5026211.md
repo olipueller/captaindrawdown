@@ -1,7 +1,7 @@
 ---
 title: "Carolina Font-Palma"
 description: "Carolina Font-Palma, University of Hull, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 369 by activity, 89 by citations; Europe rank 96 by activity, 26 by citations). 55 publications, h-index 19, 2,162 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/carolina-font-palma-a5026211/"
 layout: "researcher"
 pathway: "DAC"

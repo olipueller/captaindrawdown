@@ -1,7 +1,7 @@
 ---
 title: "Chengjie Xiang"
 description: "Chengjie Xiang, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 6876 by activity, 71 by citations). 28 publications, h-index 17, 1,787 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/chengjie-xiang-a5036387/"
 layout: "researcher"
 pathway: "DAC"

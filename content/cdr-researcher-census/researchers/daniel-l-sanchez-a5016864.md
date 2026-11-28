@@ -1,7 +1,7 @@
 ---
 title: "Daniel L. Sanchez"
 description: "Daniel L. Sanchez, University of California, Berkeley, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 2 by activity, 1 by citations), BECCS (worldwide rank 6 by activity, 13 by citations), Biochar (worldwide rank 50 by activity, 164 by citations), CDR in general (worldwide rank 461 by activity, 50 by citations). 96 publications, h-index 29, 4,937 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/"
 layout: "researcher"
 pathway: "BECCS"
@@ -47,7 +47,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-19 CDR-relevant works since 2021, by pathway: BECCS 10, Biomass Burial 6, Biochar 5, CDR in general 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+18 CDR-relevant works since 2021, by pathway: BECCS 10, Biomass Burial 5, Biochar 5, CDR in general 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -60,7 +60,6 @@ robots: "index, follow"
 | 2024 | [Techno-Economic and Environmental Assessments of Beccs Implemented in Brazilian Ethanol Biorefineries](http://dx.doi.org/10.2139/ssrn.4909085)<br><small>SSRN Electronic Journal (preprint) · with R. Galindo, Joaquim E. A. Seabra</small> | BECCS | 2 |
 | 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/) and 74 more</small> | CDR in general | 75 |
 | 2023 | [Leveraging the bioeconomy for carbon drawdown](https://doi.org/10.1039/d2gc02483g)<br><small>Green Chemistry · with [John Dees](/cdr-researcher-census/researchers/john-dees-a5035642/), [A. J. Simon](/cdr-researcher-census/researchers/a-j-simon-a5016160/), [Ethan Woods](/cdr-researcher-census/researchers/ethan-woods-a5055067/), [Hannah Goldstein](/cdr-researcher-census/researchers/hannah-goldstein-a5078253/), [William Joe Sagues](/cdr-researcher-census/researchers/william-joe-sagues-a5008564/)</small> | BECCS; Biochar; Biomass Burial | 72 |
-| 2023 | [Financial Analysis of Innovative Wood Products and Carbon Finance to Support Forest Restoration in California](https://doi.org/10.13073/fpj-d-22-00049)<br><small>with Bodie Cabiyo, [John Dees](/cdr-researcher-census/researchers/john-dees-a5035642/), Micah Elias, Philip C. Saksa</small> | Biomass Burial | 12 |
 | 2023 | [Implementation Guidance for Wood Harvesting and Storage](https://doi.org/10.48550/arxiv.2309.06529)<br><small>preprint · with Erica Belmont, [Henry Hausmann](/cdr-researcher-census/researchers/henry-hausmann-a5020125/), [Ning Zeng](/cdr-researcher-census/researchers/ning-zeng-a5081386/)</small> | Biomass Burial | 1 |
 | 2022 | [Market Potential for CO<sub>2</sub> Removal and Sequestration from Renewable Natural Gas Production in California](https://doi.org/10.1021/acs.est.1c02894)<br><small>Environmental Science & Technology · with Jun Wong, Jonathan Santoso, Marjorie Went</small> | BECCS | 20 |
 | 2022 | [Emissions reduction pathways in ethanol mills: carbon capture and storage or electrification?](https://doi.org/10.2139/ssrn.4285794)<br><small>preprint · with [A. J. Simon](/cdr-researcher-census/researchers/a-j-simon-a5016160/), [Hannah Goldstein](/cdr-researcher-census/researchers/hannah-goldstein-a5078253/), [John Dees](/cdr-researcher-census/researchers/john-dees-a5035642/), Kafayat Oke, [Sean McCoy](/cdr-researcher-census/researchers/sean-mccoy-a5001684/)</small> | BECCS | 1 |

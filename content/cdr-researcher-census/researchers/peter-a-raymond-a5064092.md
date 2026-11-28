@@ -1,7 +1,7 @@
 ---
 title: "Peter A. Raymond"
 description: "Peter A. Raymond, Yale University, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 25 by activity, 101 by citations). 380 publications, h-index 93, 40,280 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:51+00:00
+date: 2026-11-28T19:31:02+00:00
 url: "/cdr-researcher-census/researchers/peter-a-raymond-a5064092/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

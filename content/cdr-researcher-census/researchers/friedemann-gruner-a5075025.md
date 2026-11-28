@@ -1,7 +1,7 @@
 ---
 title: "Friedemann Gruner"
 description: "Friedemann Gruner, University of Potsdam, Germany. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 43 by activity, 344 by citations; Europe rank 32 by activity, 177 by citations). 16 publications, h-index 5, 70 citations (OpenAlex, all fields)."
-date: 2026-11-28T18:08:52+00:00
+date: 2026-11-28T19:31:03+00:00
 url: "/cdr-researcher-census/researchers/friedemann-gruner-a5075025/"
 layout: "researcher"
 pathway: "CDR in general"
