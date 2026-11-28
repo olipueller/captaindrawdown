@@ -1,7 +1,7 @@
 ---
 title: "Gilles Colinet"
-description: "Gilles Colinet, University of Liège, Belgium. CDR Researcher Census top lists (2026-11): Biochar (Europe rank 584 by activity, 50 by citations). 476 publications, h-index 33, 3,472 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Gilles Colinet, University of Liège, Belgium. CDR Researcher Census top lists (2026-11.5): Biochar (Europe rank 584 by activity, 50 by citations). 476 publications, h-index 33, 3,472 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/gilles-colinet-a5015112/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,13 +29,13 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Liège</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>Europe: rank 584 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 50 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>Europe: rank 584 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 50 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>33</td></tr>
   <tr><th>Citations</th><td>3,472</td></tr>
   <tr><th>Publications</th><td>476</td></tr>
-  <tr><th>Share of publications on CDR</th><td>4.4%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
+  <tr><th>Share of publications on CDR</th><td>1.7%</td></tr>
+  <tr><th>Trajectory</th><td>Declining</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-1850-5504">ORCID</a> · <a href="https://openalex.org/A5015112399">OpenAlex</a></td></tr>
 </table>
 
@@ -48,7 +48,7 @@ robots: "index, follow"
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Divergent pathways of straw versus biochar integration with manure to enhance SOC sequestration in coastal saline soils](https://openalex.org/W7221056955)<br><small>with Xiaolong Bai, Haoruo Li, Hongyuan Zhang, Jie Zhou, Jing Wang and 5 more</small> | Biochar | 0 |
-| 2021 | [Effects of biochar application on crop productivity, soil carbon sequestration, and global warming potential controlled by biochar C:N ratio and soil pH: A global meta-analysis](https://doi.org/10.1016/j.still.2021.105125)<br><small>Soil and Tillage Research · with Hu Xu, Andong Cai, Dong Wu, Guopeng Liang, Jing Xiao, Minggang Xu and 2 more</small> | Biochar | 256 |
+| 2021 | [Effects of biochar application on crop productivity, soil carbon sequestration, and global warming potential controlled by biochar C:N ratio and soil pH: A global meta-analysis](https://doi.org/10.1016/j.still.2021.105125)<br><small>Soil and Tillage Research · with Hu Xu, Andong Cai, Dong Wu, Guopeng Liang, Jing Xiao, Minggang Xu and 1 more</small> | Biochar | 263 |
 
 ---
 

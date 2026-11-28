@@ -1,7 +1,7 @@
 ---
 title: "John Bistline"
-description: "John Bistline, Electric Power Research Institute, United States. CDR Researcher Census top lists (2026-11): DAC (worldwide rank 367 by activity, 66 by citations). 120 publications, h-index 36, 4,112 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "John Bistline, Electric Power Research Institute, United States. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 367 by activity, 66 by citations). 120 publications, h-index 36, 4,112 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/john-bistline-a5026240/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,12 +29,12 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Electric Power Research Institute</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 367 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 66 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 367 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 66 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>36</td></tr>
   <tr><th>Citations</th><td>4,112</td></tr>
   <tr><th>Publications</th><td>120</td></tr>
-  <tr><th>Share of publications on CDR</th><td>5.0%</td></tr>
+  <tr><th>Share of publications on CDR</th><td>0.8%</td></tr>
   <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-4816-5739">ORCID</a> · <a href="https://openalex.org/A5026240921">OpenAlex</a></td></tr>
 </table>
@@ -43,16 +43,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 4, Cross-cutting CDR 2, BECCS 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 1, DAC 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Energy technology choices shaping the air quality and health effects of a Net-Zero transition](https://openalex.org/W7161582812)<br><small>with Jinyu Shiwang, Alicia Zhao, Aranya Venkatesh, Eladio Knipping, Erin Mayfield, Gokul Iyer and 6 more</small> | Cross-cutting CDR | 0 |
-| 2026 | [A Multi-Model Assessment of the Air Quality and Health Impacts of U.S. Energy Decarbonization](https://openalex.org/W7213462795)<br><small>with Jinyu Shiwang, Alicia Zhao, Aranya Venkatesh, Eladio Knipping, Erin Mayfield, Gokul Iyer and 6 more</small> | Cross-cutting CDR | 0 |
-| 2025 | [Evolving electricity supply and demand to achieve net-zero emissions: Insights from the EMF-37 study](https://doi.org/10.1016/j.egycc.2025.100196)<br><small>Energy and Climate Change · with Robert X. Gao, Charles Rossmann, [Geoffrey J. Blanford](/cdr-researcher-census/researchers/geoffrey-j-blanford-a5000988/), Matteo Muratori, Matthew Binsted, Matthias Fripp and 6 more</small> | DAC | 13 |
-| 2024 | [Carbon management technology pathways for reaching a U.S. Economy-Wide net-Zero emissions goal](https://doi.org/10.1016/j.egycc.2024.100154)<br><small>Energy and Climate Change · with Matthew Binsted, Amogh Prabhu, Carol S. Lenox, Ellie Lochner, Frances Wood, Francisco C. de la Chesnaye and 18 more</small> | DAC | 22 |
-| 2023 | [Net-zero CO2 by 2050 scenarios for the United States in the Energy Modeling Forum 37 study](https://doi.org/10.1016/j.egycc.2023.100104)<br><small>Energy and Climate Change · with Morgan Browning, Allen A. Fawcett, Chioke Harris, Gale Boyd, [Geoffrey J. Blanford](/cdr-researcher-census/researchers/geoffrey-j-blanford-a5000988/), Jae Edmonds and 6 more</small> | DAC | 111 |
-| 2021 | [Impact of carbon dioxide removal technologies on deep decarbonization of the electric power sector](https://doi.org/10.1038/s41467-021-23554-6)<br><small>Nature Communications · with [Geoffrey J. Blanford](/cdr-researcher-census/researchers/geoffrey-j-blanford-a5000988/)</small> | BECCS; DAC | 173 |
+| 2021 | [Impact of carbon dioxide removal technologies on deep decarbonization of the electric power sector](https://doi.org/10.1038/s41467-021-23554-6)<br><small>Nature Communications · with [Geoffrey J. Blanford](/cdr-researcher-census/researchers/geoffrey-j-blanford-a5000988/)</small> | BECCS; DAC | 189 |
 
 ---
 

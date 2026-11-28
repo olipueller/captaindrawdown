@@ -39,7 +39,7 @@ a research boom. Biochar sits at the intersection of soil science,
 agricultural engineering, and pollution control, three fields where
 China's research output already leads. The carbon-removal framing arrived
 on top of an existing agronomic machine.
-[Jianying Shang](/cdr-researcher-census/researchers/jianying-shang-a5052558/)
+Jianying Shang
 at China Agricultural University and
 [Ke Sun](/cdr-researcher-census/researchers/ke-sun-a5066774/) are among
 the most-published names in that machine.

@@ -1,0 +1,54 @@
+---
+title: "Wei Wang"
+description: "Wei Wang, Shaoxing University, China. 163 publications, h-index 30, 2,555 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
+url: "/cdr-researcher-census/researchers/wei-wang-a5100779/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Wei Wang",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/wei-wang-a5100779/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "Shaoxing University"
+  },
+  "sameAs": [
+    "https://orcid.org/0000-0002-7231-6675",
+    "https://openalex.org/A5100779462"
+  ]
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>Shaoxing University</td></tr>
+  <tr><th>Country</th><td>China</td></tr>
+  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>h-index</th><td>30</td></tr>
+  <tr><th>Citations</th><td>2,555</td></tr>
+  <tr><th>Publications</th><td>163</td></tr>
+  <tr><th>Share of publications on CDR</th><td>1.2%</td></tr>
+  <tr><th>Trajectory</th><td>Growing</td></tr>
+  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-7231-6675">ORCID</a> · <a href="https://openalex.org/A5100779462">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 2, Mineralization 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2026 | [Preparation of negative carbon cement soil by corn straw biochar collaborative carbonization technology: Mechanical properties, carbon sequestration evaluation, microscopic mechanism](https://openalex.org/W7165862009)<br><small>with Pengfei Wei, Chenjun Wang, Na Li, Ping Jiang, Xukun Ma, Ying Liu and 1 more</small> | Biochar; Mineralization | 5 |
+| 2026 | [Experimental study on mechanical properties, microscopic mechanisms, and carbon sequestration evaluation of cement soil modified with bamboo biochar](https://openalex.org/W7222941169)<br><small>with Hongxiang Wu, Jiajia Fu, Jiawei Yang, Na Li, Xudong Wang, Erlu Wu</small> | Biochar; Mineralization | 0 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

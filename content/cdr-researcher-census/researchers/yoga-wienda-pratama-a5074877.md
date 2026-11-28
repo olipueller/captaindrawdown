@@ -1,0 +1,59 @@
+---
+title: "Yoga Wienda Pratama"
+description: "Yoga Wienda Pratama, International Institute for Applied Systems Analysis, Austria. 34 publications, h-index 12, 602 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
+url: "/cdr-researcher-census/researchers/yoga-wienda-pratama-a5074877/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Yoga Wienda Pratama",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yoga-wienda-pratama-a5074877/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "International Institute for Applied Systems Analysis"
+  },
+  "sameAs": [
+    "https://orcid.org/0000-0002-7660-4666",
+    "https://openalex.org/A5074877150"
+  ]
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>International Institute for Applied Systems Analysis</td></tr>
+  <tr><th>Country</th><td>Austria</td></tr>
+  <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
+  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>h-index</th><td>12</td></tr>
+  <tr><th>Citations</th><td>602</td></tr>
+  <tr><th>Publications</th><td>34</td></tr>
+  <tr><th>Share of publications on CDR</th><td>20.6%</td></tr>
+  <tr><th>Trajectory</th><td>Growing</td></tr>
+  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-7660-4666">ORCID</a> · <a href="https://openalex.org/A5074877150">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Cross-cutting CDR 5, Biochar 1, Enhanced Weathering 1, DAC 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2026 | [Carbon Dioxide Removal Supply Curves: A Multi-Model Assessment](https://openalex.org/W7164164937)<br><small>with Catrin Harris, [Anne Merfort](/cdr-researcher-census/researchers/anne-merfort-a5022363/), Cindy G. Azuero-Pedraza, [Florian Humpenöder](/cdr-researcher-census/researchers/florian-humpenoder-a5060104/), Hattie Whittaker, [Isabela Schmidt Tagomori](/cdr-researcher-census/researchers/isabela-schmidt-tagomori-a5004479/) and 16 more</small> | Cross-cutting CDR | 2 |
+| 2026 | [Carbon dioxide removal consistent with climate pledges: a multi-model assessment of regional potential](https://openalex.org/W7213337866)<br><small>with Roan Chadsey, Catrin Harris, [Detlef P. van Vuuren](/cdr-researcher-census/researchers/detlef-p-van-vuuren-a5082748/), [Haewon McJeon](/cdr-researcher-census/researchers/haewon-mcjeon-a5062879/), Hattie Whittaker, [Isabela Schmidt Tagomori](/cdr-researcher-census/researchers/isabela-schmidt-tagomori-a5004479/) and 13 more</small> | Biochar; Enhanced Weathering | 2 |
+| 2026 | [Broader CO2 Removal Portfolios Expand What Is Achievable but Cannot Substitute for Strong Emissions Reductions](https://openalex.org/W7213910582)<br><small>preprint · with Di Sheng, [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), [Gregory F. Nemet](/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/), [Jan C. Minx](/cdr-researcher-census/researchers/jan-c-minx-a5060648/), [Jan Steinhauser](/cdr-researcher-census/researchers/jan-steinhauser-a5062853/), [Matthew Gidden](/cdr-researcher-census/researchers/matthew-gidden-a5012881/) and 5 more</small> | Cross-cutting CDR | 0 |
+| 2026 | [Carbon dioxide removal deployment and sustainability assessment in the low emission scenarios for CMIP7](https://openalex.org/W7220995682)<br><small>preprint · with Osamu Nishiura, [Alexander Popp](/cdr-researcher-census/researchers/alexander-popp-a5088947/), [Anne Merfort](/cdr-researcher-census/researchers/anne-merfort-a5022363/), [Candelaria Bergero](/cdr-researcher-census/researchers/candelaria-bergero-a5081360/), Christoph Bertram, Cindy G. Azuero-Pedraza and 42 more</small> | Cross-cutting CDR | 0 |
+| 2025 | [The responsibility of investor-owned carbon majors to contribute to direct air carbon capture and storage investment](https://doi.org/10.1080/14693062.2025.2557230)<br><small>Climate Policy · with Dalia Kellou, Cristian Zúñiga, Firza Riany, [Gaurav Ganti](/cdr-researcher-census/researchers/gaurav-ganti-a5002533/), [Matthew Gidden](/cdr-researcher-census/researchers/matthew-gidden-a5012881/), Richard Heede and 1 more</small> | DAC | 3 |
+| 2024 | [The carbon dioxide removal gap](https://doi.org/10.1038/s41558-024-01984-6)<br><small>Nature Climate Change · with [William F. Lamb](/cdr-researcher-census/researchers/william-f-lamb-a5002742/), [Carter M. Powis](/cdr-researcher-census/researchers/carter-m-powis-a5038337/), [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/), [Gregory F. Nemet](/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/), [Harry Smith](/cdr-researcher-census/researchers/harry-smith-a5074711/), [Jan Steinhauser](/cdr-researcher-census/researchers/jan-steinhauser-a5062853/) and 8 more</small> | Cross-cutting CDR | 161 |
+| 2024 | [Current national proposals are off track to meet carbon dioxide removal needs](https://doi.org/10.1038/s41558-024-01993-5)<br><small>Nature Climate Change · with [William F. Lamb](/cdr-researcher-census/researchers/william-f-lamb-a5002742/), [Carter M. Powis](/cdr-researcher-census/researchers/carter-m-powis-a5038337/), [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/), [Gregory F. Nemet](/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/), [Harry Smith](/cdr-researcher-census/researchers/harry-smith-a5074711/), [Jan Steinhauser](/cdr-researcher-census/researchers/jan-steinhauser-a5062853/) and 8 more</small> | Cross-cutting CDR | 13 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

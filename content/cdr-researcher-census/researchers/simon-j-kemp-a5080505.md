@@ -1,7 +1,7 @@
 ---
 title: "Simon J. Kemp"
-description: "Simon J. Kemp, British Geological Survey, United Kingdom. CDR Researcher Census top lists (2026-11): Enhanced Weathering (worldwide rank 3560 by activity, 87 by citations). 125 publications, h-index 26, 2,234 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Simon J. Kemp, British Geological Survey, United Kingdom. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 3560 by activity, 87 by citations). 125 publications, h-index 26, 2,234 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/simon-j-kemp-a5080505/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>British Geological Survey</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 3560 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 87 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 3560 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 87 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>26</td></tr>
   <tr><th>Citations</th><td>2,234</td></tr>
@@ -43,13 +43,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 2, Cross-cutting CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2022 | [Clay hydroxyl isotopes show an enhanced hydrologic cycle during the Paleocene-Eocene Thermal Maximum](https://doi.org/10.1038/s41467-022-35545-2)<br><small>Nature Communications · with Gregory Walters, David T. Johnston, Jordon Hemingway, David A Hodell</small> | Cross-cutting CDR | 23 |
+| 2022 | [Detection and quantification of low levels of carbonate mineral species using thermogravimetric-mass spectrometry to validate CO2 drawdown via enhanced rock weathering](https://doi.org/10.1016/j.apgeochem.2022.105465)<br><small>Applied Geochemistry · with [Amy L. Lewis](/cdr-researcher-census/researchers/amy-l-lewis-a5050000/), Jeremy Rushton</small> | Enhanced Weathering | 52 |
 | 2022 | [Detection and Quantification of Low Levels of Carbonate Mineral Species Using Thermogravimetric-Mass Spectrometry to Validate Co2 Drawdown Via Enhanced Rock Weathering](https://doi.org/10.2139/ssrn.4064430)<br><small>SSRN Electronic Journal · with [Amy L. Lewis](/cdr-researcher-census/researchers/amy-l-lewis-a5050000/), Jeremy Rushton</small> | Enhanced Weathering | 2 |
-| 2021 | [Effects of mineralogy, chemistry and physical properties of basalts on carbon capture potential and plant-nutrient element release via enhanced weathering](https://doi.org/10.1016/j.apgeochem.2021.105023)<br><small>Applied Geochemistry · with [Amy L. Lewis](/cdr-researcher-census/researchers/amy-l-lewis-a5050000/), [Binoy Sarkar](/cdr-researcher-census/researchers/binoy-sarkar-a5083577/), [Evan H. DeLucia](/cdr-researcher-census/researchers/evan-h-delucia-a5044416/), [I. B. Kantola](/cdr-researcher-census/researchers/i-b-kantola-a5084112/), [Jonathan R. Leake](/cdr-researcher-census/researchers/jonathan-r-leake-a5082439/), [Kalu Davies](/cdr-researcher-census/researchers/kalu-davies-a5004833/) and 9 more</small> | Enhanced Weathering | 193 |
+| 2021 | [Effects of mineralogy, chemistry and physical properties of basalts on carbon capture potential and plant-nutrient element release via enhanced weathering](https://doi.org/10.1016/j.apgeochem.2021.105023)<br><small>Applied Geochemistry · with [Amy L. Lewis](/cdr-researcher-census/researchers/amy-l-lewis-a5050000/), [Binoy Sarkar](/cdr-researcher-census/researchers/binoy-sarkar-a5083577/), [Evan H. DeLucia](/cdr-researcher-census/researchers/evan-h-delucia-a5044416/), [I. B. Kantola](/cdr-researcher-census/researchers/i-b-kantola-a5084112/), [Jonathan R. Leake](/cdr-researcher-census/researchers/jonathan-r-leake-a5082439/), [Kalu Davies](/cdr-researcher-census/researchers/kalu-davies-a5004833/) and 10 more</small> | Enhanced Weathering | 219 |
 
 ---
 

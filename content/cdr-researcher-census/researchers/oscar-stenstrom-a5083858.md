@@ -1,7 +1,7 @@
 ---
 title: "Oscar Stenström"
-description: "Oscar Stenström, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-11): BECCS (worldwide rank 66 by activity, 1274 by citations; Europe rank 46 by activity, 550 by citations). 10 publications, h-index 2, 26 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Oscar Stenström, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 66 by activity, 1274 by citations; Europe rank 46 by activity, 550 by citations). 10 publications, h-index 2, 26 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/oscar-stenstrom-a5083858/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,12 +29,12 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Chalmers University of Technology</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 66 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 1274 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 46 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 550 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 66 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 1274 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 46 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 550 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>2</td></tr>
   <tr><th>Citations</th><td>26</td></tr>
   <tr><th>Publications</th><td>10</td></tr>
-  <tr><th>Share of publications on CDR</th><td>40.0%</td></tr>
+  <tr><th>Share of publications on CDR</th><td>50.0%</td></tr>
   <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0009-0005-6197-6028">ORCID</a> · <a href="https://openalex.org/A5083858474">OpenAlex</a></td></tr>
 </table>
@@ -48,9 +48,9 @@ robots: "index, follow"
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Regretting carbon capture from bioenergy – A case study](https://openalex.org/W7160055675)<br><small>with [Magnus Rydén](/cdr-researcher-census/researchers/magnus-ryden-a5041687/)</small> | BECCS | 0 |
+| 2025 | [A million scenarios to identify conditions for robust bioenergy carbon capture in Sweden](https://doi.org/10.1016/j.ijggc.2025.104411)<br><small>International journal of greenhouse gas control · with Tharun Roshan Kumar, [Magnus Rydén](/cdr-researcher-census/researchers/magnus-ryden-a5041687/)</small> | BECCS | 6 |
 | 2025 | [Decision making beyond models of bioenergy with carbon capture and storage](https://openalex.org/W7205151119) | BECCS | 0 |
-| 2024 | [A robust investment decision to deploy bioenergy carbon capture and storage—exploring the case of Stockholm Exergi](https://doi.org/10.3389/fenrg.2023.1250537)<br><small>Frontiers in Energy Research · with Dilip Khatiwada, Fabian Levihn, Will Usher, [Magnus Rydén](/cdr-researcher-census/researchers/magnus-ryden-a5041687/)</small> | BECCS | 17 |
-| 2024 | [A Million Scenarios to Identify Conditions for Robust Bioenergy Carbon Capture in Sweden](https://doi.org/10.2139/ssrn.5070709)<br><small>SSRN Electronic Journal (preprint) · with Tharun Roshan Kumar, [Magnus Rydén](/cdr-researcher-census/researchers/magnus-ryden-a5041687/)</small> | BECCS | 0 |
+| 2024 | [A robust investment decision to deploy bioenergy carbon capture and storage—exploring the case of Stockholm Exergi](https://doi.org/10.3389/fenrg.2023.1250537)<br><small>Frontiers in Energy Research · with Dilip Khatiwada, Fabian Levihn, Will Usher, [Magnus Rydén](/cdr-researcher-census/researchers/magnus-ryden-a5041687/)</small> | BECCS | 19 |
 
 ---
 

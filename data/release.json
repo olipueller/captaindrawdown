@@ -1,6 +1,6 @@
 {
-  "version": "2026-11.5",
-  "as_of": "2026-11-16",
+  "version": "2026-11.6",
+  "as_of": "2026-11-28",
   "headline": {
     "companies": {
       "published": 1062,
@@ -32,13 +32,13 @@
       }
     },
     "researchers": {
-      "total": 57175,
-      "calibrated_estimate": 53199,
-      "with_country": 51798,
-      "countries": 161,
-      "institutions": 10017,
-      "papers_total": 16488,
-      "europe": 11191
+      "total": 25050,
+      "calibrated_estimate": 23617,
+      "with_country": 22452,
+      "countries": 126,
+      "institutions": 5286,
+      "papers_total": 8755,
+      "europe": 5843
     },
     "shops": {
       "count": 14

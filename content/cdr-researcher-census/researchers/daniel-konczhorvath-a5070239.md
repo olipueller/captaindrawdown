@@ -1,0 +1,50 @@
+---
+title: "Dániel Koncz‐Horváth"
+description: "Dániel Koncz‐Horváth, University of Miskolc, Hungary. 53 publications, h-index 10, 434 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
+url: "/cdr-researcher-census/researchers/daniel-konczhorvath-a5070239/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "D\u00e1niel Koncz\u2010Horv\u00e1th",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/daniel-konczhorvath-a5070239/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "University of Miskolc"
+  },
+  "sameAs": "https://openalex.org/A5070239812"
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>University of Miskolc</td></tr>
+  <tr><th>Country</th><td>Hungary</td></tr>
+  <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>h-index</th><td>10</td></tr>
+  <tr><th>Citations</th><td>434</td></tr>
+  <tr><th>Publications</th><td>53</td></tr>
+  <tr><th>Share of publications on CDR</th><td>1.9%</td></tr>
+  <tr><th>Trajectory</th><td>Stable</td></tr>
+  <tr><th>Profiles</th><td><a href="https://openalex.org/A5070239812">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 1, Mineralization 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2022 | [Synthesis and characterization of calcium oxide nanoparticles for CO2 capture](https://openalex.org/W4283750132)<br><small>with [Ei Ei Khine](/cdr-researcher-census/researchers/ei-ei-khine-a5049594/), [Ferenc Kristály](/cdr-researcher-census/researchers/ferenc-kristaly-a5058387/), [George Kaptay](/cdr-researcher-census/researchers/george-kaptay-a5018644/), [Gábor Karacs](/cdr-researcher-census/researchers/gabor-karacs-a5007663/), [Péter Baumli](/cdr-researcher-census/researchers/peter-baumli-a5035099/)</small> | DAC; Mineralization | 113 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

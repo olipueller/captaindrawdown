@@ -1,7 +1,7 @@
 ---
 title: "Magnus Rydén"
-description: "Magnus Rydén, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-11): BECCS (worldwide rank 95 by activity, 1003 by citations). 147 publications, h-index 46, 6,394 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Magnus Rydén, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 95 by activity, 1003 by citations). 147 publications, h-index 46, 6,394 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/magnus-ryden-a5041687/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,13 +29,13 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Chalmers University of Technology</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 95 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 1003 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 95 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 1003 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>46</td></tr>
   <tr><th>Citations</th><td>6,394</td></tr>
   <tr><th>Publications</th><td>147</td></tr>
-  <tr><th>Share of publications on CDR</th><td>2.7%</td></tr>
-  <tr><th>Trajectory</th><td>Declining</td></tr>
+  <tr><th>Share of publications on CDR</th><td>4.1%</td></tr>
+  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-7348-761X">ORCID</a> · <a href="https://openalex.org/A5041687423">OpenAlex</a></td></tr>
 </table>
 
@@ -43,14 +43,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 5. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Regretting carbon capture from bioenergy – A case study](https://openalex.org/W7160055675)<br><small>with [Oscar Stenström](/cdr-researcher-census/researchers/oscar-stenstrom-a5083858/)</small> | BECCS | 0 |
-| 2024 | [A robust investment decision to deploy bioenergy carbon capture and storage—exploring the case of Stockholm Exergi](https://doi.org/10.3389/fenrg.2023.1250537)<br><small>Frontiers in Energy Research · with [Oscar Stenström](/cdr-researcher-census/researchers/oscar-stenstrom-a5083858/), Dilip Khatiwada, Fabian Levihn, Will Usher</small> | BECCS | 17 |
-| 2024 | [A Million Scenarios to Identify Conditions for Robust Bioenergy Carbon Capture in Sweden](https://doi.org/10.2139/ssrn.5070709)<br><small>SSRN Electronic Journal (preprint) · with [Oscar Stenström](/cdr-researcher-census/researchers/oscar-stenstrom-a5083858/), Tharun Roshan Kumar</small> | BECCS | 0 |
+| 2025 | [A million scenarios to identify conditions for robust bioenergy carbon capture in Sweden](https://doi.org/10.1016/j.ijggc.2025.104411)<br><small>International journal of greenhouse gas control · with [Oscar Stenström](/cdr-researcher-census/researchers/oscar-stenstrom-a5083858/), Tharun Roshan Kumar</small> | BECCS | 6 |
+| 2024 | [A robust investment decision to deploy bioenergy carbon capture and storage—exploring the case of Stockholm Exergi](https://doi.org/10.3389/fenrg.2023.1250537)<br><small>Frontiers in Energy Research · with [Oscar Stenström](/cdr-researcher-census/researchers/oscar-stenstrom-a5083858/), Dilip Khatiwada, Fabian Levihn, Will Usher</small> | BECCS | 19 |
 | 2023 | [An improved method for feeding ash model compounds to a bubbling fluidized bed – CLC experiments with ilmenite, methane, and K<sub>2</sub>CO<sub>3</sub>](https://doi.org/10.1002/ghg.2218)<br><small>Greenhouse Gases Science and Technology · with Felicia Störner, Henrik Leion, Pavleta Knutsson, Tobias Mattisson</small> | BECCS | 9 |
+| 2022 | [Process Analysis of Chemical Looping Gasification of Biomass for Fischer–Tropsch Crude Production with Net-Negative CO2 Emissions: Part 1](https://openalex.org/W4281899188)<br><small>with Tharun Roshan Kumar, Tobias Mattisson, Viktor Stenberg</small> | BECCS | 50 |
 
 ---
 

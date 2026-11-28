@@ -1,0 +1,51 @@
+---
+title: "Kyle Shank"
+description: "Kyle Shank, The Ohio State University, United States. 23 publications, h-index 8, 356 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
+url: "/cdr-researcher-census/researchers/kyle-shank-a5011944/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Kyle Shank",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/kyle-shank-a5011944/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "The Ohio State University"
+  },
+  "sameAs": "https://openalex.org/A5011944854"
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>The Ohio State University</td></tr>
+  <tr><th>Country</th><td>United States</td></tr>
+  <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
+  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>h-index</th><td>8</td></tr>
+  <tr><th>Citations</th><td>356</td></tr>
+  <tr><th>Publications</th><td>23</td></tr>
+  <tr><th>Share of publications on CDR</th><td>8.7%</td></tr>
+  <tr><th>Trajectory</th><td>Growing</td></tr>
+  <tr><th>Profiles</th><td><a href="https://openalex.org/A5011944854">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 2, Mineralization 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2026 | [Looping-accelerated CO 2 mineralization for cost-competitive cementitious materials and hydrogen](https://openalex.org/W7130394168)<br><small>with Ahmad Kermani, Hefei Xu, Jiangzhou Qin, [Shang Zhai](/cdr-researcher-census/researchers/shang-zhai-a5032503/), Yunming Xu</small> | DAC; Mineralization | 6 |
+| 2026 | [Large scale valorization of steel slag combined with membrane-based direct air capture for carbon mineralization: a techno-economic evaluation](https://openalex.org/W7151915850)<br><small>with Vitor Gama, Fernando V. Lima, Madison Morgan, Owen Gerdes, Savannah Sakhai, [Shang Zhai](/cdr-researcher-census/researchers/shang-zhai-a5032503/) and 1 more</small> | DAC; Mineralization | 1 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

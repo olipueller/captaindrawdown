@@ -1,0 +1,58 @@
+---
+title: "C. A. Miller"
+description: "C. A. Miller, Universiteit Utrecht, Netherlands. 64 publications, h-index 10, 913 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
+url: "/cdr-researcher-census/researchers/c-a-miller-a5011327/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "C. A. Miller",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/c-a-miller-a5011327/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "Universiteit Utrecht"
+  },
+  "sameAs": [
+    "https://orcid.org/0000-0002-0049-9361",
+    "https://openalex.org/A5011327724"
+  ]
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>Universiteit Utrecht</td></tr>
+  <tr><th>Country</th><td>Netherlands</td></tr>
+  <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>h-index</th><td>10</td></tr>
+  <tr><th>Citations</th><td>913</td></tr>
+  <tr><th>Publications</th><td>64</td></tr>
+  <tr><th>Share of publications on CDR</th><td>9.4%</td></tr>
+  <tr><th>Trajectory</th><td>Growing</td></tr>
+  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-0049-9361">ORCID</a> · <a href="https://openalex.org/A5011327724">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2026 | [Alkaline mineral dissolution can impair embryonic development in the Pacific oyster ( <i>Magallana gigas</i> ), raising caution for ocean alkalinity enhancement](https://doi.org/10.1093/icesjms/fsag011)<br><small>ICES Journal of Marine Science · with [Fabrice Pernet](/cdr-researcher-census/researchers/fabrice-pernet-a5076989/), Frédéric Gazeau, Hugo Koechlin, Luna Ducoulombier</small> | Ocean CDR | 5 |
+| 2026 | [Alkaline mineral dissolution can impair embryonic development in the Pacific oyster (Magallana gigas), raising caution for ocean alkalinity enhancement](https://openalex.org/W7149234278)<br><small>with [Fabrice Pernet](/cdr-researcher-census/researchers/fabrice-pernet-a5076989/), Frédéric Gazeau, Geochemistry, Hugo Koechlin, Luna Ducoulombier, Research Programme in Earth Sciences Utrecht (DES / IVAU) and 2 more</small> | Ocean CDR | 0 |
+| 2026 | [Quantifying farmed kelp atmospheric CO 2 uptake and release through localized air-sea flux measurements in the Northern Gulf of Alaska](https://openalex.org/W7161581504)<br><small>with Amanda L. Kelley, Jonah Jossart, Josianne Haag</small> | Ocean CDR | 0 |
+| 2026 | [Effectiveness of olivine dissolution in beach simulations for ocean alkalinity enhancement – insights from flow-through experiments](https://openalex.org/W7164188186)<br><small>with [Sonja Geilert](/cdr-researcher-census/researchers/sonja-geilert-a5043903/), Andre Baldermann, [Fabrice Pernet](/cdr-researcher-census/researchers/fabrice-pernet-a5076989/), Jessica Volz, Lucille Hoogerdijk, Mariëtte Wolthers and 1 more</small> | Ocean CDR | 0 |
+| 2025 | [The alkalinity generation potential of olivine and oyster shell for laboratory experiments: testing the effects of ocean alkalinity enhancement](https://doi.org/10.1088/2515-7620/adf0cd)<br><small>Environmental Research Communications · with [Fabrice Pernet](/cdr-researcher-census/researchers/fabrice-pernet-a5076989/)</small> | Ocean CDR | 5 |
+| 2025 | [Keeping tabs on ocean alkalinity enhancement: effects of olivine dissolution on the embryonic and larval development of the Pacific oyster Magallana gigas](https://doi.org/10.5194/oos2025-477)<br><small>preprint · with Frédéric Gazeau, Hugo Koechlin, Luna Ducoulombier, [Fabrice Pernet](/cdr-researcher-census/researchers/fabrice-pernet-a5076989/)</small> | Ocean CDR | 0 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

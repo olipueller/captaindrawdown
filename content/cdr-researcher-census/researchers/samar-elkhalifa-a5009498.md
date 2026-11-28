@@ -1,7 +1,7 @@
 ---
 title: "Samar Elkhalifa"
-description: "Samar Elkhalifa, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-11): BECCS (worldwide rank 3879 by activity, 47 by citations). 13 publications, h-index 10, 974 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Samar Elkhalifa, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 3879 by activity, 47 by citations). 13 publications, h-index 10, 974 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/samar-elkhalifa-a5009498/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Hamad bin Khalifa University</td></tr>
   <tr><th>Country</th><td>Qatar</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 3879 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 47 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 3879 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 47 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>10</td></tr>
   <tr><th>Citations</th><td>974</td></tr>
@@ -47,7 +47,7 @@ robots: "index, follow"
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2021 | [A comprehensive review of biomass based thermochemical conversion technologies integrated with CO2 capture and utilisation within BECCS networks](https://doi.org/10.1016/j.resconrec.2021.105734)<br><small>Resources Conservation and Recycling · with [Muhammad Shahbaz](/cdr-researcher-census/researchers/muhammad-shahbaz-a5015276/), [Ahmed AlNouss](/cdr-researcher-census/researchers/ahmed-alnouss-a5082948/), [Gordon McKay](/cdr-researcher-census/researchers/gordon-mckay-a5022819/), [Hamish R. Mackey](/cdr-researcher-census/researchers/hamish-r-mackey-a5032149/), [Ikhlas Ghiat](/cdr-researcher-census/researchers/ikhlas-ghiat-a5037973/), [Tareq Al‐Ansari](/cdr-researcher-census/researchers/tareq-alansari-a5086098/)</small> | BECCS | 309 |
+| 2021 | [A comprehensive review of biomass based thermochemical conversion technologies integrated with CO2 capture and utilisation within BECCS networks](https://doi.org/10.1016/j.resconrec.2021.105734)<br><small>Resources Conservation and Recycling · with [Muhammad Shahbaz](/cdr-researcher-census/researchers/muhammad-shahbaz-a5015276/), [Ahmed AlNouss](/cdr-researcher-census/researchers/ahmed-alnouss-a5082948/), [Gordon McKay](/cdr-researcher-census/researchers/gordon-mckay-a5022819/), [Hamish R. Mackey](/cdr-researcher-census/researchers/hamish-r-mackey-a5032149/), [Ikhlas Ghiat](/cdr-researcher-census/researchers/ikhlas-ghiat-a5037973/), [Tareq Al‐Ansari](/cdr-researcher-census/researchers/tareq-alansari-a5086098/)</small> | BECCS | 338 |
 
 ---
 

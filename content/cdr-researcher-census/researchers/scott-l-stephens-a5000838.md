@@ -1,0 +1,50 @@
+---
+title: "Scott L. Stephens"
+description: "Scott L. Stephens, University of California, Berkeley, United States. 367 publications, h-index 82, 28,695 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:43+00:00
+url: "/cdr-researcher-census/researchers/scott-l-stephens-a5000838/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Scott L. Stephens",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/scott-l-stephens-a5000838/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "University of California, Berkeley"
+  },
+  "sameAs": "https://openalex.org/A5000838828"
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>University of California, Berkeley</td></tr>
+  <tr><th>Country</th><td>United States</td></tr>
+  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Career stage</th><td>Eminent</td></tr>
+  <tr><th>h-index</th><td>82</td></tr>
+  <tr><th>Citations</th><td>28,695</td></tr>
+  <tr><th>Publications</th><td>367</td></tr>
+  <tr><th>Share of publications on CDR</th><td>0.5%</td></tr>
+  <tr><th>Trajectory</th><td>Stable</td></tr>
+  <tr><th>Profiles</th><td><a href="https://openalex.org/A5000838828">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2021 | [How biochar works, and when it doesn't: A review of mechanisms controlling soil and plant responses to biochar](https://openalex.org/W3185137361)<br><small>with [Alice Budai](/cdr-researcher-census/researchers/alice-budai-a5036047/), [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Ellen R. Gräber](/cdr-researcher-census/researchers/ellen-r-graber-a5008172/), [James Anthony Ippolito](/cdr-researcher-census/researchers/james-anthony-ippolito-a5048558/), [Jessica G. Shepherd](/cdr-researcher-census/researchers/jessica-g-shepherd-a5039483/), [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/) and 10 more</small> | Biochar | 1,326 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

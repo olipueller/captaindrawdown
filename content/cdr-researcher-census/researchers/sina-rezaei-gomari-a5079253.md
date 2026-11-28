@@ -1,0 +1,58 @@
+---
+title: "Sina Rezaei Gomari"
+description: "Sina Rezaei Gomari, Teesside University, United Kingdom. 131 publications, h-index 25, 2,224 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
+url: "/cdr-researcher-census/researchers/sina-rezaei-gomari-a5079253/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sina Rezaei Gomari",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/sina-rezaei-gomari-a5079253/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "Teesside University"
+  },
+  "sameAs": [
+    "https://orcid.org/0000-0001-7317-0690",
+    "https://openalex.org/A5079253810"
+  ]
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>Teesside University</td></tr>
+  <tr><th>Country</th><td>United Kingdom</td></tr>
+  <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>h-index</th><td>25</td></tr>
+  <tr><th>Citations</th><td>2,224</td></tr>
+  <tr><th>Publications</th><td>131</td></tr>
+  <tr><th>Share of publications on CDR</th><td>4.6%</td></tr>
+  <tr><th>Trajectory</th><td>Declining</td></tr>
+  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-7317-0690">ORCID</a> · <a href="https://openalex.org/A5079253810">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 5, Enhanced Weathering 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2026 | [Experimental Evaluation of Three Clay Minerals for CO2 Mineralisation:New Pathways for Carbon Sequestration](https://openalex.org/W7163811678)<br><small>with [Mardin Abdalqadir](/cdr-researcher-census/researchers/mardin-abdalqadir-a5034890/), Mardin; id_orcid 0000-0003-1287-3549 Abdalqadir, [David Hughes](/cdr-researcher-census/researchers/david-hughes-a5060863/)</small> | Mineralization | 0 |
+| 2024 | [A state of the art of review on factors affecting the enhanced weathering in agricultural soil: strategies for carbon sequestration and climate mitigation](https://doi.org/10.1007/s11356-024-32498-5)<br><small>Environmental Science and Pollution Research · with [Mardin Abdalqadir](/cdr-researcher-census/researchers/mardin-abdalqadir-a5034890/), [David Hughes](/cdr-researcher-census/researchers/david-hughes-a5060863/), Ubaid Rafiq</small> | Enhanced Weathering | 53 |
+| 2024 | [Feasibility Study of Using Redcar Mudstone Formation in the UK for Mineral Carbonation and Enhanced Weathering](https://doi.org/10.3997/2214-4609.2024101051)<br><small>with [Mardin Abdalqadir](/cdr-researcher-census/researchers/mardin-abdalqadir-a5034890/), [David Hughes](/cdr-researcher-census/researchers/david-hughes-a5060863/)</small> | Enhanced Weathering; Mineralization | 0 |
+| 2023 | [Exploring the potential of steel slag waste for carbon sequestration through mineral carbonation: A comparative study of blast-furnace slag and ladle slag](https://doi.org/10.1016/j.jenvman.2023.119835)<br><small>Journal of Environmental Management · with [Kamal Elyasi Gomari](/cdr-researcher-census/researchers/kamal-elyasi-gomari-a5037854/), [David Hughes](/cdr-researcher-census/researchers/david-hughes-a5060863/), [Tariq Ahmed](/cdr-researcher-census/researchers/tariq-ahmed-a5059615/)</small> | Mineralization | 85 |
+| 2023 | [Process-based life cycle assessment of waste clay for mineral carbonation and enhanced weathering: A case study for northeast England, UK](https://doi.org/10.1016/j.jclepro.2023.138914)<br><small>Journal of Cleaner Production · with [Mardin Abdalqadir](/cdr-researcher-census/researchers/mardin-abdalqadir-a5034890/), Ahmed Sidiq, [David Hughes](/cdr-researcher-census/researchers/david-hughes-a5060863/), Feysal Shifa</small> | Enhanced Weathering; Mineralization | 16 |
+| 2023 | [Steel slag wastes to fight the climate change](https://openalex.org/W4387609050)<br><small>with [David Hughes](/cdr-researcher-census/researchers/david-hughes-a5060863/), [Kamal Elyasi Gomari](/cdr-researcher-census/researchers/kamal-elyasi-gomari-a5037854/)</small> | Mineralization | 0 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

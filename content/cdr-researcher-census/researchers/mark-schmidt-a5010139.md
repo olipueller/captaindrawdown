@@ -1,7 +1,7 @@
 ---
 title: "Mark Schmidt"
-description: "Mark Schmidt, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-11): Enhanced Weathering (worldwide rank 327 by activity, 55 by citations; Europe rank 158 by activity, 41 by citations). 381 publications, h-index 46, 5,734 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Mark Schmidt, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 327 by activity, 55 by citations; Europe rank 158 by activity, 41 by citations). 381 publications, h-index 46, 5,734 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/mark-schmidt-a5010139/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -28,14 +28,14 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>GEOMAR Helmholtz Centre for Ocean Research Kiel</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
-  <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 327 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 55 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 158 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 41 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11)</td></tr>
+  <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 327 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 55 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 158 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 41 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>46</td></tr>
   <tr><th>Citations</th><td>5,734</td></tr>
   <tr><th>Publications</th><td>381</td></tr>
-  <tr><th>Share of publications on CDR</th><td>1.3%</td></tr>
-  <tr><th>Trajectory</th><td>Declining</td></tr>
+  <tr><th>Share of publications on CDR</th><td>1.0%</td></tr>
+  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-4298-9617">ORCID</a> · <a href="https://openalex.org/A5010139488">OpenAlex</a></td></tr>
 </table>
 
@@ -43,15 +43,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 5, Ocean CDR 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Calcite is an efficient and low-cost material to enhance benthic weathering in shelf sediments of the Baltic Sea](https://doi.org/10.1038/s43247-025-02079-6)<br><small>Communications Earth & Environment · with [Michael Fuhr](/cdr-researcher-census/researchers/michael-fuhr-a5072752/), [Andrew W. Dale](/cdr-researcher-census/researchers/andrew-w-dale-a5042262/), Björn Buchholz, Habeeb Thanveer Kalapurakkal, [Klaus Wallmann](/cdr-researcher-census/researchers/klaus-wallmann-a5062527/), Mirjam Perner and 5 more</small> | Enhanced Weathering; Ocean CDR | 17 |
-| 2024 | [Alkaline mineral addition to anoxic to hypoxic Baltic Sea sediments as a potentially efficient CO2-removal technique](https://doi.org/10.3389/fclim.2024.1338556)<br><small>Frontiers in Climate · with [Michael Fuhr](/cdr-researcher-census/researchers/michael-fuhr-a5072752/), [Andrew W. Dale](/cdr-researcher-census/researchers/andrew-w-dale-a5042262/), Christian Deusner, Habeeb Thanveer Kalapurakkal, J. Kowalski, [Klaus Wallmann](/cdr-researcher-census/researchers/klaus-wallmann-a5062527/) and 3 more</small> | Enhanced Weathering; Ocean CDR | 26 |
-| 2023 | [Disentangling artificial and natural benthic weathering in organic rich Baltic Sea sediments](https://doi.org/10.3389/fclim.2023.1245580)<br><small>Frontiers in Climate · with [Michael Fuhr](/cdr-researcher-census/researchers/michael-fuhr-a5072752/), [Andrew W. Dale](/cdr-researcher-census/researchers/andrew-w-dale-a5042262/), Habeeb Thanveer Kalapurakkal, Isabel Diercks, [Klaus Wallmann](/cdr-researcher-census/researchers/klaus-wallmann-a5062527/), Mirjam Perner and 3 more</small> | Enhanced Weathering; Ocean CDR | 26 |
-| 2023 | [Benthic dunite and calcite weathering as a method for ocean alkalinity enhancement](http://dx.doi.org/10.5194/egusphere-egu23-6292)<br><small>preprint · with [Michael Fuhr](/cdr-researcher-census/researchers/michael-fuhr-a5072752/), Andy W. Dale, Habeeb Thanveer Kalapurakkal, Isabel Diercks, [Klaus Wallmann](/cdr-researcher-census/researchers/klaus-wallmann-a5062527/), [Sonja Geilert](/cdr-researcher-census/researchers/sonja-geilert-a5043903/)</small> | Enhanced Weathering; Ocean CDR | 0 |
-| 2022 | [Kinetics of Olivine Weathering in Seawater: An Experimental Study](https://doi.org/10.3389/fclim.2022.831587)<br><small>Frontiers in Climate · with [Michael Fuhr](/cdr-researcher-census/researchers/michael-fuhr-a5072752/), Brendan Ledwig, Christoph Vogt, [Sonja Geilert](/cdr-researcher-census/researchers/sonja-geilert-a5043903/), Volker Liebetrau, [Klaus Wallmann](/cdr-researcher-census/researchers/klaus-wallmann-a5062527/)</small> | Enhanced Weathering | 178 |
+| 2025 | [Calcite is an efficient and low-cost material to enhance benthic weathering in shelf sediments of the Baltic Sea](https://doi.org/10.1038/s43247-025-02079-6)<br><small>Communications Earth & Environment · with [Michael Fuhr](/cdr-researcher-census/researchers/michael-fuhr-a5072752/), [Andrew W. Dale](/cdr-researcher-census/researchers/andrew-w-dale-a5042262/), Björn Buchholz, Habeeb Thanveer Kalapurakkal, [Klaus Wallmann](/cdr-researcher-census/researchers/klaus-wallmann-a5062527/), [Mirjam Perner](/cdr-researcher-census/researchers/mirjam-perner-a5015166/) and 5 more</small> | Ocean CDR | 19 |
+| 2024 | [Alkaline mineral addition to anoxic to hypoxic Baltic Sea sediments as a potentially efficient CO2-removal technique](https://doi.org/10.3389/fclim.2024.1338556)<br><small>Frontiers in Climate · with [Michael Fuhr](/cdr-researcher-census/researchers/michael-fuhr-a5072752/), [Andrew W. Dale](/cdr-researcher-census/researchers/andrew-w-dale-a5042262/), Christian Deusner, Habeeb Thanveer Kalapurakkal, J. Kowalski, [Klaus Wallmann](/cdr-researcher-census/researchers/klaus-wallmann-a5062527/) and 3 more</small> | Ocean CDR | 31 |
+| 2023 | [Disentangling artificial and natural benthic weathering in organic rich Baltic Sea sediments](https://doi.org/10.3389/fclim.2023.1245580)<br><small>Frontiers in Climate · with [Michael Fuhr](/cdr-researcher-census/researchers/michael-fuhr-a5072752/), [Andrew W. Dale](/cdr-researcher-census/researchers/andrew-w-dale-a5042262/), Habeeb Thanveer Kalapurakkal, Isabel Diercks, [Klaus Wallmann](/cdr-researcher-census/researchers/klaus-wallmann-a5062527/), [Mirjam Perner](/cdr-researcher-census/researchers/mirjam-perner-a5015166/) and 3 more</small> | Ocean CDR | 26 |
+| 2022 | [Kinetics of Olivine Weathering in Seawater: An Experimental Study](https://doi.org/10.3389/fclim.2022.831587)<br><small>Frontiers in Climate · with [Michael Fuhr](/cdr-researcher-census/researchers/michael-fuhr-a5072752/), [Brendan Ledwig](/cdr-researcher-census/researchers/brendan-ledwig-a5083366/), [Christoph Vogt](/cdr-researcher-census/researchers/christoph-vogt-a5083142/), [Sonja Geilert](/cdr-researcher-census/researchers/sonja-geilert-a5043903/), [Volker Liebetrau](/cdr-researcher-census/researchers/volker-liebetrau-a5059734/), [Klaus Wallmann](/cdr-researcher-census/researchers/klaus-wallmann-a5062527/)</small> | Ocean CDR | 184 |
 
 ---
 

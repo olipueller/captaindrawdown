@@ -1,7 +1,7 @@
 ---
 title: "Emily Pidgeon"
-description: "Emily Pidgeon, Conservation International, United States. CDR Researcher Census top lists (2026-11): Ocean CDR (worldwide rank 1213 by activity, 57 by citations). 34 publications, h-index 15, 4,158 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Emily Pidgeon, Conservation International, United States. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 1213 by activity, 57 by citations). 34 publications, h-index 15, 4,158 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/emily-pidgeon-a5090618/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,7 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Conservation International</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 1213 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 57 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 1213 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 57 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>15</td></tr>
   <tr><th>Citations</th><td>4,158</td></tr>
@@ -44,8 +44,8 @@ robots: "index, follow"
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2024 | [Carbon removal and climate change mitigation by seaweed farming: A state of knowledge review](https://doi.org/10.1016/j.scitotenv.2024.170525)<br><small>The Science of The Total Environment · with [Albert Pessarrodona](/cdr-researcher-census/researchers/albert-pessarrodona-a5008690/), [Jennifer Howard](/cdr-researcher-census/researchers/jennifer-howard-a5029102/), [Thomas Wernberg](/cdr-researcher-census/researchers/thomas-wernberg-a5026692/), [Karen Filbee‐Dexter](/cdr-researcher-census/researchers/karen-filbeedexter-a5008910/)</small> | Ocean CDR | 97 |
-| 2023 | [Carbon sequestration and climate change mitigation using macroalgae: a state of knowledge review](https://doi.org/10.1111/brv.12990)<br><small>Biological reviews/Biological reviews of the Cambridge Philosophical Society · with [Albert Pessarrodona](/cdr-researcher-census/researchers/albert-pessarrodona-a5008690/), [Jennifer Howard](/cdr-researcher-census/researchers/jennifer-howard-a5029102/), [Luka Seamus Wright](/cdr-researcher-census/researchers/luka-seamus-wright-a5006758/), [Mathew A. Vanderklift](/cdr-researcher-census/researchers/mathew-a-vanderklift-a5109633/), [Rita Melo Franco-Santos](/cdr-researcher-census/researchers/rita-melo-franco-santos-a5036415/), [Thomas Wernberg](/cdr-researcher-census/researchers/thomas-wernberg-a5026692/) and 1 more</small> | Ocean CDR | 200 |
+| 2024 | [Carbon removal and climate change mitigation by seaweed farming: A state of knowledge review](https://doi.org/10.1016/j.scitotenv.2024.170525)<br><small>The Science of The Total Environment · with [Albert Pessarrodona](/cdr-researcher-census/researchers/albert-pessarrodona-a5008690/), [Jennifer Howard](/cdr-researcher-census/researchers/jennifer-howard-a5029102/), [Thomas Wernberg](/cdr-researcher-census/researchers/thomas-wernberg-a5026692/), [Karen Filbee‐Dexter](/cdr-researcher-census/researchers/karen-filbeedexter-a5008910/)</small> | Ocean CDR | 110 |
+| 2023 | [Carbon sequestration and climate change mitigation using macroalgae: a state of knowledge review](https://doi.org/10.1111/brv.12990)<br><small>Biological reviews/Biological reviews of the Cambridge Philosophical Society · with [Albert Pessarrodona](/cdr-researcher-census/researchers/albert-pessarrodona-a5008690/), [Jennifer Howard](/cdr-researcher-census/researchers/jennifer-howard-a5029102/), [Luka Seamus Wright](/cdr-researcher-census/researchers/luka-seamus-wright-a5006758/), [Mathew A. Vanderklift](/cdr-researcher-census/researchers/mathew-a-vanderklift-a5109633/), [Rita Melo Franco-Santos](/cdr-researcher-census/researchers/rita-melo-franco-santos-a5036415/), [Thomas Wernberg](/cdr-researcher-census/researchers/thomas-wernberg-a5026692/) and 1 more</small> | Ocean CDR | 221 |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Pim Vercoulen"
-description: "Pim Vercoulen, Cambridge Econometrics (United Kingdom), United Kingdom. CDR Researcher Census top lists (2026-11): Enhanced Weathering (worldwide rank 4589 by activity, 98 by citations). 21 publications, h-index 6, 1,297 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Pim Vercoulen, Cambridge Econometrics (United Kingdom), United Kingdom. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 4589 by activity, 98 by citations). 21 publications, h-index 6, 1,297 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/pim-vercoulen-a5031214/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Cambridge Econometrics (United Kingdom)</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 4589 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 98 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 4589 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 98 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>6</td></tr>
   <tr><th>Citations</th><td>1,297</td></tr>
@@ -47,7 +47,7 @@ robots: "index, follow"
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2022 | [Substantial carbon drawdown potential from enhanced rock weathering in the United Kingdom](https://doi.org/10.1038/s41561-022-00925-2)<br><small>Nature Geoscience · with [Euripides P. Kantzas](/cdr-researcher-census/researchers/euripides-p-kantzas-a5051479/), [Amy L. Lewis](/cdr-researcher-census/researchers/amy-l-lewis-a5050000/), [Hector Pollitt](/cdr-researcher-census/researchers/hector-pollitt-a5034117/), Jean-Francois Mecure, [Jean-François Mercure](/cdr-researcher-census/researchers/jean-francois-mercure-a5082655/), [Lyla L. Taylor](/cdr-researcher-census/researchers/lyla-l-taylor-a5001741/) and 11 more</small> | Enhanced Weathering | 184 |
+| 2022 | [Substantial carbon drawdown potential from enhanced rock weathering in the United Kingdom](https://doi.org/10.1038/s41561-022-00925-2)<br><small>Nature Geoscience · with [Euripides P. Kantzas](/cdr-researcher-census/researchers/euripides-p-kantzas-a5051479/), [Amy L. Lewis](/cdr-researcher-census/researchers/amy-l-lewis-a5050000/), [Hector Pollitt](/cdr-researcher-census/researchers/hector-pollitt-a5034117/), Jean-Francois Mecure, [Jean-François Mercure](/cdr-researcher-census/researchers/jean-francois-mercure-a5082655/), [Lyla L. Taylor](/cdr-researcher-census/researchers/lyla-l-taylor-a5001741/) and 11 more</small> | Enhanced Weathering | 194 |
 
 ---
 

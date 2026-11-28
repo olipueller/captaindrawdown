@@ -1,7 +1,7 @@
 ---
 title: "Weihong Yang"
-description: "Weihong Yang, KTH Royal Institute of Technology, Sweden. CDR Researcher Census top lists (2026-11): BECCS (worldwide rank 308 by activity, 50 by citations; Europe rank 181 by activity, 19 by citations). 328 publications, h-index 59, 11,354 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Weihong Yang, KTH Royal Institute of Technology, Sweden. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 308 by activity, 50 by citations; Europe rank 181 by activity, 19 by citations). 328 publications, h-index 59, 11,354 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/weihong-yang-a5052836/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>KTH Royal Institute of Technology</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 308 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 50 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 181 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 19 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 308 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 50 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 181 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 19 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>59</td></tr>
   <tr><th>Citations</th><td>11,354</td></tr>
@@ -47,10 +47,10 @@ robots: "index, follow"
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2023 | [Decarbonising the iron and steel industries: Production of carbon-negative direct reduced iron by using biosyngas](https://doi.org/10.1016/j.enconman.2023.116806)<br><small>Energy Conversion and Management · with [Ilman Nuran Zaini](/cdr-researcher-census/researchers/ilman-nuran-zaini-a5028840/), Anissa Nurdiawati, Henrik Thunman, Joel Gustavsson, Peter Samuelsson, Rutger Gyllenram and 1 more</small> | BECCS | 61 |
-| 2022 | [Reforming processes for syngas production: A mini-review on the current status, challenges, and prospects for biomass conversion to fuels](https://doi.org/10.1016/j.jaecs.2022.100064)<br><small>Applications in Energy and Combustion Science · with José Juan Bolívar Caballero, [Ilman Nuran Zaini](/cdr-researcher-census/researchers/ilman-nuran-zaini-a5028840/)</small> | BECCS | 151 |
-| 2022 | [Renewable hydrogen production from the organic fraction of municipal solid waste through a novel carbon-negative process concept](https://doi.org/10.1016/j.energy.2022.124056)<br><small>Energy · with Shule Wang, Hanmin Yang, [Ilman Nuran Zaini](/cdr-researcher-census/researchers/ilman-nuran-zaini-a5028840/), Jianchun Jiang, Pär G. Jönsson, Yuming Wen and 1 more</small> | BECCS | 40 |
-| 2021 | [Novel carbon-negative methane production via integrating anaerobic digestion and pyrolysis of organic fraction of municipal solid waste](https://doi.org/10.1016/j.enconman.2021.115042)<br><small>Energy Conversion and Management · with Shule Wang, [Ilman Nuran Zaini](/cdr-researcher-census/researchers/ilman-nuran-zaini-a5028840/), Pär G. Jönsson, Yuming Wen, Ziyi Shi</small> | BECCS | 46 |
+| 2023 | [Decarbonising the iron and steel industries: Production of carbon-negative direct reduced iron by using biosyngas](https://doi.org/10.1016/j.enconman.2023.116806)<br><small>Energy Conversion and Management · with [Ilman Nuran Zaini](/cdr-researcher-census/researchers/ilman-nuran-zaini-a5028840/), Anissa Nurdiawati, Henrik Thunman, Joel Gustavsson, Peter Samuelsson, Rutger Gyllenram and 1 more</small> | BECCS | 65 |
+| 2023 | [Carbon-negative valorization of biomass waste into affordable green hydrogen and battery anodes](https://openalex.org/W4387057601)<br><small>with Andrew R. Martin, Anissa Nurdiawati, Bin Tang, Hanmin Yang, [Ilman Nuran Zaini](/cdr-researcher-census/researchers/ilman-nuran-zaini-a5028840/), Linda Sandström and 8 more</small> | BECCS | 28 |
+| 2022 | [Renewable hydrogen production from the organic fraction of municipal solid waste through a novel carbon-negative process concept](https://doi.org/10.1016/j.energy.2022.124056)<br><small>Energy · with Shule Wang, Hanmin Yang, [Ilman Nuran Zaini](/cdr-researcher-census/researchers/ilman-nuran-zaini-a5028840/), Jianchun Jiang, Pär G. Jönsson, Yuming Wen and 1 more</small> | BECCS | 43 |
+| 2021 | [Novel carbon-negative methane production via integrating anaerobic digestion and pyrolysis of organic fraction of municipal solid waste](https://doi.org/10.1016/j.enconman.2021.115042)<br><small>Energy Conversion and Management · with Shule Wang, [Ilman Nuran Zaini](/cdr-researcher-census/researchers/ilman-nuran-zaini-a5028840/), Pär G. Jönsson, Yuming Wen, Ziyi Shi</small> | BECCS | 48 |
 
 ---
 

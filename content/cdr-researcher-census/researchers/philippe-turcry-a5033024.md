@@ -1,0 +1,52 @@
+---
+title: "Philippe Turcry"
+description: "Philippe Turcry, Centre National de la Recherche Scientifique, France. 148 publications, h-index 31, 3,468 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
+url: "/cdr-researcher-census/researchers/philippe-turcry-a5033024/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Philippe Turcry",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/philippe-turcry-a5033024/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "Centre National de la Recherche Scientifique"
+  },
+  "sameAs": "https://openalex.org/A5033024893"
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>Centre National de la Recherche Scientifique</td></tr>
+  <tr><th>Country</th><td>France</td></tr>
+  <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>h-index</th><td>31</td></tr>
+  <tr><th>Citations</th><td>3,468</td></tr>
+  <tr><th>Publications</th><td>148</td></tr>
+  <tr><th>Share of publications on CDR</th><td>2.0%</td></tr>
+  <tr><th>Trajectory</th><td>Stable</td></tr>
+  <tr><th>Profiles</th><td><a href="https://openalex.org/A5033024893">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2025 | [A comparative study of CO2 uptake quantification methods: A case study on recycled concrete aggregates under natural carbonation](https://openalex.org/W4406561787)<br><small>with [Abdelkarim Aït‐Mokhtar](/cdr-researcher-census/researchers/abdelkarim-aitmokhtar-a5078366/), Bogdan Grigore Cazacliu, Jérôme Lux, Pierre-Yves Mahieux, [Yunlu Hou](/cdr-researcher-census/researchers/yunlu-hou-a5046253/)</small> | Mineralization | 22 |
+| 2023 | [Evolution of microstructure and CO2 diffusion coefficient of compacted recycled aggregates during carbonation investigated by X-ray tomography](https://openalex.org/W4321850358)<br><small>with [Abdelkarim Aït‐Mokhtar](/cdr-researcher-census/researchers/abdelkarim-aitmokhtar-a5078366/), Jérôme Lux, Pierre-Yves Mahieux, [Yunlu Hou](/cdr-researcher-census/researchers/yunlu-hou-a5046253/)</small> | Mineralization | 14 |
+| 2022 | [Quantification of CO2 uptake of concretes with mineral additions after 10-year natural carbonation](https://openalex.org/W4220945869)<br><small>with [Abdelkarim Aït‐Mokhtar](/cdr-researcher-census/researchers/abdelkarim-aitmokhtar-a5078366/), Akli Younsi</small> | Mineralization | 56 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

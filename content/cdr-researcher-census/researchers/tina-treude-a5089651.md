@@ -1,0 +1,50 @@
+---
+title: "Tina Treude"
+description: "Tina Treude, University of California, Los Angeles, United States. 304 publications, h-index 47, 9,358 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
+url: "/cdr-researcher-census/researchers/tina-treude-a5089651/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Tina Treude",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/tina-treude-a5089651/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "University of California, Los Angeles"
+  },
+  "sameAs": "https://openalex.org/A5089651837"
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>University of California, Los Angeles</td></tr>
+  <tr><th>Country</th><td>United States</td></tr>
+  <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
+  <tr><th>Career stage</th><td>Eminent</td></tr>
+  <tr><th>h-index</th><td>47</td></tr>
+  <tr><th>Citations</th><td>9,358</td></tr>
+  <tr><th>Publications</th><td>304</td></tr>
+  <tr><th>Share of publications on CDR</th><td>0.3%</td></tr>
+  <tr><th>Trajectory</th><td>Growing</td></tr>
+  <tr><th>Profiles</th><td><a href="https://openalex.org/A5089651837">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biomass Burial 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2026 | [Ideas and perspectives: Max MACS – constraining the potential global scale of Marine Anoxic Carbon Storage for CO 2 removal](https://openalex.org/W7163922739)<br><small>with [Aaron M. Martinez](/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/), [Adrian Stănică](/cdr-researcher-census/researchers/adrian-stanica-a5081011/), [Allison Matzelle](/cdr-researcher-census/researchers/allison-matzelle-a5108934/), [Andreas Neumann](/cdr-researcher-census/researchers/andreas-neumann-a5119531/), [Andrew  K. Sweetman](/cdr-researcher-census/researchers/andrew-k-sweetman-a5136150/), [Antoine Crémière](/cdr-researcher-census/researchers/antoine-cremiere-a5076129/) and 25 more</small> | Biomass Burial | 4 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

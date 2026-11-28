@@ -1,7 +1,7 @@
 ---
 title: "Andrew Welfle"
-description: "Andrew Welfle, University of Manchester, United Kingdom. CDR Researcher Census top lists (2026-11): BECCS (Europe rank 862 by activity, 44 by citations). 174 publications, h-index 21, 3,197 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Andrew Welfle, University of Manchester, United Kingdom. CDR Researcher Census top lists (2026-11.5): BECCS (Europe rank 862 by activity, 44 by citations). 174 publications, h-index 21, 3,197 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/andrew-welfle-a5045903/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Manchester</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>Europe: rank 862 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 44 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>Europe: rank 862 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 44 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>21</td></tr>
   <tr><th>Citations</th><td>3,197</td></tr>
@@ -47,8 +47,8 @@ robots: "index, follow"
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2022 | [Putting Bioenergy With Carbon Capture and Storage in a Spatial Context: What Should Go Where?](https://doi.org/10.3389/fclim.2022.826982)<br><small>Frontiers in Climate · with [Muir Freer](/cdr-researcher-census/researchers/muir-freer-a5002652/), [Clair Gough](/cdr-researcher-census/researchers/clair-gough-a5052404/), [Amanda Lea‐Langton](/cdr-researcher-census/researchers/amanda-lealangton-a5040421/)</small> | BECCS | 20 |
-| 2021 | [Carbon optimal bioenergy with carbon capture and storage supply chain modelling: How far is too far?](https://doi.org/10.1016/j.seta.2021.101406)<br><small>Sustainable Energy Technologies and Assessments · with [Muir Freer](/cdr-researcher-census/researchers/muir-freer-a5002652/), [Clair Gough](/cdr-researcher-census/researchers/clair-gough-a5052404/), [Amanda Lea‐Langton](/cdr-researcher-census/researchers/amanda-lealangton-a5040421/)</small> | BECCS | 194 |
+| 2022 | [Putting Bioenergy With Carbon Capture and Storage in a Spatial Context: What Should Go Where?](https://doi.org/10.3389/fclim.2022.826982)<br><small>Frontiers in Climate · with [Muir Freer](/cdr-researcher-census/researchers/muir-freer-a5002652/), [Clair Gough](/cdr-researcher-census/researchers/clair-gough-a5052404/), [Amanda Lea‐Langton](/cdr-researcher-census/researchers/amanda-lealangton-a5040421/)</small> | BECCS | 21 |
+| 2021 | [Carbon optimal bioenergy with carbon capture and storage supply chain modelling: How far is too far?](https://doi.org/10.1016/j.seta.2021.101406)<br><small>Sustainable Energy Technologies and Assessments · with [Muir Freer](/cdr-researcher-census/researchers/muir-freer-a5002652/), [Clair Gough](/cdr-researcher-census/researchers/clair-gough-a5052404/), [Amanda Lea‐Langton](/cdr-researcher-census/researchers/amanda-lealangton-a5040421/)</small> | BECCS | 295 |
 
 ---
 

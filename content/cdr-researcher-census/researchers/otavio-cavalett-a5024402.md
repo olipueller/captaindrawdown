@@ -1,7 +1,7 @@
 ---
 title: "Otávio Cavalett"
-description: "Otávio Cavalett, Brazilian Center for Research in Energy and Materials, Brazil. CDR Researcher Census top lists (2026-11): BECCS (worldwide rank 309 by activity, 81 by citations). 120 publications, h-index 46, 7,023 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Otávio Cavalett, Brazilian Center for Research in Energy and Materials, Brazil. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 309 by activity, 81 by citations). 120 publications, h-index 46, 7,023 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/otavio-cavalett-a5024402/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,12 +29,12 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Brazilian Center for Research in Energy and Materials</td></tr>
   <tr><th>Country</th><td>Brazil</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 309 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 81 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 309 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 81 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>46</td></tr>
   <tr><th>Citations</th><td>7,023</td></tr>
   <tr><th>Publications</th><td>120</td></tr>
-  <tr><th>Share of publications on CDR</th><td>5.0%</td></tr>
+  <tr><th>Share of publications on CDR</th><td>4.2%</td></tr>
   <tr><th>Trajectory</th><td>Exiting</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-4805-2881">ORCID</a> · <a href="https://openalex.org/A5024402134">OpenAlex</a></td></tr>
 </table>
@@ -43,16 +43,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 4, DAC 1, Biochar 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 4, Biochar 1, Biomass Burial 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2023 | [Potential of land-based climate change mitigation strategies on abandoned cropland](https://doi.org/10.1038/s43247-023-00696-7)<br><small>Communications Earth & Environment · with Maren Haug Gvein, Georg Kindermann, Jan Sandstad Næss, Marcos Djun Barbosa Watanabe, Maxime Malbranque, Xiangping Hu and 1 more</small> | BECCS | 105 |
-| 2023 | [Climate change impacts of e-fuels for aviation in Europe under present-day conditions and future policy scenarios](https://doi.org/10.1016/j.fuel.2022.127316)<br><small>Fuel · with Vedant Ballal, [Francesco Cherubini](/cdr-researcher-census/researchers/francesco-cherubini-a5074207/), Marcos Djun Barbosa Watanabe</small> | DAC | 83 |
-| 2022 | [LCA and negative emission potential of retrofitted cement plants under oxyfuel conditions at high biogenic fuel shares](https://doi.org/10.1038/s41598-022-13064-w)<br><small>Scientific Reports · with Kristina Fleiger, Marcos Djun Barbosa Watanabe, Volker Hoenig, [Francesco Cherubini](/cdr-researcher-census/researchers/francesco-cherubini-a5074207/)</small> | BECCS | 57 |
-| 2022 | [Climate change mitigation potentials of biofuels produced from perennial crops and natural regrowth on abandoned and degraded cropland in Nordic countries](https://doi.org/10.1016/j.jenvman.2022.116474)<br><small>Journal of Environmental Management · with Jan Sandstad Næss, Baptiste Giroux, Cristina-Maria Iordan, Maren Haug Gvein, Martin Dorber, Xiangping Hu and 1 more</small> | BECCS | 55 |
-| 2021 | [Life-cycle assessment to unravel co-benefits and trade-offs of large-scale biochar deployment in Norwegian agriculture](https://doi.org/10.1016/j.resconrec.2021.106030)<br><small>Resources Conservation and Recycling · with Alexandre Tisserant, Adam O’Toole, [Daniel P. Rasse](/cdr-researcher-census/researchers/daniel-p-rasse-a5060395/), Marjorie Morales, Simon Weldon, [Francesco Cherubini](/cdr-researcher-census/researchers/francesco-cherubini-a5074207/)</small> | Biochar | 81 |
-| 2021 | [Advanced technologies for electricity production in the sugarcane value chain are a strategic option in a carbon reward policy context](https://doi.org/10.1016/j.enpol.2021.112637)<br><small>Energy Policy · with Jéssica Marcon Bressanin, Antonio Bonomi, Bruno Colling Klein, Edvaldo Rodrigo de Morais, Henrique Real Guimarães, Isabelle Lobo de Mesquita Sampaio and 2 more</small> | BECCS | 25 |
+| 2023 | [Potential of land-based climate change mitigation strategies on abandoned cropland](https://doi.org/10.1038/s43247-023-00696-7)<br><small>Communications Earth & Environment · with [Maren Haug Gvein](/cdr-researcher-census/researchers/maren-haug-gvein-a5036066/), Georg Kindermann, [Jan Sandstad Næss](/cdr-researcher-census/researchers/jan-sandstad-nss-a5009427/), [Marcos Djun Barbosa Watanabe](/cdr-researcher-census/researchers/marcos-djun-barbosa-watanabe-a5067736/), Maxime Malbranque, [Xiangping Hu](/cdr-researcher-census/researchers/xiangping-hu-a5044551/) and 1 more</small> | BECCS | 112 |
+| 2022 | [LCA and negative emission potential of retrofitted cement plants under oxyfuel conditions at high biogenic fuel shares](https://doi.org/10.1038/s41598-022-13064-w)<br><small>Scientific Reports · with Kristina Fleiger, [Marcos Djun Barbosa Watanabe](/cdr-researcher-census/researchers/marcos-djun-barbosa-watanabe-a5067736/), Volker Hoenig, [Francesco Cherubini](/cdr-researcher-census/researchers/francesco-cherubini-a5074207/)</small> | BECCS | 63 |
+| 2022 | [Climate change mitigation potentials of biofuels produced from perennial crops and natural regrowth on abandoned and degraded cropland in Nordic countries](https://doi.org/10.1016/j.jenvman.2022.116474)<br><small>Journal of Environmental Management · with [Jan Sandstad Næss](/cdr-researcher-census/researchers/jan-sandstad-nss-a5009427/), Baptiste Giroux, Cristina-Maria Iordan, [Maren Haug Gvein](/cdr-researcher-census/researchers/maren-haug-gvein-a5036066/), Martin Dorber, [Xiangping Hu](/cdr-researcher-census/researchers/xiangping-hu-a5044551/) and 1 more</small> | BECCS | 59 |
+| 2021 | [Life-cycle assessment to unravel co-benefits and trade-offs of large-scale biochar deployment in Norwegian agriculture](https://doi.org/10.1016/j.resconrec.2021.106030)<br><small>Resources Conservation and Recycling · with [Alexandre Tisserant](/cdr-researcher-census/researchers/alexandre-tisserant-a5077376/), [Adam O’Toole](/cdr-researcher-census/researchers/adam-otoole-a5026418/), [Daniel P. Rasse](/cdr-researcher-census/researchers/daniel-p-rasse-a5060395/), [Marjorie Morales](/cdr-researcher-census/researchers/marjorie-morales-a5103436/), [Simon Weldon](/cdr-researcher-census/researchers/simon-weldon-a5061594/), [Francesco Cherubini](/cdr-researcher-census/researchers/francesco-cherubini-a5074207/)</small> | Biochar; Biomass Burial | 92 |
+| 2021 | [Advanced technologies for electricity production in the sugarcane value chain are a strategic option in a carbon reward policy context](https://doi.org/10.1016/j.enpol.2021.112637)<br><small>Energy Policy · with Jéssica Marcon Bressanin, Antonio Bonomi, Bruno Colling Klein, Edvaldo Rodrigo de Morais, Henrique Real Guimarães, Isabelle Lobo de Mesquita Sampaio and 2 more</small> | BECCS | 27 |
 
 ---
 

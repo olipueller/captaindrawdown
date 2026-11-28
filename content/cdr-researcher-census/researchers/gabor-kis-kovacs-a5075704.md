@@ -1,0 +1,50 @@
+---
+title: "Gábor Kis-Kovács"
+description: "Gábor Kis-Kovács, HungaroMet Zrt, Hungary. 10 publications, h-index 3, 48 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
+url: "/cdr-researcher-census/researchers/gabor-kis-kovacs-a5075704/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "G\u00e1bor Kis-Kov\u00e1cs",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/gabor-kis-kovacs-a5075704/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "HungaroMet Zrt"
+  },
+  "sameAs": "https://openalex.org/A5075704245"
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>HungaroMet Zrt</td></tr>
+  <tr><th>Country</th><td>Hungary</td></tr>
+  <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
+  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>h-index</th><td>3</td></tr>
+  <tr><th>Citations</th><td>48</td></tr>
+  <tr><th>Publications</th><td>10</td></tr>
+  <tr><th>Share of publications on CDR</th><td>10.0%</td></tr>
+  <tr><th>Trajectory</th><td>Exiting</td></tr>
+  <tr><th>Profiles</th><td><a href="https://openalex.org/A5075704245">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biomass Burial 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2024 | [Climate change mitigation potentials of wood industry related measures in Hungary](https://openalex.org/W4401529633)<br><small>with [András Polgár](/cdr-researcher-census/researchers/andras-polgar-a5047465/), [Attila Borovics](/cdr-researcher-census/researchers/attila-borovics-a5070492/), [Gábor Németh](/cdr-researcher-census/researchers/gabor-nemeth-a5103107/), [Maximilian Schulte](/cdr-researcher-census/researchers/maximilian-schulte-a5053884/), [Nicklas Forsell](/cdr-researcher-census/researchers/nicklas-forsell-a5027318/), [Péter Kottek](/cdr-researcher-census/researchers/peter-kottek-a5091263/) and 4 more</small> | Biomass Burial | 15 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

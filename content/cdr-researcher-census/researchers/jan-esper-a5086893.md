@@ -1,0 +1,50 @@
+---
+title: "Jan Esper"
+description: "Jan Esper, Johannes Gutenberg University Mainz, Germany. 478 publications, h-index 97, 34,711 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:43+00:00
+url: "/cdr-researcher-census/researchers/jan-esper-a5086893/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Jan Esper",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jan-esper-a5086893/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "Johannes Gutenberg University Mainz"
+  },
+  "sameAs": "https://openalex.org/A5086893844"
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>Johannes Gutenberg University Mainz</td></tr>
+  <tr><th>Country</th><td>Germany</td></tr>
+  <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
+  <tr><th>Career stage</th><td>Eminent</td></tr>
+  <tr><th>h-index</th><td>97</td></tr>
+  <tr><th>Citations</th><td>34,711</td></tr>
+  <tr><th>Publications</th><td>478</td></tr>
+  <tr><th>Share of publications on CDR</th><td>0.4%</td></tr>
+  <tr><th>Trajectory</th><td>Growing</td></tr>
+  <tr><th>Profiles</th><td><a href="https://openalex.org/A5086893844">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biomass Burial 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2026 | [Arctic driftwood proposal for durable carbon removal](https://doi.org/10.1038/s44168-025-00327-1)<br><small>npj Climate Action · with [Ulf Büntgen](/cdr-researcher-census/researchers/ulf-buntgen-a5110507/), [Clive Oppenheimer](/cdr-researcher-census/researchers/clive-oppenheimer-a5081866/), [Ian Holman](/cdr-researcher-census/researchers/ian-holman-a5052342/), [Michael Kempf](/cdr-researcher-census/researchers/michael-kempf-a5071472/), [Mirek Trnka](/cdr-researcher-census/researchers/mirek-trnka-a5121908/), [Tatiana Bebchuk](/cdr-researcher-census/researchers/tatiana-bebchuk-a5071786/) and 1 more</small> | Biomass Burial | 3 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

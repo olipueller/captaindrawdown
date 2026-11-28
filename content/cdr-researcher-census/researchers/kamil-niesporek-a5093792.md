@@ -1,7 +1,7 @@
 ---
 title: "Kamil Niesporek"
-description: "Kamil Niesporek, Silesian University of Technology, Poland. CDR Researcher Census top lists (2026-11): DAC (Europe rank 42 by activity, 272 by citations). 29 publications, h-index 7, 259 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Kamil Niesporek, Silesian University of Technology, Poland. CDR Researcher Census top lists (2026-11.5): DAC (Europe rank 42 by activity, 272 by citations). 29 publications, h-index 7, 259 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/kamil-niesporek-a5093792/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,12 +29,12 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Silesian University of Technology</td></tr>
   <tr><th>Country</th><td>Poland</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>Europe: rank 42 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 272 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, DAC</th><td>Europe: rank 42 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 272 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>7</td></tr>
   <tr><th>Citations</th><td>259</td></tr>
   <tr><th>Publications</th><td>29</td></tr>
-  <tr><th>Share of publications on CDR</th><td>13.8%</td></tr>
+  <tr><th>Share of publications on CDR</th><td>20.7%</td></tr>
   <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-3579-1338">ORCID</a> · <a href="https://openalex.org/A5093792560">OpenAlex</a></td></tr>
 </table>
@@ -43,14 +43,16 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 4, BECCS 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 6, BECCS 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Towards net-zero emissions: Hybrid amine-membrane CO2 capture combining CCS and DAC strategies](https://openalex.org/W7163803885)<br><small>with J. Kotowicz, Adam Tatarczuk</small> | DAC | 2 |
+| 2026 | [Towards net-zero emissions: Hybrid amine-membrane CO2 capture combining CCS and DAC strategies](https://openalex.org/W7163803885)<br><small>with J. Kotowicz, Adam Tatarczuk</small> | DAC | 3 |
 | 2026 | [A Novel Approach to Negative Emissions: Integrating BECCS with Membrane Based Direct Air Capture](https://openalex.org/W7220903886)<br><small>with K. Niesporek, O. Baszcze&#324;ska, Oliwia Baszczeńska, I. Maj</small> | BECCS; DAC | 0 |
-| 2025 | [Advancements and Challenges in Direct Air Capture Technologies: Energy Intensity, Novel Methods, Economics, and Location Strategies](https://doi.org/10.3390/en18030496)<br><small>Energies · with J. Kotowicz, Oliwia Baszczeńska</small> | DAC | 35 |
+| 2025 | [Advancements and Challenges in Direct Air Capture Technologies: Energy Intensity, Novel Methods, Economics, and Location Strategies](https://doi.org/10.3390/en18030496)<br><small>Energies · with J. Kotowicz, Oliwia Baszczeńska</small> | DAC | 41 |
 | 2025 | [Integration of membrane-based atmospheric CO2 capture with a combined cycle power plant: A novel hybrid CCS/DAC process concept](https://doi.org/10.1016/j.energy.2025.137437)<br><small>Energy · with J. Kotowicz, Oliwia Baszczeńska</small> | DAC | 12 |
+| 2025 | [Effect of Humidity on the Energy and CO2 Separation Characteristics of Membranes in Direct Air Capture Technology](https://doi.org/10.3390/en18133422)<br><small>Energies · with Grzegorz Wiciak, J. Kotowicz, Oliwia Baszczeńska</small> | DAC | 6 |
+| 2024 | [Performance Characteristics and Optimization of a Single-Stage Direct Air Capture Membrane System in Terms of Process Energy Intensity](https://doi.org/10.3390/en17092046)<br><small>Energies · with J. Kotowicz, Oliwia Baszczeńska, Izabella Maj</small> | DAC | 6 |
 
 ---
 

@@ -1,0 +1,55 @@
+---
+title: "Roger D. Aines"
+description: "Roger D. Aines, Lawrence Livermore National Laboratory, United States. 173 publications, h-index 37, 5,068 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
+url: "/cdr-researcher-census/researchers/roger-d-aines-a5055698/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Roger D. Aines",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/roger-d-aines-a5055698/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "Lawrence Livermore National Laboratory"
+  },
+  "sameAs": "https://openalex.org/A5055698634"
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>Lawrence Livermore National Laboratory</td></tr>
+  <tr><th>Country</th><td>United States</td></tr>
+  <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
+  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>h-index</th><td>37</td></tr>
+  <tr><th>Citations</th><td>5,068</td></tr>
+  <tr><th>Publications</th><td>173</td></tr>
+  <tr><th>Share of publications on CDR</th><td>3.5%</td></tr>
+  <tr><th>Trajectory</th><td>Stable</td></tr>
+  <tr><th>Profiles</th><td><a href="https://openalex.org/A5055698634">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Cross-cutting CDR 3, BECCS 2, Biomass Burial 1, Mineralization 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2026 | [Preparing California’s Cap-and-Trade Program for 2045: Integrating Carbon Dioxide Removal](https://doi.org/10.2172/3022913)<br><small>with Caspar Donnison, USDOE Assistant Secretary for Human Resources and Administration, USDOE National Nuclear Security Administration (NNSA)</small> | Cross-cutting CDR | 0 |
+| 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/) and 74 more</small> | Cross-cutting CDR | 75 |
+| 2021 | [Biomass Carbon Removal and Storage (BiRCS) Roadmap](https://doi.org/10.2172/1763937)<br><small>with [David Sandalow](/cdr-researcher-census/researchers/david-sandalow-a5000876/), [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/), [Julio Friedmann](/cdr-researcher-census/researchers/julio-friedmann-a5085135/), USDOE National Nuclear Security Administration (NNSA), [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/)</small> | BECCS; Biomass Burial | 70 |
+| 2021 | [Transport Cost for Carbon Removal Projects With Biomass and CO2 Storage](https://openalex.org/W3160362633)<br><small>with [Hannah Goldstein](/cdr-researcher-census/researchers/hannah-goldstein-a5078253/), Joshuah K. Stolaroff, Sarah E. Baker, [Simon H. Pang](/cdr-researcher-census/researchers/simon-h-pang-a5037709/), Wenqin Li, Whitney Kirkendall</small> | BECCS | 61 |
+| 2021 | [Carbon Mineralization Roadmap Draft October 2021](https://openalex.org/W4286910708)<br><small>with [David Sandalow](/cdr-researcher-census/researchers/david-sandalow-a5000876/), Briana Schmidt, [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/), [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), [Julio Friedmann](/cdr-researcher-census/researchers/julio-friedmann-a5085135/), P. B. Kelemen and 1 more</small> | Mineralization | 38 |
+| 2021 | [Misconceptions and myths surrounding “negative emissions”](https://openalex.org/W3206043546)<br><small>with [Christopher W. Jones](/cdr-researcher-census/researchers/christopher-w-jones-a5052807/), Jordi Cabana, Rachel D. Davidson, Sarbajit Banerjee</small> | Cross-cutting CDR | 3 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

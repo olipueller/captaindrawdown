@@ -1,7 +1,7 @@
 ---
 title: "Filip Johnsson"
-description: "Filip Johnsson, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-11): BECCS (worldwide rank 145 by activity, 76 by citations; Europe rank 94 by activity, 27 by citations). 578 publications, h-index 74, 18,436 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Filip Johnsson, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 145 by activity, 76 by citations; Europe rank 94 by activity, 27 by citations). 578 publications, h-index 74, 18,436 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/filip-johnsson-a5027528/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,12 +29,12 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Chalmers University of Technology</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 145 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 76 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 94 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 27 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 145 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 76 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 94 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 27 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>74</td></tr>
   <tr><th>Citations</th><td>18,436</td></tr>
   <tr><th>Publications</th><td>578</td></tr>
-  <tr><th>Share of publications on CDR</th><td>2.9%</td></tr>
+  <tr><th>Share of publications on CDR</th><td>2.6%</td></tr>
   <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-3106-5379">ORCID</a> · <a href="https://openalex.org/A5027528063">OpenAlex</a></td></tr>
 </table>
@@ -43,27 +43,24 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-17 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Cross-cutting CDR 7, BECCS 7, DAC 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+14 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 12, DAC 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Capturing or offsetting carbon emissions: techno-economic evaluation of decarbonising industries with CO2-lean flue gas](https://openalex.org/W7215102911)<br><small>with [Sina Hoseinpoori](/cdr-researcher-census/researchers/sina-hoseinpoori-a5052140/), David Pallarès</small> | DAC | 0 |
-| 2025 | [Integration of Sorbent-Based Direct Air Capture into Combined Heat and Power Plants with Post-Combustion Carbon Capture](https://doi.org/10.2139/ssrn.5087260)<br><small>SSRN Electronic Journal (preprint) · with [Sina Hoseinpoori](/cdr-researcher-census/researchers/sina-hoseinpoori-a5052140/), Elin Svensson, Johanna Beiron, Tharun Roshan Kumar, David Pallarès</small> | DAC | 0 |
-| 2024 | [Cost-optimal CO2 capture and transport infrastructure—A case study of Sweden](https://doi.org/10.1016/j.ijggc.2023.104055)<br><small>International journal of greenhouse gas control · with Sebastian Karlsson, Fredrik Normann</small> | Cross-cutting CDR | 12 |
-| 2023 | [Modeling the development of a carbon capture and transportation infrastructure for Swedish industry](https://doi.org/10.1016/j.ijggc.2023.103840)<br><small>International journal of greenhouse gas control · with Sebastian Karlsson, Fredrik Normann, Mikael Odenberger</small> | Cross-cutting CDR | 26 |
-| 2023 | [A comparative exergy-based assessment of direct air capture technologies](https://doi.org/10.1007/s11027-023-10076-3)<br><small>Mitigation and Adaptation Strategies for Global Change · with [Sina Hoseinpoori](/cdr-researcher-census/researchers/sina-hoseinpoori-a5052140/), David Pallarès, Henrik Thunman</small> | DAC | 12 |
-| 2022 | [A techno-economic assessment of CO2 capture in biomass and waste-fired combined heat and power plants – A Swedish case study](https://doi.org/10.1016/j.ijggc.2022.103684)<br><small>International journal of greenhouse gas control · with Johanna Beiron, Fredrik Normann</small> | BECCS | 88 |
-| 2022 | [ACCSESS Project: Providing access to cost-efficient, replicable, safe and flexible CCUS](https://doi.org/10.2139/ssrn.4282876)<br><small>SSRN Electronic Journal · with Rubén M. Montañés, Amy L. Brunsvold, Fabio Schiesari, Kristin Jordal, [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/), Rahul Anantharaman and 2 more</small> | Cross-cutting CDR | 2 |
-| 2022 | [Integration of CCS in Combined Heat and Power Plants in a City Energy System](https://doi.org/10.2139/ssrn.4272072)<br><small>SSRN Electronic Journal · with Johanna Beiron, Fredrik Normann</small> | Cross-cutting CDR | 2 |
-| 2022 | [Modeling the Development of a Carbon Capture and Transportation Infrastructure for Swedish Industry](https://doi.org/10.2139/ssrn.4229838)<br><small>SSRN Electronic Journal · with Sebastian Karlsson, Fredrik Normann, Mikael Odenberger</small> | Cross-cutting CDR | 0 |
-| 2022 | [Assessing the Suitability of Co2 Reduction Technologies for Emission Intensive Industries – A Nordic Case Study](https://doi.org/10.2139/ssrn.4283494)<br><small>SSRN Electronic Journal · with Ragnhild Skagestad, Jan Kjärstad, Sebastian Karlsson, Jon Hovland</small> | Cross-cutting CDR | 0 |
-| 2022 | [Policy implications on cost optimal CO2 capture and transport infrastructure – A case study of Sweden](https://doi.org/10.2139/ssrn.4282604)<br><small>SSRN Electronic Journal · with Sebastian Karlsson, Fredrik Normann</small> | Cross-cutting CDR | 0 |
-| 2021 | [The BECCS Implementation Gap–A Swedish Case Study](https://doi.org/10.3389/fenrg.2020.553400)<br><small>Frontiers in Energy Research · with [Sabine Fuss](/cdr-researcher-census/researchers/sabine-fuss-a5011197/)</small> | BECCS | 73 |
-| 2021 | [Incentivizing BECCS—A Swedish Case Study](https://doi.org/10.3389/fclim.2021.685227)<br><small>Frontiers in Climate · with Lars Zetterberg, [Kenneth Möllersten](/cdr-researcher-census/researchers/kenneth-mollersten-a5081022/)</small> | BECCS | 57 |
-| 2021 | [Large-Scale Implementation of Bioenergy With Carbon Capture and Storage in the Swedish Pulp and Paper Industry Involving Biomass Supply at the Regional Level](https://doi.org/10.3389/fenrg.2021.738791)<br><small>Frontiers in Energy Research · with Sebastian Karlsson, Anders Eriksson, Fredrik Normann</small> | BECCS | 20 |
-| 2021 | [Supply Chain Driven Commercialisation of Bio Energy Carbon Capture and Storage](https://doi.org/10.3389/fclim.2021.615578)<br><small>Frontiers in Climate · with Jonathan Klement, Fredrik Normann, Johan Rootzén</small> | BECCS | 8 |
-| 2021 | [A Case Study of the Potential for CCS in Swedish Combined Heat and Power Plants](https://research.chalmers.se/en/publication/523478)<br><small>Chalmers Research (Chalmers University of Technology) · with Johanna Beiron, Fredrik Normann</small> | BECCS | 8 |
-| 2021 | [Ccs in the Pulp and Paper Industry – Implications on Regional Biomass Supply](https://doi.org/10.2139/ssrn.3820355)<br><small>SSRN Electronic Journal · with Sebastian Karlsson, Anders Eriksson, Fredrik Normann</small> | BECCS | 7 |
+| 2025 | [Integration of sorbent-based direct air capture into combined heat and power plants with post-combustion carbon capture](https://doi.org/10.1016/j.energy.2025.136509)<br><small>Energy · with Sina Hoseinpoori, [Elin Svensson](/cdr-researcher-census/researchers/elin-svensson-a5078271/), [Johanna Beiron](/cdr-researcher-census/researchers/johanna-beiron-a5012902/), Tharun Roshan Kumar, David Pallarès</small> | DAC | 10 |
+| 2025 | [Chemical pulp mills in future energy markets with variable electricity prices and increased demand for biogenic carbon](https://openalex.org/W4409781749)<br><small>with Mikael Odenberger, Simon Ingvarsson</small> | BECCS | 2 |
+| 2024 | [Cost-optimal CO2 capture and transport infrastructure—A case study of Sweden](https://doi.org/10.1016/j.ijggc.2023.104055)<br><small>International journal of greenhouse gas control · with [Sebastian Karlsson](/cdr-researcher-census/researchers/sebastian-karlsson-a5018239/), [Fredrik Normann](/cdr-researcher-census/researchers/fredrik-normann-a5037319/)</small> | BECCS | 13 |
+| 2023 | [Modeling the development of a carbon capture and transportation infrastructure for Swedish industry](https://doi.org/10.1016/j.ijggc.2023.103840)<br><small>International journal of greenhouse gas control · with [Sebastian Karlsson](/cdr-researcher-census/researchers/sebastian-karlsson-a5018239/), [Fredrik Normann](/cdr-researcher-census/researchers/fredrik-normann-a5037319/), Mikael Odenberger</small> | BECCS | 29 |
+| 2023 | [Carbon capture from combined heat and power plants – Impact on the supply and cost of electricity and district heating in cities](https://openalex.org/W4386435212)<br><small>with [Fredrik Normann](/cdr-researcher-census/researchers/fredrik-normann-a5037319/), [Johanna Beiron](/cdr-researcher-census/researchers/johanna-beiron-a5012902/)</small> | BECCS | 22 |
+| 2023 | [A comparative exergy-based assessment of direct air capture technologies](https://doi.org/10.1007/s11027-023-10076-3)<br><small>Mitigation and Adaptation Strategies for Global Change · with Sina Hoseinpoori, David Pallarès, Henrik Thunman</small> | DAC | 15 |
+| 2022 | [A techno-economic assessment of CO2 capture in biomass and waste-fired combined heat and power plants – A Swedish case study](https://doi.org/10.1016/j.ijggc.2022.103684)<br><small>International journal of greenhouse gas control · with [Johanna Beiron](/cdr-researcher-census/researchers/johanna-beiron-a5012902/), [Fredrik Normann](/cdr-researcher-census/researchers/fredrik-normann-a5037319/)</small> | BECCS | 102 |
+| 2021 | [The BECCS Implementation Gap–A Swedish Case Study](https://doi.org/10.3389/fenrg.2020.553400)<br><small>Frontiers in Energy Research · with [Sabine Fuss](/cdr-researcher-census/researchers/sabine-fuss-a5011197/)</small> | BECCS | 90 |
+| 2021 | [Incentivizing BECCS—A Swedish Case Study](https://doi.org/10.3389/fclim.2021.685227)<br><small>Frontiers in Climate · with Lars Zetterberg, [Kenneth Möllersten](/cdr-researcher-census/researchers/kenneth-mollersten-a5081022/)</small> | BECCS | 62 |
+| 2021 | [Large-Scale Implementation of Bioenergy With Carbon Capture and Storage in the Swedish Pulp and Paper Industry Involving Biomass Supply at the Regional Level](https://doi.org/10.3389/fenrg.2021.738791)<br><small>Frontiers in Energy Research · with [Sebastian Karlsson](/cdr-researcher-census/researchers/sebastian-karlsson-a5018239/), Anders Eriksson, [Fredrik Normann](/cdr-researcher-census/researchers/fredrik-normann-a5037319/)</small> | BECCS | 26 |
+| 2021 | [Supply Chain Driven Commercialisation of Bio Energy Carbon Capture and Storage](https://doi.org/10.3389/fclim.2021.615578)<br><small>Frontiers in Climate · with Jonathan Klement, [Fredrik Normann](/cdr-researcher-census/researchers/fredrik-normann-a5037319/), Johan Rootzén</small> | BECCS | 14 |
+| 2021 | [A Case Study of the Potential for CCS in Swedish Combined Heat and Power Plants](https://research.chalmers.se/en/publication/523478)<br><small>Chalmers Research (Chalmers University of Technology) · with [Johanna Beiron](/cdr-researcher-census/researchers/johanna-beiron-a5012902/), [Fredrik Normann](/cdr-researcher-census/researchers/fredrik-normann-a5037319/)</small> | BECCS | 11 |
+| 2021 | [Ccs in the Pulp and Paper Industry – Implications on Regional Biomass Supply](https://doi.org/10.2139/ssrn.3820355)<br><small>SSRN Electronic Journal · with [Sebastian Karlsson](/cdr-researcher-census/researchers/sebastian-karlsson-a5018239/), Anders Eriksson, [Fredrik Normann](/cdr-researcher-census/researchers/fredrik-normann-a5037319/)</small> | BECCS | 8 |
+| 2021 | [Conditions for CCS and Bio-CCS in Sweden](https://openalex.org/W4248152596)<br><small>preprint · with Jan Kjärstad</small> | BECCS | 2 |
 
 ---
 

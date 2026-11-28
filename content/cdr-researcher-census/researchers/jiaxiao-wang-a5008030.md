@@ -1,0 +1,51 @@
+---
+title: "Jiaxiao Wang"
+description: "Jiaxiao Wang, Chinese Academy of Sciences, China. 13 publications, h-index 8, 508 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
+url: "/cdr-researcher-census/researchers/jiaxiao-wang-a5008030/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Jiaxiao Wang",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jiaxiao-wang-a5008030/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "Chinese Academy of Sciences"
+  },
+  "sameAs": "https://openalex.org/A5008030029"
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>Chinese Academy of Sciences</td></tr>
+  <tr><th>Country</th><td>China</td></tr>
+  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
+  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>h-index</th><td>8</td></tr>
+  <tr><th>Citations</th><td>508</td></tr>
+  <tr><th>Publications</th><td>13</td></tr>
+  <tr><th>Share of publications on CDR</th><td>15.4%</td></tr>
+  <tr><th>Trajectory</th><td>Exiting</td></tr>
+  <tr><th>Profiles</th><td><a href="https://openalex.org/A5008030029">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2024 | [Co-hydrothermal carbonization of waste biomass and phosphate rock: promoted carbon sequestration and enhanced phosphorus bioavailability](https://doi.org/10.1007/s42773-024-00356-9)<br><small>Biochar · with Dili daer, Chengzhen Wu, [Lei Luo](/cdr-researcher-census/researchers/lei-luo-a5029374/), Yewen Shang, [Zhengang Liu](/cdr-researcher-census/researchers/zhengang-liu-a5101703/)</small> | Biochar | 40 |
+| 2023 | [Carbon Sequestration Strategies in Soil Using Biochar: Advances, Challenges, and Opportunities](https://doi.org/10.1021/acs.est.3c02620)<br><small>Environmental Science & Technology · with [Lei Luo](/cdr-researcher-census/researchers/lei-luo-a5029374/), [Jitao Lv](/cdr-researcher-census/researchers/jitao-lv-a5110294/), Tianran Sun, [Yi Yang](/cdr-researcher-census/researchers/yi-yang-a5073299/), [Zhengang Liu](/cdr-researcher-census/researchers/zhengang-liu-a5101703/), [Yong‐Guan Zhu](/cdr-researcher-census/researchers/yongguan-zhu-a5100434/)</small> | Biochar | 366 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

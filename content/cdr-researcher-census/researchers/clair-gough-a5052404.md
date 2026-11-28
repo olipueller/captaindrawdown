@@ -1,7 +1,7 @@
 ---
 title: "Clair Gough"
-description: "Clair Gough, University of Manchester, United Kingdom. CDR Researcher Census top lists (2026-11): BECCS (worldwide rank 215 by activity, 36 by citations; Europe rank 141 by activity, 15 by citations). 110 publications, h-index 31, 4,178 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Clair Gough, University of Manchester, United Kingdom. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 215 by activity, 36 by citations; Europe rank 141 by activity, 15 by citations). 110 publications, h-index 31, 4,178 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/clair-gough-a5052404/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Manchester</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 215 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 36 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 141 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 15 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 215 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 36 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 141 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 15 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>31</td></tr>
   <tr><th>Citations</th><td>4,178</td></tr>
@@ -49,11 +49,11 @@ robots: "index, follow"
 |---|---|---|---:|
 | 2025 | [IDRIC Frontiers Report Carbon Dioxide Removal Technologies](https://doi.org/10.2139/ssrn.5332744)<br><small>SSRN Electronic Journal · with Isobel H. Marr, Amir Badiee, Lawrence E. Armstrong, [Muhammad Akram](/cdr-researcher-census/researchers/muhammad-akram-a5083409/), [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/), [Ronny Pini](/cdr-researcher-census/researchers/ronny-pini-a5039896/) and 1 more</small> | Cross-cutting CDR | 1 |
 | 2025 | [Carbon Dioxide Removal Technologies - Industrial Decarbonisation Frontiers Report](https://openalex.org/W7113266584)<br><small>Figshare · with [Ronny Pini](/cdr-researcher-census/researchers/ronny-pini-a5039896/)</small> | Cross-cutting CDR | 0 |
-| 2024 | [Co-deployment of bioenergy with carbon capture and storage in the UK: Growth or gridlock?](https://doi.org/10.1016/j.spc.2024.06.019)<br><small>Sustainable Production and Consumption · with [Muir Freer](/cdr-researcher-census/researchers/muir-freer-a5002652/), Abhilasha Fullonton, Daniel Clery, Sarah Mander</small> | BECCS | 13 |
-| 2022 | [Putting Bioenergy With Carbon Capture and Storage in a Spatial Context: What Should Go Where?](https://doi.org/10.3389/fclim.2022.826982)<br><small>Frontiers in Climate · with [Muir Freer](/cdr-researcher-census/researchers/muir-freer-a5002652/), [Andrew Welfle](/cdr-researcher-census/researchers/andrew-welfle-a5045903/), [Amanda Lea‐Langton](/cdr-researcher-census/researchers/amanda-lealangton-a5040421/)</small> | BECCS | 20 |
-| 2021 | [Carbon optimal bioenergy with carbon capture and storage supply chain modelling: How far is too far?](https://doi.org/10.1016/j.seta.2021.101406)<br><small>Sustainable Energy Technologies and Assessments · with [Muir Freer](/cdr-researcher-census/researchers/muir-freer-a5002652/), [Andrew Welfle](/cdr-researcher-census/researchers/andrew-welfle-a5045903/), [Amanda Lea‐Langton](/cdr-researcher-census/researchers/amanda-lealangton-a5040421/)</small> | BECCS | 194 |
-| 2021 | [The greenhouse gas removal potential of bioenergy with carbon capture and storage (BECCS) to support the UK's net-zero emission target](https://doi.org/10.1016/j.biombioe.2021.106164)<br><small>Biomass and Bioenergy · with Samira García-Freites, [Mirjam Röder](/cdr-researcher-census/researchers/mirjam-roder-a5033669/)</small> | BECCS | 116 |
-| 2021 | [Bringing greenhouse gas removal down to earth: Stakeholder supply chain appraisals reveal complex challenges](https://doi.org/10.1016/j.gloenvcha.2021.102369)<br><small>Global Environmental Change · with Diarmaid Clery, Irene Lorenzoni, Johanna Forster, [Naomi E. Vaughan](/cdr-researcher-census/researchers/naomi-e-vaughan-a5022069/), Jason Chilvers</small> | BECCS | 33 |
+| 2024 | [Co-deployment of bioenergy with carbon capture and storage in the UK: Growth or gridlock?](https://doi.org/10.1016/j.spc.2024.06.019)<br><small>Sustainable Production and Consumption · with [Muir Freer](/cdr-researcher-census/researchers/muir-freer-a5002652/), Abhilasha Fullonton, Daniel Clery, Sarah Mander</small> | BECCS | 16 |
+| 2022 | [Putting Bioenergy With Carbon Capture and Storage in a Spatial Context: What Should Go Where?](https://doi.org/10.3389/fclim.2022.826982)<br><small>Frontiers in Climate · with [Muir Freer](/cdr-researcher-census/researchers/muir-freer-a5002652/), [Andrew Welfle](/cdr-researcher-census/researchers/andrew-welfle-a5045903/), [Amanda Lea‐Langton](/cdr-researcher-census/researchers/amanda-lealangton-a5040421/)</small> | BECCS | 21 |
+| 2021 | [Carbon optimal bioenergy with carbon capture and storage supply chain modelling: How far is too far?](https://doi.org/10.1016/j.seta.2021.101406)<br><small>Sustainable Energy Technologies and Assessments · with [Muir Freer](/cdr-researcher-census/researchers/muir-freer-a5002652/), [Andrew Welfle](/cdr-researcher-census/researchers/andrew-welfle-a5045903/), [Amanda Lea‐Langton](/cdr-researcher-census/researchers/amanda-lealangton-a5040421/)</small> | BECCS | 295 |
+| 2021 | [The greenhouse gas removal potential of bioenergy with carbon capture and storage (BECCS) to support the UK's net-zero emission target](https://doi.org/10.1016/j.biombioe.2021.106164)<br><small>Biomass and Bioenergy · with Samira García-Freites, [Mirjam Röder](/cdr-researcher-census/researchers/mirjam-roder-a5033669/)</small> | BECCS | 127 |
+| 2021 | [Bringing greenhouse gas removal down to earth: Stakeholder supply chain appraisals reveal complex challenges](https://doi.org/10.1016/j.gloenvcha.2021.102369)<br><small>Global Environmental Change · with Diarmaid Clery, Irene Lorenzoni, Johanna Forster, [Naomi E. Vaughan](/cdr-researcher-census/researchers/naomi-e-vaughan-a5022069/), Jason Chilvers</small> | BECCS | 38 |
 
 ---
 

@@ -1,0 +1,51 @@
+---
+title: "Alexander German"
+description: "Alexander German, Empa, Switzerland. 18 publications, h-index 11, 681 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
+url: "/cdr-researcher-census/researchers/alexander-german-a5007740/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Alexander German",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/alexander-german-a5007740/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "Empa"
+  },
+  "sameAs": "https://openalex.org/A5007740355"
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>Empa</td></tr>
+  <tr><th>Country</th><td>Switzerland</td></tr>
+  <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>h-index</th><td>11</td></tr>
+  <tr><th>Citations</th><td>681</td></tr>
+  <tr><th>Publications</th><td>18</td></tr>
+  <tr><th>Share of publications on CDR</th><td>11.1%</td></tr>
+  <tr><th>Trajectory</th><td>Exiting</td></tr>
+  <tr><th>Profiles</th><td><a href="https://openalex.org/A5007740355">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2023 | [MgO‐based binders](https://openalex.org/W4389409247)<br><small>with [Barbara Lothenbach](/cdr-researcher-census/researchers/barbara-lothenbach-a5073259/), Ellina Bernard, [Frank Winnefeld](/cdr-researcher-census/researchers/frank-winnefeld-a5014761/)</small> | Mineralization | 26 |
+| 2022 | [CO2 storage in cement and concrete by mineral carbonation](https://openalex.org/W4290052597)<br><small>with [Andreas Leemann](/cdr-researcher-census/researchers/andreas-leemann-a5084088/), [Barbara Lothenbach](/cdr-researcher-census/researchers/barbara-lothenbach-a5073259/), [Frank Winnefeld](/cdr-researcher-census/researchers/frank-winnefeld-a5014761/)</small> | Mineralization | 233 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

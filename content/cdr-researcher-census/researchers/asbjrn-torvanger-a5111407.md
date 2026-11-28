@@ -1,0 +1,56 @@
+---
+title: "Asbjørn Torvanger"
+description: "Asbjørn Torvanger, CICERO Center for International Climate Research, Norway. 148 publications, h-index 25, 4,083 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
+url: "/cdr-researcher-census/researchers/asbjrn-torvanger-a5111407/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Asbj\u00f8rn Torvanger",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/asbjrn-torvanger-a5111407/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "CICERO Center for International Climate Research"
+  },
+  "sameAs": [
+    "https://orcid.org/0000-0001-8977-6996",
+    "https://openalex.org/A5111407699"
+  ]
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>CICERO Center for International Climate Research</td></tr>
+  <tr><th>Country</th><td>Norway</td></tr>
+  <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>h-index</th><td>25</td></tr>
+  <tr><th>Citations</th><td>4,083</td></tr>
+  <tr><th>Publications</th><td>148</td></tr>
+  <tr><th>Share of publications on CDR</th><td>2.7%</td></tr>
+  <tr><th>Trajectory</th><td>Growing</td></tr>
+  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-8977-6996">ORCID</a> · <a href="https://openalex.org/A5111407699">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Cross-cutting CDR 2, BECCS 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2026 | [Carbon dioxide removal and carbon markets](https://openalex.org/W7223291279) | Cross-cutting CDR | 0 |
+| 2021 | [Carbon Dioxide Removal Policy in the Making: Assessing Developments in 9 OECD Cases](https://doi.org/10.3389/fclim.2021.638805)<br><small>Frontiers in Climate · with [Felix Schenuit](/cdr-researcher-census/researchers/felix-schenuit-a5054371/), [Andy Reisinger](/cdr-researcher-census/researchers/andy-reisinger-a5042253/), [Anita Wreford](/cdr-researcher-census/researchers/anita-wreford-a5080018/), [Barry McMullin](/cdr-researcher-census/researchers/barry-mcmullin-a5052239/), [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/), [Mathias Fridahl](/cdr-researcher-census/researchers/mathias-fridahl-a5081929/) and 3 more</small> | Cross-cutting CDR | 189 |
+| 2021 | [Business Models for Negative Emissions From Waste-to-Energy Plants](https://doi.org/10.3389/fclim.2021.709891)<br><small>Frontiers in Climate</small> | BECCS | 23 |
+| 2021 | [Policies for the promotion of BECCS in the Nordic countries](https://doi.org/10.6027/temanord2021-538)<br><small>TemaNord · with [Kenneth Möllersten](/cdr-researcher-census/researchers/kenneth-mollersten-a5081022/), Hanne Siikavirta, Lars Zetterberg, Lauri Kujanpää, Tobias Nielsen, Ilkka Hannula</small> | BECCS | 14 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

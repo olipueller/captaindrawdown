@@ -1,0 +1,56 @@
+---
+title: "Adedapo N. Awolayo"
+description: "Adedapo N. Awolayo, McMaster University, Canada. 60 publications, h-index 16, 1,089 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
+url: "/cdr-researcher-census/researchers/adedapo-n-awolayo-a5041138/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Adedapo N. Awolayo",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/adedapo-n-awolayo-a5041138/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "McMaster University"
+  },
+  "sameAs": [
+    "https://orcid.org/0000-0003-1955-5594",
+    "https://openalex.org/A5041138289"
+  ]
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>McMaster University</td></tr>
+  <tr><th>Country</th><td>Canada</td></tr>
+  <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>h-index</th><td>16</td></tr>
+  <tr><th>Citations</th><td>1,089</td></tr>
+  <tr><th>Publications</th><td>60</td></tr>
+  <tr><th>Share of publications on CDR</th><td>6.7%</td></tr>
+  <tr><th>Trajectory</th><td>Stable</td></tr>
+  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-1955-5594">ORCID</a> · <a href="https://openalex.org/A5041138289">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 4, DAC 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2025 | [Solid Carbon – a Gigaton-Scale Ocean Rock Solid Climate Solution](https://doi.org/10.2139/ssrn.5069687)<br><small>SSRN Electronic Journal · with Martin Scherwath, [Benjamin M. Tutolo](/cdr-researcher-census/researchers/benjamin-m-tutolo-a5058264/), [Curran Crawford](/cdr-researcher-census/researchers/curran-crawford-a5010570/), David Goldberg, Eneanwan Ekpo Johnson, Jessica Stigant and 5 more</small> | DAC; Mineralization | 4 |
+| 2024 | [Enhanced cation release via acid pretreatment for gigaton-scale geologic CO2 sequestration in basalt](https://openalex.org/W4404004197)<br><small>with [Benjamin M. Tutolo](/cdr-researcher-census/researchers/benjamin-m-tutolo-a5058264/), Christiaan T. Laureijs, [Matthew D. Eisaman](/cdr-researcher-census/researchers/matthew-d-eisaman-a5005365/), Patrick R. Phelps, Qin Zhang, Shafik Vadsariya</small> | Mineralization | 9 |
+| 2023 | [Experimental study on plagioclase dissolution rates at conditions relevant to mineral carbonation of seafloor basalts](https://openalex.org/W4320477398)<br><small>with [Benjamin M. Tutolo](/cdr-researcher-census/researchers/benjamin-m-tutolo-a5058264/), Chunyang Tan, Juan Carlos de Obeso, Michael J. Nightingale</small> | Mineralization | 40 |
+| 2021 | [Alkalinity Generation Constraints on Basalt Carbonation for Carbon Dioxide Removal at the Gigaton-per-Year Scale](https://doi.org/10.1021/acs.est.1c02733)<br><small>Environmental Science & Technology · with [Benjamin M. Tutolo](/cdr-researcher-census/researchers/benjamin-m-tutolo-a5058264/), Calista Brown</small> | Mineralization | 62 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

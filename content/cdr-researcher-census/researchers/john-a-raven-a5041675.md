@@ -1,7 +1,7 @@
 ---
 title: "John A. Raven"
-description: "John A. Raven, University of Dundee, United Kingdom. CDR Researcher Census top lists (2026-11): Ocean CDR (worldwide rank 2358 by activity, 61 by citations; Europe rank 762 by activity, 31 by citations). 670 publications, h-index 124, 60,062 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:46+00:00
+description: "John A. Raven, University of Dundee, United Kingdom. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 2358 by activity, 61 by citations; Europe rank 762 by activity, 31 by citations). 670 publications, h-index 124, 60,062 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:43+00:00
 url: "/cdr-researcher-census/researchers/john-a-raven-a5041675/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Dundee</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 2358 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 61 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 762 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 31 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 2358 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 61 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 762 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 31 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>124</td></tr>
   <tr><th>Citations</th><td>60,062</td></tr>
@@ -47,8 +47,8 @@ robots: "index, follow"
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2022 | [Forensic carbon accounting: Assessing the role of seaweeds for carbon sequestration](https://doi.org/10.1111/jpy.13249)<br><small>Journal of Phycology · with [Catriona L. Hurd](/cdr-researcher-census/researchers/catriona-l-hurd-a5042866/), [Cliff S. Law](/cdr-researcher-census/researchers/cliff-s-law-a5017572/), [Damon Britton](/cdr-researcher-census/researchers/damon-britton-a5004968/), [Ellie R. Paine](/cdr-researcher-census/researchers/ellie-r-paine-a5004557/), [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/), [Mark J. Hovenden](/cdr-researcher-census/researchers/mark-j-hovenden-a5081513/) and 2 more</small> | Ocean CDR | 199 |
-| 2022 | [Potential negative effects of ocean afforestation on offshore ecosystems](https://doi.org/10.1038/s41559-022-01722-1)<br><small>Nature Ecology & Evolution · with [Philip W. Boyd](/cdr-researcher-census/researchers/philip-w-boyd-a5091179/), [Catriona L. Hurd](/cdr-researcher-census/researchers/catriona-l-hurd-a5042866/), [Ellie R. Paine](/cdr-researcher-census/researchers/ellie-r-paine-a5004557/), [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/), [Veronica Tamsitt](/cdr-researcher-census/researchers/veronica-tamsitt-a5037515/)</small> | Ocean CDR | 94 |
+| 2022 | [Forensic carbon accounting: Assessing the role of seaweeds for carbon sequestration](https://doi.org/10.1111/jpy.13249)<br><small>Journal of Phycology · with [Catriona L. Hurd](/cdr-researcher-census/researchers/catriona-l-hurd-a5042866/), [Cliff S. Law](/cdr-researcher-census/researchers/cliff-s-law-a5017572/), [Damon Britton](/cdr-researcher-census/researchers/damon-britton-a5004968/), [Ellie R. Paine](/cdr-researcher-census/researchers/ellie-r-paine-a5004557/), [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/), [Mark J. Hovenden](/cdr-researcher-census/researchers/mark-j-hovenden-a5081513/) and 2 more</small> | Ocean CDR | 219 |
+| 2022 | [Potential negative effects of ocean afforestation on offshore ecosystems](https://doi.org/10.1038/s41559-022-01722-1)<br><small>Nature Ecology & Evolution · with [Philip W. Boyd](/cdr-researcher-census/researchers/philip-w-boyd-a5091179/), [Catriona L. Hurd](/cdr-researcher-census/researchers/catriona-l-hurd-a5042866/), [Ellie R. Paine](/cdr-researcher-census/researchers/ellie-r-paine-a5004557/), [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/), [Veronica Tamsitt](/cdr-researcher-census/researchers/veronica-tamsitt-a5037515/)</small> | Ocean CDR | 100 |
 
 ---
 

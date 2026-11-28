@@ -1,7 +1,7 @@
 ---
 title: "Ang Wang"
-description: "Ang Wang, Nanjing Tech University, China. CDR Researcher Census top lists (2026-11): Enhanced Weathering (worldwide rank 75 by activity, 399 by citations). 151 publications, h-index 25, 2,001 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Ang Wang, Nanjing Tech University, China. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 75 by activity, 399 by citations). 151 publications, h-index 25, 2,001 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/ang-wang-a5055145/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,12 +29,12 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Nanjing Tech University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 75 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 399 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 75 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 399 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>25</td></tr>
   <tr><th>Citations</th><td>2,001</td></tr>
   <tr><th>Publications</th><td>151</td></tr>
-  <tr><th>Share of publications on CDR</th><td>6.0%</td></tr>
+  <tr><th>Share of publications on CDR</th><td>5.3%</td></tr>
   <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-9365-2926">ORCID</a> · <a href="https://openalex.org/A5055145875">OpenAlex</a></td></tr>
 </table>
@@ -43,19 +43,18 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 9. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 8. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Wollastonite enhances microbial diversity and ecological network stability](https://doi.org/10.1016/j.apsoil.2026.106894)<br><small>Applied Soil Ecology · with Yanzhi Wang, A. Wang, Chang Liu, Chenxia Su, Chunjie Tian, Di Liu and 8 more</small> | Enhanced Weathering | 1 |
-| 2026 | [OverlookedSoil Acidity Leads to Significant Overestimationof Carbon Sequestration in Enhanced Rock Weathering](https://openalex.org/W7172516588)<br><small>with Chenxia Su, Charles T. Driscoll, [Daniel S. Goll](/cdr-researcher-census/researchers/daniel-s-goll-a5063381/), Ronghua Kang, Weixing Zhu, Wentao Huang and 1 more</small> | Enhanced Weathering | 1 |
-| 2026 | [Effects of wollastonite application doses on rice yield and soil carbon sequestration](https://openalex.org/W7211866026)<br><small>with Fangna Wang, Feifei Zhu, Jin Xie, Ronghua Kang, Xin Chen and 6 more</small> | Enhanced Weathering | 1 |
-| 2025 | [Similar mineral-associated organic carbon formation but distinct efficiencies by powdered wollastonite addition between two soils](https://doi.org/10.1016/j.soilbio.2025.109979)<br><small>Soil Biology and Biochemistry · with Yongxue Yan, Feifei Zhu, Liming Yin, Shaobin Yan, Weidong Zhang, Yanfeng Bai and 2 more</small> | Enhanced Weathering | 8 |
-| 2025 | [Carbon sequestration induced by enhanced silicate rock weathering in a temperate larch plantation in Northeastern China](https://doi.org/10.1016/j.foreco.2025.123135)<br><small>Forest Ecology and Management · with Zining Wu, Chenxia Su, [Daniel S. Goll](/cdr-researcher-census/researchers/daniel-s-goll-a5063381/), Meixia Gao, Qingwei Wang, Ronghua Kang and 3 more</small> | Enhanced Weathering | 4 |
-| 2025 | [Wollastonite improves soybean yield without toxic trace elements enrichment](https://doi.org/10.1007/s10705-025-10437-1)<br><small>Nutrient Cycling in Agroecosystems · with Yanzhi Wang, Chang Liu, Chao Gong, Chenxia Su, Dong Liu, Feifei Zhu and 7 more</small> | Enhanced Weathering | 3 |
-| 2024 | [Wollastonite powder application increases rice yield and CO2 sequestration in a paddy field in Northeast China](https://doi.org/10.1007/s11104-024-06570-5)<br><small>Plant and Soil · with Fangna Wang, Deze Liu, Dong Liu, Erik A. Hobbie, Feifei Zhu, [Guochen Li](/cdr-researcher-census/researchers/guochen-li-a5006651/) and 7 more</small> | Enhanced Weathering | 22 |
-| 2024 | [CO2 removal with enhanced wollastonite weathering in acidic and calcareous soils](https://doi.org/10.1007/s42832-024-0273-z)<br><small>Soil Ecology Letters · with Chenxia Su, Kai Huang, Li Xu, Qiang Zhou, Ronghua Kang, Wentao Huang and 1 more</small> | Enhanced Weathering | 11 |
-| 2024 | [Potential of land-based terrestrial carbon sinks to mitigate climate change](https://doi.org/10.5194/egusphere-egu24-2264)<br><small>preprint · with [Yunting Fang](/cdr-researcher-census/researchers/yunting-fang-a5012369/), Geshere Abdisa Gurmesa</small> | Enhanced Weathering | 1 |
+| 2026 | [OverlookedSoil Acidity Leads to Significant Overestimationof Carbon Sequestration in Enhanced Rock Weathering](https://openalex.org/W7172516588)<br><small>with Chenxia Su, Charles T. Driscoll, [Daniel S. Goll](/cdr-researcher-census/researchers/daniel-s-goll-a5063381/), [Ronghua Kang](/cdr-researcher-census/researchers/ronghua-kang-a5032068/), Weixing Zhu, Wentao Huang and 1 more</small> | Enhanced Weathering | 4 |
+| 2026 | [Effects of wollastonite application doses on rice yield and soil carbon sequestration](https://openalex.org/W7211866026)<br><small>with Fangna Wang, [Feifei Zhu](/cdr-researcher-census/researchers/feifei-zhu-a5055232/), Jin Xie, [Ronghua Kang](/cdr-researcher-census/researchers/ronghua-kang-a5032068/), Xin Chen, Xinwen Zhang and 5 more</small> | Enhanced Weathering | 2 |
+| 2026 | [Wollastonite enhances microbial diversity and ecological network stability](https://doi.org/10.1016/j.apsoil.2026.106894)<br><small>Applied Soil Ecology · with Yanzhi Wang, A. Wang, Chang Liu, Chenxia Su, Chunjie Tian, Di Liu and 9 more</small> | Enhanced Weathering | 1 |
+| 2025 | [Similar mineral-associated organic carbon formation but distinct efficiencies by powdered wollastonite addition between two soils](https://doi.org/10.1016/j.soilbio.2025.109979)<br><small>Soil Biology and Biochemistry · with Yongxue Yan, [Feifei Zhu](/cdr-researcher-census/researchers/feifei-zhu-a5055232/), Liming Yin, Shaobin Yan, Weidong Zhang, Yanfeng Bai and 2 more</small> | Enhanced Weathering | 8 |
+| 2025 | [Wollastonite improves soybean yield without toxic trace elements enrichment](https://doi.org/10.1007/s10705-025-10437-1)<br><small>Nutrient Cycling in Agroecosystems · with Yanzhi Wang, Chang Liu, Chao Gong, Chenxia Su, Dong Liu, [Feifei Zhu](/cdr-researcher-census/researchers/feifei-zhu-a5055232/) and 7 more</small> | Enhanced Weathering | 4 |
+| 2025 | [Carbon sequestration induced by enhanced silicate rock weathering in a temperate larch plantation in Northeastern China](https://doi.org/10.1016/j.foreco.2025.123135)<br><small>Forest Ecology and Management · with Zining Wu, Chenxia Su, [Daniel S. Goll](/cdr-researcher-census/researchers/daniel-s-goll-a5063381/), Meixia Gao, Qingwei Wang, [Ronghua Kang](/cdr-researcher-census/researchers/ronghua-kang-a5032068/) and 3 more</small> | Enhanced Weathering | 4 |
+| 2024 | [Wollastonite powder application increases rice yield and CO2 sequestration in a paddy field in Northeast China](https://doi.org/10.1007/s11104-024-06570-5)<br><small>Plant and Soil · with Fangna Wang, Deze Liu, Dong Liu, Erik A. Hobbie, [Feifei Zhu](/cdr-researcher-census/researchers/feifei-zhu-a5055232/), [Guochen Li](/cdr-researcher-census/researchers/guochen-li-a5006651/) and 7 more</small> | Enhanced Weathering | 37 |
+| 2024 | [CO2 removal with enhanced wollastonite weathering in acidic and calcareous soils](https://doi.org/10.1007/s42832-024-0273-z)<br><small>Soil Ecology Letters · with Chenxia Su, Kai Huang, Li Xu, Qiang Zhou, [Ronghua Kang](/cdr-researcher-census/researchers/ronghua-kang-a5032068/), Wentao Huang and 1 more</small> | Enhanced Weathering | 11 |
 
 ---
 

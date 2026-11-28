@@ -1,7 +1,7 @@
 ---
 title: "Luka Seamus Wright"
-description: "Luka Seamus Wright, Oceans Institute, Australia. CDR Researcher Census top lists (2026-11): Ocean CDR (worldwide rank 601 by activity, 93 by citations). 25 publications, h-index 6, 599 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Luka Seamus Wright, Oceans Institute, Australia. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 601 by activity, 93 by citations). 25 publications, h-index 6, 599 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/luka-seamus-wright-a5006758/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,12 +29,12 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Oceans Institute</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 601 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 93 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 601 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 93 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>6</td></tr>
   <tr><th>Citations</th><td>599</td></tr>
   <tr><th>Publications</th><td>25</td></tr>
-  <tr><th>Share of publications on CDR</th><td>12.0%</td></tr>
+  <tr><th>Share of publications on CDR</th><td>8.0%</td></tr>
   <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-1273-6256">ORCID</a> · <a href="https://openalex.org/A5006758701">OpenAlex</a></td></tr>
 </table>
@@ -43,13 +43,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [A model of macroalgal decomposition](https://openalex.org/W7160713443) | Ocean CDR | 0 |
-| 2023 | [Carbon sequestration and climate change mitigation using macroalgae: a state of knowledge review](https://doi.org/10.1111/brv.12990)<br><small>Biological reviews/Biological reviews of the Cambridge Philosophical Society · with [Albert Pessarrodona](/cdr-researcher-census/researchers/albert-pessarrodona-a5008690/), [Emily Pidgeon](/cdr-researcher-census/researchers/emily-pidgeon-a5090618/), [Jennifer Howard](/cdr-researcher-census/researchers/jennifer-howard-a5029102/), [Mathew A. Vanderklift](/cdr-researcher-census/researchers/mathew-a-vanderklift-a5109633/), [Rita Melo Franco-Santos](/cdr-researcher-census/researchers/rita-melo-franco-santos-a5036415/), [Thomas Wernberg](/cdr-researcher-census/researchers/thomas-wernberg-a5026692/) and 1 more</small> | Ocean CDR | 200 |
-| 2023 | [Temperature sensitivity of detrital photosynthesis](https://openalex.org/W4390166712)<br><small>with [Karen Filbee‐Dexter](/cdr-researcher-census/researchers/karen-filbeedexter-a5008910/), Taylor Simpkins, [Thomas Wernberg](/cdr-researcher-census/researchers/thomas-wernberg-a5026692/)</small> | Ocean CDR | 4 |
+| 2023 | [Carbon sequestration and climate change mitigation using macroalgae: a state of knowledge review](https://doi.org/10.1111/brv.12990)<br><small>Biological reviews/Biological reviews of the Cambridge Philosophical Society · with [Albert Pessarrodona](/cdr-researcher-census/researchers/albert-pessarrodona-a5008690/), [Emily Pidgeon](/cdr-researcher-census/researchers/emily-pidgeon-a5090618/), [Jennifer Howard](/cdr-researcher-census/researchers/jennifer-howard-a5029102/), [Mathew A. Vanderklift](/cdr-researcher-census/researchers/mathew-a-vanderklift-a5109633/), [Rita Melo Franco-Santos](/cdr-researcher-census/researchers/rita-melo-franco-santos-a5036415/), [Thomas Wernberg](/cdr-researcher-census/researchers/thomas-wernberg-a5026692/) and 1 more</small> | Ocean CDR | 221 |
 
 ---
 

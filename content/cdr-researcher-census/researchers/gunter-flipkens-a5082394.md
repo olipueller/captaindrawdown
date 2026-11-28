@@ -1,7 +1,7 @@
 ---
 title: "Gunter Flipkens"
-description: "Gunter Flipkens, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-11): Enhanced Weathering (worldwide rank 627 by activity, 92 by citations). 16 publications, h-index 5, 215 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Gunter Flipkens, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-11.5): Enhanced Weathering (worldwide rank 627 by activity, 92 by citations). 16 publications, h-index 5, 215 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/gunter-flipkens-a5082394/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -28,14 +28,14 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>University of Antwerp</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
-  <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 627 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 92 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11)</td></tr>
+  <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 627 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 92 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>5</td></tr>
   <tr><th>Citations</th><td>215</td></tr>
   <tr><th>Publications</th><td>16</td></tr>
-  <tr><th>Share of publications on CDR</th><td>31.2%</td></tr>
-  <tr><th>Trajectory</th><td>Declining</td></tr>
+  <tr><th>Share of publications on CDR</th><td>43.8%</td></tr>
+  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-5645-4672">ORCID</a> · <a href="https://openalex.org/A5082394090">OpenAlex</a></td></tr>
 </table>
 
@@ -43,15 +43,16 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 4, Enhanced Weathering 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [The carbon dioxide removal potential of cement and lime kiln dust via ocean alkalinity enhancement](https://doi.org/10.5194/bg-23-399-2026)<br><small>Biogeosciences · with Greet Lembregts, [Filip J. R. Meysman](/cdr-researcher-census/researchers/filip-j-r-meysman-a5039479/)</small> | Ocean CDR | 4 |
-| 2023 | [Enhanced olivine dissolution in seawater through continuous grain collisions](https://doi.org/10.1016/j.gca.2023.09.002)<br><small>Geochimica et Cosmochimica Acta · with [Filip J. R. Meysman](/cdr-researcher-census/researchers/filip-j-r-meysman-a5039479/), Géraldine Fiers, [Michael Fuhr](/cdr-researcher-census/researchers/michael-fuhr-a5072752/), [Raewyn M. Town](/cdr-researcher-census/researchers/raewyn-m-town-a5062716/), [Ronny Blust](/cdr-researcher-census/researchers/ronny-blust-a5080111/)</small> | Enhanced Weathering; Ocean CDR | 53 |
-| 2023 | [Acute bioaccumulation and chronic toxicity of olivine in the marine amphipod Gammarus locusta](https://doi.org/10.1016/j.aquatox.2023.106662)<br><small>Aquatic Toxicology · with Katharina Horoba, Kobe Bostyn, Luna Geerts, [Raewyn M. Town](/cdr-researcher-census/researchers/raewyn-m-town-a5062716/), [Ronny Blust](/cdr-researcher-census/researchers/ronny-blust-a5080111/)</small> | Enhanced Weathering | 26 |
-| 2023 | [Olivine avoidance behaviour by marine gastropods (Littorina littorea L.) and amphipods (Gammarus locusta L.) within the context of ocean alkalinity enhancement](https://doi.org/10.1016/j.ecoenv.2023.115840)<br><small>Ecotoxicology and Environmental Safety · with Jordy Salden, Kyle T’Jollyn, [Raewyn M. Town](/cdr-researcher-census/researchers/raewyn-m-town-a5062716/), Vincent Dujardin, [Ronny Blust](/cdr-researcher-census/researchers/ronny-blust-a5080111/)</small> | Enhanced Weathering; Ocean CDR | 15 |
-| 2021 | [Deriving Nickel (Ni(II)) and Chromium (Cr(III)) Based Environmentally Safe Olivine Guidelines for Coastal Enhanced Silicate Weathering](https://doi.org/10.1021/acs.est.1c02974)<br><small>Environmental Science & Technology · with [Ronny Blust](/cdr-researcher-census/researchers/ronny-blust-a5080111/), [Raewyn M. Town](/cdr-researcher-census/researchers/raewyn-m-town-a5062716/)</small> | Enhanced Weathering; Ocean CDR | 97 |
+| 2026 | [The carbon dioxide removal potential of cement and lime kiln dust via ocean alkalinity enhancement](https://doi.org/10.5194/bg-23-399-2026)<br><small>Biogeosciences · with Greet Lembregts, [Filip J. R. Meysman](/cdr-researcher-census/researchers/filip-j-r-meysman-a5039479/)</small> | Ocean CDR | 5 |
+| 2024 | [Coastal enhanced olivine weathering for climate change mitigation: investigating the CO2 sequestration potential and ecotoxicological risks](https://openalex.org/W4399630070) | Ocean CDR | 0 |
+| 2023 | [Enhanced olivine dissolution in seawater through continuous grain collisions](https://doi.org/10.1016/j.gca.2023.09.002)<br><small>Geochimica et Cosmochimica Acta · with [Filip J. R. Meysman](/cdr-researcher-census/researchers/filip-j-r-meysman-a5039479/), Géraldine Fiers, [Michael Fuhr](/cdr-researcher-census/researchers/michael-fuhr-a5072752/), [Raewyn M. Town](/cdr-researcher-census/researchers/raewyn-m-town-a5062716/), [Ronny Blust](/cdr-researcher-census/researchers/ronny-blust-a5080111/)</small> | Ocean CDR | 57 |
+| 2023 | [Acute bioaccumulation and chronic toxicity of olivine in the marine amphipod Gammarus locusta](https://doi.org/10.1016/j.aquatox.2023.106662)<br><small>Aquatic Toxicology · with Katharina Horoba, Kobe Bostyn, Luna Geerts, [Raewyn M. Town](/cdr-researcher-census/researchers/raewyn-m-town-a5062716/), [Ronny Blust](/cdr-researcher-census/researchers/ronny-blust-a5080111/)</small> | Ocean CDR | 28 |
+| 2023 | [Olivine avoidance behaviour by marine gastropods (Littorina littorea L.) and amphipods (Gammarus locusta L.) within the context of ocean alkalinity enhancement](https://doi.org/10.1016/j.ecoenv.2023.115840)<br><small>Ecotoxicology and Environmental Safety · with Jordy Salden, Kyle T’Jollyn, [Raewyn M. Town](/cdr-researcher-census/researchers/raewyn-m-town-a5062716/), Vincent Dujardin, [Ronny Blust](/cdr-researcher-census/researchers/ronny-blust-a5080111/)</small> | Ocean CDR | 17 |
+| 2021 | [Deriving Nickel (Ni(II)) and Chromium (Cr(III)) Based Environmentally Safe Olivine Guidelines for Coastal Enhanced Silicate Weathering](https://doi.org/10.1021/acs.est.1c02974)<br><small>Environmental Science & Technology · with [Ronny Blust](/cdr-researcher-census/researchers/ronny-blust-a5080111/), [Raewyn M. Town](/cdr-researcher-census/researchers/raewyn-m-town-a5062716/)</small> | Ocean CDR | 103 |
 
 ---
 

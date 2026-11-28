@@ -1,7 +1,7 @@
 ---
 title: "Kadambot H. M. Siddique"
-description: "Kadambot H. M. Siddique, The University of Western Australia, Australia. CDR Researcher Census top lists (2026-11): Biochar (worldwide rank 81 by activity, 796 by citations). 1429 publications, h-index 139, 76,253 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:46+00:00
+description: "Kadambot H. M. Siddique, The University of Western Australia, Australia. CDR Researcher Census top lists (2026-11.5): Biochar (worldwide rank 81 by activity, 796 by citations). 1429 publications, h-index 139, 76,253 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:43+00:00
 url: "/cdr-researcher-census/researchers/kadambot-h-m-siddique-a5082109/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,13 +29,13 @@ robots: "index, follow"
   <tr><th>Institution</th><td>The University of Western Australia</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 81 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 796 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 81 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 796 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>139</td></tr>
   <tr><th>Citations</th><td>76,253</td></tr>
   <tr><th>Publications</th><td>1429</td></tr>
-  <tr><th>Share of publications on CDR</th><td>2.1%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
+  <tr><th>Share of publications on CDR</th><td>1.5%</td></tr>
+  <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-6097-4235">ORCID</a> · <a href="https://openalex.org/A5082109205">OpenAlex</a></td></tr>
 </table>
 
@@ -43,18 +43,19 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 8. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 8, BECCS 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Soil organic carbon decomposition in response to moisture, microbial communities, and biochar addition in Alfisols](https://doi.org/10.1007/s42773-025-00513-8)<br><small>Biochar · with Yue Pan, Hongtao Zou, Jie Meng, Na Yu, [Nanthi Bolan](/cdr-researcher-census/researchers/nanthi-bolan-a5007065/), Ruifan Ren and 3 more</small> | Biochar | 12 |
-| 2026 | [Weathering of biochar: implications to soil health, carbon sequestration and soil remediation](https://openalex.org/W7162297556)<br><small>with [Nanthi Bolan](/cdr-researcher-census/researchers/nanthi-bolan-a5007065/), [Arthur Groß](/cdr-researcher-census/researchers/arthur-gro-a5072098/), David Houben, Joshua T. Padilla, José Lucas Martins Melo, Kurt Arnold Spokas and 6 more</small> | Biochar | 7 |
-| 2026 | [Alternate wet‑dry irrigation coupled with magnesium-biochar fertilizer improves carbon sequestration, NH₃ mitigation, and water‑N use efficiency in rice paddies](https://doi.org/10.1016/j.eti.2026.104765)<br><small>Environmental Technology & Innovation · with Yanqi Li, [Daocai Chi](/cdr-researcher-census/researchers/daocai-chi-a5083421/), Fuzheng Gong, [Nanthi Bolan](/cdr-researcher-census/researchers/nanthi-bolan-a5007065/), Xuanming Wang, Yu Guan and 1 more</small> | Biochar | 1 |
+| 2026 | [Weathering of biochar: implications to soil health, carbon sequestration and soil remediation](https://openalex.org/W7162297556)<br><small>with [Nanthi Bolan](/cdr-researcher-census/researchers/nanthi-bolan-a5007065/), [Arthur Groß](/cdr-researcher-census/researchers/arthur-gro-a5072098/), David Houben, Joshua T. Padilla, José Lucas Martins Melo, Kurt Arnold Spokas and 5 more</small> | Biochar | 7 |
+| 2026 | [Reconciling soil health benefits with the carbon sequestration potential of organic carbonaceous amendments](https://openalex.org/W7153551221)<br><small>with [Nanthi Bolan](/cdr-researcher-census/researchers/nanthi-bolan-a5007065/), Ch. Srinivasarao, Charles Spillane, Jaishankar Nagarajan, Juhi Gupta, Manish Kumar and 7 more</small> | Biochar | 0 |
+| 2026 | [Long-term straw-derived biochar can improve maize productivity by altering soil aggregation, stoichiometric imbalance and carbon accumulation in semiarid farmland](https://openalex.org/W7238748539)<br><small>with E K Liu, Guoxia Zhou, Lin Sun, Peng Zhang, Shutong Guo, Ting Wei and 2 more</small> | Biochar | 0 |
+| 2025 | [Land-based climate mitigation strategies for achieving net zero emissions in India](https://doi.org/10.3389/fclim.2025.1538816)<br><small>Frontiers in Climate · with Deepak Jaiswal, A. S. Sajitha, Amit Kushwaha, T. R. Jayalekshmi, Sruthi Surendran</small> | BECCS | 11 |
+| 2025 | [Mitigation of Greenhouse Gas Emissions Using Straw Biochar in Arid Regions of Northwest China: Evidence from Field Experiments](https://openalex.org/W4409658466)<br><small>with Dongliang Zhang, Jiayin Pang, Wei Yang, Yonglin Jia, [Zhongyi Qu](/cdr-researcher-census/researchers/zhongyi-qu-a5031916/)</small> | Biochar | 6 |
 | 2025 | [Biochar and moisture variability shape soil carbon pools via microbial carbon-degrading genes](https://doi.org/10.1016/j.jenvman.2025.128157)<br><small>Journal of Environmental Management · with Yue Pan, Hongpeng Guo, Hongtao Zou, Jie Meng, Na Yu, [Nanthi Bolan](/cdr-researcher-census/researchers/nanthi-bolan-a5007065/) and 5 more</small> | Biochar | 1 |
-| 2024 | [Ammoniated straw returning: A win-win strategy for increasing crop production and soil carbon sequestration](https://doi.org/10.1016/j.agee.2023.108879)<br><small>Agriculture Ecosystems & Environment · with Jinchao Li, Naijiang Wang, Nanping Lin, Qin’ge Dong, Tibin Zhang, Yanxin Fang and 2 more</small> | Biochar | 35 |
-| 2023 | [Environment and agricultural practices regulate enhanced biochar-induced soil carbon pools and crop yield: A meta-analysis](https://doi.org/10.1016/j.scitotenv.2023.167290)<br><small>The Science of The Total Environment · with Nanhai Zhang, Enke Liu, Gaoxiang Liu, Qi‐Lin Zhang, Shikun Sun, Xiaolong Ren and 5 more</small> | Biochar | 64 |
-| 2023 | [The response of crop yield, carbon sequestration, and global warming potential to straw and biochar applications: A meta-analysis](https://doi.org/10.1016/j.scitotenv.2023.167884)<br><small>The Science of The Total Environment · with Rong Liu, Hao Feng, Jiawang Zhong, Peng Zhao, Qin’ge Dong, Xiangsheng Zhan and 1 more</small> | Biochar | 40 |
-| 2023 | [Enhancing carbon sequestration and greenhouse gas mitigation in semiarid farmland: The promising role of biochar application with biodegradable film mulching](https://doi.org/10.1016/j.jia.2023.12.011)<br><small>Journal of Integrative Agriculture · with Jinwen Pang, Enke Liu, Jun Zhang, Qi‐Lin Zhang, Tianxiang Qi, Weijun Zhang and 5 more</small> | Biochar | 9 |
+| 2023 | [Environment and agricultural practices regulate enhanced biochar-induced soil carbon pools and crop yield: A meta-analysis](https://doi.org/10.1016/j.scitotenv.2023.167290)<br><small>The Science of The Total Environment · with Nanhai Zhang, Enke Liu, Gaoxiang Liu, Qi‐Lin Zhang, Shikun Sun, Xiaolong Ren and 5 more</small> | Biochar | 72 |
+| 2023 | [The response of crop yield, carbon sequestration, and global warming potential to straw and biochar applications: A meta-analysis](https://doi.org/10.1016/j.scitotenv.2023.167884)<br><small>The Science of The Total Environment · with Rong Liu, Hao Feng, Jiawang Zhong, Peng Zhao, Qin’ge Dong, Xiangsheng Zhan and 1 more</small> | Biochar | 42 |
+| 2023 | [Enhancing carbon sequestration and greenhouse gas mitigation in semiarid farmland: The promising role of biochar application with biodegradable film mulching](https://doi.org/10.1016/j.jia.2023.12.011)<br><small>Journal of Integrative Agriculture · with Jinwen Pang, Enke Liu, Jun Zhang, Qi‐Lin Zhang, Tianxiang Qi, Weijun Zhang and 5 more</small> | Biochar | 18 |
 
 ---
 

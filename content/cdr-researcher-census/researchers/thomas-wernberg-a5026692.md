@@ -1,7 +1,7 @@
 ---
 title: "Thomas Wernberg"
-description: "Thomas Wernberg, University of Western Australia, Australia. CDR Researcher Census top lists (2026-11): Ocean CDR (worldwide rank 846 by activity, 55 by citations). 345 publications, h-index 92, 42,080 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Thomas Wernberg, University of Western Australia, Australia. CDR Researcher Census top lists (2026-11.5): Ocean CDR (worldwide rank 846 by activity, 55 by citations). 345 publications, h-index 92, 42,080 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:43+00:00
 url: "/cdr-researcher-census/researchers/thomas-wernberg-a5026692/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,13 +29,13 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Western Australia</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 846 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 55 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 846 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 55 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>92</td></tr>
   <tr><th>Citations</th><td>42,080</td></tr>
   <tr><th>Publications</th><td>345</td></tr>
-  <tr><th>Share of publications on CDR</th><td>0.9%</td></tr>
-  <tr><th>Trajectory</th><td>Exiting</td></tr>
+  <tr><th>Share of publications on CDR</th><td>1.4%</td></tr>
+  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-1185-9745">ORCID</a> · <a href="https://openalex.org/A5026692680">OpenAlex</a></td></tr>
 </table>
 
@@ -43,13 +43,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2024 | [Carbon removal and climate change mitigation by seaweed farming: A state of knowledge review](https://doi.org/10.1016/j.scitotenv.2024.170525)<br><small>The Science of The Total Environment · with [Albert Pessarrodona](/cdr-researcher-census/researchers/albert-pessarrodona-a5008690/), [Emily Pidgeon](/cdr-researcher-census/researchers/emily-pidgeon-a5090618/), [Jennifer Howard](/cdr-researcher-census/researchers/jennifer-howard-a5029102/), [Karen Filbee‐Dexter](/cdr-researcher-census/researchers/karen-filbeedexter-a5008910/)</small> | Ocean CDR | 97 |
-| 2023 | [Carbon sequestration and climate change mitigation using macroalgae: a state of knowledge review](https://doi.org/10.1111/brv.12990)<br><small>Biological reviews/Biological reviews of the Cambridge Philosophical Society · with [Albert Pessarrodona](/cdr-researcher-census/researchers/albert-pessarrodona-a5008690/), [Emily Pidgeon](/cdr-researcher-census/researchers/emily-pidgeon-a5090618/), [Jennifer Howard](/cdr-researcher-census/researchers/jennifer-howard-a5029102/), [Luka Seamus Wright](/cdr-researcher-census/researchers/luka-seamus-wright-a5006758/), [Mathew A. Vanderklift](/cdr-researcher-census/researchers/mathew-a-vanderklift-a5109633/), [Rita Melo Franco-Santos](/cdr-researcher-census/researchers/rita-melo-franco-santos-a5036415/) and 1 more</small> | Ocean CDR | 200 |
-| 2023 | [Temperature sensitivity of detrital photosynthesis](https://openalex.org/W4390166712)<br><small>with [Luka Seamus Wright](/cdr-researcher-census/researchers/luka-seamus-wright-a5006758/), [Karen Filbee‐Dexter](/cdr-researcher-census/researchers/karen-filbeedexter-a5008910/), Taylor Simpkins</small> | Ocean CDR | 4 |
+| 2026 | [Temperate Seaweed Farms May Be Better at Reducing Emissions than Removing Carbon](https://doi.org/10.1007/978-3-032-02955-3_12)<br><small>Developments in applied phycology. · with [Albert Pessarrodona](/cdr-researcher-census/researchers/albert-pessarrodona-a5008690/), T Wernberg, [Karen Filbee‐Dexter](/cdr-researcher-census/researchers/karen-filbeedexter-a5008910/)</small> | Ocean CDR | 3 |
+| 2026 | [Seaweed carbon removal cannot keep up with climate-driven loss](https://openalex.org/W7211973535)<br><small>with [Albert Pessarrodona](/cdr-researcher-census/researchers/albert-pessarrodona-a5008690/), [Karen Filbee‐Dexter](/cdr-researcher-census/researchers/karen-filbeedexter-a5008910/), Kira A. Krumhansl</small> | Ocean CDR | 0 |
+| 2024 | [Carbon removal and climate change mitigation by seaweed farming: A state of knowledge review](https://doi.org/10.1016/j.scitotenv.2024.170525)<br><small>The Science of The Total Environment · with [Albert Pessarrodona](/cdr-researcher-census/researchers/albert-pessarrodona-a5008690/), [Emily Pidgeon](/cdr-researcher-census/researchers/emily-pidgeon-a5090618/), [Jennifer Howard](/cdr-researcher-census/researchers/jennifer-howard-a5029102/), [Karen Filbee‐Dexter](/cdr-researcher-census/researchers/karen-filbeedexter-a5008910/)</small> | Ocean CDR | 110 |
+| 2023 | [Carbon sequestration and climate change mitigation using macroalgae: a state of knowledge review](https://doi.org/10.1111/brv.12990)<br><small>Biological reviews/Biological reviews of the Cambridge Philosophical Society · with [Albert Pessarrodona](/cdr-researcher-census/researchers/albert-pessarrodona-a5008690/), [Emily Pidgeon](/cdr-researcher-census/researchers/emily-pidgeon-a5090618/), [Jennifer Howard](/cdr-researcher-census/researchers/jennifer-howard-a5029102/), [Luka Seamus Wright](/cdr-researcher-census/researchers/luka-seamus-wright-a5006758/), [Mathew A. Vanderklift](/cdr-researcher-census/researchers/mathew-a-vanderklift-a5109633/), [Rita Melo Franco-Santos](/cdr-researcher-census/researchers/rita-melo-franco-santos-a5036415/) and 1 more</small> | Ocean CDR | 221 |
 
 ---
 

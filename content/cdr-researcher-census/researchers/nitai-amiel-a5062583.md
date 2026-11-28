@@ -1,0 +1,54 @@
+---
+title: "Nitai Amiel"
+description: "Nitai Amiel, Weizmann Institute of Science, Israel. 14 publications, h-index 5, 76 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
+url: "/cdr-researcher-census/researchers/nitai-amiel-a5062583/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Nitai Amiel",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/nitai-amiel-a5062583/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "Weizmann Institute of Science"
+  },
+  "sameAs": [
+    "https://orcid.org/0000-0002-3808-5308",
+    "https://openalex.org/A5062583515"
+  ]
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>Weizmann Institute of Science</td></tr>
+  <tr><th>Country</th><td>Israel</td></tr>
+  <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
+  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>h-index</th><td>5</td></tr>
+  <tr><th>Citations</th><td>76</td></tr>
+  <tr><th>Publications</th><td>14</td></tr>
+  <tr><th>Share of publications on CDR</th><td>14.3%</td></tr>
+  <tr><th>Trajectory</th><td>Growing</td></tr>
+  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-3808-5308">ORCID</a> · <a href="https://openalex.org/A5062583515">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biomass Burial 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2026 | [Ideas and perspectives: Max MACS – constraining the potential global scale of Marine Anoxic Carbon Storage for CO 2 removal](https://openalex.org/W7163922739)<br><small>with [Aaron M. Martinez](/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/), [Adrian Stănică](/cdr-researcher-census/researchers/adrian-stanica-a5081011/), [Allison Matzelle](/cdr-researcher-census/researchers/allison-matzelle-a5108934/), [Andreas Neumann](/cdr-researcher-census/researchers/andreas-neumann-a5119531/), [Andrew  K. Sweetman](/cdr-researcher-census/researchers/andrew-k-sweetman-a5136150/), [Antoine Crémière](/cdr-researcher-census/researchers/antoine-cremiere-a5076129/) and 25 more</small> | Biomass Burial | 4 |
+| 2025 | [Long-term incubations reveal geochemical controls on wood biomass preservation at the anoxic sediment-water interface](https://doi.org/10.31223/x5xf21)<br><small>with Haim Lahovitski, Maxim Rubin‐Blum, [Peter Krost](/cdr-researcher-census/researchers/peter-krost-a5070793/), [Dror L. Angel](/cdr-researcher-census/researchers/dror-l-angel-a5021596/)</small> | Biomass Burial | 0 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

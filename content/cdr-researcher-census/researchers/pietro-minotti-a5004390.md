@@ -1,0 +1,50 @@
+---
+title: "Pietro Minotti"
+description: "Pietro Minotti, ETH Zurich, Switzerland. 1 publications, h-index 1, 96 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
+url: "/cdr-researcher-census/researchers/pietro-minotti-a5004390/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Pietro Minotti",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/pietro-minotti-a5004390/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "ETH Zurich"
+  },
+  "sameAs": "https://openalex.org/A5004390552"
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>ETH Zurich</td></tr>
+  <tr><th>Country</th><td>Switzerland</td></tr>
+  <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
+  <tr><th>Career stage</th><td>Early-career</td></tr>
+  <tr><th>h-index</th><td>1</td></tr>
+  <tr><th>Citations</th><td>96</td></tr>
+  <tr><th>Publications</th><td>1</td></tr>
+  <tr><th>Share of publications on CDR</th><td>100.0%</td></tr>
+  <tr><th>Trajectory</th><td>Stable</td></tr>
+  <tr><th>Profiles</th><td><a href="https://openalex.org/A5004390552">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biomass Burial 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2022 | [Carbon Footprint Assessment of a Novel Bio-Based Composite for Building Insulation](https://openalex.org/W4210708377)<br><small>with [Francesco Pittau](/cdr-researcher-census/researchers/francesco-pittau-a5067742/), [Guillaume Habert](/cdr-researcher-census/researchers/guillaume-habert-a5027931/), [Ingrid Paoletti](/cdr-researcher-census/researchers/ingrid-paoletti-a5008826/), [Olga Beatrice Carcassi](/cdr-researcher-census/researchers/olga-beatrice-carcassi-a5020135/), [Sophie Claude](/cdr-researcher-census/researchers/sophie-claude-a5074749/)</small> | Biomass Burial | 96 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

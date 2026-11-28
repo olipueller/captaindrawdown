@@ -1,7 +1,7 @@
 ---
 title: "Wenmei Jiang"
-description: "Wenmei Jiang, Chinese Academy of Sciences, China. CDR Researcher Census top lists (2026-11): DAC (worldwide rank 5737 by activity, 54 by citations). 19 publications, h-index 8, 442 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Wenmei Jiang, Chinese Academy of Sciences, China. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 5737 by activity, 54 by citations). 19 publications, h-index 8, 442 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/wenmei-jiang-a5038647/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -26,7 +26,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Chinese Academy of Sciences</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 5737 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 54 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 5737 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 54 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>8</td></tr>
   <tr><th>Citations</th><td>442</td></tr>
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2022 | [Current status and pillars of direct air capture technologies](https://doi.org/10.1016/j.isci.2022.103990)<br><small>iScience · with [Mihrimah Ozkan](/cdr-researcher-census/researchers/mihrimah-ozkan-a5039562/), [Anthony D. Ruiz](/cdr-researcher-census/researchers/anthony-d-ruiz-a5014537/), [Saswat Priyadarshi Nayak](/cdr-researcher-census/researchers/saswat-priyadarshi-nayak-a5024712/)</small> | DAC | 384 |
+| 2022 | [Current status and pillars of direct air capture technologies](https://doi.org/10.1016/j.isci.2022.103990)<br><small>iScience · with [Mihrimah Ozkan](/cdr-researcher-census/researchers/mihrimah-ozkan-a5039562/), [Anthony D. Ruiz](/cdr-researcher-census/researchers/anthony-d-ruiz-a5014537/), [Saswat Priyadarshi Nayak](/cdr-researcher-census/researchers/saswat-priyadarshi-nayak-a5024712/)</small> | DAC | 430 |
 
 ---
 

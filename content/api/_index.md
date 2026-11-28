@@ -4,7 +4,7 @@ description: "Read-only JSON API for the Captain Drawdown datasets: companies, r
 url: "/api/"
 ---
 
-Read-only JSON, served as static files: no key, no sign-up. Every response carries `version`, `as_of`, `license` and `cite_as`. Current release **2026-11.5** (2026-11-16), 1,077 files.
+Read-only JSON, served as static files: no key, no sign-up. Every response carries `version`, `as_of`, `license` and `cite_as`. Current release **2026-11.6** (2026-11-28), 1,079 files.
 
 | Endpoint | What you get |
 |---|---|

@@ -1,0 +1,50 @@
+---
+title: "Nahum McLean"
+description: "Nahum McLean, University of Technology Sydney, Australia. 3 publications, h-index 2, 25 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
+url: "/cdr-researcher-census/researchers/nahum-mclean-a5071564/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Nahum McLean",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/nahum-mclean-a5071564/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "University of Technology Sydney"
+  },
+  "sameAs": "https://openalex.org/A5071564813"
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>University of Technology Sydney</td></tr>
+  <tr><th>Country</th><td>Australia</td></tr>
+  <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
+  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>h-index</th><td>2</td></tr>
+  <tr><th>Citations</th><td>25</td></tr>
+  <tr><th>Publications</th><td>3</td></tr>
+  <tr><th>Share of publications on CDR</th><td>33.3%</td></tr>
+  <tr><th>Trajectory</th><td>Exiting</td></tr>
+  <tr><th>Profiles</th><td><a href="https://openalex.org/A5071564813">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biomass Burial 1, Ocean CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2023 | [Biomasonry products from macroalgae: A design driven approach to developing biomaterials for carbon storage](https://openalex.org/W4387197600)<br><small>with [Geoff Isaac](/cdr-researcher-census/researchers/geoff-isaac-a5061475/), [Kate Scardifield](/cdr-researcher-census/researchers/kate-scardifield-a5081874/), [Peter J. Ralph](/cdr-researcher-census/researchers/peter-j-ralph-a5031307/), [Tim Schork](/cdr-researcher-census/researchers/tim-schork-a5089885/), [Unnikrishnan Kuzhiumparambil](/cdr-researcher-census/researchers/unnikrishnan-kuzhiumparambil-a5103099/)</small> | Biomass Burial; Ocean CDR | 23 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

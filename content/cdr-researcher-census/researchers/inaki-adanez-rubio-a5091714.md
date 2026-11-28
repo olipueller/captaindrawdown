@@ -1,7 +1,7 @@
 ---
 title: "Iñaki Adánez-Rubio"
-description: "Iñaki Adánez-Rubio, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-11): BECCS (worldwide rank 91 by activity, 2098 by citations). 71 publications, h-index 26, 2,267 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Iñaki Adánez-Rubio, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 91 by activity, 2098 by citations). 71 publications, h-index 26, 2,267 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/inaki-adanez-rubio-a5091714/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,12 +29,12 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Instituto de Carboquímica</td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 91 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 2098 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 91 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 2098 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>26</td></tr>
   <tr><th>Citations</th><td>2,267</td></tr>
   <tr><th>Publications</th><td>71</td></tr>
-  <tr><th>Share of publications on CDR</th><td>4.2%</td></tr>
+  <tr><th>Share of publications on CDR</th><td>5.6%</td></tr>
   <tr><th>Trajectory</th><td>Growing</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-9579-2551">ORCID</a> · <a href="https://openalex.org/A5091714012">OpenAlex</a></td></tr>
 </table>
@@ -43,13 +43,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Low-cost copper ore oxygen carrier for Bio-CLOU systems: performance assessment and potential for negative-carbon bioenergy (BECCS)](https://openalex.org/W7155034208)<br><small>with TIAGO ROBERTO DA COSTA, Amirhossein Filsouf, Dulce Maria Araújo Melo, Dulce Maria de Araújo Melo, Renata Martins Braga, Juan Adánez</small> | BECCS | 1 |
-| 2026 | [Advanced materials for Chemical Looping processes](https://openalex.org/W7219992176)<br><small>with Amirhossein Filsouf, María Teresa Mendiara Negredo</small> | BECCS | 0 |
-| 2025 | [Negative CO2 emissions through iG-CLC of pinus residue in a continuous unit of 0.5 kWth using a natural Mn-based oxygen carrier](https://doi.org/10.1016/j.biombioe.2025.107681)<br><small>Biomass and Bioenergy · with Gislane Pinho de Oliveira, Dulce Maria de Araújo Melo, Renata Martins Braga, TIAGO ROBERTO DA COSTA, Juan Adánez</small> | BECCS | 4 |
+| 2026 | [Low-cost copper ore oxygen carrier for Bio-CLOU systems: performance assessment and potential for negative-carbon bioenergy (BECCS)](https://openalex.org/W7155034208)<br><small>with TIAGO ROBERTO DA COSTA, [Amirhossein Filsouf](/cdr-researcher-census/researchers/amirhossein-filsouf-a5049241/), Dulce Maria de Araújo Melo, Renata Martins Braga, [Juan Adánez](/cdr-researcher-census/researchers/juan-adanez-a5005651/)</small> | BECCS | 1 |
+| 2026 | [Advanced materials for Chemical Looping processes](https://openalex.org/W7219992176)<br><small>with [Amirhossein Filsouf](/cdr-researcher-census/researchers/amirhossein-filsouf-a5049241/), María Teresa Mendiara Negredo</small> | BECCS | 0 |
+| 2025 | [Negative CO2 emissions through iG-CLC of pinus residue in a continuous unit of 0.5 kWth using a natural Mn-based oxygen carrier](https://doi.org/10.1016/j.biombioe.2025.107681)<br><small>Biomass and Bioenergy · with Gislane Pinho de Oliveira, Dulce Maria de Araújo Melo, Renata Martins Braga, TIAGO ROBERTO DA COSTA, [Juan Adánez](/cdr-researcher-census/researchers/juan-adanez-a5005651/)</small> | BECCS | 4 |
+| 2024 | [Ash Interaction with Two Cu-Based Magnetic Oxygen Carriers during Biomass Combustion by the Chemical Looping with Oxygen Uncoupling Process](https://openalex.org/W4403129579)<br><small>with [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), [Amirhossein Filsouf](/cdr-researcher-census/researchers/amirhossein-filsouf-a5049241/), [Juan Adánez](/cdr-researcher-census/researchers/juan-adanez-a5005651/), [Teresa Mendiara](/cdr-researcher-census/researchers/teresa-mendiara-a5039958/)</small> | BECCS | 12 |
 
 ---
 

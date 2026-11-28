@@ -1,0 +1,55 @@
+---
+title: "Norhuda Abdul Manaf"
+description: "Norhuda Abdul Manaf, University of Technology Malaysia, Malaysia. 77 publications, h-index 15, 740 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
+url: "/cdr-researcher-census/researchers/norhuda-abdul-manaf-a5042262/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Norhuda Abdul Manaf",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/norhuda-abdul-manaf-a5042262/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "University of Technology Malaysia"
+  },
+  "sameAs": [
+    "https://orcid.org/0000-0002-4548-6425",
+    "https://openalex.org/A5042262689"
+  ]
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>University of Technology Malaysia</td></tr>
+  <tr><th>Country</th><td>Malaysia</td></tr>
+  <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>h-index</th><td>15</td></tr>
+  <tr><th>Citations</th><td>740</td></tr>
+  <tr><th>Publications</th><td>77</td></tr>
+  <tr><th>Share of publications on CDR</th><td>3.9%</td></tr>
+  <tr><th>Trajectory</th><td>Growing</td></tr>
+  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-4548-6425">ORCID</a> · <a href="https://openalex.org/A5042262689">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 3, DAC 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2026 | [Operational insights into a biomass gasification with carbon capture as a CO2 removal technology](https://openalex.org/W7138403369)<br><small>with Liew Zheng Liang, Ahmad Aiman Azmi, Ali Abbas, Josephine Hannah Macdonald, [Nilay Shah](/cdr-researcher-census/researchers/nilay-shah-a5078158/), Nursyuhada Kamaruzaman and 1 more</small> | BECCS | 5 |
+| 2026 | [Investment and Operational Optimisation of a Dual Carbon Capture with Bioenergy System](https://openalex.org/W7220857748)<br><small>with Muhammad Fitri Shahrim, Sharmila Loganathan, [Nilay Shah](/cdr-researcher-census/researchers/nilay-shah-a5078158/)</small> | BECCS; DAC | 1 |
+| 2026 | [Synergistic integration of direct air capture in bioenergy systems](https://openalex.org/W7165375642)<br><small>with Nor Syuriaty Jaafar, Noor Fatina Emelin Nor Fadzil, [Nilay Shah](/cdr-researcher-census/researchers/nilay-shah-a5078158/)</small> | BECCS; DAC | 0 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

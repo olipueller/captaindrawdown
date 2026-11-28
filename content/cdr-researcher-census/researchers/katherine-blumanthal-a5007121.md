@@ -1,7 +1,7 @@
 ---
 title: "Katherine Blumanthal"
-description: "Katherine Blumanthal. CDR Researcher Census top lists (2026-11): DAC (worldwide rank 6066 by activity, 11 by citations). 2 publications, h-index 1, 773 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Katherine Blumanthal. CDR Researcher Census top lists (2026-11.5): DAC (worldwide rank 6066 by activity, 11 by citations). 2 publications, h-index 1, 773 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/katherine-blumanthal-a5007121/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -20,7 +20,7 @@ robots: "index, follow"
 
 <table class="company-facts cd-facts">
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 6066 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 11 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 6066 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 11 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>1</td></tr>
   <tr><th>Citations</th><td>773</td></tr>
@@ -37,7 +37,7 @@ robots: "index, follow"
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2021 | [A review of direct air capture (DAC): scaling up commercial technologies and innovating for the future](https://doi.org/10.1088/2516-1083/abf1ce)<br><small>Progress in Energy · with [Noah McQueen](/cdr-researcher-census/researchers/noah-mcqueen-a5036880/), [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/), [Katherine Vaz Gomes](/cdr-researcher-census/researchers/katherine-vaz-gomes-a5056999/), [Maxwell Pisciotta](/cdr-researcher-census/researchers/maxwell-pisciotta-a5082529/), [Jennifer Wilcox](/cdr-researcher-census/researchers/jennifer-wilcox-a5062642/)</small> | DAC | 773 |
+| 2021 | [A review of direct air capture (DAC): scaling up commercial technologies and innovating for the future](https://doi.org/10.1088/2516-1083/abf1ce)<br><small>Progress in Energy · with [Noah McQueen](/cdr-researcher-census/researchers/noah-mcqueen-a5036880/), [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/), [Katherine Vaz Gomes](/cdr-researcher-census/researchers/katherine-vaz-gomes-a5056999/), [Maxwell Pisciotta](/cdr-researcher-census/researchers/maxwell-pisciotta-a5082529/), [Jennifer Wilcox](/cdr-researcher-census/researchers/jennifer-wilcox-a5062642/)</small> | DAC | 852 |
 
 ---
 

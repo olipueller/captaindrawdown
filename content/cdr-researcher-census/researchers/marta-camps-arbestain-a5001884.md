@@ -1,7 +1,7 @@
 ---
 title: "Marta Camps Arbestain"
-description: "Marta Camps Arbestain, Massey University, New Zealand. CDR Researcher Census top lists (2026-11): Biochar (worldwide rank 4187 by activity, 13 by citations). 208 publications, h-index 37, 10,302 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Marta Camps Arbestain, Massey University, New Zealand. CDR Researcher Census top lists (2026-11.5): Biochar (worldwide rank 4187 by activity, 13 by citations). 208 publications, h-index 37, 10,302 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/marta-camps-arbestain-a5001884/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,7 +29,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Massey University</td></tr>
   <tr><th>Country</th><td>New Zealand</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 4187 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 13 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 4187 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 13 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>37</td></tr>
   <tr><th>Citations</th><td>10,302</td></tr>
@@ -47,8 +47,8 @@ robots: "index, follow"
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Assessment and integration of different methodologies for the characterisation of carbon aromaticity and structure in biochar](https://doi.org/10.1016/j.coal.2025.104925)<br><small>International Journal of Coal Geology · with K. Alami Sounni, Christopher J. Tighe, Joeri Kaal, Maria‐Magdalena Titirici, G. Siavalas</small> | Biochar | 5 |
-| 2021 | [Biochar in climate change mitigation](https://doi.org/10.1038/s41561-021-00852-8)<br><small>Nature Geoscience · with [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/), [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Caroline A. Masiello](/cdr-researcher-census/researchers/caroline-a-masiello-a5067862/), [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), [Dominic Woolf](/cdr-researcher-census/researchers/dominic-woolf-a5010625/), [James E. Amonette](/cdr-researcher-census/researchers/james-e-amonette-a5047097/) and 2 more</small> | Biochar | 1,051 |
+| 2025 | [Assessment and integration of different methodologies for the characterisation of carbon aromaticity and structure in biochar](https://doi.org/10.1016/j.coal.2025.104925)<br><small>International Journal of Coal Geology · with K. Alami Sounni, Christopher J. Tighe, Joeri Kaal, Maria‐Magdalena Titirici, G. Siavalas</small> | Biochar | 8 |
+| 2021 | [Biochar in climate change mitigation](https://doi.org/10.1038/s41561-021-00852-8)<br><small>Nature Geoscience · with [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/), [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Caroline A. Masiello](/cdr-researcher-census/researchers/caroline-a-masiello-a5067862/), [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), [Dominic Woolf](/cdr-researcher-census/researchers/dominic-woolf-a5010625/), [James E. Amonette](/cdr-researcher-census/researchers/james-e-amonette-a5047097/) and 2 more</small> | Biochar | 1,169 |
 
 ---
 

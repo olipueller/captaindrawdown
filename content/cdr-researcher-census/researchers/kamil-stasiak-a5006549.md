@@ -1,7 +1,7 @@
 ---
 title: "Kamil Stasiak"
-description: "Kamil Stasiak, Gdańsk University of Technology, Poland. CDR Researcher Census top lists (2026-11): BECCS (worldwide rank 58 by activity, 375 by citations; Europe rank 40 by activity, 167 by citations). 18 publications, h-index 8, 217 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Kamil Stasiak, Gdańsk University of Technology, Poland. CDR Researcher Census top lists (2026-11.5): BECCS (worldwide rank 58 by activity, 375 by citations; Europe rank 40 by activity, 167 by citations). 18 publications, h-index 8, 217 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/kamil-stasiak-a5006549/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,13 +29,13 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Gdańsk University of Technology</td></tr>
   <tr><th>Country</th><td>Poland</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 58 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 375 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 40 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 167 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 58 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 375 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 40 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 167 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>8</td></tr>
   <tr><th>Citations</th><td>217</td></tr>
   <tr><th>Publications</th><td>18</td></tr>
   <tr><th>Share of publications on CDR</th><td>27.8%</td></tr>
-  <tr><th>Trajectory</th><td>Stable</td></tr>
+  <tr><th>Trajectory</th><td>Declining</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-8192-4448">ORCID</a> · <a href="https://openalex.org/A5006549829">OpenAlex</a></td></tr>
 </table>
 
@@ -48,10 +48,10 @@ robots: "index, follow"
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Comparative techno-economic analysis of novel bioenergy with carbon capture and storage plant versus combined cycle gas turbine with solvent-based CO2 absorption](https://doi.org/10.1016/j.energy.2026.140684)<br><small>Energy · with Chao Fu, Gonzalo del Alamo Serrano, Halina Pawlak-Kruczek, Krystian Krochmalny, Maja Kaszuba and 11 more</small> | BECCS | 1 |
-| 2025 | [The effect of hydrothermal carbonization (HTC) on entrained flow steam gasification of sewage sludge. Experimental validation of various gasification models](https://doi.org/10.1016/j.energy.2025.134885)<br><small>Energy · with Jakub Mularski, Amit Arora, Halina Pawlak-Kruczek, Krystian Krochmalny, Marcin Baranowski, Mateusz Kowal and 7 more</small> | BECCS | 8 |
 | 2024 | [Exergy analysis and thermodynamic optimization of a bioenergy with carbon capture and storage gas power plant using Monte Carlo simulation of sewage sludge composition](https://doi.org/10.1016/j.applthermaleng.2024.125312)<br><small>Applied Thermal Engineering · with Ivar S. Ertesvåg, [Paweł Ziółkowski](/cdr-researcher-census/researchers/pawe-ziokowski-a5022146/), [Dariusz Mikielewicz](/cdr-researcher-census/researchers/dariusz-mikielewicz-a5028768/)</small> | BECCS | 8 |
+| 2024 | [Negative CO2 Emission Gas Power Plant As Technology for Utilization of Sewage Sludge, Production of Electrical Energy, and CO2 Capture - Case of Chamber Under Transpiration Cooling](https://openalex.org/W4401942009)<br><small>with [Dariusz Mikielewicz](/cdr-researcher-census/researchers/dariusz-mikielewicz-a5028768/), Mario Ditaranto, [Paweł Ziółkowski](/cdr-researcher-census/researchers/pawe-ziokowski-a5022146/), Samuel Wiseman</small> | BECCS | 1 |
 | 2023 | [Selected Aspects of Performance of Organic Rankine Cycles Incorporated Into Bioenergy With Carbon Capture and Storage Using Gasification of Sewage Sludge](https://doi.org/10.1115/1.4064196)<br><small>Journal of Energy Resources Technology · with [Paweł Ziółkowski](/cdr-researcher-census/researchers/pawe-ziokowski-a5022146/), [Dariusz Mikielewicz](/cdr-researcher-census/researchers/dariusz-mikielewicz-a5028768/)</small> | BECCS | 11 |
-| 2021 | [Mathematical modelling of gasification process of sewage sludge in reactor of negative CO2 emission power plant](https://doi.org/10.1016/j.energy.2021.122601)<br><small>Energy · with [Paweł Ziółkowski](/cdr-researcher-census/researchers/pawe-ziokowski-a5022146/), Halina Pawlak-Kruczek, Jakub Mularski, Janusz Badur, Krystian Krochmalny, Milad Amiri and 3 more</small> | BECCS | 45 |
+| 2021 | [Mathematical modelling of gasification process of sewage sludge in reactor of negative CO2 emission power plant](https://doi.org/10.1016/j.energy.2021.122601)<br><small>Energy · with [Paweł Ziółkowski](/cdr-researcher-census/researchers/pawe-ziokowski-a5022146/), Halina Pawlak-Kruczek, Jakub Mularski, Janusz Badur, Krystian Krochmalny, Milad Amiri and 3 more</small> | BECCS | 47 |
 
 ---
 

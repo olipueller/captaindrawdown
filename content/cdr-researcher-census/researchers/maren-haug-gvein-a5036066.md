@@ -1,0 +1,54 @@
+---
+title: "Maren Haug Gvein"
+description: "Maren Haug Gvein, Cowi (Norway), Norway. 5 publications, h-index 3, 168 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
+url: "/cdr-researcher-census/researchers/maren-haug-gvein-a5036066/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Maren Haug Gvein",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/maren-haug-gvein-a5036066/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "Cowi (Norway)"
+  },
+  "sameAs": [
+    "https://orcid.org/0000-0001-8875-0735",
+    "https://openalex.org/A5036066980"
+  ]
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>Cowi (Norway)</td></tr>
+  <tr><th>Country</th><td>Norway</td></tr>
+  <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
+  <tr><th>Career stage</th><td>Early-career</td></tr>
+  <tr><th>h-index</th><td>3</td></tr>
+  <tr><th>Citations</th><td>168</td></tr>
+  <tr><th>Publications</th><td>5</td></tr>
+  <tr><th>Share of publications on CDR</th><td>40.0%</td></tr>
+  <tr><th>Trajectory</th><td>Exiting</td></tr>
+  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-8875-0735">ORCID</a> · <a href="https://openalex.org/A5036066980">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2023 | [Potential of land-based climate change mitigation strategies on abandoned cropland](https://doi.org/10.1038/s43247-023-00696-7)<br><small>Communications Earth & Environment · with Georg Kindermann, [Jan Sandstad Næss](/cdr-researcher-census/researchers/jan-sandstad-nss-a5009427/), [Marcos Djun Barbosa Watanabe](/cdr-researcher-census/researchers/marcos-djun-barbosa-watanabe-a5067736/), Maxime Malbranque, [Otávio Cavalett](/cdr-researcher-census/researchers/otavio-cavalett-a5024402/), [Xiangping Hu](/cdr-researcher-census/researchers/xiangping-hu-a5044551/) and 1 more</small> | BECCS | 112 |
+| 2022 | [Climate change mitigation potentials of biofuels produced from perennial crops and natural regrowth on abandoned and degraded cropland in Nordic countries](https://doi.org/10.1016/j.jenvman.2022.116474)<br><small>Journal of Environmental Management · with [Jan Sandstad Næss](/cdr-researcher-census/researchers/jan-sandstad-nss-a5009427/), Baptiste Giroux, Cristina-Maria Iordan, Martin Dorber, [Otávio Cavalett](/cdr-researcher-census/researchers/otavio-cavalett-a5024402/), [Xiangping Hu](/cdr-researcher-census/researchers/xiangping-hu-a5044551/) and 1 more</small> | BECCS | 59 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

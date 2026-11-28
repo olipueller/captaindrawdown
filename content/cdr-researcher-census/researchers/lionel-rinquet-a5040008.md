@@ -1,0 +1,50 @@
+---
+title: "Lionel Rinquet"
+description: "Lionel Rinquet, HES-SO Genève, Switzerland. 19 publications, h-index 2, 29 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
+url: "/cdr-researcher-census/researchers/lionel-rinquet-a5040008/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Lionel Rinquet",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/lionel-rinquet-a5040008/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "HES-SO Gen\u00e8ve"
+  },
+  "sameAs": "https://openalex.org/A5040008361"
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>HES-SO Genève</td></tr>
+  <tr><th>Country</th><td>Switzerland</td></tr>
+  <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass or bio-oil underground or in the deep sea without burning it.</td></tr>
+  <tr><th>Career stage</th><td>Mid-career</td></tr>
+  <tr><th>h-index</th><td>2</td></tr>
+  <tr><th>Citations</th><td>29</td></tr>
+  <tr><th>Publications</th><td>19</td></tr>
+  <tr><th>Share of publications on CDR</th><td>5.3%</td></tr>
+  <tr><th>Trajectory</th><td>Growing</td></tr>
+  <tr><th>Profiles</th><td><a href="https://openalex.org/A5040008361">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biomass Burial 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2026 | [Potential contribution of biogenic materials in new and renovated buildings towards carbon budgets and storage in Switzerland](https://openalex.org/W7124430471)<br><small>with [Guillaume Habert](/cdr-researcher-census/researchers/guillaume-habert-a5027931/), [Sarah Delmenico](/cdr-researcher-census/researchers/sarah-delmenico-a5114437/), [Thomas Jusselme](/cdr-researcher-census/researchers/thomas-jusselme-a5065368/), [Yasmine Dominique Priore](/cdr-researcher-census/researchers/yasmine-dominique-priore-a5032735/)</small> | Biomass Burial | 7 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

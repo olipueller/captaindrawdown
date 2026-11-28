@@ -1,0 +1,54 @@
+---
+title: "Liqiang Ma"
+description: "Liqiang Ma, China University of Mining and Technology, China. 317 publications, h-index 36, 4,446 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
+url: "/cdr-researcher-census/researchers/liqiang-ma-a5045862/"
+layout: "researcher"
+hiddenInHomeList: true
+robots: "index, follow"
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Liqiang Ma",
+  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/liqiang-ma-a5045862/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "China University of Mining and Technology"
+  },
+  "sameAs": [
+    "https://orcid.org/0000-0002-8161-034X",
+    "https://openalex.org/A5045862554"
+  ]
+}
+</script>
+
+<table class="company-facts cd-facts">
+  <tr><th>Institution</th><td>China University of Mining and Technology</td></tr>
+  <tr><th>Country</th><td>China</td></tr>
+  <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
+  <tr><th>Career stage</th><td>Senior</td></tr>
+  <tr><th>h-index</th><td>36</td></tr>
+  <tr><th>Citations</th><td>4,446</td></tr>
+  <tr><th>Publications</th><td>317</td></tr>
+  <tr><th>Share of publications on CDR</th><td>0.6%</td></tr>
+  <tr><th>Trajectory</th><td>Growing</td></tr>
+  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-8161-034X">ORCID</a> · <a href="https://openalex.org/A5045862554">OpenAlex</a></td></tr>
+</table>
+
+<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+
+## Papers counted in the census {#papers}
+
+2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+
+| Year | Paper | Pathway | Citations |
+|---|---|---|---:|
+| 2026 | [Carbon-negative backfill design: Dual functionality of aluminum nanoparticles in strength enhancement and CO2 fixation](https://openalex.org/W7203620344)<br><small>with [Chengkun Peng](/cdr-researcher-census/researchers/chengkun-peng-a5101353/), Hassan Nasir Mangi, Hemeng Zhang, [Ichhuy Ngo](/cdr-researcher-census/researchers/ichhuy-ngo-a5015058/), Kunpeng Yu, Ruizhi Yang and 1 more</small> | Mineralization | 3 |
+| 2026 | [Multi-scale synergistic modification of CO2 carbonation coal-based solid waste backfill utilizing high-salinity mine water: Balancing carbon sequestration and engineering performance](https://doi.org/10.21203/rs.3.rs-8654806/v1)<br><small>preprint · with Zhenjie Zhang, [Ichhuy Ngo](/cdr-researcher-census/researchers/ichhuy-ngo-a5015058/), Jiangtao Zhai, Yan Ma, Zezhou Guo and 2 more</small> | Mineralization | 0 |
+
+---
+
+Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)

@@ -1,7 +1,7 @@
 ---
 title: "Ahmed M. Elgarahy"
-description: "Ahmed M. Elgarahy, Port Said University, Egypt. CDR Researcher Census top lists (2026-11): Biochar (worldwide rank 12262 by activity, 28 by citations). 106 publications, h-index 47, 11,415 citations (OpenAlex, all fields)."
-date: 2026-11-16T20:24:47+00:00
+description: "Ahmed M. Elgarahy, Port Said University, Egypt. CDR Researcher Census top lists (2026-11.5): Biochar (worldwide rank 12262 by activity, 28 by citations). 106 publications, h-index 47, 11,415 citations (OpenAlex, all fields)."
+date: 2026-11-28T09:59:44+00:00
 url: "/cdr-researcher-census/researchers/ahmed-m-elgarahy-a5076554/"
 layout: "researcher"
 hiddenInHomeList: true
@@ -29,13 +29,13 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Port Said University</td></tr>
   <tr><th>Country</th><td>Egypt</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar — charred biomass that sequesters carbon in soil and products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 12262 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 28 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-11)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 12262 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 28 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-11.5)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>47</td></tr>
   <tr><th>Citations</th><td>11,415</td></tr>
   <tr><th>Publications</th><td>106</td></tr>
-  <tr><th>Share of publications on CDR</th><td>1.9%</td></tr>
-  <tr><th>Trajectory</th><td>Exiting</td></tr>
+  <tr><th>Share of publications on CDR</th><td>0.9%</td></tr>
+  <tr><th>Trajectory</th><td>Stable</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-4959-2652">ORCID</a> · <a href="https://openalex.org/A5076554164">OpenAlex</a></td></tr>
 </table>
 
@@ -43,12 +43,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2023 | [Materials, fuels, upgrading, economy, and life cycle assessment of the pyrolysis of algal and lignocellulosic biomass: a review](https://doi.org/10.1007/s10311-023-01573-7)<br><small>Environmental Chemistry Letters · with [Ahmed I. Osman](/cdr-researcher-census/researchers/ahmed-i-osman-a5035770/), Abdelazeem S. Eltaweil, Amir Ayyad, Eman M. Abd El-Monaem, [Ikko Ihara](/cdr-researcher-census/researchers/ikko-ihara-a5024902/), Kim Hoong Ng and 7 more</small> | Biochar | 242 |
-| 2022 | [Biochar for agronomy, animal farming, anaerobic digestion, composting, water treatment, soil remediation, construction, energy storage, and carbon sequestration: a review](https://doi.org/10.1007/s10311-022-01424-x)<br><small>Environmental Chemistry Letters · with [Ahmed I. Osman](/cdr-researcher-census/researchers/ahmed-i-osman-a5035770/), [Abbas Abdullah Ajlan](/cdr-researcher-census/researchers/abbas-abdullah-ajlan-a5070433/), [M. I. A. Abdel Maksoud](/cdr-researcher-census/researchers/m-i-a-abdel-maksoud-a5091701/), [Mahmoud Yousry](/cdr-researcher-census/researchers/mahmoud-yousry-a5058213/), [Marwa El‐Azazy](/cdr-researcher-census/researchers/marwa-elazazy-a5089720/), [Mohamed Farghali](/cdr-researcher-census/researchers/mohamed-farghali-a5073724/) and 4 more</small> | Biochar | 556 |
+| 2022 | [Biochar for agronomy, animal farming, anaerobic digestion, composting, water treatment, soil remediation, construction, energy storage, and carbon sequestration: a review](https://doi.org/10.1007/s10311-022-01424-x)<br><small>Environmental Chemistry Letters · with [Ahmed I. Osman](/cdr-researcher-census/researchers/ahmed-i-osman-a5035770/), [Abbas Abdullah Ajlan](/cdr-researcher-census/researchers/abbas-abdullah-ajlan-a5070433/), [M. I. A. Abdel Maksoud](/cdr-researcher-census/researchers/m-i-a-abdel-maksoud-a5091701/), [Mahmoud Yousry](/cdr-researcher-census/researchers/mahmoud-yousry-a5058213/), [Marwa El‐Azazy](/cdr-researcher-census/researchers/marwa-elazazy-a5089720/), [Mohamed Farghali](/cdr-researcher-census/researchers/mohamed-farghali-a5073724/) and 4 more</small> | Biochar | 585 |
 
 ---
 
