@@ -327,7 +327,9 @@ hr { border-color: var(--line); }
 .post-content table.company-facts, .post-content table.cd-facts { display: table; width: 100%; max-width: none; font-family: var(--font-sans); font-size: 15px; line-height: 22px; }
 .post-content .company-facts th, .post-content .cd-facts th { position: static; width: 190px; text-align: left; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-muted); padding: 9px 12px; vertical-align: top; white-space: nowrap; }
 .post-content .company-facts td, .post-content .cd-facts td { padding: 9px 12px; }
-/* a long web address must not push the facts table wider than a phone */
+/* a long web address must not push the facts table wider than a phone: the cell with only a link would not
+   wrap (the td:has(> a:only-child) rule above) */
+.post-content .company-facts td:has(> a:only-child), .post-content .cd-facts td:has(> a:only-child) { white-space: normal; }
 .post-content .company-facts td a, .post-content .cd-facts td a { overflow-wrap: anywhere; }
 .post-content .company-facts small { color: var(--ink-muted); font-size: 13px; }
 .post-content .cd-note-line { font-family: var(--font-sans); font-size: 13px; line-height: 20px; color: var(--ink-muted); max-width: none; }
