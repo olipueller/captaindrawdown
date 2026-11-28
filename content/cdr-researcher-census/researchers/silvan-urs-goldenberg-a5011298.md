@@ -1,7 +1,7 @@
 ---
 title: "Silvan Urs Goldenberg"
 description: "Silvan Urs Goldenberg, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 33 by activity, 54 by citations; Europe rank 18 by activity, 25 by citations). 100 publications, h-index 18, 1,235 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/silvan-urs-goldenberg-a5011298/"
 layout: "researcher"
 pathway: "Ocean CDR"

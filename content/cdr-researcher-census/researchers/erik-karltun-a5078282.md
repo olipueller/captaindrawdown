@@ -1,7 +1,7 @@
 ---
 title: "Erik Karltun"
 description: "Erik Karltun, Swedish University of Agricultural Sciences, Sweden. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 80 by activity, 137 by citations; Europe rank 31 by activity, 36 by citations). 107 publications, h-index 35, 4,590 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/erik-karltun-a5078282/"
 layout: "researcher"
 pathway: "Biochar"

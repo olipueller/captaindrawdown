@@ -1,7 +1,7 @@
 ---
 title: "Sally Homsy"
 description: "Sally Homsy, National Energy Technology Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 45 by activity, 580 by citations). 54 publications, h-index 10, 625 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/sally-homsy-a5087798/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-21 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 13, Enhanced Weathering 6, Ocean CDR 2, Mineralization 1, Cross-cutting CDR 1, BECCS 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+21 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 13, Enhanced Weathering 6, Ocean CDR 2, Mineralization 1, CDR in general 1, BECCS 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -64,7 +64,7 @@ robots: "index, follow"
 | 2024 | [Carbon Dioxide Removal Systems Analysis](https://doi.org/10.2172/2500824) | DAC; Enhanced Weathering; Ocean CDR | 0 |
 | 2024 | [Screening Analysis of Terrestrial Enhanced Rock Weathering of Igneous Rocks and Industrial Waste Materials](https://doi.org/10.2172/2500826)<br><small>with Sarah Leptinsky, [Hari Mantripragada](/cdr-researcher-census/researchers/hari-mantripragada-a5024061/), Timothy Fout</small> | Enhanced Weathering | 0 |
 | 2024 | [Abstract for CRADA between National Energy Technology Laboratory and Carbon To Stone, Inc.](https://openalex.org/W4406746589)<br><small>with USDOE Office of Fossil Energy (FE), Hassnain Asgar</small> | DAC; Mineralization | 0 |
-| 2023 | [Systems Analysis for Carbon Dioxide Removal](http://doi.org/10.2172/2356833)<br><small>with Timothy Fout, Chris Nichols, Derrick Carlson, Matthew Jamieson, Nadejda Victor</small> | Cross-cutting CDR | 0 |
+| 2023 | [Systems Analysis for Carbon Dioxide Removal](http://doi.org/10.2172/2356833)<br><small>with Timothy Fout, Chris Nichols, Derrick Carlson, Matthew Jamieson, Nadejda Victor</small> | CDR in general | 0 |
 | 2022 | [Direct Air Capture Case Studies: Sorbent System](https://doi.org/10.2172/1879535)<br><small>with Jessica Valentine, Aaron Kilstofte, Alexander Zoelle, [Hari Mantripragada](/cdr-researcher-census/researchers/hari-mantripragada-a5024061/), Mark Steutermann, Mark Woods and 4 more</small> | DAC | 57 |
 | 2022 | [Direct Air Capture Case Studies: Solvent System](https://doi.org/10.2172/1893369)<br><small>with Jessica Valentine, Aaron Kilstofte, Alexander Zoelle, [Hari Mantripragada](/cdr-researcher-census/researchers/hari-mantripragada-a5024061/), Mark Steutermann, Mike Sturdivan and 1 more</small> | DAC | 25 |
 | 2022 | [Direct Air Capture Case Studies](http://doi.org/10.2172/2356836)<br><small>with Timothy Fout, Aaron Kilstofte, Alexander Zoelle, Jessica Valentine, Mark Steutermann, Mike Sturdivan and 3 more</small> | DAC | 1 |

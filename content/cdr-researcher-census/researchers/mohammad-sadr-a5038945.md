@@ -1,7 +1,7 @@
 ---
 title: "Mohammad Sadr"
 description: "Mohammad Sadr, Helmholtz Centre for Environmental Research, Germany. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 48 by activity, 599 by citations; Europe rank 34 by activity, 288 by citations). 13 publications, h-index 6, 77 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/mohammad-sadr-a5038945/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,13 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 4, Biochar 1, DAC 1, Cross-cutting CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 4, Biochar 1, DAC 1, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Unleashing the combined potential of bio-based carbon dioxide removal in Germany’s path to net zero from the bioenergy system perspective](https://openalex.org/W7196976408)<br><small>with [Danial Esmaeili Aliabadi](/cdr-researcher-census/researchers/danial-esmaeili-aliabadi-a5029647/), [Matthias Jordan](/cdr-researcher-census/researchers/matthias-jordan-a5033535/), [Ronja Wollnik](/cdr-researcher-census/researchers/ronja-wollnik-a5098773/) and 2 more</small> | BECCS; Biochar | 5 |
 | 2026 | [Carbon Dioxide Removal Options for Energy Transitions: BECCS versus DACCS in Germany](https://openalex.org/W7167934690)<br><small>with [Danial Esmaeili Aliabadi](/cdr-researcher-census/researchers/danial-esmaeili-aliabadi-a5029647/), [Matthias Jordan](/cdr-researcher-census/researchers/matthias-jordan-a5033535/), Sandra Franziska Gutjahr, Sandra Gutjahr, [Daniela Thrän](/cdr-researcher-census/researchers/daniela-thran-a5012569/)</small> | BECCS; DAC | 3 |
-| 2025 | [Scenario Storylines for Carbon Dioxide Removal in Germany: Drawing From Regional Perspectives](https://doi.org/10.1111/gcbb.70075)<br><small>GCB Bioenergy · with [Ronja Wollnik](/cdr-researcher-census/researchers/ronja-wollnik-a5098773/), [Danial Esmaeili Aliabadi](/cdr-researcher-census/researchers/danial-esmaeili-aliabadi-a5029647/), Danny Otto, Joshua Röbisch, Nils Matzner, Nóra Szarka and 2 more</small> | Cross-cutting CDR | 10 |
+| 2025 | [Scenario Storylines for Carbon Dioxide Removal in Germany: Drawing From Regional Perspectives](https://doi.org/10.1111/gcbb.70075)<br><small>GCB Bioenergy · with [Ronja Wollnik](/cdr-researcher-census/researchers/ronja-wollnik-a5098773/), [Danial Esmaeili Aliabadi](/cdr-researcher-census/researchers/danial-esmaeili-aliabadi-a5029647/), Danny Otto, Joshua Röbisch, Nils Matzner, Nóra Szarka and 2 more</small> | CDR in general | 10 |
 | 2025 | [The role of BECCS in Germany: a key to sustainable and permanent CO<sub>2</sub> removal?](https://doi.org/10.1088/2515-7620/ae02ee)<br><small>Environmental Research Communications · with [Daniela Thrän](/cdr-researcher-census/researchers/daniela-thran-a5012569/), Daniela Siedschlag, Danny Otto, Kai Radtke, Katja Oehmichen, [Malgorzata Borchers](/cdr-researcher-census/researchers/malgorzata-borchers-a5078304/) and 6 more</small> | BECCS | 8 |
 | 2024 | [A bottom–up regional potential assessment of bioenergy with carbon capture and storage in Germany](https://doi.org/10.1088/1748-9326/ad7edd)<br><small>Environmental Research Letters · with [Danial Esmaeili Aliabadi](/cdr-researcher-census/researchers/danial-esmaeili-aliabadi-a5029647/), [Matthias Jordan](/cdr-researcher-census/researchers/matthias-jordan-a5033535/), [Daniela Thrän](/cdr-researcher-census/researchers/daniela-thran-a5012569/)</small> | BECCS | 20 |
 

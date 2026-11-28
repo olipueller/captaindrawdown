@@ -1,7 +1,7 @@
 ---
 title: "Christiane Hennig"
 description: "Christiane Hennig, Deutsches Biomasseforschungszentrum, Germany. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 90 by activity, 1342 by citations). 59 publications, h-index 11, 728 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/christiane-hennig-a5045674/"
 layout: "researcher"
 pathway: "BECCS"
@@ -41,15 +41,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 3, Cross-cutting CDR 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 3, CDR in general 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Cascading wood use into bioenergy with carbon capture and storage ensures continuous and enduring temperature reduction](https://openalex.org/W7138856057)<br><small>with George D. Bishop, [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), Colm Duffy, Göran Berndes, James Gaffey, John R. Healey and 3 more</small> | BECCS | 6 |
 | 2026 | [Bioenergy with carbon capture and storage/utilization (BECCUS)](https://openalex.org/W7154658841) | BECCS | 0 |
-| 2026 | [Impulse für eine Forschungsagenda zu Negativemissionstechnologien in der Energiesystemanalyse](https://openalex.org/W7156079099)<br><small>with [Niklas Hartmann](/cdr-researcher-census/researchers/niklas-hartmann-a5005409/), Anna Flora Schade, [Anna Sandhaas](/cdr-researcher-census/researchers/anna-sandhaas-a5067217/), Anne-Marie Thomas, Bernd Hirschl, Carsten Wedler and 15 more</small> | Cross-cutting CDR | 0 |
-| 2026 | [Impulse für eine Forschungsagenda zu Negativemissionstechnologien in der Energiesystemanalyse](https://openalex.org/W7156246662)<br><small>with [Niklas Hartmann](/cdr-researcher-census/researchers/niklas-hartmann-a5005409/), Anna Flora Schade, [Anna Sandhaas](/cdr-researcher-census/researchers/anna-sandhaas-a5067217/), Anne-Marie Thomas, Bernd Hirschl, Carsten Wedler and 15 more</small> | Cross-cutting CDR | 0 |
-| 2026 | [Impulse für eine Forschungsagenda zu Negativemissionstechnologien in der Energiesystemanalyse](https://openalex.org/W7239280618)<br><small>with [Niklas Hartmann](/cdr-researcher-census/researchers/niklas-hartmann-a5005409/), Anna Flora Schade, [Anna Sandhaas](/cdr-researcher-census/researchers/anna-sandhaas-a5067217/), Anne-Marie Thomas, Bernd Hirschl, Carsten Wedler and 15 more</small> | Cross-cutting CDR | 0 |
+| 2026 | [Impulse für eine Forschungsagenda zu Negativemissionstechnologien in der Energiesystemanalyse](https://openalex.org/W7156079099)<br><small>with [Niklas Hartmann](/cdr-researcher-census/researchers/niklas-hartmann-a5005409/), Anna Flora Schade, [Anna Sandhaas](/cdr-researcher-census/researchers/anna-sandhaas-a5067217/), Anne-Marie Thomas, Bernd Hirschl, Carsten Wedler and 15 more</small> | CDR in general | 0 |
+| 2026 | [Impulse für eine Forschungsagenda zu Negativemissionstechnologien in der Energiesystemanalyse](https://openalex.org/W7156246662)<br><small>with [Niklas Hartmann](/cdr-researcher-census/researchers/niklas-hartmann-a5005409/), Anna Flora Schade, [Anna Sandhaas](/cdr-researcher-census/researchers/anna-sandhaas-a5067217/), Anne-Marie Thomas, Bernd Hirschl, Carsten Wedler and 15 more</small> | CDR in general | 0 |
+| 2026 | [Impulse für eine Forschungsagenda zu Negativemissionstechnologien in der Energiesystemanalyse](https://openalex.org/W7239280618)<br><small>with [Niklas Hartmann](/cdr-researcher-census/researchers/niklas-hartmann-a5005409/), Anna Flora Schade, [Anna Sandhaas](/cdr-researcher-census/researchers/anna-sandhaas-a5067217/), Anne-Marie Thomas, Bernd Hirschl, Carsten Wedler and 15 more</small> | CDR in general | 0 |
 | 2024 | [Bioenergy with carbon capture and storage or utilization (BECCUS): From innovation to deployment](https://www.openagrar.de/receive/openagrar_mods_00114334)<br><small>OpenAgrar · with Christian Bang</small> | BECCS | 0 |
 
 ---

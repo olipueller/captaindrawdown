@@ -1,7 +1,7 @@
 ---
 title: "A. J. Simon"
 description: "A. J. Simon, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 318 by activity, 22 by citations). 38 publications, h-index 12, 593 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/a-j-simon-a5016160/"
 layout: "researcher"
 pathway: "BECCS"

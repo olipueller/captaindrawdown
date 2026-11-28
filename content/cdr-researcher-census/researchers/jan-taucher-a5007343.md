@@ -1,7 +1,7 @@
 ---
 title: "Jan Taucher"
 description: "Jan Taucher, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 58 by activity, 17 by citations; Europe rank 29 by activity, 10 by citations). 151 publications, h-index 28, 2,343 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/jan-taucher-a5007343/"
 layout: "researcher"
 pathway: "Ocean CDR"

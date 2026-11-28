@@ -1,7 +1,7 @@
 ---
 title: "Jennifer Wilcox"
 description: "Jennifer Wilcox, University of Pennsylvania, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 251 by activity, 6 by citations). 244 publications, h-index 67, 23,105 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/jennifer-wilcox-a5062642/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 8, Cross-cutting CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 8, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -52,7 +52,7 @@ robots: "index, follow"
 | 2025 | [Advancing geothermal energy utilization opportunities: potential and strategies for integrating direct air capture](https://doi.org/10.1039/d4ee04058a)<br><small>Energy & Environmental Science · with [Maxwell Pisciotta](/cdr-researcher-census/researchers/maxwell-pisciotta-a5082529/), Hélène Pilorgé, Joe Huyett, Lloyd N. Ndlovu, Madeleine Siegel, [Peter Psarras](/cdr-researcher-census/researchers/peter-psarras-a5075179/) and 1 more</small> | DAC | 11 |
 | 2025 | [Evaluating Thermal Efficiency and Economic Impacts in Supplying Energy Demands for Direct Air Capture](https://doi.org/10.1021/acs.est.5c12850)<br><small>Environmental Science & Technology · with Madeleine Siegel, Joe Huyett, [Maxwell Pisciotta](/cdr-researcher-census/researchers/maxwell-pisciotta-a5082529/), [Peter Psarras](/cdr-researcher-census/researchers/peter-psarras-a5075179/), Todd M. Bandhauer</small> | DAC | 1 |
 | 2022 | [Environmental trade-offs of direct air capture technologies in climate change mitigation toward 2100](https://doi.org/10.1038/s41467-022-31146-1)<br><small>Nature Communications · with Yang Qiu, [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/), Harmen Sytze de Boer, Mathijs Harmsen, [Noah McQueen](/cdr-researcher-census/researchers/noah-mcqueen-a5036880/), Patrick Lamers and 2 more</small> | DAC | 195 |
-| 2022 | [Greenhouse Gas Removal: Overview and Current Status of Deployment](https://openalex.org/W4292621910)<br><small>with Justine Davids, [Maxwell Pisciotta](/cdr-researcher-census/researchers/maxwell-pisciotta-a5082529/)</small> | Cross-cutting CDR | 3 |
+| 2022 | [Greenhouse Gas Removal: Overview and Current Status of Deployment](https://openalex.org/W4292621910)<br><small>with Justine Davids, [Maxwell Pisciotta](/cdr-researcher-census/researchers/maxwell-pisciotta-a5082529/)</small> | CDR in general | 3 |
 | 2021 | [A review of direct air capture (DAC): scaling up commercial technologies and innovating for the future](https://doi.org/10.1088/2516-1083/abf1ce)<br><small>Progress in Energy · with [Noah McQueen](/cdr-researcher-census/researchers/noah-mcqueen-a5036880/), [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/), [Katherine Blumanthal](/cdr-researcher-census/researchers/katherine-blumanthal-a5007121/), [Katherine Vaz Gomes](/cdr-researcher-census/researchers/katherine-vaz-gomes-a5056999/), [Maxwell Pisciotta](/cdr-researcher-census/researchers/maxwell-pisciotta-a5082529/)</small> | DAC | 852 |
 | 2021 | [Natural Gas vs. Electricity for Solvent-Based Direct Air Capture](https://doi.org/10.3389/fclim.2020.618644)<br><small>Frontiers in Climate · with [Noah McQueen](/cdr-researcher-census/researchers/noah-mcqueen-a5036880/), Michael J. Desmond, [Peter Psarras](/cdr-researcher-census/researchers/peter-psarras-a5075179/), Robert H. Socolow</small> | DAC | 109 |
 | 2021 | [Direct Air Capture: Resource Considerations and Costs for Carbon Removal](https://www.wri.org/insights/direct-air-capture-resource-considerations-and-costs-carbon-removal)<br><small>with [Katie Lebling](/cdr-researcher-census/researchers/katie-lebling-a5029759/), Max Pisciotta, [Noah McQueen](/cdr-researcher-census/researchers/noah-mcqueen-a5036880/)</small> | DAC | 27 |

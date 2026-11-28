@@ -1,7 +1,7 @@
 ---
 title: "Ian Holman"
 description: "Ian Holman, Cranfield University, United Kingdom. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 77 by activity, 182 by citations; Europe rank 43 by activity, 69 by citations). 228 publications, h-index 57, 11,440 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/ian-holman-a5052342/"
 layout: "researcher"
 pathway: "Biomass Burial"

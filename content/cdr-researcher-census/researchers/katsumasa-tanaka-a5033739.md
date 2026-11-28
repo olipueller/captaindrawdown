@@ -1,7 +1,7 @@
 ---
 title: "Katsumasa Tanaka"
 description: "Katsumasa Tanaka, LSCE, France. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 621 by activity, 53 by citations; Europe rank 249 by activity, 37 by citations). 207 publications, h-index 33, 6,551 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/katsumasa-tanaka-a5033739/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,13 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 4, Enhanced Weathering 2, Cross-cutting CDR 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 4, Enhanced Weathering 2, CDR in general 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [Leveraging ecosystems responses to enhanced rock weathering in mitigation scenarios](https://doi.org/10.1038/s41467-025-58284-6)<br><small>Nature Communications · with Yann Gaucher, Daniel Johansson, [Daniel S. Goll](/cdr-researcher-census/researchers/daniel-s-goll-a5063381/), [Philippe Ciais](/cdr-researcher-census/researchers/philippe-ciais-a5070378/)</small> | Enhanced Weathering | 28 |
-| 2025 | [Deliverable D1.2 from the EU Horizon Project RESCUE - Report on CDR portfolio climate neutrality scenarios with and without overshoot including sensitivity analysis, gridding and extensions](https://openalex.org/W7221093494)<br><small>with [Leon Merfort](/cdr-researcher-census/researchers/leon-merfort-a5010129/), Jan Philipp Dietrich, Marco Zecchetto, [Nico Bauer](/cdr-researcher-census/researchers/nico-bauer-a5055801/), P. Sauer, Weiwei Xiong and 1 more</small> | Cross-cutting CDR | 2 |
-| 2025 | [Emulating an Integrated Assessment Model to Project Long-Term Emissions and Carbon Dioxide Removal Pathways to 2300](https://openalex.org/W7220686928)<br><small>with [Leon Merfort](/cdr-researcher-census/researchers/leon-merfort-a5010129/), Weiwei Xiong, [Nico Bauer](/cdr-researcher-census/researchers/nico-bauer-a5055801/)</small> | Cross-cutting CDR | 1 |
+| 2025 | [Deliverable D1.2 from the EU Horizon Project RESCUE - Report on CDR portfolio climate neutrality scenarios with and without overshoot including sensitivity analysis, gridding and extensions](https://openalex.org/W7221093494)<br><small>with [Leon Merfort](/cdr-researcher-census/researchers/leon-merfort-a5010129/), Jan Philipp Dietrich, Marco Zecchetto, [Nico Bauer](/cdr-researcher-census/researchers/nico-bauer-a5055801/), P. Sauer, Weiwei Xiong and 1 more</small> | CDR in general | 2 |
+| 2025 | [Emulating an Integrated Assessment Model to Project Long-Term Emissions and Carbon Dioxide Removal Pathways to 2300](https://openalex.org/W7220686928)<br><small>with [Leon Merfort](/cdr-researcher-census/researchers/leon-merfort-a5010129/), Weiwei Xiong, [Nico Bauer](/cdr-researcher-census/researchers/nico-bauer-a5055801/)</small> | CDR in general | 1 |
 | 2023 | [Relative benefits of allocating land to bioenergy crops and forests vary by region](https://doi.org/10.1038/s43247-023-00866-7)<br><small>Communications Earth & Environment · with Irina Melnikova, Nicolas Vuichard, [Philippe Ciais](/cdr-researcher-census/researchers/philippe-ciais-a5070378/), [Oliviér Boucher](/cdr-researcher-census/researchers/olivier-boucher-a5077051/)</small> | BECCS | 41 |
 | 2022 | [Impact of bioenergy crop expansion on climate–carbon cycle feedbacks in overshoot scenarios](https://doi.org/10.5194/esd-13-779-2022)<br><small>Earth System Dynamics · with Irina Melnikova, Hideo Shiogama, Kaoru Tachiiri, Nicolas Vuichard, [Oliviér Boucher](/cdr-researcher-census/researchers/olivier-boucher-a5077051/), Patricia Cadule and 6 more</small> | BECCS | 51 |
 | 2022 | [How do afforestation and BECCS differ in their impacts on the land carbon cycle and surface climate?](https://doi.org/10.21203/rs.3.rs-2137758/v1)<br><small>Research Square (Research Square) (preprint) · with Irina Melnikova, Nicolas Vuichard, [Philippe Ciais](/cdr-researcher-census/researchers/philippe-ciais-a5070378/), [Oliviér Boucher](/cdr-researcher-census/researchers/olivier-boucher-a5077051/)</small> | BECCS | 0 |

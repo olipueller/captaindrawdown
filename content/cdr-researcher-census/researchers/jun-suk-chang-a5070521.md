@@ -1,7 +1,7 @@
 ---
 title: "Jun Suk Chang"
 description: "Jun Suk Chang, Hainan University, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1960 by activity, 36 by citations). 239 publications, h-index 50, 7,591 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/jun-suk-chang-a5070521/"
 layout: "researcher"
 pathway: "Mineralization"

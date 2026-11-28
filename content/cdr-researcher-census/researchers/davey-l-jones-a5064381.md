@@ -1,7 +1,7 @@
 ---
 title: "Davey L. Jones"
 description: "Davey L. Jones, Bangor University, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 98 by activity, 80 by citations; Europe rank 37 by activity, 22 by citations). 1043 publications, h-index 131, 73,346 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/davey-l-jones-a5064381/"
 layout: "researcher"
 pathway: "Biochar"

@@ -1,7 +1,7 @@
 ---
 title: "Laura Marín-Samper"
 description: "Laura Marín-Samper, Universidad de Las Palmas de Gran Canaria, Spain. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 47 by activity, 42 by citations; Europe rank 24 by activity, 21 by citations). 24 publications, h-index 4, 286 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/laura-marin-samper-a5013241/"
 layout: "researcher"
 pathway: "Ocean CDR"

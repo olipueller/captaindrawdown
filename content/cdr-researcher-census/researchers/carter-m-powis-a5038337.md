@@ -1,10 +1,10 @@
 ---
 title: "Carter M. Powis"
-description: "Carter M. Powis, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 423 by activity, 59 by citations; Europe rank 235 by activity, 40 by citations). 12 publications, h-index 7, 2,304 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+description: "Carter M. Powis, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 423 by activity, 59 by citations; Europe rank 235 by activity, 40 by citations). 12 publications, h-index 7, 2,304 citations (OpenAlex, all fields)."
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/carter-m-powis-a5038337/"
 layout: "researcher"
-pathway: "Cross-cutting CDR"
+pathway: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
@@ -29,8 +29,8 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>University of Oxford</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 423 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 59 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 235 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 40 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 423 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 59 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 235 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 40 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>7</td></tr>
   <tr><th>Citations</th><td>2,304</td></tr>
@@ -44,13 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Cross-cutting CDR 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2024 | [The carbon dioxide removal gap](https://doi.org/10.1038/s41558-024-01984-6)<br><small>Nature Climate Change · with [William F. Lamb](/cdr-researcher-census/researchers/william-f-lamb-a5002742/), [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/), [Gregory F. Nemet](/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/), [Harry Smith](/cdr-researcher-census/researchers/harry-smith-a5074711/), [Jan Steinhauser](/cdr-researcher-census/researchers/jan-steinhauser-a5062853/), [Keywan Riahi](/cdr-researcher-census/researchers/keywan-riahi-a5035238/) and 8 more</small> | Cross-cutting CDR | 161 |
-| 2024 | [Current national proposals are off track to meet carbon dioxide removal needs](https://doi.org/10.1038/s41558-024-01993-5)<br><small>Nature Climate Change · with [William F. Lamb](/cdr-researcher-census/researchers/william-f-lamb-a5002742/), [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/), [Gregory F. Nemet](/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/), [Harry Smith](/cdr-researcher-census/researchers/harry-smith-a5074711/), [Jan Steinhauser](/cdr-researcher-census/researchers/jan-steinhauser-a5062853/), [Keywan Riahi](/cdr-researcher-census/researchers/keywan-riahi-a5035238/) and 8 more</small> | Cross-cutting CDR | 13 |
-| 2023 | [Quantifying global carbon dioxide removal deployment](https://doi.org/10.1088/1748-9326/acb450)<br><small>Environmental Research Letters · with [Jan C. Minx](/cdr-researcher-census/researchers/jan-c-minx-a5060648/), [Stephen M. Smith](/cdr-researcher-census/researchers/stephen-m-smith-a5066553/), [Thomas Gasser](/cdr-researcher-census/researchers/thomas-gasser-a5062044/)</small> | Cross-cutting CDR | 78 |
+| 2024 | [The carbon dioxide removal gap](https://doi.org/10.1038/s41558-024-01984-6)<br><small>Nature Climate Change · with [William F. Lamb](/cdr-researcher-census/researchers/william-f-lamb-a5002742/), [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/), [Gregory F. Nemet](/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/), [Harry Smith](/cdr-researcher-census/researchers/harry-smith-a5074711/), [Jan Steinhauser](/cdr-researcher-census/researchers/jan-steinhauser-a5062853/), [Keywan Riahi](/cdr-researcher-census/researchers/keywan-riahi-a5035238/) and 8 more</small> | CDR in general | 161 |
+| 2024 | [Current national proposals are off track to meet carbon dioxide removal needs](https://doi.org/10.1038/s41558-024-01993-5)<br><small>Nature Climate Change · with [William F. Lamb](/cdr-researcher-census/researchers/william-f-lamb-a5002742/), [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/), [Gregory F. Nemet](/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/), [Harry Smith](/cdr-researcher-census/researchers/harry-smith-a5074711/), [Jan Steinhauser](/cdr-researcher-census/researchers/jan-steinhauser-a5062853/), [Keywan Riahi](/cdr-researcher-census/researchers/keywan-riahi-a5035238/) and 8 more</small> | CDR in general | 13 |
+| 2023 | [Quantifying global carbon dioxide removal deployment](https://doi.org/10.1088/1748-9326/acb450)<br><small>Environmental Research Letters · with [Jan C. Minx](/cdr-researcher-census/researchers/jan-c-minx-a5060648/), [Stephen M. Smith](/cdr-researcher-census/researchers/stephen-m-smith-a5066553/), [Thomas Gasser](/cdr-researcher-census/researchers/thomas-gasser-a5062044/)</small> | CDR in general | 78 |
 
 ---
 

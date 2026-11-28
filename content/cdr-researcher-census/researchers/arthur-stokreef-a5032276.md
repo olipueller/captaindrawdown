@@ -1,7 +1,7 @@
 ---
 title: "Arthur Stokreef"
 description: "Arthur Stokreef, Glencore (Canada), Canada. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1881 by activity, 96 by citations). 4 publications, h-index 3, 99 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/arthur-stokreef-a5032276/"
 layout: "researcher"
 pathway: "Mineralization"

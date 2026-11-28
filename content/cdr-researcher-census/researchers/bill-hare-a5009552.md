@@ -1,10 +1,10 @@
 ---
 title: "Bill Hare"
-description: "Bill Hare, Murdoch University, Australia. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 1154 by activity, 76 by citations). 124 publications, h-index 38, 11,621 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+description: "Bill Hare, Murdoch University, Australia. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 1154 by activity, 76 by citations). 124 publications, h-index 38, 11,621 citations (OpenAlex, all fields)."
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/bill-hare-a5009552/"
 layout: "researcher"
-pathway: "Cross-cutting CDR"
+pathway: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
@@ -29,8 +29,8 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>Murdoch University</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
-  <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 1154 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 76 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 1154 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 76 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>38</td></tr>
   <tr><th>Citations</th><td>11,621</td></tr>
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Cross-cutting CDR 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2024 | [Geological Net Zero and the need for disaggregated accounting for carbon sinks](https://doi.org/10.1038/s41586-024-08326-8)<br><small>Nature · with [Myles Allen](/cdr-researcher-census/researchers/myles-allen-a5090929/), Andrew J. Weaver, Chris Huntingford, [Chris Jones](/cdr-researcher-census/researchers/chris-jones-a5025928/), David J. Frame, [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/) and 19 more</small> | Cross-cutting CDR | 145 |
-| 2021 | [Large‐Scale Carbon Dioxide Removal to Meet the 1.5°C Limit: Key Governance Gaps, Challenges and Priority Responses](https://doi.org/10.1111/1758-5899.12921)<br><small>Global Policy · with Marie Mace, Claire Fyson, Michiel Schaeffer</small> | Cross-cutting CDR | 76 |
+| 2024 | [Geological Net Zero and the need for disaggregated accounting for carbon sinks](https://doi.org/10.1038/s41586-024-08326-8)<br><small>Nature · with [Myles Allen](/cdr-researcher-census/researchers/myles-allen-a5090929/), Andrew J. Weaver, Chris Huntingford, [Chris Jones](/cdr-researcher-census/researchers/chris-jones-a5025928/), David J. Frame, [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/) and 19 more</small> | CDR in general | 145 |
+| 2021 | [Large‐Scale Carbon Dioxide Removal to Meet the 1.5°C Limit: Key Governance Gaps, Challenges and Priority Responses](https://doi.org/10.1111/1758-5899.12921)<br><small>Global Policy · with Marie Mace, Claire Fyson, Michiel Schaeffer</small> | CDR in general | 76 |
 
 ---
 

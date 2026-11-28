@@ -16,7 +16,7 @@
   <tbody>
   {{- range .rows }}
     <tr style="--c: var(--pathway-{{ .token }})">
-      <td class="pw"><a href="{{ .url_pathway }}"><span class="cd-dot" aria-hidden="true"></span>{{ .label }}</a>{{ with .note }}<small>{{ . }}</small>{{ end }}</td>
+      <td class="pw"><a href="{{ .url_pathway }}"><span class="cd-dot" aria-hidden="true"></span>{{ .label }}</a>{{ with (or .subline .note) }}<small>{{ . }}</small>{{ end }}</td>
       <td class="sp gl"><a href="{{ .url_pathway }}" aria-label="Research on {{ .label }}: works per year since {{ site.Data.pathway_matrix.year_from }}">{{ partial "pathway-spark.html" (dict "s" .spark "w" 132 "h" 28) }}</a></td>
       <td><b>{{ .growth }}</b></td>
       <td class="bar" style="--w: {{ .bar_works }}%"><a href="{{ .url_papers }}">{{ lang.FormatNumber 0 .works }}</a></td>
@@ -31,7 +31,7 @@
 <div class="cd-mx-cards">
   {{- range .rows }}
   <div class="cd-pcard" style="--c: var(--pathway-{{ .token }})">
-    <a class="top" href="{{ .url_pathway }}"><span><b>{{ .label }}</b><small>{{ if .growth_factor }}research {{ .growth }} since {{ site.Data.pathway_matrix.base_year }}{{ else }}works per year {{ .growth }} since {{ site.Data.pathway_matrix.base_year }}{{ end }}</small></span>{{ partial "pathway-spark.html" (dict "s" .spark "w" 132 "h" 28) }}</a>
+    <a class="top" href="{{ .url_pathway }}"><span><b>{{ .label }}</b>{{ with .subline }}<small>{{ . }}</small>{{ end }}<small>{{ if .growth_factor }}research {{ .growth }} since {{ site.Data.pathway_matrix.base_year }}{{ else }}works per year {{ .growth }} since {{ site.Data.pathway_matrix.base_year }}{{ end }}</small></span>{{ partial "pathway-spark.html" (dict "s" .spark "w" 132 "h" 28) }}</a>
     <div class="grid">
       <a href="{{ .url_papers }}"><b>{{ lang.FormatNumber 0 .works }}</b><span>Papers</span></a>
       <a href="{{ .url_researchers }}"><b>{{ lang.FormatNumber 0 .researchers }}</b><span>Researchers</span></a>
@@ -50,6 +50,6 @@
     </div>
   </div>
 </div>
-<p class="cd-mx-note"><span>Each curve is scaled to its own maximum<span class="tbl">; bars compare within a column</span>.</span> <span>A work or a researcher on two pathways counts in both rows; the last row counts each once.</span> <span>Cross-cutting lists enabling-technology companies and portfolio shops.</span></p>
+<p class="cd-mx-note"><span>Each curve is scaled to its own maximum<span class="tbl">; bars compare within a column</span>.</span> <span>A work or a researcher on two pathways counts in both rows; the last row counts each once.</span> <span>CDR in general lists enabling-technology companies and portfolio shops.</span></p>
 </div>
 {{- end }}

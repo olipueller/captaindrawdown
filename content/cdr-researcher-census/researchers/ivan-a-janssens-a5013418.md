@@ -1,7 +1,7 @@
 ---
 title: "Ivan A. Janssens"
 description: "Ivan A. Janssens, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 21 by activity, 17 by citations; Europe rank 14 by activity, 12 by citations), BECCS (worldwide rank 1585 by activity, 39 by citations; Europe rank 659 by activity, 20 by citations). 725 publications, h-index 123, 76,492 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/ivan-a-janssens-a5013418/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

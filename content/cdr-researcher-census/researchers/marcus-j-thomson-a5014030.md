@@ -1,10 +1,10 @@
 ---
 title: "Marcus J. Thomson"
-description: "Marcus J. Thomson, Sequoia Climate Foundation, United States. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 2231 by activity, 83 by citations). 18 publications, h-index 8, 357 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+description: "Marcus J. Thomson, Sequoia Climate Foundation, United States. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 2231 by activity, 83 by citations). 18 publications, h-index 8, 357 citations (OpenAlex, all fields)."
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/marcus-j-thomson-a5014030/"
 layout: "researcher"
-pathway: "Cross-cutting CDR"
+pathway: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
@@ -29,8 +29,8 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>Sequoia Climate Foundation</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 2231 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 83 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 2231 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 83 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>8</td></tr>
   <tr><th>Citations</th><td>357</td></tr>
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Cross-cutting CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2021 | [Operationalizing the net-negative carbon economy](https://doi.org/10.1038/s41586-021-03723-9)<br><small>Nature · with [Johannes Bednar](/cdr-researcher-census/researchers/johannes-bednar-a5005030/), [Artem Baklanov](/cdr-researcher-census/researchers/artem-baklanov-a5010965/), [Fabian Wagner](/cdr-researcher-census/researchers/fabian-wagner-a5009773/), [Michael Obersteiner](/cdr-researcher-census/researchers/michael-obersteiner-a5025780/), [Myles Allen](/cdr-researcher-census/researchers/myles-allen-a5090929/), [Oliver Geden](/cdr-researcher-census/researchers/oliver-geden-a5016996/) and 1 more</small> | Cross-cutting CDR | 202 |
+| 2021 | [Operationalizing the net-negative carbon economy](https://doi.org/10.1038/s41586-021-03723-9)<br><small>Nature · with [Johannes Bednar](/cdr-researcher-census/researchers/johannes-bednar-a5005030/), [Artem Baklanov](/cdr-researcher-census/researchers/artem-baklanov-a5010965/), [Fabian Wagner](/cdr-researcher-census/researchers/fabian-wagner-a5009773/), [Michael Obersteiner](/cdr-researcher-census/researchers/michael-obersteiner-a5025780/), [Myles Allen](/cdr-researcher-census/researchers/myles-allen-a5090929/), [Oliver Geden](/cdr-researcher-census/researchers/oliver-geden-a5016996/) and 1 more</small> | CDR in general | 202 |
 
 ---
 

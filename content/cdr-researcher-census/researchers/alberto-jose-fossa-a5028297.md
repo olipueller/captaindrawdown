@@ -1,7 +1,7 @@
 ---
 title: "Alberto José Fossa"
 description: "Alberto José Fossa, Universidade de São Paulo, Brazil. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 98 by activity, 1962 by citations). 25 publications, h-index 3, 119 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/alberto-jose-fossa-a5028297/"
 layout: "researcher"
 pathway: "BECCS"

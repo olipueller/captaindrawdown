@@ -1,7 +1,7 @@
 ---
 title: "Elisa Zeng-Mariotti"
 description: "Elisa Zeng-Mariotti, University of Maryland, College Park, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 281 by activity, 39 by citations). 1 publications, h-index 1, 36 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/elisa-zeng-mariotti-a5107583/"
 layout: "researcher"
 pathway: "Biomass Burial"

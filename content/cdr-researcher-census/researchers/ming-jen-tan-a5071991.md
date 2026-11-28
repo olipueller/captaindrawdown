@@ -1,7 +1,7 @@
 ---
 title: "Ming Jen Tan"
 description: "Ming Jen Tan, Nanyang Technological University, Singapore. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 93 by activity, 4284 by citations). 555 publications, h-index 72, 23,011 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/ming-jen-tan-a5071991/"
 layout: "researcher"
 pathway: "Biochar"

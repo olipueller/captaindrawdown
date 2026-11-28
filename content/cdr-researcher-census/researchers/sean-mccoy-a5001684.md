@@ -1,7 +1,7 @@
 ---
 title: "Sean McCoy"
 description: "Sean McCoy, University of Calgary, Canada. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 59 by activity, 257 by citations). 91 publications, h-index 24, 3,416 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/sean-mccoy-a5001684/"
 layout: "researcher"
 pathway: "DAC"

@@ -1,7 +1,7 @@
 ---
 title: "Christopher R. Pearce"
 description: "Christopher R. Pearce, National Oceanography Centre, United Kingdom. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 52 by activity, 141 by citations; Europe rank 27 by activity, 48 by citations), Enhanced Weathering (worldwide rank 111 by activity, 38 by citations; Europe rank 62 by activity, 29 by citations). 117 publications, h-index 35, 4,619 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/christopher-r-pearce-a5070628/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -45,7 +45,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-13 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 6, Ocean CDR 5, Biomass Burial 1, Cross-cutting CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+13 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 6, Ocean CDR 5, Biomass Burial 1, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -60,7 +60,7 @@ robots: "index, follow"
 | 2025 | [Strategies for the evaluation and assessment of ocean-based carbon dioxide removal](https://doi.org/10.5194/oos2025-346)<br><small>preprint</small> | Ocean CDR | 0 |
 | 2024 | [Enhanced weathering in the US Corn Belt delivers carbon removal with agronomic benefits](https://doi.org/10.1073/pnas.2319436121)<br><small>Proceedings of the National Academy of Sciences · with [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/), [Dimitar Z. Epihov](/cdr-researcher-census/researchers/dimitar-z-epihov-a5056786/), [Evan H. DeLucia](/cdr-researcher-census/researchers/evan-h-delucia-a5044416/), [I. B. Kantola](/cdr-researcher-census/researchers/i-b-kantola-a5084112/), [Jacob S. Jordan](/cdr-researcher-census/researchers/jacob-s-jordan-a5091258/) and 10 more</small> | Enhanced Weathering | 223 |
 | 2023 | [Enhanced weathering in the U.S. Corn Belt delivers carbon removal with agronomic benefits](http://arxiv.org/abs/2307.05343)<br><small>arXiv (Cornell University) (preprint) · with [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/), [Dimitar Z. Epihov](/cdr-researcher-census/researchers/dimitar-z-epihov-a5056786/), [Evan H. DeLucia](/cdr-researcher-census/researchers/evan-h-delucia-a5044416/), [I. B. Kantola](/cdr-researcher-census/researchers/i-b-kantola-a5084112/), [Jacob S. Jordan](/cdr-researcher-census/researchers/jacob-s-jordan-a5091258/) and 10 more</small> | Enhanced Weathering | 5 |
-| 2023 | [Benefit-cost ratios of carbon dioxide removal strategies](http://dx.doi.org/10.1088/1748-9326/acffdc)<br><small>Environmental Research Letters · with B. B. Cael, Philip Goodwin, David A. Stainforth</small> | Cross-cutting CDR | 2 |
+| 2023 | [Benefit-cost ratios of carbon dioxide removal strategies](http://dx.doi.org/10.1088/1748-9326/acffdc)<br><small>Environmental Research Letters · with B. B. Cael, Philip Goodwin, David A. Stainforth</small> | CDR in general | 2 |
 | 2022 | [Quantification of CO2 removal in a large-scale enhanced weathering field trial on an oil palm plantation in Sabah, Malaysia](https://doi.org/10.3389/fclim.2022.959229)<br><small>Frontiers in Climate · with [Christina Larkin](/cdr-researcher-census/researchers/christina-larkin-a5074798/), [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), Heather Goring‐Harford, Joshua Bellamy, [Kok Loong Yeong](/cdr-researcher-census/researchers/kok-loong-yeong-a5006137/), [M. Grace Andrews](/cdr-researcher-census/researchers/m-grace-andrews-a5102775/) and 4 more</small> | Enhanced Weathering | 103 |
 
 ---

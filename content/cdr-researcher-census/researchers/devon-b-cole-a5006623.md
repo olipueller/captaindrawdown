@@ -1,7 +1,7 @@
 ---
 title: "Devon B. Cole"
 description: "Devon B. Cole, Montclair Hospital Medical Center, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 94 by activity, 1277 by citations). 51 publications, h-index 23, 2,514 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/devon-b-cole-a5006623/"
 layout: "researcher"
 pathway: "Ocean CDR"

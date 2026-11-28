@@ -1,7 +1,7 @@
 ---
 title: "Terre Satterfield"
 description: "Terre Satterfield, University of British Columbia, Canada. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 54 by activity, 33 by citations). 231 publications, h-index 51, 14,868 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/terre-satterfield-a5087921/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-15 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 10, DAC 6, Mineralization 3, Cross-cutting CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+15 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 10, DAC 6, Mineralization 3, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Thinking at the megaton scale: Community reflections across three different marine carbon-dioxide removal strategies](https://doi.org/10.1016/j.erss.2026.104628)<br><small>Energy Research & Social Science · with [Devin Todd](/cdr-researcher-census/researchers/devin-todd-a5001197/), Kendra Jewell, [Sara Nawaz](/cdr-researcher-census/researchers/sara-nawaz-a5083576/), Pieter Romer</small> | DAC; Ocean CDR | 5 |
-| 2026 | [Measuring what matters for carbon removal](https://openalex.org/W7164161504)<br><small>with [Sara Nawaz](/cdr-researcher-census/researchers/sara-nawaz-a5083576/), Madison Stevens, Giulia Belotti</small> | Cross-cutting CDR | 0 |
+| 2026 | [Measuring what matters for carbon removal](https://openalex.org/W7164161504)<br><small>with [Sara Nawaz](/cdr-researcher-census/researchers/sara-nawaz-a5083576/), Madison Stevens, Giulia Belotti</small> | CDR in general | 0 |
 | 2026 | [A Research Strategy for Ocean-based Carbon Dioxide Removal and Sequestration: Governance: Legal, Policy, Justice, and Social Considerations](https://openalex.org/W7213989323)<br><small>with [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/), ADAM SUBHAS, [David A. Siegel](/cdr-researcher-census/researchers/david-a-siegel-a5015835/), David M. Karl, [Elizabeth B. Jewett](/cdr-researcher-census/researchers/elizabeth-b-jewett-a5060285/), [Gabriella D. Kitch](/cdr-researcher-census/researchers/gabriella-d-kitch-a5080740/) and 13 more</small> | Ocean CDR | 0 |
 | 2026 | [A Research Strategy for Ocean-based Carbon Dioxide Removal and Sequestration](https://openalex.org/W7238923857)<br><small>with [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/), Adam Subhas, [David A. Siegel](/cdr-researcher-census/researchers/david-a-siegel-a5015835/), David M. Karl, [Elizabeth B. Jewett](/cdr-researcher-census/researchers/elizabeth-b-jewett-a5060285/), [Gabriella D. Kitch](/cdr-researcher-census/researchers/gabriella-d-kitch-a5080740/) and 11 more</small> | Ocean CDR | 0 |
 | 2025 | [Principles for responsible and effective marine carbon dioxide removal development and governance](https://doi.org/10.69902/84b3a9a8)<br><small>with [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/), Carolyn Savoldelli, [Christopher R. Pearce](/cdr-researcher-census/researchers/christopher-r-pearce-a5070628/), [David T. Ho](/cdr-researcher-census/researchers/david-t-ho-a5080281/), [Helen S. Findlay](/cdr-researcher-census/researchers/helen-s-findlay-a5034359/), [Jean‐Pierre Gattuso](/cdr-researcher-census/researchers/jeanpierre-gattuso-a5079156/) and 9 more</small> | Ocean CDR | 23 |

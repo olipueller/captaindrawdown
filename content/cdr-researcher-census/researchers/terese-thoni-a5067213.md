@@ -1,10 +1,10 @@
 ---
 title: "Terese Thoni"
-description: "Terese Thoni, Lund University, Sweden. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 424 by activity, 92 by citations). 31 publications, h-index 9, 381 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+description: "Terese Thoni, Lund University, Sweden. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 424 by activity, 92 by citations). 31 publications, h-index 9, 381 citations (OpenAlex, all fields)."
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/terese-thoni-a5067213/"
 layout: "researcher"
-pathway: "Cross-cutting CDR"
+pathway: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
@@ -29,8 +29,8 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>Lund University</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
-  <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 424 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 92 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 424 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 92 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>9</td></tr>
   <tr><th>Citations</th><td>381</td></tr>
@@ -44,14 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Cross-cutting CDR 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2024 | [A Comprehensive Assessment of Carbon Dioxide Removal Options for Germany](https://doi.org/10.1029/2023ef003986)<br><small>Earth s Future · with [Malgorzata Borchers](/cdr-researcher-census/researchers/malgorzata-borchers-a5078304/), [Andreas Oschlies](/cdr-researcher-census/researchers/andreas-oschlies-a5063745/), Angela Stevenson, Aram Kalhori, Christian Dold, Christopher Yeates and 21 more</small> | Cross-cutting CDR | 44 |
-| 2022 | [Scoping carbon dioxide removal options for Germany–What is their potential contribution to Net-Zero CO2?](https://doi.org/10.3389/fclim.2022.810343)<br><small>Frontiers in Climate · with [Malgorzata Borchers](/cdr-researcher-census/researchers/malgorzata-borchers-a5078304/), Angela Stevenson, Aram Kalhori, Christian Dold, Cornelia Schmidt‐Hattenberger, [Daniela Thrän](/cdr-researcher-census/researchers/daniela-thran-a5012569/) and 15 more</small> | Cross-cutting CDR | 47 |
-| 2022 | [Framework for Assessing the Feasibility of Carbon Dioxide Removal Options Within the National Context of Germany](https://doi.org/10.3389/fclim.2022.758628)<br><small>Frontiers in Climate · with Johannes Förster, [Andreas Oschlies](/cdr-researcher-census/researchers/andreas-oschlies-a5063745/), Angela Stevenson, Erik Gawel, Klaas Korte, [Malgorzata Borchers](/cdr-researcher-census/researchers/malgorzata-borchers-a5078304/) and 5 more</small> | Cross-cutting CDR | 45 |
-| 2021 | [Exploring Narratives on Negative Emissions Technologies in the Post-Paris Era](https://openalex.org/W3200661329)<br><small>with Danny Otto, Felix Wittstock, Silke Beck</small> | Cross-cutting CDR | 52 |
+| 2024 | [A Comprehensive Assessment of Carbon Dioxide Removal Options for Germany](https://doi.org/10.1029/2023ef003986)<br><small>Earth s Future · with [Malgorzata Borchers](/cdr-researcher-census/researchers/malgorzata-borchers-a5078304/), [Andreas Oschlies](/cdr-researcher-census/researchers/andreas-oschlies-a5063745/), Angela Stevenson, Aram Kalhori, Christian Dold, Christopher Yeates and 21 more</small> | CDR in general | 44 |
+| 2022 | [Scoping carbon dioxide removal options for Germany–What is their potential contribution to Net-Zero CO2?](https://doi.org/10.3389/fclim.2022.810343)<br><small>Frontiers in Climate · with [Malgorzata Borchers](/cdr-researcher-census/researchers/malgorzata-borchers-a5078304/), Angela Stevenson, Aram Kalhori, Christian Dold, Cornelia Schmidt‐Hattenberger, [Daniela Thrän](/cdr-researcher-census/researchers/daniela-thran-a5012569/) and 15 more</small> | CDR in general | 47 |
+| 2022 | [Framework for Assessing the Feasibility of Carbon Dioxide Removal Options Within the National Context of Germany](https://doi.org/10.3389/fclim.2022.758628)<br><small>Frontiers in Climate · with Johannes Förster, [Andreas Oschlies](/cdr-researcher-census/researchers/andreas-oschlies-a5063745/), Angela Stevenson, Erik Gawel, Klaas Korte, [Malgorzata Borchers](/cdr-researcher-census/researchers/malgorzata-borchers-a5078304/) and 5 more</small> | CDR in general | 45 |
+| 2021 | [Exploring Narratives on Negative Emissions Technologies in the Post-Paris Era](https://openalex.org/W3200661329)<br><small>with Danny Otto, Felix Wittstock, Silke Beck</small> | CDR in general | 52 |
 
 ---
 

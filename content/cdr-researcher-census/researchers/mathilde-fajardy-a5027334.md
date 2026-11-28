@@ -1,7 +1,7 @@
 ---
 title: "Mathilde Fajardy"
 description: "Mathilde Fajardy, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 131 by activity, 5 by citations; Europe rank 89 by activity, 4 by citations). 37 publications, h-index 18, 1,883 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/mathilde-fajardy-a5027334/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 6, DAC 1, Cross-cutting CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 6, DAC 1, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2023 | [Assessing the impact of carbon dioxide removal on the power system](https://doi.org/10.1016/j.isci.2023.106303)<br><small>iScience · with Augustin Prado, [Solène Chiquier](/cdr-researcher-census/researchers/solene-chiquier-a5024511/), [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/)</small> | BECCS; DAC | 8 |
-| 2022 | [CO<sub>2</sub> removal and 1.5 °C: what, when, where, and how?](https://doi.org/10.1039/d2ya00108j)<br><small>Energy Advances · with [Solène Chiquier](/cdr-researcher-census/researchers/solene-chiquier-a5024511/), [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/)</small> | Cross-cutting CDR | 32 |
+| 2022 | [CO<sub>2</sub> removal and 1.5 °C: what, when, where, and how?](https://doi.org/10.1039/d2ya00108j)<br><small>Energy Advances · with [Solène Chiquier](/cdr-researcher-census/researchers/solene-chiquier-a5024511/), [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/)</small> | CDR in general | 32 |
 | 2022 | [Bioenergy with Carbon Capture and Storage (BECCS)](https://doi.org/10.1039/9781839165245-00080) | BECCS | 8 |
 | 2022 | [CO2 removal and 1.5°C: what, when, where, and how?](http://arxiv.org/abs/2204.04029)<br><small>arXiv (Cornell University) (preprint) · with [Solène Chiquier](/cdr-researcher-census/researchers/solene-chiquier-a5024511/), [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/)</small> | BECCS | 0 |
 | 2021 | [The economics of bioenergy with carbon capture and storage (BECCS) deployment in a 1.5 °C or 2 °C world](https://doi.org/10.1016/j.gloenvcha.2021.102262)<br><small>Global Environmental Change · with [Angelo Gurgel](/cdr-researcher-census/researchers/angelo-gurgel-a5086031/), [Howard J. Herzog](/cdr-researcher-census/researchers/howard-j-herzog-a5108415/), [Jennifer Morris](/cdr-researcher-census/researchers/jennifer-morris-a5077783/), [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/), [Sergey Paltsev](/cdr-researcher-census/researchers/sergey-paltsev-a5010348/)</small> | BECCS | 429 |

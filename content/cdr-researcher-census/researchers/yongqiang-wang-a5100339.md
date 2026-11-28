@@ -1,7 +1,7 @@
 ---
 title: "Yongqiang Wang"
 description: "Yongqiang Wang, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (Europe rank 33 by activity, 101 by citations). 102 publications, h-index 20, 1,636 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/yongqiang-wang-a5100339/"
 layout: "researcher"
 pathway: "DAC"

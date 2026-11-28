@@ -1,7 +1,7 @@
 ---
 title: "Elwin Hunter‐Sellars"
 description: "Elwin Hunter‐Sellars, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 50 by activity, 453 by citations). 29 publications, h-index 14, 786 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/elwin-huntersellars-a5057320/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-12 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 11, BECCS 1, Cross-cutting CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+12 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 11, BECCS 1, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -58,7 +58,7 @@ robots: "index, follow"
 | 2024 | [Oxidation of Supported Amines for CO <sub>2</sub> Direct Air Capture: Assessing Impact on Physical Properties and Mobility via NMR Relaxometry](https://doi.org/10.1002/macp.202400023)<br><small>Macromolecular Chemistry and Physics · with Anthony J. Varni, Hannah V. Eshelman, Julia D. Kerr, Maxwell A. T. Marple, [Miles A. Sakwa‐Novak](/cdr-researcher-census/researchers/miles-a-sakwanovak-a5020907/), Zoe A. Pollard and 1 more</small> | DAC | 16 |
 | 2024 | [Improving the direct air capture capacity of grafted amines <i>via</i> thermal treatment](https://doi.org/10.1039/d4cc01634c)<br><small>Chemical Communications · with Melinda L. Jue, Mathew J. Rasmussen, Matthew M. Yung, Maxwell A. T. Marple, Nathan C. Ellebracht, [Simon H. Pang](/cdr-researcher-census/researchers/simon-h-pang-a5037709/)</small> | DAC | 9 |
 | 2024 | [Understanding the Role of Hydroxyl Functionalization in Linear Poly(ethylenimine) for Oxidation-Resistant Direct Air Capture of CO2](https://doi.org/10.26434/chemrxiv-2024-7nzl8)<br><small>preprint · with Anthony J. Varni, Amitesh Maiti, L. Thigpen, Marcos F. Calegari Andrade, Maxwell A. T. Marple, [Sichi Li](/cdr-researcher-census/researchers/sichi-li-a5001581/) and 1 more</small> | DAC | 0 |
-| 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/) and 74 more</small> | Cross-cutting CDR | 75 |
+| 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/) and 74 more</small> | CDR in general | 75 |
 | 2023 | [Proton NMR Relaxometry as a Rapid and Non-Destructive Technique for Probing Degradation of Supported Poly(ethylenimine) for CO2 Direct Air Capture](http://dx.doi.org/10.26434/chemrxiv-2023-hpssl)<br><small>preprint · with Hannah V. Eshelman, Julia D. Kerr, Maxwell A. T. Marple, [Miles A. Sakwa‐Novak](/cdr-researcher-census/researchers/miles-a-sakwanovak-a5020907/), Zoe A. Pollard, [Simon H. Pang](/cdr-researcher-census/researchers/simon-h-pang-a5037709/)</small> | DAC | 0 |
 
 ---

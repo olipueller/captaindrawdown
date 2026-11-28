@@ -1,7 +1,7 @@
 ---
 title: "Ronny Pini"
 description: "Ronny Pini, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 30 by activity, 299 by citations; Europe rank 12 by activity, 105 by citations). 221 publications, h-index 38, 5,885 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/ronny-pini-a5039896/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-14 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 12, Cross-cutting CDR 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+14 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 12, CDR in general 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -56,9 +56,9 @@ robots: "index, follow"
 | 2026 | [Structured sorbents for Direct Air Capture: The impact of materials and chemicals on performance](https://openalex.org/W7166680246)<br><small>with [Nicole Ferru](/cdr-researcher-census/researchers/nicole-ferru-a5053323/), [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/), David M. Büchner, Martina Saporito, Moritz Bischof, [Quirin Grossmann](/cdr-researcher-census/researchers/quirin-grossmann-a5051401/) and 2 more</small> | DAC | 0 |
 | 2025 | [Carbon footprint of oil produced through enhanced oil recovery using carbon dioxide directly captured from air](https://openalex.org/W4411385641)<br><small>with Antonio Gasós, [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/), [Viola Becattini](/cdr-researcher-census/researchers/viola-becattini-a5055416/)</small> | DAC | 15 |
 | 2025 | [Enhanced Oil Recovery using carbon dioxide directly captured from air does not enable carbon-neutral oil](https://doi.org/10.31223/x55x4s)<br><small>preprint · with Antonio Gasós, [Viola Becattini](/cdr-researcher-census/researchers/viola-becattini-a5055416/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | DAC | 1 |
-| 2025 | [IDRIC Frontiers Report Carbon Dioxide Removal Technologies](https://doi.org/10.2139/ssrn.5332744)<br><small>SSRN Electronic Journal · with Isobel H. Marr, Amir Badiee, [Clair Gough](/cdr-researcher-census/researchers/clair-gough-a5052404/), Lawrence E. Armstrong, [Muhammad Akram](/cdr-researcher-census/researchers/muhammad-akram-a5083409/), [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/) and 1 more</small> | Cross-cutting CDR | 1 |
+| 2025 | [IDRIC Frontiers Report Carbon Dioxide Removal Technologies](https://doi.org/10.2139/ssrn.5332744)<br><small>SSRN Electronic Journal · with Isobel H. Marr, Amir Badiee, [Clair Gough](/cdr-researcher-census/researchers/clair-gough-a5052404/), Lawrence E. Armstrong, [Muhammad Akram](/cdr-researcher-census/researchers/muhammad-akram-a5083409/), [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/) and 1 more</small> | CDR in general | 1 |
 | 2025 | [Design of Adsorption-based Direct Air Capture Units Towards Negative Emissions](https://doi.org/10.2139/ssrn.5067557)<br><small>SSRN Electronic Journal · with Adam Ward, Maria M. Papathanasiou</small> | DAC | 0 |
-| 2025 | [Carbon Dioxide Removal Technologies - Industrial Decarbonisation Frontiers Report](https://openalex.org/W7113266584)<br><small>Figshare · with [Clair Gough](/cdr-researcher-census/researchers/clair-gough-a5052404/)</small> | Cross-cutting CDR | 0 |
+| 2025 | [Carbon Dioxide Removal Technologies - Industrial Decarbonisation Frontiers Report](https://openalex.org/W7113266584)<br><small>Figshare · with [Clair Gough](/cdr-researcher-census/researchers/clair-gough-a5052404/)</small> | CDR in general | 0 |
 | 2024 | [The impact of design and operational parameters on the optimal performance of direct air capture units using solid sorbents](https://doi.org/10.1007/s10450-024-00526-y)<br><small>Adsorption · with Adam Ward, Maria M. Papathanasiou</small> | DAC | 23 |
 | 2024 | [Design and Optimization of a Steam-assisted Adsorption Process for Direct Air Capture](https://doi.org/10.1016/b978-0-443-28824-1.50038-7)<br><small>Computer-aided chemical engineering/Computer aided chemical engineering · with Adam Ward, Maria M. Papathanasiou</small> | DAC | 2 |
 | 2022 | [Analytical review of the current state of knowledge of adsorption materials and processes for direct air capture](https://doi.org/10.1016/j.cherd.2022.11.040)<br><small>Process Safety and Environmental Protection · with May-Yin Low, Lucy Victoria Barton, [Camille Petit](/cdr-researcher-census/researchers/camille-petit-a5051539/)</small> | DAC | 105 |

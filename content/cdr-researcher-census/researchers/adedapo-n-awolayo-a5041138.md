@@ -1,7 +1,7 @@
 ---
 title: "Adedapo N. Awolayo"
 description: "Adedapo N. Awolayo, McMaster University, Canada. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 56 by activity, 52 by citations). 60 publications, h-index 16, 1,089 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/adedapo-n-awolayo-a5041138/"
 layout: "researcher"
 pathway: "Mineralization"

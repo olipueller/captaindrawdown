@@ -1,10 +1,10 @@
 ---
 title: "Rosa María Román-Cuesta"
-description: "Rosa María Román-Cuesta, Joint Research Centre, Italy. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 574 by activity, 100 by citations). 123 publications, h-index 37, 6,304 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+description: "Rosa María Román-Cuesta, Joint Research Centre, Italy. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 574 by activity, 100 by citations). 123 publications, h-index 37, 6,304 citations (OpenAlex, all fields)."
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/rosa-maria-roman-cuesta-a5047046/"
 layout: "researcher"
-pathway: "Cross-cutting CDR"
+pathway: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
@@ -29,8 +29,8 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>Joint Research Centre</td></tr>
   <tr><th>Country</th><td>Italy</td></tr>
-  <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 574 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 100 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 574 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 100 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>37</td></tr>
   <tr><th>Citations</th><td>6,304</td></tr>
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Cross-cutting CDR 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2024 | [The carbon dioxide removal gap](https://doi.org/10.1038/s41558-024-01984-6)<br><small>Nature Climate Change · with [William F. Lamb](/cdr-researcher-census/researchers/william-f-lamb-a5002742/), [Carter M. Powis](/cdr-researcher-census/researchers/carter-m-powis-a5038337/), [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/), [Gregory F. Nemet](/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/), [Harry Smith](/cdr-researcher-census/researchers/harry-smith-a5074711/), [Jan Steinhauser](/cdr-researcher-census/researchers/jan-steinhauser-a5062853/) and 8 more</small> | Cross-cutting CDR | 161 |
-| 2024 | [Current national proposals are off track to meet carbon dioxide removal needs](https://doi.org/10.1038/s41558-024-01993-5)<br><small>Nature Climate Change · with [William F. Lamb](/cdr-researcher-census/researchers/william-f-lamb-a5002742/), [Carter M. Powis](/cdr-researcher-census/researchers/carter-m-powis-a5038337/), [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/), [Gregory F. Nemet](/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/), [Harry Smith](/cdr-researcher-census/researchers/harry-smith-a5074711/), [Jan Steinhauser](/cdr-researcher-census/researchers/jan-steinhauser-a5062853/) and 8 more</small> | Cross-cutting CDR | 13 |
+| 2024 | [The carbon dioxide removal gap](https://doi.org/10.1038/s41558-024-01984-6)<br><small>Nature Climate Change · with [William F. Lamb](/cdr-researcher-census/researchers/william-f-lamb-a5002742/), [Carter M. Powis](/cdr-researcher-census/researchers/carter-m-powis-a5038337/), [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/), [Gregory F. Nemet](/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/), [Harry Smith](/cdr-researcher-census/researchers/harry-smith-a5074711/), [Jan Steinhauser](/cdr-researcher-census/researchers/jan-steinhauser-a5062853/) and 8 more</small> | CDR in general | 161 |
+| 2024 | [Current national proposals are off track to meet carbon dioxide removal needs](https://doi.org/10.1038/s41558-024-01993-5)<br><small>Nature Climate Change · with [William F. Lamb](/cdr-researcher-census/researchers/william-f-lamb-a5002742/), [Carter M. Powis](/cdr-researcher-census/researchers/carter-m-powis-a5038337/), [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/), [Gregory F. Nemet](/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/), [Harry Smith](/cdr-researcher-census/researchers/harry-smith-a5074711/), [Jan Steinhauser](/cdr-researcher-census/researchers/jan-steinhauser-a5062853/) and 8 more</small> | CDR in general | 13 |
 
 ---
 

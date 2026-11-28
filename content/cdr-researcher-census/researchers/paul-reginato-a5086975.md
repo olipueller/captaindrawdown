@@ -1,7 +1,7 @@
 ---
 title: "Paul Reginato"
 description: "Paul Reginato, Homeworld Collective. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 216 by activity, 54 by citations). 43 publications, h-index 7, 1,022 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/paul-reginato-a5086975/"
 layout: "researcher"
 pathway: "DAC"
@@ -43,7 +43,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-11 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 6, Enhanced Weathering 5, Mineralization 3, Ocean CDR 3, Cross-cutting CDR 1, BECCS 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+11 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 6, Enhanced Weathering 5, Mineralization 3, Ocean CDR 3, CDR in general 1, BECCS 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -52,7 +52,7 @@ robots: "index, follow"
 | 2025 | [Unleashing the potential of biology in mining and enhanced rock weathering by bridging the academic-industry gap](https://openalex.org/W4412902043)<br><small>with Martin Van Den Berghe, Jayme Feyhl‐Buska</small> | Enhanced Weathering | 1 |
 | 2024 | [Design, TEA, and LCA of reactor-based bio-enhanced rock weathering](https://doi.org/10.21428/23398f7c.4485cd0e)<br><small>with Pritha Ghosh, Nathan G. Walworth, Martin Van Den Berghe</small> | Enhanced Weathering; Mineralization | 2 |
 | 2023 | [Part 1: Industrial CDR using aqueous solvents](http://dx.doi.org/10.21428/23398f7c.482c898c)<br><small>with [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/)</small> | DAC | 1 |
-| 2023 | [Introduction: Roadmap for impact of biotechnology in carbon dioxide removal](https://doi.org/10.21428/23398f7c.498d0b47)<br><small>with [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/)</small> | Cross-cutting CDR | 0 |
+| 2023 | [Introduction: Roadmap for impact of biotechnology in carbon dioxide removal](https://doi.org/10.21428/23398f7c.498d0b47)<br><small>with [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/)</small> | CDR in general | 0 |
 | 2023 | [Problem Statement: Techno-economic analysis to guide development of bio-enhanced DAC](http://dx.doi.org/10.21428/23398f7c.c513ac38) | DAC | 0 |
 | 2023 | [Executive Summary: Part 1: Roadmap for biotech in industrial CDR using aqueous solutions](http://dx.doi.org/10.21428/23398f7c.8fe8bee6) | BECCS; DAC; Ocean CDR | 0 |
 | 2023 | [Problem Statement: Measuring CO2 exchange rates in small solvent volumes](https://openalex.org/W4386189178) | DAC | 0 |

@@ -1,7 +1,7 @@
 ---
 title: "Rachael H. James"
 description: "Rachael H. James, University of Southampton, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 43 by activity, 20 by citations; Europe rank 27 by activity, 15 by citations), Mineralization (worldwide rank 138 by activity, 92 by citations; Europe rank 27 by activity, 34 by citations). 219 publications, h-index 58, 10,313 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/rachael-h-james-a5075056/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

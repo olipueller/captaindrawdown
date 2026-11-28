@@ -1,7 +1,7 @@
 ---
 title: "Satu Lipiäinen"
 description: "Satu Lipiäinen, Lappeenranta-Lahti University of Technology, Finland. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 82 by activity, 558 by citations). 20 publications, h-index 8, 421 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/satu-lipiainen-a5050689/"
 layout: "researcher"
 pathway: "BECCS"

@@ -1,7 +1,7 @@
 ---
 title: "Zhongyi Qu"
 description: "Zhongyi Qu, Inner Mongolia Agricultural University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 66 by activity, 308 by citations). 128 publications, h-index 28, 2,892 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/zhongyi-qu-a5031916/"
 layout: "researcher"
 pathway: "Biochar"

@@ -1,7 +1,7 @@
 ---
 title: "Behrouz Gholamahmadi"
 description: "Behrouz Gholamahmadi, University of Aveiro, Portugal. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 33 by activity, 1815 by citations; Europe rank 18 by activity, 365 by citations). 51 publications, h-index 5, 214 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/behrouz-gholamahmadi-a5079131/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,20 +44,20 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-12 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 6, Enhanced Weathering 4, Cross-cutting CDR 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+12 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 6, Enhanced Weathering 4, CDR in general 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Biochar for durable carbon removal: soil erosion reduction as a key mechanism](https://doi.org/10.1016/j.bmf.2026.100020)<br><small>Biomass Futures · with [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/)</small> | Biochar | 16 |
 | 2026 | [Understanding feedstock-dependent biochar performance beyond static material descriptors](https://openalex.org/W7163067160) | Biochar | 8 |
 | 2026 | [Alignment between product-based regulation and soil process-based functions in biochar systems under EU policy](https://openalex.org/W7161265435)<br><small>with Luka Štrubelj, Navraj Singh Ghaleigh</small> | Biochar | 5 |
-| 2026 | [Nature-positive carbon dioxide removal (NPCDR): A governance framework for integrating carbon integrity and ecosystem performance in EU climate policy](https://openalex.org/W7164656661) | Cross-cutting CDR | 5 |
+| 2026 | [Nature-positive carbon dioxide removal (NPCDR): A governance framework for integrating carbon integrity and ecosystem performance in EU climate policy](https://openalex.org/W7164656661) | CDR in general | 5 |
 | 2026 | [Impacts of enhanced rock weathering on soil sponge function: a global synthesis of soil physical and hydrological responses](https://openalex.org/W7164050786)<br><small>with [Laura Steinwidder](/cdr-researcher-census/researchers/laura-steinwidder-a5058405/), [Lucilla Boito](/cdr-researcher-census/researchers/lucilla-boito-a5094096/), [Sara Vicca](/cdr-researcher-census/researchers/sara-vicca-a5006929/)</small> | Enhanced Weathering | 3 |
 | 2026 | [Proactive management of fire-prone biomass through biochar production: addressing trade-offs and uncertainties in Mediterranean fire regimes](https://openalex.org/W7130682387)<br><small>preprint</small> | Biochar | 1 |
 | 2026 | [Biochar reduces soil thermal conductivity, diffusivity and volumetric heat storage: A global meta-analysis](https://openalex.org/W7166338003)<br><small>preprint · with Damien Beillouin, K. Weber, Lukáš Trakal, [Ondřej Mašek](/cdr-researcher-census/researchers/ondrej-masek-a5087096/)</small> | Biochar | 1 |
 | 2026 | [Enhanced rock weathering in the European Union: Certification, monitoring and governance requirements for responsible carbon dioxide removal](https://openalex.org/W7214968900) | Enhanced Weathering | 1 |
 | 2026 | [Economic valuation of ecosystem services from biochar-mediated soil erosion control for carbon-neutral land management](https://openalex.org/W7213778281)<br><small>preprint</small> | Biochar | 0 |
-| 2026 | [Stratospheric cooling and accountable carbon dioxide removal](https://openalex.org/W7220680577) | Cross-cutting CDR | 0 |
+| 2026 | [Stratospheric cooling and accountable carbon dioxide removal](https://openalex.org/W7220680577) | CDR in general | 0 |
 | 2026 | [Enhanced rock weathering for PFAS-contaminated soils](https://openalex.org/W7221082277) | Enhanced Weathering | 0 |
 | 2026 | [Enhanced rock weathering increases crop yield: a global meta-analysis](https://openalex.org/W7225787937)<br><small>preprint</small> | Enhanced Weathering | 0 |
 

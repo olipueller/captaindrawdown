@@ -1,7 +1,7 @@
 ---
 title: "Muhammad Shahbaz"
 description: "Muhammad Shahbaz, Teesside University, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 331 by activity, 12 by citations; Europe rank 186 by activity, 10 by citations). 114 publications, h-index 43, 6,976 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/muhammad-shahbaz-a5015276/"
 layout: "researcher"
 pathway: "BECCS"

@@ -1,7 +1,7 @@
 ---
 title: "Hongyan Ma"
 description: "Hongyan Ma, Missouri University of Science and Technology, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 92 by activity, 1023 by citations). 217 publications, h-index 58, 10,328 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/hongyan-ma-a5000214/"
 layout: "researcher"
 pathway: "Mineralization"

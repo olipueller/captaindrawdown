@@ -1,10 +1,10 @@
 ---
 title: "Matthew Brander"
-description: "Matthew Brander, University of Edinburgh, United Kingdom. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 221 by activity, 93 by citations). 76 publications, h-index 24, 2,025 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+description: "Matthew Brander, University of Edinburgh, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 221 by activity, 93 by citations). 76 publications, h-index 24, 2,025 citations (OpenAlex, all fields)."
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/matthew-brander-a5021443/"
 layout: "researcher"
-pathway: "Cross-cutting CDR"
+pathway: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
@@ -29,8 +29,8 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>University of Edinburgh</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 221 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 93 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 221 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 93 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>24</td></tr>
   <tr><th>Citations</th><td>2,025</td></tr>
@@ -44,14 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Cross-cutting CDR 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Clarifying what is meant by greenhouse gas ‘removals’ and categorising types of ‘removal-related activities’](https://doi.org/10.1080/17583004.2026.2625956)<br><small>Carbon Management · with Derik Broekhoff, Maurice Bryson, Maurice C. Bryson</small> | Cross-cutting CDR | 3 |
-| 2025 | [Considering durability in carbon dioxide removal strategies for climate change mitigation](https://doi.org/10.1080/14693062.2025.2501267)<br><small>Climate Policy · with Charlotte Streck, Christian Barry, Deborah Lawrence, Eve Tamme, Garrett Cullity, Jason Funk and 8 more</small> | Cross-cutting CDR | 31 |
-| 2024 | [A Review of Life Cycle Assessment Methods to Inform the Scale‐Up of Carbon Dioxide Removal Interventions](https://doi.org/10.1002/wene.540)<br><small>Wiley Interdisciplinary Reviews Energy and Environment · with Isabela Butnar, Astley Hastings, Disni Gamaralalage, John Lynch, Jon McKechnie, [Mirjam Röder](/cdr-researcher-census/researchers/mirjam-roder-a5033669/) and 7 more</small> | Cross-cutting CDR | 23 |
-| 2021 | [Carbon accounting for negative emissions technologies](https://openalex.org/W3127767660)<br><small>with Francisco Ascui, Simon F. B. Tett, Vivian Scott</small> | Cross-cutting CDR | 127 |
+| 2026 | [Clarifying what is meant by greenhouse gas ‘removals’ and categorising types of ‘removal-related activities’](https://doi.org/10.1080/17583004.2026.2625956)<br><small>Carbon Management · with Derik Broekhoff, Maurice Bryson, Maurice C. Bryson</small> | CDR in general | 3 |
+| 2025 | [Considering durability in carbon dioxide removal strategies for climate change mitigation](https://doi.org/10.1080/14693062.2025.2501267)<br><small>Climate Policy · with Charlotte Streck, Christian Barry, Deborah Lawrence, Eve Tamme, Garrett Cullity, Jason Funk and 8 more</small> | CDR in general | 31 |
+| 2024 | [A Review of Life Cycle Assessment Methods to Inform the Scale‐Up of Carbon Dioxide Removal Interventions](https://doi.org/10.1002/wene.540)<br><small>Wiley Interdisciplinary Reviews Energy and Environment · with Isabela Butnar, Astley Hastings, Disni Gamaralalage, John Lynch, Jon McKechnie, [Mirjam Röder](/cdr-researcher-census/researchers/mirjam-roder-a5033669/) and 7 more</small> | CDR in general | 23 |
+| 2021 | [Carbon accounting for negative emissions technologies](https://openalex.org/W3127767660)<br><small>with Francisco Ascui, Simon F. B. Tett, Vivian Scott</small> | CDR in general | 127 |
 
 ---
 

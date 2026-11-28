@@ -1,7 +1,7 @@
 ---
 title: "Christopher W. Jones"
 description: "Christopher W. Jones, Georgia Institute of Technology, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 1 by activity, 1 by citations). 711 publications, h-index 103, 40,339 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/christopher-w-jones-a5052807/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-54 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 53, Cross-cutting CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+54 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 53, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -101,7 +101,7 @@ robots: "index, follow"
 | 2022 | [Development of Novel Materials for Direct Air Capture of CO&lt;sub&gt;2&lt;/sub&gt;: MIL-101(Cr)-Amine Sorbents Evaluation Under Realistic Direct Air Capture Conditions (Final Report)](https://doi.org/10.2172/1907464)<br><small>with [Ryan P. Lively](/cdr-researcher-census/researchers/ryan-p-lively-a5021581/), [Matthew J. Realff](/cdr-researcher-census/researchers/matthew-j-realff-a5078923/)</small> | DAC | 4 |
 | 2022 | [Positive Power with Negative Emission Flexible NGCC Enable by Modular Direct Air Capture (Final Report)](https://doi.org/10.2172/1884555)<br><small>with [Matthew J. Realff](/cdr-researcher-census/researchers/matthew-j-realff-a5078923/), Fani Boukouvala, Joseph K. Scott, Katherine Dombrowski, [Ryan P. Lively](/cdr-researcher-census/researchers/ryan-p-lively-a5021581/), Howard Hendrix</small> | DAC | 2 |
 | 2021 | [Perspective - the need and prospects for negative emission technologies - direct air capture through the lens of current sorption process development](https://doi.org/10.1007/s11814-021-0957-3)<br><small>Korean Journal of Chemical Engineering · with [Matthew J. Realff](/cdr-researcher-census/researchers/matthew-j-realff-a5078923/), Youn Ji Min, [Ryan P. Lively](/cdr-researcher-census/researchers/ryan-p-lively-a5021581/)</small> | DAC | 16 |
-| 2021 | [Misconceptions and myths surrounding “negative emissions”](https://openalex.org/W3206043546)<br><small>with Jordi Cabana, Rachel D. Davidson, [Roger D. Aines](/cdr-researcher-census/researchers/roger-d-aines-a5055698/), Sarbajit Banerjee</small> | Cross-cutting CDR | 3 |
+| 2021 | [Misconceptions and myths surrounding “negative emissions”](https://openalex.org/W3206043546)<br><small>with Jordi Cabana, Rachel D. Davidson, [Roger D. Aines](/cdr-researcher-census/researchers/roger-d-aines-a5055698/), Sarbajit Banerjee</small> | CDR in general | 3 |
 
 ---
 

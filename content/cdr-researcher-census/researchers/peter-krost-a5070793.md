@@ -1,7 +1,7 @@
 ---
 title: "Peter Krost"
 description: "Peter Krost, University Centre of the Westfjords, Iceland. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 25 by activity, 135 by citations; Europe rank 7 by activity, 43 by citations). 42 publications, h-index 12, 600 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/peter-krost-a5070793/"
 layout: "researcher"
 pathway: "Biomass Burial"

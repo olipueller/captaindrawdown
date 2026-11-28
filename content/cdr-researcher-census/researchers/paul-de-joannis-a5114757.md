@@ -1,7 +1,7 @@
 ---
 title: "Paul de Joannis"
 description: "Paul de Joannis, Université de Lorraine, France. CDR Researcher Census top lists (2026-12): DAC (Europe rank 38 by activity, 419 by citations). 6 publications, h-index 4, 31 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/paul-de-joannis-a5114757/"
 layout: "researcher"
 pathway: "DAC"

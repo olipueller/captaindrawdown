@@ -1,7 +1,7 @@
 ---
 title: "Pete Christensen"
 description: "Pete Christensen. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 100 by activity, 212 by citations). 1 publications, h-index 1, 2 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/pete-christensen-a5136780/"
 layout: "researcher"
 pathway: "BECCS"

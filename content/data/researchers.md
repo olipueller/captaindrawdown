@@ -91,7 +91,7 @@ Two lists per pathway, each worldwide (top 100) and for Europe (top 50): **most 
 | [Biochar](/data/researchers/biochar/) | 8,679 | Nikolas Hagemann | Johannes Lehmann | 38 of 100 | [page](/data/researchers/biochar/) · [active CSV](/data/v1/2026-12/top100_biochar.csv) · [Europe CSV](/data/v1/2026-12/top50_europe_biochar.csv) · [cited CSV](/data/v1/2026-12/top100_cited_biochar.csv) |
 | [Mineralization](/data/researchers/mineralization/) | 2,035 | Ian Power | Ian Power | 19 of 100 | [page](/data/researchers/mineralization/) · [active CSV](/data/v1/2026-12/top100_mineralization.csv) · [Europe CSV](/data/v1/2026-12/top50_europe_mineralization.csv) · [cited CSV](/data/v1/2026-12/top100_cited_mineralization.csv) |
 | [Biomass Burial](/data/researchers/biomass-burial/) | 381 | Ning Zeng | Daniel L. Sanchez | 52 of 100 | [page](/data/researchers/biomass-burial/) · [active CSV](/data/v1/2026-12/top100_biomass-burial.csv) · [Europe CSV](/data/v1/2026-12/top50_europe_biomass-burial.csv) · [cited CSV](/data/v1/2026-12/top100_cited_biomass-burial.csv) |
-| [Cross-cutting CDR](/data/researchers/cross-cutting-cdr/) | 2,379 | Benjamin K. Sovacool | Benjamin K. Sovacool | 70 of 100 | [page](/data/researchers/cross-cutting-cdr/) · [active CSV](/data/v1/2026-12/top100_cross-cutting-cdr.csv) · [Europe CSV](/data/v1/2026-12/top50_europe_cross-cutting-cdr.csv) · [cited CSV](/data/v1/2026-12/top100_cited_cross-cutting-cdr.csv) |
+| [CDR in general](/data/researchers/cross-cutting-cdr/) | 2,379 | Benjamin K. Sovacool | Benjamin K. Sovacool | 70 of 100 | [page](/data/researchers/cross-cutting-cdr/) · [active CSV](/data/v1/2026-12/top100_cross-cutting-cdr.csv) · [Europe CSV](/data/v1/2026-12/top50_europe_cross-cutting-cdr.csv) · [cited CSV](/data/v1/2026-12/top100_cited_cross-cutting-cdr.csv) |
 
 ## Download
 
@@ -148,7 +148,7 @@ All files of release 2026-12 on GitHub: [folder `v1/2026-12/`](https://github.co
 ## Fields
 
 - **researchers_by_country**: country_code, region, listed researchers, share.
-- **researchers_by_pathway, researchers_by_sector, researchers_by_country_pathway**: listed researchers per primary pathway, sector and country-pathway pair.
+- **researchers_by_pathway, researchers_by_sector, researchers_by_country_pathway**: listed researchers per primary pathway, sector and country-pathway pair. The files of release 2026-12 still carry the former pathway name "Cross-cutting CDR" for CDR in general; the name changes with the next release, addresses and file names stay.
 - **cdr_papers_by_year**: CDR-relevant papers per publication year from 2021.
 - **top100_*, top50_europe_*** (most active): rank, rank_by_citations, activity_score, name, orcid, institution, institution_source, country_code, region, cdr_papers_2021_2026, papers per year, cdr_citations, h_index_all_fields, profile_url, openalex_id.
 - **top100_cited_*, top50_europe_cited_*** (most cited): the same columns with rank by citations and rank_by_activity.

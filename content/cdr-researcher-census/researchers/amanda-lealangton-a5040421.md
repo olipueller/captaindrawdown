@@ -1,7 +1,7 @@
 ---
 title: "Amanda Lea‐Langton"
 description: "Amanda Lea‐Langton, University of Manchester, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 1582 by activity, 26 by citations; Europe rank 657 by activity, 14 by citations). 98 publications, h-index 29, 4,378 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/amanda-lealangton-a5040421/"
 layout: "researcher"
 pathway: "BECCS"

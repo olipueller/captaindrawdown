@@ -1,7 +1,7 @@
 ---
 title: "Robert D. Bennett"
 description: "Robert D. Bennett, Commonwealth Scientific and Industrial Research Organisation, Australia. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 96 by activity, 1027 by citations). 55 publications, h-index 20, 1,580 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/robert-d-bennett-a5037756/"
 layout: "researcher"
 pathway: "DAC"

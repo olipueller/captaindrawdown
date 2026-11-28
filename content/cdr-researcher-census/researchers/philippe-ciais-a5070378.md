@@ -1,7 +1,7 @@
 ---
 title: "Philippe Ciais"
 description: "Philippe Ciais, Laboratoire des Sciences du Climat et de l'Environnement, France. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2 by activity, 6 by citations; Europe rank 1 by activity, 5 by citations), Enhanced Weathering (worldwide rank 622 by activity, 54 by citations; Europe rank 250 by activity, 38 by citations). 3032 publications, h-index 242, 281,583 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/philippe-ciais-a5070378/"
 layout: "researcher"
 pathway: "BECCS"
@@ -45,7 +45,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-19 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 14, Biochar 3, Enhanced Weathering 2, Cross-cutting CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+19 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 14, Biochar 3, Enhanced Weathering 2, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -57,7 +57,7 @@ robots: "index, follow"
 | 2023 | [Relative benefits of allocating land to bioenergy crops and forests vary by region](https://doi.org/10.1038/s43247-023-00866-7)<br><small>Communications Earth & Environment · with Irina Melnikova, [Katsumasa Tanaka](/cdr-researcher-census/researchers/katsumasa-tanaka-a5033739/), Nicolas Vuichard, [Oliviér Boucher](/cdr-researcher-census/researchers/olivier-boucher-a5077051/)</small> | BECCS | 41 |
 | 2023 | [Increased precipitation over land due to climate feedback of large-scale bioenergy cultivation](https://doi.org/10.1038/s41467-023-39803-9)<br><small>Nature Communications · with Zhao Li, [Daniel S. Goll](/cdr-researcher-census/researchers/daniel-s-goll-a5063381/), Hui Lü, Jingmeng Wang, Jonathon S. Wright, Laurent Li and 5 more</small> | BECCS | 21 |
 | 2023 | [Temperature Changes Induced by Biogeochemical and Biophysical Effects of Bioenergy Crop Cultivation](https://doi.org/10.1021/acs.est.2c05253)<br><small>Environmental Science & Technology · with Jingmeng Wang, Hanqin Tian, [Jinfeng Chang](/cdr-researcher-census/researchers/jinfeng-chang-a5025102/), Lei Zhu, [Thomas Gasser](/cdr-researcher-census/researchers/thomas-gasser-a5062044/), Zhao Li and 2 more</small> | BECCS | 20 |
-| 2023 | [Overconfidence in climate overshoot](https://doi.org/10.22541/essoar.170158343.39134302/v1)<br><small>preprint · with [Carl‐Friedrich Schleussner](/cdr-researcher-census/researchers/carlfriedrich-schleussner-a5033036/), Benjamin M. Sanderson, Biqing Zhu, Chahan M. Kropf, Chris Smith, Emily Theokritoff and 23 more</small> | Cross-cutting CDR | 10 |
+| 2023 | [Overconfidence in climate overshoot](https://doi.org/10.22541/essoar.170158343.39134302/v1)<br><small>preprint · with [Carl‐Friedrich Schleussner](/cdr-researcher-census/researchers/carlfriedrich-schleussner-a5033036/), Benjamin M. Sanderson, Biqing Zhu, Chahan M. Kropf, Chris Smith, Emily Theokritoff and 23 more</small> | CDR in general | 10 |
 | 2022 | [Delayed use of bioenergy crops might threaten climate and food security](https://doi.org/10.1038/s41586-022-05055-8)<br><small>Nature · with [Siqing Xu](/cdr-researcher-census/researchers/siqing-xu-a5101093/), [Ivan A. Janssens](/cdr-researcher-census/researchers/ivan-a-janssens-a5013418/), [James H. Clark](/cdr-researcher-census/researchers/james-h-clark-a5007470/), [Jianmin Chen](/cdr-researcher-census/researchers/jianmin-chen-a5100665/), [Jordi Sardans](/cdr-researcher-census/researchers/jordi-sardans-a5061849/), [Josep Peñuelas](/cdr-researcher-census/researchers/josep-penuelas-a5016893/) and 9 more</small> | BECCS | 148 |
 | 2022 | [Impact of bioenergy crop expansion on climate–carbon cycle feedbacks in overshoot scenarios](https://doi.org/10.5194/esd-13-779-2022)<br><small>Earth System Dynamics · with Irina Melnikova, Hideo Shiogama, Kaoru Tachiiri, [Katsumasa Tanaka](/cdr-researcher-census/researchers/katsumasa-tanaka-a5033739/), Nicolas Vuichard, [Oliviér Boucher](/cdr-researcher-census/researchers/olivier-boucher-a5077051/) and 6 more</small> | BECCS | 51 |
 | 2022 | [How do afforestation and BECCS differ in their impacts on the land carbon cycle and surface climate?](https://doi.org/10.21203/rs.3.rs-2137758/v1)<br><small>Research Square (Research Square) (preprint) · with Irina Melnikova, [Katsumasa Tanaka](/cdr-researcher-census/researchers/katsumasa-tanaka-a5033739/), Nicolas Vuichard, [Oliviér Boucher](/cdr-researcher-census/researchers/olivier-boucher-a5077051/)</small> | BECCS | 0 |

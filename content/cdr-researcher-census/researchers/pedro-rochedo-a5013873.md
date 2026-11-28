@@ -1,7 +1,7 @@
 ---
 title: "Pedro Rochedo"
 description: "Pedro Rochedo, Khalifa University of Science and Technology, United Arab Emirates. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 19 by activity, 491 by citations). 127 publications, h-index 35, 4,327 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/pedro-rochedo-a5013873/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,17 +44,17 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 6, Cross-cutting CDR 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 6, CDR in general 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Probabilistic assessment of uncertainty of carbon capture and storage for achieving Paris-Aligned goals](https://openalex.org/W7140910036)<br><small>preprint · with Luis Felipe Sivolella, Alexandre Szklo, Gerd Brantes Angelkorte, Luiz Bernardo Baptista, Roberto Schaeffer</small> | BECCS | 0 |
-| 2026 | [Carbon dioxide removal deployment and sustainability assessment in the low emission scenarios for CMIP7](https://openalex.org/W7220995682)<br><small>preprint · with Osamu Nishiura, [Alexander Popp](/cdr-researcher-census/researchers/alexander-popp-a5088947/), [Anne Merfort](/cdr-researcher-census/researchers/anne-merfort-a5022363/), [Candelaria Bergero](/cdr-researcher-census/researchers/candelaria-bergero-a5081360/), Christoph Bertram, Cindy G. Azuero-Pedraza and 42 more</small> | Cross-cutting CDR | 0 |
+| 2026 | [Carbon dioxide removal deployment and sustainability assessment in the low emission scenarios for CMIP7](https://openalex.org/W7220995682)<br><small>preprint · with Osamu Nishiura, [Alexander Popp](/cdr-researcher-census/researchers/alexander-popp-a5088947/), [Anne Merfort](/cdr-researcher-census/researchers/anne-merfort-a5022363/), [Candelaria Bergero](/cdr-researcher-census/researchers/candelaria-bergero-a5081360/), Christoph Bertram, Cindy G. Azuero-Pedraza and 42 more</small> | CDR in general | 0 |
 | 2026 | [From waste management to carbon removal: Assessing municipal solid waste-based BECCS options in the UAE](https://openalex.org/W7236859374)<br><small>with Malik Mansoor Ali Khalfan, Reem E. Shbeeb</small> | BECCS | 0 |
 | 2025 | [A just transition pathway for the coal industry from its ashes](https://doi.org/10.1016/j.rset.2025.100117)<br><small>Renewable and Sustainable Energy Transition · with Fábio da Silva, Fernando Zancan, Roberto Schaeffer, Thiago Fernandes de Aquino, Alexandre Szklo</small> | BECCS | 3 |
 | 2025 | [From Roots to Routes: Assessing Beccs Opportunities in Established Bioenergy Markets](https://doi.org/10.2139/ssrn.5384174)<br><small>SSRN Electronic Journal (preprint) · with Taísa Nogueira Morais, Fábio da Silva, Igor Barreto Julião, Pedro Luiz B. Maia, Raed Jaradat</small> | BECCS | 0 |
 | 2022 | [<scp>BLOEM</scp>: A spatially explicit model of bioenergy and carbon capture and storage, applied to Brazil](https://doi.org/10.1111/gcbb.13008)<br><small>GCB Bioenergy · with [Isabela Schmidt Tagomori](/cdr-researcher-census/researchers/isabela-schmidt-tagomori-a5004479/), [Detlef P. van Vuuren](/cdr-researcher-census/researchers/detlef-p-van-vuuren-a5082748/), Gerd Brantes Angelkorte, Roberto Schaeffer, [Vassilis Daioglou](/cdr-researcher-census/researchers/vassilis-daioglou-a5020000/), Alexandre Szklo</small> | BECCS | 14 |
-| 2021 | [Land-based implications of early climate actions without global net-negative emissions](https://doi.org/10.1038/s41893-021-00772-w)<br><small>Nature Sustainability · with Tomoko Hasegawa, [Alexander Popp](/cdr-researcher-census/researchers/alexander-popp-a5088947/), Anique-Marie Cabardos, Bas van Ruijven, Christoph Bertram, [Detlef P. van Vuuren](/cdr-researcher-census/researchers/detlef-p-van-vuuren-a5082748/) and 17 more</small> | Cross-cutting CDR | 78 |
+| 2021 | [Land-based implications of early climate actions without global net-negative emissions](https://doi.org/10.1038/s41893-021-00772-w)<br><small>Nature Sustainability · with Tomoko Hasegawa, [Alexander Popp](/cdr-researcher-census/researchers/alexander-popp-a5088947/), Anique-Marie Cabardos, Bas van Ruijven, Christoph Bertram, [Detlef P. van Vuuren](/cdr-researcher-census/researchers/detlef-p-van-vuuren-a5082748/) and 17 more</small> | CDR in general | 78 |
 | 2021 | [Calcium looping post-combustion CO2 capture in sugarcane bagasse fuelled power plants](https://doi.org/10.1016/j.ijggc.2021.103401)<br><small>International journal of greenhouse gas control · with Sudá de Andrade Neto, Alexandre Szklo</small> | BECCS | 31 |
 
 ---

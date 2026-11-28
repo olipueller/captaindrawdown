@@ -1,7 +1,7 @@
 ---
 title: "Pietro Minotti"
 description: "Pietro Minotti, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 353 by activity, 10 by citations; Europe rank 139 by activity, 4 by citations). 1 publications, h-index 1, 96 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/pietro-minotti-a5004390/"
 layout: "researcher"
 pathway: "Biomass Burial"

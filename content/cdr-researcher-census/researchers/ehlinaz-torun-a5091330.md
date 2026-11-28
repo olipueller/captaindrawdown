@@ -1,7 +1,7 @@
 ---
 title: "Ehlinaz Torun"
 description: "Ehlinaz Torun, University of Kocaeli, Turkey. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 1250 by activity, 44 by citations). 27 publications, h-index 6, 420 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/ehlinaz-torun-a5091330/"
 layout: "researcher"
 pathway: "Biochar"

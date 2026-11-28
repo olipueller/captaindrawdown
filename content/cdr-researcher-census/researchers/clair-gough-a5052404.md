@@ -1,7 +1,7 @@
 ---
 title: "Clair Gough"
 description: "Clair Gough, University of Manchester, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 196 by activity, 8 by citations; Europe rank 123 by activity, 7 by citations). 110 publications, h-index 31, 4,178 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/clair-gough-a5052404/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 5, Cross-cutting CDR 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 5, CDR in general 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [IDRIC Frontiers Report Carbon Dioxide Removal Technologies](https://doi.org/10.2139/ssrn.5332744)<br><small>SSRN Electronic Journal · with Isobel H. Marr, Amir Badiee, Lawrence E. Armstrong, [Muhammad Akram](/cdr-researcher-census/researchers/muhammad-akram-a5083409/), [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/), [Ronny Pini](/cdr-researcher-census/researchers/ronny-pini-a5039896/) and 1 more</small> | Cross-cutting CDR | 1 |
-| 2025 | [Carbon Dioxide Removal Technologies - Industrial Decarbonisation Frontiers Report](https://openalex.org/W7113266584)<br><small>Figshare · with [Ronny Pini](/cdr-researcher-census/researchers/ronny-pini-a5039896/)</small> | Cross-cutting CDR | 0 |
+| 2025 | [IDRIC Frontiers Report Carbon Dioxide Removal Technologies](https://doi.org/10.2139/ssrn.5332744)<br><small>SSRN Electronic Journal · with Isobel H. Marr, Amir Badiee, Lawrence E. Armstrong, [Muhammad Akram](/cdr-researcher-census/researchers/muhammad-akram-a5083409/), [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/), [Ronny Pini](/cdr-researcher-census/researchers/ronny-pini-a5039896/) and 1 more</small> | CDR in general | 1 |
+| 2025 | [Carbon Dioxide Removal Technologies - Industrial Decarbonisation Frontiers Report](https://openalex.org/W7113266584)<br><small>Figshare · with [Ronny Pini](/cdr-researcher-census/researchers/ronny-pini-a5039896/)</small> | CDR in general | 0 |
 | 2024 | [Co-deployment of bioenergy with carbon capture and storage in the UK: Growth or gridlock?](https://doi.org/10.1016/j.spc.2024.06.019)<br><small>Sustainable Production and Consumption · with [Muir Freer](/cdr-researcher-census/researchers/muir-freer-a5002652/), Abhilasha Fullonton, Daniel Clery, Sarah Mander</small> | BECCS | 16 |
 | 2022 | [Putting Bioenergy With Carbon Capture and Storage in a Spatial Context: What Should Go Where?](https://doi.org/10.3389/fclim.2022.826982)<br><small>Frontiers in Climate · with [Muir Freer](/cdr-researcher-census/researchers/muir-freer-a5002652/), [Andrew Welfle](/cdr-researcher-census/researchers/andrew-welfle-a5045903/), [Amanda Lea‐Langton](/cdr-researcher-census/researchers/amanda-lealangton-a5040421/)</small> | BECCS | 21 |
 | 2021 | [Carbon optimal bioenergy with carbon capture and storage supply chain modelling: How far is too far?](https://doi.org/10.1016/j.seta.2021.101406)<br><small>Sustainable Energy Technologies and Assessments · with [Muir Freer](/cdr-researcher-census/researchers/muir-freer-a5002652/), [Andrew Welfle](/cdr-researcher-census/researchers/andrew-welfle-a5045903/), [Amanda Lea‐Langton](/cdr-researcher-census/researchers/amanda-lealangton-a5040421/)</small> | BECCS | 295 |

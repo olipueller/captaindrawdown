@@ -1,7 +1,7 @@
 ---
 title: "Peter J. Ralph"
 description: "Peter J. Ralph, University of Technology Sydney, Australia. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 327 by activity, 69 by citations). 442 publications, h-index 80, 23,518 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/peter-j-ralph-a5031307/"
 layout: "researcher"
 pathway: "Ocean CDR"

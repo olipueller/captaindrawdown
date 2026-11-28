@@ -1,7 +1,7 @@
 ---
 title: "Sara Nawaz"
 description: "Sara Nawaz, American University, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 42 by activity, 53 by citations). 41 publications, h-index 15, 504 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/sara-nawaz-a5083576/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,18 +44,18 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-19 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 12, DAC 6, Cross-cutting CDR 3, Mineralization 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+19 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 12, DAC 6, CDR in general 3, Mineralization 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Thinking at the megaton scale: Community reflections across three different marine carbon-dioxide removal strategies](https://doi.org/10.1016/j.erss.2026.104628)<br><small>Energy Research & Social Science · with [Terre Satterfield](/cdr-researcher-census/researchers/terre-satterfield-a5087921/), [Devin Todd](/cdr-researcher-census/researchers/devin-todd-a5001197/), Kendra Jewell, Pieter Romer</small> | DAC; Ocean CDR | 5 |
-| 2026 | [Reimagining ownership and governance for carbon dioxide removal (CDR): exploring existing alternative models to advance equity and justice](https://openalex.org/W7168048682)<br><small>with Giulia Belotti, David Branigan, Holly Caggiano</small> | Cross-cutting CDR | 2 |
-| 2026 | [Measuring what matters for carbon removal](https://openalex.org/W7164161504)<br><small>with Madison Stevens, [Terre Satterfield](/cdr-researcher-census/researchers/terre-satterfield-a5087921/), Giulia Belotti</small> | Cross-cutting CDR | 0 |
+| 2026 | [Reimagining ownership and governance for carbon dioxide removal (CDR): exploring existing alternative models to advance equity and justice](https://openalex.org/W7168048682)<br><small>with Giulia Belotti, David Branigan, Holly Caggiano</small> | CDR in general | 2 |
+| 2026 | [Measuring what matters for carbon removal](https://openalex.org/W7164161504)<br><small>with Madison Stevens, [Terre Satterfield](/cdr-researcher-census/researchers/terre-satterfield-a5087921/), Giulia Belotti</small> | CDR in general | 0 |
 | 2026 | [Rethinking ocean alkalinity enhancement](https://openalex.org/W7220931578)<br><small>with [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/), Astrid Hylén, [Damon Britton](/cdr-researcher-census/researchers/damon-britton-a5004968/), [Dariia Atamanchuk](/cdr-researcher-census/researchers/dariia-atamanchuk-a5022141/), [Michael Fuhr](/cdr-researcher-census/researchers/michael-fuhr-a5072752/), Tyler Rohr</small> | Ocean CDR | 0 |
 | 2025 | [Principles for responsible and effective marine carbon dioxide removal development and governance](https://doi.org/10.69902/84b3a9a8)<br><small>with [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/), Carolyn Savoldelli, [Christopher R. Pearce](/cdr-researcher-census/researchers/christopher-r-pearce-a5070628/), [David T. Ho](/cdr-researcher-census/researchers/david-t-ho-a5080281/), [Helen S. Findlay](/cdr-researcher-census/researchers/helen-s-findlay-a5034359/), [Jean‐Pierre Gattuso](/cdr-researcher-census/researchers/jeanpierre-gattuso-a5079156/) and 9 more</small> | Ocean CDR | 23 |
 | 2025 | [Community perspectives on marine carbon dioxide removal and ocean alkalinity enhancement: A future scenario approach](https://doi.org/10.1016/j.erss.2025.104080)<br><small>Energy Research & Social Science · with Giulia Belotti</small> | Ocean CDR | 14 |
 | 2024 | [Next steps for assessing ocean iron fertilization for marine carbon dioxide removal](https://doi.org/10.3389/fclim.2024.1430957)<br><small>Frontiers in Climate · with Ken O. Buesseler, Angelicque White, Anh L. D. Pham, [Benjamin S. Twining](/cdr-researcher-census/researchers/benjamin-s-twining-a5088517/), Daniele Bianchi, [David A. Siegel](/cdr-researcher-census/researchers/david-a-siegel-a5015835/) and 16 more</small> | Ocean CDR | 30 |
-| 2024 | [Carbon removal for a just transition](https://openalex.org/W4404072660)<br><small>with Andrew Dana Hudson, Duncan McLaren, Holly Caggiano, Celina Scott-Buechler</small> | Cross-cutting CDR | 27 |
+| 2024 | [Carbon removal for a just transition](https://openalex.org/W4404072660)<br><small>with Andrew Dana Hudson, Duncan McLaren, Holly Caggiano, Celina Scott-Buechler</small> | CDR in general | 27 |
 | 2024 | [Grappling with a sea change: Tensions in expert imaginaries of marine carbon dioxide removal](https://doi.org/10.1016/j.gloenvcha.2024.102806)<br><small>Global Environmental Change · with [Javier Lezaun](/cdr-researcher-census/researchers/javier-lezaun-a5085557/)</small> | Ocean CDR | 24 |
 | 2023 | [Public evaluations of four approaches to ocean-based carbon dioxide removal](https://doi.org/10.1080/14693062.2023.2179589)<br><small>Climate Policy · with Guillaume Peterson St‐Laurent, [Terre Satterfield](/cdr-researcher-census/researchers/terre-satterfield-a5087921/)</small> | DAC; Ocean CDR | 74 |
 | 2023 | [Exploring public acceptability of direct air carbon capture with storage: climate urgency, moral hazards and perceptions of the ‘whole versus the parts’](https://doi.org/10.1007/s10584-023-03483-7)<br><small>Climatic Change · with [Terre Satterfield](/cdr-researcher-census/researchers/terre-satterfield-a5087921/), Guillaume Peterson St‐Laurent</small> | DAC; Mineralization | 68 |

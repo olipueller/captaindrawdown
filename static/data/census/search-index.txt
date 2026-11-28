@@ -12,12 +12,12 @@ Yong‐Guan Zhu|https://openalex.org/A5100434325|CN|Biochar|168|confirmed|yonggu
 J. Zhong|https://openalex.org/A5109044474|GB|Mineralization|165|confirmed|j-zhong-a5109044
 Daniel C.W. Tsang|https://openalex.org/A5076771261|HK|Biochar|162|estimated|daniel-cw-tsang-a5076771
 Baoshan Xing|https://openalex.org/A5035633946|US|Biochar|158|verified|baoshan-xing-a5035633
-Stephen M. Smith|https://openalex.org/A5066553010|GB|Cross-cutting CDR|156|verified|stephen-m-smith-a5066553
+Stephen M. Smith|https://openalex.org/A5066553010|GB|CDR in general|156|verified|stephen-m-smith-a5066553
 Yakov Kuzyakov|https://openalex.org/A5062508940|DE|Biochar|154|verified|yakov-kuzyakov-a5062508
-Detlef P. van Vuuren|https://openalex.org/A5082748474|NL|Cross-cutting CDR|150|verified|detlef-p-van-vuuren-a5082748
+Detlef P. van Vuuren|https://openalex.org/A5082748474|NL|CDR in general|150|verified|detlef-p-van-vuuren-a5082748
 Chi Sun Poon|https://openalex.org/A5080970906|HK|Biochar|147|verified|chi-sun-poon-a5080970
 Nanthi Bolan|https://openalex.org/A5007065483|AU|Biochar|146|verified|nanthi-bolan-a5007065
-Benjamin K. Sovacool|https://openalex.org/A5088822272|US|Cross-cutting CDR|144|verified|benjamin-k-sovacool-a5088822
+Benjamin K. Sovacool|https://openalex.org/A5088822272|US|CDR in general|144|verified|benjamin-k-sovacool-a5088822
 Kadambot H. M. Siddique|https://openalex.org/A5082109205|AU|Biochar|139|verified|kadambot-h-m-siddique-a5082109
 Scott C. Doney|https://openalex.org/A5019762083|US|Ocean CDR|134|verified|scott-c-doney-a5019762
 Davey L. Jones|https://openalex.org/A5064381910|GB|Biochar|131|verified|davey-l-jones-a5064381
@@ -28,19 +28,19 @@ Ivan A. Janssens|https://openalex.org/A5013418538|BE|Enhanced Weathering|123|ver
 Junji Cao|https://openalex.org/A5000320455|CN|BECCS|123|verified|junji-cao-a5000320
 R.Z. Wang|https://openalex.org/A5067004420|CN|DAC|122|verified|rz-wang-a5067004
 Surendra P. Shah|https://openalex.org/A5046452631|US|Biochar|122|verified|surendra-p-shah-a5046452
-Keywan Riahi|https://openalex.org/A5035238849|AT|Cross-cutting CDR|120|verified|keywan-riahi-a5035238
+Keywan Riahi|https://openalex.org/A5035238849|AT|CDR in general|120|verified|keywan-riahi-a5035238
 Jianmin Chen|https://openalex.org/A5100665512|CN|BECCS|118|verified|jianmin-chen-a5100665
 Laurent Bopp|https://openalex.org/A5079839995|FR|Ocean CDR|116|verified|laurent-bopp-a5079839
-Michael Obersteiner|https://openalex.org/A5025780942|GB|Cross-cutting CDR|115|verified|michael-obersteiner-a5025780
+Michael Obersteiner|https://openalex.org/A5025780942|GB|CDR in general|115|verified|michael-obersteiner-a5025780
 Richard A. Feely|https://openalex.org/A5019328347|US|Ocean CDR|114|verified|richard-a-feely-a5019328
 Barbara Lothenbach|https://openalex.org/A5073259462|CH|Mineralization|114||barbara-lothenbach-a5073259
 Oliviér Boucher|https://openalex.org/A5077051671|FR|BECCS|112|verified|olivier-boucher-a5077051
 T. Alan Hatton|https://openalex.org/A5046348268|US|DAC|111|confirmed|t-alan-hatton-a5046348
-Glen P. Peters|https://openalex.org/A5040159612|NO|Cross-cutting CDR|109|confirmed|glen-p-peters-a5040159
+Glen P. Peters|https://openalex.org/A5040159612|NO|CDR in general|109|confirmed|glen-p-peters-a5040159
 James H. Clark|https://openalex.org/A5007470779|GB|BECCS|108|verified|james-h-clark-a5007470
 Lisa A. Levin|https://openalex.org/A5104385630|US|Ocean CDR|106|verified|lisa-a-levin-a5104385
 Jianming Xu|https://openalex.org/A5068464260|CN|Biochar|106|confirmed|jianming-xu-a5068464
-Reto Knutti|https://openalex.org/A5063323899|CH|Cross-cutting CDR|105|confirmed|reto-knutti-a5063323
+Reto Knutti|https://openalex.org/A5063323899|CH|CDR in general|105|confirmed|reto-knutti-a5063323
 Philip W. Boyd|https://openalex.org/A5091179334|AU|Ocean CDR|105|verified|philip-w-boyd-a5091179
 André Faaij|https://openalex.org/A5068756115|NL|BECCS|105|verified|andre-faaij-a5068756
 Edward S. Boyden|https://openalex.org/A5109593948|US|Enhanced Weathering|104|estimated|edward-s-boyden-a5109593
@@ -49,20 +49,20 @@ Erwin Reisner|https://openalex.org/A5026491082|GB|DAC|103|confirmed|erwin-reisne
 Klaus Butterbach‐Bahl|https://openalex.org/A5011061423|DK|Biochar|102|verified|klaus-butterbachbahl-a5011061
 David S. Sholl|https://openalex.org/A5031523641|US|DAC|100|confirmed|david-s-sholl-a5031523
 Laura Gagliardi|https://openalex.org/A5062631568|US|DAC|100|verified|laura-gagliardi-a5062631
-Myles Allen|https://openalex.org/A5090929938|GB|Cross-cutting CDR|99|confirmed|myles-allen-a5090929
+Myles Allen|https://openalex.org/A5090929938|GB|CDR in general|99|confirmed|myles-allen-a5090929
 Ulf Riebesell|https://openalex.org/A5005675240|DE|Ocean CDR|99|verified|ulf-riebesell-a5005675
 Scott X. Chang|https://openalex.org/A5086611360|CA|Biochar|99|verified|scott-x-chang-a5086611
 Hanping Chen|https://openalex.org/A5007450053|CN|Biochar|99|estimated|hanping-chen-a5007450
 Joachim Sauer|https://openalex.org/A5079038439|DE|DAC|99||joachim-sauer-a5079038
-Joeri Rogelj|https://openalex.org/A5017820045|GB|Cross-cutting CDR|98|verified|joeri-rogelj-a5017820
+Joeri Rogelj|https://openalex.org/A5017820045|GB|CDR in general|98|verified|joeri-rogelj-a5017820
 Christian Breyer|https://openalex.org/A5078913350|FI|DAC|98|verified|christian-breyer-a5078913
 David J. Beerling|https://openalex.org/A5073877737|GB|Enhanced Weathering|98|confirmed|david-j-beerling-a5073877
-Steven J. Davis|https://openalex.org/A5021527359|US|Cross-cutting CDR|97|verified|steven-j-davis-a5021527
-Chris Jones|https://openalex.org/A5025928838|GB|Cross-cutting CDR|97|verified|chris-jones-a5025928
+Steven J. Davis|https://openalex.org/A5021527359|US|CDR in general|97|verified|steven-j-davis-a5021527
+Chris Jones|https://openalex.org/A5025928838|GB|CDR in general|97|verified|chris-jones-a5025928
 Jan Esper|https://openalex.org/A5086893844|DE|Biomass Burial|97|estimated|jan-esper-a5086893
 David A. Siegel|https://openalex.org/A5015835735|US|Ocean CDR|96|verified|david-a-siegel-a5015835
 Michael B. McElroy|https://openalex.org/A5100443893|US|Biochar|96|confirmed|michael-b-mcelroy-a5100443
-Alexander Popp|https://openalex.org/A5088947425|DE|Cross-cutting CDR|95|verified|alexander-popp-a5088947
+Alexander Popp|https://openalex.org/A5088947425|DE|CDR in general|95|verified|alexander-popp-a5088947
 Jean‐Pierre Gattuso|https://openalex.org/A5079156035|FR|Ocean CDR|95|verified|jeanpierre-gattuso-a5079156
 David W. Rooney|https://openalex.org/A5103043754|GB|Biochar|95|verified|david-w-rooney-a5103043
 Xinde Cao|https://openalex.org/A5010856777|CN|Biochar|95|confirmed|xinde-cao-a5010856
@@ -76,7 +76,7 @@ Eelco J. Rohling|https://openalex.org/A5076761974|NL|Biochar|91|verified|eelco-j
 Ulf Büntgen|https://openalex.org/A5110507970|CZ|Biomass Burial|91|estimated|ulf-buntgen-a5110507
 Viktor Mechtcherine|https://openalex.org/A5090463284|DE|Biochar|91|confirmed|viktor-mechtcherine-a5090463
 Ahmed I. Osman|https://openalex.org/A5035770796|GB|Biochar|90|verified|ahmed-i-osman-a5035770
-Jim W. Hall|https://openalex.org/A5071289544|GB|Cross-cutting CDR|90|verified|jim-w-hall-a5071289
+Jim W. Hall|https://openalex.org/A5071289544|GB|CDR in general|90|verified|jim-w-hall-a5071289
 Binoy Sarkar|https://openalex.org/A5083577896|AU|Biochar|90|verified|binoy-sarkar-a5083577
 Haiping Yang|https://openalex.org/A5024934519|CN|Biochar|90|confirmed|haiping-yang-a5024934
 Marco Mazzotti|https://openalex.org/A5038211904|CH|DAC|89|confirmed|marco-mazzotti-a5038211
@@ -85,8 +85,8 @@ Michael I. Bird|https://openalex.org/A5061584098|AU|Enhanced Weathering|88|verif
 Hans Joachim Schellnhuber|https://openalex.org/A5010661076|AT|Biomass Burial|88|verified|hans-joachim-schellnhuber-a5010661
 Detlef Stolten|https://openalex.org/A5004526973|DE|DAC|88|confirmed|detlef-stolten-a5004526
 Noah J. Planavsky|https://openalex.org/A5031830595|US|Enhanced Weathering|87|confirmed|noah-j-planavsky-a5031830
-Elmar Kriegler|https://openalex.org/A5023849961|DE|Cross-cutting CDR|86|verified|elmar-kriegler-a5023849
-Julia Pongratz|https://openalex.org/A5054849631|DE|Cross-cutting CDR|86|confirmed|julia-pongratz-a5054849
+Elmar Kriegler|https://openalex.org/A5023849961|DE|CDR in general|86|verified|elmar-kriegler-a5023849
+Julia Pongratz|https://openalex.org/A5054849631|DE|CDR in general|86|confirmed|julia-pongratz-a5054849
 Genxing Pan|https://openalex.org/A5021573104|CN|Biochar|86|confirmed|genxing-pan-a5021573
 Adisa Azapagic|https://openalex.org/A5061314516|GB|BECCS|86|verified|adisa-azapagic-a5061314
 Feng Xing|https://openalex.org/A5100432911|CN|Biochar|86|confirmed|feng-xing-a5100432
@@ -100,9 +100,9 @@ Bruno Glaser|https://openalex.org/A5027366737|DE|Biochar|82|confirmed|bruno-glas
 Amilcare Porporato|https://openalex.org/A5010484610|US|Enhanced Weathering|82|verified|amilcare-porporato-a5010484
 Tung‐Chai Ling|https://openalex.org/A5043422680|CN|Mineralization|82||tungchai-ling-a5043422
 Scott L. Stephens|https://openalex.org/A5000838828|US|Biochar|82||scott-l-stephens-a5000838
-Ottmar Edenhofer|https://openalex.org/A5056597341|DE|Cross-cutting CDR|81|verified|ottmar-edenhofer-a5056597
-Felix Creutzig|https://openalex.org/A5078552854|GB|Cross-cutting CDR|81|confirmed|felix-creutzig-a5078552
-Shinichiro Fujimori|https://openalex.org/A5006789499|JP|Cross-cutting CDR|80|verified|shinichiro-fujimori-a5006789
+Ottmar Edenhofer|https://openalex.org/A5056597341|DE|CDR in general|81|verified|ottmar-edenhofer-a5056597
+Felix Creutzig|https://openalex.org/A5078552854|GB|CDR in general|81|confirmed|felix-creutzig-a5078552
+Shinichiro Fujimori|https://openalex.org/A5006789499|JP|CDR in general|80|verified|shinichiro-fujimori-a5006789
 Chunfei Wu|https://openalex.org/A5032589855|GB|DAC|80|verified|chunfei-wu-a5032589
 Clive Oppenheimer|https://openalex.org/A5081866290|GB|Biomass Burial|80|estimated|clive-oppenheimer-a5081866
 Youssef Belmabkhout|https://openalex.org/A5067990442|MA|DAC|80|verified|youssef-belmabkhout-a5067990
@@ -110,7 +110,7 @@ Peter J. Ralph|https://openalex.org/A5031307025|AU|Ocean CDR|80|verified|peter-j
 Yves Balkanski|https://openalex.org/A5011809404|FR|BECCS|80|verified|yves-balkanski-a5011809
 Susan L. Brantley|https://openalex.org/A5024774960|US|Enhanced Weathering|80|confirmed|susan-l-brantley-a5024774
 Zhouping Shangguan|https://openalex.org/A5071526913|CN|Biochar|78|verified|zhouping-shangguan-a5071526
-Jan C. Minx|https://openalex.org/A5060648323|GB|Cross-cutting CDR|77|verified|jan-c-minx-a5060648
+Jan C. Minx|https://openalex.org/A5060648323|GB|CDR in general|77|verified|jan-c-minx-a5060648
 Jennifer Pett‐Ridge|https://openalex.org/A5002194740|US|Enhanced Weathering|77|verified|jennifer-pettridge-a5002194
 Andreas Oschlies|https://openalex.org/A5063745149|DE|Ocean CDR|77|verified|andreas-oschlies-a5063745
 Frank Winnefeld|https://openalex.org/A5014761812|CH|Mineralization|77||frank-winnefeld-a5014761
@@ -124,7 +124,7 @@ Lukas Van Zwieten|https://openalex.org/A5021650869|AU|Biochar|75|verified|lukas-
 Jonathan R. Leake|https://openalex.org/A5082439673|GB|Enhanced Weathering|75|confirmed|jonathan-r-leake-a5082439
 Ning Zeng|https://openalex.org/A5081386757|US|Biomass Burial|75|verified|ning-zeng-a5081386
 Hailong Li|https://openalex.org/A5100440677|SE|BECCS|75|verified|hailong-li-a5100440
-Roland Séférian|https://openalex.org/A5019912667|FR|Cross-cutting CDR|74|verified|roland-seferian-a5019912
+Roland Séférian|https://openalex.org/A5019912667|FR|CDR in general|74|verified|roland-seferian-a5019912
 Filip Johnsson|https://openalex.org/A5027528063|SE|BECCS|74|confirmed|filip-johnsson-a5027528
 Xiaoyuan Yan|https://openalex.org/A5059825075|CN|Biochar|74|verified|xiaoyuan-yan-a5059825
 G.Q. Chen|https://openalex.org/A5057491110|CN|Biochar|74|verified|gq-chen-a5057491
@@ -151,8 +151,8 @@ Susan E. Hartley|https://openalex.org/A5038577769|GB|Enhanced Weathering|69|veri
 Gordon Southam|https://openalex.org/A5051582506|AU|Mineralization|69|verified|gordon-southam-a5051582
 Can Wang|https://openalex.org/A5100428567|CN|BECCS|69|confirmed|can-wang-a5100428
 D.B. Ingham|https://openalex.org/A5039105160|GB|BECCS|69|confirmed|db-ingham-a5039105
-Raymond R. Tan|https://openalex.org/A5016388141|PH|Cross-cutting CDR|68|confirmed|raymond-r-tan-a5016388
-Haifeng Liu|https://openalex.org/A5100325566|CN|Cross-cutting CDR|68|confirmed|haifeng-liu-a5100325
+Raymond R. Tan|https://openalex.org/A5016388141|PH|CDR in general|68|confirmed|raymond-r-tan-a5016388
+Haifeng Liu|https://openalex.org/A5100325566|CN|CDR in general|68|confirmed|haifeng-liu-a5100325
 Lianqing Li|https://openalex.org/A5077819826|CN|Biochar|68|verified|lianqing-li-a5077819
 Ondřej Mašek|https://openalex.org/A5087096764|GB|Biochar|67|verified|ondrej-masek-a5087096
 Klaus Wallmann|https://openalex.org/A5062527109|DE|Ocean CDR|67|verified|klaus-wallmann-a5062527
@@ -164,23 +164,23 @@ Filip J. R. Meysman|https://openalex.org/A5039479895|BE|Ocean CDR|66|verified|fi
 Stephen Joseph|https://openalex.org/A5112737460|AU|Biochar|66|confirmed|stephen-joseph-a5112737
 Johannes H. Bitter|https://openalex.org/A5084836656|NL|DAC|66|confirmed|johannes-h-bitter-a5084836
 Lin Wang|https://openalex.org/A5100403169|CN|BECCS|66|verified|lin-wang-a5100403
-Jong‐Seong Kug|https://openalex.org/A5091389074|KR|Cross-cutting CDR|65|verified|jongseong-kug-a5091389
+Jong‐Seong Kug|https://openalex.org/A5091389074|KR|CDR in general|65|verified|jongseong-kug-a5091389
 Catriona L. Hurd|https://openalex.org/A5042866319|AU|Ocean CDR|65|verified|catriona-l-hurd-a5042866
 Tareq Al‐Ansari|https://openalex.org/A5086098688|QA|DAC|65|confirmed|tareq-alansari-a5086098
 Ryan P. Lively|https://openalex.org/A5021581245|US|DAC|65|verified|ryan-p-lively-a5021581
 Gaurav Sant|https://openalex.org/A5044493714|US|Ocean CDR|64|confirmed|gaurav-sant-a5044493
-Mingfa Yao|https://openalex.org/A5065939686|CN|Cross-cutting CDR|64|verified|mingfa-yao-a5065939
+Mingfa Yao|https://openalex.org/A5065939686|CN|CDR in general|64|verified|mingfa-yao-a5065939
 Edward Young|https://openalex.org/A5051840540|US|Biochar|64||edward-young-a5051840
-Gonzalo Guillén‐Gosálbez|https://openalex.org/A5059336153|CH|Cross-cutting CDR|63|verified|gonzalo-guillengosalbez-a5059336
+Gonzalo Guillén‐Gosálbez|https://openalex.org/A5059336153|CH|CDR in general|63|verified|gonzalo-guillengosalbez-a5059336
 Jinfeng Chang|https://openalex.org/A5025102459|CN|BECCS|63|verified|jinfeng-chang-a5025102
 Ralf Kiese|https://openalex.org/A5040771400|DE|Biochar|63|verified|ralf-kiese-a5040771
 Paul S. Fennell|https://openalex.org/A5053737645|GB|DAC|62|verified|paul-s-fennell-a5053737
 Benjamin F. Zaitchik|https://openalex.org/A5066304543|US|Biomass Burial|62|verified|benjamin-f-zaitchik-a5066304
-Carl‐Friedrich Schleussner|https://openalex.org/A5033036905|AT|Cross-cutting CDR|61|verified|carlfriedrich-schleussner-a5033036
+Carl‐Friedrich Schleussner|https://openalex.org/A5033036905|AT|CDR in general|61|verified|carlfriedrich-schleussner-a5033036
 Kees Jan van Groenigen|https://openalex.org/A5048463460|GB|Biochar|61|verified|kees-jan-van-groenigen-a5048463
-Gang Huang|https://openalex.org/A5100726056|CN|Cross-cutting CDR|61|verified|gang-huang-a5100726
+Gang Huang|https://openalex.org/A5100726056|CN|CDR in general|61|verified|gang-huang-a5100726
 Shu-Yuan Pan|https://openalex.org/A5073623721|TW|Biochar|61|confirmed|shu-yuan-pan-a5073623
-Giacomo Grassi|https://openalex.org/A5015410865|IT|Cross-cutting CDR|60|confirmed|giacomo-grassi-a5015410
+Giacomo Grassi|https://openalex.org/A5015410865|IT|CDR in general|60|confirmed|giacomo-grassi-a5015410
 Justin Borevitz|https://openalex.org/A5081111897|AU|Enhanced Weathering|60|verified|justin-borevitz-a5081111
 Adam Hawkes|https://openalex.org/A5052354413|GB|DAC|60|verified|adam-hawkes-a5052354
 Sergey Paltsev|https://openalex.org/A5010348897|US|DAC|60|verified|sergey-paltsev-a5010348
@@ -203,10 +203,10 @@ Siming You|https://openalex.org/A5083497035|GB|Biochar|59|confirmed|siming-you-a
 Ke Sun|https://openalex.org/A5066774275|CN|Biochar|59|confirmed|ke-sun-a5066774
 Isabel P. Montañez|https://openalex.org/A5081538192|US|Enhanced Weathering|59|verified|isabel-p-montanez-a5081538
 Kentaro Nakamura|https://openalex.org/A5073995085|JP|Biomass Burial|59|confirmed|kentaro-nakamura-a5073995
-Nico Bauer|https://openalex.org/A5055801778|DE|Cross-cutting CDR|58|verified|nico-bauer-a5055801
-Niall Mac Dowell|https://openalex.org/A5002701966|GB|Cross-cutting CDR|58|confirmed|niall-mac-dowell-a5002701
+Nico Bauer|https://openalex.org/A5055801778|DE|CDR in general|58|verified|nico-bauer-a5055801
+Niall Mac Dowell|https://openalex.org/A5002701966|GB|CDR in general|58|confirmed|niall-mac-dowell-a5002701
 Rachael H. James|https://openalex.org/A5075056484|GB|Enhanced Weathering|58|verified|rachael-h-james-a5075056
-H. Damon Matthews|https://openalex.org/A5051571272|CA|Cross-cutting CDR|58|verified|h-damon-matthews-a5051571
+H. Damon Matthews|https://openalex.org/A5051571272|CA|CDR in general|58|verified|h-damon-matthews-a5051571
 Nianzhi Jiao|https://openalex.org/A5024666177|CN|Ocean CDR|58|confirmed|nianzhi-jiao-a5024666
 Jin Xuan|https://openalex.org/A5083349849|GB|Enhanced Weathering|58|verified|jin-xuan-a5083349
 Ling Zhao|https://openalex.org/A5084662260|CN|Biochar|58|confirmed|ling-zhao-a5084662
@@ -227,7 +227,7 @@ Ali Zavabeti|https://openalex.org/A5014874162|AU|DAC|56|verified|ali-zavabeti-a5
 Shuai Deng|https://openalex.org/A5068203387|CN|DAC|56|verified|shuai-deng-a5068203
 Robbie A. McDonald|https://openalex.org/A5073073131|GB|DAC|56|verified|robbie-a-mcdonald-a5073073
 Christian Bauer|https://openalex.org/A5014902122|CH|Ocean CDR|55|verified|christian-bauer-a5014902
-Florian Humpenöder|https://openalex.org/A5060104770|DE|Cross-cutting CDR|55|verified|florian-humpenoder-a5060104
+Florian Humpenöder|https://openalex.org/A5060104770|DE|CDR in general|55|verified|florian-humpenoder-a5060104
 David L. Valentine|https://openalex.org/A5054505491|US|Ocean CDR|55|verified|david-l-valentine-a5054505
 Carsten Sievers|https://openalex.org/A5088976109|US|DAC|55|verified|carsten-sievers-a5088976
 Tianshu Ge|https://openalex.org/A5063310759|CN|DAC|55|verified|tianshu-ge-a5063310
@@ -235,12 +235,12 @@ Bhupinder Pal Singh|https://openalex.org/A5014201051|AU|Biochar|55|confirmed|bhu
 Saran Sohi|https://openalex.org/A5082861496|GB|Biochar|55|confirmed|saran-sohi-a5082861
 Ellen R. Gräber|https://openalex.org/A5008172254|IL|Biochar|55||ellen-r-graber-a5008172
 Katja Fennel|https://openalex.org/A5000863608|CA|Ocean CDR|54|confirmed|katja-fennel-a5000863
-Jerry Tjiputra|https://openalex.org/A5063959948|NO|Cross-cutting CDR|54|verified|jerry-tjiputra-a5063959
+Jerry Tjiputra|https://openalex.org/A5063959948|NO|CDR in general|54|verified|jerry-tjiputra-a5063959
 James E. Amonette|https://openalex.org/A5047097394|US|Biochar|54|incomplete|james-e-amonette-a5047097
 Mark E. Hodson|https://openalex.org/A5023190290|GB|Enhanced Weathering|54|verified|mark-e-hodson-a5023190
 Andrew G. Dickson|https://openalex.org/A5058554635|US|Ocean CDR|54|verified|andrew-g-dickson-a5058554
 James Anthony Ippolito|https://openalex.org/A5048558975|US|Biochar|54||james-anthony-ippolito-a5048558
-Soon‐Il An|https://openalex.org/A5033866952|KR|Cross-cutting CDR|53|verified|soonil-an-a5033866
+Soon‐Il An|https://openalex.org/A5033866952|KR|CDR in general|53|verified|soonil-an-a5033866
 Kate Maher|https://openalex.org/A5001814840|US|Enhanced Weathering|53|verified|kate-maher-a5001814
 Kai G. Schulz|https://openalex.org/A5091734550|AU|Ocean CDR|53|verified|kai-g-schulz-a5091734
 Paul J. Dauenhauer|https://openalex.org/A5003718847|US|DAC|53|verified|paul-j-dauenhauer-a5003718
@@ -248,7 +248,7 @@ Muftah H. El‐Naas|https://openalex.org/A5011669590|QA|DAC|53|verified|muftah-h
 Camille Petit|https://openalex.org/A5051539428|GB|DAC|53|verified|camille-petit-a5051539
 D.W.F. Brilman|https://openalex.org/A5004982810|NL|DAC|53|verified|dwf-brilman-a5004982
 Alissa Kendall|https://openalex.org/A5004099706|US|Mineralization|53|verified|alissa-kendall-a5004099
-Daniela Thrän|https://openalex.org/A5012569758|DE|Cross-cutting CDR|52|verified|daniela-thran-a5012569
+Daniela Thrän|https://openalex.org/A5012569758|DE|CDR in general|52|verified|daniela-thran-a5012569
 Zhanqing Hao|https://openalex.org/A5022671053|CN|Enhanced Weathering|52|confirmed|zhanqing-hao-a5022671
 Jorge A. R. Navarro|https://openalex.org/A5000234962|ES|DAC|52|verified|jorge-a-r-navarro-a5000234
 Sunkyu Park|https://openalex.org/A5023893546|US|BECCS|52|verified|sunkyu-park-a5023893
@@ -257,11 +257,11 @@ Chris Nielsen|https://openalex.org/A5047617913|US|Biochar|52|incomplete|chris-ni
 Hamish R. Mackey|https://openalex.org/A5032149149|NZ|Biochar|52|confirmed|hamish-r-mackey-a5032149
 Jixiong Zhang|https://openalex.org/A5083143371|CN|Mineralization|52||jixiong-zhang-a5083143
 R. Vecchi|https://openalex.org/A5016545784|IT|Mineralization|52||r-vecchi-a5016545
-Thomas Gasser|https://openalex.org/A5062044999|AT|Cross-cutting CDR|51|verified|thomas-gasser-a5062044
+Thomas Gasser|https://openalex.org/A5062044999|AT|CDR in general|51|verified|thomas-gasser-a5062044
 Terre Satterfield|https://openalex.org/A5087921844|CA|Ocean CDR|51|verified|terre-satterfield-a5087921
-Sang‐Wook Yeh|https://openalex.org/A5031307015|KR|Cross-cutting CDR|51|verified|sangwook-yeh-a5031307
+Sang‐Wook Yeh|https://openalex.org/A5031307015|KR|CDR in general|51|verified|sangwook-yeh-a5031307
 Ian Power|https://openalex.org/A5058336322|CA|Enhanced Weathering|51|verified|ian-power-a5058336
-Sabine Fuss|https://openalex.org/A5011197728|DE|Cross-cutting CDR|51|verified|sabine-fuss-a5011197
+Sabine Fuss|https://openalex.org/A5011197728|DE|CDR in general|51|verified|sabine-fuss-a5011197
 Neil R. Edwards|https://openalex.org/A5032958256|GB|Enhanced Weathering|51|verified|neil-r-edwards-a5032958
 Caroline A. Masiello|https://openalex.org/A5067862970|US|Biochar|51|verified|caroline-a-masiello-a5067862
 Hao Zheng|https://openalex.org/A5056263576|CN|Biochar|51|verified|hao-zheng-a5056263
@@ -283,7 +283,7 @@ Lanfang Han|https://openalex.org/A5068964342|CN|Biochar|50|confirmed|lanfang-han
 Jun Suk Chang|https://openalex.org/A5070521127|CN|Mineralization|50||jun-suk-chang-a5070521
 Lennart T. Bach|https://openalex.org/A5044360827|AU|Ocean CDR|49|confirmed|lennart-t-bach-a5044360
 Maarten Boersma|https://openalex.org/A5042168658|DE|Ocean CDR|49|verified|maarten-boersma-a5042168
-Kirsten Zickfeld|https://openalex.org/A5032945153|CA|Cross-cutting CDR|49|confirmed|kirsten-zickfeld-a5032945
+Kirsten Zickfeld|https://openalex.org/A5032945153|CA|CDR in general|49|confirmed|kirsten-zickfeld-a5032945
 Herbert T. Schaef|https://openalex.org/A5038521146|US|Mineralization|49|confirmed|herbert-t-schaef-a5038521
 David Chiaramonti|https://openalex.org/A5071729195|IT|Biochar|49|verified|david-chiaramonti-a5071729
 Niklas Hedin|https://openalex.org/A5018426300|SE|DAC|49|verified|niklas-hedin-a5018426
@@ -292,7 +292,7 @@ Andreas Leemann|https://openalex.org/A5084088826|CH|Mineralization|49||andreas-l
 Vassilis Daioglou|https://openalex.org/A5020000077|NL|BECCS|48|verified|vassilis-daioglou-a5020000
 Andrew W. Dale|https://openalex.org/A5042262091|DE|Ocean CDR|48|verified|andrew-w-dale-a5042262
 Erik Verbruggen|https://openalex.org/A5085648246|BE|Enhanced Weathering|48|verified|erik-verbruggen-a5085648
-Fabian Wagner|https://openalex.org/A5009773791|AT|Cross-cutting CDR|48|verified|fabian-wagner-a5009773
+Fabian Wagner|https://openalex.org/A5009773791|AT|CDR in general|48|verified|fabian-wagner-a5009773
 Manuel Ojeda|https://openalex.org/A5051569727|GB|DAC|48|verified|manuel-ojeda-a5051569
 Klaus S. Lackner|https://openalex.org/A5040701303|US|DAC|48|confirmed|klaus-s-lackner-a5040701
 James E. Saiers|https://openalex.org/A5029882257|US|Enhanced Weathering|48|confirmed|james-e-saiers-a5029882
@@ -303,9 +303,9 @@ Jeroen Meersmans|https://openalex.org/A5024947117|BE|Biochar|48|estimated|jeroen
 Kent O. Kirlikovali|https://openalex.org/A5065187288|US|DAC|48|confirmed|kent-o-kirlikovali-a5065187
 Hao Qiu|https://openalex.org/A5070423217|CN|Biochar|48|verified|hao-qiu-a5070423
 Lei Luo|https://openalex.org/A5029374692|CN|Biochar|48|verified|lei-luo-a5029374
-Haewon McJeon|https://openalex.org/A5062879289|KR|Cross-cutting CDR|47|verified|haewon-mcjeon-a5062879
-Ajay Gambhir|https://openalex.org/A5060273669|GB|Cross-cutting CDR|47|verified|ajay-gambhir-a5060273
-Corinne D. Scown|https://openalex.org/A5018132574|US|Cross-cutting CDR|47|verified|corinne-d-scown-a5018132
+Haewon McJeon|https://openalex.org/A5062879289|KR|CDR in general|47|verified|haewon-mcjeon-a5062879
+Ajay Gambhir|https://openalex.org/A5060273669|GB|CDR in general|47|verified|ajay-gambhir-a5060273
+Corinne D. Scown|https://openalex.org/A5018132574|US|CDR in general|47|verified|corinne-d-scown-a5018132
 Stefan Pauliuk|https://openalex.org/A5028624340|DE|DAC|47|verified|stefan-pauliuk-a5028624
 Ahmed M. Elgarahy|https://openalex.org/A5076554164|EG|Biochar|47|verified|ahmed-m-elgarahy-a5076554
 Pietro Bartocci|https://openalex.org/A5082211504|SE|BECCS|47|verified|pietro-bartocci-a5082211
@@ -314,7 +314,7 @@ Qing Yang|https://openalex.org/A5100605776|US|Biochar|47|verified|qing-yang-a510
 Karel Van Acker|https://openalex.org/A5020224352|BE|Enhanced Weathering|47|verified|karel-van-acker-a5020224
 Tina Treude|https://openalex.org/A5089651837|US|Biomass Burial|47||tina-treude-a5089651
 Aaron R. Weiskittel|https://openalex.org/A5011502228|US|Biomass Burial|47||aaron-r-weiskittel-a5011502
-Olusola Bamisile|https://openalex.org/A5057518673|CN|Cross-cutting CDR|46|verified|olusola-bamisile-a5057518
+Olusola Bamisile|https://openalex.org/A5057518673|CN|CDR in general|46|verified|olusola-bamisile-a5057518
 Benjamin Z. Houlton|https://openalex.org/A5072170387|US|Enhanced Weathering|46|verified|benjamin-z-houlton-a5072170
 Tim DeVries|https://openalex.org/A5063318458|US|Ocean CDR|46|verified|tim-devries-a5063318
 Judith Hauck|https://openalex.org/A5068651569|DE|Ocean CDR|46|verified|judith-hauck-a5068651
@@ -339,9 +339,9 @@ Jun Meng|https://openalex.org/A5100619148|CN|Biochar|45|incomplete|jun-meng-a510
 Henrik Wenzel|https://openalex.org/A5006510072|DK|DAC|45||henrik-wenzel-a5006510
 Ming-Zhi Guo|https://openalex.org/A5044427136|CN|Mineralization|45||ming-zhi-guo-a5044427
 Chao Hui He|https://openalex.org/A5009406286|FI|BECCS|45||chao-hui-he-a5009406
-Gregory F. Nemet|https://openalex.org/A5033478519|US|Cross-cutting CDR|44|confirmed|gregory-f-nemet-a5033478
-Kathleen B. Aviso|https://openalex.org/A5009843833|PH|Cross-cutting CDR|44|confirmed|kathleen-b-aviso-a5009843
-Jörg Schwinger|https://openalex.org/A5026788850|NO|Cross-cutting CDR|44|verified|jorg-schwinger-a5026788
+Gregory F. Nemet|https://openalex.org/A5033478519|US|CDR in general|44|confirmed|gregory-f-nemet-a5033478
+Kathleen B. Aviso|https://openalex.org/A5009843833|PH|CDR in general|44|confirmed|kathleen-b-aviso-a5009843
+Jörg Schwinger|https://openalex.org/A5026788850|NO|CDR in general|44|verified|jorg-schwinger-a5026788
 Mohamed Farghali|https://openalex.org/A5073724480|JP|Biochar|44|verified|mohamed-farghali-a5073724
 Volker Liebetrau|https://openalex.org/A5059734412|DE|Ocean CDR|44|confirmed|volker-liebetrau-a5059734
 Jan‐Hendrik Hehemann|https://openalex.org/A5062026003|DE|Ocean CDR|44|verified|janhendrik-hehemann-a5062026
@@ -354,7 +354,7 @@ Maria C. Iliuta|https://openalex.org/A5076481670|CA|BECCS|44|confirmed|maria-c-i
 Luping Tang|https://openalex.org/A5049775742|SE|Biochar|44|verified|luping-tang-a5049775
 Pascale Bénézeth|https://openalex.org/A5050512718|FR|Mineralization|44||pascale-benezeth-a5050512
 Ryo Funada|https://openalex.org/A5057195648|JP|Biomass Burial|44||ryo-funada-a5057195
-William F. Lamb|https://openalex.org/A5002742682|DE|Cross-cutting CDR|43|confirmed|william-f-lamb-a5002742
+William F. Lamb|https://openalex.org/A5002742682|DE|CDR in general|43|confirmed|william-f-lamb-a5002742
 Mario Grosso|https://openalex.org/A5082273261|IT|Ocean CDR|43|verified|mario-grosso-a5082273
 Muhammad Shahbaz|https://openalex.org/A5015276325|GB|BECCS|43|verified|muhammad-shahbaz-a5015276
 Piero Macchi|https://openalex.org/A5015826861|IT|Ocean CDR|43|verified|piero-macchi-a5015826
@@ -362,9 +362,9 @@ Robert Malina|https://openalex.org/A5063845496|BE|Biochar|43|verified|robert-mal
 Kevin J. Hughes|https://openalex.org/A5049610374|GB|BECCS|43|confirmed|kevin-j-hughes-a5049610
 Wen Liu|https://openalex.org/A5100626856|SG|BECCS|43|verified|wen-liu-a5100626
 Yunying Fang|https://openalex.org/A5005260004|AU|Biochar|43|verified|yunying-fang-a5005260
-Axel Michaelowa|https://openalex.org/A5033882982|CH|Cross-cutting CDR|42|verified|axel-michaelowa-a5033882
+Axel Michaelowa|https://openalex.org/A5033882982|CH|CDR in general|42|verified|axel-michaelowa-a5033882
 Mark Mba Wright|https://openalex.org/A5032583997|US|Biochar|42|verified|mark-mba-wright-a5032583
-David Reiner|https://openalex.org/A5085217342|GB|Cross-cutting CDR|42|verified|david-reiner-a5085217
+David Reiner|https://openalex.org/A5085217342|GB|CDR in general|42|verified|david-reiner-a5085217
 Lei Xing|https://openalex.org/A5100452452|GB|Enhanced Weathering|42|verified|lei-xing-a5100452
 Aidong Yang|https://openalex.org/A5067371740|GB|DAC|42|confirmed|aidong-yang-a5067371
 Paul N. Nelson|https://openalex.org/A5042039532|AU|Enhanced Weathering|42|verified|paul-n-nelson-a5042039
@@ -376,7 +376,7 @@ Jundong Wang|https://openalex.org/A5077000248|CN|Ocean CDR|42||jundong-wang-a507
 Abdelkarim Aït‐Mokhtar|https://openalex.org/A5078366685|FR|Mineralization|42||abdelkarim-aitmokhtar-a5078366
 George Kaptay|https://openalex.org/A5018644416|HU|DAC|42||george-kaptay-a5018644
 Lorenzo Rosa|https://openalex.org/A5027453034|US|BECCS|41|verified|lorenzo-rosa-a5027453
-Matthew Gidden|https://openalex.org/A5012881631|DE|Cross-cutting CDR|41|verified|matthew-gidden-a5012881
+Matthew Gidden|https://openalex.org/A5012881631|DE|CDR in general|41|verified|matthew-gidden-a5012881
 Peter Wade|https://openalex.org/A5048347149|GB|Enhanced Weathering|41|verified|peter-wade-a5048347
 Christian Hof|https://openalex.org/A5088523001|DE|BECCS|41|verified|christian-hof-a5088523
 Rongjun Bian|https://openalex.org/A5072829767|CN|Biochar|41|verified|rongjun-bian-a5072829
@@ -388,8 +388,8 @@ Leonardo Noto|https://openalex.org/A5007481827|IT|Enhanced Weathering|40|confirm
 L. Jiang|https://openalex.org/A5071854830|CN|DAC|40|confirmed|l-jiang-a5071854
 Manu Lahtinen|https://openalex.org/A5001914224|FI|DAC|40|verified|manu-lahtinen-a5001914
 Claudio Mondini|https://openalex.org/A5039901876|IT|Biochar|40|confirmed|claudio-mondini-a5039901
-Frances Wang|https://openalex.org/A5008163736|US|Cross-cutting CDR|39|confirmed|frances-wang-a5008163
-Chao Jin|https://openalex.org/A5101961986|CN|Cross-cutting CDR|39|verified|chao-jin-a5101961
+Frances Wang|https://openalex.org/A5008163736|US|CDR in general|39|confirmed|frances-wang-a5008163
+Chao Jin|https://openalex.org/A5101961986|CN|CDR in general|39|verified|chao-jin-a5101961
 Shuang Zhang|https://openalex.org/A5100321571|US|Enhanced Weathering|39|verified|shuang-zhang-a5100321
 Hans‐Peter Schmidt|https://openalex.org/A5065464946|CH|Biochar|39|verified|hanspeter-schmidt-a5065464
 Jean-François Mercure|https://openalex.org/A5082655469|GB|Enhanced Weathering|39|verified|jean-francois-mercure-a5082655
@@ -398,8 +398,8 @@ Colin D. Wood|https://openalex.org/A5009244323|AU|DAC|39|confirmed|colin-d-wood-
 Huifang Sun|https://openalex.org/A5103071044|CN|Ocean CDR|39|confirmed|huifang-sun-a5103071
 Ji Liu|https://openalex.org/A5100396336|ES|Biochar|39|verified|ji-liu-a5100396
 Suvash Chandra Paul|https://openalex.org/A5039594980|BD|Biochar|39||suvash-chandra-paul-a5039594
-Bill Hare|https://openalex.org/A5009552165|AU|Cross-cutting CDR|38|confirmed|bill-hare-a5009552
-Jens Friis Lund|https://openalex.org/A5005629054|DK|Cross-cutting CDR|38|confirmed|jens-friis-lund-a5005629
+Bill Hare|https://openalex.org/A5009552165|AU|CDR in general|38|confirmed|bill-hare-a5009552
+Jens Friis Lund|https://openalex.org/A5005629054|DK|CDR in general|38|confirmed|jens-friis-lund-a5005629
 Carolin R. Löscher|https://openalex.org/A5003302071|DK|Ocean CDR|38|verified|carolin-r-loscher-a5003302
 Matthew W. Kanan|https://openalex.org/A5025223034|US|Mineralization|38|verified|matthew-w-kanan-a5025223
 Philip B. Holden|https://openalex.org/A5000461255|GB|Enhanced Weathering|38|verified|philip-b-holden-a5000461
@@ -416,12 +416,12 @@ Esteban Gazel|https://openalex.org/A5038716594|US|Mineralization|38|confirmed|es
 Kui Wang|https://openalex.org/A5100342696|CN|Ocean CDR|38|estimated|kui-wang-a5100342
 Mathew A. Vanderklift|https://openalex.org/A5109633531|AU|Ocean CDR|38|estimated|mathew-a-vanderklift-a5109633
 Guang Gao|https://openalex.org/A5028684870|CN|Ocean CDR|38|verified|guang-gao-a5028684
-Rosa María Román-Cuesta|https://openalex.org/A5047046902|IT|Cross-cutting CDR|37|verified|rosa-maria-roman-cuesta-a5047046
+Rosa María Román-Cuesta|https://openalex.org/A5047046902|IT|CDR in general|37|verified|rosa-maria-roman-cuesta-a5047046
 Spyros Foteinis|https://openalex.org/A5057305490|GB|Ocean CDR|37|verified|spyros-foteinis-a5057305
-Roger D. Aines|https://openalex.org/A5055698634|US|Cross-cutting CDR|37|estimated|roger-d-aines-a5055698
+Roger D. Aines|https://openalex.org/A5055698634|US|CDR in general|37|estimated|roger-d-aines-a5055698
 Juerg Matter|https://openalex.org/A5022955259|GB|Enhanced Weathering|37|confirmed|juerg-matter-a5022955
 Sasha Wilson|https://openalex.org/A5073578640|CA|Mineralization|37|verified|sasha-wilson-a5073578
-Matthias Kalkuhl|https://openalex.org/A5069718268|DE|Cross-cutting CDR|37|verified|matthias-kalkuhl-a5069718
+Matthias Kalkuhl|https://openalex.org/A5069718268|DE|CDR in general|37|verified|matthias-kalkuhl-a5069718
 Xiaohong Zhu|https://openalex.org/A5039299664|US|Biochar|37|verified|xiaohong-zhu-a5039299
 Mark J. Hovenden|https://openalex.org/A5081513207|AU|Ocean CDR|37|verified|mark-j-hovenden-a5081513
 Marta Camps Arbestain|https://openalex.org/A5001884455|NZ|Biochar|37|verified|marta-camps-arbestain-a5001884
@@ -431,7 +431,7 @@ Yongyu Zhang|https://openalex.org/A5073152086|CN|Ocean CDR|37|verified|yongyu-zh
 Andrew G. Stack|https://openalex.org/A5031389433|US|DAC|37|verified|andrew-g-stack-a5031389
 Eric C. D. Tan|https://openalex.org/A5003973429|US|BECCS|37|verified|eric-c-d-tan-a5003973
 Wil V. Srubar|https://openalex.org/A5076986455|US|Biochar|37||wil-v-srubar-a5076986
-Andrés F. Clarens|https://openalex.org/A5019693973|US|Cross-cutting CDR|36|confirmed|andres-f-clarens-a5019693
+Andrés F. Clarens|https://openalex.org/A5019693973|US|CDR in general|36|confirmed|andres-f-clarens-a5019693
 John Bistline|https://openalex.org/A5026240921|US|DAC|36|verified|john-bistline-a5026240
 Sabbie A. Miller|https://openalex.org/A5030953200|US|Mineralization|36|verified|sabbie-a-miller-a5030953
 Nicholas Ward|https://openalex.org/A5016338735|US|Ocean CDR|36|verified|nicholas-ward-a5016338
@@ -455,15 +455,15 @@ Yan Yang|https://openalex.org/A5101582034|CN|Biochar|36|confirmed|yan-yang-a5101
 Hesong Jin|https://openalex.org/A5076431368|AU|Biochar|36|confirmed|hesong-jin-a5076431
 Zhangliu Du|https://openalex.org/A5069658893|CN|Biochar|36|verified|zhangliu-du-a5069658
 Liqiang Ma|https://openalex.org/A5045862554|CN|Mineralization|36||liqiang-ma-a5045862
-Jessica Strefler|https://openalex.org/A5056511064|DE|Cross-cutting CDR|35|confirmed|jessica-strefler-a5056511
-Oliver Geden|https://openalex.org/A5016996676|DE|Cross-cutting CDR|35|confirmed|oliver-geden-a5016996
+Jessica Strefler|https://openalex.org/A5056511064|DE|CDR in general|35|confirmed|jessica-strefler-a5056511
+Oliver Geden|https://openalex.org/A5016996676|DE|CDR in general|35|confirmed|oliver-geden-a5016996
 Christopher R. Pearce|https://openalex.org/A5070628684|GB|Enhanced Weathering|35|verified|christopher-r-pearce-a5070628
 Bu Wang|https://openalex.org/A5029202701|US|Mineralization|35|verified|bu-wang-a5029202
 Helen S. Findlay|https://openalex.org/A5034359898|GB|Ocean CDR|35|verified|helen-s-findlay-a5034359
 Mark R. Lomas|https://openalex.org/A5108505480|GB|Enhanced Weathering|35|estimated|mark-r-lomas-a5108505
 Pedro Rochedo|https://openalex.org/A5013873246|AE|BECCS|35|verified|pedro-rochedo-a5013873
 Paolo Gabrielli|https://openalex.org/A5087723417|US|BECCS|35|verified|paolo-gabrielli-a5087723
-Hanna Lee|https://openalex.org/A5044293223|NO|Cross-cutting CDR|35|verified|hanna-lee-a5044293
+Hanna Lee|https://openalex.org/A5044293223|NO|CDR in general|35|verified|hanna-lee-a5044293
 Erik Karltun|https://openalex.org/A5078282348|SE|Biochar|35|verified|erik-karltun-a5078282
 Solomon Brown|https://openalex.org/A5048780607|GB|BECCS|35|verified|solomon-brown-a5048780
 Kathryn A. Mumford|https://openalex.org/A5091386340|AU|DAC|35|verified|kathryn-a-mumford-a5091386
@@ -471,9 +471,9 @@ Fan Yang|https://openalex.org/A5050265668|CN|DAC|35|verified|fan-yang-a5050265
 Harish Kumar Jeswani|https://openalex.org/A5059938050|GB|BECCS|35|estimated|harish-kumar-jeswani-a5059938
 Zhengang Liu|https://openalex.org/A5101703331|CN|Biochar|35|verified|zhengang-liu-a5101703
 Jean-Daniel Paris|https://openalex.org/A5059120660|FR|Biomass Burial|35||jean-daniel-paris-a5059120
-Andy Reisinger|https://openalex.org/A5042253209|AU|Cross-cutting CDR|34|verified|andy-reisinger-a5042253
-Humphrey Adun|https://openalex.org/A5027923888|CY|Cross-cutting CDR|34|verified|humphrey-adun-a5027923
-Zeke Hausfather|https://openalex.org/A5085329398|US|Cross-cutting CDR|34|verified|zeke-hausfather-a5085329
+Andy Reisinger|https://openalex.org/A5042253209|AU|CDR in general|34|verified|andy-reisinger-a5042253
+Humphrey Adun|https://openalex.org/A5027923888|CY|CDR in general|34|verified|humphrey-adun-a5027923
+Zeke Hausfather|https://openalex.org/A5085329398|US|CDR in general|34|verified|zeke-hausfather-a5085329
 John M. Andrésen|https://openalex.org/A5054622005|GB|DAC|34|verified|john-m-andresen-a5054622
 Alexander Passer|https://openalex.org/A5070763748|AT|Biomass Burial|34|verified|alexander-passer-a5070763
 Henrik I. Petersen|https://openalex.org/A5016856899|DK|Biochar|34|verified|henrik-i-petersen-a5016856
@@ -489,13 +489,13 @@ Ehsan Tavakkoli|https://openalex.org/A5011143396|AU|Biochar|34|verified|ehsan-ta
 Huanyu Li|https://openalex.org/A5020963120|CN|Biochar|34|confirmed|huanyu-li-a5020963
 S. Sivaramakrishnan|https://openalex.org/A5001654168|IN|Biochar|34|confirmed|s-sivaramakrishnan-a5001654
 Uisung Lee|https://openalex.org/A5020188071|US|BECCS|34||uisung-lee-a5020188
-Naomi E. Vaughan|https://openalex.org/A5022069918|GB|Cross-cutting CDR|33|verified|naomi-e-vaughan-a5022069
+Naomi E. Vaughan|https://openalex.org/A5022069918|GB|CDR in general|33|verified|naomi-e-vaughan-a5022069
 Patricia Thornley|https://openalex.org/A5023099285|GB|BECCS|33|verified|patricia-thornley-a5023099
-Jeffrey Dankwa Ampah|https://openalex.org/A5044399467|CN|Cross-cutting CDR|33|confirmed|jeffrey-dankwa-ampah-a5044399
+Jeffrey Dankwa Ampah|https://openalex.org/A5044399467|CN|CDR in general|33|confirmed|jeffrey-dankwa-ampah-a5044399
 Jaime B. Palter|https://openalex.org/A5056289371|US|Ocean CDR|33|verified|jaime-b-palter-a5056289
 Lorie Hamelin|https://openalex.org/A5085714726|FR|Biomass Burial|33|verified|lorie-hamelin-a5085714
 Ligia Tiruta-Barna|https://openalex.org/A5065775635|FR|Biomass Burial|33|verified|ligia-tiruta-barna-a5065775
-Ben Groom|https://openalex.org/A5005991928|GB|Cross-cutting CDR|33|confirmed|ben-groom-a5005991
+Ben Groom|https://openalex.org/A5005991928|GB|CDR in general|33|confirmed|ben-groom-a5005991
 Alessio Mastrucci|https://openalex.org/A5090387193|AT|Biomass Burial|33|verified|alessio-mastrucci-a5090387
 Karen Allacker|https://openalex.org/A5076772263|BE|Mineralization|33|verified|karen-allacker-a5076772
 Thea Whitman|https://openalex.org/A5071400992|US|Biochar|33|verified|thea-whitman-a5071400
@@ -541,7 +541,7 @@ Florence Schubotz|https://openalex.org/A5072462019|DE|Biomass Burial|31||florenc
 Philippe Turcry|https://openalex.org/A5033024893|FR|Mineralization|31||philippe-turcry-a5033024
 Geoffrey J. Blanford|https://openalex.org/A5000988653|US|DAC|30|confirmed|geoffrey-j-blanford-a5000988
 Wolfram Buss|https://openalex.org/A5038598156|AU|Biochar|30|confirmed|wolfram-buss-a5038598
-Ken Oshiro|https://openalex.org/A5057996181|JP|Cross-cutting CDR|30|verified|ken-oshiro-a5057996
+Ken Oshiro|https://openalex.org/A5057996181|JP|CDR in general|30|verified|ken-oshiro-a5057996
 Yi Wai Chiang|https://openalex.org/A5024380396|CA|Enhanced Weathering|30|verified|yi-wai-chiang-a5024380
 Xuancan Zhu|https://openalex.org/A5072713173|CN|DAC|30|confirmed|xuancan-zhu-a5072713
 Arianna Azzellino|https://openalex.org/A5025068282|IT|Ocean CDR|30|verified|arianna-azzellino-a5025068
@@ -555,7 +555,7 @@ Wei Wang|https://openalex.org/A5100779462|CN|Biochar|30|verified|wei-wang-a51007
 Michael A. Urynowicz|https://openalex.org/A5058209528|US|BECCS|30||michael-a-urynowicz-a5058209
 Daniel L. Sanchez|https://openalex.org/A5016864843|US|BECCS|29|confirmed|daniel-l-sanchez-a5016864
 Mathias Fridahl|https://openalex.org/A5081929312|SE|BECCS|29|verified|mathias-fridahl-a5081929
-Holly Jean Buck|https://openalex.org/A5039348391|US|Cross-cutting CDR|29|incomplete|holly-jean-buck-a5039348
+Holly Jean Buck|https://openalex.org/A5039348391|US|CDR in general|29|incomplete|holly-jean-buck-a5039348
 Ángel Galán‐Martín|https://openalex.org/A5067787980|ES|BECCS|29|verified|angel-galanmartin-a5067787
 Jennifer Morris|https://openalex.org/A5077783726|US|DAC|29|verified|jennifer-morris-a5077783
 Angelo Gurgel|https://openalex.org/A5086031267|US|DAC|29|verified|angelo-gurgel-a5086031
@@ -575,7 +575,7 @@ Ilman Nuran Zaini|https://openalex.org/A5028840714|ID|BECCS|29|verified|ilman-nu
 Adam Daigneault|https://openalex.org/A5024876530|US|BECCS|29|verified|adam-daigneault-a5024876
 Zhenlin Li|https://openalex.org/A5101755543|CN|Biochar|29|verified|zhenlin-li-a5101755
 Jukka Konttinen|https://openalex.org/A5070416879|FI|BECCS|29||jukka-konttinen-a5070416
-Anita Wreford|https://openalex.org/A5080018673|NZ|Cross-cutting CDR|28|verified|anita-wreford-a5080018
+Anita Wreford|https://openalex.org/A5080018673|NZ|CDR in general|28|verified|anita-wreford-a5080018
 Wilfried Rickels|https://openalex.org/A5020112645|DE|Ocean CDR|28|verified|wilfried-rickels-a5020112
 Simon H. Pang|https://openalex.org/A5037709742|US|DAC|28|verified|simon-h-pang-a5037709
 Xin Chen|https://openalex.org/A5101654049|US|Ocean CDR|28|confirmed|xin-chen-a5101654
@@ -595,19 +595,19 @@ Zhongyi Qu|https://openalex.org/A5031916062|CN|Biochar|28|confirmed|zhongyi-qu-a
 Jinjing Zhang|https://openalex.org/A5101530933|CN|Biochar|28|confirmed|jinjing-zhang-a5101530
 Gianlorenzo Bussetti|https://openalex.org/A5012213240|IT|Mineralization|28||gianlorenzo-bussetti-a5012213
 Yi Jiang|https://openalex.org/A5010788006|HK|Mineralization|28||yi-jiang-a5010788
-Shivika Mittal|https://openalex.org/A5070616182|NO|Cross-cutting CDR|27|verified|shivika-mittal-a5070616
+Shivika Mittal|https://openalex.org/A5070616182|NO|CDR in general|27|verified|shivika-mittal-a5070616
 Mirjam Röder|https://openalex.org/A5033669466|GB|BECCS|27|verified|mirjam-roder-a5033669
-Sandylove Afrane|https://openalex.org/A5021147590|CN|Cross-cutting CDR|27|estimated|sandylove-afrane-a5021147
+Sandylove Afrane|https://openalex.org/A5021147590|CN|CDR in general|27|estimated|sandylove-afrane-a5021147
 Rebecca B. Neumann|https://openalex.org/A5018422134|US|Enhanced Weathering|27|verified|rebecca-b-neumann-a5018422
 Fengming Xi|https://openalex.org/A5031813848|CN|Mineralization|27|estimated|fengming-xi-a5031813
 Lawrence C. Murdoch|https://openalex.org/A5015981763|US|BECCS|27||lawrence-c-murdoch-a5015981
 Daniel De La Torre Ugarte|https://openalex.org/A5017581217|US|BECCS|27||daniel-de-la-torre-ugarte-a5017581
 Matthew Langholtz|https://openalex.org/A5034227106|US|BECCS|26|verified|matthew-langholtz-a5034227
-Rob Bellamy|https://openalex.org/A5054398955|GB|Cross-cutting CDR|26|verified|rob-bellamy-a5054398
+Rob Bellamy|https://openalex.org/A5054398955|GB|CDR in general|26|verified|rob-bellamy-a5054398
 Dante Simonetti|https://openalex.org/A5044603752|US|Ocean CDR|26|confirmed|dante-simonetti-a5044603
 David P. Keller|https://openalex.org/A5068205859|DE|Ocean CDR|26|verified|david-p-keller-a5068205
 Laura N. Lammers|https://openalex.org/A5030464299|US|Mineralization|26|verified|laura-n-lammers-a5030464
-Chad M. Baum|https://openalex.org/A5057828579|DK|Cross-cutting CDR|26|verified|chad-m-baum-a5057828
+Chad M. Baum|https://openalex.org/A5057828579|DK|CDR in general|26|verified|chad-m-baum-a5057828
 Martin Röck|https://openalex.org/A5022578237|BE|Biomass Burial|26|verified|martin-rock-a5022578
 Dominic Woolf|https://openalex.org/A5010625810|US|Biochar|26|verified|dominic-woolf-a5010625
 Simon J. Kemp|https://openalex.org/A5080505752|GB|Enhanced Weathering|26|confirmed|simon-j-kemp-a5080505
@@ -623,7 +623,7 @@ Maria S. Konsta-Gdoutos|https://openalex.org/A5072463464|US|Biochar|26|confirmed
 Zhiwei Liu|https://openalex.org/A5100321238|CN|Biochar|26|confirmed|zhiwei-liu-a5100321
 Yalan Chen|https://openalex.org/A5007453595|CN|Biochar|26|verified|yalan-chen-a5007453
 Nadine Mengis|https://openalex.org/A5079879047|DE|Ocean CDR|25|verified|nadine-mengis-a5079879
-Sean Low|https://openalex.org/A5005320428|DK|Cross-cutting CDR|25|verified|sean-low-a5005320
+Sean Low|https://openalex.org/A5005320428|DK|CDR in general|25|verified|sean-low-a5005320
 Marcella Ruschi Mendes Saade|https://openalex.org/A5079046327|AT|Biomass Burial|25|confirmed|marcella-ruschi-mendes-saade-a5079046
 Alexander Sauer|https://openalex.org/A5037568055|DE|BECCS|25|verified|alexander-sauer-a5037568
 Sina Rezaei Gomari|https://openalex.org/A5079253810|GB|Mineralization|25|verified|sina-rezaei-gomari-a5079253
@@ -639,13 +639,13 @@ Jorge Cristóbal|https://openalex.org/A5061644504|BE|Biomass Burial|25|confirmed
 Asbjørn Torvanger|https://openalex.org/A5111407699|NO|BECCS|25|confirmed|asbjrn-torvanger-a5111407
 Hao Lyu|https://openalex.org/A5087065639|US|DAC|25||hao-lyu-a5087065
 Wilson Thau Lym Yong|https://openalex.org/A5062731068|MY|Ocean CDR|25||wilson-thau-lym-yong-a5062731
-Rebecca Colvin|https://openalex.org/A5026752059|AU|Cross-cutting CDR|24|verified|rebecca-colvin-a5026752
+Rebecca Colvin|https://openalex.org/A5026752059|AU|CDR in general|24|verified|rebecca-colvin-a5026752
 Juan Alcalde|https://openalex.org/A5059043559|ES|Enhanced Weathering|24|verified|juan-alcalde-a5059043
 Matthew D. Eisaman|https://openalex.org/A5005365119|US|Ocean CDR|24|verified|matthew-d-eisaman-a5005365
 Mirjam Perner|https://openalex.org/A5015166644|DE|Ocean CDR|24|verified|mirjam-perner-a5015166
-Matthew Brander|https://openalex.org/A5021443969|GB|Cross-cutting CDR|24|verified|matthew-brander-a5021443
+Matthew Brander|https://openalex.org/A5021443969|GB|CDR in general|24|verified|matthew-brander-a5021443
 Lyla L. Taylor|https://openalex.org/A5001741530|GB|Enhanced Weathering|24|verified|lyla-l-taylor-a5001741
-Nils Markusson|https://openalex.org/A5004419918|GB|Cross-cutting CDR|24|verified|nils-markusson-a5004419
+Nils Markusson|https://openalex.org/A5004419918|GB|CDR in general|24|verified|nils-markusson-a5004419
 Sean McCoy|https://openalex.org/A5001684164|CA|DAC|24|verified|sean-mccoy-a5001684
 Feifei Zhu|https://openalex.org/A5055232571|CN|Enhanced Weathering|24|confirmed|feifei-zhu-a5055232
 Daniel Valadão Silva|https://openalex.org/A5018039712|BR|Biochar|24|confirmed|daniel-valadao-silva-a5018039
@@ -663,8 +663,8 @@ Nikita Hanikel|https://openalex.org/A5062979939|US|DAC|24||nikita-hanikel-a50629
 Noah W. Sokol|https://openalex.org/A5011737453|US|Enhanced Weathering|23|confirmed|noah-w-sokol-a5011737
 Stefano Caserini|https://openalex.org/A5070147967|IT|Ocean CDR|23|verified|stefano-caserini-a5070147
 Michael D. Tyka|https://openalex.org/A5073201933|US|Ocean CDR|23|verified|michael-d-tyka-a5073201
-Wim Carton|https://openalex.org/A5059900934|SE|Cross-cutting CDR|23|verified|wim-carton-a5059900
-Finn Müller-Hansen|https://openalex.org/A5048034354|DE|Cross-cutting CDR|23|verified|finn-muller-hansen-a5048034
+Wim Carton|https://openalex.org/A5059900934|SE|CDR in general|23|verified|wim-carton-a5059900
+Finn Müller-Hansen|https://openalex.org/A5048034354|DE|CDR in general|23|verified|finn-muller-hansen-a5048034
 Sonja Geilert|https://openalex.org/A5043903020|NL|Ocean CDR|23|confirmed|sonja-geilert-a5043903
 Michael D. Masters|https://openalex.org/A5031536244|US|Enhanced Weathering|23|confirmed|michael-d-masters-a5031536
 David Dempsey|https://openalex.org/A5023515961|NZ|BECCS|23|verified|david-dempsey-a5023515
@@ -678,10 +678,10 @@ Eloy S. Sanz-Pérez|https://openalex.org/A5015931107|ES|DAC|23|verified|eloy-s-s
 Mingjing He|https://openalex.org/A5068928461|HK|Biochar|23|confirmed|mingjing-he-a5068928
 Tom Kuppens|https://openalex.org/A5074860406|BE|Biochar|23|verified|tom-kuppens-a5074860
 Thomas M. Blattmann|https://openalex.org/A5043076985|SG|Biomass Burial|23|verified|thomas-m-blattmann-a5043076
-David R. Morrow|https://openalex.org/A5090536030|US|Cross-cutting CDR|22|verified|david-r-morrow-a5090536
+David R. Morrow|https://openalex.org/A5090536030|US|CDR in general|22|verified|david-r-morrow-a5090536
 Cara Nichole Maesano|https://openalex.org/A5016028954|US|Enhanced Weathering|22|confirmed|cara-nichole-maesano-a5016028
-Kaitlin T. Raimi|https://openalex.org/A5008628506|US|Cross-cutting CDR|22|confirmed|kaitlin-t-raimi-a5008628
-Mai Bui|https://openalex.org/A5089539640|GB|Cross-cutting CDR|22|verified|mai-bui-a5089539
+Kaitlin T. Raimi|https://openalex.org/A5008628506|US|CDR in general|22|confirmed|kaitlin-t-raimi-a5008628
+Mai Bui|https://openalex.org/A5089539640|GB|CDR in general|22|verified|mai-bui-a5089539
 Stefan Grönkvist|https://openalex.org/A5027184245|SE|BECCS|22|verified|stefan-gronkvist-a5027184
 Carol Hunsberger|https://openalex.org/A5050430955|CA|BECCS|22|verified|carol-hunsberger-a5050430
 Mojtaba Fakhraee|https://openalex.org/A5051417333|US|Ocean CDR|22|verified|mojtaba-fakhraee-a5051417
@@ -701,9 +701,9 @@ Xin Li|https://openalex.org/A5100353949|CN|Ocean CDR|22|verified|xin-li-a5100353
 Xiaoli Wang|https://openalex.org/A5100698410|CN|Mineralization|22|verified|xiaoli-wang-a5100698
 Antoine Crémière|https://openalex.org/A5076129321|FR|Biomass Burial|22||antoine-cremiere-a5076129
 Francesco Pittau|https://openalex.org/A5067742777|IT|Biomass Burial|22||francesco-pittau-a5067742
-Jay Fuhrman|https://openalex.org/A5034052350|US|Cross-cutting CDR|21|verified|jay-fuhrman-a5034052
-Mark Workman|https://openalex.org/A5041613745|GB|Cross-cutting CDR|21|verified|mark-workman-a5041613
-Kai Lessmann|https://openalex.org/A5007492252|DE|Cross-cutting CDR|21|verified|kai-lessmann-a5007492
+Jay Fuhrman|https://openalex.org/A5034052350|US|CDR in general|21|verified|jay-fuhrman-a5034052
+Mark Workman|https://openalex.org/A5041613745|GB|CDR in general|21|verified|mark-workman-a5041613
+Kai Lessmann|https://openalex.org/A5007492252|DE|CDR in general|21|verified|kai-lessmann-a5007492
 Salvatore Calabrese|https://openalex.org/A5026553655|US|Enhanced Weathering|21|verified|salvatore-calabrese-a5026553
 Michaël Becidan|https://openalex.org/A5089920397|NO|BECCS|21|verified|michael-becidan-a5089920
 Jennifer Howard|https://openalex.org/A5029102606|US|Ocean CDR|21|verified|jennifer-howard-a5029102
@@ -717,10 +717,10 @@ Ramy Amer Fahim|https://openalex.org/A5007539324|EG|Biochar|21|confirmed|ramy-am
 Georg Schiller|https://openalex.org/A5085306281|DE|Mineralization|21||georg-schiller-a5085306
 Kenneth Francis Rodrigues|https://openalex.org/A5019570600|MY|Ocean CDR|21||kenneth-francis-rodrigues-a5019570
 Erika Callagon La Plante|https://openalex.org/A5071999876|US|Ocean CDR|20|verified|erika-callagon-la-plante-a5071999
-Elina Brutschin|https://openalex.org/A5005798398|AT|Cross-cutting CDR|20|verified|elina-brutschin-a5005798
-Kate Dooley|https://openalex.org/A5035650535|AU|Cross-cutting CDR|20|verified|kate-dooley-a5035650
+Elina Brutschin|https://openalex.org/A5005798398|AT|CDR in general|20|verified|elina-brutschin-a5005798
+Kate Dooley|https://openalex.org/A5035650535|AU|CDR in general|20|verified|kate-dooley-a5035650
 Dominik Keiner|https://openalex.org/A5015267488|FI|DAC|20|verified|dominik-keiner-a5015267
-Yang Ou|https://openalex.org/A5060371544|CN|Cross-cutting CDR|20|verified|yang-ou-a5060371
+Yang Ou|https://openalex.org/A5060371544|CN|CDR in general|20|verified|yang-ou-a5060371
 I. B. Kantola|https://openalex.org/A5084112685|US|Enhanced Weathering|20|incomplete|i-b-kantola-a5084112
 Adam V. Subhas|https://openalex.org/A5048374257|US|Ocean CDR|20|verified|adam-v-subhas-a5048374
 Sandrine Selosse|https://openalex.org/A5067314498|FR|BECCS|20|verified|sandrine-selosse-a5067314
@@ -739,16 +739,16 @@ Daniele Molognoni|https://openalex.org/A5004963200|ES|BECCS|20|verified|daniele-
 Jingbo Wang|https://openalex.org/A5100456760|GB|Ocean CDR|20||jingbo-wang-a5100456
 Adrian Stănică|https://openalex.org/A5081011914|RO|Biomass Burial|20||adrian-stanica-a5081011
 Péter Baumli|https://openalex.org/A5035099237|HU|DAC|20||peter-baumli-a5035099
-William Shobe|https://openalex.org/A5025016843|US|Cross-cutting CDR|19|verified|william-shobe-a5025016
+William Shobe|https://openalex.org/A5025016843|US|CDR in general|19|verified|william-shobe-a5025016
 Peter Psarras|https://openalex.org/A5075179959|US|DAC|19|verified|peter-psarras-a5075179
 William Joe Sagues|https://openalex.org/A5008564347|US|BECCS|19|confirmed|william-joe-sagues-a5008564
-Jongsoo Shin|https://openalex.org/A5079999299|US|Cross-cutting CDR|19|verified|jongsoo-shin-a5079999
-Emily Cox|https://openalex.org/A5033239714|GB|Cross-cutting CDR|19|verified|emily-cox-a5033239
+Jongsoo Shin|https://openalex.org/A5079999299|US|CDR in general|19|verified|jongsoo-shin-a5079999
+Emily Cox|https://openalex.org/A5033239714|GB|CDR in general|19|verified|emily-cox-a5033239
 Mathilde Hagens|https://openalex.org/A5069214824|NL|Enhanced Weathering|19|verified|mathilde-hagens-a5069214
-Benedict Probst|https://openalex.org/A5091139976|GB|Cross-cutting CDR|19|confirmed|benedict-probst-a5091139
+Benedict Probst|https://openalex.org/A5091139976|GB|CDR in general|19|confirmed|benedict-probst-a5091139
 Annette Eschenbach|https://openalex.org/A5006233070|DE|Biochar|19|verified|annette-eschenbach-a5006233
-Frank Venmans|https://openalex.org/A5029232194|GB|Cross-cutting CDR|19|verified|frank-venmans-a5029232
-Norman Julius Steinert|https://openalex.org/A5029222116|NO|Cross-cutting CDR|19|verified|norman-julius-steinert-a5029222
+Frank Venmans|https://openalex.org/A5029232194|GB|CDR in general|19|verified|frank-venmans-a5029232
+Norman Julius Steinert|https://openalex.org/A5029222116|NO|CDR in general|19|verified|norman-julius-steinert-a5029222
 Veronica Tamsitt|https://openalex.org/A5037515465|US|Ocean CDR|19|verified|veronica-tamsitt-a5037515
 Viola Becattini|https://openalex.org/A5055416976|CH|DAC|19|confirmed|viola-becattini-a5055416
 Janice A. Steckel|https://openalex.org/A5088747090|US|DAC|19|verified|janice-a-steckel-a5088747
@@ -797,7 +797,7 @@ Yoshiki Kanzaki|https://openalex.org/A5017547454|US|Enhanced Weathering|17|confi
 Euripides P. Kantzas|https://openalex.org/A5051479375|GB|Enhanced Weathering|17|verified|euripides-p-kantzas-a5051479
 Barbara Neumann|https://openalex.org/A5026993302|DE|Ocean CDR|17|verified|barbara-neumann-a5026993
 Muhammad Akram|https://openalex.org/A5083409756|GB|BECCS|17|verified|muhammad-akram-a5083409
-Étienne Tourigny|https://openalex.org/A5026790328|ES|Cross-cutting CDR|17|verified|etienne-tourigny-a5026790
+Étienne Tourigny|https://openalex.org/A5026790328|ES|CDR in general|17|verified|etienne-tourigny-a5026790
 Ahmed Sodiq|https://openalex.org/A5005608947|QA|DAC|17|confirmed|ahmed-sodiq-a5005608
 Jessica Hamilton|https://openalex.org/A5017012368|AU|Mineralization|17|verified|jessica-hamilton-a5017012
 Xinyuan Wei|https://openalex.org/A5028329488|CN|Biomass Burial|17|estimated|xinyuan-wei-a5028329
@@ -812,8 +812,8 @@ Claudia Labianca|https://openalex.org/A5077531974|HK|Biochar|17|verified|claudia
 Saumil Chheda|https://openalex.org/A5038835887|US|DAC|17||saumil-chheda-a5038835
 Lufan Li|https://openalex.org/A5011320648|CN|Mineralization|17||lufan-li-a5011320
 Tom Terlouw|https://openalex.org/A5036170651|CH|DAC|16|verified|tom-terlouw-a5036170
-Felix Schenuit|https://openalex.org/A5054371800|DE|Cross-cutting CDR|16|verified|felix-schenuit-a5054371
-Matthias Honegger|https://openalex.org/A5079084697|NL|Cross-cutting CDR|16|verified|matthias-honegger-a5079084
+Felix Schenuit|https://openalex.org/A5054371800|DE|CDR in general|16|verified|felix-schenuit-a5054371
+Matthias Honegger|https://openalex.org/A5079084697|NL|CDR in general|16|verified|matthias-honegger-a5079084
 Liam A. Bullock|https://openalex.org/A5076444409|ES|Enhanced Weathering|16|verified|liam-a-bullock-a5076444
 Nina Zeyen|https://openalex.org/A5054079433|CH|Mineralization|16|verified|nina-zeyen-a5054079
 Adedapo N. Awolayo|https://openalex.org/A5041138289|CA|Mineralization|16|verified|adedapo-n-awolayo-a5041138
@@ -841,9 +841,9 @@ Nicolás M. Clauser|https://openalex.org/A5072899943|AR|BECCS|15|confirmed|nicol
 Sinéad M. Crotty|https://openalex.org/A5057400424|US|Biomass Burial|15|verified|sinead-m-crotty-a5057400
 Sara Nawaz|https://openalex.org/A5083576219|US|Ocean CDR|15|confirmed|sara-nawaz-a5083576
 Kati Koponen|https://openalex.org/A5091330647|FI|BECCS|15|verified|kati-koponen-a5091330
-Tim Repke|https://openalex.org/A5042348418|DE|Cross-cutting CDR|15|confirmed|tim-repke-a5042348
-Olivier Massol|https://openalex.org/A5063901434|FR|Cross-cutting CDR|15|verified|olivier-massol-a5063901
-Morgan R. Edwards|https://openalex.org/A5113308797|US|Cross-cutting CDR|15|incomplete|morgan-r-edwards-a5113308
+Tim Repke|https://openalex.org/A5042348418|DE|CDR in general|15|confirmed|tim-repke-a5042348
+Olivier Massol|https://openalex.org/A5063901434|FR|CDR in general|15|verified|olivier-massol-a5063901
+Morgan R. Edwards|https://openalex.org/A5113308797|US|CDR in general|15|incomplete|morgan-r-edwards-a5113308
 Melissa J. Murphy|https://openalex.org/A5075982781|DE|Enhanced Weathering|15|verified|melissa-j-murphy-a5075982
 Karin Treyer|https://openalex.org/A5068272245|CH|Ocean CDR|15|verified|karin-treyer-a5068272
 Emily Pidgeon|https://openalex.org/A5090618750|US|Ocean CDR|15|estimated|emily-pidgeon-a5090618
@@ -862,7 +862,7 @@ Linwen He|https://openalex.org/A5113517671|CN|Ocean CDR|15|estimated|linwen-he-a
 Norhuda Abdul Manaf|https://openalex.org/A5042262689|MY|BECCS|15||norhuda-abdul-manaf-a5042262
 Junghyun Lee|https://openalex.org/A5100373415|SG|Biochar|15||junghyun-lee-a5100373
 Laura Boicenco|https://openalex.org/A5045455153|RO|Biomass Burial|15||laura-boicenco-a5045455
-Barry McMullin|https://openalex.org/A5052239696|IE|Cross-cutting CDR|14|verified|barry-mcmullin-a5052239
+Barry McMullin|https://openalex.org/A5052239696|IE|CDR in general|14|verified|barry-mcmullin-a5052239
 Elwin Hunter‐Sellars|https://openalex.org/A5057320459|US|DAC|14|verified|elwin-huntersellars-a5057320
 Baolin Wang|https://openalex.org/A5100648297|CN|Mineralization|14|confirmed|baolin-wang-a5100648
 Tim Jesper Suhrhoff|https://openalex.org/A5081686744|US|Enhanced Weathering|14|confirmed|tim-jesper-suhrhoff-a5081686
@@ -888,8 +888,8 @@ Hewen Zhou|https://openalex.org/A5064117773|CN|Biochar|14|confirmed|hewen-zhou-a
 Simon Weldon|https://openalex.org/A5061594081|NO|Biochar|14|verified|simon-weldon-a5061594
 Attila Borovics|https://openalex.org/A5070492640|HU|Biomass Burial|14|incomplete|attila-borovics-a5070492
 Nikolaos Zarokanellos|https://openalex.org/A5062846873|ES|Biomass Burial|14||nikolaos-zarokanellos-a5062846
-Selene Cobo|https://openalex.org/A5082806753|ES|Cross-cutting CDR|13|verified|selene-cobo-a5082806
-Etienne Schneider|https://openalex.org/A5089196024|AT|Cross-cutting CDR|13|confirmed|etienne-schneider-a5089196
+Selene Cobo|https://openalex.org/A5082806753|ES|CDR in general|13|verified|selene-cobo-a5082806
+Etienne Schneider|https://openalex.org/A5089196024|AT|CDR in general|13|confirmed|etienne-schneider-a5089196
 Maria-Elena Vorrath|https://openalex.org/A5010895442|DE|Enhanced Weathering|13|confirmed|maria-elena-vorrath-a5010895
 Charithea Charalambous|https://openalex.org/A5040855412|US|DAC|13|verified|charithea-charalambous-a5040855
 Elizabeth B. Jewett|https://openalex.org/A5060285308|US|Ocean CDR|13|verified|elizabeth-b-jewett-a5060285
@@ -906,12 +906,12 @@ Panagiotis A. Danoglidis|https://openalex.org/A5023739463|US|Biochar|13|confirme
 Patrick R. Cunningham|https://openalex.org/A5025445728|DE|Mineralization|13||patrick-r-cunningham-a5025445
 Marwan M. Abduljawad|https://openalex.org/A5080925478|SA|DAC|13||marwan-m-abduljawad-a5080925
 Ichhuy Ngo|https://openalex.org/A5015058967|CN|Mineralization|13||ichhuy-ngo-a5015058
-Yoga Wienda Pratama|https://openalex.org/A5074877150|AT|Cross-cutting CDR|12|confirmed|yoga-wienda-pratama-a5074877
-Neil Grant|https://openalex.org/A5010564323|GB|Cross-cutting CDR|12|verified|neil-grant-a5010564
-Isabela Schmidt Tagomori|https://openalex.org/A5004479493|NL|Cross-cutting CDR|12|confirmed|isabela-schmidt-tagomori-a5004479
-Alina Brad|https://openalex.org/A5048506940|AT|Cross-cutting CDR|12|confirmed|alina-brad-a5048506
+Yoga Wienda Pratama|https://openalex.org/A5074877150|AT|CDR in general|12|confirmed|yoga-wienda-pratama-a5074877
+Neil Grant|https://openalex.org/A5010564323|GB|CDR in general|12|verified|neil-grant-a5010564
+Isabela Schmidt Tagomori|https://openalex.org/A5004479493|NL|CDR in general|12|confirmed|isabela-schmidt-tagomori-a5004479
+Alina Brad|https://openalex.org/A5048506940|AT|CDR in general|12|confirmed|alina-brad-a5048506
 Zhou Shen|https://openalex.org/A5063784280|CN|Biomass Burial|12|confirmed|zhou-shen-a5063784
-Leon Merfort|https://openalex.org/A5010129778|DE|Cross-cutting CDR|12|confirmed|leon-merfort-a5010129
+Leon Merfort|https://openalex.org/A5010129778|DE|CDR in general|12|confirmed|leon-merfort-a5010129
 Nicolas Alaux|https://openalex.org/A5069741763|AT|Biomass Burial|12|confirmed|nicolas-alaux-a5069741
 A. J. Simon|https://openalex.org/A5016160493|US|BECCS|12|verified|a-j-simon-a5016160
 Alessandro Andreotti|https://openalex.org/A5087426329|IT|BECCS|12|confirmed|alessandro-andreotti-a5087426
@@ -927,8 +927,8 @@ Tomas van Haasterecht|https://openalex.org/A5013459293|NL|DAC|12|estimated|tomas
 Fan Yang|https://openalex.org/A5114833559|CN|BECCS|12|estimated|fan-yang-a5114833
 Pan Zhu|https://openalex.org/A5100583076|CN|Ocean CDR|12|estimated|pan-zhu-a5100583
 Injun Park|https://openalex.org/A5065407625|KR|DAC|12||injun-park-a5065407
-Sarah Lück|https://openalex.org/A5041797666|DE|Cross-cutting CDR|11|confirmed|sarah-luck-a5041797
-Gaurav Ganti|https://openalex.org/A5002533374|DE|Cross-cutting CDR|11|confirmed|gaurav-ganti-a5002533
+Sarah Lück|https://openalex.org/A5041797666|DE|CDR in general|11|confirmed|sarah-luck-a5041797
+Gaurav Ganti|https://openalex.org/A5002533374|DE|CDR in general|11|confirmed|gaurav-ganti-a5002533
 Colin McCormick|https://openalex.org/A5064487270|US|BECCS|11|verified|colin-mccormick-a5064487
 Michael Fuhr|https://openalex.org/A5072752114|DE|Ocean CDR|11|confirmed|michael-fuhr-a5072752
 Yunlu Hou|https://openalex.org/A5046253223|CN|Mineralization|11|confirmed|yunlu-hou-a5046253
@@ -959,15 +959,15 @@ Adam O’Toole|https://openalex.org/A5026418962|NO|Biochar|11|confirmed|adam-oto
 Jessica G. Shepherd|https://openalex.org/A5039483370|GB|Biochar|11||jessica-g-shepherd-a5039483
 Alexander German|https://openalex.org/A5007740355|CH|Mineralization|11||alexander-german-a5007740
 Farzaneh Sadri|https://openalex.org/A5026156980|CA|Mineralization|11||farzaneh-sadri-a5026156
-Jan Steinhauser|https://openalex.org/A5062853415|AT|Cross-cutting CDR|10|confirmed|jan-steinhauser-a5062853
+Jan Steinhauser|https://openalex.org/A5062853415|AT|CDR in general|10|confirmed|jan-steinhauser-a5062853
 Alberto Almena|https://openalex.org/A5045274280|ES|BECCS|10|confirmed|alberto-almena-a5045274
 James Campbell|https://openalex.org/A5089134622|GB|Ocean CDR|10|incomplete|james-campbell-a5089134
 Christina Larkin|https://openalex.org/A5074798724|DE|Enhanced Weathering|10|incomplete|christina-larkin-a5074798
 Tom Reershemius|https://openalex.org/A5008768478|GB|Enhanced Weathering|10|confirmed|tom-reershemius-a5008768
-Maria Victoria Migo-Sumagang|https://openalex.org/A5048614269|PH|Cross-cutting CDR|10|confirmed|maria-victoria-migo-sumagang-a5048614
-Max Franks|https://openalex.org/A5002238901|DE|Cross-cutting CDR|10|confirmed|max-franks-a5002238
-Malgorzata Borchers|https://openalex.org/A5078304290|DE|Cross-cutting CDR|10|confirmed|malgorzata-borchers-a5078304
-Katie Lebling|https://openalex.org/A5029759185|US|Cross-cutting CDR|10|estimated|katie-lebling-a5029759
+Maria Victoria Migo-Sumagang|https://openalex.org/A5048614269|PH|CDR in general|10|confirmed|maria-victoria-migo-sumagang-a5048614
+Max Franks|https://openalex.org/A5002238901|DE|CDR in general|10|confirmed|max-franks-a5002238
+Malgorzata Borchers|https://openalex.org/A5078304290|DE|CDR in general|10|confirmed|malgorzata-borchers-a5078304
+Katie Lebling|https://openalex.org/A5029759185|US|CDR in general|10|estimated|katie-lebling-a5029759
 Arthur Vienne|https://openalex.org/A5086565651|BE|Enhanced Weathering|10|confirmed|arthur-vienne-a5086565
 Delphine Ramon|https://openalex.org/A5081892194|BE|Mineralization|10|confirmed|delphine-ramon-a5081892
 Sally Homsy|https://openalex.org/A5087798236|US|DAC|10|confirmed|sally-homsy-a5087798
@@ -994,15 +994,15 @@ Mihaela Mureșan|https://openalex.org/A5057930787|RO|Biomass Burial|10||mihaela-
 Dániel Koncz‐Horváth|https://openalex.org/A5070239812|HU|DAC|10||daniel-konczhorvath-a5070239
 Vun Yee Thien|https://openalex.org/A5048367512|MY|Ocean CDR|10||vun-yee-thien-a5048367
 Romany Webb|https://openalex.org/A5110590296|US|Ocean CDR|9|estimated|romany-webb-a5110590
-Terese Thoni|https://openalex.org/A5067213556|SE|Cross-cutting CDR|9|confirmed|terese-thoni-a5067213
+Terese Thoni|https://openalex.org/A5067213556|SE|CDR in general|9|confirmed|terese-thoni-a5067213
 Ali Kiani|https://openalex.org/A5070604945|AU|DAC|9|incomplete|ali-kiani-a5070604
-Injy Johnstone|https://openalex.org/A5035898273|GB|Cross-cutting CDR|9|confirmed|injy-johnstone-a5035898
+Injy Johnstone|https://openalex.org/A5035898273|GB|CDR in general|9|confirmed|injy-johnstone-a5035898
 Kalina C. Grabb|https://openalex.org/A5071547085|CA|Ocean CDR|9|confirmed|kalina-c-grabb-a5071547
 Mallory Ringham|https://openalex.org/A5042898332|US|Ocean CDR|9|confirmed|mallory-ringham-a5042898
 Harun Niron|https://openalex.org/A5045276158|BE|Enhanced Weathering|9|confirmed|harun-niron-a5045276
 Michiel Van Tendeloo|https://openalex.org/A5075775747|BE|Enhanced Weathering|9|confirmed|michiel-van-tendeloo-a5075775
 Rafael M. Eufrasio|https://openalex.org/A5014992867|GB|Enhanced Weathering|9|confirmed|rafael-m-eufrasio-a5014992
-Artem Baklanov|https://openalex.org/A5010965333|AT|Cross-cutting CDR|9|confirmed|artem-baklanov-a5010965
+Artem Baklanov|https://openalex.org/A5010965333|AT|CDR in general|9|confirmed|artem-baklanov-a5010965
 Sarah J. Thorne|https://openalex.org/A5076381150|GB|Enhanced Weathering|9|confirmed|sarah-j-thorne-a5076381
 Miriam Seifert|https://openalex.org/A5036998276|DE|Ocean CDR|9|confirmed|miriam-seifert-a5036998
 Xavier Dupla|https://openalex.org/A5010537667|CH|Enhanced Weathering|9|confirmed|xavier-dupla-a5010537
@@ -1029,14 +1029,14 @@ Jianheng Zhao|https://openalex.org/A5004142371|US|Biomass Burial|9||jianheng-zha
 Abdulaziz A. Alturki|https://openalex.org/A5002659889|SA|Mineralization|9||abdulaziz-a-alturki-a5002659
 Elyas M. Moghaddam|https://openalex.org/A5046444386|NL|BECCS|9||elyas-m-moghaddam-a5046444
 Gábor Karacs|https://openalex.org/A5007663471|HU|DAC|9||gabor-karacs-a5007663
-Candelaria Bergero|https://openalex.org/A5081360883|US|Cross-cutting CDR|8|confirmed|candelaria-bergero-a5081360
+Candelaria Bergero|https://openalex.org/A5081360883|US|CDR in general|8|confirmed|candelaria-bergero-a5081360
 Maxwell Pisciotta|https://openalex.org/A5082529161|US|DAC|8|confirmed|maxwell-pisciotta-a5082529
-Ruben Prütz|https://openalex.org/A5011946431|DE|Cross-cutting CDR|8|confirmed|ruben-prutz-a5011946
+Ruben Prütz|https://openalex.org/A5011946431|DE|CDR in general|8|confirmed|ruben-prutz-a5011946
 Wanxuan Yao|https://openalex.org/A5069543157|DE|Ocean CDR|8|confirmed|wanxuan-yao-a5069543
 Gabriella D. Kitch|https://openalex.org/A5080740723|US|Ocean CDR|8|confirmed|gabriella-d-kitch-a5080740
 Charly A. Moras|https://openalex.org/A5020057789|DE|Ocean CDR|8|confirmed|charly-a-moras-a5020057
 Ingrid Smet|https://openalex.org/A5101641069|DE|Enhanced Weathering|8|verified|ingrid-smet-a5101641
-Marcus J. Thomson|https://openalex.org/A5014030318|US|Cross-cutting CDR|8|confirmed|marcus-j-thomson-a5014030
+Marcus J. Thomson|https://openalex.org/A5014030318|US|CDR in general|8|confirmed|marcus-j-thomson-a5014030
 Mirko Engelpracht|https://openalex.org/A5026220642|DE|DAC|8|incomplete|mirko-engelpracht-a5026220
 Dominik Maierhofer|https://openalex.org/A5060003489|AT|Biomass Burial|8|confirmed|dominik-maierhofer-a5060003
 Alexa Grimm|https://openalex.org/A5103982113|NL|DAC|8|estimated|alexa-grimm-a5103982
@@ -1062,7 +1062,7 @@ Tim Schork|https://openalex.org/A5089885003|AU|Ocean CDR|8||tim-schork-a5089885
 Gábor Németh|https://openalex.org/A5103107926|HU|Biomass Burial|8||gabor-nemeth-a5103107
 Olga Beatrice Carcassi|https://openalex.org/A5020135934|US|Biomass Burial|8||olga-beatrice-carcassi-a5020135
 B. Cansu Acarturk|https://openalex.org/A5089906892|US|Biochar|8||b-cansu-acarturk-a5089906
-Carter M. Powis|https://openalex.org/A5038337213|GB|Cross-cutting CDR|7|confirmed|carter-m-powis-a5038337
+Carter M. Powis|https://openalex.org/A5038337213|GB|CDR in general|7|confirmed|carter-m-powis-a5038337
 Allegra Mayer|https://openalex.org/A5032848937|US|Biochar|7|confirmed|allegra-mayer-a5032848
 Francesco Pietro Campo|https://openalex.org/A5047434192|IT|Ocean CDR|7|confirmed|francesco-pietro-campo-a5047434
 Steven Bustillos|https://openalex.org/A5078750143|US|Ocean CDR|7|confirmed|steven-bustillos-a5078750
@@ -1101,13 +1101,13 @@ Selma Menabit|https://openalex.org/A5028598534|RO|Biomass Burial|7||selma-menabi
 Maximilian Schulte|https://openalex.org/A5053884258|NL|Biomass Burial|7||maximilian-schulte-a5053884
 Sophie Claude|https://openalex.org/A5074749385|FR|Biomass Burial|7||sophie-claude-a5074749
 Maridee Weber|https://openalex.org/A5034531313|US|Biochar|6|confirmed|maridee-weber-a5034531
-Seth Monteith|https://openalex.org/A5058173971|US|Cross-cutting CDR|6|confirmed|seth-monteith-a5058173
+Seth Monteith|https://openalex.org/A5058173971|US|CDR in general|6|confirmed|seth-monteith-a5058173
 Hannah Goldstein|https://openalex.org/A5078253262|US|BECCS|6|estimated|hannah-goldstein-a5078253
 Manon Berger|https://openalex.org/A5040534954|CH|Ocean CDR|6|confirmed|manon-berger-a5040534
 Zeynep Clulow|https://openalex.org/A5091372787|GB|DAC|6|confirmed|zeynep-clulow-a5091372
 Kalu Davies|https://openalex.org/A5004833189|AU|Enhanced Weathering|6|confirmed|kalu-davies-a5004833
 Katrin Sievert|https://openalex.org/A5094051316|CH|DAC|6|confirmed|katrin-sievert-a5094051
-Solène Chiquier|https://openalex.org/A5024511345|US|Cross-cutting CDR|6|confirmed|solene-chiquier-a5024511
+Solène Chiquier|https://openalex.org/A5024511345|US|CDR in general|6|confirmed|solene-chiquier-a5024511
 Vincent Dufour‐Décieux|https://openalex.org/A5012073088|CH|DAC|6|confirmed|vincent-dufourdecieux-a5012073
 Mohammad Sadr|https://openalex.org/A5038945227|DE|BECCS|6|confirmed|mohammad-sadr-a5038945
 Reinaldy Poetra|https://openalex.org/A5051333088|DE|Enhanced Weathering|6|incomplete|reinaldy-poetra-a5051333
@@ -1115,7 +1115,7 @@ Pim Vercoulen|https://openalex.org/A5031214393|GB|Enhanced Weathering|6|confirme
 Niels Suitner|https://openalex.org/A5035414216|DE|Ocean CDR|6|confirmed|niels-suitner-a5035414
 Patrik Postweiler|https://openalex.org/A5056523125|DE|DAC|6|incomplete|patrik-postweiler-a5056523
 Daniel Rezo|https://openalex.org/A5093964772|DE|DAC|6|incomplete|daniel-rezo-a5093964
-Anne Merfort|https://openalex.org/A5022363496|DE|Cross-cutting CDR|6|incomplete|anne-merfort-a5022363
+Anne Merfort|https://openalex.org/A5022363496|DE|CDR in general|6|incomplete|anne-merfort-a5022363
 Selene Varliero|https://openalex.org/A5063753462|IT|Ocean CDR|6|confirmed|selene-varliero-a5063753
 Lukas Marx|https://openalex.org/A5002822093|US|Ocean CDR|6|confirmed|lukas-marx-a5002822
 Laura Picard|https://openalex.org/A5032389449|FR|Biomass Burial|6|estimated|laura-picard-a5032389
@@ -1139,10 +1139,10 @@ Greg Cooney|https://openalex.org/A5110104706|US|BECCS|6||greg-cooney-a5110104
 Zoltán Kocsis|https://openalex.org/A5069473057|HU|Biomass Burial|6||zoltan-kocsis-a5069473
 Tamás Mertl|https://openalex.org/A5065060221|HU|Biomass Burial|6||tamas-mertl-a5065060
 Avishek Goel|https://openalex.org/A5019326177|FI|BECCS|6||avishek-goel-a5019326
-Matthias Poralla|https://openalex.org/A5077202313||Cross-cutting CDR|5|confirmed|matthias-poralla-a5077202
-Friedemann Gruner|https://openalex.org/A5075025922|DE|Cross-cutting CDR|5|estimated|friedemann-gruner-a5075025
+Matthias Poralla|https://openalex.org/A5077202313||CDR in general|5|confirmed|matthias-poralla-a5077202
+Friedemann Gruner|https://openalex.org/A5075025922|DE|CDR in general|5|estimated|friedemann-gruner-a5075025
 Serena De Marco|https://openalex.org/A5004353137|IT|Ocean CDR|5|confirmed|serena-de-marco-a5004353
-Juanita von Rothkirch|https://openalex.org/A5030232788|CH|Cross-cutting CDR|5|confirmed|juanita-von-rothkirch-a5030232
+Juanita von Rothkirch|https://openalex.org/A5030232788|CH|CDR in general|5|confirmed|juanita-von-rothkirch-a5030232
 Daniel Dores|https://openalex.org/A5039332931|US|Enhanced Weathering|5|incomplete|daniel-dores-a5039332
 Sophie Chlela|https://openalex.org/A5010115224|FR|BECCS|5|estimated|sophie-chlela-a5010115
 Gunter Flipkens|https://openalex.org/A5082394090|BE|Ocean CDR|5|confirmed|gunter-flipkens-a5082394
@@ -1184,15 +1184,15 @@ Fabian Mayer|https://openalex.org/A5007814782|CH|Mineralization|5||fabian-mayer-
 Shane R. O'Neill|https://openalex.org/A5018182390|US|Biomass Burial|5||shane-r-oneill-a5018182
 Yasmine Dominique Priore|https://openalex.org/A5032735297|CH|Biomass Burial|5||yasmine-dominique-priore-a5032735
 Matthew A. Jungclaus|https://openalex.org/A5095109353|US|Biochar|5||matthew-a-jungclaus-a5095109
-Harry Smith|https://openalex.org/A5074711666|GB|Cross-cutting CDR|4|confirmed|harry-smith-a5074711
+Harry Smith|https://openalex.org/A5074711666|GB|CDR in general|4|confirmed|harry-smith-a5074711
 Philipp Swoboda|https://openalex.org/A5038674571|DE|Enhanced Weathering|4|incomplete|philipp-swoboda-a5038674
 Carl Lim|https://openalex.org/A5015184015|BE|Ocean CDR|4|confirmed|carl-lim-a5015184
-Ronja Wollnik|https://openalex.org/A5098773807|DE|Cross-cutting CDR|4|confirmed|ronja-wollnik-a5098773
+Ronja Wollnik|https://openalex.org/A5098773807|DE|CDR in general|4|confirmed|ronja-wollnik-a5098773
 Alexandra J. Ringsby|https://openalex.org/A5082283263|US|Biochar|4|confirmed|alexandra-j-ringsby-a5082283
 Johannes Meyer zu Drewer|https://openalex.org/A5089195581|CH|Enhanced Weathering|4|confirmed|johannes-meyer-zu-drewer-a5089195
 Gonzalo Fuenzalida-Meriz|https://openalex.org/A5095372257|US|Enhanced Weathering|4|confirmed|gonzalo-fuenzalida-meriz-a5095372
 Yuxuan Chen|https://openalex.org/A5100342253|US|Mineralization|4|verified|yuxuan-chen-a5100342
-Johannes Bednar|https://openalex.org/A5005030667|AT|Cross-cutting CDR|4|confirmed|johannes-bednar-a5005030
+Johannes Bednar|https://openalex.org/A5005030667|AT|CDR in general|4|confirmed|johannes-bednar-a5005030
 Heath Hasemer|https://openalex.org/A5080400248|AU|Enhanced Weathering|4|confirmed|heath-hasemer-a5080400
 Laura Marín-Samper|https://openalex.org/A5013241791|ES|Ocean CDR|4|confirmed|laura-marin-samper-a5013241
 Arash Ostovar|https://openalex.org/A5019334746|IR|DAC|4|confirmed|arash-ostovar-a5019334
@@ -1220,7 +1220,7 @@ Tiia Luostarinen|https://openalex.org/A5042465498|FI|Biomass Burial|4||tiia-luos
 Satoshi Kita|https://openalex.org/A5100999812|JP|Biomass Burial|4||satoshi-kita-a5100999
 Ei Ei Khine|https://openalex.org/A5049594226|MM|DAC|4||ei-ei-khine-a5049594
 Rennielyn Rupert|https://openalex.org/A5005661459|MY|Ocean CDR|4||rennielyn-rupert-a5005661
-Quirina Rodriguez Mendez|https://openalex.org/A5092806873|DE|Cross-cutting CDR|3|confirmed|quirina-rodriguez-mendez-a5092806
+Quirina Rodriguez Mendez|https://openalex.org/A5092806873|DE|CDR in general|3|confirmed|quirina-rodriguez-mendez-a5092806
 Vittoria Bolongaro|https://openalex.org/A5092617373|CH|DAC|3|confirmed|vittoria-bolongaro-a5092617
 Silvan Aeschlimann|https://openalex.org/A5069235071|PK|Ocean CDR|3|incomplete|silvan-aeschlimann-a5069235
 Karan Titus|https://openalex.org/A5038428291|NZ|BECCS|3|confirmed|karan-titus-a5038428
@@ -1257,7 +1257,7 @@ Nick Reynard|https://openalex.org/A5157821012|GB|Biomass Burial|3||nick-reynard-
 Molly A. Crotteau|https://openalex.org/A5065709222|US|Biomass Burial|3||molly-a-crotteau-a5065709
 Ryoto Matsumoto|https://openalex.org/A5053993437|JP|Biomass Burial|3||ryoto-matsumoto-a5053993
 Gábor Kis-Kovács|https://openalex.org/A5075704245|HU|Biomass Burial|3||gabor-kis-kovacs-a5075704
-Romain Presty|https://openalex.org/A5099038808|FR|Cross-cutting CDR|2|confirmed|romain-presty-a5099038
+Romain Presty|https://openalex.org/A5099038808|FR|CDR in general|2|confirmed|romain-presty-a5099038
 Tzara Bierowiec|https://openalex.org/A5022537045|GB|Enhanced Weathering|2|estimated|tzara-bierowiec-a5022537
 Anna A. Stoeckel|https://openalex.org/A5120424771|DE|Enhanced Weathering|2|confirmed|anna-a-stoeckel-a5120424
 Susanne E. Hamburger|https://openalex.org/A5116618283|DE|Enhanced Weathering|2|confirmed|susanne-e-hamburger-a5116618
@@ -1325,7 +1325,7 @@ Ana Maria Martinez|https://openalex.org/A5038092356|US|Biomass Burial|1||ana-mar
 Sarah Delmenico|https://openalex.org/A5114437916|CH|Biomass Burial|1||sarah-delmenico-a5114437
 Pietro Minotti|https://openalex.org/A5004390552|CH|Biomass Burial|1||pietro-minotti-a5004390
 Brooklyn Lash|https://openalex.org/A5098945717|US|Biochar|1||brooklyn-lash-a5098945
-Frances M. Wang|https://openalex.org/A5001180618|GB|Cross-cutting CDR|0|confirmed|frances-m-wang-a5001180
+Frances M. Wang|https://openalex.org/A5001180618|GB|CDR in general|0|confirmed|frances-m-wang-a5001180
 Donata Chiari|https://openalex.org/A5127581726|IT|BECCS|0|estimated|donata-chiari-a5127581
 Onno Cramer|https://openalex.org/A5107153151||BECCS|0|estimated|onno-cramer-a5107153
 Gabriel Steffen|https://openalex.org/A5124337956||BECCS|0|estimated|gabriel-steffen-a5124337

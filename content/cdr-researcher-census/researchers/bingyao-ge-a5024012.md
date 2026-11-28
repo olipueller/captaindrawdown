@@ -1,7 +1,7 @@
 ---
 title: "Bingyao Ge"
 description: "Bingyao Ge, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 163 by activity, 34 by citations). 10 publications, h-index 9, 709 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/bingyao-ge-a5024012/"
 layout: "researcher"
 pathway: "DAC"

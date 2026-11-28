@@ -39,7 +39,7 @@ A work gets one to three pathways. A work on two pathways counts for both.
 | Mineralisation | Carbonation of rock, tailings, slag or concrete outside the soil, as part of a removal process |
 | Ocean CDR | Alkalinity enhancement, coastal weathering, electrochemistry, fertilisation, macroalgae sinking |
 | Biomass burial | Biomass or bio-oil stored without burning |
-| Cross-cutting | Removal across methods: portfolios, policy, verification, markets, perception |
+| CDR in general | Removal across methods: comparisons, portfolios, policy, markets, verification, perception |
 
 Soil carbon through management and forests, peatland and blue carbon are classified but not published as pathways.
 
@@ -82,7 +82,7 @@ I divide the count of the running year by the mean share (79.5 %); the smallest 
 | Enhanced weathering | 164 | 166 | −1.2 % | yes |
 | Mineralisation | 111 | 107 | +4.1 % | yes |
 | Biomass burial | 26 | 26 | +1.1 % | no |
-| Cross-cutting | 198 | 219 | −9.7 % | no |
+| CDR in general | 198 | 219 | −9.7 % | no |
 
 Over all pathways the same test for the years before: 2023 projected 1,144, held 1,008 (+13.5 %, from 1 earlier year); 2024 projected 1,522, held 1,452 (+4.8 %, from 2 earlier years).
 

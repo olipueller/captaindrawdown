@@ -1,7 +1,7 @@
 ---
 title: "Sophie Chlela"
 description: "Sophie Chlela, Centre de Mathématiques Appliquées - CMA, France. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 7 by activity, 682 by citations; Europe rank 5 by activity, 325 by citations). 25 publications, h-index 5, 53 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/sophie-chlela-a5010115/"
 layout: "researcher"
 pathway: "BECCS"
@@ -41,20 +41,20 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-12 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 9, Cross-cutting CDR 3, DAC 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+12 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 9, CDR in general 3, DAC 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Land–energy nexus to assess the contribution of carbon dioxide removal in net-zero emission pathways](https://openalex.org/W7165203742)<br><small>with [Nicklas Forsell](/cdr-researcher-census/researchers/nicklas-forsell-a5027318/), [Sandrine Selosse](/cdr-researcher-census/researchers/sandrine-selosse-a5067314/)</small> | BECCS; DAC | 0 |
 | 2025 | [The co-benefits of integrating carbon dioxide removal in the energy system: A review from the prism of natural climate solutions](https://doi.org/10.1016/j.scitotenv.2025.179271)<br><small>The Science of The Total Environment · with [Sandrine Selosse](/cdr-researcher-census/researchers/sandrine-selosse-a5067314/)</small> | BECCS | 13 |
-| 2025 | [Life Cycle Assessment and System Integration of Carbon Dioxide Removal: Addressing Challenges in Environmental Evaluation and Model Representation](https://doi.org/10.1007/s40518-025-00271-y)<br><small>Current Sustainable/Renewable Energy Reports · with [Sandrine Selosse](/cdr-researcher-census/researchers/sandrine-selosse-a5067314/)</small> | Cross-cutting CDR | 13 |
-| 2025 | [Balancing between carbon dioxide removal options: what are the lessons learned from techno-economic modelling?](https://hal.science/hal-05453344)<br><small>SPIRE - Sciences Po Institutional REpository · with [Sandrine Selosse](/cdr-researcher-census/researchers/sandrine-selosse-a5067314/)</small> | Cross-cutting CDR | 0 |
+| 2025 | [Life Cycle Assessment and System Integration of Carbon Dioxide Removal: Addressing Challenges in Environmental Evaluation and Model Representation](https://doi.org/10.1007/s40518-025-00271-y)<br><small>Current Sustainable/Renewable Energy Reports · with [Sandrine Selosse](/cdr-researcher-census/researchers/sandrine-selosse-a5067314/)</small> | CDR in general | 13 |
+| 2025 | [Balancing between carbon dioxide removal options: what are the lessons learned from techno-economic modelling?](https://hal.science/hal-05453344)<br><small>SPIRE - Sciences Po Institutional REpository · with [Sandrine Selosse](/cdr-researcher-census/researchers/sandrine-selosse-a5067314/)</small> | CDR in general | 0 |
 | 2024 | [Water use in a sustainable net zero energy system: what are the implications of employing bioenergy with carbon capture and storage?](https://doi.org/10.54337/ijsepm.8159)<br><small>International Journal of Sustainable Energy Planning and Management · with [Sandrine Selosse](/cdr-researcher-census/researchers/sandrine-selosse-a5067314/)</small> | BECCS | 10 |
 | 2024 | [Integrated modeling of the global energy system for pathways with carbon dioxide removal](https://openalex.org/W7152035442) | BECCS; DAC | 2 |
 | 2024 | [From Theory to Practice: Modeling Biomass Supply and Carbon Dioxide Removal for Climate Goals](https://hal.science/hal-04863144)<br><small>SPIRE - Sciences Po Institutional REpository · with [Sandrine Selosse](/cdr-researcher-census/researchers/sandrine-selosse-a5067314/)</small> | BECCS | 0 |
 | 2024 | [Climate actions effects on ressource sustainability in a carbon constrained world](https://hal.science/hal-04863274)<br><small>SPIRE - Sciences Po Institutional REpository · with [Sandrine Selosse](/cdr-researcher-census/researchers/sandrine-selosse-a5067314/)</small> | BECCS | 0 |
 | 2023 | [Carbon Dioxide Removal in SDGs and Nationally Determined Contributions](https://doi.org/10.1007/978-3-030-91261-1_100-1)<br><small>Implementing the UN sustainable development goals - regional perspectives · with [Sandrine Selosse](/cdr-researcher-census/researchers/sandrine-selosse-a5067314/)</small> | BECCS | 3 |
-| 2023 | [Carbon Dioxide Removal in SDGs and Nationally Determined Contributions](https://doi.org/10.1007/978-3-031-17461-2_100)<br><small>Implementing the UN sustainable development goals - regional perspectives · with [Sandrine Selosse](/cdr-researcher-census/researchers/sandrine-selosse-a5067314/)</small> | Cross-cutting CDR | 2 |
+| 2023 | [Carbon Dioxide Removal in SDGs and Nationally Determined Contributions](https://doi.org/10.1007/978-3-031-17461-2_100)<br><small>Implementing the UN sustainable development goals - regional perspectives · with [Sandrine Selosse](/cdr-researcher-census/researchers/sandrine-selosse-a5067314/)</small> | CDR in general | 2 |
 | 2022 | [Biomass from the carbon dioxide removal and carbon neutrality perspective: a long term assessment using TIAM-FR](https://hal.science/hal-03934511)<br><small>HAL (Le Centre pour la Communication Scientifique Directe) (preprint) · with [Sandrine Selosse](/cdr-researcher-census/researchers/sandrine-selosse-a5067314/)</small> | BECCS | 0 |
 | 2022 | [Techno-economic assessment of bio-based Carbon Dioxide Removal using TIAM-FR](https://hal.science/hal-03934516)<br><small>HAL (Le Centre pour la Communication Scientifique Directe) (preprint) · with [Sandrine Selosse](/cdr-researcher-census/researchers/sandrine-selosse-a5067314/)</small> | BECCS | 0 |
 

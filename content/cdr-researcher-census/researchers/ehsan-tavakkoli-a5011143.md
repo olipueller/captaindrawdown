@@ -1,7 +1,7 @@
 ---
 title: "Ehsan Tavakkoli"
 description: "Ehsan Tavakkoli, The University of Adelaide, Australia. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 202 by activity, 67 by citations). 101 publications, h-index 34, 5,322 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/ehsan-tavakkoli-a5011143/"
 layout: "researcher"
 pathway: "Biochar"

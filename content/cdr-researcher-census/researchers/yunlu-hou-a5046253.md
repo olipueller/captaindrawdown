@@ -1,7 +1,7 @@
 ---
 title: "Yunlu Hou"
 description: "Yunlu Hou, Institute of Rock and Soil Mechanics, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 64 by activity, 220 by citations). 23 publications, h-index 11, 361 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/yunlu-hou-a5046253/"
 layout: "researcher"
 pathway: "Mineralization"

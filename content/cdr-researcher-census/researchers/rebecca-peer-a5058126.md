@@ -1,7 +1,7 @@
 ---
 title: "Rebecca Peer"
 description: "Rebecca Peer, University of Canterbury, New Zealand. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 21 by activity, 706 by citations). 92 publications, h-index 16, 914 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/rebecca-peer-a5058126/"
 layout: "researcher"
 pathway: "BECCS"

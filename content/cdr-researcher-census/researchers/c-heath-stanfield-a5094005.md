@@ -1,7 +1,7 @@
 ---
 title: "C. Heath Stanfield"
 description: "C. Heath Stanfield, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 50 by activity, 293 by citations). 29 publications, h-index 8, 160 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/c-heath-stanfield-a5094005/"
 layout: "researcher"
 pathway: "Mineralization"

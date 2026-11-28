@@ -1,7 +1,7 @@
 ---
 title: "Thomas Wernberg"
 description: "Thomas Wernberg, University of Western Australia, Australia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 232 by activity, 36 by citations). 345 publications, h-index 92, 42,080 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/thomas-wernberg-a5026692/"
 layout: "researcher"
 pathway: "Ocean CDR"

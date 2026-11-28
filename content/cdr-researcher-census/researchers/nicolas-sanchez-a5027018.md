@@ -1,7 +1,7 @@
 ---
 title: "Nicolás Sánchez"
 description: "Nicolás Sánchez, Norwegian University of Science and Technology, Norway. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 70 by activity, 125 by citations; Europe rank 36 by activity, 49 by citations). 22 publications, h-index 11, 504 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/nicolas-sanchez-a5027018/"
 layout: "researcher"
 pathway: "Ocean CDR"

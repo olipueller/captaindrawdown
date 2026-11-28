@@ -1,7 +1,7 @@
 ---
 title: "Niklas Hartmann"
 description: "Niklas Hartmann, Offenburg University of Applied Sciences, Germany. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 85 by activity, 2210 by citations; Europe rank 34 by activity, 440 by citations). 71 publications, h-index 11, 967 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/niklas-hartmann-a5005409/"
 layout: "researcher"
 pathway: "Biochar"
@@ -41,15 +41,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 5, Cross-cutting CDR 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 5, CDR in general 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Energy system planning under variable solar and wind conditions: Pyrolysis as a key to system robustness through flexibility and negative emissions](https://doi.org/10.1016/j.esr.2026.102121)<br><small>Energy Strategy Reviews · with [Anna Sandhaas](/cdr-researcher-census/researchers/anna-sandhaas-a5067217/)</small> | Biochar | 5 |
-| 2026 | [Impulse für eine Forschungsagenda zu Negativemissionstechnologien in der Energiesystemanalyse](https://openalex.org/W7156079099)<br><small>with Anna Flora Schade, [Anna Sandhaas](/cdr-researcher-census/researchers/anna-sandhaas-a5067217/), Anne-Marie Thomas, Bernd Hirschl, Carsten Wedler, [Christiane Hennig](/cdr-researcher-census/researchers/christiane-hennig-a5045674/) and 15 more</small> | Cross-cutting CDR | 0 |
-| 2026 | [Impulse für eine Forschungsagenda zu Negativemissionstechnologien in der Energiesystemanalyse](https://openalex.org/W7156246662)<br><small>with Anna Flora Schade, [Anna Sandhaas](/cdr-researcher-census/researchers/anna-sandhaas-a5067217/), Anne-Marie Thomas, Bernd Hirschl, Carsten Wedler, [Christiane Hennig](/cdr-researcher-census/researchers/christiane-hennig-a5045674/) and 15 more</small> | Cross-cutting CDR | 0 |
+| 2026 | [Impulse für eine Forschungsagenda zu Negativemissionstechnologien in der Energiesystemanalyse](https://openalex.org/W7156079099)<br><small>with Anna Flora Schade, [Anna Sandhaas](/cdr-researcher-census/researchers/anna-sandhaas-a5067217/), Anne-Marie Thomas, Bernd Hirschl, Carsten Wedler, [Christiane Hennig](/cdr-researcher-census/researchers/christiane-hennig-a5045674/) and 15 more</small> | CDR in general | 0 |
+| 2026 | [Impulse für eine Forschungsagenda zu Negativemissionstechnologien in der Energiesystemanalyse](https://openalex.org/W7156246662)<br><small>with Anna Flora Schade, [Anna Sandhaas](/cdr-researcher-census/researchers/anna-sandhaas-a5067217/), Anne-Marie Thomas, Bernd Hirschl, Carsten Wedler, [Christiane Hennig](/cdr-researcher-census/researchers/christiane-hennig-a5045674/) and 15 more</small> | CDR in general | 0 |
 | 2026 | [Pyrolysis as a Flexibility Option in Net-Zero Electricity Systems under Techno-Economic Uncertainty](https://openalex.org/W7167978203)<br><small>with [Anna Sandhaas](/cdr-researcher-census/researchers/anna-sandhaas-a5067217/), Meritxell Domènech Monfort</small> | Biochar | 0 |
-| 2026 | [Impulse für eine Forschungsagenda zu Negativemissionstechnologien in der Energiesystemanalyse](https://openalex.org/W7239280618)<br><small>with Anna Flora Schade, [Anna Sandhaas](/cdr-researcher-census/researchers/anna-sandhaas-a5067217/), Anne-Marie Thomas, Bernd Hirschl, Carsten Wedler, [Christiane Hennig](/cdr-researcher-census/researchers/christiane-hennig-a5045674/) and 15 more</small> | Cross-cutting CDR | 0 |
+| 2026 | [Impulse für eine Forschungsagenda zu Negativemissionstechnologien in der Energiesystemanalyse](https://openalex.org/W7239280618)<br><small>with Anna Flora Schade, [Anna Sandhaas](/cdr-researcher-census/researchers/anna-sandhaas-a5067217/), Anne-Marie Thomas, Bernd Hirschl, Carsten Wedler, [Christiane Hennig](/cdr-researcher-census/researchers/christiane-hennig-a5045674/) and 15 more</small> | CDR in general | 0 |
 | 2025 | [Pyrolysis as a strategic element in energy system transformation to achieve net zero emissions](https://doi.org/10.1016/j.ecmx.2025.100970)<br><small>Energy Conversion and Management X · with [Anna Sandhaas](/cdr-researcher-census/researchers/anna-sandhaas-a5067217/)</small> | Biochar | 13 |
 | 2025 | [Energy system transformations toward zero emissions: A focus on pyrolysis](https://openalex.org/W4410067479)<br><small>with [Anna Sandhaas](/cdr-researcher-census/researchers/anna-sandhaas-a5067217/), Christoph Pönisch, Daniel Kray, Elmar Zozmann, Meritxell Domènech Monfort</small> | Biochar | 6 |
 | 2023 | [The Role of Pyrolysis as a Negative Emission Technology in Future Energy Systems](https://openalex.org/W4387758373)<br><small>preprint · with [Anna Sandhaas](/cdr-researcher-census/researchers/anna-sandhaas-a5067217/), Christoph Pönisch, Daniel Kray, Elmar Zozmann, Meritxell Domènech Monfort</small> | Biochar | 0 |

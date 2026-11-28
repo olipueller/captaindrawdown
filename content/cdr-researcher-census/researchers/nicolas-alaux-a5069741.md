@@ -1,7 +1,7 @@
 ---
 title: "Nicolas Alaux"
 description: "Nicolas Alaux, Graz University of Technology, Austria. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 15 by activity, 197 by citations; Europe rank 6 by activity, 79 by citations). 51 publications, h-index 12, 500 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/nicolas-alaux-a5069741/"
 layout: "researcher"
 pathway: "Biomass Burial"
@@ -44,13 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biomass Burial 2, Mineralization 1, Biochar 1, Cross-cutting CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biomass Burial 2, Mineralization 1, Biochar 1, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Biogenic carbon dioxide storage and mineral carbonation uptake in EU buildings](https://openalex.org/W7160542110)<br><small>with [Dominik Maierhofer](/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/), [Alessio Mastrucci](/cdr-researcher-census/researchers/alessio-mastrucci-a5090387/), [Alexander Passer](/cdr-researcher-census/researchers/alexander-passer-a5070763/), [Delphine Ramon](/cdr-researcher-census/researchers/delphine-ramon-a5081892/), [J. Zhong](/cdr-researcher-census/researchers/j-zhong-a5109044/), [Judit Kockat](/cdr-researcher-census/researchers/judit-kockat-a5000041/) and 5 more</small> | Biomass Burial; Mineralization | 2 |
 | 2026 | [Carbon storage and mitigation potential of structural wood and biochar-based concrete in global urban building scenarios](https://openalex.org/W7168414996)<br><small>with [Alessio Mastrucci](/cdr-researcher-census/researchers/alessio-mastrucci-a5090387/), Bas van Ruijven, Di Sheng, [Dominik Maierhofer](/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/), [Felix Creutzig](/cdr-researcher-census/researchers/felix-creutzig-a5078552/), Florian Maczek and 4 more</small> | Biochar; Biomass Burial | 0 |
-| 2025 | [Carbon Dioxide Storage and Removal in EU Buildings](https://doi.org/10.2139/ssrn.5390549)<br><small>SSRN Electronic Journal (preprint) · with [Dominik Maierhofer](/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/), [Alessio Mastrucci](/cdr-researcher-census/researchers/alessio-mastrucci-a5090387/), [Alexander Passer](/cdr-researcher-census/researchers/alexander-passer-a5070763/), [Delphine Ramon](/cdr-researcher-census/researchers/delphine-ramon-a5081892/), [Judit Kockat](/cdr-researcher-census/researchers/judit-kockat-a5000041/), [Karen Allacker](/cdr-researcher-census/researchers/karen-allacker-a5076772/) and 5 more</small> | Cross-cutting CDR | 1 |
+| 2025 | [Carbon Dioxide Storage and Removal in EU Buildings](https://doi.org/10.2139/ssrn.5390549)<br><small>SSRN Electronic Journal (preprint) · with [Dominik Maierhofer](/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/), [Alessio Mastrucci](/cdr-researcher-census/researchers/alessio-mastrucci-a5090387/), [Alexander Passer](/cdr-researcher-census/researchers/alexander-passer-a5070763/), [Delphine Ramon](/cdr-researcher-census/researchers/delphine-ramon-a5081892/), [Judit Kockat](/cdr-researcher-census/researchers/judit-kockat-a5000041/), [Karen Allacker](/cdr-researcher-census/researchers/karen-allacker-a5076772/) and 5 more</small> | CDR in general | 1 |
 
 ---
 

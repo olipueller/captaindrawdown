@@ -1,7 +1,7 @@
 ---
 title: "Jessica Hamilton"
 description: "Jessica Hamilton, Australian Nuclear Science and Technology Organisation, Australia. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 31 by activity, 157 by citations). 70 publications, h-index 17, 1,064 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/jessica-hamilton-a5017012/"
 layout: "researcher"
 pathway: "Mineralization"

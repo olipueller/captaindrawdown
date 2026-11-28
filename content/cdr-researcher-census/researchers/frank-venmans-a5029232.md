@@ -1,10 +1,10 @@
 ---
 title: "Frank Venmans"
-description: "Frank Venmans, London School of Economics and Political Science, United Kingdom. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 89 by activity, 784 by citations). 107 publications, h-index 19, 2,271 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+description: "Frank Venmans, London School of Economics and Political Science, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 89 by activity, 784 by citations). 107 publications, h-index 19, 2,271 citations (OpenAlex, all fields)."
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/frank-venmans-a5029232/"
 layout: "researcher"
-pathway: "Cross-cutting CDR"
+pathway: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
@@ -29,8 +29,8 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>London School of Economics and Political Science</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 89 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 784 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 89 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 784 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>19</td></tr>
   <tr><th>Citations</th><td>2,271</td></tr>
@@ -44,15 +44,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Cross-cutting CDR 5. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 5. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [The Carbon at Risk measure to manage carbon removal risk and guide effective portfolio construction](https://openalex.org/W7223516485)<br><small>with Lee Bali, Delia Meth-Cohn, Frederic Olbert, Gabrielle Walker, Oleksandr Kit, Paul Young and 2 more</small> | Cross-cutting CDR | 0 |
-| 2025 | [Temporary carbon dioxide removals to offset methane emissions](https://doi.org/10.1038/s41558-025-02487-8)<br><small>Nature Climate Change · with [Wilfried Rickels](/cdr-researcher-census/researchers/wilfried-rickels-a5020112/), [Ben Groom](/cdr-researcher-census/researchers/ben-groom-a5005991/)</small> | Cross-cutting CDR | 12 |
-| 2025 | [The Social Value of Temporary Carbon Removals and Delayed Emissions](https://openalex.org/W4408228829)<br><small>with [Ben Groom](/cdr-researcher-census/researchers/ben-groom-a5005991/)</small> | Cross-cutting CDR | 6 |
-| 2025 | [Reducing the large short-lived impact of methane emissions with temporary carbon removals](https://openalex.org/W4417031691)<br><small>with [Ben Groom](/cdr-researcher-census/researchers/ben-groom-a5005991/), [Wilfried Rickels](/cdr-researcher-census/researchers/wilfried-rickels-a5020112/)</small> | Cross-cutting CDR | 0 |
-| 2024 | [The Social Value of Temporary Carbon Removals and Delayed Emissions](https://openalex.org/W4400871078)<br><small>with [Ben Groom](/cdr-researcher-census/researchers/ben-groom-a5005991/)</small> | Cross-cutting CDR | 1 |
+| 2026 | [The Carbon at Risk measure to manage carbon removal risk and guide effective portfolio construction](https://openalex.org/W7223516485)<br><small>with Lee Bali, Delia Meth-Cohn, Frederic Olbert, Gabrielle Walker, Oleksandr Kit, Paul Young and 2 more</small> | CDR in general | 0 |
+| 2025 | [Temporary carbon dioxide removals to offset methane emissions](https://doi.org/10.1038/s41558-025-02487-8)<br><small>Nature Climate Change · with [Wilfried Rickels](/cdr-researcher-census/researchers/wilfried-rickels-a5020112/), [Ben Groom](/cdr-researcher-census/researchers/ben-groom-a5005991/)</small> | CDR in general | 12 |
+| 2025 | [The Social Value of Temporary Carbon Removals and Delayed Emissions](https://openalex.org/W4408228829)<br><small>with [Ben Groom](/cdr-researcher-census/researchers/ben-groom-a5005991/)</small> | CDR in general | 6 |
+| 2025 | [Reducing the large short-lived impact of methane emissions with temporary carbon removals](https://openalex.org/W4417031691)<br><small>with [Ben Groom](/cdr-researcher-census/researchers/ben-groom-a5005991/), [Wilfried Rickels](/cdr-researcher-census/researchers/wilfried-rickels-a5020112/)</small> | CDR in general | 0 |
+| 2024 | [The Social Value of Temporary Carbon Removals and Delayed Emissions](https://openalex.org/W4400871078)<br><small>with [Ben Groom](/cdr-researcher-census/researchers/ben-groom-a5005991/)</small> | CDR in general | 1 |
 
 ---
 

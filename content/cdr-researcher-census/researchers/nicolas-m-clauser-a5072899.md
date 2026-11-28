@@ -1,7 +1,7 @@
 ---
 title: "Nicolás M. Clauser"
 description: "Nicolás M. Clauser, Consejo Nacional de Investigaciones Científicas y Técnicas, Argentina. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 199 by activity, 96 by citations). 50 publications, h-index 15, 1,009 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/nicolas-m-clauser-a5072899/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,14 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 3, Biomass Burial 1, Cross-cutting CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 3, Biomass Burial 1, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [A techno-economic assessment of carbon dioxide removal pathways via biochemical conversion of lignocellulose to biofuels and bioplastics](https://doi.org/10.1016/j.rser.2025.115714)<br><small>Renewable and Sustainable Energy Reviews · with [Corinne D. Scown](/cdr-researcher-census/researchers/corinne-d-scown-a5018132/), [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), [William Joe Sagues](/cdr-researcher-census/researchers/william-joe-sagues-a5008564/)</small> | BECCS; Biomass Burial | 16 |
 | 2025 | [Techno-Economic Assessment of Atmospheric Carbon Removal via Industrial Composting of Biomass Waste with CO2 Capture](https://openalex.org/W4410896502)<br><small>with [Ethan Woods](/cdr-researcher-census/researchers/ethan-woods-a5055067/), Jesse Daystar, [William Joe Sagues](/cdr-researcher-census/researchers/william-joe-sagues-a5008564/)</small> | BECCS | 4 |
 | 2024 | [Biomass composting with gaseous carbon dioxide capture](https://doi.org/10.1039/d3su00411b)<br><small>RSC Sustainability · with [Ethan Woods](/cdr-researcher-census/researchers/ethan-woods-a5055067/), Perry Berlin, Vanessa Rondón Berrio, Yaojing Qiu, [William Joe Sagues](/cdr-researcher-census/researchers/william-joe-sagues-a5008564/)</small> | BECCS | 8 |
-| 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/) and 74 more</small> | Cross-cutting CDR | 75 |
+| 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/) and 74 more</small> | CDR in general | 75 |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Andreas Neumann"
 description: "Andreas Neumann, Helmholtz-Zentrum Hereon, Germany. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 49 by activity, 138 by citations; Europe rank 24 by activity, 45 by citations). 4 publications, h-index 1, 4 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/andreas-neumann-a5119531/"
 layout: "researcher"
 pathway: "Biomass Burial"

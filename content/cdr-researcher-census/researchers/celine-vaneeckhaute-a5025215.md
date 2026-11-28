@@ -1,7 +1,7 @@
 ---
 title: "Céline Vaneeckhaute"
 description: "Céline Vaneeckhaute, Université Laval, Canada. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2359 by activity, 59 by citations). 143 publications, h-index 30, 4,042 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/celine-vaneeckhaute-a5025215/"
 layout: "researcher"
 pathway: "BECCS"

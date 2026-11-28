@@ -1,7 +1,7 @@
 ---
 title: "Daniel Valadão Silva"
 description: "Daniel Valadão Silva, Universidade Federal Rural do Semi-Árido, Brazil. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 59 by activity, 1779 by citations). 237 publications, h-index 24, 2,083 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/daniel-valadao-silva-a5018039/"
 layout: "researcher"
 pathway: "Biochar"

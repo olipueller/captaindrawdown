@@ -1,7 +1,7 @@
 ---
 title: "Leonard Jan Müller"
 description: "Leonard Jan Müller, RWTH Aachen University, Germany. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1352 by activity, 12 by citations; Europe rank 257 by activity, 4 by citations). 33 publications, h-index 11, 1,613 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/leonard-jan-muller-a5007621/"
 layout: "researcher"
 pathway: "Mineralization"

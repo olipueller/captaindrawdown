@@ -1,7 +1,7 @@
 ---
 title: "Aaron M. Martinez"
 description: "Aaron M. Martinez, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 10 by activity, 109 by citations). 25 publications, h-index 10, 319 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/"
 layout: "researcher"
 pathway: "Biomass Burial"

@@ -1,7 +1,7 @@
 ---
 title: "Ella Milliken"
 description: "Ella Milliken, Yale University, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 17 by activity, 361 by citations). 20 publications, h-index 3, 26 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/ella-milliken-a5117487/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

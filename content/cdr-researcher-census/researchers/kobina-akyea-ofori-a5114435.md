@@ -1,7 +1,7 @@
 ---
 title: "Kobina Akyea Ofori"
 description: "Kobina Akyea Ofori, Michigan Technological University, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 15 by activity, 517 by citations). 9 publications, h-index 4, 46 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/kobina-akyea-ofori-a5114435/"
 layout: "researcher"
 pathway: "Mineralization"

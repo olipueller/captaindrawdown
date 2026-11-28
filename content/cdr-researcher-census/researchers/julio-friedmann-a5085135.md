@@ -1,7 +1,7 @@
 ---
 title: "Julio Friedmann"
 description: "Julio Friedmann, Carbon Direct, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 377 by activity, 29 by citations). 35 publications, h-index 10, 611 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/julio-friedmann-a5085135/"
 layout: "researcher"
 pathway: "DAC"

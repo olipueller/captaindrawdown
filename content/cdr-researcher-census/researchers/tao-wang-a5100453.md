@@ -1,7 +1,7 @@
 ---
 title: "Tao Wang"
 description: "Tao Wang, Chinese Academy of Geological Sciences, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 41 by activity, 162 by citations). 206 publications, h-index 42, 6,188 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/tao-wang-a5100453/"
 layout: "researcher"
 pathway: "DAC"

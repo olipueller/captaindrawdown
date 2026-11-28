@@ -1,7 +1,7 @@
 ---
 title: "Haris Ishaq"
 description: "Haris Ishaq, University of Victoria, Canada. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 71 by activity, 657 by citations). 87 publications, h-index 31, 4,753 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/haris-ishaq-a5047835/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,13 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-12 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 11, Cross-cutting CDR 1, Ocean CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+12 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 11, CDR in general 1, Ocean CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Sustainable Process Systems Modeling of a Geothermal Powered Direct Air Capture and District Heating Concept](https://openalex.org/W7155213416) | DAC | 0 |
 | 2026 | [Process-level assessment of renewable hydrogen-fueled calcination for direct air capture decarbonization](https://openalex.org/W7172489572) | DAC | 0 |
-| 2025 | [Negative emission technologies: a way forward?](https://openalex.org/W4412039007)<br><small>with [Curran Crawford](/cdr-researcher-census/researchers/curran-crawford-a5010570/)</small> | Cross-cutting CDR | 23 |
+| 2025 | [Negative emission technologies: a way forward?](https://openalex.org/W4412039007)<br><small>with [Curran Crawford](/cdr-researcher-census/researchers/curran-crawford-a5010570/)</small> | CDR in general | 23 |
 | 2025 | [Electrochemical approaches for CO2 point source, direct air, and seawater capture: identifying opportunities and synergies](https://doi.org/10.1007/s11356-025-35890-x)<br><small>Environmental Science and Pollution Research · with Mehar U Nisa, [Curran Crawford](/cdr-researcher-census/researchers/curran-crawford-a5010570/)</small> | DAC; Ocean CDR | 11 |
 | 2025 | [Dynamic modeling and optimal control schemes for an offshore-wind powered direct air capture system with energy storage options](https://doi.org/10.1016/j.scitotenv.2025.179537)<br><small>The Science of The Total Environment · with Muhammad Faisal Shehzad, Curran Crawfrod</small> | DAC | 7 |
 | 2024 | [Scaling considerations and optimal control for an offshore wind powered direct air capture system](https://doi.org/10.1088/2515-7655/ad31ba)<br><small>Journal of Physics Energy · with Stefan Radic Webster, [Curran Crawford](/cdr-researcher-census/researchers/curran-crawford-a5010570/)</small> | DAC | 11 |

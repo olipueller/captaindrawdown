@@ -1,7 +1,7 @@
 ---
 title: "Kalina C. Grabb"
 description: "Kalina C. Grabb, Dalhousie University, Canada. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 36 by activity, 705 by citations). 41 publications, h-index 9, 461 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/kalina-c-grabb-a5071547/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 9, Cross-cutting CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 9, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -57,7 +57,7 @@ robots: "index, follow"
 | 2025 | [The importance of engagement with fisheries, aquaculture, and Indigenous communities in the planning and implementation of marine carbon dioxide removal (mCDR)](https://doi.org/10.1093/icesjms/fsaf198)<br><small>ICES Journal of Marine Science · with [Elizabeth B. Jewett](/cdr-researcher-census/researchers/elizabeth-b-jewett-a5060285/), [Gabriella D. Kitch](/cdr-researcher-census/researchers/gabriella-d-kitch-a5080740/), Helen Gurney‐Smith, [Helen S. Findlay](/cdr-researcher-census/researchers/helen-s-findlay-a5034359/), Ken Paul, Paul McElhany and 2 more</small> | Ocean CDR | 9 |
 | 2025 | [Early Career Recommendations for the Equitable Growth of a Marine Carbon Dioxide Removal Sector](https://doi.org/10.1029/2024cn000246)<br><small>Perspectives of Earth and Space Scientists · with [Gabriella D. Kitch](/cdr-researcher-census/researchers/gabriella-d-kitch-a5080740/), Amanda Kirkland, Andréa da Consolação de Oliveira Carvalho, Anirban Ghosh, Charles Izuma Addey, Falilu Olaiwola Adekunbi and 17 more</small> | Ocean CDR | 5 |
 | 2025 | [MARINE CARBON DIOXIDE REMOVAL FROM THE GLOBAL OCEAN ACIDIFICATION OBSERVING NETWORK](https://orbi.uliege.be/handle/2268/338514)<br><small>Open Repository and Bibliography (University of Liège) · with Federica Ragazzola, Houda Beghoura, Punyasloke Bhadury, Sebastian Hennige</small> | Ocean CDR | 0 |
-| 2023 | [Report for the Carbon Dioxide Removal (CDR): Towards a Unified Monitoring, Measuring, Reporting and Verification (MMRV) Framework Workshop](https://doi.org/10.31219/osf.io/y5cfz)<br><small>preprint · with Gyami Shrestha, E. K. Larson, Maoya Bassiouni, Sarah Cooley, Zachary J. Cannizzo, Aditya Anil Bhandari</small> | Cross-cutting CDR | 3 |
+| 2023 | [Report for the Carbon Dioxide Removal (CDR): Towards a Unified Monitoring, Measuring, Reporting and Verification (MMRV) Framework Workshop](https://doi.org/10.31219/osf.io/y5cfz)<br><small>preprint · with Gyami Shrestha, E. K. Larson, Maoya Bassiouni, Sarah Cooley, Zachary J. Cannizzo, Aditya Anil Bhandari</small> | CDR in general | 3 |
 
 ---
 

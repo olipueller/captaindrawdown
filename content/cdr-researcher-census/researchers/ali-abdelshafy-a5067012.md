@@ -1,7 +1,7 @@
 ---
 title: "Ali Abdelshafy"
 description: "Ali Abdelshafy, Delft University of Technology, Netherlands. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 45 by activity, 684 by citations). 49 publications, h-index 9, 199 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/ali-abdelshafy-a5067012/"
 layout: "researcher"
 pathway: "Biochar"

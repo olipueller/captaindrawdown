@@ -1,7 +1,7 @@
 ---
 title: "Colin McCormick"
 description: "Colin McCormick, Georgetown University, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 3872 by activity, 21 by citations), Biomass Burial (worldwide rank 35 by activity, 21 by citations). 63 publications, h-index 11, 1,197 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/colin-mccormick-a5064487/"
 layout: "researcher"
 pathway: "BECCS"
@@ -45,12 +45,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 3, Biomass Burial 3, DAC 2, Cross-cutting CDR 1, Ocean CDR 1, Mineralization 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 3, Biomass Burial 3, DAC 2, CDR in general 1, Ocean CDR 1, Mineralization 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2023 | [Part 1: Industrial CDR using aqueous solvents](http://dx.doi.org/10.21428/23398f7c.482c898c)<br><small>with [Paul Reginato](/cdr-researcher-census/researchers/paul-reginato-a5086975/)</small> | DAC | 1 |
-| 2023 | [Introduction: Roadmap for impact of biotechnology in carbon dioxide removal](https://doi.org/10.21428/23398f7c.498d0b47)<br><small>with [Paul Reginato](/cdr-researcher-census/researchers/paul-reginato-a5086975/)</small> | Cross-cutting CDR | 0 |
+| 2023 | [Introduction: Roadmap for impact of biotechnology in carbon dioxide removal](https://doi.org/10.21428/23398f7c.498d0b47)<br><small>with [Paul Reginato](/cdr-researcher-census/researchers/paul-reginato-a5086975/)</small> | CDR in general | 0 |
 | 2022 | [Towards Responsible and Informed Ocean-Based Carbon Dioxide Removal: Research and Governance Priorities](https://doi.org/10.46830/wrirpt.21.00090)<br><small>with [Katie Lebling](/cdr-researcher-census/researchers/katie-lebling-a5029759/), Eliza Northrop, Elizabeth Bridgwater</small> | Ocean CDR | 24 |
 | 2022 | [Assessing the optimal uses of biomass: Carbon and energy price conditions for the Aines Principle to apply](https://doi.org/10.3389/fclim.2022.993230)<br><small>Frontiers in Climate · with Caleb M. Woodall</small> | BECCS; Biomass Burial | 12 |
 | 2022 | [Assessing the Optimal Uses of Biomass: Carbon and Energy Price Conditions for the Aines Principle to Apply](https://doi.org/10.2139/ssrn.4086946)<br><small>SSRN Electronic Journal · with Caleb M. Woodall</small> | BECCS; Biomass Burial | 1 |

@@ -1,7 +1,7 @@
 ---
 title: "Vittoria Bolongaro"
 description: "Vittoria Bolongaro, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): DAC (Europe rank 29 by activity, 190 by citations). 14 publications, h-index 3, 109 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/vittoria-bolongaro-a5092617/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 7, Cross-cutting CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 7, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -53,7 +53,7 @@ robots: "index, follow"
 | 2026 | [Where to Site Direct Air Capture? Optimal Global Supply Chains from Capture to Storage](https://openalex.org/W7223898745)<br><small>preprint · with Gian Kaufmann, [Nicoletta Brazzola](/cdr-researcher-census/researchers/nicoletta-brazzola-a5030128/), [Tom Terlouw](/cdr-researcher-census/researchers/tom-terlouw-a5036170/), [Vincent Dufour‐Décieux](/cdr-researcher-census/researchers/vincent-dufourdecieux-a5012073/), [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/)</small> | DAC | 0 |
 | 2026 | [Process-level uncertainties challenge system-level direct air capture assessments](https://openalex.org/W7225061719)<br><small>preprint · with [Henrik Wenzel](/cdr-researcher-census/researchers/henrik-wenzel-a5102746/), [Aaron Jajjawi](/cdr-researcher-census/researchers/aaron-jajjawi-a5160284/), Carsten Wedler, Christoph Winkler, [Daniel Rezo](/cdr-researcher-census/researchers/daniel-rezo-a5093964/), [Jochen Linßen](/cdr-researcher-census/researchers/jochen-linen-a5055909/) and 14 more</small> | DAC | 0 |
 | 2025 | [An ecosystem of carbon dioxide removal reviews – part 1: direct air CO <sub>2</sub> capture and storage](https://doi.org/10.1039/d5ee01732g)<br><small>Energy & Environmental Science · with [Mijndert van der Spek](/cdr-researcher-census/researchers/mijndert-van-der-spek-a5062642/), [Ali Kiani](/cdr-researcher-census/researchers/ali-kiani-a5070604/), [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/), [Benjamin K. Sovacool](/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/), Carla Esch, [Chad M. Baum](/cdr-researcher-census/researchers/chad-m-baum-a5057828/) and 22 more</small> | DAC | 80 |
-| 2025 | [Carbon Dioxide Reduction and Removal toward Net-Zero: A Needed Change of Narrative](https://doi.org/10.1021/acs.iecr.5c00684)<br><small>Industrial & Engineering Chemistry Research · with Katrina Kloesel, [Paolo Gabrielli](/cdr-researcher-census/researchers/paolo-gabrielli-a5087723/), [Viola Becattini](/cdr-researcher-census/researchers/viola-becattini-a5055416/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | Cross-cutting CDR | 2 |
+| 2025 | [Carbon Dioxide Reduction and Removal toward Net-Zero: A Needed Change of Narrative](https://doi.org/10.1021/acs.iecr.5c00684)<br><small>Industrial & Engineering Chemistry Research · with Katrina Kloesel, [Paolo Gabrielli](/cdr-researcher-census/researchers/paolo-gabrielli-a5087723/), [Viola Becattini](/cdr-researcher-census/researchers/viola-becattini-a5055416/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | CDR in general | 2 |
 | 2025 | [Prospective life cycle assessment of megatonne-scale direct air carbon capture and storage via calcium-looping](https://doi.org/10.26434/chemrxiv-2025-8zjlg)<br><small>with David Yang Shu, [Noah McQueen](/cdr-researcher-census/researchers/noah-mcqueen-a5036880/), [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/)</small> | DAC | 0 |
 | 2025 | [Life-Cycle Assessment of Solid Calcium-Looping Direct AirCapture and Its Synergistic Dual Use for Net-Negative Cement](https://doi.org/10.26434/chemrxiv-2025-8zjlg-v2)<br><small>with David Yang Shu, [Noah McQueen](/cdr-researcher-census/researchers/noah-mcqueen-a5036880/), [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/)</small> | DAC | 0 |
 

@@ -1,7 +1,7 @@
 ---
 title: "Marjorie Morales"
 description: "Marjorie Morales, Luxembourg Institute of Science and Technology, Luxembourg. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 373 by activity, 16 by citations; Europe rank 146 by activity, 10 by citations). 30 publications, h-index 16, 1,301 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/marjorie-morales-a5103436/"
 layout: "researcher"
 pathway: "Biochar"

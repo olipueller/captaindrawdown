@@ -1,7 +1,7 @@
 ---
 title: "Javier Lezaun"
 description: "Javier Lezaun, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 60 by activity, 134 by citations; Europe rank 30 by activity, 53 by citations). 118 publications, h-index 32, 4,830 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/javier-lezaun-a5085557/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -41,15 +41,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-15 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 12, Cross-cutting CDR 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+15 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 12, CDR in general 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Reimagining cosmologies of pore space for pluriversal carbon removal futures](https://openalex.org/W7161162388)<br><small>with Aissa Dearing, David Branigan</small> | Cross-cutting CDR | 1 |
+| 2026 | [Reimagining cosmologies of pore space for pluriversal carbon removal futures](https://openalex.org/W7161162388)<br><small>with Aissa Dearing, David Branigan</small> | CDR in general | 1 |
 | 2026 | [Spain's realistic potential for ocean alkalinity enhancement: Carbon dioxide removal through industrial integration](https://openalex.org/W7207532251)<br><small>with [Spyros Foteinis](/cdr-researcher-census/researchers/spyros-foteinis-a5057305/), [James Campbell](/cdr-researcher-census/researchers/james-campbell-a5089134/), José María Valenzuela, [Liam A. Bullock](/cdr-researcher-census/researchers/liam-a-bullock-a5076444/), Mijndert Der Spek, [Mijndert van der Spek](/cdr-researcher-census/researchers/mijndert-van-der-spek-a5062642/) and 2 more</small> | Ocean CDR | 1 |
 | 2025 | [Prospects and Challenges of Investigating Ocean-Based Negative Emission Technologies: Insights from the OceanNETs Project](https://doi.org/10.3289/oceannets_d7.10-12)<br><small>with Markus Schartau, Adriaan Perrels, Anusha Sathyanadh, [Barbara Neumann](/cdr-researcher-census/researchers/barbara-neumann-a5026993/), Christine Merk, [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/) and 14 more</small> | Ocean CDR | 1 |
 | 2024 | [Grappling with a sea change: Tensions in expert imaginaries of marine carbon dioxide removal](https://doi.org/10.1016/j.gloenvcha.2024.102806)<br><small>Global Environmental Change · with [Sara Nawaz](/cdr-researcher-census/researchers/sara-nawaz-a5083576/)</small> | Ocean CDR | 24 |
-| 2024 | [Responsible innovation in CDR: designing sustainable national Greenhouse Gas Removal policies in a fragmented and polycentric governance system](https://doi.org/10.3389/fclim.2023.1293650)<br><small>Frontiers in Climate · with Peter Healey, Tim Kruger</small> | Cross-cutting CDR | 11 |
+| 2024 | [Responsible innovation in CDR: designing sustainable national Greenhouse Gas Removal policies in a fragmented and polycentric governance system](https://doi.org/10.3389/fclim.2023.1293650)<br><small>Frontiers in Climate · with Peter Healey, Tim Kruger</small> | CDR in general | 11 |
 | 2024 | [Realistic Deployment Scenarios for Ocean Alkalinity Enhancement, Brine Splitting - Policy Brief](https://doi.org/10.3289/oceannets_d6.5_2)<br><small>with José María Valenzuela</small> | Ocean CDR | 3 |
 | 2024 | [Realistic Deployment Scenarios for Ocean Alkalinity Enhancement, Ocean liming (OL) - Policy Brief](http://dx.doi.org/10.3289/oceannets_d6.5_1)<br><small>with José María Valenzuela</small> | Ocean CDR | 1 |
 | 2024 | [Specialized protocol for responsible research and innovation on ocean-based NETs](http://dx.doi.org/10.3289/oceannets_d7.7) | Ocean CDR | 0 |
@@ -57,7 +57,7 @@ robots: "index, follow"
 | 2023 | [Report on mesocosm experimentation deliberative workshops with stakeholders](http://dx.doi.org/10.3289/oceannets_d7.8) | Ocean CDR | 0 |
 | 2022 | [Summary report on deliberative workshop with stakeholders on mesocosm research in Bergen, Norway](https://doi.org/10.3289/oceannets_d7.2)<br><small>with [Sara Nawaz](/cdr-researcher-census/researchers/sara-nawaz-a5083576/), Jose M. Valenzuela</small> | Ocean CDR | 0 |
 | 2021 | [Hugging the Shore: Tackling Marine Carbon Dioxide Removal as a Local Governance Problem](https://doi.org/10.3389/fclim.2021.684063)<br><small>Frontiers in Climate</small> | Ocean CDR | 57 |
-| 2021 | [Governing Carbon Dioxide Removal in the UK: Lessons Learned and Challenges Ahead](https://doi.org/10.3389/fclim.2021.673859)<br><small>Frontiers in Climate · with Peter Healey, Tim Kruger, [Stephen M. Smith](/cdr-researcher-census/researchers/stephen-m-smith-a5066553/)</small> | Cross-cutting CDR | 31 |
+| 2021 | [Governing Carbon Dioxide Removal in the UK: Lessons Learned and Challenges Ahead](https://doi.org/10.3389/fclim.2021.673859)<br><small>Frontiers in Climate · with Peter Healey, Tim Kruger, [Stephen M. Smith](/cdr-researcher-census/researchers/stephen-m-smith-a5066553/)</small> | CDR in general | 31 |
 | 2021 | [Summary report on deliberative workshop with stakeholders on mesocosm research in the Canary Islands](https://doi.org/10.3289/oceannets_d7.1) | Ocean CDR | 0 |
 | 2021 | [Report on First Stakeholder Consultation on Deployment Scenarios for Ocean Alkalinity Enhancement](https://doi.org/10.3289/oceannets_d6.3)<br><small>with Jose M. Valenzuela</small> | Ocean CDR | 0 |
 

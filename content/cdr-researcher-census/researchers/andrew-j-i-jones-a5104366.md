@@ -1,7 +1,7 @@
 ---
 title: "Andrew J. I. Jones"
 description: "Andrew J. I. Jones, King's College London, United Kingdom. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 321 by activity, 34 by citations; Europe rank 126 by activity, 14 by citations). 3 publications, h-index 1, 17 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/andrew-j-i-jones-a5104366/"
 layout: "researcher"
 pathway: "DAC"

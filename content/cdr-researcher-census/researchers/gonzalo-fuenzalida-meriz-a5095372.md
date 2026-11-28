@@ -1,7 +1,7 @@
 ---
 title: "Gonzalo Fuenzalida-Meriz"
 description: "Gonzalo Fuenzalida-Meriz, Andes Ag, Inc. (United States), United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 45 by activity, 351 by citations). 17 publications, h-index 4, 35 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/gonzalo-fuenzalida-meriz-a5095372/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

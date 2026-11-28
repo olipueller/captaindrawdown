@@ -1,7 +1,7 @@
 ---
 title: "Neha Mehta"
 description: "Neha Mehta, University of Birmingham, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 1387 by activity, 49 by citations). 69 publications, h-index 20, 3,512 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/neha-mehta-a5026278/"
 layout: "researcher"
 pathway: "Biochar"

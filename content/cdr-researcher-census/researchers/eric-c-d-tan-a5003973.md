@@ -1,7 +1,7 @@
 ---
 title: "Eric C. D. Tan"
 description: "Eric C. D. Tan, National Laboratory of the Rockies, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 189 by activity, 77 by citations). 129 publications, h-index 37, 5,256 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/eric-c-d-tan-a5003973/"
 layout: "researcher"
 pathway: "BECCS"

@@ -1,7 +1,7 @@
 ---
 title: "Anete Krista Salmane"
 description: "Anete Krista Salmane, University College London, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 23 by activity, 296 by citations). 13 publications, h-index 2, 47 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/anete-krista-salmane-a5057878/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

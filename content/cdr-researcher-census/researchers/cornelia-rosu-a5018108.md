@@ -1,7 +1,7 @@
 ---
 title: "Cornelia Rosu"
 description: "Cornelia Rosu, Georgia Institute of Technology, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 831 by activity, 67 by citations). 37 publications, h-index 14, 962 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/cornelia-rosu-a5018108/"
 layout: "researcher"
 pathway: "DAC"

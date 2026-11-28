@@ -1,7 +1,7 @@
 ---
 title: "Hans Joachim Schellnhuber"
 description: "Hans Joachim Schellnhuber, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12): Biomass Burial (Europe rank 121 by activity, 34 by citations). 413 publications, h-index 88, 66,197 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/hans-joachim-schellnhuber-a5010661/"
 layout: "researcher"
 pathway: "Biomass Burial"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Cross-cutting CDR 1, Biomass Burial 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 1, Biomass Burial 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [A prudent planetary limit for geologic carbon storage](https://doi.org/10.1038/s41586-025-09423-y)<br><small>Nature · with [Matthew Gidden](/cdr-researcher-census/researchers/matthew-gidden-a5012881/), Alexandre C. Köberle, Alina-Berenice Christ, [Carl‐Friedrich Schleussner](/cdr-researcher-census/researchers/carlfriedrich-schleussner-a5033036/), [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), John Armitage and 4 more</small> | Cross-cutting CDR | 140 |
+| 2025 | [A prudent planetary limit for geologic carbon storage](https://doi.org/10.1038/s41586-025-09423-y)<br><small>Nature · with [Matthew Gidden](/cdr-researcher-census/researchers/matthew-gidden-a5012881/), Alexandre C. Köberle, Alina-Berenice Christ, [Carl‐Friedrich Schleussner](/cdr-researcher-census/researchers/carlfriedrich-schleussner-a5033036/), [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), John Armitage and 4 more</small> | CDR in general | 140 |
 | 2024 | [Bauhaus Earth: Sustainable Use of Wood in the Construction Sector](https://openalex.org/W4399410180) | Biomass Burial | 7 |
 
 ---

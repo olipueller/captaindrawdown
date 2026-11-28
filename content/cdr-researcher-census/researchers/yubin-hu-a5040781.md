@@ -1,7 +1,7 @@
 ---
 title: "Yubin Hu"
 description: "Yubin Hu, Shandong University, China. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 75 by activity, 159 by citations). 64 publications, h-index 18, 889 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/yubin-hu-a5040781/"
 layout: "researcher"
 pathway: "Ocean CDR"

@@ -1,10 +1,10 @@
 ---
 title: "Romain Presty"
-description: "Romain Presty, IFP Énergies nouvelles, France. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 60 by activity, 797 by citations; Europe rank 42 by activity, 365 by citations). 11 publications, h-index 2, 14 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+description: "Romain Presty, IFP Énergies nouvelles, France. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 60 by activity, 797 by citations; Europe rank 42 by activity, 365 by citations). 11 publications, h-index 2, 14 citations (OpenAlex, all fields)."
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/romain-presty-a5099038/"
 layout: "researcher"
-pathway: "Cross-cutting CDR"
+pathway: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
@@ -29,8 +29,8 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>IFP Énergies nouvelles</td></tr>
   <tr><th>Country</th><td>France</td></tr>
-  <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 60 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 797 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 42 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 365 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 60 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 797 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 42 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 365 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Early-career</td></tr>
   <tr><th>h-index</th><td>2</td></tr>
   <tr><th>Citations</th><td>14</td></tr>
@@ -44,19 +44,19 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Cross-cutting CDR 7, BECCS 2, DAC 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 7, BECCS 2, DAC 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Modeling large-scale carbon dioxide removal deployment : from research to market](https://openalex.org/W7214202992) | Cross-cutting CDR | 0 |
+| 2026 | [Modeling large-scale carbon dioxide removal deployment : from research to market](https://openalex.org/W7214202992) | CDR in general | 0 |
 | 2026 | [Modélisation du déploiement à grande échelle de l'élimination du dioxyde de carbone : de la recherche au marché](https://openalex.org/W7214566542) | BECCS; DAC | 0 |
-| 2025 | [Market Mechanisms for Carbon Dioxide Removals: An Overview](https://doi.org/10.1007/s40518-025-00277-6)<br><small>Current Sustainable/Renewable Energy Reports · with Flore Verbist, Coline Seralta, Emma Jagu Schippers, [Injy Johnstone](/cdr-researcher-census/researchers/injy-johnstone-a5035898/), Antigoni Theocharidou</small> | Cross-cutting CDR | 5 |
-| 2025 | [Global Collaboration in Carbon Dioxide Removal: Navigating a Fragmented Landscape](https://doi.org/10.1007/s40518-025-00280-x)<br><small>Current Sustainable/Renewable Energy Reports · with [Olivier Massol](/cdr-researcher-census/researchers/olivier-massol-a5063901/), Pascal da Costa</small> | Cross-cutting CDR | 2 |
+| 2025 | [Market Mechanisms for Carbon Dioxide Removals: An Overview](https://doi.org/10.1007/s40518-025-00277-6)<br><small>Current Sustainable/Renewable Energy Reports · with Flore Verbist, Coline Seralta, Emma Jagu Schippers, [Injy Johnstone](/cdr-researcher-census/researchers/injy-johnstone-a5035898/), Antigoni Theocharidou</small> | CDR in general | 5 |
+| 2025 | [Global Collaboration in Carbon Dioxide Removal: Navigating a Fragmented Landscape](https://doi.org/10.1007/s40518-025-00280-x)<br><small>Current Sustainable/Renewable Energy Reports · with [Olivier Massol](/cdr-researcher-census/researchers/olivier-massol-a5063901/), Pascal da Costa</small> | CDR in general | 2 |
 | 2025 | [Optimal Deployment of Engineered Carbon Dioxide Removal (BECCS & DACCS) in the North Sea Region](https://hal.science/hal-05328607)<br><small>SPIRE - Sciences Po Institutional REpository (preprint)</small> | BECCS; DAC | 0 |
-| 2024 | [Mapping the landscape of carbon dioxide removal research: a bibliometric analysis](https://doi.org/10.1088/1748-9326/ad71e0)<br><small>Environmental Research Letters · with Emma Jagu Schippers, [Olivier Massol](/cdr-researcher-census/researchers/olivier-massol-a5063901/), Pascal da Costa</small> | Cross-cutting CDR | 11 |
-| 2024 | [Collaborative Patters and Drivers in Carbon Dioxide Removal Academic Studies](https://hal.science/hal-04830345)<br><small>SPIRE - Sciences Po Institutional REpository · with [Olivier Massol](/cdr-researcher-census/researchers/olivier-massol-a5063901/), Pascal da Costa</small> | Cross-cutting CDR | 0 |
-| 2024 | [The Economics of Carbon Dioxide Removal Technologies using Equilibrium Modelling](https://hal.science/hal-04830327v1/file/Extended%20abstract%20ox.pdf)<br><small>SPIRE - Sciences Po Institutional REpository</small> | Cross-cutting CDR | 0 |
-| 2024 | [International research efforts on Carbon Dioxide Removal technologies: A Bibliometric Analysis 3 rd International Conference on Negative CO 2 emissions](https://openalex.org/W7206317159)<br><small>with Emma Jagu Schippers, [Olivier Massol](/cdr-researcher-census/researchers/olivier-massol-a5063901/), Pascal da Costa</small> | Cross-cutting CDR | 0 |
+| 2024 | [Mapping the landscape of carbon dioxide removal research: a bibliometric analysis](https://doi.org/10.1088/1748-9326/ad71e0)<br><small>Environmental Research Letters · with Emma Jagu Schippers, [Olivier Massol](/cdr-researcher-census/researchers/olivier-massol-a5063901/), Pascal da Costa</small> | CDR in general | 11 |
+| 2024 | [Collaborative Patters and Drivers in Carbon Dioxide Removal Academic Studies](https://hal.science/hal-04830345)<br><small>SPIRE - Sciences Po Institutional REpository · with [Olivier Massol](/cdr-researcher-census/researchers/olivier-massol-a5063901/), Pascal da Costa</small> | CDR in general | 0 |
+| 2024 | [The Economics of Carbon Dioxide Removal Technologies using Equilibrium Modelling](https://hal.science/hal-04830327v1/file/Extended%20abstract%20ox.pdf)<br><small>SPIRE - Sciences Po Institutional REpository</small> | CDR in general | 0 |
+| 2024 | [International research efforts on Carbon Dioxide Removal technologies: A Bibliometric Analysis 3 rd International Conference on Negative CO 2 emissions](https://openalex.org/W7206317159)<br><small>with Emma Jagu Schippers, [Olivier Massol](/cdr-researcher-census/researchers/olivier-massol-a5063901/), Pascal da Costa</small> | CDR in general | 0 |
 
 ---
 

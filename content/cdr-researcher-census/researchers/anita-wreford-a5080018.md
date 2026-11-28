@@ -1,10 +1,10 @@
 ---
 title: "Anita Wreford"
-description: "Anita Wreford, Lincoln University, New Zealand. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 2232 by activity, 90 by citations). 157 publications, h-index 28, 5,845 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+description: "Anita Wreford, Lincoln University, New Zealand. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 2232 by activity, 90 by citations). 157 publications, h-index 28, 5,845 citations (OpenAlex, all fields)."
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/anita-wreford-a5080018/"
 layout: "researcher"
-pathway: "Cross-cutting CDR"
+pathway: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
@@ -29,8 +29,8 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>Lincoln University</td></tr>
   <tr><th>Country</th><td>New Zealand</td></tr>
-  <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 2232 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 90 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 2232 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 90 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>28</td></tr>
   <tr><th>Citations</th><td>5,845</td></tr>
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Cross-cutting CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2021 | [Carbon Dioxide Removal Policy in the Making: Assessing Developments in 9 OECD Cases](https://doi.org/10.3389/fclim.2021.638805)<br><small>Frontiers in Climate · with [Felix Schenuit](/cdr-researcher-census/researchers/felix-schenuit-a5054371/), [Andy Reisinger](/cdr-researcher-census/researchers/andy-reisinger-a5042253/), [Asbjørn Torvanger](/cdr-researcher-census/researchers/asbjrn-torvanger-a5111407/), [Barry McMullin](/cdr-researcher-census/researchers/barry-mcmullin-a5052239/), [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/), [Mathias Fridahl](/cdr-researcher-census/researchers/mathias-fridahl-a5081929/) and 3 more</small> | Cross-cutting CDR | 189 |
+| 2021 | [Carbon Dioxide Removal Policy in the Making: Assessing Developments in 9 OECD Cases](https://doi.org/10.3389/fclim.2021.638805)<br><small>Frontiers in Climate · with [Felix Schenuit](/cdr-researcher-census/researchers/felix-schenuit-a5054371/), [Andy Reisinger](/cdr-researcher-census/researchers/andy-reisinger-a5042253/), [Asbjørn Torvanger](/cdr-researcher-census/researchers/asbjrn-torvanger-a5111407/), [Barry McMullin](/cdr-researcher-census/researchers/barry-mcmullin-a5052239/), [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/), [Mathias Fridahl](/cdr-researcher-census/researchers/mathias-fridahl-a5081929/) and 3 more</small> | CDR in general | 189 |
 
 ---
 

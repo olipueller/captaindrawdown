@@ -1,10 +1,10 @@
 ---
 title: "Kirsten Zickfeld"
-description: "Kirsten Zickfeld, Simon Fraser University, Canada. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 72 by activity, 47 by citations). 191 publications, h-index 49, 9,529 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+description: "Kirsten Zickfeld, Simon Fraser University, Canada. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 72 by activity, 47 by citations). 191 publications, h-index 49, 9,529 citations (OpenAlex, all fields)."
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/kirsten-zickfeld-a5032945/"
 layout: "researcher"
-pathway: "Cross-cutting CDR"
+pathway: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
@@ -29,8 +29,8 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>Simon Fraser University</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
-  <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 72 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 47 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 72 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 47 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>49</td></tr>
   <tr><th>Citations</th><td>9,529</td></tr>
@@ -44,16 +44,16 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Cross-cutting CDR 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Asymmetry in carbon cycle feedbacks and transient climate response under positive and negative CO <sub>2</sub> emissions](https://doi.org/10.5194/egusphere-2025-6405)<br><small>with V. Rachel Chimuka</small> | Cross-cutting CDR | 6 |
-| 2026 | [A typology of the temperature response in overshoot, peak and decline pathways](https://openalex.org/W7220968148)<br><small>preprint · with Benjamin M. Sanderson, Charles D. Koven, [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), [Nadine Mengis](/cdr-researcher-census/researchers/nadine-mengis-a5079879/), [Norman Julius Steinert](/cdr-researcher-census/researchers/norman-julius-steinert-a5029222/), Pia Undine Rethmeier</small> | Cross-cutting CDR | 0 |
-| 2026 | [Is Anthropogenic Climate Change Reversible? Results from CDRMIP on transient Earth system response under atmospheric CO 2 increase and decrease](https://openalex.org/W7225875177)<br><small>preprint · with [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), A. Yamamoto, Andrew Lenton, Andy Wiltshire, Aurich Jeltsch‐Thömmes, Ben Kravitz and 26 more</small> | Cross-cutting CDR | 0 |
-| 2024 | [Geological Net Zero and the need for disaggregated accounting for carbon sinks](https://doi.org/10.1038/s41586-024-08326-8)<br><small>Nature · with [Myles Allen](/cdr-researcher-census/researchers/myles-allen-a5090929/), Andrew J. Weaver, [Bill Hare](/cdr-researcher-census/researchers/bill-hare-a5009552/), Chris Huntingford, [Chris Jones](/cdr-researcher-census/researchers/chris-jones-a5025928/), David J. Frame and 19 more</small> | Cross-cutting CDR | 145 |
-| 2023 | [Net-zero approaches must consider Earth system impacts to achieve climate goals](https://doi.org/10.1038/s41558-023-01862-7)<br><small>Nature Climate Change · with Alexander MacIsaac, Annalea Lohila, [Chris Jones](/cdr-researcher-census/researchers/chris-jones-a5025928/), [Glen P. Peters](/cdr-researcher-census/researchers/glen-p-peters-a5040159/), [H. Damon Matthews](/cdr-researcher-census/researchers/h-damon-matthews-a5051571/), [Joeri Rogelj](/cdr-researcher-census/researchers/joeri-rogelj-a5017820/) and 4 more</small> | Cross-cutting CDR | 112 |
-| 2023 | [Quantifying land carbon cycle feedbacks under negative CO <sub>2</sub> emissions](https://doi.org/10.5194/bg-20-2283-2023)<br><small>Biogeosciences · with V. Rachel Chimuka, Claude-Michel Nzotungicimpaye</small> | Cross-cutting CDR | 25 |
+| 2026 | [Asymmetry in carbon cycle feedbacks and transient climate response under positive and negative CO <sub>2</sub> emissions](https://doi.org/10.5194/egusphere-2025-6405)<br><small>with V. Rachel Chimuka</small> | CDR in general | 6 |
+| 2026 | [A typology of the temperature response in overshoot, peak and decline pathways](https://openalex.org/W7220968148)<br><small>preprint · with Benjamin M. Sanderson, Charles D. Koven, [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), [Nadine Mengis](/cdr-researcher-census/researchers/nadine-mengis-a5079879/), [Norman Julius Steinert](/cdr-researcher-census/researchers/norman-julius-steinert-a5029222/), Pia Undine Rethmeier</small> | CDR in general | 0 |
+| 2026 | [Is Anthropogenic Climate Change Reversible? Results from CDRMIP on transient Earth system response under atmospheric CO 2 increase and decrease](https://openalex.org/W7225875177)<br><small>preprint · with [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), A. Yamamoto, Andrew Lenton, Andy Wiltshire, Aurich Jeltsch‐Thömmes, Ben Kravitz and 26 more</small> | CDR in general | 0 |
+| 2024 | [Geological Net Zero and the need for disaggregated accounting for carbon sinks](https://doi.org/10.1038/s41586-024-08326-8)<br><small>Nature · with [Myles Allen](/cdr-researcher-census/researchers/myles-allen-a5090929/), Andrew J. Weaver, [Bill Hare](/cdr-researcher-census/researchers/bill-hare-a5009552/), Chris Huntingford, [Chris Jones](/cdr-researcher-census/researchers/chris-jones-a5025928/), David J. Frame and 19 more</small> | CDR in general | 145 |
+| 2023 | [Net-zero approaches must consider Earth system impacts to achieve climate goals](https://doi.org/10.1038/s41558-023-01862-7)<br><small>Nature Climate Change · with Alexander MacIsaac, Annalea Lohila, [Chris Jones](/cdr-researcher-census/researchers/chris-jones-a5025928/), [Glen P. Peters](/cdr-researcher-census/researchers/glen-p-peters-a5040159/), [H. Damon Matthews](/cdr-researcher-census/researchers/h-damon-matthews-a5051571/), [Joeri Rogelj](/cdr-researcher-census/researchers/joeri-rogelj-a5017820/) and 4 more</small> | CDR in general | 112 |
+| 2023 | [Quantifying land carbon cycle feedbacks under negative CO <sub>2</sub> emissions](https://doi.org/10.5194/bg-20-2283-2023)<br><small>Biogeosciences · with V. Rachel Chimuka, Claude-Michel Nzotungicimpaye</small> | CDR in general | 25 |
 
 ---
 

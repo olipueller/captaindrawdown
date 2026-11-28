@@ -1,7 +1,7 @@
 ---
 title: "Geoff Isaac"
 description: "Geoff Isaac, University of Technology Sydney, Australia. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 324 by activity, 66 by citations). 5 publications, h-index 2, 28 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/geoff-isaac-a5061475/"
 layout: "researcher"
 pathway: "Ocean CDR"

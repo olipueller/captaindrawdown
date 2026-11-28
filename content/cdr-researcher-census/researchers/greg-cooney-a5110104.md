@@ -1,7 +1,7 @@
 ---
 title: "Greg Cooney"
 description: "Greg Cooney, KeyLogic (United States), United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 190 by activity, 78 by citations). 13 publications, h-index 6, 115 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/greg-cooney-a5110104/"
 layout: "researcher"
 pathway: "BECCS"

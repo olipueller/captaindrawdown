@@ -1,7 +1,7 @@
 ---
 title: "Shang Zhai"
 description: "Shang Zhai, The Ohio State University, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 76 by activity, 798 by citations). 27 publications, h-index 9, 1,330 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/shang-zhai-a5032503/"
 layout: "researcher"
 pathway: "DAC"

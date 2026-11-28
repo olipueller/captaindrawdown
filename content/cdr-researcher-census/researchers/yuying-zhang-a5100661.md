@@ -1,7 +1,7 @@
 ---
 title: "Yuying Zhang"
 description: "Yuying Zhang, Hong Kong University of Science and Technology, Hong Kong. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 55 by activity, 46 by citations). 83 publications, h-index 31, 3,732 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/yuying-zhang-a5100661/"
 layout: "researcher"
 pathway: "Biochar"

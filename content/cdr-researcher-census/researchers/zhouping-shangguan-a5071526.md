@@ -1,7 +1,7 @@
 ---
 title: "Zhouping Shangguan"
 description: "Zhouping Shangguan, 中国科学院水利部水土保持研究所, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 72 by activity, 1057 by citations). 414 publications, h-index 78, 19,570 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/zhouping-shangguan-a5071526/"
 layout: "researcher"
 pathway: "Biochar"

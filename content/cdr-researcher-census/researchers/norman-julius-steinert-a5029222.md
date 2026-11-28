@@ -1,10 +1,10 @@
 ---
 title: "Norman Julius Steinert"
-description: "Norman Julius Steinert, CICERO Center for International Climate Research, Norway. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 83 by activity, 179 by citations). 125 publications, h-index 19, 1,394 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+description: "Norman Julius Steinert, CICERO Center for International Climate Research, Norway. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 83 by activity, 179 by citations). 125 publications, h-index 19, 1,394 citations (OpenAlex, all fields)."
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/norman-julius-steinert-a5029222/"
 layout: "researcher"
-pathway: "Cross-cutting CDR"
+pathway: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
@@ -29,8 +29,8 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>CICERO Center for International Climate Research</td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
-  <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 83 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 179 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 83 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 179 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
   <tr><th>h-index</th><td>19</td></tr>
   <tr><th>Citations</th><td>1,394</td></tr>
@@ -44,16 +44,16 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Cross-cutting CDR 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Land carbon response to positive, zero, and negative CO <sub>2</sub> emissions across Earth system models](https://openalex.org/W7152019078)<br><small>with Abigail L. S. Swann, Anastasia Romanou, Benjamin M. Sanderson, Charles D. Koven, [Chris Jones](/cdr-researcher-census/researchers/chris-jones-a5025928/), Cristian Proistosescu and 11 more</small> | Cross-cutting CDR | 0 |
-| 2026 | [A typology of the temperature response in overshoot, peak and decline pathways](https://openalex.org/W7220968148)<br><small>preprint · with Benjamin M. Sanderson, Charles D. Koven, [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), [Kirsten Zickfeld](/cdr-researcher-census/researchers/kirsten-zickfeld-a5032945/), [Nadine Mengis](/cdr-researcher-census/researchers/nadine-mengis-a5079879/), Pia Undine Rethmeier</small> | Cross-cutting CDR | 0 |
-| 2025 | [Continued permafrost ecosystem carbon loss under net-zero and negative emissions](https://doi.org/10.1126/sciadv.adn8819)<br><small>Science Advances · with So‐Won Park, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/), Jin-Hyuk Mun, [Jongsoo Shin](/cdr-researcher-census/researchers/jongsoo-shin-a5079999/), Jung Soo Mun, [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/) and 1 more</small> | Cross-cutting CDR | 28 |
-| 2023 | [Overconfidence in climate overshoot](https://doi.org/10.22541/essoar.170158343.39134302/v1)<br><small>preprint · with [Carl‐Friedrich Schleussner](/cdr-researcher-census/researchers/carlfriedrich-schleussner-a5033036/), Benjamin M. Sanderson, Biqing Zhu, Chahan M. Kropf, Chris Smith, Emily Theokritoff and 23 more</small> | Cross-cutting CDR | 10 |
-| 2022 | [Emit now, mitigate later? Earth system reversibility under overshoots of different magnitudes and durations](https://doi.org/10.5194/esd-13-1641-2022)<br><small>Earth System Dynamics · with [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), Ali Asaadi, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/)</small> | Cross-cutting CDR | 75 |
-| 2022 | [Emit now, mitigate later? Earth system reversibility under overshoots of different magnitude and duration](https://doi.org/10.5194/esd-2022-39)<br><small>preprint · with [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), Ali Asaadi, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/)</small> | Cross-cutting CDR | 1 |
+| 2026 | [Land carbon response to positive, zero, and negative CO <sub>2</sub> emissions across Earth system models](https://openalex.org/W7152019078)<br><small>with Abigail L. S. Swann, Anastasia Romanou, Benjamin M. Sanderson, Charles D. Koven, [Chris Jones](/cdr-researcher-census/researchers/chris-jones-a5025928/), Cristian Proistosescu and 11 more</small> | CDR in general | 0 |
+| 2026 | [A typology of the temperature response in overshoot, peak and decline pathways](https://openalex.org/W7220968148)<br><small>preprint · with Benjamin M. Sanderson, Charles D. Koven, [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), [Kirsten Zickfeld](/cdr-researcher-census/researchers/kirsten-zickfeld-a5032945/), [Nadine Mengis](/cdr-researcher-census/researchers/nadine-mengis-a5079879/), Pia Undine Rethmeier</small> | CDR in general | 0 |
+| 2025 | [Continued permafrost ecosystem carbon loss under net-zero and negative emissions](https://doi.org/10.1126/sciadv.adn8819)<br><small>Science Advances · with So‐Won Park, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/), Jin-Hyuk Mun, [Jongsoo Shin](/cdr-researcher-census/researchers/jongsoo-shin-a5079999/), Jung Soo Mun, [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/) and 1 more</small> | CDR in general | 28 |
+| 2023 | [Overconfidence in climate overshoot](https://doi.org/10.22541/essoar.170158343.39134302/v1)<br><small>preprint · with [Carl‐Friedrich Schleussner](/cdr-researcher-census/researchers/carlfriedrich-schleussner-a5033036/), Benjamin M. Sanderson, Biqing Zhu, Chahan M. Kropf, Chris Smith, Emily Theokritoff and 23 more</small> | CDR in general | 10 |
+| 2022 | [Emit now, mitigate later? Earth system reversibility under overshoots of different magnitudes and durations](https://doi.org/10.5194/esd-13-1641-2022)<br><small>Earth System Dynamics · with [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), Ali Asaadi, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/)</small> | CDR in general | 75 |
+| 2022 | [Emit now, mitigate later? Earth system reversibility under overshoots of different magnitude and duration](https://doi.org/10.5194/esd-2022-39)<br><small>preprint · with [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), Ali Asaadi, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/)</small> | CDR in general | 1 |
 
 ---
 

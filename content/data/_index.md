@@ -16,7 +16,7 @@ Downloads: the GitHub repository [dirkpaessler/cdr-databases](https://github.com
 
 ## How the data is made
 
-The company directory is built from a public seed list (Grant Faber, January 2026) and kept current by daily news scanning, registry ingestion (Puro.earth, OffsetsDB) and an AI-assisted liveliness assessment; every company has a profile page with its evidence. The researcher census is built from OpenAlex and ORCID: every author with at least one paper since 2021 that has carbon removal as its subject, on one of the public pathways (DAC, BECCS, enhanced weathering, ocean CDR, biochar, cross-cutting CDR). The shop list is a hand-checked survey of shops that sell certified removal to individuals. Methods are described on each dataset page.
+The company directory is built from a public seed list (Grant Faber, January 2026) and kept current by daily news scanning, registry ingestion (Puro.earth, OffsetsDB) and an AI-assisted liveliness assessment; every company has a profile page with its evidence. The researcher census is built from OpenAlex and ORCID: every author with at least one paper since 2021 that has carbon removal as its subject, on one of the public pathways (DAC, BECCS, enhanced weathering, ocean CDR, biochar, mineralization, biomass burial and CDR in general). The shop list is a hand-checked survey of shops that sell certified removal to individuals. Methods are described on each dataset page.
 
 ## Where to get the data
 

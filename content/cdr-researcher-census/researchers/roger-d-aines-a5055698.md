@@ -1,10 +1,10 @@
 ---
 title: "Roger D. Aines"
 description: "Roger D. Aines, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 378 by activity, 30 by citations). 173 publications, h-index 37, 5,068 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/roger-d-aines-a5055698/"
 layout: "researcher"
-pathway: "Cross-cutting CDR"
+pathway: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
@@ -26,7 +26,7 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>Lawrence Livermore National Laboratory</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
+  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
   <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 378 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 30 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Senior</td></tr>
   <tr><th>h-index</th><td>37</td></tr>
@@ -41,16 +41,16 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Cross-cutting CDR 3, BECCS 2, Biomass Burial 1, Mineralization 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 3, BECCS 2, Biomass Burial 1, Mineralization 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Preparing California’s Cap-and-Trade Program for 2045: Integrating Carbon Dioxide Removal](https://doi.org/10.2172/3022913)<br><small>with Caspar Donnison, USDOE Assistant Secretary for Human Resources and Administration, USDOE National Nuclear Security Administration (NNSA)</small> | Cross-cutting CDR | 0 |
-| 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/) and 74 more</small> | Cross-cutting CDR | 75 |
+| 2026 | [Preparing California’s Cap-and-Trade Program for 2045: Integrating Carbon Dioxide Removal](https://doi.org/10.2172/3022913)<br><small>with Caspar Donnison, USDOE Assistant Secretary for Human Resources and Administration, USDOE National Nuclear Security Administration (NNSA)</small> | CDR in general | 0 |
+| 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/) and 74 more</small> | CDR in general | 75 |
 | 2021 | [Biomass Carbon Removal and Storage (BiRCS) Roadmap](https://doi.org/10.2172/1763937)<br><small>with [David Sandalow](/cdr-researcher-census/researchers/david-sandalow-a5000876/), [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/), [Julio Friedmann](/cdr-researcher-census/researchers/julio-friedmann-a5085135/), USDOE National Nuclear Security Administration (NNSA), [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/)</small> | BECCS; Biomass Burial | 70 |
 | 2021 | [Transport Cost for Carbon Removal Projects With Biomass and CO2 Storage](https://openalex.org/W3160362633)<br><small>with [Hannah Goldstein](/cdr-researcher-census/researchers/hannah-goldstein-a5078253/), Joshuah K. Stolaroff, Sarah E. Baker, [Simon H. Pang](/cdr-researcher-census/researchers/simon-h-pang-a5037709/), Wenqin Li, Whitney Kirkendall</small> | BECCS | 61 |
 | 2021 | [Carbon Mineralization Roadmap Draft October 2021](https://openalex.org/W4286910708)<br><small>with [David Sandalow](/cdr-researcher-census/researchers/david-sandalow-a5000876/), Briana Schmidt, [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/), [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), [Julio Friedmann](/cdr-researcher-census/researchers/julio-friedmann-a5085135/), P. B. Kelemen and 1 more</small> | Mineralization | 38 |
-| 2021 | [Misconceptions and myths surrounding “negative emissions”](https://openalex.org/W3206043546)<br><small>with [Christopher W. Jones](/cdr-researcher-census/researchers/christopher-w-jones-a5052807/), Jordi Cabana, Rachel D. Davidson, Sarbajit Banerjee</small> | Cross-cutting CDR | 3 |
+| 2021 | [Misconceptions and myths surrounding “negative emissions”](https://openalex.org/W3206043546)<br><small>with [Christopher W. Jones](/cdr-researcher-census/researchers/christopher-w-jones-a5052807/), Jordi Cabana, Rachel D. Davidson, Sarbajit Banerjee</small> | CDR in general | 3 |
 
 ---
 

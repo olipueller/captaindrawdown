@@ -1,7 +1,7 @@
 ---
 title: "Eelco J. Rohling"
 description: "Eelco J. Rohling, Universiteit Utrecht, Netherlands. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 288 by activity, 47 by citations). 597 publications, h-index 91, 32,709 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/eelco-j-rohling-a5076761/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 3, Enhanced Weathering 2, Ocean CDR 1, Cross-cutting CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 3, Enhanced Weathering 2, Ocean CDR 1, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -52,7 +52,7 @@ robots: "index, follow"
 | 2023 | [Marine methods for carbon dioxide removal: fundamentals and myth-busting for the wider community](https://doi.org/10.1093/oxfclm/kgad004)<br><small>Oxford Open Climate Change</small> | Ocean CDR | 11 |
 | 2022 | [Mineral-enriched biochar delivers enhanced nutrient recovery and carbon dioxide removal](https://doi.org/10.1038/s43247-022-00394-w)<br><small>Communications Earth & Environment · with [Wolfram Buss](/cdr-researcher-census/researchers/wolfram-buss-a5038598/), Christian Wurzer, [David A.C. Manning](/cdr-researcher-census/researchers/david-ac-manning-a5016005/), [Justin Borevitz](/cdr-researcher-census/researchers/justin-borevitz-a5081111/), [Ondřej Mašek](/cdr-researcher-census/researchers/ondrej-masek-a5087096/)</small> | Biochar | 140 |
 | 2021 | [Enhancing natural cycles in agro-ecosystems to boost plant carbon capture and soil storage](https://doi.org/10.1093/oxfclm/kgab006)<br><small>Oxford Open Climate Change · with [Wolfram Buss](/cdr-researcher-census/researchers/wolfram-buss-a5038598/), Kirsty Yeates, [Justin Borevitz](/cdr-researcher-census/researchers/justin-borevitz-a5081111/)</small> | Biochar; Enhanced Weathering | 21 |
-| 2021 | [The New Kid on the Block: Negative Emissions through Greenhouse Gas Removal](https://openalex.org/W4289717955) | Cross-cutting CDR | 0 |
+| 2021 | [The New Kid on the Block: Negative Emissions through Greenhouse Gas Removal](https://openalex.org/W4289717955) | CDR in general | 0 |
 
 ---
 

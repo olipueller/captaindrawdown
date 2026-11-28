@@ -1,7 +1,7 @@
 ---
 title: "Rennielyn Rupert"
 description: "Rennielyn Rupert, Universiti of Malaysia Sabah, Malaysia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 2823 by activity, 85 by citations). 6 publications, h-index 4, 527 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/rennielyn-rupert-a5005661/"
 layout: "researcher"
 pathway: "Ocean CDR"

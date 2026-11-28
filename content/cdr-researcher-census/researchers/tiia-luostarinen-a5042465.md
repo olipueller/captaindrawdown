@@ -1,7 +1,7 @@
 ---
 title: "Tiia Luostarinen"
 description: "Tiia Luostarinen, University of Helsinki, Finland. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 68 by activity, 157 by citations; Europe rank 39 by activity, 60 by citations). 51 publications, h-index 4, 67 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/tiia-luostarinen-a5042465/"
 layout: "researcher"
 pathway: "Biomass Burial"

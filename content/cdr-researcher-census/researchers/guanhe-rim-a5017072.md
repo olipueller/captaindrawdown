@@ -1,7 +1,7 @@
 ---
 title: "Guanhe Rim"
 description: "Guanhe Rim, Georgia Institute of Technology, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 116 by activity, 12 by citations). 31 publications, h-index 19, 1,466 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/guanhe-rim-a5017072/"
 layout: "researcher"
 pathway: "DAC"

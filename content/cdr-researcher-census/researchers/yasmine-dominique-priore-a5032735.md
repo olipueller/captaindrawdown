@@ -1,7 +1,7 @@
 ---
 title: "Yasmine Dominique Priore"
 description: "Yasmine Dominique Priore, HES-SO University of Applied Sciences and Arts Western Switzerland, Switzerland. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 46 by activity, 118 by citations; Europe rank 22 by activity, 33 by citations). 18 publications, h-index 5, 137 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/yasmine-dominique-priore-a5032735/"
 layout: "researcher"
 pathway: "Biomass Burial"

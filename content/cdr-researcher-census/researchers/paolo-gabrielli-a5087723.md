@@ -1,7 +1,7 @@
 ---
 title: "Paolo Gabrielli"
 description: "Paolo Gabrielli, Carnegie Institution for Science, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 1584 by activity, 38 by citations), Mineralization (worldwide rank 1879 by activity, 73 by citations). 239 publications, h-index 35, 3,677 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/paolo-gabrielli-a5087723/"
 layout: "researcher"
 pathway: "BECCS"
@@ -45,11 +45,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 2, Cross-cutting CDR 1, Mineralization 1, DAC 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 2, CDR in general 1, Mineralization 1, DAC 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Carbon Dioxide Reduction and Removal toward Net-Zero: A Needed Change of Narrative](https://doi.org/10.1021/acs.iecr.5c00684)<br><small>Industrial & Engineering Chemistry Research · with Katrina Kloesel, [Viola Becattini](/cdr-researcher-census/researchers/viola-becattini-a5055416/), [Vittoria Bolongaro](/cdr-researcher-census/researchers/vittoria-bolongaro-a5092617/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | Cross-cutting CDR | 2 |
+| 2025 | [Carbon Dioxide Reduction and Removal toward Net-Zero: A Needed Change of Narrative](https://doi.org/10.1021/acs.iecr.5c00684)<br><small>Industrial & Engineering Chemistry Research · with Katrina Kloesel, [Viola Becattini](/cdr-researcher-census/researchers/viola-becattini-a5055416/), [Vittoria Bolongaro](/cdr-researcher-census/researchers/vittoria-bolongaro-a5092617/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | CDR in general | 2 |
 | 2022 | [Carbon dioxide mineralization in recycled concrete aggregates can contribute immediately to carbon-neutrality](https://doi.org/10.1016/j.resconrec.2022.106436)<br><small>Resources Conservation and Recycling · with [Lorenzo Rosa](/cdr-researcher-census/researchers/lorenzo-rosa-a5027453/), [Alessandro Andreotti](/cdr-researcher-census/researchers/alessandro-andreotti-a5087426/), [Viola Becattini](/cdr-researcher-census/researchers/viola-becattini-a5055416/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | BECCS; Mineralization | 111 |
 | 2021 | [Role of Carbon Capture, Storage, and Utilization to Enable a Net-Zero-CO<sub>2</sub>-Emissions Aviation Sector](https://doi.org/10.1021/acs.iecr.0c05392)<br><small>Industrial & Engineering Chemistry Research · with [Viola Becattini](/cdr-researcher-census/researchers/viola-becattini-a5055416/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | BECCS; DAC | 176 |
 

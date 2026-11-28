@@ -1,7 +1,7 @@
 ---
 title: "Alice Budai"
 description: "Alice Budai, Norwegian Institute of Bioeconomy Research, Norway. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 246 by activity, 13 by citations; Europe rank 79 by activity, 4 by citations). 42 publications, h-index 17, 2,855 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/alice-budai-a5036047/"
 layout: "researcher"
 pathway: "Biochar"

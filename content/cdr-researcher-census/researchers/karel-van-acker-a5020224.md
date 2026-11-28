@@ -1,7 +1,7 @@
 ---
 title: "Karel Van Acker"
 description: "Karel Van Acker, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 72 by activity, 678 by citations; Europe rank 15 by activity, 163 by citations). 276 publications, h-index 47, 9,020 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/karel-van-acker-a5020224/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

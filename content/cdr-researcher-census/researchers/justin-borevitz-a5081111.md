@@ -1,7 +1,7 @@
 ---
 title: "Justin Borevitz"
 description: "Justin Borevitz, Australian National University, Australia. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 303 by activity, 89 by citations). 188 publications, h-index 60, 17,470 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/justin-borevitz-a5081111/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 4, Biochar 3, Cross-cutting CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 4, Biochar 3, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -52,7 +52,7 @@ robots: "index, follow"
 | 2024 | [Measuring enhanced weathering: inorganic carbon-based approaches may be required to complement cation-based approaches](https://doi.org/10.3389/fclim.2024.1352825)<br><small>Frontiers in Climate · with [Heath Hasemer](/cdr-researcher-census/researchers/heath-hasemer-a5080400/), [Wolfram Buss](/cdr-researcher-census/researchers/wolfram-buss-a5038598/)</small> | Enhanced Weathering | 30 |
 | 2023 | [Stabilisation of soil organic matter with rock dust partially counteracted by plants](https://doi.org/10.1111/gcb.17052)<br><small>Global Change Biology · with [Wolfram Buss](/cdr-researcher-census/researchers/wolfram-buss-a5038598/), [Heath Hasemer](/cdr-researcher-census/researchers/heath-hasemer-a5080400/), Scott Ferguson</small> | Enhanced Weathering | 91 |
 | 2022 | [Mineral-enriched biochar delivers enhanced nutrient recovery and carbon dioxide removal](https://doi.org/10.1038/s43247-022-00394-w)<br><small>Communications Earth & Environment · with [Wolfram Buss](/cdr-researcher-census/researchers/wolfram-buss-a5038598/), Christian Wurzer, [David A.C. Manning](/cdr-researcher-census/researchers/david-ac-manning-a5016005/), [Eelco J. Rohling](/cdr-researcher-census/researchers/eelco-j-rohling-a5076761/), [Ondřej Mašek](/cdr-researcher-census/researchers/ondrej-masek-a5087096/)</small> | Biochar | 140 |
-| 2022 | [Submission to the Independent Review of Australian Carbon Credit Units](https://openalex.org/W7164240212)<br><small>with Alex Cox, Caitlyn Baljak, Chalaka Fernando, Paul R. Wyrwoll, Stuart Mark Howden, Thomas A. J. Biedermann and 2 more</small> | Cross-cutting CDR | 0 |
+| 2022 | [Submission to the Independent Review of Australian Carbon Credit Units](https://openalex.org/W7164240212)<br><small>with Alex Cox, Caitlyn Baljak, Chalaka Fernando, Paul R. Wyrwoll, Stuart Mark Howden, Thomas A. J. Biedermann and 2 more</small> | CDR in general | 0 |
 | 2021 | [Enhancing natural cycles in agro-ecosystems to boost plant carbon capture and soil storage](https://doi.org/10.1093/oxfclm/kgab006)<br><small>Oxford Open Climate Change · with [Wolfram Buss](/cdr-researcher-census/researchers/wolfram-buss-a5038598/), [Eelco J. Rohling](/cdr-researcher-census/researchers/eelco-j-rohling-a5076761/), Kirsty Yeates</small> | Biochar; Enhanced Weathering | 21 |
 
 ---

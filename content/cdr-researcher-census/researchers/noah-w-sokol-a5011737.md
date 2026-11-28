@@ -1,7 +1,7 @@
 ---
 title: "Noah W. Sokol"
 description: "Noah W. Sokol, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 56 by activity, 109 by citations). 9877 publications, h-index 23, 7,358 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/noah-w-sokol-a5011737/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 8, Biochar 1, Cross-cutting CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 8, Biochar 1, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -56,7 +56,7 @@ robots: "index, follow"
 | 2024 | [Applying minerals to soil to draw down atmospheric carbon dioxide through synergistic organic and inorganic pathways](https://doi.org/10.1038/s43247-024-01771-3)<br><small>Communications Earth & Environment · with [Wolfram Buss](/cdr-researcher-census/researchers/wolfram-buss-a5038598/), [Eelco J. Rohling](/cdr-researcher-census/researchers/eelco-j-rohling-a5076761/), [Heath Hasemer](/cdr-researcher-census/researchers/heath-hasemer-a5080400/), [Justin Borevitz](/cdr-researcher-census/researchers/justin-borevitz-a5081111/)</small> | Biochar; Enhanced Weathering | 67 |
 | 2024 | [Reduced accrual of mineral-associated organic matter after two years of enhanced rock weathering in cropland soils, though no net losses of soil organic carbon](https://doi.org/10.1007/s10533-024-01160-0)<br><small>Biogeochemistry · with [Benjamin Z. Houlton](/cdr-researcher-census/researchers/benjamin-z-houlton-a5072170/), Emily K. Geoghegan, Eric Slessarev, Heath Goertzen, [Iris Holzer](/cdr-researcher-census/researchers/iris-holzer-a5020373/), [Isabel P. Montañez](/cdr-researcher-census/researchers/isabel-p-montanez-a5081538/) and 7 more</small> | Enhanced Weathering | 57 |
 | 2024 | [Testing the potential of ERW in California working lands: challenges and opportunities](https://doi.org/10.22541/essoar.173524642.29644351/v1)<br><small>preprint · with Seth Whiteaker, Anthony Debons, [Iris Holzer](/cdr-researcher-census/researchers/iris-holzer-a5020373/), [Isabel P. Montañez](/cdr-researcher-census/researchers/isabel-p-montanez-a5081538/), [Jaeeun Sohng](/cdr-researcher-census/researchers/jaeeun-sohng-a5054138/), Karen Esquivel and 2 more</small> | Enhanced Weathering | 1 |
-| 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/) and 74 more</small> | Cross-cutting CDR | 75 |
+| 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/) and 74 more</small> | CDR in general | 75 |
 
 ---
 

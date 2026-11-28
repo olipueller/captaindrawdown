@@ -1,10 +1,10 @@
 ---
 title: "Jerry Tjiputra"
-description: "Jerry Tjiputra, NORCE Research AS, Norway. CDR Researcher Census top lists (2026-12): Cross-cutting CDR (worldwide rank 53 by activity, 493 by citations; Europe rank 38 by activity, 242 by citations). 312 publications, h-index 54, 14,202 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+description: "Jerry Tjiputra, NORCE Research AS, Norway. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 53 by activity, 493 by citations; Europe rank 38 by activity, 242 by citations). 312 publications, h-index 54, 14,202 citations (OpenAlex, all fields)."
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/jerry-tjiputra-a5063959/"
 layout: "researcher"
-pathway: "Cross-cutting CDR"
+pathway: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
@@ -29,8 +29,8 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>NORCE Research AS</td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
-  <tr><th>Primary pathway</th><td>Cross-cutting CDR: Cross-cutting research supporting multiple CDR pathways or the general CDR field.</td></tr>
-  <tr><th>Top lists, Cross-cutting CDR</th><td>worldwide: rank 53 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 493 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 38 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 242 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 53 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 493 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 38 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 242 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Eminent</td></tr>
   <tr><th>h-index</th><td>54</td></tr>
   <tr><th>Citations</th><td>14,202</td></tr>
@@ -44,17 +44,17 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Cross-cutting CDR 7. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 7. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Land carbon response to positive, zero, and negative CO <sub>2</sub> emissions across Earth system models](https://openalex.org/W7152019078)<br><small>with Abigail L. S. Swann, Anastasia Romanou, Benjamin M. Sanderson, Charles D. Koven, [Chris Jones](/cdr-researcher-census/researchers/chris-jones-a5025928/), Cristian Proistosescu and 11 more</small> | Cross-cutting CDR | 0 |
-| 2026 | [Response of the Southern Ocean Air‐Sea CO 2 Flux to Positive and Negative Emissions](https://openalex.org/W7223348402)<br><small>with Precious Mongwe, Nadine Goris, Yeray Santana‐Falcón, Yign Noh, Takamitsu Ito</small> | Cross-cutting CDR | 0 |
-| 2026 | [Is Anthropogenic Climate Change Reversible? Results from CDRMIP on transient Earth system response under atmospheric CO 2 increase and decrease](https://openalex.org/W7225875177)<br><small>preprint · with [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), A. Yamamoto, Andrew Lenton, Andy Wiltshire, Aurich Jeltsch‐Thömmes, Ben Kravitz and 26 more</small> | Cross-cutting CDR | 0 |
-| 2025 | [Degrees of reversibility of ocean deoxygenation in an atmospheric carbon dioxide removal scenario](https://doi.org/10.1088/1748-9326/ade900)<br><small>Environmental Research Letters · with Estela A. Monteiro, A. Wiltshire, [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), James R. Christian, Jasmin G. John, Michio Kawamiya and 2 more</small> | Cross-cutting CDR | 5 |
-| 2024 | [Carbon cycle feedbacks in an idealized simulation and a scenario simulation of negative emissions in CMIP6 Earth system models](https://doi.org/10.5194/bg-21-411-2024)<br><small>Biogeosciences · with Ali Asaadi, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/), [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), [Roland Séférian](/cdr-researcher-census/researchers/roland-seferian-a5019912/), Spencer Liddicoat, Tomohiro Hajima and 3 more</small> | Cross-cutting CDR | 38 |
-| 2024 | [Sensitivity of the Southern Ocean CO2 sink to a rapid increase and subsequent decrease of atmospheric CO2](https://doi.org/10.22541/essoar.173159926.64991991/v1)<br><small>preprint · with Precious Mongwe, Kyung Min Noh, Nadine Goris, Yeray Santana‐Falcón, Takamitsu Ito</small> | Cross-cutting CDR | 0 |
-| 2023 | [Carbon cycle feedbacks in an idealized and a scenario simulation of negative emissions in CMIP6 Earth system models](https://doi.org/10.5194/egusphere-2023-1127)<br><small>preprint · with Ali Asaadi, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/), [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), [Roland Séférian](/cdr-researcher-census/researchers/roland-seferian-a5019912/), Spencer Liddicoat, Tomohiro Hajima and 3 more</small> | Cross-cutting CDR | 2 |
+| 2026 | [Land carbon response to positive, zero, and negative CO <sub>2</sub> emissions across Earth system models](https://openalex.org/W7152019078)<br><small>with Abigail L. S. Swann, Anastasia Romanou, Benjamin M. Sanderson, Charles D. Koven, [Chris Jones](/cdr-researcher-census/researchers/chris-jones-a5025928/), Cristian Proistosescu and 11 more</small> | CDR in general | 0 |
+| 2026 | [Response of the Southern Ocean Air‐Sea CO 2 Flux to Positive and Negative Emissions](https://openalex.org/W7223348402)<br><small>with Precious Mongwe, Nadine Goris, Yeray Santana‐Falcón, Yign Noh, Takamitsu Ito</small> | CDR in general | 0 |
+| 2026 | [Is Anthropogenic Climate Change Reversible? Results from CDRMIP on transient Earth system response under atmospheric CO 2 increase and decrease](https://openalex.org/W7225875177)<br><small>preprint · with [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), A. Yamamoto, Andrew Lenton, Andy Wiltshire, Aurich Jeltsch‐Thömmes, Ben Kravitz and 26 more</small> | CDR in general | 0 |
+| 2025 | [Degrees of reversibility of ocean deoxygenation in an atmospheric carbon dioxide removal scenario](https://doi.org/10.1088/1748-9326/ade900)<br><small>Environmental Research Letters · with Estela A. Monteiro, A. Wiltshire, [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), James R. Christian, Jasmin G. John, Michio Kawamiya and 2 more</small> | CDR in general | 5 |
+| 2024 | [Carbon cycle feedbacks in an idealized simulation and a scenario simulation of negative emissions in CMIP6 Earth system models](https://doi.org/10.5194/bg-21-411-2024)<br><small>Biogeosciences · with Ali Asaadi, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/), [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), [Roland Séférian](/cdr-researcher-census/researchers/roland-seferian-a5019912/), Spencer Liddicoat, Tomohiro Hajima and 3 more</small> | CDR in general | 38 |
+| 2024 | [Sensitivity of the Southern Ocean CO2 sink to a rapid increase and subsequent decrease of atmospheric CO2](https://doi.org/10.22541/essoar.173159926.64991991/v1)<br><small>preprint · with Precious Mongwe, Kyung Min Noh, Nadine Goris, Yeray Santana‐Falcón, Takamitsu Ito</small> | CDR in general | 0 |
+| 2023 | [Carbon cycle feedbacks in an idealized and a scenario simulation of negative emissions in CMIP6 Earth system models](https://doi.org/10.5194/egusphere-2023-1127)<br><small>preprint · with Ali Asaadi, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/), [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), [Roland Séférian](/cdr-researcher-census/researchers/roland-seferian-a5019912/), Spencer Liddicoat, Tomohiro Hajima and 3 more</small> | CDR in general | 2 |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Sofia K. Lazareva"
 description: "Sofia K. Lazareva, College of Engineering, Australia. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 98 by activity, 1029 by citations). 5 publications, h-index 3, 28 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/sofia-k-lazareva-a5013548/"
 layout: "researcher"
 pathway: "DAC"

@@ -1,7 +1,7 @@
 ---
 title: "Alberto Calloni"
 description: "Alberto Calloni, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 34 by activity, 179 by citations). 132 publications, h-index 24, 1,695 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/alberto-calloni-a5035253/"
 layout: "researcher"
 pathway: "Mineralization"

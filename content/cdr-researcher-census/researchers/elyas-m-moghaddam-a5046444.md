@@ -1,7 +1,7 @@
 ---
 title: "Elyas M. Moghaddam"
 description: "Elyas M. Moghaddam, Delft University of Technology, Netherlands. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2107 by activity, 68 by citations; Europe rank 846 by activity, 39 by citations). 15 publications, h-index 9, 544 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/elyas-m-moghaddam-a5046444/"
 layout: "researcher"
 pathway: "BECCS"

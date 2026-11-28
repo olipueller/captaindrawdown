@@ -1,7 +1,7 @@
 ---
 title: "Nikolas Hagemann"
 description: "Nikolas Hagemann, Ithaka Institute for Carbon Strategies, Switzerland. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 1 by activity, 33 by citations; Europe rank 1 by activity, 12 by citations), BECCS (worldwide rank 28 by activity, 1749 by citations; Europe rank 21 by activity, 751 by citations), Enhanced Weathering (worldwide rank 59 by activity, 410 by citations; Europe rank 38 by activity, 177 by citations). 92 publications, h-index 23, 4,544 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/nikolas-hagemann-a5062868/"
 layout: "researcher"
 pathway: "Biochar"
@@ -46,7 +46,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-24 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 23, Enhanced Weathering 7, BECCS 5, Cross-cutting CDR 1, DAC 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+24 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 23, Enhanced Weathering 7, BECCS 5, CDR in general 1, DAC 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -54,7 +54,7 @@ robots: "index, follow"
 | 2026 | [Biochar dominated the combined effect of silicate rock powder and biochar application on extracellular enzyme kinetics and nutrient dynamics in a sandy soil](https://openalex.org/W7155219453)<br><small>with Maria Ansari, [Annette Eschenbach](/cdr-researcher-census/researchers/annette-eschenbach-a5006233/), [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), [Johannes Meyer zu Drewer](/cdr-researcher-census/researchers/johannes-meyer-zu-drewer-a5089195/), Michaela A. Dippold, [Susanne E. Hamburger](/cdr-researcher-census/researchers/susanne-e-hamburger-a5116618/) and 2 more</small> | Biochar; Enhanced Weathering | 3 |
 | 2026 | [Combining biochar and basanite rock powder enhances carbon dioxide removal by carbonate alkalinity production](https://openalex.org/W7167264472)<br><small>with [Johannes Meyer zu Drewer](/cdr-researcher-census/researchers/johannes-meyer-zu-drewer-a5089195/), [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/), Marcela Cárcamo Pérez, Maria Ansari, [Maria-Elena Vorrath](/cdr-researcher-census/researchers/maria-elena-vorrath-a5010895/), [Thorben Amann](/cdr-researcher-census/researchers/thorben-amann-a5051923/)</small> | Biochar; Enhanced Weathering | 3 |
 | 2026 | [Techno-economics and value judgments of modeling biochar production for carbon removal in climate change mitigation scenarios](https://openalex.org/W7203500345)<br><small>with Tabea Dorndorf, [Anne Merfort](/cdr-researcher-census/researchers/anne-merfort-a5022363/), [Sabine Fuss](/cdr-researcher-census/researchers/sabine-fuss-a5011197/), [Jessica Strefler](/cdr-researcher-census/researchers/jessica-strefler-a5056511/)</small> | Biochar | 2 |
-| 2026 | [Methane Emissions Offsetting With Temporary Carbon Sinks](https://openalex.org/W7163573170)<br><small>with Hans-Peter Schmidt</small> | Cross-cutting CDR | 1 |
+| 2026 | [Methane Emissions Offsetting With Temporary Carbon Sinks](https://openalex.org/W7163573170)<br><small>with Hans-Peter Schmidt</small> | CDR in general | 1 |
 | 2026 | [Rock-enhanced biochar exhibits similar priming effect as pure biochar application while improving short-term carbon stabilization in agricultural soils](https://openalex.org/W7165399561)<br><small>with Maria Seedtke, Annemarie Lübeck, [Annette Eschenbach](/cdr-researcher-census/researchers/annette-eschenbach-a5006233/), [Johannes Meyer zu Drewer](/cdr-researcher-census/researchers/johannes-meyer-zu-drewer-a5089195/), [Joscha N. Becker](/cdr-researcher-census/researchers/joscha-n-becker-a5012439/)</small> | Biochar; Enhanced Weathering | 0 |
 | 2026 | [The hydrogen puzzle in rock-enhanced biochar: Pyrogenic coating, mineral redox and pore accessibility](https://openalex.org/W7202294715)<br><small>with [Johannes Meyer zu Drewer](/cdr-researcher-census/researchers/johannes-meyer-zu-drewer-a5089195/), Amin Ghafarpour, Andreas Kappler, [Arka Rudra](/cdr-researcher-census/researchers/arka-rudra-a5091328/), [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/), Calogero Librici and 11 more</small> | Biochar; Enhanced Weathering | 0 |
 | 2026 | [D2.4: Report on field trials of the biochar](https://openalex.org/W7213872757) | Biochar | 0 |

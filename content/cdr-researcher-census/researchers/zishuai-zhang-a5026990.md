@@ -1,7 +1,7 @@
 ---
 title: "Zishuai Zhang"
 description: "Zishuai Zhang, Peking University, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 88 by activity, 934 by citations). 67 publications, h-index 19, 2,372 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/zishuai-zhang-a5026990/"
 layout: "researcher"
 pathway: "Ocean CDR"

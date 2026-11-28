@@ -1,7 +1,7 @@
 ---
 title: "Simon H. Pang"
 description: "Simon H. Pang, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 3 by activity, 90 by citations). 93 publications, h-index 28, 3,476 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/simon-h-pang-a5037709/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-31 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 28, BECCS 2, Cross-cutting CDR 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+31 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 28, BECCS 2, CDR in general 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -68,7 +68,7 @@ robots: "index, follow"
 | 2024 | [Support-free adsorbents for CO2 capture from air](https://openalex.org/W4392674651)<br><small>with Melinda Lia Wah Jue</small> | DAC | 0 |
 | 2024 | [Understanding the Role of Hydroxyl Functionalization in Linear Poly(ethylenimine) for Oxidation-Resistant Direct Air Capture of CO2](https://doi.org/10.26434/chemrxiv-2024-7nzl8)<br><small>preprint · with Anthony J. Varni, Amitesh Maiti, [Elwin Hunter‐Sellars](/cdr-researcher-census/researchers/elwin-huntersellars-a5057320/), L. Thigpen, Marcos F. Calegari Andrade, Maxwell A. T. Marple and 1 more</small> | DAC | 0 |
 | 2023 | [Contributions of CO <sub>2</sub> , O <sub>2</sub> , and H <sub>2</sub> O to the Oxidative Stability of Solid Amine Direct Air Capture Sorbents at Intermediate Temperature](https://doi.org/10.1021/acsami.3c08140)<br><small>ACS Applied Materials & Interfaces · with Yoseph A. Guta, [Carsten Sievers](/cdr-researcher-census/researchers/carsten-sievers-a5088976/), Giada Innocenti, Juliana S. A. Carneiro, [Miles A. Sakwa‐Novak](/cdr-researcher-census/researchers/miles-a-sakwanovak-a5020907/), [Sichi Li](/cdr-researcher-census/researchers/sichi-li-a5001581/) and 1 more</small> | DAC | 85 |
-| 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/) and 74 more</small> | Cross-cutting CDR | 75 |
+| 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/) and 74 more</small> | CDR in general | 75 |
 | 2023 | [Fundamental Insight into Humid CO <sub>2</sub> Uptake in Direct Air Capture Nanocomposites Using Fluorescence and Portable NMR Relaxometry](https://doi.org/10.1021/acs.jpcc.3c03653)<br><small>The Journal of Physical Chemistry C · with Glory A. Russell-Parks, Brian G. Trewyn, Maxwell A. T. Marple, Nicholas A. Strange, Noémi Leick, Wade A. Braunecker</small> | DAC | 33 |
 | 2023 | [Fundamental Insight into Humid CO2 Uptake in Direct Air Capture Nanocomposites Using Fluorescence and Portable NMR Relaxometry](https://doi.org/10.26434/chemrxiv-2023-4vdb1)<br><small>preprint · with Glory A. Russell-Parks, Brian G. Trewyn, Maxwell A. T. Marple, Nicholas A. Strange, Noémi Leick, Wade A. Braunecker</small> | DAC | 2 |
 | 2023 | [Proton NMR Relaxometry as a Rapid and Non-Destructive Technique for Probing Degradation of Supported Poly(ethylenimine) for CO2 Direct Air Capture](http://dx.doi.org/10.26434/chemrxiv-2023-hpssl)<br><small>preprint · with [Elwin Hunter‐Sellars](/cdr-researcher-census/researchers/elwin-huntersellars-a5057320/), Hannah V. Eshelman, Julia D. Kerr, Maxwell A. T. Marple, [Miles A. Sakwa‐Novak](/cdr-researcher-census/researchers/miles-a-sakwanovak-a5020907/), Zoe A. Pollard</small> | DAC | 0 |
@@ -77,7 +77,7 @@ robots: "index, follow"
 | 2022 | [Volatile Products of the Autoxidation of Poly(ethylenimine) in CO<sub>2</sub> Sorbents](https://doi.org/10.1021/acs.jpcc.1c09949)<br><small>The Journal of Physical Chemistry C · with Joan Racicot, Abigayle Clabaugh, Cassandra Hertz, Eric W. Ping, [Sichi Li](/cdr-researcher-census/researchers/sichi-li-a5001581/), Sneha A. Akhade and 1 more</small> | DAC | 36 |
 | 2022 | [Probing the Kinetic Origin of Varying Oxidative Stability of Ethyl‐ vs. Propyl‐spaced Amines for Direct Air Capture](https://doi.org/10.1002/cssc.202201908)<br><small>ChemSusChem · with [Sichi Li](/cdr-researcher-census/researchers/sichi-li-a5001581/), Amitesh Maiti, Anthony J. Varni, Hannah V. Eshelman, Maira R. Cerón, Sneha A. Akhade</small> | DAC | 29 |
 | 2022 | [Fluorescent Probe of Aminopolymer Mobility in Bulk and in Nanoconfined Direct Air CO<sub>2</sub> Capture Supports](https://doi.org/10.1021/acs.jpcc.2c01099)<br><small>The Journal of Physical Chemistry C · with Helen Correll, Glory A. Russell-Parks, Noémi Leick, Rachel E. Mow, Thomas Gennett, Wade A. Braunecker</small> | DAC | 16 |
-| 2022 | [Initial Considerations for Large-Scale Carbon Removal in the United States](https://doi.org/10.2172/1867535)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Briana Schmidt, Eric Slessarev, George Peridas, Sarah E. Baker</small> | Cross-cutting CDR | 2 |
+| 2022 | [Initial Considerations for Large-Scale Carbon Removal in the United States](https://doi.org/10.2172/1867535)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Briana Schmidt, Eric Slessarev, George Peridas, Sarah E. Baker</small> | CDR in general | 2 |
 | 2021 | [Transport Cost for Carbon Removal Projects With Biomass and CO2 Storage](https://openalex.org/W3160362633)<br><small>with [Hannah Goldstein](/cdr-researcher-census/researchers/hannah-goldstein-a5078253/), Joshuah K. Stolaroff, [Roger D. Aines](/cdr-researcher-census/researchers/roger-d-aines-a5055698/), Sarah E. Baker, Wenqin Li, Whitney Kirkendall</small> | BECCS | 61 |
 
 ---

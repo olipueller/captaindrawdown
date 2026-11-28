@@ -1,7 +1,7 @@
 ---
 title: "Alberto Almena"
 description: "Alberto Almena, Universidad de Salamanca, Spain. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 80 by activity, 7 by citations; Europe rank 57 by activity, 6 by citations). 24 publications, h-index 10, 784 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/alberto-almena-a5045274/"
 layout: "researcher"
 pathway: "BECCS"

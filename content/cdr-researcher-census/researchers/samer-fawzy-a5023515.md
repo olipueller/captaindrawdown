@@ -1,7 +1,7 @@
 ---
 title: "Samer Fawzy"
 description: "Samer Fawzy, Queen's University Belfast, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 275 by activity, 22 by citations; Europe rank 85 by activity, 6 by citations). 30 publications, h-index 18, 7,655 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/samer-fawzy-a5023515/"
 layout: "researcher"
 pathway: "Biochar"

@@ -1,7 +1,7 @@
 ---
 title: "Dominik Keiner"
 description: "Dominik Keiner, Lappeenranta-Lahti University of Technology, Finland. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 47 by activity, 79 by citations). 52 publications, h-index 20, 1,989 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/dominik-keiner-a5015267/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,16 +44,16 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 3, Cross-cutting CDR 3, Mineralization 2, Enhanced Weathering 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 3, CDR in general 3, Mineralization 2, Enhanced Weathering 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Techno-economic assessment of electricity-based graphene production from atmospheric carbon dioxide as a potential negative emission option](https://openalex.org/W7138346193)<br><small>with Maheshika H.K. Premarathna, [Christian Breyer](/cdr-researcher-census/researchers/christian-breyer-a5078913/)</small> | DAC | 8 |
-| 2026 | [Allocation of global carbon dioxide removal based on societal preferences between historical responsibility and resource opportunity (presentation)](https://openalex.org/W7170510931)<br><small>with Mohammad H Hasan, [Christian Breyer](/cdr-researcher-census/researchers/christian-breyer-a5078913/)</small> | Cross-cutting CDR | 0 |
+| 2026 | [Allocation of global carbon dioxide removal based on societal preferences between historical responsibility and resource opportunity (presentation)](https://openalex.org/W7170510931)<br><small>with Mohammad H Hasan, [Christian Breyer](/cdr-researcher-census/researchers/christian-breyer-a5078913/)</small> | CDR in general | 0 |
 | 2026 | [Carbon dioxide removal enables climate planetary boundary compliance in cost-effective energy-industry transition pathways](https://openalex.org/W7220743598)<br><small>preprint · with Dmitrii Bogdanov, Gabriel Lopez, Jalaluddin Moradimoayyed, Mehdi Khatibi, [Christian Breyer](/cdr-researcher-census/researchers/christian-breyer-a5078913/)</small> | DAC | 0 |
-| 2025 | [Assessment of technologies and economics for carbon dioxide removal from a portfolio perspective](https://doi.org/10.1016/j.ijggc.2024.104297)<br><small>International journal of greenhouse gas control · with Andreas Mühlbauer, Christoph Gerhards, Michael Sterner, Upeksha Caldera, [Christian Breyer](/cdr-researcher-census/researchers/christian-breyer-a5078913/)</small> | Cross-cutting CDR | 39 |
+| 2025 | [Assessment of technologies and economics for carbon dioxide removal from a portfolio perspective](https://doi.org/10.1016/j.ijggc.2024.104297)<br><small>International journal of greenhouse gas control · with Andreas Mühlbauer, Christoph Gerhards, Michael Sterner, Upeksha Caldera, [Christian Breyer](/cdr-researcher-census/researchers/christian-breyer-a5078913/)</small> | CDR in general | 39 |
 | 2025 | [Seeking El Dorado: Iceland’s carbon dioxide removal service opportunities to meet global demand and a new lens on overnight transition cost](https://doi.org/10.1016/j.gr.2025.11.016)<br><small>Gondwana Research · with Siavash Khalili, Yousef Pourjamal, [Christian Breyer](/cdr-researcher-census/researchers/christian-breyer-a5078913/)</small> | Mineralization | 6 |
-| 2025 | [Area demand quantification for energy system-integrated negative emissions based on carbon dioxide removal portfolios](https://doi.org/10.1088/1748-9326/adccd9)<br><small>Environmental Research Letters · with Andreas Mühlbauer, Christoph Gerhards, [Christian Breyer](/cdr-researcher-census/researchers/christian-breyer-a5078913/)</small> | Cross-cutting CDR | 5 |
+| 2025 | [Area demand quantification for energy system-integrated negative emissions based on carbon dioxide removal portfolios](https://doi.org/10.1088/1748-9326/adccd9)<br><small>Environmental Research Letters · with Andreas Mühlbauer, Christoph Gerhards, [Christian Breyer](/cdr-researcher-census/researchers/christian-breyer-a5078913/)</small> | CDR in general | 5 |
 | 2024 | [Analysis of production routes for silicon carbide using air as carbon source empowering negative emissions](https://doi.org/10.1007/s11027-023-10100-6)<br><small>Mitigation and Adaptation Strategies for Global Change · with Andreas Mühlbauer, Tansu Galimova, [Christian Breyer](/cdr-researcher-census/researchers/christian-breyer-a5078913/)</small> | DAC | 33 |
 | 2024 | [Techno-economic insights and deployment prospects of permanent carbon dioxide sequestration in solid carbonates](https://doi.org/10.1039/d4ee03166k)<br><small>Energy & Environmental Science · with Andreas Mühlbauer, [Christian Breyer](/cdr-researcher-census/researchers/christian-breyer-a5078913/)</small> | Enhanced Weathering; Mineralization | 29 |
 

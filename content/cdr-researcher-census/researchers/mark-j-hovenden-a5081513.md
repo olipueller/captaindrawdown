@@ -1,7 +1,7 @@
 ---
 title: "Mark J. Hovenden"
 description: "Mark J. Hovenden, University of Tasmania, Australia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 2821 by activity, 77 by citations). 148 publications, h-index 37, 6,361 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/mark-j-hovenden-a5081513/"
 layout: "researcher"
 pathway: "Ocean CDR"

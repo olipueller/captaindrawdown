@@ -1,7 +1,7 @@
 ---
 title: "William Joe Sagues"
 description: "William Joe Sagues, North Carolina State University, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 1 by activity, 157 by citations), Biomass Burial (worldwide rank 11 by activity, 19 by citations). 60 publications, h-index 19, 1,431 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/william-joe-sagues-a5008564/"
 layout: "researcher"
 pathway: "BECCS"
@@ -45,7 +45,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-15 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 12, Biochar 4, Biomass Burial 3, Cross-cutting CDR 2, Mineralization 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+15 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 12, Biochar 4, Biomass Burial 3, CDR in general 2, Mineralization 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -60,10 +60,10 @@ robots: "index, follow"
 | 2025 | [Gaseous carbon dioxide removal from composting of biomass and cotton textile waste](https://doi.org/10.1016/j.wasman.2025.115108)<br><small>Waste Management · with [Ethan Woods](/cdr-researcher-census/researchers/ethan-woods-a5055067/), Jesse Daystar, Perry Berlin</small> | BECCS | 1 |
 | 2025 | [Biocarbon Flow Capacitors (BFCs) for Energy Storage and Carbon Removal](https://doi.org/10.1149/ma2025-02197mtgabs)<br><small>ECS Meeting Abstracts · with Nate T. Garland, Alan Ferris</small> | Biochar | 0 |
 | 2024 | [Biomass composting with gaseous carbon dioxide capture](https://doi.org/10.1039/d3su00411b)<br><small>RSC Sustainability · with [Ethan Woods](/cdr-researcher-census/researchers/ethan-woods-a5055067/), [Nicolás M. Clauser](/cdr-researcher-census/researchers/nicolas-m-clauser-a5072899/), Perry Berlin, Vanessa Rondón Berrio, Yaojing Qiu</small> | BECCS | 8 |
-| 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/) and 74 more</small> | Cross-cutting CDR | 75 |
+| 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/) and 74 more</small> | CDR in general | 75 |
 | 2023 | [Leveraging the bioeconomy for carbon drawdown](https://doi.org/10.1039/d2gc02483g)<br><small>Green Chemistry · with [John Dees](/cdr-researcher-census/researchers/john-dees-a5035642/), [A. J. Simon](/cdr-researcher-census/researchers/a-j-simon-a5016160/), [Ethan Woods](/cdr-researcher-census/researchers/ethan-woods-a5055067/), [Hannah Goldstein](/cdr-researcher-census/researchers/hannah-goldstein-a5078253/), [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/)</small> | BECCS; Biochar; Biomass Burial | 72 |
 | 2023 | [Leveraging the bioeconomy for carbon drawdown](https://doi.org/10.2172/1988214)<br><small>with [John Dees](/cdr-researcher-census/researchers/john-dees-a5035642/), [A. J. Simon](/cdr-researcher-census/researchers/a-j-simon-a5016160/), A. Simón, [Ethan Woods](/cdr-researcher-census/researchers/ethan-woods-a5055067/), Hannah Goldsein, USDOE National Nuclear Security Administration (NNSA) and 1 more</small> | BECCS; Biochar | 0 |
-| 2022 | [Coupling Circularity With Carbon Negativity in Food and Agriculture Systems](https://doi.org/10.13031/ja.14908)<br><small>Journal of the ASABE · with Lillian Lower, Jay J. Cheng, Julia Cunniffe</small> | Cross-cutting CDR | 9 |
+| 2022 | [Coupling Circularity With Carbon Negativity in Food and Agriculture Systems](https://doi.org/10.13031/ja.14908)<br><small>Journal of the ASABE · with Lillian Lower, Jay J. Cheng, Julia Cunniffe</small> | CDR in general | 9 |
 
 ---
 

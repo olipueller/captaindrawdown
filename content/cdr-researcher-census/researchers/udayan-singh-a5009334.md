@@ -1,7 +1,7 @@
 ---
 title: "Udayan Singh"
 description: "Udayan Singh, Argonne National Laboratory, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 194 by activity, 82 by citations). 65 publications, h-index 19, 1,076 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/udayan-singh-a5009334/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 2, DAC 2, BECCS 1, Biochar 1, Biomass Burial 1, Cross-cutting CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 2, DAC 2, BECCS 1, Biochar 1, Biomass Burial 1, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -53,7 +53,7 @@ robots: "index, follow"
 | 2025 | [Best Practices for Life Cycle Assessment (LCA) of Biomass Carbon Removal and Storage (BiCRS) Technologies](https://openalex.org/W7164986973)<br><small>with [Eric C. D. Tan](/cdr-researcher-census/researchers/eric-c-d-tan-a5003973/), [Greg Cooney](/cdr-researcher-census/researchers/greg-cooney-a5110104/), [Hao Cai](/cdr-researcher-census/researchers/hao-cai-a5138781/), Michael Shell, [Michael Wang](/cdr-researcher-census/researchers/michael-wang-a5138760/), [T. H. Hawkins](/cdr-researcher-census/researchers/t-h-hawkins-a5022963/) and 3 more</small> | BECCS; Biochar; Biomass Burial | 17 |
 | 2024 | [Putting the genie back in the bottle: Decarbonizing petroleum with direct air capture and enhanced oil recovery](https://doi.org/10.1016/j.ijggc.2024.104281)<br><small>International journal of greenhouse gas control · with Jayant Singh, Gonzalo Rodriguez-García, Vikram Vishal, Robert P. Anex</small> | DAC | 11 |
 | 2022 | [Capture or curtail: The potential and performance of direct air capture powered through excess renewable electricity](https://doi.org/10.1016/j.ecmx.2022.100230)<br><small>Energy Conversion and Management X · with Lisa M. Colosi</small> | DAC | 47 |
-| 2021 | [The case for estimating carbon return on investment (CROI) for CCUS platforms](https://openalex.org/W3119530030)<br><small>with Lisa M. Colosi</small> | Cross-cutting CDR | 55 |
+| 2021 | [The case for estimating carbon return on investment (CROI) for CCUS platforms](https://openalex.org/W3119530030)<br><small>with Lisa M. Colosi</small> | CDR in general | 55 |
 
 ---
 

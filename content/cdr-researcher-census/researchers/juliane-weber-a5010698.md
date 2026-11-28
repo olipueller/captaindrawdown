@@ -1,7 +1,7 @@
 ---
 title: "Juliane Weber"
 description: "Juliane Weber, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 39 by activity, 100 by citations), DAC (worldwide rank 76 by activity, 376 by citations). 87 publications, h-index 17, 800 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/juliane-weber-a5010698/"
 layout: "researcher"
 pathway: "DAC"

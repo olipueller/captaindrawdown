@@ -1,7 +1,7 @@
 ---
 title: "Kathryn A. Mumford"
 description: "Kathryn A. Mumford, The University of Melbourne, Australia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 96 by activity, 350 by citations). 169 publications, h-index 35, 5,357 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/kathryn-a-mumford-a5091386/"
 layout: "researcher"
 pathway: "DAC"

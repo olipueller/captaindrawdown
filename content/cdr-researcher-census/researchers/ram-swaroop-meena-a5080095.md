@@ -1,7 +1,7 @@
 ---
 title: "Ram Swaroop Meena"
 description: "Ram Swaroop Meena, Banaras Hindu University, India. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 67 by activity, 2606 by citations). 377 publications, h-index 70, 13,947 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/ram-swaroop-meena-a5080095/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 6, Cross-cutting CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 6, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -54,7 +54,7 @@ robots: "index, follow"
 | 2024 | [Microbial dynamics and carbon stability under biochar-amended soils](https://doi.org/10.1016/b978-0-443-15506-2.00007-9)<br><small>Elsevier eBooks · with Shreyas Bagrecha, Artika Singh, Kadagonda Nithinkumar, Nilutpal Saikia, Shiv Vendra Singh</small> | Biochar | 15 |
 | 2024 | [Biochar enhances carbon stability and regulates greenhouse gas flux under crop production systems](https://doi.org/10.1016/b978-0-443-15506-2.00021-3)<br><small>Elsevier eBooks · with Anamika Barman, Anurag Bera, Priyanka Saha, Saptaparnee Dey, Shiv Vendra Singh, Suman Sen and 1 more</small> | Biochar | 2 |
 | 2024 | [The use of biochar to reduce carbon footprint: toward net zero emission from agriculture](https://doi.org/10.1016/b978-0-443-15506-2.00001-8)<br><small>Elsevier eBooks · with Anurag Bera, Anamika Barman, Priyanka Saha</small> | Biochar | 1 |
-| 2022 | [CO2 Capture, Storage, and Environmental Sustainability: Plan, Policy, and Challenges](https://doi.org/10.1007/978-981-19-6179-3_7)<br><small>with Abhishek Raj, Arnab Banerjee, Manoj Kumar Jhariya, Surendra Singh Bargali, Bhimappa Honnappa Kittur</small> | Cross-cutting CDR | 22 |
+| 2022 | [CO2 Capture, Storage, and Environmental Sustainability: Plan, Policy, and Challenges](https://doi.org/10.1007/978-981-19-6179-3_7)<br><small>with Abhishek Raj, Arnab Banerjee, Manoj Kumar Jhariya, Surendra Singh Bargali, Bhimappa Honnappa Kittur</small> | CDR in general | 22 |
 
 ---
 

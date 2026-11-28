@@ -1,7 +1,7 @@
 ---
 title: "Ellen R. Gräber"
 description: "Ellen R. Gräber, Agricultural Research Organization, Israel. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 8212 by activity, 17 by citations). 147 publications, h-index 55, 13,554 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/ellen-r-graber-a5008172/"
 layout: "researcher"
 pathway: "Biochar"

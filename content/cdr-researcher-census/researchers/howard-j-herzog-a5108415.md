@@ -1,7 +1,7 @@
 ---
 title: "Howard J. Herzog"
 description: "Howard J. Herzog, Massachusetts Institute of Technology, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2354 by activity, 18 by citations). 268 publications, h-index 45, 15,952 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/howard-j-herzog-a5108415/"
 layout: "researcher"
 pathway: "DAC"
@@ -41,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 7, Cross-cutting CDR 1, BECCS 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 7, CDR in general 1, BECCS 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Carbon Removal](https://doi.org/10.7551/mitpress/15312.001.0001)<br><small>The MIT Press eBooks · with [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/)</small> | Cross-cutting CDR | 3 |
+| 2025 | [Carbon Removal](https://doi.org/10.7551/mitpress/15312.001.0001)<br><small>The MIT Press eBooks · with [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/)</small> | CDR in general | 3 |
 | 2024 | [Getting real about capturing carbon from the air](https://doi.org/10.1016/j.oneear.2024.08.011)<br><small>One Earth · with [Angelo Gurgel](/cdr-researcher-census/researchers/angelo-gurgel-a5086031/), [Jennifer Morris](/cdr-researcher-census/researchers/jennifer-morris-a5077783/), [Sergey Paltsev](/cdr-researcher-census/researchers/sergey-paltsev-a5010348/)</small> | DAC | 26 |
 | 2024 | [Optimization of a combined power plant CO<sub>2</sub> capture and direct air capture concept for flexible power plant operation](https://doi.org/10.1039/d4ee00309h)<br><small>Energy & Environmental Science · with Edward J. Graham, Adam Goff, Dharik S. Mallapragada, Emre Gençer, James Custer, Moataz Sheha and 2 more</small> | DAC | 25 |
 | 2023 | [Deploying direct air capture at scale: How close to reality?](https://doi.org/10.1016/j.eneco.2023.107244)<br><small>Energy Economics · with Lucas Desport, [Angelo Gurgel](/cdr-researcher-census/researchers/angelo-gurgel-a5086031/), [Jennifer Morris](/cdr-researcher-census/researchers/jennifer-morris-a5077783/), [Sandrine Selosse](/cdr-researcher-census/researchers/sandrine-selosse-a5067314/), Y.-H. Henry Chen, Yen-Heng Henry Chen and 1 more</small> | DAC | 40 |

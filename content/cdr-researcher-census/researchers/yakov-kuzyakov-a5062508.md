@@ -1,7 +1,7 @@
 ---
 title: "Yakov Kuzyakov"
 description: "Yakov Kuzyakov, Georg-August-Universität Göttingen, Germany. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 24 by activity, 4 by citations; Europe rank 15 by activity, 2 by citations). 1613 publications, h-index 154, 105,246 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/yakov-kuzyakov-a5062508/"
 layout: "researcher"
 pathway: "Biochar"

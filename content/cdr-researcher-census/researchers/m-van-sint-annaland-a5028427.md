@@ -1,7 +1,7 @@
 ---
 title: "M. van Sint Annaland"
 description: "M. van Sint Annaland, Eindhoven University of Technology, Netherlands. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 117 by activity, 56 by citations; Europe rank 34 by activity, 18 by citations). 550 publications, h-index 72, 20,378 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/m-van-sint-annaland-a5028427/"
 layout: "researcher"
 pathway: "DAC"

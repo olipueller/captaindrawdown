@@ -1,7 +1,7 @@
 ---
 title: "Colin D. Wood"
 description: "Colin D. Wood, Commonwealth Scientific and Industrial Research Organisation, Australia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 98 by activity, 539 by citations). 144 publications, h-index 39, 8,766 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/colin-d-wood-a5009244/"
 layout: "researcher"
 pathway: "DAC"

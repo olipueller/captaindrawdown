@@ -1,7 +1,7 @@
 ---
 title: "Mingyu Song"
 description: "Mingyu Song, Georgia Institute of Technology, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 36 by activity, 15 by citations). 91 publications, h-index 28, 2,402 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:54+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/mingyu-song-a5101603/"
 layout: "researcher"
 pathway: "DAC"

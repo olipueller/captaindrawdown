@@ -1,7 +1,7 @@
 ---
 title: "Shreya Mahajan"
 description: "Shreya Mahajan, University of Jyväskylä, Finland. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 2025 by activity, 95 by citations; Europe rank 429 by activity, 29 by citations). 41 publications, h-index 7, 500 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/shreya-mahajan-a5104306/"
 layout: "researcher"
 pathway: "DAC"

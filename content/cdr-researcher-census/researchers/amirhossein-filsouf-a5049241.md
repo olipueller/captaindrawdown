@@ -1,7 +1,7 @@
 ---
 title: "Amirhossein Filsouf"
 description: "Amirhossein Filsouf, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 89 by activity, 1068 by citations). 14 publications, h-index 4, 66 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:44+00:00
 url: "/cdr-researcher-census/researchers/amirhossein-filsouf-a5049241/"
 layout: "researcher"
 pathway: "BECCS"

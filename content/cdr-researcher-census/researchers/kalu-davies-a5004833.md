@@ -1,7 +1,7 @@
 ---
 title: "Kalu Davies"
 description: "Kalu Davies, James Cook University, Australia. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 1228 by activity, 50 by citations). 12 publications, h-index 6, 561 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/kalu-davies-a5004833/"
 layout: "researcher"
 pathway: "Enhanced Weathering"

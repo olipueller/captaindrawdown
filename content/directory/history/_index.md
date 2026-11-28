@@ -32,7 +32,7 @@ Scientific works per year that have the pathway as their subject, from my [CDR R
 
 ![Works per year by pathway since 2010](/charts/pathways/all-works-per-year.png)
 
-_The census and the company directory share seven pathways: DAC, BECCS, enhanced weathering, ocean CDR, biochar, mineralization and biomass burial. Only the census has cross-cutting CDR (work on removal across methods). Only the directory has enabling tech (companies that serve the others)._
+_The census and the company directory share seven pathways: DAC, BECCS, enhanced weathering, ocean CDR, biochar, mineralization and biomass burial. Only the census has CDR in general (work on removal across methods). Only the directory has enabling tech (companies that serve the others)._
 
 ## Companies and staff per country
 
@@ -94,9 +94,9 @@ The charts above track companies; this section tracks people, the researchers be
 
 The same view, one pathway at a time; a researcher who works on two pathways appears in both. The share of a pathway's researchers since 2010 who published in 2025 runs from 24 % (BECCS) to 47 % (ocean CDR).
 
-**Cross-cutting CDR**
+**CDR in general**
 
-![Cross-cutting CDR researcher trajectory](/charts/census-trajectory-general-cdr.png)
+![CDR in general researcher trajectory](/charts/census-trajectory-general-cdr.png)
 
 **DAC**
 

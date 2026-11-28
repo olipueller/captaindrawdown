@@ -1,7 +1,7 @@
 ---
 title: "Adam O’Toole"
 description: "Adam O’Toole, Norwegian Institute of Bioeconomy Research, Norway. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 369 by activity, 12 by citations; Europe rank 142 by activity, 6 by citations). 47 publications, h-index 11, 1,136 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/adam-otoole-a5026418/"
 layout: "researcher"
 pathway: "Biochar"

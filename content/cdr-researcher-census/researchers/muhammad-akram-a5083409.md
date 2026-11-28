@@ -1,7 +1,7 @@
 ---
 title: "Muhammad Akram"
 description: "Muhammad Akram, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 71 by activity, 126 by citations). 43 publications, h-index 17, 992 citations (OpenAlex, all fields)."
-date: 2026-11-28T16:39:55+00:00
+date: 2026-11-28T16:58:43+00:00
 url: "/cdr-researcher-census/researchers/muhammad-akram-a5083409/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 6, Cross-cutting CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 6, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [Pilot-scale demonstration and practical challenges of bioenergy with CCS (BECCS) using rotating packed bed](https://doi.org/10.1016/j.fuel.2025.136562)<br><small>Fuel · with Abdulaziz Gheit, Ihab Ahmed, Janos Szuhánszki, Jonathan G.M. Lee, Kris Milkowski, [Mohamed Pourkashanian](/cdr-researcher-census/researchers/mohamed-pourkashanian-a5052499/)</small> | BECCS | 4 |
-| 2025 | [IDRIC Frontiers Report Carbon Dioxide Removal Technologies](https://doi.org/10.2139/ssrn.5332744)<br><small>SSRN Electronic Journal · with Isobel H. Marr, Amir Badiee, [Clair Gough](/cdr-researcher-census/researchers/clair-gough-a5052404/), Lawrence E. Armstrong, [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/), [Ronny Pini](/cdr-researcher-census/researchers/ronny-pini-a5039896/) and 1 more</small> | Cross-cutting CDR | 1 |
+| 2025 | [IDRIC Frontiers Report Carbon Dioxide Removal Technologies](https://doi.org/10.2139/ssrn.5332744)<br><small>SSRN Electronic Journal · with Isobel H. Marr, Amir Badiee, [Clair Gough](/cdr-researcher-census/researchers/clair-gough-a5052404/), Lawrence E. Armstrong, [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/), [Ronny Pini](/cdr-researcher-census/researchers/ronny-pini-a5039896/) and 1 more</small> | CDR in general | 1 |
 | 2024 | [Demonstration of Negative CO2 Emissions with BECCS Using Process Intensification](https://doi.org/10.2139/ssrn.5064547)<br><small>SSRN Electronic Journal · with Janos Szuhánszki, Kris Milkowski, [Mohamed Pourkashanian](/cdr-researcher-census/researchers/mohamed-pourkashanian-a5052499/)</small> | BECCS | 1 |
 | 2024 | [Impacts of Emissions from Biomass and Bio-Waste Combustion on Carbon Capture Applications](http://dx.doi.org/10.2139/ssrn.5031461)<br><small>SSRN Electronic Journal (preprint) · with Karen N. Finney, Janos Szuhánszki, Kris Milkowski, [Mohamed Pourkashanian](/cdr-researcher-census/researchers/mohamed-pourkashanian-a5052499/)</small> | BECCS | 0 |
 | 2022 | [Bioenergy with carbon capture and storage (BECCS) potential in jet fuel production from forestry residues: A combined Techno-Economic and Life Cycle Assessment approach](https://doi.org/10.1016/j.enconman.2022.115346)<br><small>Energy Conversion and Management · with [Maria Fernanda Rojas Michaga](/cdr-researcher-census/researchers/maria-fernanda-rojas-michaga-a5008537/), [D.B. Ingham](/cdr-researcher-census/researchers/db-ingham-a5039105/), Evelyn Cardozo, [Kevin J. Hughes](/cdr-researcher-census/researchers/kevin-j-hughes-a5049610/), [Stavros Michailos](/cdr-researcher-census/researchers/stavros-michailos-a5052441/), [Mohamed Pourkashanian](/cdr-researcher-census/researchers/mohamed-pourkashanian-a5052499/)</small> | BECCS | 121 |
