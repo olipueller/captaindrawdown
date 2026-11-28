@@ -137,7 +137,7 @@
     };
     var vmax = percent ? 100 : (spec.y && spec.y.max) || undefined;
     var valAxis = {
-      type: "value", max: vmax, show: !(spec.y && spec.y.hidden), axisTick: {show: false},
+      type: "value", max: vmax, show: !(spec.y && spec.y.hidden), axisTick: {show: false}, splitNumber: horiz && !wide ? 3 : 5,
       axisLabel: Object.assign(axisLabel(12 * big), {formatter: function (v) { return fmt(v) + (percent ? " %" : ""); }}),
       splitLine: {lineStyle: {color: t.line}}
     };
@@ -356,7 +356,7 @@
     if (spec.kind === "heatmap") {
       out.push(plain('<span class="cdc-ramp" style="background-image:linear-gradient(90deg,' + spec.scale.join(",") + ')"></span>', "0 to " + fmt(spec.max) + (spec.unit || "")));
     }
-    st.manyKeys = out.length > 4;
+    st.manyKeys = out.length > 3;
     return out.join("");
   }
 
