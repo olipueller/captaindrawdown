@@ -29,14 +29,7 @@ company_country: "United States"
 
 ## About
 
-Vesta (formerly Project Vesta) is a San Francisco-based Public Benefit Corporation developing "Coastal Carbon Capture," an ocean alkalinity enhancement approach that places olivine sand in coastal waters. The company has conducted pilot deployments in Southampton, NY (2022, 500 cu yd) and Duck, NC (2024, 8,200 metric tons of olivine), the first standalone ocean-based CDR pilot permitted in the US.</parameter>
-<parameter name="country">United States</parameter>
-<parameter name="homepage_url">https://www.vesta.earth/</parameter>
-<parameter name="liveliness_verdict">🟢 Active</liveliness_verdict>
-<parameter name="liveliness_score">80</liveliness_score>
-<parameter name="liveliness_reasoning">Website live with current content; August 2025 press coverage (Undark, Maine Morning Star, Inside Climate News) references Vesta as an operating ocean CDR company with Duck NC pilot underway. Multi-year monitoring program ongoing through 2026. No signs of wind-down.</liveliness_reasoning>
-<parameter name="evidence_urls">["https://www.vesta.earth/", "https://www.vesta.earth/blog/duckannouncement", "https://undark.org/2025/08/13/ocean-carbon-removal/", "https://mainemorningstar.com/2025/08/12/can-we-alter-the-ocean-to-counter-climate-change-faster-this-experiment-aims-to-find-out/", "https://carbonherald.com/top-10-ocean-carbon-removal-companies-in-2023/"]</evidence_urls>
-</invoke>
+Vesta (formerly Project Vesta) is a San Francisco-based Public Benefit Corporation developing "Coastal Carbon Capture," an ocean alkalinity enhancement approach that places olivine sand in coastal waters. The company has conducted pilot deployments in Southampton, NY (2022, 500 cu yd) and Duck, NC (2024, 8,200 metric tons of olivine), the first standalone ocean-based CDR pilot permitted in the US.
 
 ![Vesta website](/screenshots/vesta.png)
 
@@ -44,6 +37,7 @@ Vesta (formerly Project Vesta) is a San Francisco-based Public Benefit Corporati
 
 ## History
 
+- **2026-11-28** — Description cleaned: after its second sentence the text carried the remains of a model's tool call (data review of 28 November 2026).…
 - **2026-11-28** — Method set to Ocean alkalinity enhancement ([source](https://www.vesta.earth/))
 - **2026-11-25** — News: Project Vesta: This brand new preprint publication from Hourglass Climate on our field trial in... ([source](https://www.linkedin.com/company/projectvesta/#post-d96226a91b37))
 - **2026-10-26** — News: The effects of silicate mineral dissolution on seagrass functioning: Assessing olivine-based… ([source](https://cdrxiv.org/preprint/568))
