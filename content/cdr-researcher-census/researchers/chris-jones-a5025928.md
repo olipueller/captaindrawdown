@@ -1,7 +1,7 @@
 ---
 title: "Chris Jones"
 description: "Chris Jones, Met Office, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 58 by activity, 41 by citations; Europe rank 41 by activity, 32 by citations). 499 publications, h-index 97, 61,233 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/chris-jones-a5025928/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,18 +44,17 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 8. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: CDR in general 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Land carbon response to positive, zero, and negative CO <sub>2</sub> emissions across Earth system models](https://openalex.org/W7152019078)<br><small>with Abigail L. S. Swann, Anastasia Romanou, Benjamin M. Sanderson, Charles D. Koven, Cristian Proistosescu, David M. Lawrence and 11 more</small> | CDR in general | 0 |
-| 2026 | [Is Anthropogenic Climate Change Reversible? Results from CDRMIP on transient Earth system response under atmospheric CO 2 increase and decrease](https://openalex.org/W7225875177)<br><small>preprint · with [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), A. Yamamoto, Andrew Lenton, Andy Wiltshire, Aurich Jeltsch‐Thömmes, Ben Kravitz and 26 more</small> | CDR in general | 0 |
+| 2026 | [Land carbon response to positive, zero, and negative CO 2 emissions across Earth system models](https://doi.org/10.5194/esd-17-1237-2026)<br><small>with Abigail L. S. Swann, Anastasia Romanou, Benjamin M. Sanderson, Charles D. Koven, Cristian Proistosescu, David M. Lawrence and 14 more</small> | CDR in general | 1 |
+| 2026 | [Is Anthropogenic Climate Change Reversible? Results from CDRMIP on transient Earth system response under atmospheric CO 2 increase and decrease](https://doi.org/10.5194/egusphere-2026-5520)<br><small>preprint · with [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), A. Yamamoto, Andrew Lenton, Andy Wiltshire, Aurich Jeltsch‐Thömmes, Ben Kravitz and 26 more</small> | CDR in general | 0 |
 | 2024 | [Geological Net Zero and the need for disaggregated accounting for carbon sinks](https://doi.org/10.1038/s41586-024-08326-8)<br><small>Nature · with [Myles Allen](/cdr-researcher-census/researchers/myles-allen-a5090929/), Andrew J. Weaver, [Bill Hare](/cdr-researcher-census/researchers/bill-hare-a5009552/), Chris Huntingford, David J. Frame, [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/) and 19 more</small> | CDR in general | 145 |
 | 2024 | [Carbon cycle feedbacks in an idealized simulation and a scenario simulation of negative emissions in CMIP6 Earth system models](https://doi.org/10.5194/bg-21-411-2024)<br><small>Biogeosciences · with Ali Asaadi, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/), [Jerry Tjiputra](/cdr-researcher-census/researchers/jerry-tjiputra-a5063959/), [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), [Roland Séférian](/cdr-researcher-census/researchers/roland-seferian-a5019912/), Spencer Liddicoat and 3 more</small> | CDR in general | 38 |
 | 2024 | [Cleaning Up After Ourselves: The Role of Carbon Dioxide Removal](http://dx.doi.org/10.3389/frym.2024.1345470)<br><small>Frontiers for Young Minds · with [Sabine Fuss](/cdr-researcher-census/researchers/sabine-fuss-a5011197/), Ingrid Schulte, [Naomi E. Vaughan](/cdr-researcher-census/researchers/naomi-e-vaughan-a5022069/)</small> | CDR in general | 1 |
 | 2023 | [Net-zero approaches must consider Earth system impacts to achieve climate goals](https://doi.org/10.1038/s41558-023-01862-7)<br><small>Nature Climate Change · with [Kirsten Zickfeld](/cdr-researcher-census/researchers/kirsten-zickfeld-a5032945/), Alexander MacIsaac, Annalea Lohila, [Glen P. Peters](/cdr-researcher-census/researchers/glen-p-peters-a5040159/), [H. Damon Matthews](/cdr-researcher-census/researchers/h-damon-matthews-a5051571/), [Joeri Rogelj](/cdr-researcher-census/researchers/joeri-rogelj-a5017820/) and 4 more</small> | CDR in general | 112 |
-| 2023 | [Carbon cycle feedbacks in an idealized and a scenario simulation of negative emissions in CMIP6 Earth system models](https://doi.org/10.5194/egusphere-2023-1127)<br><small>preprint · with Ali Asaadi, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/), [Jerry Tjiputra](/cdr-researcher-census/researchers/jerry-tjiputra-a5063959/), [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), [Roland Séférian](/cdr-researcher-census/researchers/roland-seferian-a5019912/), Spencer Liddicoat and 3 more</small> | CDR in general | 2 |
-| 2022 | [Negative Emissions: The Role and Response of the Climate System](https://openalex.org/W4292621891) | CDR in general | 5 |
+| 2022 | [Negative Emissions: The Role and Response of the Climate System](https://doi.org/10.1039/9781839165245-00027) | CDR in general | 5 |
 
 ---
 

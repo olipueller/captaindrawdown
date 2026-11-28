@@ -1,7 +1,7 @@
 ---
 title: "Karel Van Acker"
 description: "Karel Van Acker, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 72 by activity, 678 by citations; Europe rank 15 by activity, 163 by citations). 276 publications, h-index 47, 9,020 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/karel-van-acker-a5020224/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -45,12 +45,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 2, Mineralization 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Enhanced Weathering 2, Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Higher Inorganic CO <sub>2</sub> Removal Despite Slower Weathering in an Enhanced Weathering Experiment With Steel Slags and Basalt](https://doi.org/10.1111/gcb.70666)<br><small>Global Change Biology · with [Laura Steinwidder](/cdr-researcher-census/researchers/laura-steinwidder-a5058405/), Anthony de Schutter, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), [Harun Niron](/cdr-researcher-census/researchers/harun-niron-a5045276/), [Jasper Roussard](/cdr-researcher-census/researchers/jasper-roussard-a5094096/), [Jet Rijnders](/cdr-researcher-census/researchers/jet-rijnders-a5052294/) and 6 more</small> | Enhanced Weathering; Mineralization | 11 |
-| 2026 | [Integrated Environmental Impact Assessment with Dynamic Life Cycle Assessment Framework for Mineral Carbonation of Steel Slags as a Carbon Capture, Utilization and Storage Technology in Agriculture](https://openalex.org/W7203579673)<br><small>with Christiane Plociennik, Henning Gösling, [Laura Steinwidder](/cdr-researcher-census/researchers/laura-steinwidder-a5058405/), Lola Eelen, [Luka Ceyssens](/cdr-researcher-census/researchers/luka-ceyssens-a5106462/), Martin Ruskowski and 5 more</small> | Enhanced Weathering; Mineralization | 0 |
+| 2026 | [Integrated Environmental Impact Assessment with Dynamic Life Cycle Assessment Framework for Mineral Carbonation of Steel Slags as a Carbon Capture, Utilization and Storage Technology in Agriculture](https://doi.org/10.13044/j.sdewes.d14.0744)<br><small>with Christiane Plociennik, Henning Gösling, [Laura Steinwidder](/cdr-researcher-census/researchers/laura-steinwidder-a5058405/), Lola Eelen, [Luka Ceyssens](/cdr-researcher-census/researchers/luka-ceyssens-a5106462/), Martin Ruskowski and 5 more</small> | Enhanced Weathering; Mineralization | 0 |
 
 ---
 

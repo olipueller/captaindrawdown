@@ -1,7 +1,7 @@
 ---
 title: "Zephyr C Girard"
 description: "Zephyr C Girard, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 296 by activity, 75 by citations). 1 publications, h-index 1, 22 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/zephyr-c-girard-a5022820/"
 layout: "researcher"
 pathway: "Biomass Burial"
@@ -41,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biomass Burial 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant works since 2021, by pathway: Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2024 | [Biomass Storage in Anoxic Marine Basins: Initial Estimates of Geochemical Impacts and CO2 Sequestration Capacity](https://openalex.org/W4390839232)<br><small>with [Ana Maria Martinez](/cdr-researcher-census/researchers/ana-maria-martinez-a5038092/), [David L. Valentine](/cdr-researcher-census/researchers/david-l-valentine-a5054505/), [Molly A. Crotteau](/cdr-researcher-census/researchers/molly-a-crotteau-a5065709/), [Morgan Reed Raven](/cdr-researcher-census/researchers/morgan-reed-raven-a5033457/), [Natalya Evans](/cdr-researcher-census/researchers/natalya-evans-a5014323/)</small> | Biomass Burial | 22 |
+| 2024 | [Biomass Storage in Anoxic Marine Basins: Initial Estimates of Geochemical Impacts and CO2 Sequestration Capacity](https://doi.org/10.1029/2023av000950)<br><small>with [Ana Maria Martinez](/cdr-researcher-census/researchers/ana-maria-martinez-a5038092/), [David L. Valentine](/cdr-researcher-census/researchers/david-l-valentine-a5054505/), [Molly A. Crotteau](/cdr-researcher-census/researchers/molly-a-crotteau-a5065709/), [Morgan Reed Raven](/cdr-researcher-census/researchers/morgan-reed-raven-a5033457/), [Natalya Evans](/cdr-researcher-census/researchers/natalya-evans-a5014323/)</small> | Biomass Burial | 22 |
 
 ---
 

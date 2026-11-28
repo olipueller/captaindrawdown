@@ -1,7 +1,7 @@
 ---
 title: "Carolina Font-Palma"
 description: "Carolina Font-Palma, University of Hull, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 369 by activity, 89 by citations; Europe rank 96 by activity, 26 by citations). 55 publications, h-index 19, 2,162 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/carolina-font-palma-a5026211/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: DAC 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Techno-economic feasibility and environmental adaptability of moisture-swing adsorption for global carbon removal](https://openalex.org/W7134954249)<br><small>with Sheng Chen, Renyu Xie, Tao Wang, Long Jiang</small> | DAC | 5 |
-| 2026 | [Direct air capture integrated with urban energy network for building decarbonization](https://openalex.org/W7167796019)<br><small>with Sheng Chen, Binjian Nie, Jielin Luo, Mingchen Gao, Ruiqi Wang and 2 more</small> | DAC | 2 |
+| 2026 | [Techno-economic feasibility and environmental adaptability of moisture-swing adsorption for global carbon removal](https://doi.org/10.1016/j.ynexs.2026.100123)<br><small>with Sheng Chen, Renyu Xie, Tao Wang, Long Jiang</small> | DAC | 5 |
+| 2026 | [Direct air capture integrated with urban energy network for building decarbonization](https://doi.org/10.1016/j.ynexs.2026.100160)<br><small>with Sheng Chen, Binjian Nie, Jielin Luo, Mingchen Gao, Ruiqi Wang and 2 more</small> | DAC | 2 |
 | 2025 | [Scale-up strategies for adsorption-based reactors with efficient direct air capture](https://doi.org/10.1016/j.device.2024.100614)<br><small>Device · with Sheng Chen, Renyu Xie, Ruiqi Wang, Tao Wang, W. S. Shi, Xuejun Zhang and 1 more</small> | DAC | 15 |
 | 2023 | [Sorption direct air capture with CO2 utilization](https://doi.org/10.1016/j.pecs.2022.101069)<br><small>Progress in Energy and Combustion Science · with [L. Jiang](/cdr-researcher-census/researchers/l-jiang-a5071854/), [Abigail González-Díaz](/cdr-researcher-census/researchers/abigail-gonzalez-diaz-a5019085/), [Maria Fernanda Rojas Michaga](/cdr-researcher-census/researchers/maria-fernanda-rojas-michaga-a5008537/), [Mohamed Pourkashanian](/cdr-researcher-census/researchers/mohamed-pourkashanian-a5052499/), [R.Q. Wang](/cdr-researcher-census/researchers/rq-wang-a5051397/), [Stavros Michailos](/cdr-researcher-census/researchers/stavros-michailos-a5052441/) and 2 more</small> | DAC | 354 |
 

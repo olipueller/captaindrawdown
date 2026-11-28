@@ -1,7 +1,7 @@
 ---
 title: "Adam Sjolund"
 description: "Adam Sjolund, Northern Arizona University, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 46 by activity, 518 by citations). 6 publications, h-index 2, 13 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/adam-sjolund-a5114802/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -41,13 +41,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 3, DAC 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Mineralization 2, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Distributed Mafic Rock Resources for Carbon Mineralization in Arizona](https://openalex.org/W7205708410)<br><small>with USDOE Office of Fossil Energy (FE), USDOE Office of Fossil Energy and Carbon Management (FECM), Andrea Wrenn, Arizona State Univ., Tempe, AZ (United States), Brian F. Gootee, Connor Grayson and 12 more</small> | DAC; Mineralization | 0 |
-| 2025 | [A study of ex-situ carbon mineralization under low intensity aqueous reaction](https://openalex.org/W4408059251)<br><small>with Amy Tattershall, [Lisa A. Thompson](/cdr-researcher-census/researchers/lisa-a-thompson-a5010434/), [Olivia Andrea Wrenn](/cdr-researcher-census/researchers/olivia-andrea-wrenn-a5114802/), [Thomas Sasser](/cdr-researcher-census/researchers/thomas-sasser-a5114802/), [Jennifer Wade](/cdr-researcher-census/researchers/jennifer-wade-a5071605/)</small> | Mineralization | 16 |
-| 2024 | [Low Intensity Carbon Mineralization in Alkaline Volcanic Rocks](http://dx.doi.org/10.2139/ssrn.5035349)<br><small>SSRN Electronic Journal (preprint) · with Amy Tattershall, [Lisa A. Thompson](/cdr-researcher-census/researchers/lisa-a-thompson-a5010434/), [Olivia Andrea Wrenn](/cdr-researcher-census/researchers/olivia-andrea-wrenn-a5114802/), [Thomas Sasser](/cdr-researcher-census/researchers/thomas-sasser-a5114802/), Jon Wade</small> | Mineralization | 0 |
+| 2026 | [Distributed Mafic Rock Resources for Carbon Mineralization in Arizona](https://doi.org/10.2172/3030131)<br><small>with USDOE Office of Fossil Energy (FE), USDOE Office of Fossil Energy and Carbon Management (FECM), Andrea Wrenn, Arizona State Univ., Tempe, AZ (United States), Brian F. Gootee, Connor Grayson and 12 more</small> | DAC; Mineralization | 0 |
+| 2025 | [A study of ex-situ carbon mineralization under low intensity aqueous reaction](https://doi.org/10.1016/j.ccst.2025.100391)<br><small>with Amy Tattershall, [Lisa A. Thompson](/cdr-researcher-census/researchers/lisa-a-thompson-a5010434/), [Olivia Andrea Wrenn](/cdr-researcher-census/researchers/olivia-andrea-wrenn-a5114802/), [Thomas Sasser](/cdr-researcher-census/researchers/thomas-sasser-a5114802/), [Jennifer Wade](/cdr-researcher-census/researchers/jennifer-wade-a5071605/)</small> | Mineralization | 16 |
 
 ---
 

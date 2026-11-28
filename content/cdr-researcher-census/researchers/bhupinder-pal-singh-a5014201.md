@@ -1,7 +1,7 @@
 ---
 title: "Bhupinder Pal Singh"
 description: "Bhupinder Pal Singh, University of New England, Australia. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 163 by activity, 62 by citations). 145 publications, h-index 55, 13,686 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/bhupinder-pal-singh-a5014201/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,13 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 8, Enhanced Weathering 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: Biochar 8, Enhanced Weathering 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Enhanced weathering for CO2 removal from a global perspective](https://openalex.org/W7223571364)<br><small>with Li Ruan, Bo Peng, C. Liu, Changxun Yu, Guilin Han, Hui Henry Teng and 5 more</small> | Enhanced Weathering | 1 |
+| 2026 | [Enhanced weathering for CO2 removal from a global perspective](https://doi.org/10.1007/s44246-026-00282-4)<br><small>with Li Ruan, Bo Peng, C. Liu, Changxun Yu, Guilin Han, Hui Henry Teng and 5 more</small> | Enhanced Weathering | 1 |
 | 2024 | [Biochar promoted halophyte growth and enhanced soil carbon stock in a coastal salt-affected soil](https://doi.org/10.1007/s11368-024-03774-1)<br><small>Journal of Soils and Sediments · with Tong Liu, Jintao Wang, Kai Guo, Xiaojing Liu, Xinliang Dong, Xuejia Zhang and 1 more</small> | Biochar | 12 |
-| 2022 | [Microspectroscopic visualization of how biochar lifts the soil organic carbon ceiling](https://openalex.org/W4294266819)<br><small>with Annaleise R. Klein, [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), Ashley E. Franks, Bráulio S. Archanjo, Caixian Tang, [Ehsan Tavakkoli](/cdr-researcher-census/researchers/ehsan-tavakkoli-a5011143/) and 14 more</small> | Biochar | 192 |
+| 2022 | [Microspectroscopic visualization of how biochar lifts the soil organic carbon ceiling](https://doi.org/10.1038/s41467-022-32819-7)<br><small>with Annaleise R. Klein, [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), Ashley E. Franks, Bráulio S. Archanjo, Caixian Tang, [Ehsan Tavakkoli](/cdr-researcher-census/researchers/ehsan-tavakkoli-a5011143/) and 14 more</small> | Biochar | 192 |
 | 2022 | [Biochar accelerates soil organic carbon mineralization via rhizodeposit-activated Actinobacteria](https://doi.org/10.1007/s00374-022-01643-y)<br><small>Biology and Fertility of Soils · with Yingyi Fu, [Lukas Van Zwieten](/cdr-researcher-census/researchers/lukas-van-zwieten-a5021650/), Muhammad Auwal, [Yu Luo](/cdr-researcher-census/researchers/yu-luo-a5086244/), [Jianming Xu](/cdr-researcher-census/researchers/jianming-xu-a5068464/)</small> | Biochar | 91 |
 | 2022 | [Effects of slag and biochar amendments on microorganisms and fractions of soil organic carbon during flooding in a paddy field after two years in southeastern China](https://doi.org/10.1016/j.scitotenv.2022.153783)<br><small>The Science of The Total Environment · with Shaoying Lin, Abdulwahed Fahad Alrefaei, Akash Tariq, Fanjiang Zeng, [Jordi Sardans](/cdr-researcher-census/researchers/jordi-sardans-a5061849/), Martin Wiesmeier and 5 more</small> | Biochar; Enhanced Weathering | 47 |
 | 2022 | [Combined slag and biochar amendments to subtropical paddy soils lead to a short-term change of bacteria community structure and rise of soil organic carbon](https://doi.org/10.1016/j.apsoil.2022.104593)<br><small>Applied Soil Ecology · with Shaoying Lin, Chengju Su, [Jordi Sardans](/cdr-researcher-census/researchers/jordi-sardans-a5061849/), [Josep Peñuelas](/cdr-researcher-census/researchers/josep-penuelas-a5016893/), Marcos Fernández‐Martínez, Weiqi Wang and 2 more</small> | Biochar | 32 |

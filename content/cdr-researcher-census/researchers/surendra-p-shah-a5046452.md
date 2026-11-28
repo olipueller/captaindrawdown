@@ -1,7 +1,7 @@
 ---
 title: "Surendra P. Shah"
 description: "Surendra P. Shah, The University of Texas at Arlington, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 264 by activity, 38 by citations). 733 publications, h-index 122, 44,952 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/surendra-p-shah-a5046452/"
 layout: "researcher"
 pathway: "Biochar"
@@ -45,12 +45,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 2, Mineralization 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Biochar 2, Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2024 | [Carbon sequestration, performance optimization and environmental impact assessment of functional materials in cementitious composites](https://doi.org/10.1016/j.jcou.2024.102986)<br><small>Journal of CO2 Utilization · with Kailun Chen, Fulin Qu, Zhao Sun, Wengui Li</small> | Biochar; Mineralization | 17 |
-| 2023 | [Carbon capture and storage potential of biochar-enriched cementitious systems](https://openalex.org/W4365452563)<br><small>with [Geetika Mishra](/cdr-researcher-census/researchers/geetika-mishra-a5103254/), [Maria S. Konsta-Gdoutos](/cdr-researcher-census/researchers/maria-s-konsta-gdoutos-a5072463/), [Panagiotis A. Danoglidis](/cdr-researcher-census/researchers/panagiotis-a-danoglidis-a5023739/)</small> | Biochar; Mineralization | 116 |
+| 2023 | [Carbon capture and storage potential of biochar-enriched cementitious systems](https://doi.org/10.1016/j.cemconcomp.2023.105078)<br><small>with [Geetika Mishra](/cdr-researcher-census/researchers/geetika-mishra-a5103254/), [Maria S. Konsta-Gdoutos](/cdr-researcher-census/researchers/maria-s-konsta-gdoutos-a5072463/), [Panagiotis A. Danoglidis](/cdr-researcher-census/researchers/panagiotis-a-danoglidis-a5023739/)</small> | Biochar; Mineralization | 116 |
 
 ---
 

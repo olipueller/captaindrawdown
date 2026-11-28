@@ -1,7 +1,7 @@
 ---
 title: "André Faaij"
 description: "André Faaij, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 200 by activity, 51 by citations; Europe rank 124 by activity, 28 by citations). 637 publications, h-index 105, 42,558 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/andre-faaij-a5068756/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,13 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 5. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: BECCS 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2023 | [BECCS as climate mitigation option in a Brazilian low carbon energy system: Estimating potential and effect of gigatonne scale CO2 storage](https://doi.org/10.1016/j.ijggc.2023.103945)<br><small>International journal of greenhouse gas control · with Tjerk Lap, Floor van der Hilst, René Benders</small> | BECCS | 17 |
 | 2023 | [Exploring the spatiotemporal evolution of bioenergy with carbon capture and storage and decarbonization of oil refineries with a national energy system model of Colombia](https://doi.org/10.1016/j.esr.2023.101232)<br><small>Energy Strategy Reviews · with Ahmed Younis, Lorena Suárez Bermúdez, René Benders, Tjerk Lap, Édgar Eduardo Yáñez Angarita</small> | BECCS | 10 |
-| 2021 | [Carbon capture and biomass in industry: A techno-economic analysis and comparison of negative emission options](https://openalex.org/W3147847594)<br><small>with [Fan Yang](/cdr-researcher-census/researchers/fan-yang-a5114833/), [Hans Meerman](/cdr-researcher-census/researchers/hans-meerman-a5050679/)</small> | BECCS | 188 |
+| 2021 | [Carbon capture and biomass in industry: A techno-economic analysis and comparison of negative emission options](https://doi.org/10.1016/j.rser.2021.111028)<br><small>with [Fan Yang](/cdr-researcher-census/researchers/fan-yang-a5114833/), [Hans Meerman](/cdr-researcher-census/researchers/hans-meerman-a5050679/)</small> | BECCS | 188 |
 | 2021 | [Harmonized comparison of virgin steel production using biomass with carbon capture and storage for negative emissions](https://doi.org/10.1016/j.ijggc.2021.103519)<br><small>International journal of greenhouse gas control · with [Fan Yang](/cdr-researcher-census/researchers/fan-yang-a5114833/), [Hans Meerman](/cdr-researcher-census/researchers/hans-meerman-a5050679/)</small> | BECCS | 36 |
 | 2021 | [Negative Emission Potentials in Industrial Sectors Due to Carbon Capture and Biomass](https://doi.org/10.2139/ssrn.3818159)<br><small>SSRN Electronic Journal · with [Fan Yang](/cdr-researcher-census/researchers/fan-yang-a5114833/), [Hans Meerman](/cdr-researcher-census/researchers/hans-meerman-a5050679/)</small> | BECCS | 1 |
 

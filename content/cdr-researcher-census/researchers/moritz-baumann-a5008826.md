@@ -1,7 +1,7 @@
 ---
 title: "Moritz Baumann"
 description: "Moritz Baumann, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (Europe rank 103 by activity, 50 by citations). 43 publications, h-index 7, 293 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/moritz-baumann-a5008826/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,15 +44,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Ocean CDR 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [Particle fluxes by subtropical pelagic communities under ocean alkalinity enhancement](https://doi.org/10.5194/bg-22-71-2025)<br><small>Biogeosciences · with [Philipp Suessle](/cdr-researcher-census/researchers/philipp-suessle-a5032614/), Andrea Noche-Ferreira, [Jan Taucher](/cdr-researcher-census/researchers/jan-taucher-a5007343/), Kristian Spilling, Mari Vanharanta, [Silvan Urs Goldenberg](/cdr-researcher-census/researchers/silvan-urs-goldenberg-a5011298/) and 1 more</small> | Ocean CDR | 22 |
-| 2024 | [Phytoplankton physiology and functional traits under artificial upwelling with varying Si:N](https://openalex.org/W4390584898)<br><small>with [Jan Taucher](/cdr-researcher-census/researchers/jan-taucher-a5007343/), [Javier Arı́stegui](/cdr-researcher-census/researchers/javier-arstegui-a5091003/), Joaquín Ortiz, Mar Fernández‐Méndez, [Silvan Urs Goldenberg](/cdr-researcher-census/researchers/silvan-urs-goldenberg-a5011298/), Stephen D. Archer and 1 more</small> | Ocean CDR | 8 |
+| 2024 | [Phytoplankton physiology and functional traits under artificial upwelling with varying Si:N](https://doi.org/10.3389/fmars.2023.1319875)<br><small>with [Jan Taucher](/cdr-researcher-census/researchers/jan-taucher-a5007343/), [Javier Arı́stegui](/cdr-researcher-census/researchers/javier-arstegui-a5091003/), Joaquín Ortiz, Mar Fernández‐Méndez, [Silvan Urs Goldenberg](/cdr-researcher-census/researchers/silvan-urs-goldenberg-a5011298/), Stephen D. Archer and 1 more</small> | Ocean CDR | 8 |
 | 2023 | [Counteracting effects of nutrient composition (Si:N) on export flux under artificial upwelling](https://doi.org/10.3389/fmars.2023.1181351)<br><small>Frontiers in Marine Science · with Jacqueline Haussmann, [Jan Taucher](/cdr-researcher-census/researchers/jan-taucher-a5007343/), Joaquín Ortiz, Mar Fernández‐Méndez, [Silvan Urs Goldenberg](/cdr-researcher-census/researchers/silvan-urs-goldenberg-a5011298/), [Ulf Riebesell](/cdr-researcher-census/researchers/ulf-riebesell-a5005675/)</small> | Ocean CDR | 10 |
-| 2022 | [Nutrient composition (Si:N) as driver of plankton communities during artificial upwelling](https://openalex.org/W4309938260)<br><small>with Andrea Ludwig, Annegret Stuhr, [Jan Taucher](/cdr-researcher-census/researchers/jan-taucher-a5007343/), [Javier Arı́stegui](/cdr-researcher-census/researchers/javier-arstegui-a5091003/), Joaquín Ortiz, Mar Fernández‐Méndez and 2 more</small> | Ocean CDR | 46 |
-| 2022 | [The importance of the dissolved organic matter pool for the carbon sequestration potential of artificial upwelling](https://openalex.org/W4308461136)<br><small>with Clàudia Pérez-Barrancos, Isabel Baños, [Javier Arı́stegui](/cdr-researcher-census/researchers/javier-arstegui-a5091003/), Markel Gómez‐Letona, Marta Sebastián, María F. Montero and 1 more</small> | Ocean CDR | 13 |
+| 2022 | [Nutrient composition (Si:N) as driver of plankton communities during artificial upwelling](https://doi.org/10.3389/fmars.2022.1015188)<br><small>with Andrea Ludwig, Annegret Stuhr, [Jan Taucher](/cdr-researcher-census/researchers/jan-taucher-a5007343/), [Javier Arı́stegui](/cdr-researcher-census/researchers/javier-arstegui-a5091003/), Joaquín Ortiz, Mar Fernández‐Méndez and 2 more</small> | Ocean CDR | 46 |
+| 2022 | [The importance of the dissolved organic matter pool for the carbon sequestration potential of artificial upwelling](https://doi.org/10.3389/fmars.2022.969714)<br><small>with Clàudia Pérez-Barrancos, Isabel Baños, [Javier Arı́stegui](/cdr-researcher-census/researchers/javier-arstegui-a5091003/), Markel Gómez‐Letona, Marta Sebastián, María F. Montero and 1 more</small> | Ocean CDR | 13 |
 | 2021 | [Effect of Intensity and Mode of Artificial Upwelling on Particle Flux and Carbon Export](https://doi.org/10.3389/fmars.2021.742142)<br><small>Frontiers in Marine Science · with A. J. Paul, Isabel Baños, [Jan Taucher](/cdr-researcher-census/researchers/jan-taucher-a5007343/), [Javier Arı́stegui](/cdr-researcher-census/researchers/javier-arstegui-a5091003/), Joaquín Ortiz, Kristian Spilling and 5 more</small> | Ocean CDR | 44 |
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Asbjørn Torvanger"
 description: "Asbjørn Torvanger, CICERO Center for International Climate Research, Norway. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 548 by activity, 89 by citations). 148 publications, h-index 25, 4,083 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/asbjrn-torvanger-a5111407/"
 layout: "researcher"
 pathway: "BECCS"
@@ -45,11 +45,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 2, BECCS 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: CDR in general 2, BECCS 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Carbon dioxide removal and carbon markets](https://openalex.org/W7223291279) | CDR in general | 0 |
+| 2026 | [Carbon dioxide removal and carbon markets](https://doi.org/10.4337/9781035312658.00028) | CDR in general | 0 |
 | 2021 | [Carbon Dioxide Removal Policy in the Making: Assessing Developments in 9 OECD Cases](https://doi.org/10.3389/fclim.2021.638805)<br><small>Frontiers in Climate · with [Felix Schenuit](/cdr-researcher-census/researchers/felix-schenuit-a5054371/), [Andy Reisinger](/cdr-researcher-census/researchers/andy-reisinger-a5042253/), [Anita Wreford](/cdr-researcher-census/researchers/anita-wreford-a5080018/), [Barry McMullin](/cdr-researcher-census/researchers/barry-mcmullin-a5052239/), [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/), [Mathias Fridahl](/cdr-researcher-census/researchers/mathias-fridahl-a5081929/) and 3 more</small> | CDR in general | 189 |
 | 2021 | [Business Models for Negative Emissions From Waste-to-Energy Plants](https://doi.org/10.3389/fclim.2021.709891)<br><small>Frontiers in Climate</small> | BECCS | 23 |
 | 2021 | [Policies for the promotion of BECCS in the Nordic countries](https://doi.org/10.6027/temanord2021-538)<br><small>TemaNord · with [Kenneth Möllersten](/cdr-researcher-census/researchers/kenneth-mollersten-a5081022/), Hanne Siikavirta, Lars Zetterberg, Lauri Kujanpää, Tobias Nielsen, Ilkka Hannula</small> | BECCS | 14 |

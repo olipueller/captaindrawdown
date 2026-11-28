@@ -1,7 +1,7 @@
 ---
 title: "Michael A. Urynowicz"
 description: "Michael A. Urynowicz, University of Wyoming, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 97 by activity, 209 by citations). 105 publications, h-index 30, 2,478 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/michael-a-urynowicz-a5058209/"
 layout: "researcher"
 pathway: "BECCS"
@@ -42,11 +42,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 1, Biomass Burial 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant works since 2021, by pathway: BECCS 1, Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Stable isotope analysis of biomethane generation in Powder River basin coals using biomass carbon removal and storage plus renewable natural gas (BiCRS + RNG)](https://openalex.org/W7152487602)<br><small>with Samir Budhathoki, [Chandelle Joan Macdonald](/cdr-researcher-census/researchers/chandelle-joan-macdonald-a5003438/), [Mohan B. Dangi](/cdr-researcher-census/researchers/mohan-b-dangi-a5001313/), Ramhari Paneru, Resham B. Thapa, Saroj Adhikari and 2 more</small> | BECCS; Biomass Burial | 2 |
+| 2026 | [Stable isotope analysis of biomethane generation in Powder River basin coals using biomass carbon removal and storage plus renewable natural gas (BiCRS + RNG)](https://doi.org/10.1016/j.ecmx.2026.101836)<br><small>with Samir Budhathoki, [Chandelle Joan Macdonald](/cdr-researcher-census/researchers/chandelle-joan-macdonald-a5003438/), [Mohan B. Dangi](/cdr-researcher-census/researchers/mohan-b-dangi-a5001313/), Ramhari Paneru, Resham B. Thapa, Saroj Adhikari and 2 more</small> | BECCS; Biomass Burial | 2 |
 
 ---
 

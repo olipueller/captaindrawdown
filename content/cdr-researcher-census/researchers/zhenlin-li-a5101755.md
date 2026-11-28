@@ -1,7 +1,7 @@
 ---
 title: "Zhenlin Li"
 description: "Zhenlin Li, Hong Kong Polytechnic University, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1002 by activity, 41 by citations). 104 publications, h-index 29, 2,580 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/zhenlin-li-a5101755/"
 layout: "researcher"
 pathway: "Biochar"
@@ -45,7 +45,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 3, Mineralization 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Biochar 3, Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

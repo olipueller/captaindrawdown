@@ -1,7 +1,7 @@
 ---
 title: "José M. de la Rosa Arranz"
 description: "José M. de la Rosa Arranz, Instituto de Recursos Naturales y Agrobiología de Sevilla, Spain. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 78 by activity, 1428 by citations; Europe rank 30 by activity, 269 by citations). 398 publications, h-index 33, 4,812 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/jose-m-de-la-rosa-arranz-a5032318/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 5, Enhanced Weathering 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Biochar 5, Enhanced Weathering 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [The hydrogen puzzle in rock-enhanced biochar: Pyrogenic coating, mineral redox and pore accessibility](https://openalex.org/W7202294715)<br><small>with [Johannes Meyer zu Drewer](/cdr-researcher-census/researchers/johannes-meyer-zu-drewer-a5089195/), Amin Ghafarpour, Andreas Kappler, [Arka Rudra](/cdr-researcher-census/researchers/arka-rudra-a5091328/), [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/), Calogero Librici and 11 more</small> | Biochar; Enhanced Weathering | 0 |
+| 2026 | [The hydrogen puzzle in rock-enhanced biochar: Pyrogenic coating, mineral redox and pore accessibility](https://doi.org/10.1371/journal.pone.0355781)<br><small>with [Johannes Meyer zu Drewer](/cdr-researcher-census/researchers/johannes-meyer-zu-drewer-a5089195/), Amin Ghafarpour, Andreas Kappler, [Arka Rudra](/cdr-researcher-census/researchers/arka-rudra-a5091328/), [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/), Calogero Librici and 11 more</small> | Biochar; Enhanced Weathering | 0 |
 | 2026 | [Evaluating pyroligneous acid as a tool for circular agriculture and Carbon sequestration](https://openalex.org/W7214838059)<br><small>with [Sara M. Pérez-Dalí](/cdr-researcher-census/researchers/sara-m-perez-dali-a5087389/), Agustín Merino, Claudia Rodríguez-López, Euthenia Energy, J. Márquez-Moreno, Jorge Márquez-Moreno and 3 more</small> | Biochar | 0 |
 | 2025 | [Pyrogenic carbon and carbonating minerals for carbon capture and storage (PyMiCCS) part I: production, physico-chemical characterization and C-sink potential](https://doi.org/10.3389/fclim.2025.1631368)<br><small>Frontiers in Climate · with [Johannes Meyer zu Drewer](/cdr-researcher-census/researchers/johannes-meyer-zu-drewer-a5089195/), [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), Clement N. Uguna, [Colin E. Snape](/cdr-researcher-census/researchers/colin-e-snape-a5038069/), [Hans‐Peter Schmidt](/cdr-researcher-census/researchers/hanspeter-schmidt-a5065464/), [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/) and 6 more</small> | Biochar; Enhanced Weathering | 8 |
 | 2025 | [Impact of organic amendments on carbon stability and carbon use efficiency in acidic and alkaline soils](https://doi.org/10.1016/j.apsoil.2025.106577)<br><small>Applied Soil Ecology · with Beatriz Cubero, Heike Knicker, Jorge Márquez-Moreno, Layla M. San Emeterio, Martín Sánchez, Paloma Campos and 4 more</small> | Biochar | 6 |

@@ -1,7 +1,7 @@
 ---
 title: "Ichhuy Ngo"
 description: "Ichhuy Ngo, China University of Mining and Technology, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 93 by activity, 1024 by citations). 47 publications, h-index 13, 507 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/ichhuy-ngo-a5015058/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Carbon-negative backfill design: Dual functionality of aluminum nanoparticles in strength enhancement and CO2 fixation](https://openalex.org/W7203620344)<br><small>with [Chengkun Peng](/cdr-researcher-census/researchers/chengkun-peng-a5101353/), Hassan Nasir Mangi, Hemeng Zhang, Kunpeng Yu, [Liqiang Ma](/cdr-researcher-census/researchers/liqiang-ma-a5045862/), Ruizhi Yang and 1 more</small> | Mineralization | 3 |
+| 2026 | [Carbon-negative backfill design: Dual functionality of aluminum nanoparticles in strength enhancement and CO2 fixation](https://doi.org/10.1007/s12613-025-3326-0)<br><small>with [Chengkun Peng](/cdr-researcher-census/researchers/chengkun-peng-a5101353/), Hassan Nasir Mangi, Hemeng Zhang, Kunpeng Yu, [Liqiang Ma](/cdr-researcher-census/researchers/liqiang-ma-a5045862/), Ruizhi Yang and 1 more</small> | Mineralization | 3 |
 | 2026 | [Multi-scale synergistic modification of CO2 carbonation coal-based solid waste backfill utilizing high-salinity mine water: Balancing carbon sequestration and engineering performance](https://doi.org/10.21203/rs.3.rs-8654806/v1)<br><small>preprint · with Zhenjie Zhang, Ichhuy Ngo, Jiangtao Zhai, [Liqiang Ma](/cdr-researcher-census/researchers/liqiang-ma-a5045862/), Yan Ma, Zezhou Guo and 2 more</small> | Mineralization | 0 |
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Nilay Shah"
 description: "Nilay Shah, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 22 by activity, 128 by citations; Europe rank 9 by activity, 42 by citations), BECCS (worldwide rank 11 by activity, 863 by citations; Europe rank 9 by activity, 412 by citations). 779 publications, h-index 94, 45,594 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/nilay-shah-a5078158/"
 layout: "researcher"
 pathway: "DAC"
@@ -45,17 +45,17 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-16 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 15, BECCS 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+16 CDR-relevant works since 2021, by pathway: DAC 15, BECCS 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Operational insights into a biomass gasification with carbon capture as a CO2 removal technology](https://openalex.org/W7138403369)<br><small>with Liew Zheng Liang, Ahmad Aiman Azmi, Ali Abbas, Josephine Hannah Macdonald, Nursyuhada Kamaruzaman, Suchithra Thangalazhy‐Gopakumar and 1 more</small> | BECCS | 5 |
-| 2026 | [Investment and Operational Optimisation of a Dual Carbon Capture with Bioenergy System](https://openalex.org/W7220857748)<br><small>with [Norhuda Abdul Manaf](/cdr-researcher-census/researchers/norhuda-abdul-manaf-a5042262/), Muhammad Fitri Shahrim, Sharmila Loganathan</small> | BECCS; DAC | 1 |
+| 2026 | [Operational insights into a biomass gasification with carbon capture as a CO2 removal technology](https://doi.org/10.1016/j.energy.2026.140756)<br><small>with Liew Zheng Liang, Ahmad Aiman Azmi, Ali Abbas, Josephine Hannah Macdonald, Nursyuhada Kamaruzaman, Suchithra Thangalazhy‐Gopakumar and 1 more</small> | BECCS | 5 |
+| 2026 | [Investment and Operational Optimisation of a Dual Carbon Capture with Bioenergy System](https://doi.org/10.1051/epjconf/202639001004)<br><small>with [Norhuda Abdul Manaf](/cdr-researcher-census/researchers/norhuda-abdul-manaf-a5042262/), Muhammad Fitri Shahrim, Sharmila Loganathan</small> | BECCS; DAC | 1 |
 | 2026 | [Analysis of new strategies integrating bipolar membrane electrodialysis and absorption systems in DAC applications](https://doi.org/10.1016/j.ccst.2026.100579)<br><small>Carbon Capture Science & Technology · with [Grazia Leonzio](/cdr-researcher-census/researchers/grazia-leonzio-a5023097/), [Lei Xing](/cdr-researcher-census/researchers/lei-xing-a5100452/)</small> | DAC | 0 |
-| 2026 | [Synergistic integration of direct air capture in bioenergy systems](https://openalex.org/W7165375642)<br><small>with Nor Syuriaty Jaafar, Noor Fatina Emelin Nor Fadzil, [Norhuda Abdul Manaf](/cdr-researcher-census/researchers/norhuda-abdul-manaf-a5042262/)</small> | BECCS; DAC | 0 |
-| 2026 | [Analysis and comparison of technologies for the regeneration of a capture solution in DAC absorption systems](https://openalex.org/W7165399737)<br><small>with [Grazia Leonzio](/cdr-researcher-census/researchers/grazia-leonzio-a5023097/)</small> | DAC | 0 |
-| 2026 | [Identifying Deployment Tipping Points between CCS and CDR for Small- and Medium-Scale Industrial Emitters](https://openalex.org/W7168240065)<br><small>with F. Zanobetti, Francesco Zanobetti, Zanobetti F., A. Dal Pozzo, Alessandro Dal Pozzo, H. Ahmed and 4 more</small> | BECCS; DAC | 0 |
-| 2026 | [Direct air capture portfolio analysis: technology allocation and modular deployment strategies under demand and cost uncertainty](https://openalex.org/W7212436676)<br><small>with Davis Bigestans, Michel‐Alexandre Cardin, [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/), James Smith</small> | DAC | 0 |
+| 2026 | [Synergistic integration of direct air capture in bioenergy systems](https://doi.org/10.69997/sct.135980)<br><small>with Nor Syuriaty Jaafar, Noor Fatina Emelin Nor Fadzil, [Norhuda Abdul Manaf](/cdr-researcher-census/researchers/norhuda-abdul-manaf-a5042262/)</small> | BECCS; DAC | 0 |
+| 2026 | [Analysis and comparison of technologies for the regeneration of a capture solution in DAC absorption systems](https://doi.org/10.69997/sct.164149)<br><small>with [Grazia Leonzio](/cdr-researcher-census/researchers/grazia-leonzio-a5023097/)</small> | DAC | 0 |
+| 2026 | [Identifying Deployment Tipping Points between CCS and CDR for Small- and Medium-Scale Industrial Emitters](https://doi.org/10.3997/2214-4609.202622094)<br><small>with F. Zanobetti, Francesco Zanobetti, Zanobetti F., A. Dal Pozzo, Alessandro Dal Pozzo, H. Ahmed and 4 more</small> | BECCS; DAC | 0 |
+| 2026 | [Direct air capture portfolio analysis: technology allocation and modular deployment strategies under demand and cost uncertainty](https://doi.org/10.1016/j.apenergy.2026.128828)<br><small>with Davis Bigestans, Michel‐Alexandre Cardin, [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/), James Smith</small> | DAC | 0 |
 | 2025 | [Sustainability analysis of electrochemical direct air capture technologies](https://doi.org/10.1039/d5su00227c)<br><small>RSC Sustainability · with [Grazia Leonzio](/cdr-researcher-census/researchers/grazia-leonzio-a5023097/)</small> | DAC | 6 |
 | 2025 | [A global sensitivity analysis for a bipolar membrane electrodialysis capturing carbon dioxide from the air](https://doi.org/10.69997/sct.160159)<br><small>Systems and Control Transactions · with [Grazia Leonzio](/cdr-researcher-census/researchers/grazia-leonzio-a5023097/), Alexia Thill, Nilay Shah</small> | DAC | 2 |
 | 2024 | [The role of negative emissions technologies in the UK’s net-zero strategy](https://doi.org/10.1016/j.crsus.2024.100126)<br><small>Cell Reports Sustainability · with Semra Bakkaloglu, Christos N. Markides, Matthias Mersch, Nixon Sunny, [Adam Hawkes](/cdr-researcher-census/researchers/adam-hawkes-a5052354/)</small> | BECCS; DAC | 11 |

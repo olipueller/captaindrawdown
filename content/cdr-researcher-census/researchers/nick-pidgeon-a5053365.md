@@ -1,7 +1,7 @@
 ---
 title: "Nick Pidgeon"
 description: "Nick Pidgeon, Cardiff University, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 73 by activity, 19 by citations; Europe rank 46 by activity, 14 by citations). 291 publications, h-index 83, 28,835 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/nick-pidgeon-a5053365/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -41,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-11 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 9, CDR in general 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+11 CDR-relevant works since 2021, by pathway: Enhanced Weathering 9, CDR in general 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [‘It's Just Going To Be a Grey Planet’: Grounding Public Responses to Enhanced Rock Weathering in Place](https://openalex.org/W7225737240)<br><small>with Kate O’Sullivan, Fiona Shirani, Harriet Smith, Karen Henwood</small> | Enhanced Weathering | 0 |
+| 2026 | [‘It's Just Going To Be a Grey Planet’: Grounding Public Responses to Enhanced Rock Weathering in Place](https://doi.org/10.1002/geo2.70114)<br><small>with Kate O’Sullivan, Fiona Shirani, Harriet Smith, Karen Henwood</small> | Enhanced Weathering | 0 |
 | 2025 | [Transforming US agriculture for carbon removal with enhanced weathering](https://doi.org/10.1038/s41586-024-08429-2)<br><small>Nature · with [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), [Adam Wolf](/cdr-researcher-census/researchers/adam-wolf-a5085532/), [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/), [Dimitar Z. Epihov](/cdr-researcher-census/researchers/dimitar-z-epihov-a5056786/), [Euripides P. Kantzas](/cdr-researcher-census/researchers/euripides-p-kantzas-a5051479/), [Hector Pollitt](/cdr-researcher-census/researchers/hector-pollitt-a5034117/) and 14 more</small> | Enhanced Weathering | 101 |
 | 2025 | [Challenges and opportunities in scaling enhanced weathering for carbon dioxide removal](https://doi.org/10.1038/s43017-025-00713-7)<br><small>Nature Reviews Earth & Environment · with [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), Anu Khan, [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/), [Rachael H. James](/cdr-researcher-census/researchers/rachael-h-james-a5075056/), [Noah J. Planavsky](/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/)</small> | Enhanced Weathering | 49 |
 | 2025 | [Who pays for carbon dioxide removal? Public perceptions of risk and fairness of enhanced rock weathering in the UK](https://doi.org/10.1057/s41599-025-05384-9)<br><small>Humanities and Social Sciences Communications · with Kate O’Sullivan, Fiona Shirani, Karen Henwood, Harriet Smith</small> | Enhanced Weathering | 13 |

@@ -1,7 +1,7 @@
 ---
 title: "Kirstine Skov"
 description: "Kirstine Skov, UNDO Carbon Ltd, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 81 by activity, 200 by citations; Europe rank 50 by activity, 106 by citations). 48 publications, h-index 11, 604 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/kirstine-skov-a5042164/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -44,17 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 7. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: Enhanced Weathering 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [A Novel Soil Porewater Extraction Technique for Enhanced Rock Weathering Products: SATuration - Centrifugation](https://openalex.org/W7140332432)<br><small>with [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), Amy Frew, [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), Anežka Borčinová Radková, Callum Mitchell, Chieh-Jhen Chen and 24 more</small> | Enhanced Weathering | 0 |
-| 2026 | [A novel soil porewater extraction technique for enhanced rock weathering products: SATuration–Centrifugation](https://openalex.org/W7142993039)<br><small>with [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), Amy Frew, [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), Anežka Borčinová Radková, Callum Mitchell, Chieh-Jhen Chen and 24 more</small> | Enhanced Weathering | 0 |
+| 2026 | [A novel soil porewater extraction technique for enhanced rock weathering products: SATuration–Centrifugation](https://doi.org/10.1017/cat.2026.10011)<br><small>with [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), Amy Frew, [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), Anežka Borčinová Radková, Callum Mitchell, Chieh-Jhen Chen and 24 more</small> | Enhanced Weathering | 0 |
 | 2025 | [Quantifying potential carbon dioxide removal via enhanced weathering using porewater from a field trial in Scotland](https://doi.org/10.3389/fclim.2025.1606574)<br><small>Frontiers in Climate · with [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), Amy Frew, Anežka Borčinová Radková, C. Ainsworth Mitchell, Chieh‐Jhen Chen and 20 more</small> | Enhanced Weathering | 6 |
 | 2025 | [Probing Sources and Pathways of Error in Enhanced Rock Weathering Field Monitoring: Impact of Plot Setup and Uncertainty Propagation](https://doi.org/10.13140/rg.2.2.30844.81288)<br><small>with Rafael Mattos Dos Santos, Andrea Gabriela Monsalve Chacon, Ayda Amidi, Francisco Gerson Araújo, [Rebecca B. Neumann](/cdr-researcher-census/researchers/rebecca-b-neumann-a5018422/), [Reza Khalidy](/cdr-researcher-census/researchers/reza-khalidy-a5010802/) and 1 more</small> | Enhanced Weathering | 0 |
 | 2024 | [Initial agronomic benefits of enhanced weathering using basalt: A study of spring oat in a temperate climate](https://doi.org/10.1371/journal.pone.0295031)<br><small>PLoS ONE · with [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), Dave George, [David A.C. Manning](/cdr-researcher-census/researchers/david-ac-manning-a5016005/), Ifeoma Edeh, Jez Wardman, Jim Mann and 10 more</small> | Enhanced Weathering | 78 |
-| 2024 | [Initial agronomic benefits of enhanced weathering using basalt: A study of spring oat in a temperate climate](https://openalex.org/W7221776519)<br><small>with [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), [David A.C. Manning](/cdr-researcher-census/researchers/david-ac-manning-a5016005/), David George, Ifeoma Edeh, Jez Wardman, Jim Mann and 10 more</small> | Enhanced Weathering | 0 |
-| 2023 | [Initial agronomic benefits of enhanced weathering using basalt: A study of spring oat in a temperate climate](https://doi.org/10.5281/zenodo.8158681)<br><small>Zenodo (CERN European Organization for Nuclear Research) · with Amy Lewis, Dave George, [David A.C. Manning](/cdr-researcher-census/researchers/david-ac-manning-a5016005/), Ifeoma Edeh, Jez Wardman, Jim Mann and 10 more</small> | Enhanced Weathering | 1 |
 
 ---
 

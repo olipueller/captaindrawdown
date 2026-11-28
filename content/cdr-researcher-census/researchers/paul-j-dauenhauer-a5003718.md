@@ -1,7 +1,7 @@
 ---
 title: "Paul J. Dauenhauer"
 description: "Paul J. Dauenhauer, University of Minnesota, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 323 by activity, 36 by citations). 231 publications, h-index 53, 9,737 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/paul-j-dauenhauer-a5003718/"
 layout: "researcher"
 pathway: "DAC"
@@ -45,12 +45,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 1, Biomass Burial 1, DAC 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Biochar 1, Biomass Burial 1, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Techno-economic Analysis of Biomass-Based Carbon Dioxide Removal Process](https://openalex.org/W7169791452)<br><small>preprint · with Aratrika Ghose, Matthew M. Mettler, Timothy A. Barckholtz, Xi Zhang, Prodromos Daoutidis, Pródromos Daoutidis</small> | Biochar | 0 |
-| 2023 | [Overcoming the Entropy Penalty of Direct Air Capture for Efficient Gigatonne Removal of Carbon Dioxide](https://doi.org/10.1021/acsengineeringau.2c00043)<br><small>ACS Engineering Au · with [Jimmy K. Soeherman](/cdr-researcher-census/researchers/jimmy-k-soeherman-a5033704/), [Andrew J. I. Jones](/cdr-researcher-census/researchers/andrew-j-i-jones-a5104366/)</small> | Biomass Burial; DAC | 47 |
+| 2026 | [Techno-economic Analysis of Biomass-Based Carbon Dioxide Removal Process](https://doi.org/10.26434/chemrxiv.15006279/v1)<br><small>preprint · with Aratrika Ghose, Matthew M. Mettler, Timothy A. Barckholtz, Xi Zhang, Prodromos Daoutidis, Pródromos Daoutidis</small> | Biochar | 0 |
+| 2023 | [Overcoming the Entropy Penalty of Direct Air Capture for Efficient Gigatonne Removal of Carbon Dioxide](https://doi.org/10.1021/acsengineeringau.2c00043)<br><small>ACS Engineering Au · with [Jimmy K. Soeherman](/cdr-researcher-census/researchers/jimmy-k-soeherman-a5033704/), Andrew Jones</small> | Biomass Burial; DAC | 47 |
 
 ---
 

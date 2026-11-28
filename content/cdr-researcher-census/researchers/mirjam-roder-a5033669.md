@@ -1,7 +1,7 @@
 ---
 title: "Mirjam Röder"
 description: "Mirjam Röder, Aston University, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 38 by activity, 4 by citations; Europe rank 29 by activity, 3 by citations). 202 publications, h-index 27, 3,101 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/mirjam-roder-a5033669/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,13 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 6, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: BECCS 5, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [When carbon counts differ: the complexities of biogenic carbon accounting in BECCUS and why accounting choices matter](https://openalex.org/W7224998707)<br><small>with Czaneil C. Gomez, Daniel Taylor-Holland, Katie Chong</small> | BECCS | 0 |
-| 2026 | [When carbon counts differ: the complexities of biogenic carbon accounting in BECCUS and why accounting choices matter](https://openalex.org/W7224999675)<br><small>with Czaneil C. Gomez, Daniel Taylor-Holland, Katie Chong</small> | BECCS | 0 |
-| 2024 | [Reducing the environmental impact of international aviation through sustainable aviation fuel with integrated carbon capture and storage](https://openalex.org/W4391805043)<br><small>with [Alberto Almena](/cdr-researcher-census/researchers/alberto-almena-a5045274/), [Katie Chong](/cdr-researcher-census/researchers/katie-chong-a5068103/), [Patricia Thornley](/cdr-researcher-census/researchers/patricia-thornley-a5023099/), Regina Siu</small> | BECCS | 86 |
+| 2026 | [When carbon counts differ: the complexities of biogenic carbon accounting in BECCUS and why accounting choices matter](https://doi.org/10.1080/17583004.2026.2756125)<br><small>with Czaneil C. Gomez, Daniel Taylor-Holland, Katie Chong</small> | BECCS | 0 |
+| 2024 | [Reducing the environmental impact of international aviation through sustainable aviation fuel with integrated carbon capture and storage](https://doi.org/10.1016/j.enconman.2024.118186)<br><small>with [Alberto Almena](/cdr-researcher-census/researchers/alberto-almena-a5045274/), [Katie Chong](/cdr-researcher-census/researchers/katie-chong-a5068103/), [Patricia Thornley](/cdr-researcher-census/researchers/patricia-thornley-a5023099/), Regina Siu</small> | BECCS | 86 |
 | 2024 | [A Review of Life Cycle Assessment Methods to Inform the Scale‐Up of Carbon Dioxide Removal Interventions](https://doi.org/10.1002/wene.540)<br><small>Wiley Interdisciplinary Reviews Energy and Environment · with Isabela Butnar, Astley Hastings, Disni Gamaralalage, John Lynch, Jon McKechnie, [Matthew Brander](/cdr-researcher-census/researchers/matthew-brander-a5021443/) and 7 more</small> | CDR in general | 23 |
 | 2022 | [Carbon dioxide removal potential from decentralised bioenergy with carbon capture and storage (BECCS) and the relevance of operational choices](https://doi.org/10.1016/j.biombioe.2022.106406)<br><small>Biomass and Bioenergy · with [Alberto Almena](/cdr-researcher-census/researchers/alberto-almena-a5045274/), [Katie Chong](/cdr-researcher-census/researchers/katie-chong-a5068103/), [Patricia Thornley](/cdr-researcher-census/researchers/patricia-thornley-a5023099/)</small> | BECCS | 393 |
 | 2021 | [The greenhouse gas removal potential of bioenergy with carbon capture and storage (BECCS) to support the UK's net-zero emission target](https://doi.org/10.1016/j.biombioe.2021.106164)<br><small>Biomass and Bioenergy · with Samira García-Freites, [Clair Gough](/cdr-researcher-census/researchers/clair-gough-a5052404/)</small> | BECCS | 127 |

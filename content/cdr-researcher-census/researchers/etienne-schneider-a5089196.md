@@ -1,7 +1,7 @@
 ---
 title: "Etienne Schneider"
 description: "Etienne Schneider, University of Vienna, Austria. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 86 by activity, 117 by citations). 41 publications, h-index 13, 746 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/etienne-schneider-a5089196/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,16 +44,16 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: CDR in general 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Mitigation deterrence in emissions trading schemes: Managing low quality demand for carbon removal](https://openalex.org/W7212355457)<br><small>with [Nils Markusson](/cdr-researcher-census/researchers/nils-markusson-a5004419/), [Alina Brad](/cdr-researcher-census/researchers/alina-brad-a5048506/)</small> | CDR in general | 0 |
+| 2026 | [Mitigation deterrence in emissions trading schemes: Managing low quality demand for carbon removal](https://doi.org/10.1016/j.erss.2026.104962)<br><small>with [Nils Markusson](/cdr-researcher-census/researchers/nils-markusson-a5004419/), [Alina Brad](/cdr-researcher-census/researchers/alina-brad-a5048506/)</small> | CDR in general | 0 |
 | 2025 | [Carbon removal, mitigation deterrence and the politics of target separation. Evidence from the EU 2040 climate target negotiation](https://doi.org/10.1088/1748-9326/add0c9)<br><small>Environmental Research Letters · with [Alina Brad](/cdr-researcher-census/researchers/alina-brad-a5048506/)</small> | CDR in general | 16 |
 | 2024 | [Whose negative emissions? Exploring emergent perspectives on CDR from the EU's hard to abate and fossil industries](https://doi.org/10.3389/fclim.2023.1268736)<br><small>Frontiers in Climate · with [Alina Brad](/cdr-researcher-census/researchers/alina-brad-a5048506/), Tobias Haas</small> | CDR in general | 43 |
 | 2024 | [The politics of carbon management in Austria: Emerging fault lines on carbon capture, storage, utilization and removal](https://doi.org/10.1016/j.erss.2024.103697)<br><small>Energy Research & Social Science · with [Alina Brad](/cdr-researcher-census/researchers/alina-brad-a5048506/), Carolin Hirt, Danyal Maneka, Simone Gingrich</small> | CDR in general | 13 |
 | 2023 | [Carbon dioxide removal and mitigation deterrence in EU climate policy: Towards a research approach](https://doi.org/10.1016/j.envsci.2023.103591)<br><small>Environmental Science & Policy · with [Alina Brad](/cdr-researcher-census/researchers/alina-brad-a5048506/)</small> | CDR in general | 60 |
-| 2023 | [Historical-materialist policy analysis of climate change policies](https://openalex.org/W4367042141)<br><small>with [Alina Brad](/cdr-researcher-census/researchers/alina-brad-a5048506/), Mathias Krams, Ulrich Brand, Valerie Lenikus</small> | CDR in general | 20 |
+| 2023 | [Historical-materialist policy analysis of climate change policies](https://doi.org/10.4337/9781800373785.00017)<br><small>with [Alina Brad](/cdr-researcher-census/researchers/alina-brad-a5048506/), Mathias Krams, Ulrich Brand, Valerie Lenikus</small> | CDR in general | 20 |
 
 ---
 

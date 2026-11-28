@@ -1,7 +1,7 @@
 ---
 title: "Miguel Á. Sánchez-Monedero"
 description: "Miguel Á. Sánchez-Monedero, Centro de Edafología y Biología Aplicada del Segura, Spain. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 203 by activity, 44 by citations; Europe rank 70 by activity, 16 by citations). 167 publications, h-index 57, 16,461 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/miguel-a-sanchez-monedero-a5090060/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,12 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Biochar 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Challenges in Soil Carbon Modelling and Measurement: A Decade of Experimental Data vs. RothC Simulations in an Organic Olive Grove](https://doi.org/10.5194/egusphere-2026-944)<br><small>with Francisco Contreras, [Claudio Mondini](/cdr-researcher-census/researchers/claudio-mondini-a5039901/), Erika Ronchin, [María Luz Cayuela](/cdr-researcher-census/researchers/maria-luz-cayuela-a5017889/), María Sánchez‐García</small> | Biochar | 2 |
-| 2026 | [Challenges in soil carbon modelling and measurement: a decade of experimental data vs. RothC simulations in an organic olive grove](https://openalex.org/W7171436306)<br><small>with Francisco Contreras, [Claudio Mondini](/cdr-researcher-census/researchers/claudio-mondini-a5039901/), Erika Ronchin, [María Luz Cayuela](/cdr-researcher-census/researchers/maria-luz-cayuela-a5017889/), María Sánchez-García and 1 more</small> | Biochar | 2 |
+| 2026 | [Challenges in soil carbon modelling and measurement: a decade of experimental data vs. RothC simulations in an organic olive grove](https://doi.org/10.5194/soil-12-773-2026)<br><small>with Francisco Contreras, [Claudio Mondini](/cdr-researcher-census/researchers/claudio-mondini-a5039901/), Erika Ronchin, [María Luz Cayuela](/cdr-researcher-census/researchers/maria-luz-cayuela-a5017889/), María Sánchez-García and 1 more</small> | Biochar | 2 |
 | 2024 | [Impact of compost and biochar amendments on soil C pools and crop phytochemical quality: results from a long term field study in an organic olive orchard](https://openalex.org/W7152935273)<br><small>with Diego A. Moreno, [María Luz Cayuela](/cdr-researcher-census/researchers/maria-luz-cayuela-a5017889/), María Sánchez García</small> | Biochar | 0 |
 | 2021 | [Biochar in agriculture – A systematic review of 26 global meta‐analyses](https://doi.org/10.1111/gcbb.12889)<br><small>GCB Bioenergy · with [Hans‐Peter Schmidt](/cdr-researcher-census/researchers/hanspeter-schmidt-a5065464/), [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), [Jens Leifeld](/cdr-researcher-census/researchers/jens-leifeld-a5078135/), [Nikolas Hagemann](/cdr-researcher-census/researchers/nikolas-hagemann-a5062868/), [Thomas D. Bucheli](/cdr-researcher-census/researchers/thomas-d-bucheli-a5078159/), [María Luz Cayuela](/cdr-researcher-census/researchers/maria-luz-cayuela-a5017889/)</small> | Biochar | 600 |
 

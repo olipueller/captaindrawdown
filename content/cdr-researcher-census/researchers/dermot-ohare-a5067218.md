@@ -1,7 +1,7 @@
 ---
 title: "Dermot O’Hare"
 description: "Dermot O’Hare, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 223 by activity, 45 by citations; Europe rank 59 by activity, 15 by citations). 1069 publications, h-index 84, 35,163 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/dermot-ohare-a5067218/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 7. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: DAC 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Polyethyleneimine-Impregnated Exfoliated Layered Double Hydroxide-Based Nanosheets for Direct Air Capture of CO2](https://openalex.org/W7222954202)<br><small>with Matthew R. L. Williams, Roland C. Turnell‐Ritson, Rongjie Ma, [Xuancan Zhu](/cdr-researcher-census/researchers/xuancan-zhu-a5072713/), Yifei Xu</small> | DAC | 0 |
+| 2026 | [Polyethyleneimine-Impregnated Exfoliated Layered Double Hydroxide-Based Nanosheets for Direct Air Capture of CO2](https://doi.org/10.1021/acsami.6c17102)<br><small>with Matthew R. L. Williams, Roland C. Turnell‐Ritson, Rongjie Ma, [Xuancan Zhu](/cdr-researcher-census/researchers/xuancan-zhu-a5072713/), Yifei Xu</small> | DAC | 0 |
 | 2025 | [Innovative Design of PEI‐Modified AMO‐Layered Double Hydroxide for Efficient and Stable Direct Air Capture of CO <sub>2</sub>](https://doi.org/10.1002/advs.202507756)<br><small>Advanced Science · with Meng Zhao, Liang Huang, Qiang Wang, [Xuancan Zhu](/cdr-researcher-census/researchers/xuancan-zhu-a5072713/), Yanshan Gao, Ziling Wang</small> | DAC | 16 |
 | 2024 | [3D printing of poly(ethyleneimine)-functionalized Mg-Al mixed metal oxide monoliths for direct air capture of CO2](https://doi.org/10.1016/j.jechem.2024.05.015)<br><small>Journal of Energy Chemistry · with Qingyang Shao, [Bingyao Ge](/cdr-researcher-census/researchers/bingyao-ge-a5024012/), [Chunping Chen](/cdr-researcher-census/researchers/chunping-chen-a5050813/), Xuyi Liu, [Zhuozhen Gan](/cdr-researcher-census/researchers/zhuozhen-gan-a5020127/), [Xuancan Zhu](/cdr-researcher-census/researchers/xuancan-zhu-a5072713/)</small> | DAC | 34 |
 | 2024 | [Enhancing adsorbent performance for direct air capture of CO2 by in-situ amine-grafting of layered double hydroxides](https://doi.org/10.1016/j.cej.2024.156782)<br><small>Chemical Engineering Journal · with [Bingyao Ge](/cdr-researcher-census/researchers/bingyao-ge-a5024012/), [Chunping Chen](/cdr-researcher-census/researchers/chunping-chen-a5050813/), [Man Zhang](/cdr-researcher-census/researchers/man-zhang-a5053529/), Qingyang Shao, Samuel Roberts, Yifei Xu and 1 more</small> | DAC | 27 |

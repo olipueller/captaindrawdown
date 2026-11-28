@@ -1,7 +1,7 @@
 ---
 title: "William Shobe"
 description: "William Shobe, University of Virginia, United States. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 120 by activity, 54 by citations). 75 publications, h-index 19, 1,563 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/william-shobe-a5025016/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 5, DAC 3, BECCS 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: CDR in general 5, DAC 3, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Large-Scale Carbon Removal Will Create Public Health, Economic, and Climate Trade-Offs](https://openalex.org/W7163872837)<br><small>with Parisa Javadi, Daniel H. Loughlin, [Jay Fuhrman](/cdr-researcher-census/researchers/jay-fuhrman-a5034052/), João Ferreira, Patrick O’Rourke, [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/) and 1 more</small> | CDR in general | 2 |
+| 2026 | [Large-Scale Carbon Removal Will Create Public Health, Economic, and Climate Trade-Offs](https://doi.org/10.1021/acs.est.5c17950)<br><small>with Parisa Javadi, Daniel H. Loughlin, [Jay Fuhrman](/cdr-researcher-census/researchers/jay-fuhrman-a5034052/), João Ferreira, Patrick O’Rourke, [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/) and 1 more</small> | CDR in general | 2 |
 | 2026 | [Large-ScaleCarbon Removal Will Create Public Health,Economic, and Climate Trade-Offs](https://openalex.org/W7164528977)<br><small>with Parisa Javadi, Daniel H. Loughlin, [Jay Fuhrman](/cdr-researcher-census/researchers/jay-fuhrman-a5034052/), João Ferreira, Patrick O’Rourke, [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/) and 1 more</small> | CDR in general | 0 |
 | 2024 | [The impact of regional resources and technology availability on carbon dioxide removal potential in the United States](https://doi.org/10.1088/2753-3751/ad81fb)<br><small>Environmental Research Energy · with Parisa Javadi, [Haewon McJeon](/cdr-researcher-census/researchers/haewon-mcjeon-a5062879/), [Jay Fuhrman](/cdr-researcher-census/researchers/jay-fuhrman-a5034052/), Patrick O’Rourke, [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/), [Andrés F. Clarens](/cdr-researcher-census/researchers/andres-f-clarens-a5019693/)</small> | CDR in general | 17 |
 | 2023 | [Diverse carbon dioxide removal approaches could reduce impacts on the energy–water–land system](https://doi.org/10.1038/s41558-023-01604-9)<br><small>Nature Climate Change · with [Jay Fuhrman](/cdr-researcher-census/researchers/jay-fuhrman-a5034052/), [Andrés F. Clarens](/cdr-researcher-census/researchers/andres-f-clarens-a5019693/), [Candelaria Bergero](/cdr-researcher-census/researchers/candelaria-bergero-a5081360/), [Frances M. Wang](/cdr-researcher-census/researchers/frances-m-wang-a5001180/), [Frances Wang](/cdr-researcher-census/researchers/frances-wang-a5008163/), [Maridee Weber](/cdr-researcher-census/researchers/maridee-weber-a5034531/) and 3 more</small> | CDR in general | 245 |

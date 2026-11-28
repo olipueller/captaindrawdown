@@ -1,7 +1,7 @@
 ---
 title: "P.V. Aravind"
 description: "P.V. Aravind, University of Groningen, Netherlands. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 170 by activity, 48 by citations). 205 publications, h-index 38, 5,631 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/pv-aravind-a5103248/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,14 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 5, BECCS 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Biochar 5, BECCS 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2022 | [Negative Emission Power Plants: Thermodynamic Modeling and Evaluation of a Biomass-Based Integrated Gasification Solid Oxide Fuel Cell/Gas Turbine System for Power, Heat, and Biochar Co-Production—Part 1](https://openalex.org/W4283582822)<br><small>with N. Jaiganesh, Po‐Chih Kuo, R. Ajith Kumar, Theo Woudstra</small> | BECCS; Biochar | 9 |
-| 2022 | [Negative emission power plants: Techno-economic analysis of a biomass-based integrated gasification solid oxide fuel cell/gas turbine system for power, heat, and biochar co-production—part 2](https://openalex.org/W4293214140)<br><small>with Girigan Gopi, N. Jaiganesh, Po‐Chih Kuo, R. Ajith Kumar, Vipin Champatan</small> | BECCS; Biochar | 9 |
+| 2022 | [Negative Emission Power Plants: Thermodynamic Modeling and Evaluation of a Biomass-Based Integrated Gasification Solid Oxide Fuel Cell/Gas Turbine System for Power, Heat, and Biochar Co-Production—Part 1](https://doi.org/10.3389/fenrg.2022.803756)<br><small>with N. Jaiganesh, Po‐Chih Kuo, R. Ajith Kumar, Theo Woudstra</small> | BECCS; Biochar | 9 |
+| 2022 | [Negative emission power plants: Techno-economic analysis of a biomass-based integrated gasification solid oxide fuel cell/gas turbine system for power, heat, and biochar co-production—part 2](https://doi.org/10.3389/fenrg.2022.826227)<br><small>with Girigan Gopi, N. Jaiganesh, Po‐Chih Kuo, R. Ajith Kumar, Vipin Champatan</small> | BECCS; Biochar | 9 |
 | 2022 | [Negative emissions at negative cost-an opportunity for a scalable niche](https://doi.org/10.3389/fenrg.2022.806435)<br><small>Frontiers in Energy Research · with A. Sukesh, A.B. Smit, Biju Illathukandy, Girigan Gopi, John A. Posada, Leo J. P. van den Broeke and 9 more</small> | Biochar | 6 |
-| 2022 | [Thermodynamic analysis of a novel integrated biomass pyrolysis-solid oxide fuel cells-combined heat and power system for co-generation of biochar and power](https://openalex.org/W4296679407)<br><small>with Biju Illathukandy, Faruk Özdemir, Po‐Chih Kuo, Theo Woudstra</small> | Biochar | 6 |
+| 2022 | [Thermodynamic analysis of a novel integrated biomass pyrolysis-solid oxide fuel cells-combined heat and power system for co-generation of biochar and power](https://doi.org/10.3389/fenrg.2022.731191)<br><small>with Biju Illathukandy, Faruk Özdemir, Po‐Chih Kuo, Theo Woudstra</small> | Biochar | 6 |
 | 2021 | [Review of Large-Scale Biochar Field-Trials for Soil Amendment and the Observed Influences on Crop Yield Variations](https://doi.org/10.3389/fenrg.2021.710766)<br><small>Frontiers in Energy Research · with Vandit Vijay, Girigan Gopi, Julia Gebert, Komalkant Adlak, P. Malarvizhi, Sachin Payyanad and 4 more</small> | Biochar | 197 |
 | 2021 | [Negative CO2 Emissions for Transportation](https://doi.org/10.3389/fenrg.2021.626538)<br><small>Frontiers in Energy Research · with B.C. Jaspers, Amogh Amladi, Po‐Chih Kuo, Wouter van Neerbos</small> | BECCS | 18 |
 

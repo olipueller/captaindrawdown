@@ -1,7 +1,7 @@
 ---
 title: "Justin Borevitz"
 description: "Justin Borevitz, Australian National University, Australia. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 303 by activity, 89 by citations). 188 publications, h-index 60, 17,470 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/justin-borevitz-a5081111/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 4, Biochar 3, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Enhanced Weathering 4, Biochar 3, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

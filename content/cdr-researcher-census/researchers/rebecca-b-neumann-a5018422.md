@@ -1,7 +1,7 @@
 ---
 title: "Rebecca B. Neumann"
 description: "Rebecca B. Neumann, University of Washington, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 85 by activity, 462 by citations). 144 publications, h-index 27, 4,255 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/rebecca-b-neumann-a5018422/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -44,17 +44,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 6, CDR in general 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Enhanced Weathering 4, CDR in general 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Expert elicitation on agricultural enhanced weathering reveals carbon dioxide removal potential and uncertainties in loss pathways](https://doi.org/10.1038/s43247-026-03375-5)<br><small>Communications Earth & Environment · with Brian Buma, Alexandra Klemme, [Benjamin Z. Houlton](/cdr-researcher-census/researchers/benjamin-z-houlton-a5072170/), [Bonnie G. Waring](/cdr-researcher-census/researchers/bonnie-g-waring-a5010282/), [Christiana Dietzen](/cdr-researcher-census/researchers/christiana-dietzen-a5050210/), [Christopher R. Pearce](/cdr-researcher-census/researchers/christopher-r-pearce-a5070628/) and 17 more</small> | Enhanced Weathering | 11 |
-| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://openalex.org/W7168623015)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 98 more</small> | Enhanced Weathering | 5 |
-| 2026 | [How carbon dioxide removal lost its way: tracing the origin and transformation of the 10-Gt durable CDR target](https://openalex.org/W7161696572)<br><small>with Rebecca Neumann</small> | CDR in general | 0 |
-| 2026 | [&lt;p&gt;How Carbon Dioxide Removal Lost Its Way: Tracing the Origin and Transformation of the 10-Gt Durable CDR Target&lt;/p&gt;](https://openalex.org/W7169017667)<br><small>preprint</small> | CDR in general | 0 |
+| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://doi.org/10.70212/cdrxiv.2026417.v1)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 98 more</small> | Enhanced Weathering | 5 |
+| 2026 | [How carbon dioxide removal lost its way: tracing the origin and transformation of the 10-Gt durable CDR target](https://doi.org/10.70212/cdrxiv.2026330.v2)<br><small>with Rebecca Neumann</small> | CDR in general | 0 |
+| 2026 | [&lt;p&gt;How Carbon Dioxide Removal Lost Its Way: Tracing the Origin and Transformation of the 10-Gt Durable CDR Target&lt;/p&gt;](https://doi.org/10.2139/ssrn.7119306)<br><small>preprint</small> | CDR in general | 0 |
 | 2025 | [Riverine photosynthesis influences the carbon sequestration potential of enhanced rock weathering](https://doi.org/10.3389/fclim.2025.1582786)<br><small>Frontiers in Climate · with Shuang Zhang, [Tyler Kukla](/cdr-researcher-census/researchers/tyler-kukla-a5044186/), David Butman</small> | Enhanced Weathering | 8 |
-| 2025 | [Expert elicitation on agricultural enhanced weathering highlights CO2 removal potential and uncertainties in loss pathways](https://doi.org/10.21203/rs.3.rs-7040857/v1)<br><small>preprint · with Brian Buma, Alexandra Klemme, [Benjamin Z. Houlton](/cdr-researcher-census/researchers/benjamin-z-houlton-a5072170/), [Bonnie G. Waring](/cdr-researcher-census/researchers/bonnie-g-waring-a5010282/), [Christiana Dietzen](/cdr-researcher-census/researchers/christiana-dietzen-a5050210/), [Christopher R. Pearce](/cdr-researcher-census/researchers/christopher-r-pearce-a5070628/) and 17 more</small> | Enhanced Weathering | 3 |
-| 2025 | [Photosynthesis in Rivers as a Loss Pathway for ERW-Derived DIC and Alkalinity](https://doi.org/10.70212/cdrxiv.2025329.v1)<br><small>preprint · with Shuang Zhang, [Tyler Kukla](/cdr-researcher-census/researchers/tyler-kukla-a5044186/), David Butman</small> | Enhanced Weathering | 0 |
 | 2025 | [Probing Sources and Pathways of Error in Enhanced Rock Weathering Field Monitoring: Impact of Plot Setup and Uncertainty Propagation](https://doi.org/10.13140/rg.2.2.30844.81288)<br><small>with Rafael Mattos Dos Santos, Andrea Gabriela Monsalve Chacon, Ayda Amidi, Francisco Gerson Araújo, [Reza Khalidy](/cdr-researcher-census/researchers/reza-khalidy-a5010802/), Xinran Liu and 1 more</small> | Enhanced Weathering | 0 |
 
 ---

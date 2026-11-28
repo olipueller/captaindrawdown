@@ -1,7 +1,7 @@
 ---
 title: "Kobina Akyea Ofori"
 description: "Kobina Akyea Ofori, Michigan Technological University, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 15 by activity, 517 by citations). 9 publications, h-index 4, 46 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/kobina-akyea-ofori-a5114435/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -41,14 +41,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Mineralization 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Passivation-free and carbon-negative extraction of nickel and cobalt from olivine using pressurized attrition-assisted carbonation leaching technology](https://openalex.org/W7119487384)<br><small>with Lei Pan</small> | Mineralization | 4 |
-| 2026 | [EXTRACTION OF CRITICAL METALS FROM NICKEL-BEARING SILICATE MINERALS USING CARBON DIOXIDE (CO2)](https://openalex.org/W7162899088) | Mineralization | 0 |
-| 2026 | [EXTRACTION OF CRITICAL METALS FROM NICKEL-BEARING SILICATE MINERALS USING CARBON DIOXIDE (CO2)](https://openalex.org/W7163155859) | Mineralization | 0 |
-| 2025 | [Selective Extraction of Nickel and Cobalt from Serpentine Minerals Using Carbon-Negative Carbonation-Assisted Leaching Technology](https://openalex.org/W4412155220)<br><small>with Kaiwu Huang, Lei Pan, William E. Hanson</small> | Mineralization | 12 |
+| 2026 | [Passivation-free and carbon-negative extraction of nickel and cobalt from olivine using pressurized attrition-assisted carbonation leaching technology](https://doi.org/10.1016/j.cej.2026.172807)<br><small>with Lei Pan</small> | Mineralization | 4 |
+| 2026 | [EXTRACTION OF CRITICAL METALS FROM NICKEL-BEARING SILICATE MINERALS USING CARBON DIOXIDE (CO2)](https://doi.org/10.37099/mtu.dc.etdr/2128) | Mineralization | 0 |
+| 2025 | [Selective Extraction of Nickel and Cobalt from Serpentine Minerals Using Carbon-Negative Carbonation-Assisted Leaching Technology](https://doi.org/10.1021/acssusresmgt.5c00171)<br><small>with Kaiwu Huang, Lei Pan, William E. Hanson</small> | Mineralization | 12 |
 
 ---
 

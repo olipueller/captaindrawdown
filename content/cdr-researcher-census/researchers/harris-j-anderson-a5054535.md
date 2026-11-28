@@ -1,7 +1,7 @@
 ---
 title: "Harris J Anderson"
 description: "Harris J Anderson, Commonwealth Scientific and Industrial Research Organisation, Australia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 91 by activity, 637 by citations). 38 publications, h-index 6, 119 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/harris-j-anderson-a5054535/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,14 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Ocean CDR 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Monitoring, reporting, and verification of marine carbon dioxide removal: Exploring scientific consensus and divergences across continents](https://openalex.org/W7160088355)<br><small>with Linn J. Hoffmann, Abbie Akinyi Allela, Abubakari Munna, [Adam V. Subhas](/cdr-researcher-census/researchers/adam-v-subhas-a5048374/), Adrienne Sutton, Alicia Karspeck and 77 more</small> | Ocean CDR | 2 |
-| 2026 | [Regional ocean dynamics regulate the efficiency of ocean alkalinity enhancement](https://openalex.org/W7167264925)<br><small>with Clothilde Langlais, Elizabeth H. Shadwick, Mark Baird (774140), Mark Edward Baird, Mathieu Mongin, Andrew Lenton</small> | Ocean CDR | 2 |
-| 2026 | [Strategic research priorities for marine climate interventions in Australia](https://openalex.org/W7160906941)<br><small>with Kerryn Brent, Andrew Lenton, Bronte Tilbrook, Clothilde Langlais, [Damon Britton](/cdr-researcher-census/researchers/damon-britton-a5004968/), Elizabeth H. Shadwick and 16 more</small> | Ocean CDR | 1 |
-| 2026 | [Monitoring, reporting, and verification of marine carbon dioxide removal: Exploring scientific consensus and divergences across continents](https://openalex.org/W7162539958)<br><small>with Linn J. Hoffmann, Abbie Akinyi Allela, Anwesha Ghosh, B. van Dam, Baker Matovu, Chelsey Baker and 15 more</small> | Ocean CDR | 0 |
+| 2026 | [Monitoring, reporting, and verification of marine carbon dioxide removal: Exploring scientific consensus and divergences across continents](https://doi.org/10.1525/elementa.2025.00113)<br><small>with Linn J. Hoffmann, Abbie Akinyi Allela, Abubakari Munna, [Adam V. Subhas](/cdr-researcher-census/researchers/adam-v-subhas-a5048374/), Adrienne Sutton, Alicia Karspeck and 77 more</small> | Ocean CDR | 2 |
+| 2026 | [Regional ocean dynamics regulate the efficiency of ocean alkalinity enhancement](https://doi.org/10.3389/fclim.2026.1827706)<br><small>with Clothilde Langlais, Elizabeth H. Shadwick, Mark Baird (774140), Mark Edward Baird, Mathieu Mongin, Andrew Lenton</small> | Ocean CDR | 2 |
+| 2026 | [Strategic research priorities for marine climate interventions in Australia](https://doi.org/10.1080/18366503.2026.2665493)<br><small>with Kerryn Brent, Andrew Lenton, Bronte Tilbrook, Clothilde Langlais, [Damon Britton](/cdr-researcher-census/researchers/damon-britton-a5004968/), Elizabeth H. Shadwick and 16 more</small> | Ocean CDR | 1 |
 | 2025 | [Ocean alkalinity enhancement in a coastal channel: simulating localised dispersion, carbon sequestration and ecosystem impact](https://doi.org/10.1088/2515-7620/adce5a)<br><small>Environmental Research Communications · with Mathieu Mongin, Richard J. Matear</small> | Ocean CDR | 15 |
 | 2025 | [Alkalinity enhancement with sodium hydroxide in coastal ocean waters](https://doi.org/10.1038/s41598-025-31606-w)<br><small>Scientific Reports · with Cathryn A. Wynn-Edwards, Craig Neill, Han She Lim, John Akl, Mathieu Mongin, Wayne Dillon and 1 more</small> | Ocean CDR | 13 |
 

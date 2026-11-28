@@ -1,7 +1,7 @@
 ---
 title: "Fausto Gallucci"
 description: "Fausto Gallucci, Eindhoven University of Technology, Netherlands. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 2016 by activity, 47 by citations; Europe rank 423 by activity, 16 by citations). 595 publications, h-index 73, 17,942 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/fausto-gallucci-a5085988/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,13 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: DAC 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2022 | [Modeling, Optimization, and Techno-Economic Analysis of Bipolar Membrane Electrodialysis for Direct Air Capture Processes](https://doi.org/10.1021/acs.iecr.2c00889)<br><small>Industrial & Engineering Chemistry Research · with [Francesco Sabatino](/cdr-researcher-census/researchers/francesco-sabatino-a5010085/), [Matteo Gazzani](/cdr-researcher-census/researchers/matteo-gazzani-a5040380/), [M. van Sint Annaland](/cdr-researcher-census/researchers/m-van-sint-annaland-a5028427/)</small> | DAC | 75 |
 | 2021 | [A comparative energy and costs assessment and optimization for direct air capture technologies](https://doi.org/10.1016/j.joule.2021.05.023)<br><small>Joule · with [Francesco Sabatino](/cdr-researcher-census/researchers/francesco-sabatino-a5010085/), [Alexa Grimm](/cdr-researcher-census/researchers/alexa-grimm-a5103982/), [Gert Jan Kramer](/cdr-researcher-census/researchers/gert-jan-kramer-a5057459/), [M. van Sint Annaland](/cdr-researcher-census/researchers/m-van-sint-annaland-a5028427/), [Matteo Gazzani](/cdr-researcher-census/researchers/matteo-gazzani-a5040380/)</small> | DAC | 484 |
-| 2021 | [Strategies for Integrated Capture and Conversion of CO2 from Dilute Flue Gases and the Atmosphere](https://openalex.org/W3134100869)<br><small>with James W. Maina, Jennifer M. Pringle, Joselito Macabuhay Razal, Lourdes F. Vega, Ludovic F. Dumée, Suzana P. Nunes</small> | DAC | 77 |
+| 2021 | [Strategies for Integrated Capture and Conversion of CO2 from Dilute Flue Gases and the Atmosphere](https://doi.org/10.1002/cssc.202100010)<br><small>with James W. Maina, Jennifer M. Pringle, Joselito Macabuhay Razal, Lourdes F. Vega, Ludovic F. Dumée, Suzana P. Nunes</small> | DAC | 77 |
 
 ---
 

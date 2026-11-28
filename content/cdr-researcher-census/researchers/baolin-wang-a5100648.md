@@ -1,7 +1,7 @@
 ---
 title: "Baolin Wang"
 description: "Baolin Wang, Qilu University of Technology, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 34 by activity, 19 by citations). 42 publications, h-index 14, 499 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/baolin-wang-a5100648/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 7, Enhanced Weathering 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: Mineralization 7, Enhanced Weathering 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2024 | [Migration of transition metals and potential for carbon mineralization during acid leaching of processed kimberlite from Venetia diamond mine, South Africa](https://openalex.org/W4393203167)<br><small>with Daniel S. Alessi, David Paterson, [Gordon Southam](/cdr-researcher-census/researchers/gordon-southam-a5051582/), [Jessica Hamilton](/cdr-researcher-census/researchers/jessica-hamilton-a5017012/), Konstantin von Gunten, Makoto J. Honda-McNeil and 3 more</small> | Mineralization | 21 |
+| 2024 | [Migration of transition metals and potential for carbon mineralization during acid leaching of processed kimberlite from Venetia diamond mine, South Africa](https://doi.org/10.1016/j.apgeochem.2024.105986)<br><small>with Daniel S. Alessi, David Paterson, [Gordon Southam](/cdr-researcher-census/researchers/gordon-southam-a5051582/), [Jessica Hamilton](/cdr-researcher-census/researchers/jessica-hamilton-a5017012/), Konstantin von Gunten, Makoto J. Honda-McNeil and 3 more</small> | Mineralization | 21 |
 | 2023 | [Geochemical modeling of CO2 sequestration in ultramafic mine wastes from Australia, Canada, and South Africa: Implications for carbon accounting and monitoring](https://doi.org/10.1016/j.apgeochem.2023.105630)<br><small>Applied Geochemistry · with [Carlos Paulo](/cdr-researcher-census/researchers/carlos-paulo-a5077581/), [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), [Nina Zeyen](/cdr-researcher-census/researchers/nina-zeyen-a5054079/), [Sasha Wilson](/cdr-researcher-census/researchers/sasha-wilson-a5073578/)</small> | Mineralization | 35 |
 | 2023 | [Impact of wet-dry cycles on enhanced rock weathering of brucite, wollastonite, serpentinite and kimberlite: Implications for carbon verification](https://doi.org/10.1016/j.chemgeo.2023.121674)<br><small>Chemical Geology · with [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), [Carlos Paulo](/cdr-researcher-census/researchers/carlos-paulo-a5077581/), Evelyn M. Mervine, [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), [Nina Zeyen](/cdr-researcher-census/researchers/nina-zeyen-a5054079/), [Sasha Wilson](/cdr-researcher-census/researchers/sasha-wilson-a5073578/) and 1 more</small> | Enhanced Weathering | 19 |
 | 2022 | [Cation Exchange in Smectites as a New Approach to Mineral Carbonation](https://doi.org/10.3389/fclim.2022.913632)<br><small>Frontiers in Climate · with [Nina Zeyen](/cdr-researcher-census/researchers/nina-zeyen-a5054079/), [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), Antonio Lanzirotti, [Carlos Paulo](/cdr-researcher-census/researchers/carlos-paulo-a5077581/), [Connor Turvey](/cdr-researcher-census/researchers/connor-turvey-a5011973/), David Paterson and 8 more</small> | Mineralization | 38 |

@@ -1,7 +1,7 @@
 ---
 title: "Maria Victoria Migo-Sumagang"
 description: "Maria Victoria Migo-Sumagang, University of the Philippines Los Baños, Philippines. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 45 by activity, 189 by citations). 52 publications, h-index 10, 517 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/maria-victoria-migo-sumagang-a5048614/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-15 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 11, BECCS 3, Biochar 2, Enhanced Weathering 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+15 CDR-relevant works since 2021, by pathway: CDR in general 11, BECCS 3, Biochar 2, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Indirect carbon emissions of enhanced weathering in Malaysia](https://doi.org/10.20517/cf.2025.54)<br><small>Carbon Footprints · with Aviso Kathleen, [Kathleen B. Aviso](/cdr-researcher-census/researchers/kathleen-b-aviso-a5009843/), Dominic C.Y. Foo, Ivan Henderson V. Gue, [Raymond R. Tan](/cdr-researcher-census/researchers/raymond-r-tan-a5016388/) and 2 more</small> | Enhanced Weathering | 0 |
-| 2026 | [Multifootprint optimization of integrated negative emissions technology portfolios](https://openalex.org/W7166591242) | CDR in general | 0 |
+| 2026 | [Multifootprint optimization of integrated negative emissions technology portfolios](https://doi.org/10.1016/b978-0-443-21721-0.00012-0) | CDR in general | 0 |
 | 2025 | [A fuzzy linear program for optimal allocation of carbon credits in multi-product firms](https://doi.org/10.1016/j.clet.2025.101009)<br><small>Cleaner Engineering and Technology · with [Kathleen B. Aviso](/cdr-researcher-census/researchers/kathleen-b-aviso-a5009843/), Dominic C.Y. Foo, [Raymond R. Tan](/cdr-researcher-census/researchers/raymond-r-tan-a5016388/)</small> | CDR in general | 2 |
 | 2024 | [P-graph and Monte Carlo simulation approach for sustainable and risk-managed CDR portfolios](https://doi.org/10.1016/j.energy.2024.133228)<br><small>Energy · with John Frederick D. Tapia, [Kathleen B. Aviso](/cdr-researcher-census/researchers/kathleen-b-aviso-a5009843/), [Raymond R. Tan](/cdr-researcher-census/researchers/raymond-r-tan-a5016388/)</small> | BECCS | 11 |
 | 2024 | [Plan Durable Carbon Dioxide Removal with Pinch Analysis](https://doi.org/10.1007/s41660-024-00463-x)<br><small>Process Integration and Optimization for Sustainability · with [Raymond R. Tan](/cdr-researcher-census/researchers/raymond-r-tan-a5016388/), [Kathleen B. Aviso](/cdr-researcher-census/researchers/kathleen-b-aviso-a5009843/)</small> | CDR in general | 4 |
@@ -61,7 +61,7 @@ robots: "index, follow"
 | 2022 | [Fuzzy mixed-integer linear and quadratic programming models for planning negative emissions technologies portfolios with synergistic interactions](https://doi.org/10.1016/j.clet.2022.100507)<br><small>Cleaner Engineering and Technology · with John Frederick D. Tapia, [Raymond R. Tan](/cdr-researcher-census/researchers/raymond-r-tan-a5016388/), [Kathleen B. Aviso](/cdr-researcher-census/researchers/kathleen-b-aviso-a5009843/)</small> | CDR in general | 25 |
 | 2022 | [A Graphical Technique for Net-zero Emissions Planning Based on Marginal Abatement Cost (MAC) Curves](https://doaj.org/article/55dffed916764346b7f85fe7a2f02a8f)<br><small>SHILAP Revista de lepidopterología · with [Kathleen B. Aviso](/cdr-researcher-census/researchers/kathleen-b-aviso-a5009843/), Michael Short, Purusothmn Nair S. Bhasker Nair, [Raymond R. Tan](/cdr-researcher-census/researchers/raymond-r-tan-a5016388/), Dominic C.Y. Foo</small> | BECCS; Biochar | 3 |
 | 2022 | [Fuzzy Optimization Model for the Selection of Negative Emissions Technologies Portfolios with Uncertain Cost and Performance](https://doaj.org/article/689ddf9d17334288994dd96a59dc6c24)<br><small>SHILAP Revista de lepidopterología · with [Raymond R. Tan](/cdr-researcher-census/researchers/raymond-r-tan-a5016388/), [Kathleen B. Aviso](/cdr-researcher-census/researchers/kathleen-b-aviso-a5009843/)</small> | CDR in general | 1 |
-| 2022 | [Marginal Abatement Footprint Curves for Climate Change Mitigation](https://openalex.org/W4378513727)<br><small>with Dominic C.Y. Foo, [Kathleen B. Aviso](/cdr-researcher-census/researchers/kathleen-b-aviso-a5009843/), Purusothmn Nair S. Bhasker Nair, [Raymond R. Tan](/cdr-researcher-census/researchers/raymond-r-tan-a5016388/)</small> | CDR in general | 1 |
+| 2022 | [Marginal Abatement Footprint Curves for Climate Change Mitigation](https://doi.org/10.3303/cet2297034)<br><small>with Dominic C.Y. Foo, [Kathleen B. Aviso](/cdr-researcher-census/researchers/kathleen-b-aviso-a5009843/), Purusothmn Nair S. Bhasker Nair, [Raymond R. Tan](/cdr-researcher-census/researchers/raymond-r-tan-a5016388/)</small> | CDR in general | 1 |
 | 2021 | [A Superstructure Model for Integrated Deployment of Negative Emissions Technologies under Resource Constraints](https://doaj.org/article/7440d884b02346d68f63a4e2ae5fe56e)<br><small>SHILAP Revista de lepidopterología · with John Frederick D. Tapia, [Kathleen B. Aviso](/cdr-researcher-census/researchers/kathleen-b-aviso-a5009843/), [Raymond R. Tan](/cdr-researcher-census/researchers/raymond-r-tan-a5016388/)</small> | CDR in general | 15 |
 
 ---

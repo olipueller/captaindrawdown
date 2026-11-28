@@ -1,7 +1,7 @@
 ---
 title: "Arthur Groß"
 description: "Arthur Groß, Martin Luther University Halle-Wittenberg, Germany. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 6 by activity, 85 by citations; Europe rank 5 by activity, 26 by citations). 38 publications, h-index 9, 935 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/arthur-gro-a5072098/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,19 +44,17 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-12 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 12. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: Biochar 10. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Weathering of biochar: implications to soil health, carbon sequestration and soil remediation](https://openalex.org/W7162297556)<br><small>with [Nanthi Bolan](/cdr-researcher-census/researchers/nanthi-bolan-a5007065/), David Houben, Joshua T. Padilla, José Lucas Martins Melo, Kurt Arnold Spokas, Murilo G. Veloso and 5 more</small> | Biochar | 7 |
-| 2026 | [Vertical carbon and biochar transport in a sandy soil lysimeter experiment](https://openalex.org/W7214905256)<br><small>with [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/), Jens Kruse, Lutz Weihermüller, Marijana Kragulj Isakovski, Nina Siebers, Slaven Tenodi and 1 more</small> | Biochar | 1 |
-| 2026 | [Long-term biochar and soil organic carbon stability– Evidence from field experiments in Germany](https://openalex.org/W7153988314) | Biochar | 0 |
-| 2026 | [Long-term biochar and soil organic carbon stability – evidence from long-term field experiments in Germany](https://openalex.org/W7154031065) | Biochar | 0 |
-| 2026 | [Biochar's Climate Functions: Crafting a Potent Product for the Carbon Market](https://openalex.org/W7162005671)<br><small>with [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/)</small> | Biochar | 0 |
-| 2026 | [Biochar: From Terra Preta Discovery to Modern Industry](https://openalex.org/W7162011505)<br><small>with [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/)</small> | Biochar | 0 |
-| 2026 | [Weathering of biochar : implications to soil health, carbon sequestration and soil remediation](https://openalex.org/W7164121400)<br><small>with N.S. Bolan, (und viele weitere)</small> | Biochar | 0 |
+| 2026 | [Weathering of biochar: implications to soil health, carbon sequestration and soil remediation](https://doi.org/10.1007/s42773-026-00615-x)<br><small>with [Nanthi Bolan](/cdr-researcher-census/researchers/nanthi-bolan-a5007065/), David Houben, Joshua T. Padilla, José Lucas Martins Melo, Kurt Arnold Spokas, Murilo G. Veloso and 5 more</small> | Biochar | 7 |
+| 2026 | [Vertical carbon and biochar transport in a sandy soil lysimeter experiment](https://doi.org/10.1016/j.geoderma.2026.118074)<br><small>with [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/), Jens Kruse, Lutz Weihermüller, Marijana Kragulj Isakovski, Nina Siebers, Slaven Tenodi and 1 more</small> | Biochar | 1 |
+| 2026 | [Long-term biochar and soil organic carbon stability – evidence from long-term field experiments in Germany](https://doi.org/10.5281/zenodo.19557110) | Biochar | 0 |
+| 2026 | [Biochar's Climate Functions: Crafting a Potent Product for the Carbon Market](https://doi.org/10.1201/9781003467946-7)<br><small>with [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/)</small> | Biochar | 0 |
+| 2026 | [Biochar: From Terra Preta Discovery to Modern Industry](https://doi.org/10.1201/9781003467946-2)<br><small>with [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/)</small> | Biochar | 0 |
 | 2025 | [Relevance of biochar metabolization—evidence from a long-term biochar field experiment](https://doi.org/10.3389/fsufs.2025.1578363)<br><small>Frontiers in Sustainable Food Systems · with [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/), Marko Šolić, [Tobias Bromm](/cdr-researcher-census/researchers/tobias-bromm-a5000925/), Snežana Maletić</small> | Biochar | 8 |
-| 2025 | [Towards understanding the long-term fate of biochar in Terra Preta](https://openalex.org/W4414393590)<br><small>with [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/), [Stephen Joseph](/cdr-researcher-census/researchers/stephen-joseph-a5112737/)</small> | Biochar | 4 |
+| 2025 | [Towards understanding the long-term fate of biochar in Terra Preta](https://doi.org/10.1080/17583004.2025.2560126)<br><small>with [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/), [Stephen Joseph](/cdr-researcher-census/researchers/stephen-joseph-a5112737/)</small> | Biochar | 4 |
 | 2024 | [Long-term biochar and soil organic carbon stability – Evidence from field experiments in Germany](https://doi.org/10.1016/j.scitotenv.2024.176340)<br><small>The Science of The Total Environment · with Daniel A. Fischer, Steven Polifka, [Tobias Bromm](/cdr-researcher-census/researchers/tobias-bromm-a5000925/), [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/)</small> | Biochar | 121 |
 | 2024 | [Impact of Biochar Aging on Soil Physicochemical Properties](https://doi.org/10.3390/agronomy14123007)<br><small>Agronomy · with Tamara Apostolović, [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/), Heike Knicker, [José M. de la Rosa Arranz](/cdr-researcher-census/researchers/jose-m-de-la-rosa-arranz-a5032318/), Álvaro Fernando García Rodríguez, Snežana Maletić</small> | Biochar | 29 |
 | 2021 | [Soil Organic Carbon Sequestration after Biochar Application: A Global Meta-Analysis](https://doi.org/10.3390/agronomy11122474)<br><small>Agronomy · with [Tobias Bromm](/cdr-researcher-census/researchers/tobias-bromm-a5000925/), [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/)</small> | Biochar | 249 |

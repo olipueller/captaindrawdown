@@ -1,7 +1,7 @@
 ---
 title: "Johanna Beiron"
 description: "Johanna Beiron, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 260 by activity, 74 by citations; Europe rank 151 by activity, 42 by citations). 32 publications, h-index 10, 413 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/johanna-beiron-a5012902/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,13 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 4, DAC 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: BECCS 4, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [Integration of sorbent-based direct air capture into combined heat and power plants with post-combustion carbon capture](https://doi.org/10.1016/j.energy.2025.136509)<br><small>Energy · with Sina Hoseinpoori, [Elin Svensson](/cdr-researcher-census/researchers/elin-svensson-a5078271/), [Filip Johnsson](/cdr-researcher-census/researchers/filip-johnsson-a5027528/), Tharun Roshan Kumar, David Pallarès</small> | DAC | 10 |
 | 2023 | [Plant and system-level performance of combined heat and power plants equipped with different carbon capture technologies](https://doi.org/10.1016/j.apenergy.2023.120927)<br><small>Applied Energy · with Tharun Roshan Kumar, Max Biermann, [Simon Harvey](/cdr-researcher-census/researchers/simon-harvey-a5109635/), Henrik Thunman</small> | BECCS | 51 |
-| 2023 | [Carbon capture from combined heat and power plants – Impact on the supply and cost of electricity and district heating in cities](https://openalex.org/W4386435212)<br><small>with [Filip Johnsson](/cdr-researcher-census/researchers/filip-johnsson-a5027528/), [Fredrik Normann](/cdr-researcher-census/researchers/fredrik-normann-a5037319/)</small> | BECCS | 22 |
+| 2023 | [Carbon capture from combined heat and power plants – Impact on the supply and cost of electricity and district heating in cities](https://doi.org/10.1016/j.ijggc.2023.103973)<br><small>with [Filip Johnsson](/cdr-researcher-census/researchers/filip-johnsson-a5027528/), [Fredrik Normann](/cdr-researcher-census/researchers/fredrik-normann-a5037319/)</small> | BECCS | 22 |
 | 2022 | [A techno-economic assessment of CO2 capture in biomass and waste-fired combined heat and power plants – A Swedish case study](https://doi.org/10.1016/j.ijggc.2022.103684)<br><small>International journal of greenhouse gas control · with [Fredrik Normann](/cdr-researcher-census/researchers/fredrik-normann-a5037319/), [Filip Johnsson](/cdr-researcher-census/researchers/filip-johnsson-a5027528/)</small> | BECCS | 102 |
 | 2021 | [A Case Study of the Potential for CCS in Swedish Combined Heat and Power Plants](https://research.chalmers.se/en/publication/523478)<br><small>Chalmers Research (Chalmers University of Technology) · with [Fredrik Normann](/cdr-researcher-census/researchers/fredrik-normann-a5037319/), [Filip Johnsson](/cdr-researcher-census/researchers/filip-johnsson-a5027528/)</small> | BECCS | 11 |
 

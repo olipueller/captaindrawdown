@@ -1,7 +1,7 @@
 ---
 title: "Jihye Jhun"
 description: "Jihye Jhun, Nanyang Technological University, Singapore. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 91 by activity, 4282 by citations). 9 publications, h-index 2, 44 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/jihye-jhun-a5098581/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,14 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Biochar 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Potential of rice husk biochar in 3D concrete printing: an analysis of fresh-state rheology, strength retention, and carbon sequestration](https://doi.org/10.1080/17452759.2026.2619391)<br><small>Virtual and Physical Prototyping · with Bandar A. Fadhel, Issam T. Amr, [Junghyun Lee](/cdr-researcher-census/researchers/junghyun-lee-a5100373/), Sean Gip Lim, Suvash Chandra Paul and 3 more</small> | Biochar | 6 |
-| 2026 | [Potential of rice husk biochar in 3D concrete printing: an analysis of fresh-state rheology, strength retention, and carbon sequestration](https://doi.org/10.6084/m9.figshare.31129424.v1)<br><small>Figshare · with Bandar A. Fadhel, Issam T. Amr, [Junghyun Lee](/cdr-researcher-census/researchers/junghyun-lee-a5100373/), Sean Gip Lim, Suvash Chandra Paul and 3 more</small> | Biochar | 0 |
-| 2026 | [Potential of rice husk biochar in 3D concrete printing: an analysis of fresh-state rheology, strength retention, and carbon sequestration](https://doi.org/10.6084/m9.figshare.31129424)<br><small>Figshare · with Bandar A. Fadhel, Issam T. Amr, [Junghyun Lee](/cdr-researcher-census/researchers/junghyun-lee-a5100373/), Sean Gip Lim, Suvash Chandra Paul and 3 more</small> | Biochar | 0 |
-| 2026 | [Development of 3D-printable concrete with coarse biochar as a natural aggregate supplement](https://openalex.org/W7168366132)<br><small>with [Suvash Chandra Paul](/cdr-researcher-census/researchers/suvash-chandra-paul-a5039594/), Jihye Jhun, [Junghyun Lee](/cdr-researcher-census/researchers/junghyun-lee-a5100373/), Pengyu Chen and 4 more</small> | Biochar | 0 |
+| 2026 | [Development of 3D-printable concrete with coarse biochar as a natural aggregate supplement](https://doi.org/10.36922/msam026190040)<br><small>with [Suvash Chandra Paul](/cdr-researcher-census/researchers/suvash-chandra-paul-a5039594/), Jihye Jhun, [Junghyun Lee](/cdr-researcher-census/researchers/junghyun-lee-a5100373/), Pengyu Chen and 4 more</small> | Biochar | 0 |
 
 ---
 

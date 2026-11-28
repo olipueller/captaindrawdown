@@ -1,7 +1,7 @@
 ---
 title: "Hongyan Ma"
 description: "Hongyan Ma, Missouri University of Science and Technology, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 92 by activity, 1023 by citations). 217 publications, h-index 58, 10,328 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/hongyan-ma-a5000214/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -41,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Reactor-controlled carbonation of basic oxygen furnace steel slag for CO2 uptake and reactivity enhancement as a potentially carbon-negative supplementary cementitious material](https://openalex.org/W7168285191)<br><small>with Jiaqi Li, Ruoxi Yang, Yuyan Huang</small> | Mineralization | 3 |
+| 2026 | [Reactor-controlled carbonation of basic oxygen furnace steel slag for CO2 uptake and reactivity enhancement as a potentially carbon-negative supplementary cementitious material](https://doi.org/10.1016/j.cemconcomp.2026.106754)<br><small>with Jiaqi Li, Ruoxi Yang, Yuyan Huang</small> | Mineralization | 3 |
 | 2026 | [Carbon-negative supplementary cementitious materials produced from high-calcium coal ashes](https://openalex.org/W7163727145) | Mineralization | 0 |
 
 ---

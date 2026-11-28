@@ -1,7 +1,7 @@
 ---
 title: "Tim DeVries"
 description: "Tim DeVries, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 209 by activity, 63 by citations). 143 publications, h-index 46, 8,421 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/tim-devries-a5063318/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,14 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 5, DAC 2, Biomass Burial 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: Ocean CDR 4, Biomass Burial 1, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [On the Efficiency and Durability of Ocean Iron Fertilization as a Carbon Dioxide Removal Solution](https://openalex.org/W7225831103)<br><small>preprint · with [David A. Siegel](/cdr-researcher-census/researchers/david-a-siegel-a5015835/), Kana Yamamoto</small> | Ocean CDR | 0 |
-| 2025 | [On the Efficiency and Durability of Purposefully Sinking Seaweed Biomass as a Marine Carbon Dioxide Removal Strategy](https://doi.org/10.22541/essoar.176306401.14802254/v1)<br><small>with Michaela Sten, K. Yamamoto, Sebastian J. E. Krause, [David A. Siegel](/cdr-researcher-census/researchers/david-a-siegel-a5015835/)</small> | Biomass Burial; Ocean CDR | 4 |
+| 2026 | [On the Efficiency and Durability of Purposefully Sinking Seaweed Biomass as a Marine Carbon Dioxide Removal Strategy](https://doi.org/10.22541/essoar.176306401.14802254/v1)<br><small>with Michaela Sten, K. Yamamoto, Sebastian J. E. Krause, [David A. Siegel](/cdr-researcher-census/researchers/david-a-siegel-a5015835/)</small> | Biomass Burial; Ocean CDR | 4 |
+| 2026 | [On the Efficiency and Durability of Ocean Iron Fertilization as a Carbon Dioxide Removal Solution](https://doi.org/10.31223/x51v6m)<br><small>preprint · with [David A. Siegel](/cdr-researcher-census/researchers/david-a-siegel-a5015835/), Kana Yamamoto</small> | Ocean CDR | 0 |
 | 2024 | [Metrics for quantifying the efficiency of atmospheric CO <sub>2</sub> reduction by marine carbon dioxide removal (mCDR)](https://doi.org/10.1088/1748-9326/ad7477)<br><small>Environmental Research Letters · with K. Yamamoto, [David A. Siegel](/cdr-researcher-census/researchers/david-a-siegel-a5015835/)</small> | DAC; Ocean CDR | 20 |
-| 2024 | [Metrics for quantifying the efficiency of atmospheric CO2 reduction by marine carbon dioxide removal (mCDR)](https://doi.org/10.22541/essoar.171742811.17141982/v1)<br><small>preprint · with K. Yamamoto, [David A. Siegel](/cdr-researcher-census/researchers/david-a-siegel-a5015835/)</small> | DAC; Ocean CDR | 1 |
 | 2021 | [Assessing the sequestration time scales of some ocean-based carbon dioxide reduction strategies](https://doi.org/10.1088/1748-9326/ac0be0)<br><small>Environmental Research Letters · with [David A. Siegel](/cdr-researcher-census/researchers/david-a-siegel-a5015835/), [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/), [Tom W. Bell](/cdr-researcher-census/researchers/tom-w-bell-a5008288/)</small> | Ocean CDR | 218 |
 
 ---

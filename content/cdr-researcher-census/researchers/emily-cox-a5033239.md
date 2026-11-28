@@ -1,7 +1,7 @@
 ---
 title: "Emily Cox"
 description: "Emily Cox, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 57 by activity, 161 by citations; Europe rank 40 by activity, 107 by citations). 48 publications, h-index 19, 1,206 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/emily-cox-a5033239/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-18 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 9, Ocean CDR 6, Enhanced Weathering 3, DAC 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+16 CDR-relevant works since 2021, by pathway: CDR in general 8, Ocean CDR 5, Enhanced Weathering 3, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -60,12 +60,10 @@ robots: "index, follow"
 | 2024 | [Perceptions and communication](https://openalex.org/W7225765390)<br><small>with [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/), Robert Bellamy, [Tim Repke](/cdr-researcher-census/researchers/tim-repke-a5042348/), [William F. Lamb](/cdr-researcher-census/researchers/william-f-lamb-a5002742/), [Sarah Lück](/cdr-researcher-census/researchers/sarah-luck-a5041797/)</small> | CDR in general | 0 |
 | 2023 | [Carbon removal demonstrations and problems of public perception](https://doi.org/10.1002/wcc.857)<br><small>Wiley Interdisciplinary Reviews Climate Change · with Laurie Waller, [Rob Bellamy](/cdr-researcher-census/researchers/rob-bellamy-a5054398/)</small> | CDR in general | 30 |
 | 2023 | [Localized governance of carbon dioxide removal in small island developing states](https://doi.org/10.1016/j.envdev.2023.100942)<br><small>Environmental Development · with Harry Hilser, Andrea Draiby, Corrie S. Moreau, Lewis Winks, Lia Hiraldo, [M. Grace Andrews](/cdr-researcher-census/researchers/m-grace-andrews-a5102775/) and 3 more</small> | Ocean CDR | 11 |
-| 2023 | [Opportunities and Challenges to Collaborative Governance of Carbon Dioxide Removal: Lessons From an Ocean Alkalinity Enhancement Project in Dominican Republic](http://dx.doi.org/10.2139/ssrn.4568050)<br><small>SSRN Electronic Journal · with Harry Hilser, Andrea Draiby, Cheyenne Moreau, Lewis Winks, Lia Hiraldo, [M. Grace Andrews](/cdr-researcher-census/researchers/m-grace-andrews-a5102775/) and 1 more</small> | Ocean CDR | 0 |
 | 2022 | [Deliberating enhanced weathering: Public frames, iconic ecosystems and the governance of carbon removal at scale](https://doi.org/10.1177/09636625221112190)<br><small>Public Understanding of Science · with Elspeth Spence, [Nick Pidgeon](/cdr-researcher-census/researchers/nick-pidgeon-a5053365/)</small> | Enhanced Weathering | 32 |
-| 2022 | [Localized governance of carbon dioxide removal in Small Island Developing States](https://doi.org/10.2139/ssrn.4114319)<br><small>SSRN Electronic Journal · with Harry Hilser, Andrea Draiby, Cheyenne Moreau, Lia Hiraldo, Nathan G. Walworth, Lewis Winks</small> | CDR in general | 5 |
 | 2021 | [Exploring cross-national public support for the use of enhanced weathering as a land-based carbon dioxide removal strategy](https://doi.org/10.1007/s10584-021-03050-y)<br><small>Climatic Change · with Elspeth Spence, [Nick Pidgeon](/cdr-researcher-census/researchers/nick-pidgeon-a5053365/)</small> | Enhanced Weathering | 73 |
 | 2021 | [But They Told Us It Was Safe! Carbon Dioxide Removal, Fracking, and Ripple Effects in Risk Perceptions](https://doi.org/10.1111/risa.13717)<br><small>Risk Analysis · with [Nick Pidgeon](/cdr-researcher-census/researchers/nick-pidgeon-a5053365/), Elspeth Spence</small> | CDR in general | 52 |
-| 2021 | [Casting a Wider Net on Ocean NETs](https://openalex.org/W3127633696)<br><small>with Elspeth Spence, [Miranda Boettcher](/cdr-researcher-census/researchers/miranda-boettcher-a5061263/), [Rob Bellamy](/cdr-researcher-census/researchers/rob-bellamy-a5054398/)</small> | Ocean CDR | 45 |
+| 2021 | [Casting a Wider Net on Ocean NETs](https://doi.org/10.3389/fclim.2021.576294)<br><small>with Elspeth Spence, [Miranda Boettcher](/cdr-researcher-census/researchers/miranda-boettcher-a5061263/), [Rob Bellamy](/cdr-researcher-census/researchers/rob-bellamy-a5054398/)</small> | Ocean CDR | 45 |
 
 ---
 

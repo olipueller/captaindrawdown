@@ -1,7 +1,7 @@
 ---
 title: "Mathieu Lucquiaud"
 description: "Mathieu Lucquiaud, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 30 by activity, 228 by citations; Europe rank 22 by activity, 127 by citations). 138 publications, h-index 29, 2,383 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/mathieu-lucquiaud-a5084791/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 7, DAC 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: BECCS 7, DAC 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -54,8 +54,8 @@ robots: "index, follow"
 | 2024 | [Co-DAC – Integration of a MEA Direct Air Capture Unit with Post Combustion Capture Technology](https://doi.org/10.2139/ssrn.5059176)<br><small>SSRN Electronic Journal · with Lucas Joel, [Stavros Michailos](/cdr-researcher-census/researchers/stavros-michailos-a5052441/), Jon Gibbins</small> | DAC | 2 |
 | 2023 | [Reliably Accounting for Negative Emissions of Waste-to-Energy with Carbon Capture and Storage](https://www.research.ed.ac.uk/en/publications/0b66b37c-772d-4b15-8162-08f8cc89a97d)<br><small>Edinburgh Research Explorer</small> | BECCS | 0 |
 | 2023 | [Waste Not, Want Not: Europe’s untapped potential to generate valuable negative emissions from waste-to-energy (WtE) using carbon capture technology:OIES Paper: CM01](https://openalex.org/W7115421119) | BECCS | 0 |
-| 2022 | [Thermal integration of waste to energy plants with Post-combustion CO2 capture](https://openalex.org/W4297102749)<br><small>with Dan Su, Hannah Chalmers, Laura Herraiz, R. Camilla Thomson</small> | BECCS | 72 |
-| 2022 | [Assessing the negative carbon emissions potential from the Waste-to-Energy sector in Europe](https://openalex.org/W4312288760)<br><small>preprint · with Dan Su, Hasan Muslemani, Iain A. Struthers, Laura Herraiz, R. Camilla Thomson</small> | BECCS | 8 |
+| 2022 | [Thermal integration of waste to energy plants with Post-combustion CO2 capture](https://doi.org/10.1016/j.fuel.2022.126004)<br><small>with Dan Su, Hannah Chalmers, Laura Herraiz, R. Camilla Thomson</small> | BECCS | 72 |
+| 2022 | [Assessing the negative carbon emissions potential from the Waste-to-Energy sector in Europe](https://doi.org/10.2139/ssrn.4286042)<br><small>preprint · with Dan Su, Hasan Muslemani, Iain A. Struthers, Laura Herraiz, R. Camilla Thomson</small> | BECCS | 8 |
 | 2022 | [A performance modelling study of integrating a MEA direct air capture unit with a CCGT absorber](https://doi.org/10.2139/ssrn.4283821)<br><small>SSRN Electronic Journal · with [Stavros Michailos](/cdr-researcher-census/researchers/stavros-michailos-a5052441/), Abby Samson, Jon Gibbins</small> | DAC | 5 |
 | 2021 | [Negative Emissions in the Waste-to-Energy Sector: An Overview of the Newest-CCUS Programme](https://doi.org/10.2139/ssrn.3812571)<br><small>SSRN Electronic Journal · with Dan Su, Hannah Chalmers, Joseba Moreno Mendaza, Karen N. Finney, Laura Herraiz, Mario Ditaranto and 11 more</small> | BECCS | 6 |
 

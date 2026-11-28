@@ -1,7 +1,7 @@
 ---
 title: "Kenneth Möllersten"
 description: "Kenneth Möllersten, IVL Swedish Environmental Research Institute, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 32 by activity, 201 by citations; Europe rank 24 by activity, 117 by citations). 71 publications, h-index 14, 1,720 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/kenneth-mollersten-a5081022/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,18 +44,17 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-11 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 7, CDR in general 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: BECCS 7, CDR in general 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Opposing Carbon Dioxide Removals and emissions reductions confuses mitigation policies](https://openalex.org/W7162854154)<br><small>preprint · with Romain Pirard</small> | CDR in general | 0 |
+| 2026 | [Opposing Carbon Dioxide Removals and emissions reductions confuses mitigation policies](https://doi.org/10.21203/rs.3.rs-9744395/v1)<br><small>preprint · with Romain Pirard</small> | CDR in general | 0 |
 | 2025 | [Nordic net-zero: counterbalancing residual emissions in the context of unevenly distributed BECCS potentials](https://doi.org/10.1080/14693062.2025.2546116)<br><small>Climate Policy · with Malin Dufour</small> | BECCS | 4 |
 | 2025 | [Corporate net-zero: targets do not add up due to scope 2 and 3 emissions](https://doi.org/10.1080/17583004.2025.2589984)<br><small>Carbon Management · with Malin Dufour, Liv Lundberg, Hanna Kuusela</small> | CDR in general | 2 |
 | 2025 | [Bio-CCS i fjärrvärmesektorn](https://openalex.org/W7205543030)<br><small>with Alexander Olsson, Clara Haag Johansson, Emil Nyholm, Gry Møl Mortensen, Håkan Sköldberg, J. Westerberg and 5 more</small> | BECCS | 1 |
-| 2025 | [Corporate net-zero: targets do not add up due to scope 2 and 3 emissions](https://doi.org/10.6084/m9.figshare.30738227)<br><small>Figshare · with Malin Dufour</small> | CDR in general | 0 |
 | 2024 | [Potential and goal conflicts in reverse auction design for bioenergy with carbon capture and storage (BECCS)](https://doi.org/10.1186/s12302-024-00971-0)<br><small>Environmental Sciences Europe · with [Mathias Fridahl](/cdr-researcher-census/researchers/mathias-fridahl-a5081929/), Liv Lundberg, [Wilfried Rickels](/cdr-researcher-census/researchers/wilfried-rickels-a5020112/)</small> | BECCS | 11 |
 | 2024 | [How to maintain environmental integrity when using state support and the VCM to co-finance BECCS projects - a Swedish case study](https://doi.org/10.3389/fenvs.2024.1387138)<br><small>Frontiers in Environmental Science · with Malin Dufour, Lars Zetterberg</small> | BECCS | 8 |
-| 2024 | [Demystifying carbon removals in the context of offsetting for sub-global net-zero targets](https://openalex.org/W4401964169)<br><small>with Hanna-Mari Ahonen, Malin Dufour, Randall Spalding-Fecher</small> | CDR in general | 7 |
+| 2024 | [Demystifying carbon removals in the context of offsetting for sub-global net-zero targets](https://doi.org/10.1080/17583004.2024.2390840)<br><small>with Hanna-Mari Ahonen, Malin Dufour, Randall Spalding-Fecher</small> | CDR in general | 7 |
 | 2022 | [IImplementing Beccs in Swedish District Heating – An SDG Assessment](https://doi.org/10.2139/ssrn.4273306)<br><small>SSRN Electronic Journal · with Mathias Gustavssona</small> | BECCS | 2 |
 | 2021 | [Incentivizing BECCS—A Swedish Case Study](https://doi.org/10.3389/fclim.2021.685227)<br><small>Frontiers in Climate · with Lars Zetterberg, [Filip Johnsson](/cdr-researcher-census/researchers/filip-johnsson-a5027528/)</small> | BECCS | 62 |
 | 2021 | [Policies for the promotion of BECCS in the Nordic countries](https://doi.org/10.6027/temanord2021-538)<br><small>TemaNord · with [Asbjørn Torvanger](/cdr-researcher-census/researchers/asbjrn-torvanger-a5111407/), Hanne Siikavirta, Lars Zetterberg, Lauri Kujanpää, Tobias Nielsen, Ilkka Hannula</small> | BECCS | 14 |

@@ -1,7 +1,7 @@
 ---
 title: "Joana Barcelos e Ramos"
 description: "Joana Barcelos e Ramos, Universidade dos Açores, Portugal. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 100 by activity, 1005 by citations). 50 publications, h-index 15, 1,201 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/joana-barcelos-e-ramos-a5050702/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,16 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: Ocean CDR 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Ocean alkalinity enhancement reduces silica ballasting during export due to amplified dissolution](https://openalex.org/W7167673269)<br><small>with [Philipp Suessle](/cdr-researcher-census/researchers/philipp-suessle-a5032614/), Juliane K. Tammen, [Julieta Schneider](/cdr-researcher-census/researchers/julieta-schneider-a5032139/), [Kai G. Schulz](/cdr-researcher-census/researchers/kai-g-schulz-a5091734/), [Laura Marín-Samper](/cdr-researcher-census/researchers/laura-marin-samper-a5013241/), [Leila Kittu](/cdr-researcher-census/researchers/leila-kittu-a5085342/) and 3 more</small> | Ocean CDR | 2 |
-| 2026 | [Ocean alkalinity enhancement reduces silica ballasting during export due to amplified dissolution](https://doi.org/10.5194/egusphere-2026-1300)<br><small>with [Philipp Suessle](/cdr-researcher-census/researchers/philipp-suessle-a5032614/), Juliane K. Tammen, [Julieta Schneider](/cdr-researcher-census/researchers/julieta-schneider-a5032139/), [Kai G. Schulz](/cdr-researcher-census/researchers/kai-g-schulz-a5091734/), [Laura Marín-Samper](/cdr-researcher-census/researchers/laura-marin-samper-a5013241/), [Leila Kittu](/cdr-researcher-census/researchers/leila-kittu-a5085342/) and 2 more</small> | Ocean CDR | 0 |
-| 2026 | [CO 2 -semi-equilibrated ocean alkalinity enhancement induces species-specific responses in a diatom-dominated subtropical phytoplankton community](https://openalex.org/W7240054443)<br><small>with Inês de Castro, [Kai G. Schulz](/cdr-researcher-census/researchers/kai-g-schulz-a5091734/), [Philipp Suessle](/cdr-researcher-census/researchers/philipp-suessle-a5032614/)</small> | Ocean CDR | 0 |
+| 2026 | [Ocean alkalinity enhancement reduces silica ballasting during export due to amplified dissolution](https://doi.org/10.5194/bg-23-4691-2026)<br><small>with [Philipp Suessle](/cdr-researcher-census/researchers/philipp-suessle-a5032614/), Juliane K. Tammen, [Julieta Schneider](/cdr-researcher-census/researchers/julieta-schneider-a5032139/), [Kai G. Schulz](/cdr-researcher-census/researchers/kai-g-schulz-a5091734/), [Laura Marín-Samper](/cdr-researcher-census/researchers/laura-marin-samper-a5013241/), [Leila Kittu](/cdr-researcher-census/researchers/leila-kittu-a5085342/) and 3 more</small> | Ocean CDR | 2 |
+| 2026 | [CO 2 -semi-equilibrated ocean alkalinity enhancement induces species-specific responses in a diatom-dominated subtropical phytoplankton community](https://doi.org/10.1088/2752-5295/aec72f)<br><small>with Inês de Castro, [Kai G. Schulz](/cdr-researcher-census/researchers/kai-g-schulz-a5091734/), [Philipp Suessle](/cdr-researcher-census/researchers/philipp-suessle-a5032614/)</small> | Ocean CDR | 0 |
 | 2025 | [Ocean liming effect on a North Atlantic microbial community: changes in composition and rates](https://doi.org/10.3389/fmars.2025.1602158)<br><small>Frontiers in Marine Science · with Inês de Castro, António Louvado, Eduardo Brito de Azevedo, Mário Cachão, Newton C. M. Gomes, Susana C. Ribeiro</small> | Ocean CDR | 11 |
 | 2025 | [Influence of Inorganic Nutrients on a North Atlantic Microbial Community’s Response to Ocean Alkalinity Enhancement](https://doi.org/10.3390/oceans6040065)<br><small>Oceans · with Inês de Castro, António Louvado, Eduardo Brito de Azevedo, Mário Cachão, Newton C. M. Gomes, Paulo Filipe Silva Borges and 1 more</small> | Ocean CDR | 3 |
-| 2025 | [Influence of Inorganic Nutrients on a North Atlantic Community Response to Ocean Alkalinity Enhancement](https://doi.org/10.20944/preprints202506.1236.v1)<br><small>Preprints.org (preprint) · with Inês de Castro, António Louvado, Eduardo Brito de Azevedo, Mário Cachão, Newton C. M. Gomes, Paulo Filipe Silva Borges and 1 more</small> | Ocean CDR | 0 |
 
 ---
 

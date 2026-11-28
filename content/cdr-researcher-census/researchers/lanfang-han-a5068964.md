@@ -1,7 +1,7 @@
 ---
 title: "Lanfang Han"
 description: "Lanfang Han, Guangdong University of Technology, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 112 by activity, 66 by citations). 121 publications, h-index 50, 7,047 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/lanfang-han-a5068964/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 7. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Biochar 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Cadmium enhances biochar-based carbon sequestration in soils via cation bridging and microbial toxicity](https://openalex.org/W7164130313)<br><small>with Huayue Nie, Chang Shen, Chenxiao Hu, Huan Tang, Mingwei Chen, Xuliang Han and 2 more</small> | Biochar | 0 |
+| 2026 | [Cadmium enhances biochar-based carbon sequestration in soils via cation bridging and microbial toxicity](https://doi.org/10.48130/bchax-0026-0016)<br><small>with Huayue Nie, Chang Shen, Chenxiao Hu, Huan Tang, Mingwei Chen, Xuliang Han and 2 more</small> | Biochar | 0 |
 | 2024 | [Carbon sequestration potential of biochar in soil from the perspective of organic carbon structural modification](https://doi.org/10.1016/j.apsoil.2024.105389)<br><small>Applied Soil Ecology · with Cuiling Lu, Fayuan Wang, Kuo Gao, Liying Chen, Qiang Chen, Yuanyuan Yu and 1 more</small> | Biochar | 40 |
 | 2024 | [Quantifying the negative effects of dissolved organic carbon of maize straw-derived biochar on its carbon sequestration potential in a paddy soil](https://doi.org/10.1016/j.soilbio.2024.109500)<br><small>Soil Biology and Biochemistry · with B.S. Liu, Chao Xu, Chuanxin Ma, [Ke Sun](/cdr-researcher-census/researchers/ke-sun-a5066774/), Liying Chen, [Yu Luo](/cdr-researcher-census/researchers/yu-luo-a5086244/) and 1 more</small> | Biochar | 30 |
 | 2022 | [Biochar stability and impact on soil organic carbon mineralization depend on biochar processing, aging and soil clay content](https://doi.org/10.1016/j.soilbio.2022.108657)<br><small>Soil Biology and Biochemistry · with [Yan Yang](/cdr-researcher-census/researchers/yan-yang-a5101582/), [Jie Liu](/cdr-researcher-census/researchers/jie-liu-a5100454/), [Ke Sun](/cdr-researcher-census/researchers/ke-sun-a5066774/), [Yalan Chen](/cdr-researcher-census/researchers/yalan-chen-a5007453/), [Baoshan Xing](/cdr-researcher-census/researchers/baoshan-xing-a5035633/)</small> | Biochar | 296 |

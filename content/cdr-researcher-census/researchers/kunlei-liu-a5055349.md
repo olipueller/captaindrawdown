@@ -1,7 +1,7 @@
 ---
 title: "Kunlei Liu"
 description: "Kunlei Liu, University of Kentucky, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 65 by activity, 1679 by citations). 303 publications, h-index 44, 6,409 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/kunlei-liu-a5055349/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-13 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 13. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+13 CDR-relevant works since 2021, by pathway: DAC 13. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Breakthrough Zn(II) Catalyst for Direct Air Capture Employing CO <sub>2</sub> Hydration](https://doi.org/10.1021/acs.energyfuels.5c06296)<br><small>Energy & Fuels · with Priyabrata Biswal, Moushumi Sarma, Moushumi Sen Sarma, Saloni Bhatnagar, Sean Parkin, [Xin Gao](/cdr-researcher-census/researchers/xin-gao-a5102004/) and 1 more</small> | DAC | 1 |
-| 2026 | [Hydrodynamic and wetting-persistence control of CO₂ absorption in an intermittently wetted alkaline direct-air-capture contactor](https://openalex.org/W7219876389)<br><small>with Jinwen Wang, Aron Patrick, Hashem Altamneh, Priyabrata Biswal, Prudhviraj Medikonda, Xin Gao and 1 more</small> | DAC | 0 |
+| 2026 | [Hydrodynamic and wetting-persistence control of CO₂ absorption in an intermittently wetted alkaline direct-air-capture contactor](https://doi.org/10.1016/j.seppur.2026.140404)<br><small>with Jinwen Wang, Aron Patrick, Hashem Altamneh, Priyabrata Biswal, Prudhviraj Medikonda, Xin Gao and 1 more</small> | DAC | 0 |
 | 2025 | [A Bench-Scale Demonstration of Direct Air Capture Using an Enhanced Electrochemical System](https://doi.org/10.3390/cleantechnol7020050)<br><small>Clean Technologies · with Jinwen Wang, Adam Berger, Aron Patrick, Ayokunle Omosebi, Tingfei Chen, Xin Gao and 1 more</small> | DAC | 4 |
 | 2024 | [Electrochemical stripping of CO2 from potassium-based salts to facilitate direct air capture](https://doi.org/10.1016/j.electacta.2024.145521)<br><small>Electrochimica Acta · with Emmanuel Ohiomoba, Ayokunle Omosebi, Pom Kharel, [Xin Gao](/cdr-researcher-census/researchers/xin-gao-a5102004/)</small> | DAC | 8 |
 | 2024 | [Optimizing Direct Air Capture Solvents to Minimize Energy Consumption of CO<sub>2</sub> Release in a Carbonate Electrolyzer](https://doi.org/10.1149/2754-2734/ad3928)<br><small>ECS Advances · with [Xin Gao](/cdr-researcher-census/researchers/xin-gao-a5102004/), Aron Patrick, Ayokunle Omosebi</small> | DAC | 5 |

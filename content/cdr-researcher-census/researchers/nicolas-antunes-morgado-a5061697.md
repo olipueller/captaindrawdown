@@ -1,7 +1,7 @@
 ---
 title: "Nicolas Antunes Morgado"
 description: "Nicolas Antunes Morgado, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): DAC (Europe rank 36 by activity, 572 by citations). 5 publications, h-index 4, 26 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/nicolas-antunes-morgado-a5061697/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,16 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: DAC 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Leveraging the phase change of water for energy efficient direct air capture](https://openalex.org/W7140315344)<br><small>with [Nicole Ferru](/cdr-researcher-census/researchers/nicole-ferru-a5053323/), [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | DAC | 6 |
-| 2026 | [Latent Heat-Temperature Vacuum Swing Adsorption for Energy-Efficient Direct Air Capture](https://doi.org/10.2139/ssrn.6187144)<br><small>SSRN Electronic Journal (preprint) · with [Nicole Ferru](/cdr-researcher-census/researchers/nicole-ferru-a5053323/), [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | DAC | 0 |
-| 2026 | [Leveraging the phase change of water for energy efficient direct air capture](https://openalex.org/W7155199360)<br><small>with [Nicole Ferru](/cdr-researcher-census/researchers/nicole-ferru-a5053323/), [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | DAC | 0 |
-| 2026 | [From Contactor to Process Cycle in Solid-Sorbent Direct Air Capture: Modeling and Experiments on Structured Adsorbents and on Steam Latent Heat Utilization](https://openalex.org/W7163558430) | DAC | 0 |
+| 2026 | [Leveraging the phase change of water for energy efficient direct air capture](https://doi.org/10.1016/j.cej.2026.175574)<br><small>with [Nicole Ferru](/cdr-researcher-census/researchers/nicole-ferru-a5053323/), [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | DAC | 6 |
+| 2026 | [From Contactor to Process Cycle in Solid-Sorbent Direct Air Capture: Modeling and Experiments on Structured Adsorbents and on Steam Latent Heat Utilization](https://doi.org/10.3929/ethz-c-000801178) | DAC | 0 |
 | 2025 | [Direct air capture by direct steam heating - experiments and comparison with indirect heating](https://doi.org/10.1016/j.cej.2025.171584)<br><small>Chemical Engineering Journal · with [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/), [Nicole Ferru](/cdr-researcher-census/researchers/nicole-ferru-a5053323/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | DAC | 9 |
-| 2025 | [Direct air capture by direct steam heating - experiments and comparison with indirect heating](http://hdl.handle.net/20.500.11850/789713)<br><small>Repository for Publications and Research Data (ETH Zurich) · with [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/), [Nicole Ferru](/cdr-researcher-census/researchers/nicole-ferru-a5053323/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | DAC | 0 |
 
 ---
 

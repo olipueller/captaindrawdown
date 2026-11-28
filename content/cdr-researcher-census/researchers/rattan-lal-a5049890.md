@@ -1,7 +1,7 @@
 ---
 title: "Rattan Lal"
 description: "Rattan Lal, The Ohio State University, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 97 by activity, 60 by citations). 1417 publications, h-index 176, 132,258 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/rattan-lal-a5049890/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,15 +44,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 6, Enhanced Weathering 2, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: Biochar 6, Enhanced Weathering 2, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Biochar raises soil health and reduces greenhouse gas emissions in arid lands](https://openalex.org/W7128743410)<br><small>with Bashair Al Maghatasi, Daniel J. Blackburn, Fatima Ba Abood, Jon Chorover, Said Al‐Ismaily, [Yakov Kuzyakov](/cdr-researcher-census/researchers/yakov-kuzyakov-a5062508/)</small> | Biochar | 15 |
+| 2026 | [Biochar raises soil health and reduces greenhouse gas emissions in arid lands](https://doi.org/10.3389/fsoil.2026.1740397)<br><small>with Bashair Al Maghatasi, Daniel J. Blackburn, Fatima Ba Abood, Jon Chorover, Said Al‐Ismaily, [Yakov Kuzyakov](/cdr-researcher-census/researchers/yakov-kuzyakov-a5062508/)</small> | Biochar | 15 |
 | 2026 | [Carbon dioxide removal by enhanced concrete weathering in soil](https://doi.org/10.1016/j.teengi.2026.100068)<br><small>Total environment engineering. · with Brittany Multer Hopkins, Bryan G. Hopkins</small> | Enhanced Weathering | 2 |
-| 2025 | [Sustained benefits of long-term biochar application for food security and climate change mitigation](https://openalex.org/W4413109231)<br><small>with Chaopu Ti, Guangmu Tang, Hongguang Cai, Jia Liu, Jingrui Yang, Jun Meng and 15 more</small> | Biochar | 82 |
-| 2025 | [Transforming Agriculture in Global Drylands by Adopting Negative Emission Technology and Restoring Soil Health](https://openalex.org/W4416319034) | CDR in general | 2 |
-| 2025 | [Carbon Farming Techniques](https://openalex.org/W4413162106)<br><small>with Nancy Loria</small> | Biochar | 0 |
+| 2025 | [Sustained benefits of long-term biochar application for food security and climate change mitigation](https://doi.org/10.1073/pnas.2509237122)<br><small>with Chaopu Ti, Guangmu Tang, Hongguang Cai, Jia Liu, Jingrui Yang, Jun Meng and 15 more</small> | Biochar | 82 |
+| 2025 | [Transforming Agriculture in Global Drylands by Adopting Negative Emission Technology and Restoring Soil Health](https://doi.org/10.21608/ejss.2025.420628.2349) | CDR in general | 2 |
+| 2025 | [Carbon Farming Techniques](https://doi.org/10.1007/978-3-032-00842-8_4)<br><small>with Nancy Loria</small> | Biochar | 0 |
 | 2024 | [Carbon capture potential and environmental impact of concrete weathering in soil](https://doi.org/10.1016/j.scitotenv.2024.177692)<br><small>The Science of The Total Environment · with Brittany Multer Hopkins, Bryan G. Hopkins, W. Berry Lyons, Susan A. Welch</small> | Enhanced Weathering | 10 |
 | 2023 | [Integrated biochar solutions can achieve carbon-neutral staple crop production](https://doi.org/10.1038/s43016-023-00694-0)<br><small>Nature Food · with [Longlong Xia](/cdr-researcher-census/researchers/longlong-xia-a5055554/), Chaopu Ti, [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/), [Kees Jan van Groenigen](/cdr-researcher-census/researchers/kees-jan-van-groenigen-a5048463/), [Klaus Butterbach‐Bahl](/cdr-researcher-census/researchers/klaus-butterbachbahl-a5011061/), Liang Cao and 8 more</small> | Biochar | 262 |
 | 2023 | [Biochar as a negative emission technology: A synthesis of field research on greenhouse gas emissions](https://doi.org/10.1002/jeq2.20475)<br><small>Journal of Environmental Quality · with Raj K. Shrestha, Klaus Lorenz, Maninder P. Singh, Pierre-André Jacinthe, Scott M. Demyan, Wei Ren and 1 more</small> | Biochar | 95 |

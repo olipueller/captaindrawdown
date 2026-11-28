@@ -1,7 +1,7 @@
 ---
 title: "Susan E. Hartley"
 description: "Susan E. Hartley, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 408 by activity, 69 by citations; Europe rank 185 by activity, 49 by citations). 253 publications, h-index 69, 17,939 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/susan-e-hartley-a5038577/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -44,13 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Enhanced Weathering 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [Could large‐scale silicon supplementation of crop‐lands mitigate the impacts of climate change?](https://doi.org/10.1002/ppp3.70020)<br><small>Plants People Planet · with Scott N. Johnson, Kimberley J. Simpson</small> | Enhanced Weathering | 5 |
 | 2024 | [Enhanced weathering in the US Corn Belt delivers carbon removal with agronomic benefits](https://doi.org/10.1073/pnas.2319436121)<br><small>Proceedings of the National Academy of Sciences · with [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), [Christopher R. Pearce](/cdr-researcher-census/researchers/christopher-r-pearce-a5070628/), [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/), [Dimitar Z. Epihov](/cdr-researcher-census/researchers/dimitar-z-epihov-a5056786/), [Evan H. DeLucia](/cdr-researcher-census/researchers/evan-h-delucia-a5044416/), [I. B. Kantola](/cdr-researcher-census/researchers/i-b-kantola-a5084112/) and 10 more</small> | Enhanced Weathering | 223 |
-| 2023 | [Enhanced weathering in the U.S. Corn Belt delivers carbon removal with agronomic benefits](http://arxiv.org/abs/2307.05343)<br><small>arXiv (Cornell University) (preprint) · with [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), [Christopher R. Pearce](/cdr-researcher-census/researchers/christopher-r-pearce-a5070628/), [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/), [Dimitar Z. Epihov](/cdr-researcher-census/researchers/dimitar-z-epihov-a5056786/), [Evan H. DeLucia](/cdr-researcher-census/researchers/evan-h-delucia-a5044416/), [I. B. Kantola](/cdr-researcher-census/researchers/i-b-kantola-a5084112/) and 10 more</small> | Enhanced Weathering | 5 |
 
 ---
 

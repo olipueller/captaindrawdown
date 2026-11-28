@@ -1,7 +1,7 @@
 ---
 title: "Camille Petit"
 description: "Camille Petit, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (Europe rank 44 by activity, 51 by citations). 191 publications, h-index 53, 15,768 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/camille-petit-a5051539/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 7. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: DAC 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -52,7 +52,6 @@ robots: "index, follow"
 | 2026 | [Closed-Loop Bayesian Optimization for the Synthesis of Amine-Grafted Resins for Direct Air Capture](https://doi.org/10.26434/chemrxiv.15000640/v1)<br><small>with Tristan Spreng, David Danaci, Paul Schweng, Robert T. Woodward, [Ronny Pini](/cdr-researcher-census/researchers/ronny-pini-a5039896/)</small> | DAC | 1 |
 | 2025 | [Quantification of temperature-dependent CO2 adsorption kinetics in Lewatit VP OC 1065, Purolite A110, and TIFSIX-3-Ni for direct air capture](https://doi.org/10.1016/j.cherd.2025.01.048)<br><small>Process Safety and Environmental Protection · with May-Yin Low, Callum Sturman, David Danaci</small> | DAC | 42 |
 | 2024 | [Physicochemical Properties, Equilibrium Adsorption Performance, Manufacturability, and Stability of TIFSIX-3-Ni for Direct Air Capture of CO <sub>2</sub>](https://doi.org/10.1021/acs.energyfuels.4c01368)<br><small>Energy & Fuels · with May-Yin Low, Amanda Lim Jiayi, David Danaci, Gordon Wu Shun Yong, Hassan Azzan, Ioanna Itskou</small> | DAC | 20 |
-| 2024 | [Physicochemical properties, equilibrium adsorption performance, manufacturability, and stability of TIFSIX-3-Ni for direct air capture](http://dx.doi.org/10.26434/chemrxiv-2024-r5qsk)<br><small>preprint · with May-Yin Low, Amanda Lim Jiayi, David Danaci, Gordon Wu Shun Yong, Hassan Azzan, Ioanna Itskou</small> | DAC | 2 |
 | 2023 | [Measurement of Physicochemical Properties and CO<sub>2</sub>, N<sub>2</sub>, Ar, O<sub>2</sub>, and H<sub>2</sub>O Unary Adsorption Isotherms of Purolite A110 and Lewatit VP OC 1065 for Application in Direct Air Capture](https://doi.org/10.1021/acs.jced.3c00401)<br><small>Journal of Chemical & Engineering Data · with May-Yin Low, David Danaci, Hassan Azzan, Robert T. Woodward</small> | DAC | 82 |
 | 2022 | [Analytical review of the current state of knowledge of adsorption materials and processes for direct air capture](https://doi.org/10.1016/j.cherd.2022.11.040)<br><small>Process Safety and Environmental Protection · with May-Yin Low, Lucy Victoria Barton, [Ronny Pini](/cdr-researcher-census/researchers/ronny-pini-a5039896/)</small> | DAC | 105 |
 

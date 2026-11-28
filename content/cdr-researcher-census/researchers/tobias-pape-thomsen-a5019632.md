@@ -1,7 +1,7 @@
 ---
 title: "Tobias Pape Thomsen"
 description: "Tobias Pape Thomsen, Roskilde University, Denmark. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 40 by activity, 709 by citations). 55 publications, h-index 19, 1,404 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/tobias-pape-thomsen-a5019632/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,14 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: Biochar 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Lifecycle environmental impacts of biochar in Belgium: The influence of biochar feedstocks, production temperatures, and applications](https://openalex.org/W7165575229)<br><small>with [Luca Campion](/cdr-researcher-census/researchers/luca-campion-a5066955/), Bo P. Weidema, Malina Robert, [Robert Malina](/cdr-researcher-census/researchers/robert-malina-a5063845/), [Tom Kuppens](/cdr-researcher-census/researchers/tom-kuppens-a5074860/)</small> | Biochar | 1 |
-| 2026 | [The influence of carbon pricing on profit allocation in Danish integrated biogas-pyrolysis value chains](https://openalex.org/W7125382422)<br><small>preprint · with I.G. Jensen, Jens Tuxen, Magnus Bo Karlsson, Simon Bolwig</small> | Biochar | 0 |
-| 2026 | [Pathways for biochar carbon removal: A national foresight study](https://openalex.org/W7214296217)<br><small>with L. Campion, [Luca Campion](/cdr-researcher-census/researchers/luca-campion-a5066955/), M.J. Spaniol, Matthew J. Spaniol, T.P. Thomsen</small> | Biochar | 0 |
-| 2025 | [Dynamic assessment of biochar soil carbon climate change impacts](https://openalex.org/W4412521728)<br><small>with Andreas Kamp, Magnus Bo Karlsson</small> | Biochar | 10 |
+| 2026 | [Lifecycle environmental impacts of biochar in Belgium: The influence of biochar feedstocks, production temperatures, and applications](https://doi.org/10.1016/j.biortech.2026.135219)<br><small>with [Luca Campion](/cdr-researcher-census/researchers/luca-campion-a5066955/), Bo P. Weidema, Malina Robert, [Robert Malina](/cdr-researcher-census/researchers/robert-malina-a5063845/), [Tom Kuppens](/cdr-researcher-census/researchers/tom-kuppens-a5074860/)</small> | Biochar | 1 |
+| 2026 | [The influence of carbon pricing on profit allocation in Danish integrated biogas-pyrolysis value chains](https://doi.org/10.2139/ssrn.6113922)<br><small>preprint · with I.G. Jensen, Jens Tuxen, Magnus Bo Karlsson, Simon Bolwig</small> | Biochar | 0 |
+| 2026 | [Pathways for biochar carbon removal: A national foresight study](https://doi.org/10.1016/j.erss.2026.104988)<br><small>with L. Campion, [Luca Campion](/cdr-researcher-census/researchers/luca-campion-a5066955/), M.J. Spaniol, Matthew J. Spaniol, T.P. Thomsen</small> | Biochar | 0 |
+| 2025 | [Dynamic assessment of biochar soil carbon climate change impacts](https://doi.org/10.1016/j.scitotenv.2025.180058)<br><small>with Andreas Kamp, Magnus Bo Karlsson</small> | Biochar | 10 |
 
 ---
 

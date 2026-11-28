@@ -1,7 +1,7 @@
 ---
 title: "Ondřej Mašek"
 description: "Ondřej Mašek, University of Edinburgh, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 9 by activity, 28 by citations; Europe rank 7 by activity, 9 by citations). 254 publications, h-index 67, 15,376 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/ondrej-masek-a5087096/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,13 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-16 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 15, DAC 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+16 CDR-relevant works since 2021, by pathway: Biochar 15, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Engineering Thermochemistry and Process Technologies to Enable Gigaton‐Scale Sustainable Biochar Production](https://openalex.org/W7165139329)<br><small>with Dengguo Lai, Christian Wurzer, Jiacheng Sun, Mingyu Hu, S Wang, [Wolfram Buss](/cdr-researcher-census/researchers/wolfram-buss-a5038598/) and 6 more</small> | Biochar | 3 |
-| 2026 | [Biochar reduces soil thermal conductivity, diffusivity and volumetric heat storage: A global meta-analysis](https://openalex.org/W7166338003)<br><small>preprint · with [Behrouz Gholamahmadi](/cdr-researcher-census/researchers/behrouz-gholamahmadi-a5079131/), Damien Beillouin, K. Weber, Lukáš Trakal</small> | Biochar | 1 |
-| 2026 | [Constructing ”Atmosphere-Plant-Biochar-Soil” Full-process model for Comprehensively Evaluating Biochar Carbon Sequestration Potential](https://openalex.org/W7160914702)<br><small>preprint · with Feifan Liu, Jun Liang, Ling Zhao, Xiangyang Gui, Xiaoke Peng, Xiaoyun Xu and 1 more</small> | Biochar | 0 |
+| 2026 | [Engineering Thermochemistry and Process Technologies to Enable Gigaton‐Scale Sustainable Biochar Production](https://doi.org/10.1002/sus2.70079)<br><small>with Dengguo Lai, Christian Wurzer, Jiacheng Sun, Mingyu Hu, S Wang, [Wolfram Buss](/cdr-researcher-census/researchers/wolfram-buss-a5038598/) and 6 more</small> | Biochar | 3 |
+| 2026 | [Biochar reduces soil thermal conductivity, diffusivity and volumetric heat storage: A global meta-analysis](https://doi.org/10.64898/2026.06.26.734746)<br><small>preprint · with [Behrouz Gholamahmadi](/cdr-researcher-census/researchers/behrouz-gholamahmadi-a5079131/), Damien Beillouin, K. Weber, Lukáš Trakal</small> | Biochar | 1 |
+| 2026 | [Constructing ”Atmosphere-Plant-Biochar-Soil” Full-process model for Comprehensively Evaluating Biochar Carbon Sequestration Potential](https://doi.org/10.2139/ssrn.6751119)<br><small>preprint · with Feifan Liu, Jun Liang, Ling Zhao, Xiangyang Gui, Xiaoke Peng, Xiaoyun Xu and 1 more</small> | Biochar | 0 |
 | 2025 | [Evaluating the two-pool decay model for biochar carbon permanence](https://doi.org/10.1007/s42773-024-00408-0)<br><small>Biochar · with [Hamed Sanei](/cdr-researcher-census/researchers/hamed-sanei-a5054476/), [David Chiaramonti](/cdr-researcher-census/researchers/david-chiaramonti-a5071729/), [Henrik I. Petersen](/cdr-researcher-census/researchers/henrik-i-petersen-a5016856/)</small> | Biochar | 35 |
 | 2025 | [Direct air capture-assisted sustainable fuel solution in maritime sector: a carbon footprint perspective](https://doi.org/10.1007/s44246-025-00209-5)<br><small>Carbon Research · with Shuangjun Li, Hao Wang, Junyao Wang, Runkai Chen, [Shuai Deng](/cdr-researcher-census/researchers/shuai-deng-a5068203/), Xiangkun Elvis Cao and 4 more</small> | DAC | 12 |
 | 2025 | [Pyrolysis of anaerobically digested and undigested sewage sludge: Comparative assessment of product quality, emissions, and carbon sequestration](https://doi.org/10.1016/j.ecmx.2025.101213)<br><small>Energy Conversion and Management X · with Omar Moussa, Yassir Makkawi, Baraa Mohamed</small> | Biochar | 9 |
@@ -61,9 +61,9 @@ robots: "index, follow"
 | 2022 | [Mineral-enriched biochar delivers enhanced nutrient recovery and carbon dioxide removal](https://doi.org/10.1038/s43247-022-00394-w)<br><small>Communications Earth & Environment · with [Wolfram Buss](/cdr-researcher-census/researchers/wolfram-buss-a5038598/), Christian Wurzer, [David A.C. Manning](/cdr-researcher-census/researchers/david-ac-manning-a5016005/), [Eelco J. Rohling](/cdr-researcher-census/researchers/eelco-j-rohling-a5076761/), [Justin Borevitz](/cdr-researcher-census/researchers/justin-borevitz-a5081111/)</small> | Biochar | 140 |
 | 2022 | [Minerals: A missing role for enhanced biochar carbon sequestration from the thermal conversion of biomass to the application in soil](https://doi.org/10.1016/j.earscirev.2022.104215)<br><small>Earth-Science Reviews · with Hongyan Nan, Fan Yang, [Hao Qiu](/cdr-researcher-census/researchers/hao-qiu-a5070423/), [Xiaoyun Xu](/cdr-researcher-census/researchers/xiaoyun-xu-a5067165/), [Xinde Cao](/cdr-researcher-census/researchers/xinde-cao-a5010856/), [Ling Zhao](/cdr-researcher-census/researchers/ling-zhao-a5084662/)</small> | Biochar | 65 |
 | 2022 | [Biochar Preparation by Different Thermo-Chemical Conversion Processes](https://doi.org/10.1007/978-981-19-2488-0_3) | Biochar | 10 |
-| 2022 | [Sequential biochar systems in a circular economy](https://openalex.org/W4285135212)<br><small>with Anjali Jayakumar, Christian Wurzer</small> | Biochar | 9 |
+| 2022 | [Sequential biochar systems in a circular economy](https://doi.org/10.1016/b978-0-323-85343-9.00016-1)<br><small>with Anjali Jayakumar, Christian Wurzer</small> | Biochar | 9 |
 | 2021 | [Prospective contributions of biomass pyrolysis to China’s 2050 carbon reduction and renewable energy goals](https://doi.org/10.1038/s41467-021-21868-z)<br><small>Nature Communications · with [Qing Yang](/cdr-researcher-census/researchers/qing-yang-a5100605/), [Chris Nielsen](/cdr-researcher-census/researchers/chris-nielsen-a5047617/), [Chuguang Zheng](/cdr-researcher-census/researchers/chuguang-zheng-a5100294/), [Foster A. Agblevor](/cdr-researcher-census/researchers/foster-a-agblevor-a5001408/), [Francesco Fantozzi](/cdr-researcher-census/researchers/francesco-fantozzi-a5081259/), [G.Q. Chen](/cdr-researcher-census/researchers/gq-chen-a5057491/) and 7 more</small> | Biochar | 447 |
-| 2021 | [Biochar stability scores from analytical pyrolysis (Py-GC-MS)](https://openalex.org/W4200442229)<br><small>with Dilani Rathnayake, Frederik Ronsse, Przemysław Maziarka, [Saran Sohi](/cdr-researcher-census/researchers/saran-sohi-a5082861/), Stef Ghysels</small> | Biochar | 17 |
+| 2021 | [Biochar stability scores from analytical pyrolysis (Py-GC-MS)](https://doi.org/10.1016/j.jaap.2021.105412)<br><small>with Dilani Rathnayake, Frederik Ronsse, Przemysław Maziarka, [Saran Sohi](/cdr-researcher-census/researchers/saran-sohi-a5082861/), Stef Ghysels</small> | Biochar | 17 |
 
 ---
 

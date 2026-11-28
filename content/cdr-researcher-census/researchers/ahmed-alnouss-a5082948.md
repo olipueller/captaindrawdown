@@ -1,7 +1,7 @@
 ---
 title: "Ahmed AlNouss"
 description: "Ahmed AlNouss, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 438 by activity, 19 by citations). 98 publications, h-index 28, 2,785 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/ahmed-alnouss-a5082948/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,13 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 3, DAC 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: BECCS 3, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2023 | [Developing integrated direct air capture and bioenergy with carbon capture and storage systems: progress towards 2 °C and 1.5 °C climate goals](https://doi.org/10.1016/j.enconman.2023.117687)<br><small>Energy Conversion and Management · with Eric C. Okonkwo, [Muhammad Shahbaz](/cdr-researcher-census/researchers/muhammad-shahbaz-a5015276/), [Tareq Al‐Ansari](/cdr-researcher-census/researchers/tareq-alansari-a5086098/)</small> | BECCS; DAC | 77 |
 | 2021 | [A comprehensive review of biomass based thermochemical conversion technologies integrated with CO2 capture and utilisation within BECCS networks](https://doi.org/10.1016/j.resconrec.2021.105734)<br><small>Resources Conservation and Recycling · with [Muhammad Shahbaz](/cdr-researcher-census/researchers/muhammad-shahbaz-a5015276/), [Gordon McKay](/cdr-researcher-census/researchers/gordon-mckay-a5022819/), [Hamish R. Mackey](/cdr-researcher-census/researchers/hamish-r-mackey-a5032149/), [Ikhlas Ghiat](/cdr-researcher-census/researchers/ikhlas-ghiat-a5037973/), [Samar Elkhalifa](/cdr-researcher-census/researchers/samar-elkhalifa-a5009498/), [Tareq Al‐Ansari](/cdr-researcher-census/researchers/tareq-alansari-a5086098/)</small> | BECCS | 338 |
-| 2021 | [Thermodynamic Optimization of a Biomass-based Integrated Gasification Combined Cycle with Post Combustion Carbon Capture using Potassium Carbonate](https://openalex.org/W3184962165)<br><small>with [Ikhlas Ghiat](/cdr-researcher-census/researchers/ikhlas-ghiat-a5037973/), [Tareq Al‐Ansari](/cdr-researcher-census/researchers/tareq-alansari-a5086098/)</small> | BECCS | 2 |
+| 2021 | [Thermodynamic Optimization of a Biomass-based Integrated Gasification Combined Cycle with Post Combustion Carbon Capture using Potassium Carbonate](https://doi.org/10.1016/b978-0-323-88506-5.50110-8)<br><small>with [Ikhlas Ghiat](/cdr-researcher-census/researchers/ikhlas-ghiat-a5037973/), [Tareq Al‐Ansari](/cdr-researcher-census/researchers/tareq-alansari-a5086098/)</small> | BECCS | 2 |
 
 ---
 

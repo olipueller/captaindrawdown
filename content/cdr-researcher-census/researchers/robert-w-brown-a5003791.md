@@ -1,7 +1,7 @@
 ---
 title: "Robert W. Brown"
 description: "Robert W. Brown, Bangor University, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 35 by activity, 1223 by citations; Europe rank 19 by activity, 236 by citations). 39 publications, h-index 18, 1,336 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/robert-w-brown-a5003791/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,17 +44,16 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 7. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Biochar 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Clarifying the conflation of biochar carbon stability and its soil co-benefits](https://openalex.org/W7133126332)<br><small>with D Madoc Jones, [David R. Chadwick](/cdr-researcher-census/researchers/david-r-chadwick-a5000532/)</small> | Biochar | 4 |
-| 2026 | [Does size matter? Biochar particle size and nitrogen addition drive biochar-derived carbon mineralisation and soil organic carbon turnover](https://openalex.org/W7170581162)<br><small>with Charlie J. Davis, D Madoc Jones, Davey L. Jones, [David R. Chadwick](/cdr-researcher-census/researchers/david-r-chadwick-a5000532/), Robert W. Brown</small> | Biochar | 0 |
-| 2025 | [Greenhouse gas removal in agricultural peatland via raised water levels and soil amendment](https://openalex.org/W4407818002)<br><small>with Peduruhewa H. Jeewani, [Davey L. Jones](/cdr-researcher-census/researchers/davey-l-jones-a5064381/), [David R. Chadwick](/cdr-researcher-census/researchers/david-r-chadwick-a5000532/), Jennifer M. Rhymes, Niall P. McNamara, Chris Evans</small> | Biochar | 16 |
+| 2026 | [Clarifying the conflation of biochar carbon stability and its soil co-benefits](https://doi.org/10.1007/s42773-026-00581-4)<br><small>with D Madoc Jones, [David R. Chadwick](/cdr-researcher-census/researchers/david-r-chadwick-a5000532/)</small> | Biochar | 4 |
+| 2026 | [Does size matter? Biochar particle size and nitrogen addition drive biochar-derived carbon mineralisation and soil organic carbon turnover](https://doi.org/10.1016/j.apsoil.2026.107335)<br><small>with Charlie J. Davis, D Madoc Jones, Davey L. Jones, [David R. Chadwick](/cdr-researcher-census/researchers/david-r-chadwick-a5000532/), Robert W. Brown</small> | Biochar | 0 |
+| 2025 | [Greenhouse gas removal in agricultural peatland via raised water levels and soil amendment](https://doi.org/10.1007/s42773-024-00422-2)<br><small>with Peduruhewa H. Jeewani, [Davey L. Jones](/cdr-researcher-census/researchers/davey-l-jones-a5064381/), [David R. Chadwick](/cdr-researcher-census/researchers/david-r-chadwick-a5000532/), Jennifer M. Rhymes, Niall P. McNamara, Chris Evans</small> | Biochar | 16 |
 | 2025 | [Rewetting alongside biochar and sulphate addition mitigates greenhouse gas emissions and retain carbon in degraded upland peatlands](https://doi.org/10.1016/j.soilbio.2025.109814)<br><small>Soil Biology and Biochemistry · with Peduruhewa H. Jeewani, Benjamin P. Roberts, Chris Evans, [David R. Chadwick](/cdr-researcher-census/researchers/david-r-chadwick-a5000532/), Jack Cook, M. D. Fraser and 1 more</small> | Biochar | 14 |
 | 2025 | [Quantifying Inertinite Carbon in Biochar](https://doi.org/10.2139/ssrn.5385345)<br><small>SSRN Electronic Journal (preprint) · with [Hamed Sanei](/cdr-researcher-census/researchers/hamed-sanei-a5054476/), Anna Lehner, [Arka Rudra](/cdr-researcher-census/researchers/arka-rudra-a5091328/), [David Chiaramonti](/cdr-researcher-census/researchers/david-chiaramonti-a5071729/), Erica Dorr, Fariborz Goodarzi and 10 more</small> | Biochar | 0 |
-| 2025 | [Does size matter? Biochar particle size and nitrogen addition drives mineralisation and soil organic matter turnover](https://doi.org/10.2139/ssrn.5414076)<br><small>SSRN Electronic Journal (preprint) · with Caroline A. Davis, D. R. Chadwick, David R. Jones</small> | Biochar | 0 |
-| 2023 | [Biochar application to temperate grasslands: challenges and opportunities for delivering multiple ecosystem services](https://openalex.org/W4380372167)<br><small>with [Colin E. Snape](/cdr-researcher-census/researchers/colin-e-snape-a5038069/), [David R. Chadwick](/cdr-researcher-census/researchers/david-r-chadwick-a5000532/), Genevieve R. Hodgins, Helen West, Paul N. Wilson, Tom Bott and 1 more</small> | Biochar | 18 |
+| 2023 | [Biochar application to temperate grasslands: challenges and opportunities for delivering multiple ecosystem services](https://doi.org/10.1007/s42773-023-00232-y)<br><small>with [Colin E. Snape](/cdr-researcher-census/researchers/colin-e-snape-a5038069/), [David R. Chadwick](/cdr-researcher-census/researchers/david-r-chadwick-a5000532/), Genevieve R. Hodgins, Helen West, Paul N. Wilson, Tom Bott and 1 more</small> | Biochar | 18 |
 
 ---
 

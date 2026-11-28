@@ -1,7 +1,7 @@
 ---
 title: "Juan Alcalde"
 description: "Juan Alcalde, Geociencias Barcelona, Spain. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 49 by activity, 80 by citations). 204 publications, h-index 24, 3,122 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/juan-alcalde-a5059043/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -45,11 +45,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 2, Mineralization 2, Ocean CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Enhanced Weathering 2, Mineralization 2, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Carbon Removal Using Geological Resources and Mine By-Products](https://openalex.org/W7162244635)<br><small>with [Liam A. Bullock](/cdr-researcher-census/researchers/liam-a-bullock-a5076444/), Juan Alcalde</small> | Enhanced Weathering; Mineralization | 1 |
+| 2026 | [Carbon Removal Using Geological Resources and Mine By-Products](https://doi.org/10.1007/978-3-031-87501-4_67-1)<br><small>with [Liam A. Bullock](/cdr-researcher-census/researchers/liam-a-bullock-a5076444/), Juan Alcalde</small> | Enhanced Weathering; Mineralization | 1 |
 | 2022 | [Geochemical carbon dioxide removal potential of Spain](https://doi.org/10.1016/j.scitotenv.2022.161287)<br><small>The Science of The Total Environment · with [Liam A. Bullock](/cdr-researcher-census/researchers/liam-a-bullock-a5076444/), Fernando Tornos, J. L. Fernández-Turiel</small> | Enhanced Weathering; Mineralization; Ocean CDR | 34 |
 
 ---

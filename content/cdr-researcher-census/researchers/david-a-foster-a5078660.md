@@ -1,7 +1,7 @@
 ---
 title: "David A. Foster"
 description: "David A. Foster, University of Florida, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 94 by activity, 783 by citations). 352 publications, h-index 59, 11,659 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/david-a-foster-a5078660/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -44,15 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: Enhanced Weathering 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Spatiotemporal soil fertility responses to enhanced rock weathering along a hillslope catena within a temperate, agricultural watershed](https://doi.org/10.1007/s10705-026-10476-2)<br><small>Nutrient Cycling in Agroecosystems · with [Quinn Zacharias](/cdr-researcher-census/researchers/quinn-zacharias-a5086059/), David Foster, Emmanuel Nyavor, Evelin Pihlap, [Fengchao Sun](/cdr-researcher-census/researchers/fengchao-sun-a5138922/), Joshua L. Warren and 6 more</small> | Enhanced Weathering | 9 |
-| 2025 | [Carbonatites and Nepheline Syenites of the Kpong Complex, Ghana: Agronomic Value, CO₂ Removal Potential, REE Prospectivity, and Environmental Considerations](https://doi.org/10.5281/zenodo.18829716)<br><small>Zenodo (CERN European Organization for Nuclear Research) · with Emmanuel Nyavor, Emmanuel Junior Budukumah, Fuseini Atanga, Goldie H Kpeli, Prosper M. Nude, Samuel Kwafo and 1 more</small> | Enhanced Weathering | 0 |
 | 2025 | [Carbonatites and Nepheline Syenites of the Kpong Complex, Ghana: Agronomic Value, CO₂ Removal Potential, REE Prospectivity, and Environmental Considerations](https://doi.org/10.5281/zenodo.18829717)<br><small>Zenodo (CERN European Organization for Nuclear Research) · with Emmanuel Nyavor, Emmanuel Junior Budukumah, Fuseini Atanga, Goldie H Kpeli, Prosper M. Nude, Samuel Kwafo and 1 more</small> | Enhanced Weathering | 0 |
 | 2025 | [Evaluating the Buem Ophiolitic Complex as a Potential Feedstock for Enhanced Rock Weathering: Petrographic, Mineralogical, and Geochemical Perspectives](https://doi.org/10.5281/zenodo.18884991)<br><small>Zenodo (CERN European Organization for Nuclear Research) · with Emmanuel Nyavor, Wisdom F Nyavor, Xirong Liang, Daniel Kwayisi</small> | Enhanced Weathering | 0 |
-| 2025 | [Evaluating the Buem Ophiolitic Complex as a Potential Feedstock for Enhanced Rock Weathering: Petrographic, Mineralogical, and Geochemical Perspectives](https://doi.org/10.5281/zenodo.18884990)<br><small>Zenodo (CERN European Organization for Nuclear Research) · with Emmanuel Nyavor, Wisdom F Nyavor, Xirong Liang, Daniel Kwayisi</small> | Enhanced Weathering | 0 |
 | 2024 | [OPTIMIZING BASALTIC RAW MATERIAL FOR ENHANCED WEATHERING FOR CARBON DIOXIDE REMOVAL AND IMPROVING AGRICULTURAL SOIL](https://doi.org/10.22541/essoar.173524408.83600971/v1)<br><small>preprint · with Danilo Cruz, Jehangir H. Bhadha, Julio S. Bernal, Maria L. Silveira, Emmanuel Nyvor</small> | Enhanced Weathering | 0 |
 
 ---

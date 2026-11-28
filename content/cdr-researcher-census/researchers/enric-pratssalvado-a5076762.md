@@ -1,7 +1,7 @@
 ---
 title: "Enric Prats‐Salvado"
 description: "Enric Prats‐Salvado, Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR), Germany. CDR Researcher Census top lists (2026-12): DAC (Europe rank 43 by activity, 160 by citations). 33 publications, h-index 5, 154 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/enric-pratssalvado-a5076762/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,14 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 8, CDR in general 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: DAC 7, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Impulse für eine Forschungsagenda zu Negativemissionstechnologien in der Energiesystemanalyse](https://openalex.org/W7156079099)<br><small>with [Niklas Hartmann](/cdr-researcher-census/researchers/niklas-hartmann-a5005409/), Anna Flora Schade, [Anna Sandhaas](/cdr-researcher-census/researchers/anna-sandhaas-a5067217/), Anne-Marie Thomas, Bernd Hirschl, Carsten Wedler and 15 more</small> | CDR in general | 0 |
-| 2026 | [Impulse für eine Forschungsagenda zu Negativemissionstechnologien in der Energiesystemanalyse](https://openalex.org/W7156246662)<br><small>with [Niklas Hartmann](/cdr-researcher-census/researchers/niklas-hartmann-a5005409/), Anna Flora Schade, [Anna Sandhaas](/cdr-researcher-census/researchers/anna-sandhaas-a5067217/), Anne-Marie Thomas, Bernd Hirschl, Carsten Wedler and 15 more</small> | CDR in general | 0 |
-| 2025 | [Powering Direct Air Capture: Overview of Existing Concepts and the Overlooked Role of Concentrated Solar Thermal Technologies](https://openalex.org/W7147152197)<br><small>with [Nathalie Monnerie](/cdr-researcher-census/researchers/nathalie-monnerie-a5065748/), Christian Sattler</small> | DAC | 2 |
-| 2025 | [Powering Direct Air Capture: Overview of Existing Concepts and the Overlooked Role of Concentrated Solar Thermal Technologies](https://doi.org/10.1007/s40518-025-00255-y)<br><small>Current Sustainable/Renewable Energy Reports · with [Nathalie Monnerie](/cdr-researcher-census/researchers/nathalie-monnerie-a5065748/), Christian Sattler</small> | DAC | 0 |
+| 2026 | [Impulse für eine Forschungsagenda zu Negativemissionstechnologien in der Energiesystemanalyse](https://doi.org/10.5281/zenodo.19817109)<br><small>with [Niklas Hartmann](/cdr-researcher-census/researchers/niklas-hartmann-a5005409/), Anna Flora Schade, [Anna Sandhaas](/cdr-researcher-census/researchers/anna-sandhaas-a5067217/), Anne-Marie Thomas, Bernd Hirschl, Carsten Wedler and 15 more</small> | CDR in general | 0 |
+| 2025 | [Powering Direct Air Capture: Overview of Existing Concepts and the Overlooked Role of Concentrated Solar Thermal Technologies](https://doi.org/10.1007/s40518-025-00255-y)<br><small>Current Sustainable/Renewable Energy Reports · with [Nathalie Monnerie](/cdr-researcher-census/researchers/nathalie-monnerie-a5065748/), Christian Sattler</small> | DAC | 2 |
 | 2025 | [Economic and environmental assessment of synergies between direct air capture and solar fuel production](https://doi.org/10.18154/rwth-2025-10058)<br><small>RWTH Publications (RWTH Aachen)</small> | DAC | 0 |
 | 2024 | [Solar-Powered Direct Air Capture: Techno-Economic and Environmental Assessment](https://doi.org/10.1021/acs.est.3c08269)<br><small>Environmental Science & Technology · with [Nathalie Monnerie](/cdr-researcher-census/researchers/nathalie-monnerie-a5065748/), Nipun Jaikrishna Jagtap, Christian Sattler</small> | DAC | 51 |
 | 2024 | [A techno-economic and environmental evaluation of the integration of direct air capture with hydrogen derivatives production](https://doi.org/10.1016/j.ijhydene.2024.10.026)<br><small>International Journal of Hydrogen Energy · with [Nathalie Monnerie](/cdr-researcher-census/researchers/nathalie-monnerie-a5065748/), Christian Sattler</small> | DAC | 7 |

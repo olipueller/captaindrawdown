@@ -1,7 +1,7 @@
 ---
 title: "Youssef Belmabkhout"
 description: "Youssef Belmabkhout, Université Mohammed VI Polytechnique, Morocco. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 80 by activity, 140 by citations). 336 publications, h-index 80, 25,008 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/youssef-belmabkhout-a5067990/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 9. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: DAC 9. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Standardized benchmarking of direct air capture technologies: techno-economic and environmental assessment, and multi-criteria decision analysis](https://openalex.org/W7163377415)<br><small>with Houssam Bouaboula, [Abdelghafour Zaabout](/cdr-researcher-census/researchers/abdelghafour-zaabout-a5089623/)</small> | DAC | 3 |
-| 2026 | [Scalable room temperature aqueous assembly of high CO2 capture performing NbOFFIVE-1-Ni MOF via NiNbOF5·6H2O using DoE-driven optimized synthesis](https://openalex.org/W7156231218)<br><small>with Achraf Delhali, A. Jouanneaux, [Abdelghafour Zaabout](/cdr-researcher-census/researchers/abdelghafour-zaabout-a5089623/), Abdessamad El Amri, Anthony Rousseau, Ayalew H. Assen and 4 more</small> | DAC | 2 |
+| 2026 | [Standardized benchmarking of direct air capture technologies: techno-economic and environmental assessment, and multi-criteria decision analysis](https://doi.org/10.1016/j.energy.2026.141570)<br><small>with Houssam Bouaboula, [Abdelghafour Zaabout](/cdr-researcher-census/researchers/abdelghafour-zaabout-a5089623/)</small> | DAC | 3 |
+| 2026 | [Scalable room temperature aqueous assembly of high CO2 capture performing NbOFFIVE-1-Ni MOF via NiNbOF5·6H2O using DoE-driven optimized synthesis](https://doi.org/10.1016/j.micromeso.2026.114190)<br><small>with Achraf Delhali, A. Jouanneaux, [Abdelghafour Zaabout](/cdr-researcher-census/researchers/abdelghafour-zaabout-a5089623/), Abdessamad El Amri, Anthony Rousseau, Ayalew H. Assen and 4 more</small> | DAC | 2 |
 | 2025 | [Integrated CO2 capture and green hydrogen production: A promising approach for energy and cost reductions](https://doi.org/10.1016/j.cej.2025.161361)<br><small>Chemical Engineering Journal · with Houssam Bouaboula, [Abdelghafour Zaabout](/cdr-researcher-census/researchers/abdelghafour-zaabout-a5089623/)</small> | DAC | 40 |
 | 2025 | [Solid physisorbent-based direct air capture: A regeneration-focused review of processes, sorbent suitability, and energy trade-offs](https://doi.org/10.1016/j.cej.2025.167384)<br><small>Chemical Engineering Journal · with Ismail Filahi, Ayalew H. Assen, Jamal Chaouki</small> | DAC | 34 |
 | 2025 | [Life cycle assessment of electrochemical pH-swing direct air capture](https://doi.org/10.1016/j.enconman.2025.120134)<br><small>Energy Conversion and Management · with Houssam Bouaboula, [Abdelghafour Zaabout](/cdr-researcher-census/researchers/abdelghafour-zaabout-a5089623/)</small> | DAC | 13 |

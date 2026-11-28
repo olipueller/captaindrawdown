@@ -1,7 +1,7 @@
 ---
 title: "Katrin Sievert"
 description: "Katrin Sievert, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): DAC (Europe rank 39 by activity, 54 by citations). 19 publications, h-index 6, 276 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/katrin-sievert-a5094051/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,15 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 6, CDR in general 2, BECCS 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: DAC 6, BECCS 1, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [How the EU can utilize its carbon market to scale up carbon dioxide removal](https://openalex.org/W7147027131)<br><small>with Darius Sultani, Bjarne Steffen, Claudia Günther, Michael Pahle, Sebastián Osorio, Tobias S. Schmidt and 1 more</small> | BECCS; DAC | 12 |
-| 2026 | [The Uncertain Policy Price of Scaling Direct Air Capture](https://openalex.org/W7139957052)<br><small>preprint · with Leonardo Chiani, Bjerne Steffen, Laurent Drouet, Pietro Andreoni, Tobias S. Schmidt, Massimo Tavoni</small> | DAC | 0 |
-| 2026 | [How the EU can utilize its carbon market to scale up carbon dioxide removal](https://openalex.org/W7167668386)<br><small>with Darius Sultani, Bjarne Steffen, Claudia Günther, Michael Pahle, Sebastián Osorio, Tobias S. Schmidt and 1 more</small> | CDR in general | 0 |
-| 2026 | [Cost effectiveness of synthetic fuel and CO2 removal for net-zero aviation](https://openalex.org/W7221513290)<br><small>with Cyril Brunner, [Nicoletta Brazzola](/cdr-researcher-census/researchers/nicoletta-brazzola-a5030128/), [Reto Knutti](/cdr-researcher-census/researchers/reto-knutti-a5063323/), Tobias S. Schmidt, Yash Dubey, Bjarne Steffen</small> | DAC | 0 |
-| 2026 | [The scale of direct air capture in a net-zero California](https://openalex.org/W7222465498)<br><small>with Dimitri M. Saad, Andea Scott, Bjarne Steffen, Mathis Heyer, Mo Sodwatana, Adam R. Brandt</small> | DAC | 0 |
+| 2026 | [How the EU can utilize its carbon market to scale up carbon dioxide removal](https://doi.org/10.1016/j.joule.2026.102395)<br><small>with Darius Sultani, Bjarne Steffen, Claudia Günther, Michael Pahle, Sebastián Osorio, Tobias S. Schmidt and 1 more</small> | BECCS; DAC | 12 |
+| 2026 | [The Uncertain Policy Price of Scaling Direct Air Capture](https://doi.org/10.48550/arxiv.2603.19143)<br><small>preprint · with Leonardo Chiani, Bjerne Steffen, Laurent Drouet, Pietro Andreoni, Tobias S. Schmidt, Massimo Tavoni</small> | DAC | 0 |
+| 2026 | [Cost effectiveness of synthetic fuel and CO2 removal for net-zero aviation](https://doi.org/10.1016/j.joule.2026.102707)<br><small>with Cyril Brunner, [Nicoletta Brazzola](/cdr-researcher-census/researchers/nicoletta-brazzola-a5030128/), [Reto Knutti](/cdr-researcher-census/researchers/reto-knutti-a5063323/), Tobias S. Schmidt, Yash Dubey, Bjarne Steffen</small> | DAC | 0 |
+| 2026 | [The scale of direct air capture in a net-zero California](https://doi.org/10.1016/j.ijggc.2026.104809)<br><small>with Dimitri M. Saad, Andea Scott, Bjarne Steffen, Mathis Heyer, Mo Sodwatana, Adam R. Brandt</small> | DAC | 0 |
 | 2024 | [Considering technology characteristics to project future costs of direct air capture](https://doi.org/10.1016/j.joule.2024.02.005)<br><small>Joule · with Tobias S. Schmidt, Bjarne Steffen</small> | DAC | 231 |
 | 2024 | [Utilizing CO<sub>2</sub> as a strategy to scale up direct air capture may face fewer short-term barriers than directly storing CO<sub>2</sub>](https://doi.org/10.1088/1748-9326/ad3b1f)<br><small>Environmental Research Letters · with [Nicoletta Brazzola](/cdr-researcher-census/researchers/nicoletta-brazzola-a5030128/), Anthony Patt, Christian Moretti, Johan Lilliestam</small> | DAC | 14 |
 | 2024 | [Sequencing Carbon Dioxide Removal into the EU ETS](https://doi.org/10.2139/ssrn.4875550)<br><small>SSRN Electronic Journal · with Darius Sultani, Bjarne Steffen, Claudia Günther, Michael Pahle, Sebastián Osorio, Tobias S. Schmidt and 1 more</small> | CDR in general | 10 |

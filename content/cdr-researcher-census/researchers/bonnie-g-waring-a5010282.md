@@ -1,7 +1,7 @@
 ---
 title: "Bonnie G. Waring"
 description: "Bonnie G. Waring, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 47 by activity, 413 by citations; Europe rank 29 by activity, 180 by citations). 155 publications, h-index 29, 4,745 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/bonnie-g-waring-a5010282/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -44,18 +44,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 8. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Enhanced Weathering 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Expert elicitation on agricultural enhanced weathering reveals carbon dioxide removal potential and uncertainties in loss pathways](https://doi.org/10.1038/s43247-026-03375-5)<br><small>Communications Earth & Environment · with Brian Buma, Alexandra Klemme, [Benjamin Z. Houlton](/cdr-researcher-census/researchers/benjamin-z-houlton-a5072170/), [Christiana Dietzen](/cdr-researcher-census/researchers/christiana-dietzen-a5050210/), [Christopher R. Pearce](/cdr-researcher-census/researchers/christopher-r-pearce-a5070628/), Doria R. Gordon and 17 more</small> | Enhanced Weathering | 11 |
-| 2026 | [Microbiome manipulation and enhanced weathering influence tree growth in reforestation](https://openalex.org/W7166737299)<br><small>with Brian S. Steidinger, Colin Averill, [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), [Dimitar Z. Epihov](/cdr-researcher-census/researchers/dimitar-z-epihov-a5056786/), Gregory Jones, Heather C. Allen and 8 more</small> | Enhanced Weathering | 4 |
-| 2026 | [Expert elicitation on agricultural enhanced weathering reveals carbon dioxide removal potential and uncertainties in loss pathways](https://openalex.org/W7222222320)<br><small>with B Buma, A Klemme, BG Waring, BZ Houlton, C Dietzen, CR Pearce and 19 more</small> | Enhanced Weathering | 1 |
-| 2026 | [Host identity and fungal source pools shape mycorrhizal assembly under carbon removal interventions in large-scale afforestation](https://openalex.org/W7224103499)<br><small>preprint · with Isabelle Thomson, Brian S. Steidinger, Charles Nicholls, Colin Averill, Elena Vanguelova, Heather C. Allen and 4 more</small> | Enhanced Weathering | 0 |
+| 2026 | [Microbiome manipulation and enhanced weathering influence tree growth in reforestation](https://doi.org/10.1038/s44458-026-00103-0)<br><small>with Brian S. Steidinger, Colin Averill, [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), [Dimitar Z. Epihov](/cdr-researcher-census/researchers/dimitar-z-epihov-a5056786/), Gregory Jones, Heather C. Allen and 8 more</small> | Enhanced Weathering | 4 |
+| 2026 | [Host identity and fungal source pools shape mycorrhizal assembly under carbon removal interventions in large-scale afforestation](https://doi.org/10.64898/2026.10.26.761856)<br><small>preprint · with Isabelle Thomson, Brian S. Steidinger, Charles Nicholls, Colin Averill, Elena Vanguelova, Heather C. Allen and 4 more</small> | Enhanced Weathering | 0 |
 | 2025 | [Utilizing Soil Centrifugation for Accurate Estimates of Carbon Dioxide Removal via Enhanced Rock Weathering](https://doi.org/10.1021/acs.est.5c03699)<br><small>Environmental Science & Technology · with Gregory Jones, Athanasios Paschalis, Katherine Clayton, Lena Lancastle, Ziyan Zhang</small> | Enhanced Weathering | 7 |
 | 2025 | [An Integrated Modelling Framework to Determine Terrestrial Carbon Dioxide Removal via Enhanced Rock Weathering](https://doi.org/10.1111/gcb.70650)<br><small>Global Change Biology · with Ziyan Zhang, Gregory Jones, [Matteo B. Bertagni](/cdr-researcher-census/researchers/matteo-b-bertagni-a5090007/), [Salvatore Calabrese](/cdr-researcher-census/researchers/salvatore-calabrese-a5026553/), Simone Fatichi, Athanasios Paschalis</small> | Enhanced Weathering | 6 |
-| 2025 | [Expert elicitation on agricultural enhanced weathering highlights CO2 removal potential and uncertainties in loss pathways](https://doi.org/10.21203/rs.3.rs-7040857/v1)<br><small>preprint · with Brian Buma, Alexandra Klemme, [Benjamin Z. Houlton](/cdr-researcher-census/researchers/benjamin-z-houlton-a5072170/), [Christiana Dietzen](/cdr-researcher-census/researchers/christiana-dietzen-a5050210/), [Christopher R. Pearce](/cdr-researcher-census/researchers/christopher-r-pearce-a5070628/), Doria R. Gordon and 17 more</small> | Enhanced Weathering | 3 |
-| 2025 | [Microbiome manipulation and enhanced weathering stimulate CO2 removal in reforestation](https://doi.org/10.21203/rs.3.rs-5982308/v1)<br><small>preprint · with Brian S. Steidinger, Colin Averill, [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), Gregory Jones, Heather K. Allen, Katherine Clayton and 7 more</small> | Enhanced Weathering | 1 |
 
 ---
 

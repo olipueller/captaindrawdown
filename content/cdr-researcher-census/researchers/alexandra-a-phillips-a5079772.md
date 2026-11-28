@@ -1,7 +1,7 @@
 ---
 title: "Alexandra A. Phillips"
 description: "Alexandra A. Phillips, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 32 by activity, 114 by citations). 32 publications, h-index 9, 318 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/alexandra-a-phillips-a5079772/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -45,12 +45,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biomass Burial 2, Ocean CDR 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant works since 2021, by pathway: Biomass Burial 1, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Big decisions from small experiments: observational strategies for biomass-based marine carbon storage](https://openalex.org/W4408605658)<br><small>with [Aaron M. Martinez](/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/), [Morgan Reed Raven](/cdr-researcher-census/researchers/morgan-reed-raven-a5033457/), [Natalya Evans](/cdr-researcher-census/researchers/natalya-evans-a5014323/)</small> | Biomass Burial; Ocean CDR | 6 |
-| 2024 | [Big Decisions from Small Experiments: Observational strategies for biomass-based marine CO2 removal](https://doi.org/10.22541/essoar.172711284.45251635/v1)<br><small>preprint · with [Morgan Reed Raven](/cdr-researcher-census/researchers/morgan-reed-raven-a5033457/), [Aaron M. Martinez](/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/), [Natalya Evans](/cdr-researcher-census/researchers/natalya-evans-a5014323/)</small> | Biomass Burial; Ocean CDR | 1 |
+| 2025 | [Big decisions from small experiments: observational strategies for biomass-based marine carbon storage](https://doi.org/10.1088/1748-9326/adc28d)<br><small>with [Aaron M. Martinez](/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/), [Morgan Reed Raven](/cdr-researcher-census/researchers/morgan-reed-raven-a5033457/), [Natalya Evans](/cdr-researcher-census/researchers/natalya-evans-a5014323/)</small> | Biomass Burial; Ocean CDR | 6 |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Injun Park"
 description: "Injun Park, Korea Advanced Institute of Science and Technology, South Korea. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 89 by activity, 1541 by citations). 31 publications, h-index 12, 464 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/injun-park-a5065407/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,16 +44,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 7, Mineralization 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: DAC 6, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Scale-bridging solid adsorbents for direct air capture: integrating material chemistry, structured contactors, and advanced regeneration processes](https://openalex.org/W7160511003)<br><small>with Inhwan Park, Karoline L. Hebisch, Minhyung Lee, Sieun Kim, [Dong‐Yeun Koh](/cdr-researcher-census/researchers/dongyeun-koh-a5082658/)</small> | DAC | 9 |
+| 2026 | [Scale-bridging solid adsorbents for direct air capture: integrating material chemistry, structured contactors, and advanced regeneration processes](https://doi.org/10.1039/d6ta01777k)<br><small>with Inhwan Park, Karoline L. Hebisch, Minhyung Lee, Sieun Kim, [Dong‐Yeun Koh](/cdr-researcher-census/researchers/dongyeun-koh-a5082658/)</small> | DAC | 9 |
 | 2026 | [Additive manufacturing of architected Ca(OH)2 monoliths for accelerated CO2 mineralization](https://doi.org/10.1016/j.ccst.2026.100568)<br><small>Carbon Capture Science & Technology · with InJun Park, Byeongju Jeon, Huiryung Heo, Jay H. Lee, Siyoung Q. Choi, Sunwoo Kim and 1 more</small> | DAC; Mineralization | 2 |
 | 2026 | [Solvent-Free Manufacturing of Electrified Structured Sorbents for Scalable Direct Air Capture](https://doi.org/10.26434/chemrxiv.15000091/v1)<br><small>with InJun Park, Aqil Jamal, Huiryung Heo, Inhwan Park, Jinsu Kim and 5 more</small> | DAC | 2 |
 | 2026 | [Sub-hour Rapid Cycling of Direct Air Capture Enabled by Engineered Hollow Fiber Sorbents](https://doi.org/10.1021/acssuschemeng.5c11415)<br><small>ACS Sustainable Chemistry & Engineering · with InJun Park, Jinhong Jeong, Karoline L. Hebisch, Kyunam Kim, [Matthew J. Realff](/cdr-researcher-census/researchers/matthew-j-realff-a5078923/), Mujin Cheon and 2 more</small> | DAC | 1 |
-| 2026 | [Scale-Bridging Solid Adsorbents for Direct Air Capture: Integrating Material Chemistry, Structured Contactors, and Advanced Regeneration Processes](https://doi.org/10.26434/chemrxiv.15000500/v1)<br><small>with InJun Park, Inhwan Park, Karoline L. Hebisch, Minhyung Lee, Sieun Kim, [Dong‐Yeun Koh](/cdr-researcher-census/researchers/dongyeun-koh-a5082658/)</small> | DAC | 0 |
-| 2026 | [Joule-Heated Woven Fiber Contactors for Direct Air Capture](https://openalex.org/W7221719745)<br><small>with Banseok Oh, [Dong‐Yeun Koh](/cdr-researcher-census/researchers/dongyeun-koh-a5082658/)</small> | DAC | 0 |
+| 2026 | [Joule-Heated Woven Fiber Contactors for Direct Air Capture](https://doi.org/10.1021/acs.energyfuels.6c03763)<br><small>with Banseok Oh, [Dong‐Yeun Koh](/cdr-researcher-census/researchers/dongyeun-koh-a5082658/)</small> | DAC | 0 |
 | 2025 | [Design of Electrified Fiber Sorbents for Direct Air Capture with Electrically‐Driven Temperature Vacuum Swing Adsorption](https://doi.org/10.1002/adma.202504542)<br><small>Advanced Materials · with Young Hun Lee, Aqil Jamal, Hwajoo Joo, Jung Hun Lee, Michael Massen‐Hane, Soohyeon Rho and 2 more</small> | DAC | 24 |
 
 ---

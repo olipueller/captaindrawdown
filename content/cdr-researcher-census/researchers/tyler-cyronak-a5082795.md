@@ -1,7 +1,7 @@
 ---
 title: "Tyler Cyronak"
 description: "Tyler Cyronak, Georgia Southern University, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 230 by activity, 38 by citations). 111 publications, h-index 29, 3,371 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/tyler-cyronak-a5082795/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 5, Enhanced Weathering 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Ocean CDR 5, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://openalex.org/W7168623015)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 98 more</small> | Enhanced Weathering | 5 |
-| 2026 | [Stability assessment of calcium carbonate dissolution as a marine carbon dioxide removal mechanism](https://openalex.org/W7165162684)<br><small>with Amanda B. Melendez-Perez, Kimberly Gilbert</small> | Ocean CDR | 0 |
+| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://doi.org/10.70212/cdrxiv.2026417.v1)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 98 more</small> | Enhanced Weathering | 5 |
+| 2026 | [Stability assessment of calcium carbonate dissolution as a marine carbon dioxide removal mechanism](https://doi.org/10.3389/fmars.2026.1796693)<br><small>with Amanda B. Melendez-Perez, Kimberly Gilbert</small> | Ocean CDR | 0 |
 | 2024 | [Effects of grain size and seawater salinity on magnesium hydroxide dissolution and secondary calcium carbonate precipitation kinetics: implications for ocean alkalinity enhancement](https://doi.org/10.5194/bg-21-3463-2024)<br><small>Biogeosciences · with [Charly A. Moras](/cdr-researcher-census/researchers/charly-a-moras-a5020057/), [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/), [Renaud Joannes‐Boyau](/cdr-researcher-census/researchers/renaud-joannesboyau-a5067586/), [Kai G. Schulz](/cdr-researcher-census/researchers/kai-g-schulz-a5091734/)</small> | Ocean CDR | 29 |
 | 2024 | [Carbon dioxide removal efficiency of iron and steel slag in seawater via ocean alkalinity enhancement](https://doi.org/10.3389/fclim.2024.1396487)<br><small>Frontiers in Climate · with [Charly A. Moras](/cdr-researcher-census/researchers/charly-a-moras-a5020057/), [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/), [Renaud Joannes‐Boyau](/cdr-researcher-census/researchers/renaud-joannesboyau-a5067586/), [Kai G. Schulz](/cdr-researcher-census/researchers/kai-g-schulz-a5091734/)</small> | Ocean CDR | 15 |
 | 2023 | [Field experiments in ocean alkalinity enhancement research](https://doi.org/10.5194/sp-2-oae2023-7-2023)<br><small>State of the Planet · with Rebecca Albright, [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/)</small> | Ocean CDR | 40 |

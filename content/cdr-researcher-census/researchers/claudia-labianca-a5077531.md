@@ -1,7 +1,7 @@
 ---
 title: "Claudia Labianca"
 description: "Claudia Labianca, The Hong Kong Polytechnic University, Hong Kong. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 378 by activity, 90 by citations). 38 publications, h-index 17, 1,363 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/claudia-labianca-a5077531/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: Biochar 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Application of biochar in cementitious materials: Life cycle assessment and costing](https://openalex.org/W7119555323)<br><small>with [Daniel C.W. Tsang](/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/), Francesco Todaro, Michele Notarnicola, [Xiaohong Zhu](/cdr-researcher-census/researchers/xiaohong-zhu-a5039299/)</small> | Biochar | 2 |
-| 2023 | [A holistic framework of biochar-augmented cementitious products and general applications: Technical, environmental, and economic evaluation](https://openalex.org/W4390202185)<br><small>with Carmen Ferrara, [Daniel C.W. Tsang](/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/), Giovanni De Feo, Shu‐Chien Hsu, [Xiaohong Zhu](/cdr-researcher-census/researchers/xiaohong-zhu-a5039299/), [Yuying Zhang](/cdr-researcher-census/researchers/yuying-zhang-a5100661/)</small> | Biochar | 47 |
+| 2026 | [Application of biochar in cementitious materials: Life cycle assessment and costing](https://doi.org/10.1016/b978-0-443-22037-1.00004-5)<br><small>with [Daniel C.W. Tsang](/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/), Francesco Todaro, Michele Notarnicola, [Xiaohong Zhu](/cdr-researcher-census/researchers/xiaohong-zhu-a5039299/)</small> | Biochar | 2 |
+| 2023 | [A holistic framework of biochar-augmented cementitious products and general applications: Technical, environmental, and economic evaluation](https://doi.org/10.1016/j.envres.2023.118026)<br><small>with Carmen Ferrara, [Daniel C.W. Tsang](/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/), Giovanni De Feo, Shu‐Chien Hsu, [Xiaohong Zhu](/cdr-researcher-census/researchers/xiaohong-zhu-a5039299/), [Yuying Zhang](/cdr-researcher-census/researchers/yuying-zhang-a5100661/)</small> | Biochar | 47 |
 | 2022 | [Life-cycle assessment of pyrolysis processes for sustainable production of biochar from agro-residues](https://doi.org/10.1016/j.biortech.2022.127601)<br><small>Bioresource Technology · with Xiefei Zhu, [Chunfei Wu](/cdr-researcher-census/researchers/chunfei-wu-a5032589/), [Mingjing He](/cdr-researcher-census/researchers/mingjing-he-a5068928/), [Siming You](/cdr-researcher-census/researchers/siming-you-a5083497/), Zejun Luo, [Daniel C.W. Tsang](/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/)</small> | Biochar | 290 |
 | 2022 | [Carbon-negative cement-bonded biochar particleboards](https://doi.org/10.1007/s42773-022-00185-8)<br><small>Biochar · with Liang Chen, [Chi Sun Poon](/cdr-researcher-census/researchers/chi-sun-poon-a5080970/), [Lei Wang](/cdr-researcher-census/researchers/lei-wang-a5100435/), [Shaoqin Ruan](/cdr-researcher-census/researchers/shaoqin-ruan-a5007188/), [Yong Sik Ok](/cdr-researcher-census/researchers/yong-sik-ok-a5053298/), [Yuying Zhang](/cdr-researcher-census/researchers/yuying-zhang-a5100661/) and 1 more</small> | Biochar | 66 |
 

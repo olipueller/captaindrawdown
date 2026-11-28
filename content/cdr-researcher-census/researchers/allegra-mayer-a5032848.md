@@ -1,7 +1,7 @@
 ---
 title: "Allegra Mayer"
 description: "Allegra Mayer, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 9 by activity, 229 by citations). 26 publications, h-index 7, 484 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/allegra-mayer-a5032848/"
 layout: "researcher"
 pathway: "Biochar"
@@ -45,16 +45,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 3, Biomass Burial 3, CDR in general 2, BECCS 2, DAC 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: CDR in general 2, Biochar 2, Biomass Burial 2, BECCS 1, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [The Value of Reversible Carbon Storage in a Zero-Emissions World](https://openalex.org/W7163809478)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Jerome Dumortier, [Zeke Hausfather](/cdr-researcher-census/researchers/zeke-hausfather-a5085329/), Eric Slessarev</small> | CDR in general | 2 |
+| 2026 | [The Value of Reversible Carbon Storage in a Zero-Emissions World](https://doi.org/10.1021/acs.est.6c00333)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Jerome Dumortier, [Zeke Hausfather](/cdr-researcher-census/researchers/zeke-hausfather-a5085329/), Eric Slessarev</small> | CDR in general | 3 |
 | 2026 | [A Comprehensive Greenhouse Gas Assessment of Biomass-Based Carbon Dioxide Removal and Storage](https://doi.org/10.2172/3021935)<br><small>with USDOE Assistant Secretary for Human Resources and Administration, USDOE National Nuclear Security Administration (NNSA)</small> | BECCS; Biochar; Biomass Burial | 1 |
-| 2026 | [A Comprehensive Greenhouse Gas Assessment of Biomass-Based Carbon Dioxide Removal and Storage](https://doi.org/10.2172/3017347)<br><small>with USDOE Assistant Secretary for Human Resources and Administration, USDOE National Nuclear Security Administration (NNSA)</small> | BECCS; Biochar; Biomass Burial | 0 |
 | 2026 | [The Value of ReversibleCarbon Storage in a Zero-EmissionsWorld](https://openalex.org/W7164179707)<br><small>with Jennifer Pett-Ridge (587607), Jerome Dumortier, [Zeke Hausfather](/cdr-researcher-census/researchers/zeke-hausfather-a5085329/), Eric Slessarev</small> | DAC | 0 |
-| 2025 | [Cost of cooling: The value of reversible carbon storage in a zero-emissions world](https://doi.org/10.70212/cdrxiv.2025348.v1)<br><small>preprint · with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Jerome Dumortier, [Zeke Hausfather](/cdr-researcher-census/researchers/zeke-hausfather-a5085329/), Eric Slessarev</small> | DAC | 3 |
-| 2025 | [Decision Tree for Variable Selection vs. Impact on Durability for Biomass and Biochar Burial Pathways (Slides)](https://openalex.org/W4413961898)<br><small>with Alvina Aui, [Anne E. Harman‐Ware](/cdr-researcher-census/researchers/anne-e-harmanware-a5017294/), Mengyao Yuan, USDOE National Nuclear Security Administration (NNSA), Wenqin Li</small> | Biochar; Biomass Burial | 0 |
+| 2025 | [Decision Tree for Variable Selection vs. Impact on Durability for Biomass and Biochar Burial Pathways (Slides)](https://doi.org/10.2172/2587134)<br><small>with Alvina Aui, [Anne E. Harman‐Ware](/cdr-researcher-census/researchers/anne-e-harmanware-a5017294/), Mengyao Yuan, USDOE National Nuclear Security Administration (NNSA), Wenqin Li</small> | Biochar; Biomass Burial | 0 |
 | 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, Alvin Aui and 74 more</small> | CDR in general | 75 |
 
 ---

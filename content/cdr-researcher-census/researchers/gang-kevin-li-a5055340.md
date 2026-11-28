@@ -1,7 +1,7 @@
 ---
 title: "Gang Kevin Li"
 description: "Gang Kevin Li, The University of Melbourne, Australia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 49 by activity, 293 by citations). 148 publications, h-index 36, 4,357 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/gang-kevin-li-a5055340/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,19 +44,17 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-11 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 10, Ocean CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: DAC 8, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Direct air capture technologies: innovations, integration, and pathways to scale](https://openalex.org/W7167506713)<br><small>with Chuhan Fu, Fu Rao, Na Geng, Tao Qi, Tingyu Zhu, Wenkang Deng and 8 more</small> | DAC | 5 |
-| 2026 | [A Comparative Review of Biological, Electrochemical, and Membrane-Based Methods for Direct Ocean Carbon Capture](https://openalex.org/W7157239568)<br><small>with Zi Wang, Hang Cao, Jiayu Zheng, Shupeng Li, Siyuan Guo, Ting Zhang and 1 more</small> | Ocean CDR | 1 |
-| 2026 | [Direct Air Capture Technologies: Innovations, Integration, and Pathways to Scale](https://openalex.org/W7164711330)<br><small>with Chuhan Fu, Na Geng, Rao Fu, Tao Qi, Tingyu Zhu, Wenkang Deng and 8 more</small> | DAC | 0 |
-| 2026 | [Promoting the regeneration of polyethylenimine‐impregnated sorbents through <i>in situ</i> vapor purge for direct air capture](https://openalex.org/W7201982584)<br><small>with [Yongqiang Wang](/cdr-researcher-census/researchers/yongqiang-wang-a5100339/), Guoping Hu, Paul A. Webley, Qiuran Yang</small> | DAC | 0 |
-| 2026 | [Metal–organic frameworks functionalization for direct air capture](https://openalex.org/W7222670462)<br><small>with 冯玉英, Adrian Chun Minh Loy, [Ali Zavabeti](/cdr-researcher-census/researchers/ali-zavabeti-a5014874/), Lei Dong</small> | DAC | 0 |
+| 2026 | [Direct air capture technologies: innovations, integration, and pathways to scale](https://doi.org/10.1039/d6cs00475j)<br><small>with Chuhan Fu, Fu Rao, Na Geng, Tao Qi, Tingyu Zhu, Wenkang Deng and 8 more</small> | DAC | 5 |
+| 2026 | [A Comparative Review of Biological, Electrochemical, and Membrane-Based Methods for Direct Ocean Carbon Capture](https://doi.org/10.3390/ma19091763)<br><small>with Zi Wang, Hang Cao, Jiayu Zheng, Shupeng Li, Siyuan Guo, Ting Zhang and 1 more</small> | Ocean CDR | 1 |
+| 2026 | [Promoting the regeneration of polyethylenimine‐impregnated sorbents through <i>in situ</i> vapor purge for direct air capture](https://doi.org/10.1002/aic.70571)<br><small>with [Yongqiang Wang](/cdr-researcher-census/researchers/yongqiang-wang-a5100339/), Guoping Hu, Paul A. Webley, Qiuran Yang</small> | DAC | 0 |
+| 2026 | [Metal–organic frameworks functionalization for direct air capture](https://doi.org/10.1017/cat.2026.10015)<br><small>with 冯玉英, Adrian Chun Minh Loy, [Ali Zavabeti](/cdr-researcher-census/researchers/ali-zavabeti-a5014874/), Lei Dong</small> | DAC | 0 |
 | 2025 | [Temperature-dependent kinetic analysis of direct air capture using a gravimetric approach in porous environments](https://doi.org/10.1007/s10450-025-00615-6)<br><small>Adsorption · with [Yongqiang Wang](/cdr-researcher-census/researchers/yongqiang-wang-a5100339/), Dan Zhao</small> | DAC | 17 |
-| 2025 | [Syngas production from the air](https://openalex.org/W4407902984)<br><small>with Hui Ding, Jining Guo, Longbing Qu, Paul A. Webley, [Yongqiang Wang](/cdr-researcher-census/researchers/yongqiang-wang-a5100339/)</small> | DAC | 9 |
-| 2025 | [Carbon‐Negative Ammonia Production from the Air](https://openalex.org/W4412809058)<br><small>with [Ali Zavabeti](/cdr-researcher-census/researchers/ali-zavabeti-a5014874/), Chao Wu, Dingqi Wang, Jefferson Zhe Liu, Jining Guo, Longbing Qu and 1 more</small> | DAC | 4 |
-| 2025 | [Carbon‐Negative Ammonia Production from the Air](https://openalex.org/W4412809286)<br><small>with [Ali Zavabeti](/cdr-researcher-census/researchers/ali-zavabeti-a5014874/), Chao Wu, Dingqi Wang, Jefferson Zhe Liu, Jining Guo, Longbing Qu and 1 more</small> | DAC | 3 |
+| 2025 | [Syngas production from the air](https://doi.org/10.1016/j.checat.2024.101254)<br><small>with Hui Ding, Jining Guo, Longbing Qu, Paul A. Webley, [Yongqiang Wang](/cdr-researcher-census/researchers/yongqiang-wang-a5100339/)</small> | DAC | 9 |
+| 2025 | [Carbon‐Negative Ammonia Production from the Air](https://doi.org/10.1002/anie.202423934)<br><small>with [Ali Zavabeti](/cdr-researcher-census/researchers/ali-zavabeti-a5014874/), Chao Wu, Dingqi Wang, Jefferson Zhe Liu, Jining Guo, Longbing Qu and 1 more</small> | DAC | 4 |
 | 2024 | [Distributed direct air capture of carbon dioxide by synergistic water harvesting](https://doi.org/10.1038/s41467-024-53961-4)<br><small>Nature Communications · with [Yongqiang Wang](/cdr-researcher-census/researchers/yongqiang-wang-a5100339/), Hui Ding, Longbing Qu, Paul A. Webley</small> | DAC | 85 |
 | 2024 | [The impact of co-adsorbed water on energy consumption and CO2 productivity in direct air capture systems](https://doi.org/10.1016/j.seppur.2024.129415)<br><small>Separation and Purification Technology · with [Yongqiang Wang](/cdr-researcher-census/researchers/yongqiang-wang-a5100339/)</small> | DAC | 45 |
 

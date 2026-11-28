@@ -1,7 +1,7 @@
 ---
 title: "Richard A. Feely"
 description: "Richard A. Feely, NOAA Pacific Marine Environmental Laboratory, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 96 by activity, 207 by citations). 667 publications, h-index 114, 73,655 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/richard-a-feely-a5019328/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,17 +44,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 7. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Ocean CDR 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Substantial Limitations of Ocean Alkalinity Enhancement in Mitigating the Negative Impacts of Ocean Acidification on Marine Calcifiers](http://hdl.handle.net/20.500.11850/791687)<br><small>Repository for Publications and Research Data (ETH Zurich) · with Hanna van de Mortel, Greg Pelletier, Jens Daniel Müller, Nina Bednaršek, Nicolas Gruber</small> | Ocean CDR | 0 |
 | 2025 | [Assessment framework to predict sensitivity of marine calcifiers to ocean alkalinity enhancement – identification of biological thresholds and importance of precautionary principle](https://doi.org/10.5194/bg-22-473-2025)<br><small>Biogeosciences · with Nina Bednaršek, Greg Pelletier, Hanna van de Mortel, Marisol García‐Reyes, [Andrew G. Dickson](/cdr-researcher-census/researchers/andrew-g-dickson-a5058554/)</small> | Ocean CDR | 45 |
 | 2025 | [Novel field trial for ocean alkalinity enhancement using electrochemically derived aqueous alkalinity](https://doi.org/10.3389/fenve.2025.1641277)<br><small>Frontiers in Environmental Engineering · with Allison M. Savoie, [Brendan R. Carter](/cdr-researcher-census/researchers/brendan-r-carter-a5008670/), Carolina Torres Sanchez, [Chinmayee V. Subban](/cdr-researcher-census/researchers/chinmayee-v-subban-a5062579/), Dave Hegeman, J.C. Loretz and 9 more</small> | Ocean CDR | 17 |
 | 2025 | [Perspectives on Marine Carbon Dioxide Removal from the Global Ocean Acidification Observing Network](https://doi.org/10.5670/oceanog.2025.e308)<br><small>Oceanography · with [Helen S. Findlay](/cdr-researcher-census/researchers/helen-s-findlay-a5034359/), Andrij Z. Horodysky, Anwesha Ghosh, Bryce Van Dam, Elise F. Keister, [Elizabeth B. Jewett](/cdr-researcher-census/researchers/elizabeth-b-jewett-a5060285/) and 16 more</small> | Ocean CDR | 9 |
 | 2025 | [Substantial Limitations of Ocean Alkalinity Enhancement in Mitigating the Negative Impacts of Ocean Acidification on Marine Calcifiers](https://doi.org/10.1021/acs.est.5c09298)<br><small>Environmental Science & Technology · with Hanna van de Mortel, Greg Pelletier, Jens Daniel Müller, Nina Bednaršek, Nicolas Gruber</small> | Ocean CDR | 9 |
 | 2024 | [Mixing and dilution controls on marine CO<sub>2</sub> removal using alkalinity enhancement](https://doi.org/10.1088/1748-9326/ad7521)<br><small>Environmental Research Letters · with Tarang Khangaonkar, [Brendan R. Carter](/cdr-researcher-census/researchers/brendan-r-carter-a5008670/), Carolina Torres Sanchez, [Chinmayee V. Subban](/cdr-researcher-census/researchers/chinmayee-v-subban-a5062579/), Krti Tallam, Lakshitha Premathilake and 8 more</small> | Ocean CDR | 25 |
-| 2024 | [Unifying framework for assessing sensitivity for marine calcifiers to ocean alkalinity enhancement identifies winners, losers and biological thresholds – importance of caution with precautionary principle](https://doi.org/10.5194/egusphere-2024-947)<br><small>preprint · with Nina Bednaršek, Greg Pelletier, Hanna van de Mortel, Marisol García‐Reyes, [Andrew G. Dickson](/cdr-researcher-census/researchers/andrew-g-dickson-a5058554/)</small> | Ocean CDR | 2 |
 
 ---
 

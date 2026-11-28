@@ -1,7 +1,7 @@
 ---
 title: "Mathilde Fajardy"
 description: "Mathilde Fajardy, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 131 by activity, 5 by citations; Europe rank 89 by activity, 4 by citations). 37 publications, h-index 18, 1,883 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/mathilde-fajardy-a5027334/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,14 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 6, DAC 1, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: BECCS 5, DAC 1, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2023 | [Assessing the impact of carbon dioxide removal on the power system](https://doi.org/10.1016/j.isci.2023.106303)<br><small>iScience · with Augustin Prado, [Solène Chiquier](/cdr-researcher-census/researchers/solene-chiquier-a5024511/), [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/)</small> | BECCS; DAC | 8 |
 | 2022 | [CO<sub>2</sub> removal and 1.5 °C: what, when, where, and how?](https://doi.org/10.1039/d2ya00108j)<br><small>Energy Advances · with [Solène Chiquier](/cdr-researcher-census/researchers/solene-chiquier-a5024511/), [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/)</small> | CDR in general | 32 |
 | 2022 | [Bioenergy with Carbon Capture and Storage (BECCS)](https://doi.org/10.1039/9781839165245-00080) | BECCS | 8 |
-| 2022 | [CO2 removal and 1.5°C: what, when, where, and how?](http://arxiv.org/abs/2204.04029)<br><small>arXiv (Cornell University) (preprint) · with [Solène Chiquier](/cdr-researcher-census/researchers/solene-chiquier-a5024511/), [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/)</small> | BECCS | 0 |
 | 2021 | [The economics of bioenergy with carbon capture and storage (BECCS) deployment in a 1.5 °C or 2 °C world](https://doi.org/10.1016/j.gloenvcha.2021.102262)<br><small>Global Environmental Change · with [Angelo Gurgel](/cdr-researcher-census/researchers/angelo-gurgel-a5086031/), [Howard J. Herzog](/cdr-researcher-census/researchers/howard-j-herzog-a5108415/), [Jennifer Morris](/cdr-researcher-census/researchers/jennifer-morris-a5077783/), [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/), [Sergey Paltsev](/cdr-researcher-census/researchers/sergey-paltsev-a5010348/)</small> | BECCS | 429 |
 | 2021 | [Delivering carbon negative electricity, heat and hydrogen with BECCS – Comparing the options](https://doi.org/10.1016/j.ijhydene.2021.02.042)<br><small>International Journal of Hydrogen Energy · with [Mai Bui](/cdr-researcher-census/researchers/mai-bui-a5089539/), Di Zhang, [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/)</small> | BECCS | 68 |
 | 2021 | [Life cycle optimization of BECCS supply chains in the European Union](https://doi.org/10.1016/j.apenergy.2021.117252)<br><small>Applied Energy · with Valentina Negri, Carlos Pozo, [David Reiner](/cdr-researcher-census/researchers/david-reiner-a5085217/), [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/), [Ángel Galán‐Martín](/cdr-researcher-census/researchers/angel-galanmartin-a5067787/), [Gonzalo Guillén‐Gosálbez](/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/)</small> | BECCS | 52 |

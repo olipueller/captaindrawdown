@@ -1,7 +1,7 @@
 ---
 title: "Guido Raos"
 description: "Guido Raos, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 46 by activity, 604 by citations; Europe rank 23 by activity, 217 by citations). 160 publications, h-index 33, 4,207 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/guido-raos-a5052105/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,18 +44,17 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 8. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Ocean CDR 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Regional seawater-chemistry controls on ocean alkalinity enhancement efficiency: Carbonate precipitation risk under pH-equilibrated OAE](https://openalex.org/W7172438291)<br><small>preprint · with Samira Jamali Alamooti, [Piero Macchi](/cdr-researcher-census/researchers/piero-macchi-a5015826/)</small> | Ocean CDR | 0 |
+| 2026 | [Regional seawater-chemistry controls on ocean alkalinity enhancement efficiency: Carbonate precipitation risk under pH-equilibrated OAE](https://doi.org/10.1016/j.marpolbul.2026.120513)<br><small>preprint · with Samira Jamali Alamooti, [Piero Macchi](/cdr-researcher-census/researchers/piero-macchi-a5015826/)</small> | Ocean CDR | 0 |
 | 2026 | [Chemical stability of bicarbonate-enriched solution in seawater for ocean-based carbon dioxide storage: A mesocosm study](https://openalex.org/W7213988677)<br><small>with Samira Jamali Alamooti, Federico Comazzi, [Piero Macchi](/cdr-researcher-census/researchers/piero-macchi-a5015826/)</small> | Ocean CDR | 0 |
-| 2026 | [Bipolar Membrane Electrodialysis for Ocean Alkalinity Enhancement: Configuration feasibility and CO2 injection pathways](https://openalex.org/W7213994232)<br><small>with Vojtěch Konderla, [Piero Macchi](/cdr-researcher-census/researchers/piero-macchi-a5015826/), Samira Jamali Alamooti, David A. Vermaas</small> | Ocean CDR | 0 |
-| 2026 | [Response of the Carbonate System to Ocean Alkalinity Enhancement: A Mesocosm-Scale Experiment](https://openalex.org/W7214425406)<br><small>with [Selene Varliero](/cdr-researcher-census/researchers/selene-varliero-a5063753/), Chiara Santinelli, [Daniela Basso](/cdr-researcher-census/researchers/daniela-basso-a5026560/), Giovanni Checcucci, Iordanis Magiopoulos, Laura Borromeo and 4 more</small> | Ocean CDR | 0 |
-| 2026 | [Bipolar membrane electrodialysis for ocean alkalinity enhancement: configuration feasibility and CO2 injection pathways](https://openalex.org/W7223408412)<br><small>with Samira Jamali Alamooti, P. Macchi, [Piero Macchi](/cdr-researcher-census/researchers/piero-macchi-a5015826/), Vojtěch Konderla, David A. Vermaas</small> | Ocean CDR | 0 |
+| 2026 | [Response of the Carbonate System to Ocean Alkalinity Enhancement: A Mesocosm-Scale Experiment](https://doi.org/10.1021/acsestwater.6c00342)<br><small>with [Selene Varliero](/cdr-researcher-census/researchers/selene-varliero-a5063753/), Chiara Santinelli, [Daniela Basso](/cdr-researcher-census/researchers/daniela-basso-a5026560/), Giovanni Checcucci, Iordanis Magiopoulos, Laura Borromeo and 4 more</small> | Ocean CDR | 0 |
+| 2026 | [Bipolar membrane electrodialysis for ocean alkalinity enhancement: configuration feasibility and CO2 injection pathways](https://doi.org/10.1016/j.cej.2026.183439)<br><small>with Samira Jamali Alamooti, P. Macchi, [Piero Macchi](/cdr-researcher-census/researchers/piero-macchi-a5015826/), Vojtěch Konderla, David A. Vermaas</small> | Ocean CDR | 0 |
 | 2025 | [The response of phytoplankton to pH-equilibrated ocean alkalinization: A mesocosm experiment with harbour waters](https://doi.org/10.1016/j.marpolbul.2025.118787)<br><small>Marine Pollution Bulletin · with [Sara Groppelli](/cdr-researcher-census/researchers/sara-groppelli-a5094110/), [Arianna Azzellino](/cdr-researcher-census/researchers/arianna-azzellino-a5025068/), Davide Calvi, Eleonora Barbaccia, Federico Comazzi, [Piero Macchi](/cdr-researcher-census/researchers/piero-macchi-a5015826/) and 3 more</small> | Ocean CDR | 11 |
 | 2025 | [The effect of ocean alkalinity enhancement on zooplankton standing stock and community composition in the Eastern Mediterranean Sea: a mesocosm study](https://doi.org/10.1016/j.marenvres.2025.107489)<br><small>Marine Environmental Research · with Ariadna C. Nocera, [Arianna Azzellino](/cdr-researcher-census/researchers/arianna-azzellino-a5025068/), Christos Chantzaras, Claudia Traboni, [Daniela Basso](/cdr-researcher-census/researchers/daniela-basso-a5026560/), Filomena Romano and 6 more</small> | Ocean CDR | 6 |
-| 2024 | [Chemical Aspect of Ocean Liming for CO<sub>2</sub> Removal: Dissolution Kinetics of Calcium Hydroxide in Seawater](https://openalex.org/W4396916329)<br><small>with [Selene Varliero](/cdr-researcher-census/researchers/selene-varliero-a5063753/), Annamaria Buono, [Stefano Caserini](/cdr-researcher-census/researchers/stefano-caserini-a5070147/), [Piero Macchi](/cdr-researcher-census/researchers/piero-macchi-a5015826/)</small> | Ocean CDR | 19 |
+| 2024 | [Chemical Aspect of Ocean Liming for CO<sub>2</sub> Removal: Dissolution Kinetics of Calcium Hydroxide in Seawater](https://doi.org/10.1021/acsengineeringau.4c00008)<br><small>with [Selene Varliero](/cdr-researcher-census/researchers/selene-varliero-a5063753/), Annamaria Buono, [Stefano Caserini](/cdr-researcher-census/researchers/stefano-caserini-a5070147/), [Piero Macchi](/cdr-researcher-census/researchers/piero-macchi-a5015826/)</small> | Ocean CDR | 19 |
 
 ---
 

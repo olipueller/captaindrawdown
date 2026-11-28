@@ -1,7 +1,7 @@
 ---
 title: "Zeynep Clulow"
 description: "Zeynep Clulow, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 1562 by activity, 24 by citations; Europe rank 337 by activity, 7 by citations). 17 publications, h-index 6, 942 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/zeynep-clulow-a5091372/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,14 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 3, BECCS 1, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: DAC 2, BECCS 1, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2024 | [Expert insights into future trajectories: assessing cost reductions and scalability of carbon dioxide removal technologies](https://doi.org/10.3389/fclim.2024.1331901)<br><small>Frontiers in Climate · with Manon Abegg, Lucrezia Nava, [David Reiner](/cdr-researcher-census/researchers/david-reiner-a5085217/)</small> | BECCS; DAC | 36 |
 | 2022 | [Direct air capture: process technology, techno-economic and socio-political challenges](https://doi.org/10.1039/d1ee03523a)<br><small>Energy & Environmental Science · with [María Erans](/cdr-researcher-census/researchers/maria-erans-a5025793/), [David Reiner](/cdr-researcher-census/researchers/david-reiner-a5085217/), [Dawid P. Hanak](/cdr-researcher-census/researchers/dawid-p-hanak-a5070456/), [Eloy S. Sanz-Pérez](/cdr-researcher-census/researchers/eloy-s-sanz-perez-a5015931/), [Greg A. Mutch](/cdr-researcher-census/researchers/greg-a-mutch-a5016518/)</small> | DAC | 774 |
 | 2022 | [Political and Socio-economic Challenges of Greenhouse Gas Removal Technologies](https://doi.org/10.1039/9781839165245-00390)<br><small>with [David Reiner](/cdr-researcher-census/researchers/david-reiner-a5085217/)</small> | CDR in general | 4 |
-| 2022 | [Direct air capture: process technology, techno-economic and socio-political challenges](https://openalex.org/W7221684669)<br><small>with M Erans, DM Reiner, DP Hanak, ES Sanz-Perez, Z Clulow, [Greg A. Mutch](/cdr-researcher-census/researchers/greg-a-mutch-a5016518/)</small> | DAC | 4 |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Hamish R. Mackey"
 description: "Hamish R. Mackey, University of Canterbury, New Zealand. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 2356 by activity, 23 by citations). 190 publications, h-index 52, 9,582 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/hamish-r-mackey-a5032149/"
 layout: "researcher"
 pathway: "Biochar"
@@ -45,13 +45,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 2, BECCS 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Biochar 2, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2023 | [Assessing plastic and biomass-based biochar's potential for carbon sequestration: an energy-water-environment approach](https://doi.org/10.3389/frsus.2023.1200094)<br><small>Frontiers in Sustainability · with Aisha Al-Rumaihi, [Gordon McKay](/cdr-researcher-census/researchers/gordon-mckay-a5022819/), Mohammad Alherbawi, Prakash Parthasarathy, [Tareq Al‐Ansari](/cdr-researcher-census/researchers/tareq-alansari-a5086098/)</small> | Biochar | 22 |
 | 2021 | [A comprehensive review of biomass based thermochemical conversion technologies integrated with CO2 capture and utilisation within BECCS networks](https://doi.org/10.1016/j.resconrec.2021.105734)<br><small>Resources Conservation and Recycling · with [Muhammad Shahbaz](/cdr-researcher-census/researchers/muhammad-shahbaz-a5015276/), [Ahmed AlNouss](/cdr-researcher-census/researchers/ahmed-alnouss-a5082948/), [Gordon McKay](/cdr-researcher-census/researchers/gordon-mckay-a5022819/), [Ikhlas Ghiat](/cdr-researcher-census/researchers/ikhlas-ghiat-a5037973/), [Samar Elkhalifa](/cdr-researcher-census/researchers/samar-elkhalifa-a5009498/), [Tareq Al‐Ansari](/cdr-researcher-census/researchers/tareq-alansari-a5086098/)</small> | BECCS | 338 |
-| 2021 | [Biochar: a sustainable approach for water stress and plant growth](https://doi.org/10.1504/ijgw.2021.119010)<br><small>International Journal of Global Warming · with Snigdhendubala Pradhan, [Tareq Al‐Ansari](/cdr-researcher-census/researchers/tareq-alansari-a5086098/), [Gordon McKay](/cdr-researcher-census/researchers/gordon-mckay-a5022819/)</small> | Biochar | 6 |
+| 2021 | [Biochar: a sustainable approach for water stress and plant growth](https://doi.org/10.1504/ijgw.2021.119010)<br><small>with [Gordon McKay](/cdr-researcher-census/researchers/gordon-mckay-a5022819/), Snigdhendubala Pradhan, [Tareq Al‐Ansari](/cdr-researcher-census/researchers/tareq-alansari-a5086098/)</small> | Biochar | 9 |
 
 ---
 

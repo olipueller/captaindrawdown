@@ -1,7 +1,7 @@
 ---
 title: "Mingjing He"
 description: "Mingjing He, Hong Kong Polytechnic University, Hong Kong. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 1223 by activity, 64 by citations). 35 publications, h-index 23, 5,231 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/mingjing-he-a5068928/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Biochar 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2024 | [Unlocking the solution-phase molecular transformation of biochar during intensive rainfall events: Implications for the long-term carbon cycle under climate change](https://openalex.org/W4403278712)<br><small>with [Daniel C.W. Tsang](/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/), Daniel S. Alessi, Yuqing Sun, Zibo Xu</small> | Biochar | 5 |
+| 2024 | [Unlocking the solution-phase molecular transformation of biochar during intensive rainfall events: Implications for the long-term carbon cycle under climate change](https://doi.org/10.1016/j.scitotenv.2024.176708)<br><small>with [Daniel C.W. Tsang](/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/), Daniel S. Alessi, Yuqing Sun, Zibo Xu</small> | Biochar | 5 |
 | 2022 | [Life-cycle assessment of pyrolysis processes for sustainable production of biochar from agro-residues](https://doi.org/10.1016/j.biortech.2022.127601)<br><small>Bioresource Technology · with Xiefei Zhu, [Chunfei Wu](/cdr-researcher-census/researchers/chunfei-wu-a5032589/), [Claudia Labianca](/cdr-researcher-census/researchers/claudia-labianca-a5077531/), [Siming You](/cdr-researcher-census/researchers/siming-you-a5083497/), Zejun Luo, [Daniel C.W. Tsang](/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/)</small> | Biochar | 290 |
 | 2021 | [Impacts of different activation processes on the carbon stability of biochar for oxidation resistance](https://doi.org/10.1016/j.biortech.2021.125555)<br><small>Bioresource Technology · with Zibo Xu, [Xiaoyun Xu](/cdr-researcher-census/researchers/xiaoyun-xu-a5067165/), [Xinde Cao](/cdr-researcher-census/researchers/xinde-cao-a5010856/), [Daniel C.W. Tsang](/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/)</small> | Biochar | 179 |
 

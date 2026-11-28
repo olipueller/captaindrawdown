@@ -1,7 +1,7 @@
 ---
 title: "Kate Dooley"
 description: "Kate Dooley, The University of Melbourne, Australia. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 66 by activity, 36 by citations). 66 publications, h-index 20, 1,820 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/kate-dooley-a5035650/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,16 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 7. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: CDR in general 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Beyond ‘doing both’—framing carbon removal carefully](https://doi.org/10.3389/fclim.2026.1744296)<br><small>Frontiers in Climate · with [Nils Markusson](/cdr-researcher-census/researchers/nils-markusson-a5004419/), [Juanita von Rothkirch](/cdr-researcher-census/researchers/juanita-von-rothkirch-a5030232/)</small> | CDR in general | 5 |
-| 2026 | [Beyond ‘doing both’ : framing carbon removal carefully](https://openalex.org/W7119559846)<br><small>Lancaster EPrints (Lancaster University) · with [Nils Markusson](/cdr-researcher-census/researchers/nils-markusson-a5004419/), Olaf Corry, [Juanita von Rothkirch](/cdr-researcher-census/researchers/juanita-von-rothkirch-a5030232/)</small> | CDR in general | 0 |
-| 2026 | [Beyond 'doing both'-framing carbon removal carefully](http://hdl.handle.net/20.500.11850/796196)<br><small>Repository for Publications and Research Data (ETH Zurich) · with [Nils Markusson](/cdr-researcher-census/researchers/nils-markusson-a5004419/), [Juanita von Rothkirch](/cdr-researcher-census/researchers/juanita-von-rothkirch-a5030232/)</small> | CDR in general | 0 |
 | 2024 | [Over-reliance on land for carbon dioxide removal in net-zero climate pledges](https://doi.org/10.1038/s41467-024-53466-0)<br><small>Nature Communications · with [Jens Friis Lund](/cdr-researcher-census/researchers/jens-friis-lund-a5005629/), Kirstine Lund Christiansen, [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/), Angela Self</small> | CDR in general | 77 |
 | 2024 | [Understanding land-based carbon dioxide removal in the context of the Rio Conventions](https://doi.org/10.1016/j.oneear.2024.08.009)<br><small>One Earth · with Setu Pelz, Alexander Norton</small> | CDR in general | 22 |
-| 2021 | [Undoing Equivalence: Rethinking Carbon Accounting for Just Carbon Removal](https://openalex.org/W3143692441)<br><small>with [Jens Friis Lund](/cdr-researcher-census/researchers/jens-friis-lund-a5005629/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/)</small> | CDR in general | 170 |
+| 2021 | [Undoing Equivalence: Rethinking Carbon Accounting for Just Carbon Removal](https://doi.org/10.3389/fclim.2021.664130)<br><small>with [Jens Friis Lund](/cdr-researcher-census/researchers/jens-friis-lund-a5005629/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/)</small> | CDR in general | 170 |
 | 2021 | [Climate policy decision making in contexts of deep uncertainty - from optimisation to robustness](https://doi.org/10.1016/j.envsci.2021.03.002)<br><small>Environmental Science & Policy · with [Mark Workman](/cdr-researcher-census/researchers/mark-workman-a5041613/), Geoff Darch, Guy Lomax, James Maltby, [Hector Pollitt](/cdr-researcher-census/researchers/hector-pollitt-a5034117/)</small> | CDR in general | 71 |
 
 ---

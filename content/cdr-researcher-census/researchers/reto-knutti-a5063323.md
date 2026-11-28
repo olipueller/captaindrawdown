@@ -1,7 +1,7 @@
 ---
 title: "Reto Knutti"
 description: "Reto Knutti, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 284 by activity, 61 by citations; Europe rank 174 by activity, 41 by citations). 634 publications, h-index 105, 72,157 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/reto-knutti-a5063323/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 3, DAC 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: CDR in general 3, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Anchoring overshoot in reality](https://openalex.org/W7203742177)<br><small>with K. Weber, Cyril Brunner, [Juanita von Rothkirch](/cdr-researcher-census/researchers/juanita-von-rothkirch-a5030232/)</small> | CDR in general | 0 |
-| 2026 | [Cost effectiveness of synthetic fuel and CO2 removal for net-zero aviation](https://openalex.org/W7221513290)<br><small>with [Katrin Sievert](/cdr-researcher-census/researchers/katrin-sievert-a5094051/), Cyril Brunner, [Nicoletta Brazzola](/cdr-researcher-census/researchers/nicoletta-brazzola-a5030128/), Tobias S. Schmidt, Yash Dubey, Bjarne Steffen</small> | DAC | 0 |
+| 2026 | [Anchoring overshoot in reality](https://doi.org/10.1088/1748-9326/ae9bd8)<br><small>with K. Weber, Cyril Brunner, [Juanita von Rothkirch](/cdr-researcher-census/researchers/juanita-von-rothkirch-a5030232/)</small> | CDR in general | 0 |
+| 2026 | [Cost effectiveness of synthetic fuel and CO2 removal for net-zero aviation](https://doi.org/10.1016/j.joule.2026.102707)<br><small>with [Katrin Sievert](/cdr-researcher-census/researchers/katrin-sievert-a5094051/), Cyril Brunner, [Nicoletta Brazzola](/cdr-researcher-census/researchers/nicoletta-brazzola-a5030128/), Tobias S. Schmidt, Yash Dubey, Bjarne Steffen</small> | DAC | 0 |
 | 2024 | [Geological Net Zero and the need for disaggregated accounting for carbon sinks](https://doi.org/10.1038/s41586-024-08326-8)<br><small>Nature · with [Myles Allen](/cdr-researcher-census/researchers/myles-allen-a5090929/), Andrew J. Weaver, [Bill Hare](/cdr-researcher-census/researchers/bill-hare-a5009552/), Chris Huntingford, [Chris Jones](/cdr-researcher-census/researchers/chris-jones-a5025928/), David J. Frame and 19 more</small> | CDR in general | 145 |
 | 2024 | [Durability of carbon dioxide removal is critical for Paris climate goals](https://doi.org/10.1038/s43247-024-01808-7)<br><small>Communications Earth & Environment · with Cyril Brunner, [Zeke Hausfather](/cdr-researcher-census/researchers/zeke-hausfather-a5085329/)</small> | CDR in general | 102 |
 

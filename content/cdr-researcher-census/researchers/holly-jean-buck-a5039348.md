@@ -1,7 +1,7 @@
 ---
 title: "Holly Jean Buck"
 description: "Holly Jean Buck, University at Buffalo, State University of New York, United States. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 140 by activity, 31 by citations). 77 publications, h-index 29, 2,640 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/holly-jean-buck-a5039348/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,15 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 6, Ocean CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: CDR in general 5, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Naturalness catalyzes public support for carbon dioxide removal and low-carbon energy technologies](https://openalex.org/W7169762364)<br><small>with Sarah Coffin, Amanda R. Carrico, Ezra M. Markowitz, Jonathon P. Schuldt, [Kaitlin T. Raimi](/cdr-researcher-census/researchers/kaitlin-t-raimi-a5008628/), Shahzeen Z. Attari and 4 more</small> | CDR in general | 2 |
-| 2024 | [Racial capitalism’s role in mitigation deterrence from carbon removal](https://openalex.org/W4401831737)<br><small>with [Nils Markusson](/cdr-researcher-census/researchers/nils-markusson-a5004419/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/)</small> | CDR in general | 10 |
-| 2023 | [Why residual emissions matter right now](https://doi.org/10.1038/s41558-022-01592-2)<br><small>Nature Climate Change · with [Jens Friis Lund](/cdr-researcher-census/researchers/jens-friis-lund-a5005629/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/), [Nils Markusson](/cdr-researcher-census/researchers/nils-markusson-a5004419/)</small> | CDR in general | 251 |
-| 2023 | [Countries’ long-term climate strategies fail to define residual emissions](https://openalex.org/W4323659883)<br><small>with [Jens Friis Lund](/cdr-researcher-census/researchers/jens-friis-lund-a5005629/), [Nils Markusson](/cdr-researcher-census/researchers/nils-markusson-a5004419/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/)</small> | CDR in general | 25 |
-| 2022 | [Why Residual Emissions Matter Right Now](https://doi.org/10.2139/ssrn.4069521)<br><small>SSRN Electronic Journal · with [Jens Friis Lund](/cdr-researcher-census/researchers/jens-friis-lund-a5005629/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/), [Nils Markusson](/cdr-researcher-census/researchers/nils-markusson-a5004419/)</small> | CDR in general | 11 |
+| 2026 | [Naturalness catalyzes public support for carbon dioxide removal and low-carbon energy technologies](https://doi.org/10.1038/s43247-026-03829-w)<br><small>with Sarah Coffin, Amanda R. Carrico, Ezra M. Markowitz, Jonathon P. Schuldt, [Kaitlin T. Raimi](/cdr-researcher-census/researchers/kaitlin-t-raimi-a5008628/), Shahzeen Z. Attari and 4 more</small> | CDR in general | 2 |
+| 2024 | [Racial capitalism’s role in mitigation deterrence from carbon removal](https://doi.org/10.1016/j.envsci.2024.103865)<br><small>with [Nils Markusson](/cdr-researcher-census/researchers/nils-markusson-a5004419/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/)</small> | CDR in general | 10 |
+| 2023 | [Countries’ long-term climate strategies fail to define residual emissions](https://doi.org/10.1038/s41558-023-01614-7)<br><small>with [Jens Friis Lund](/cdr-researcher-census/researchers/jens-friis-lund-a5005629/), [Nils Markusson](/cdr-researcher-census/researchers/nils-markusson-a5004419/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/)</small> | CDR in general | 25 |
+| 2022 | [Why residual emissions matter right now](https://doi.org/10.1038/s41558-022-01592-2)<br><small>Nature Climate Change · with [Jens Friis Lund](/cdr-researcher-census/researchers/jens-friis-lund-a5005629/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/), [Nils Markusson](/cdr-researcher-census/researchers/nils-markusson-a5004419/)</small> | CDR in general | 251 |
 | 2021 | [Navigating Potential Hype and Opportunity in Governing Marine Carbon Removal](https://doi.org/10.3389/fclim.2021.664456)<br><small>Frontiers in Climate · with [Miranda Boettcher](/cdr-researcher-census/researchers/miranda-boettcher-a5061263/), Duncan McLaren, Kerryn Brent, [Sean Low](/cdr-researcher-census/researchers/sean-low-a5005320/), [Nadine Mengis](/cdr-researcher-census/researchers/nadine-mengis-a5079879/)</small> | Ocean CDR | 84 |
 | 2021 | [Environmental and climate justice and technological carbon removal](https://doi.org/10.1016/j.tej.2021.107002)<br><small>The Electricity Journal · with Maya Batres, Deepika Nagabhushan, Ester Rekhelman, [Frances Wang](/cdr-researcher-census/researchers/frances-wang-a5008163/), Rachel Licker, Rudra Kapila and 2 more</small> | CDR in general | 72 |
 

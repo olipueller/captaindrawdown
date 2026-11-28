@@ -1,7 +1,7 @@
 ---
 title: "Tobias Bromm"
 description: "Tobias Bromm, Martin Luther University Halle-Wittenberg, Germany. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 87 by activity, 92 by citations; Europe rank 35 by activity, 28 by citations). 57 publications, h-index 11, 728 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/tobias-bromm-a5000925/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,12 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 6, Enhanced Weathering 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Biochar 5, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [The hydrogen puzzle in rock-enhanced biochar: Pyrogenic coating, mineral redox and pore accessibility](https://openalex.org/W7202294715)<br><small>with [Johannes Meyer zu Drewer](/cdr-researcher-census/researchers/johannes-meyer-zu-drewer-a5089195/), Amin Ghafarpour, Andreas Kappler, [Arka Rudra](/cdr-researcher-census/researchers/arka-rudra-a5091328/), [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/), Calogero Librici and 11 more</small> | Biochar; Enhanced Weathering | 0 |
-| 2026 | [The hydrogen puzzle in rock-enhanced biochar : pyrogenic coating, mineral redox and pore accessibility](https://openalex.org/W7206170808)<br><small>with [Johannes Meyer zu Drewer](/cdr-researcher-census/researchers/johannes-meyer-zu-drewer-a5089195/), [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/), (und viele weitere)</small> | Biochar; Enhanced Weathering | 0 |
+| 2026 | [The hydrogen puzzle in rock-enhanced biochar: Pyrogenic coating, mineral redox and pore accessibility](https://doi.org/10.1371/journal.pone.0355781)<br><small>with [Johannes Meyer zu Drewer](/cdr-researcher-census/researchers/johannes-meyer-zu-drewer-a5089195/), Amin Ghafarpour, Andreas Kappler, [Arka Rudra](/cdr-researcher-census/researchers/arka-rudra-a5091328/), [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/), Calogero Librici and 11 more</small> | Biochar; Enhanced Weathering | 0 |
 | 2025 | [Relevance of biochar metabolization—evidence from a long-term biochar field experiment](https://doi.org/10.3389/fsufs.2025.1578363)<br><small>Frontiers in Sustainable Food Systems · with [Arthur Groß](/cdr-researcher-census/researchers/arthur-gro-a5072098/), [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/), Marko Šolić, Snežana Maletić</small> | Biochar | 8 |
 | 2024 | [Long-term biochar and soil organic carbon stability – Evidence from field experiments in Germany](https://doi.org/10.1016/j.scitotenv.2024.176340)<br><small>The Science of The Total Environment · with [Arthur Groß](/cdr-researcher-census/researchers/arthur-gro-a5072098/), Daniel A. Fischer, Steven Polifka, [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/)</small> | Biochar | 121 |
 | 2021 | [Soil Organic Carbon Sequestration after Biochar Application: A Global Meta-Analysis](https://doi.org/10.3390/agronomy11122474)<br><small>Agronomy · with [Arthur Groß](/cdr-researcher-census/researchers/arthur-gro-a5072098/), [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/)</small> | Biochar | 249 |

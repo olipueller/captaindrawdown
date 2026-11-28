@@ -1,7 +1,7 @@
 ---
 title: "Syed Ali Ammar Taqvi"
 description: "Syed Ali Ammar Taqvi, NED University of Engineering and Technology, Pakistan. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 96 by activity, 777 by citations). 143 publications, h-index 36, 4,089 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/syed-ali-ammar-taqvi-a5054299/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,13 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: BECCS 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Advanced biorefinery integration in kraft pulp mills: BECCS pathways, commercial failure analysis, and the carbon price threshold for subsidy-free viability](https://openalex.org/W7212380391)<br><small>with [Bilal Kazmi](/cdr-researcher-census/researchers/bilal-kazmi-a5024008/), Hana Štverková, Salman Raza Naqvi, Dagmar Juchelková</small> | BECCS | 1 |
+| 2026 | [Advanced biorefinery integration in kraft pulp mills: BECCS pathways, commercial failure analysis, and the carbon price threshold for subsidy-free viability](https://doi.org/10.1016/j.rser.2026.117485)<br><small>with [Bilal Kazmi](/cdr-researcher-census/researchers/bilal-kazmi-a5024008/), Hana Štverková, Salman Raza Naqvi, Dagmar Juchelková</small> | BECCS | 1 |
 | 2025 | [Carbon-negative process Integration: Techno-economic framework for biomass-blend bio-energy carbon capture and storage polygeneration with high-value co-product streams](https://doi.org/10.1016/j.biombioe.2025.108145)<br><small>Biomass and Bioenergy · with Syed Muhammad Mustafa Rizvi, [Bilal Kazmi](/cdr-researcher-census/researchers/bilal-kazmi-a5024008/), Abdulaziz Alghamdi</small> | BECCS | 21 |
-| 2025 | [Carbon-Negative Process Integration: Techno-Economic Framework for Biomass-Blend Beccs Polygeneration with High-Value Co-Product Streams](https://doi.org/10.2139/ssrn.5252228)<br><small>SSRN Electronic Journal (preprint) · with Syed Muhammad Mustafa Rizvi, [Bilal Kazmi](/cdr-researcher-census/researchers/bilal-kazmi-a5024008/), Dr syed Ali ammar taqvi, Abdulaziz Alghamdi</small> | BECCS | 1 |
 
 ---
 

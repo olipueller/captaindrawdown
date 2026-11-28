@@ -1,7 +1,7 @@
 ---
 title: "Luke Plante"
 description: "Luke Plante, Cornell University, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 8 by activity, 438 by citations). 18 publications, h-index 6, 93 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/luke-plante-a5041316/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -44,14 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 5. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Mineralization 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Techno-economic Assessment for Bio-accelerated Weathering for Carbon Sequestration](https://openalex.org/W7155506193)<br><small>preprint · with Alia Almansoori, Brian K. Richards, [Buz Barstow](/cdr-researcher-census/researchers/buz-barstow-a5008906/), Enoch A. Nagelli, [Esteban Gazel](/cdr-researcher-census/researchers/esteban-gazel-a5038716/), Gretchen Vengerova and 6 more</small> | Mineralization | 0 |
-| 2026 | [Bioleaching of olivine and enstatite with formation of Mg-oxalate mediated by engineered Gluconobacter oxydans](https://openalex.org/W7172499065)<br><small>with [Jacob D. Klug](/cdr-researcher-census/researchers/jacob-d-klug-a5087611/), Alia Almansoori, [Buz Barstow](/cdr-researcher-census/researchers/buz-barstow-a5008906/), James L. Adair, Joseph J. Lee, Stephanie Murillo-Maikut and 1 more</small> | Mineralization | 0 |
-| 2026 | [BIO-ACCELERATED WEATHERING OF ULTRAMAFIC ROCKS FOR CARBON DIOXIDE CAPTURE AND STORAGE](https://openalex.org/W7204251773) | Mineralization | 0 |
-| 2025 | [Bio-accelerated weathering of ultramafic minerals with Gluconobacter oxydans](https://openalex.org/W4409981926)<br><small>with Brooke Pian, [Buz Barstow](/cdr-researcher-census/researchers/buz-barstow-a5008906/), [Esteban Gazel](/cdr-researcher-census/researchers/esteban-gazel-a5038716/), Greeshma Gadikota, [Jacob D. Klug](/cdr-researcher-census/researchers/jacob-d-klug-a5087611/), Matthew C. Reid and 2 more</small> | Mineralization | 15 |
+| 2026 | [Techno-economic Assessment for Bio-accelerated Weathering for Carbon Sequestration](https://doi.org/10.31224/6912)<br><small>preprint · with Alia Almansoori, Brian K. Richards, [Buz Barstow](/cdr-researcher-census/researchers/buz-barstow-a5008906/), Enoch A. Nagelli, [Esteban Gazel](/cdr-researcher-census/researchers/esteban-gazel-a5038716/), Gretchen Vengerova and 6 more</small> | Mineralization | 0 |
+| 2026 | [Bioleaching of olivine and enstatite with formation of Mg-oxalate mediated by engineered Gluconobacter oxydans](https://doi.org/10.1038/s41598-026-63817-0)<br><small>with [Jacob D. Klug](/cdr-researcher-census/researchers/jacob-d-klug-a5087611/), Alia Almansoori, [Buz Barstow](/cdr-researcher-census/researchers/buz-barstow-a5008906/), James L. Adair, Joseph J. Lee, Stephanie Murillo-Maikut and 1 more</small> | Mineralization | 0 |
+| 2026 | [BIO-ACCELERATED WEATHERING OF ULTRAMAFIC ROCKS FOR CARBON DIOXIDE CAPTURE AND STORAGE](https://doi.org/10.7298/2dye-xq61) | Mineralization | 0 |
+| 2025 | [Bio-accelerated weathering of ultramafic minerals with Gluconobacter oxydans](https://doi.org/10.1038/s41598-025-99655-9)<br><small>with Brooke Pian, [Buz Barstow](/cdr-researcher-census/researchers/buz-barstow-a5008906/), [Esteban Gazel](/cdr-researcher-census/researchers/esteban-gazel-a5038716/), Greeshma Gadikota, [Jacob D. Klug](/cdr-researcher-census/researchers/jacob-d-klug-a5087611/), Matthew C. Reid and 2 more</small> | Mineralization | 15 |
 | 2025 | [Cross-species comparison of ultramafic rock bio-accelerated weathering performance](https://doi.org/10.1038/s41598-025-14369-2)<br><small>Scientific Reports · with Adrian Hornby, [Esteban Gazel](/cdr-researcher-census/researchers/esteban-gazel-a5038716/), [Jacob D. Klug](/cdr-researcher-census/researchers/jacob-d-klug-a5087611/), James L. Adair, Lee Joseph, Matthew C. Reid and 2 more</small> | Mineralization | 7 |
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Jens Friis Lund"
 description: "Jens Friis Lund, University of Copenhagen, Denmark. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 208 by activity, 7 by citations; Europe rank 134 by activity, 6 by citations). 179 publications, h-index 38, 4,810 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/jens-friis-lund-a5005629/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,16 +44,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: CDR in general 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2024 | [Over-reliance on land for carbon dioxide removal in net-zero climate pledges](https://doi.org/10.1038/s41467-024-53466-0)<br><small>Nature Communications · with [Kate Dooley](/cdr-researcher-census/researchers/kate-dooley-a5035650/), Kirstine Lund Christiansen, [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/), Angela Self</small> | CDR in general | 77 |
-| 2023 | [Why residual emissions matter right now](https://doi.org/10.1038/s41558-022-01592-2)<br><small>Nature Climate Change · with [Holly Jean Buck](/cdr-researcher-census/researchers/holly-jean-buck-a5039348/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/), [Nils Markusson](/cdr-researcher-census/researchers/nils-markusson-a5004419/)</small> | CDR in general | 251 |
 | 2023 | [Is carbon removal delaying emission reductions?](https://doi.org/10.1002/wcc.826)<br><small>Wiley Interdisciplinary Reviews Climate Change · with [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/), Inge‐Merete Hougaard, [Nils Markusson](/cdr-researcher-census/researchers/nils-markusson-a5004419/)</small> | CDR in general | 161 |
-| 2023 | [Countries’ long-term climate strategies fail to define residual emissions](https://openalex.org/W4323659883)<br><small>with [Holly Jean Buck](/cdr-researcher-census/researchers/holly-jean-buck-a5039348/), [Nils Markusson](/cdr-researcher-census/researchers/nils-markusson-a5004419/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/)</small> | CDR in general | 25 |
-| 2022 | [Why Residual Emissions Matter Right Now](https://doi.org/10.2139/ssrn.4069521)<br><small>SSRN Electronic Journal · with [Holly Jean Buck](/cdr-researcher-census/researchers/holly-jean-buck-a5039348/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/), [Nils Markusson](/cdr-researcher-census/researchers/nils-markusson-a5004419/)</small> | CDR in general | 11 |
-| 2021 | [Undoing Equivalence: Rethinking Carbon Accounting for Just Carbon Removal](https://openalex.org/W3143692441)<br><small>with [Kate Dooley](/cdr-researcher-census/researchers/kate-dooley-a5035650/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/)</small> | CDR in general | 170 |
+| 2023 | [Countries’ long-term climate strategies fail to define residual emissions](https://doi.org/10.1038/s41558-023-01614-7)<br><small>with [Holly Jean Buck](/cdr-researcher-census/researchers/holly-jean-buck-a5039348/), [Nils Markusson](/cdr-researcher-census/researchers/nils-markusson-a5004419/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/)</small> | CDR in general | 25 |
+| 2022 | [Why residual emissions matter right now](https://doi.org/10.1038/s41558-022-01592-2)<br><small>Nature Climate Change · with [Holly Jean Buck](/cdr-researcher-census/researchers/holly-jean-buck-a5039348/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/), [Nils Markusson](/cdr-researcher-census/researchers/nils-markusson-a5004419/)</small> | CDR in general | 251 |
+| 2021 | [Undoing Equivalence: Rethinking Carbon Accounting for Just Carbon Removal](https://doi.org/10.3389/fclim.2021.664130)<br><small>with [Kate Dooley](/cdr-researcher-census/researchers/kate-dooley-a5035650/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/)</small> | CDR in general | 170 |
 
 ---
 

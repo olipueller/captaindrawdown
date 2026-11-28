@@ -1,7 +1,7 @@
 ---
 title: "Ben Groom"
 description: "Ben Groom, University of Exeter, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 88 by activity, 783 by citations). 160 publications, h-index 33, 4,286 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/ben-groom-a5005991/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,15 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 5. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: CDR in general 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [The Carbon at Risk measure to manage carbon removal risk and guide effective portfolio construction](https://openalex.org/W7223516485)<br><small>with Lee Bali, Delia Meth-Cohn, [Frank Venmans](/cdr-researcher-census/researchers/frank-venmans-a5029232/), Frederic Olbert, Gabrielle Walker, Oleksandr Kit and 2 more</small> | CDR in general | 0 |
+| 2026 | [The Carbon at Risk measure to manage carbon removal risk and guide effective portfolio construction](https://doi.org/10.1038/s41558-026-02785-9)<br><small>preprint · with Bali Lee, Delia Meth-Cohn, [Frank Venmans](/cdr-researcher-census/researchers/frank-venmans-a5029232/), Frederic Olbert, Gabrielle Walker, Nick Gogerty and 3 more</small> | CDR in general | 2 |
 | 2025 | [Temporary carbon dioxide removals to offset methane emissions](https://doi.org/10.1038/s41558-025-02487-8)<br><small>Nature Climate Change · with [Frank Venmans](/cdr-researcher-census/researchers/frank-venmans-a5029232/), [Wilfried Rickels](/cdr-researcher-census/researchers/wilfried-rickels-a5020112/)</small> | CDR in general | 12 |
-| 2025 | [The Social Value of Temporary Carbon Removals and Delayed Emissions](https://openalex.org/W4408228829)<br><small>with [Frank Venmans](/cdr-researcher-census/researchers/frank-venmans-a5029232/)</small> | CDR in general | 6 |
-| 2025 | [Reducing the large short-lived impact of methane emissions with temporary carbon removals](https://openalex.org/W4417031691)<br><small>with [Frank Venmans](/cdr-researcher-census/researchers/frank-venmans-a5029232/), [Wilfried Rickels](/cdr-researcher-census/researchers/wilfried-rickels-a5020112/)</small> | CDR in general | 0 |
-| 2024 | [The Social Value of Temporary Carbon Removals and Delayed Emissions](https://openalex.org/W4400871078)<br><small>with [Frank Venmans](/cdr-researcher-census/researchers/frank-venmans-a5029232/)</small> | CDR in general | 1 |
+| 2025 | [The Social Value of Temporary Carbon Removals and Delayed Emissions](https://doi.org/10.1086/733360)<br><small>with [Frank Venmans](/cdr-researcher-census/researchers/frank-venmans-a5029232/)</small> | CDR in general | 6 |
+| 2025 | [Reducing the large short-lived impact of methane emissions with temporary carbon removals](https://doi.org/10.1038/s41558-025-02511-x)<br><small>with [Frank Venmans](/cdr-researcher-census/researchers/frank-venmans-a5029232/), [Wilfried Rickels](/cdr-researcher-census/researchers/wilfried-rickels-a5020112/)</small> | CDR in general | 0 |
 
 ---
 

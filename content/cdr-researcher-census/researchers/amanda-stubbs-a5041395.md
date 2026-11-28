@@ -1,10 +1,10 @@
 ---
 title: "Amanda Stubbs"
 description: "Amanda Stubbs, University of Glasgow, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 7 by activity, 22 by citations; Europe rank 3 by activity, 10 by citations), Enhanced Weathering (worldwide rank 50 by activity, 115 by citations; Europe rank 31 by activity, 72 by citations). 40 publications, h-index 7, 290 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/amanda-stubbs-a5041395/"
 layout: "researcher"
-pathway: "Enhanced Weathering"
+pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
@@ -29,7 +29,7 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Institution</th><td>University of Glasgow</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
+  <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
   <tr><th>Top lists, Mineralization</th><td>worldwide: rank 7 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 22 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 3 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 10 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 50 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 115 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 31 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 72 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
   <tr><th>Career stage</th><td>Mid-career</td></tr>
@@ -45,16 +45,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-16 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 11, Mineralization 10, DAC 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+14 CDR-relevant works since 2021, by pathway: Mineralization 10, Enhanced Weathering 9, DAC 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [A Novel Soil Porewater Extraction Technique for Enhanced Rock Weathering Products: SATuration - Centrifugation](https://openalex.org/W7140332432)<br><small>with [Kirstine Skov](/cdr-researcher-census/researchers/kirstine-skov-a5042164/), Amy Frew, [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), Anežka Borčinová Radková, Callum Mitchell, Chieh-Jhen Chen and 24 more</small> | Enhanced Weathering | 0 |
-| 2026 | [A novel soil porewater extraction technique for enhanced rock weathering products: SATuration–Centrifugation](https://openalex.org/W7142993039)<br><small>with [Kirstine Skov](/cdr-researcher-census/researchers/kirstine-skov-a5042164/), Amy Frew, [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), Anežka Borčinová Radková, Callum Mitchell, Chieh-Jhen Chen and 24 more</small> | Enhanced Weathering | 0 |
+| 2026 | [A novel soil porewater extraction technique for enhanced rock weathering products: SATuration–Centrifugation](https://doi.org/10.1017/cat.2026.10011)<br><small>with [Kirstine Skov](/cdr-researcher-census/researchers/kirstine-skov-a5042164/), Amy Frew, [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), Anežka Borčinová Radková, Callum Mitchell, Chieh-Jhen Chen and 24 more</small> | Enhanced Weathering | 0 |
 | 2025 | [Quantifying potential carbon dioxide removal via enhanced weathering using porewater from a field trial in Scotland](https://doi.org/10.3389/fclim.2025.1606574)<br><small>Frontiers in Climate · with [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), Amy Frew, Anežka Borčinová Radková, C. Ainsworth Mitchell, Chieh‐Jhen Chen, [David A.C. Manning](/cdr-researcher-census/researchers/david-ac-manning-a5016005/) and 20 more</small> | Enhanced Weathering | 6 |
 | 2025 | [Optimizing the management of quarry fines for on-site carbon removal: Implications of grain size and mineralogy on CO2 mineralization](https://doi.org/10.1016/j.ijggc.2025.104344)<br><small>International journal of greenhouse gas control · with [Faisal W.K. Khudhur](/cdr-researcher-census/researchers/faisal-wk-khudhur-a5113985/), Iain Neill, [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), Linzi McDade, Mark Friel, [John MacDonald](/cdr-researcher-census/researchers/john-macdonald-a5040851/)</small> | Enhanced Weathering; Mineralization | 2 |
 | 2025 | [Cation Release Dynamics in Basalt-Amended Soils: Implications for Enhanced Rock Weathering](https://doi.org/10.22541/essoar.173939581.19736603/v1)<br><small>preprint · with Joey Betz, Anežka Borčinová Radková, Giulia Cazzagon, Jez Wardman, [Matthew Healey](/cdr-researcher-census/researchers/matthew-healey-a5016334/), T. Albahri and 3 more</small> | Enhanced Weathering | 1 |
-| 2025 | [Quantifying potential carbon dioxide removal via enhanced weathering using porewater from a field trial in Scotland](https://openalex.org/W7126147365)<br><small>Newcastle University ePrints (Newcastle Univesity) · with [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), Amy Frew, Anežka Borčinová Radková, Chen C-J, Giulia Cazzagon, Ifeoma Idam and 20 more</small> | Enhanced Weathering | 0 |
 | 2025 | [Investigating natural analogues for carbon dioxide removal in Scottish rock formations: insights for scaling CDR technologies](http://orcid.org/0000-0003-1283-2923>)<br><small>Enlighten: Theses (The University of Glasgow)</small> | Mineralization | 0 |
 | 2024 | [Weathering and cementation of historic kimberlite residues from South Africa: Implications for residue stabilization and CO2 sequestration](https://doi.org/10.1016/j.scitotenv.2024.177094)<br><small>The Science of The Total Environment · with Justin Lockhart, [Carlos Paulo](/cdr-researcher-census/researchers/carlos-paulo-a5077581/), [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), Matthew Steele‐MacInnis, [Nina Zeyen](/cdr-researcher-census/researchers/nina-zeyen-a5054079/), Robert J. Caldwell and 2 more</small> | Mineralization | 9 |
 | 2023 | [Impact of wet-dry cycles on enhanced rock weathering of brucite, wollastonite, serpentinite and kimberlite: Implications for carbon verification](https://doi.org/10.1016/j.chemgeo.2023.121674)<br><small>Chemical Geology · with [Baolin Wang](/cdr-researcher-census/researchers/baolin-wang-a5100648/), [Carlos Paulo](/cdr-researcher-census/researchers/carlos-paulo-a5077581/), Evelyn M. Mervine, [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), [Nina Zeyen](/cdr-researcher-census/researchers/nina-zeyen-a5054079/), [Sasha Wilson](/cdr-researcher-census/researchers/sasha-wilson-a5073578/) and 1 more</small> | Enhanced Weathering | 19 |

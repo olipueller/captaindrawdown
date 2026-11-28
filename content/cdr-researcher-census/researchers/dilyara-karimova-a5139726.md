@@ -1,7 +1,7 @@
 ---
 title: "Dilyara Karimova"
 description: "Dilyara Karimova. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 95 by activity, 6610 by citations). 3 publications, h-index n/a, 0 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/dilyara-karimova-a5139726/"
 layout: "researcher"
 pathway: "Biochar"
@@ -34,14 +34,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Biochar 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Methodology for Ensuring Data Reliability in Assessing the Stability of Carbon-Containing Mineral Composite Obtained via Hydropyrolysis Technology](https://openalex.org/W7166863796)<br><small>with Vladimir Kitaikin, Tufariello Maria</small> | Biochar | 0 |
-| 2026 | [Methodology for Ensuring Data Reliability in Assessing the Stability of Carbon-Containing Mineral Composite Obtained via Hydropyrolysis Technology](https://openalex.org/W7166866738)<br><small>with Vladimir Kitaikin, Tufariello Maria</small> | Biochar | 0 |
-| 2026 | [Results of the Assessment of Thermodynamically Stable Carbon Sequestration with Persistence of No Less Than 500 Years: Reasonable Assurance and Financial Risk Reduction](https://openalex.org/W7171298059)<br><small>with Vladimir Kitaykin</small> | Biochar | 0 |
-| 2026 | [Results of the Assessment of Thermodynamically Stable Carbon Sequestration with Persistence of No Less Than 500 Years: Reasonable Assurance and Financial Risk Reduction](https://openalex.org/W7171301704)<br><small>with Vladimir Kitaykin</small> | Biochar | 0 |
+| 2026 | [Methodology for Ensuring Data Reliability in Assessing the Stability of Carbon-Containing Mineral Composite Obtained via Hydropyrolysis Technology](https://doi.org/10.5281/zenodo.21103025)<br><small>with Vladimir Kitaikin, Tufariello Maria</small> | Biochar | 0 |
+| 2026 | [Results of the Assessment of Thermodynamically Stable Carbon Sequestration with Persistence of No Less Than 500 Years: Reasonable Assurance and Financial Risk Reduction](https://doi.org/10.5281/zenodo.21595931)<br><small>with Vladimir Kitaykin</small> | Biochar | 0 |
 
 ---
 

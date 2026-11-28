@@ -1,7 +1,7 @@
 ---
 title: "Sara Groppelli"
 description: "Sara Groppelli, University of Milano-Bicocca, Italy. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 85 by activity, 1174 by citations; Europe rank 46 by activity, 404 by citations). 13 publications, h-index 2, 20 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/sara-groppelli-a5094110/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -41,15 +41,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Ocean CDR 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Effects of pH-equilibrated ocean alkalinization on benthic calcifiers: a mesocosm study from the port of La Spezia (Italy)](https://doi.org/10.2139/ssrn.6331722)<br><small>SSRN Electronic Journal (preprint) · with Davide Calvi, [Arianna Azzellino](/cdr-researcher-census/researchers/arianna-azzellino-a5025068/), Federico Comazzi, P. Macchi, Samira Jamali Alamooti, [Daniela Basso](/cdr-researcher-census/researchers/daniela-basso-a5026560/)</small> | Ocean CDR | 0 |
-| 2026 | [Reviews and syntheses: Experimental evidence of phytoplankton responses to Ocean Alkalinity Enhancement](https://openalex.org/W7170085145)<br><small>preprint · with [Daniela Basso](/cdr-researcher-census/researchers/daniela-basso-a5026560/)</small> | Ocean CDR | 0 |
-| 2026 | [Effects of pH-equilibrated ocean alkalinization on macro-benthic calcifiers: A mesocosm study from the port of La Spezia (Italy)](https://openalex.org/W7203484947)<br><small>with Davide Calvi, [Arianna Azzellino](/cdr-researcher-census/researchers/arianna-azzellino-a5025068/), Federico Comazzi, [Piero Macchi](/cdr-researcher-census/researchers/piero-macchi-a5015826/), Samira Jamali Alamooti, [Daniela Basso](/cdr-researcher-census/researchers/daniela-basso-a5026560/)</small> | Ocean CDR | 0 |
+| 2026 | [Reviews and syntheses: Experimental evidence of phytoplankton responses to Ocean Alkalinity Enhancement](https://doi.org/10.5194/egusphere-2026-4055)<br><small>preprint · with [Daniela Basso](/cdr-researcher-census/researchers/daniela-basso-a5026560/)</small> | Ocean CDR | 0 |
+| 2026 | [Effects of pH-equilibrated ocean alkalinization on macro-benthic calcifiers: A mesocosm study from the port of La Spezia (Italy)](https://doi.org/10.1016/j.marpolbul.2026.120198)<br><small>with Davide Calvi, [Arianna Azzellino](/cdr-researcher-census/researchers/arianna-azzellino-a5025068/), Federico Comazzi, [Piero Macchi](/cdr-researcher-census/researchers/piero-macchi-a5015826/), Samira Jamali Alamooti, [Daniela Basso](/cdr-researcher-census/researchers/daniela-basso-a5026560/)</small> | Ocean CDR | 0 |
 | 2026 | [Impacts of ocean alkalinity enhancement on plankton community metabolism and structure during a mesocosm phytoplankton bloom in a coastal upwelling ecosystem](https://openalex.org/W7204015942)<br><small>with Pablo Serret, Carmen G. Castro, Davide Calvi, Estefania Paredes, Filomena Romano, Marcos Fontela and 3 more</small> | Ocean CDR | 0 |
-| 2026 | [Ocean alkalinity enhancement pelagic impact in the Northwest Iberian Upwelling System under nutrient limited conditions](https://openalex.org/W7216568578)<br><small>preprint · with Marcos Fontela, A. Velo, Belén Arbones, Blanca Marigómez, Blanca Marigómez-Roldán, Caio Cesar‐Ribeiro and 11 more</small> | Ocean CDR | 0 |
+| 2026 | [Ocean alkalinity enhancement pelagic impact in the Northwest Iberian Upwelling System under nutrient limited conditions](https://doi.org/10.5194/egusphere-2026-5658)<br><small>preprint · with Marcos Fontela, A. Velo, Belén Arbones, Blanca Marigómez, Blanca Marigómez-Roldán, Caio Cesar‐Ribeiro and 11 more</small> | Ocean CDR | 0 |
 | 2025 | [The response of phytoplankton to pH-equilibrated ocean alkalinization: A mesocosm experiment with harbour waters](https://doi.org/10.1016/j.marpolbul.2025.118787)<br><small>Marine Pollution Bulletin · with [Arianna Azzellino](/cdr-researcher-census/researchers/arianna-azzellino-a5025068/), Davide Calvi, Eleonora Barbaccia, Federico Comazzi, [Guido Raos](/cdr-researcher-census/researchers/guido-raos-a5052105/), [Piero Macchi](/cdr-researcher-census/researchers/piero-macchi-a5015826/) and 3 more</small> | Ocean CDR | 11 |
 
 ---

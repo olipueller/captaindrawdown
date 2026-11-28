@@ -1,7 +1,7 @@
 ---
 title: "Grazia Leonzio"
 description: "Grazia Leonzio, University of Cagliari, Italy. CDR Researcher Census top lists (2026-12): DAC (Europe rank 37 by activity, 45 by citations). 89 publications, h-index 29, 2,450 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/grazia-leonzio-a5023097/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 9. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: DAC 9. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Analysis of new strategies integrating bipolar membrane electrodialysis and absorption systems in DAC applications](https://doi.org/10.1016/j.ccst.2026.100579)<br><small>Carbon Capture Science & Technology · with [Lei Xing](/cdr-researcher-census/researchers/lei-xing-a5100452/), [Nilay Shah](/cdr-researcher-census/researchers/nilay-shah-a5078158/)</small> | DAC | 0 |
-| 2026 | [Analysis and comparison of technologies for the regeneration of a capture solution in DAC absorption systems](https://openalex.org/W7165399737)<br><small>with [Nilay Shah](/cdr-researcher-census/researchers/nilay-shah-a5078158/)</small> | DAC | 0 |
+| 2026 | [Analysis and comparison of technologies for the regeneration of a capture solution in DAC absorption systems](https://doi.org/10.69997/sct.164149)<br><small>with [Nilay Shah](/cdr-researcher-census/researchers/nilay-shah-a5078158/)</small> | DAC | 0 |
 | 2025 | [Sustainability analysis of electrochemical direct air capture technologies](https://doi.org/10.1039/d5su00227c)<br><small>RSC Sustainability · with [Nilay Shah](/cdr-researcher-census/researchers/nilay-shah-a5078158/)</small> | DAC | 6 |
 | 2025 | [A global sensitivity analysis for a bipolar membrane electrodialysis capturing carbon dioxide from the air](https://doi.org/10.69997/sct.160159)<br><small>Systems and Control Transactions · with Alexia Thill, [Nilay Shah](/cdr-researcher-census/researchers/nilay-shah-a5078158/)</small> | DAC | 2 |
 | 2022 | [A Comparative Study of Different Sorbents in the Context of Direct Air Capture (DAC): Evaluation of Key Performance Indicators and Comparisons](https://doi.org/10.3390/app12052618)<br><small>Applied Sciences · with [Paul S. Fennell](/cdr-researcher-census/researchers/paul-s-fennell-a5053737/), [Nilay Shah](/cdr-researcher-census/researchers/nilay-shah-a5078158/)</small> | DAC | 99 |

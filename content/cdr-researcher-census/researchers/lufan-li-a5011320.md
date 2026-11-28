@@ -1,7 +1,7 @@
 ---
 title: "Lufan Li"
 description: "Lufan Li, Zhongnan Hospital of Wuhan University, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1961 by activity, 75 by citations). 48 publications, h-index 17, 1,383 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/lufan-li-a5011320/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -41,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant works since 2021, by pathway: Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2021 | [Comparative life cycle assessment to maximize CO2 sequestration of steel slag products](https://openalex.org/W3171607053)<br><small>with [Shu-Yuan Pan](/cdr-researcher-census/researchers/shu-yuan-pan-a5073623/), [Tung‐Chai Ling](/cdr-researcher-census/researchers/tungchai-ling-a5043422/), [Yi Jiang](/cdr-researcher-census/researchers/yi-jiang-a5010788/)</small> | Mineralization | 108 |
+| 2021 | [Comparative life cycle assessment to maximize CO2 sequestration of steel slag products](https://doi.org/10.1016/j.conbuildmat.2021.123876)<br><small>with [Shu-Yuan Pan](/cdr-researcher-census/researchers/shu-yuan-pan-a5073623/), [Tung‐Chai Ling](/cdr-researcher-census/researchers/tungchai-ling-a5043422/), [Yi Jiang](/cdr-researcher-census/researchers/yi-jiang-a5010788/)</small> | Mineralization | 108 |
 
 ---
 

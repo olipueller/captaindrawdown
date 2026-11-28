@@ -1,7 +1,7 @@
 ---
 title: "Matthias Honegger"
 description: "Matthias Honegger, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 67 by activity, 19 by citations; Europe rank 46 by activity, 16 by citations). 82 publications, h-index 16, 1,121 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/matthias-honegger-a5079084/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-12 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 9, DAC 3, BECCS 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+12 CDR-relevant works since 2021, by pathway: CDR in general 9, DAC 3, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -59,7 +59,7 @@ robots: "index, follow"
 | 2022 | [The ABC of Governance Principles for Carbon Dioxide Removal Policy](https://doi.org/10.3389/fclim.2022.884163)<br><small>Frontiers in Climate · with Antonia Holland-Cunz, [Axel Michaelowa](/cdr-researcher-census/researchers/axel-michaelowa-a5033882/), Benno Pokorny, Christian Baatz, [Matthias Poralla](/cdr-researcher-census/researchers/matthias-poralla-a5077202/), Samuel Eberenz and 1 more</small> | CDR in general | 55 |
 | 2021 | [Who Is Paying for Carbon Dioxide Removal? Designing Policy Instruments for Mobilizing Negative Emissions Technologies](https://doi.org/10.3389/fclim.2021.672996)<br><small>Frontiers in Climate · with [Axel Michaelowa](/cdr-researcher-census/researchers/axel-michaelowa-a5033882/), [Matthias Poralla](/cdr-researcher-census/researchers/matthias-poralla-a5077202/), Hanna-Mari Ahonen</small> | CDR in general | 124 |
 | 2021 | [Is carbon dioxide removal ‘mitigation of climate change’?](https://doi.org/10.1111/reel.12401)<br><small>Review of European Comparative & International Environmental Law · with Wil Burns, [David R. Morrow](/cdr-researcher-census/researchers/david-r-morrow-a5090536/)</small> | CDR in general | 75 |
-| 2021 | [Sewage treatment for the skies: mobilising carbon dioxide removal through public policies and private financing](https://openalex.org/W3210700920)<br><small>Zurich Open Repository and Archive (University of Zurich) · with [Matthias Poralla](/cdr-researcher-census/researchers/matthias-poralla-a5077202/), [Axel Michaelowa](/cdr-researcher-census/researchers/axel-michaelowa-a5033882/), Hanna-Mari Ahonen, Anne‐Kathrin Weber</small> | CDR in general | 10 |
+| 2021 | [Sewage treatment for the skies: mobilising carbon dioxide removal through public policies and private financing](https://doi.org/10.5167/uzh-208161)<br><small>Zurich Open Repository and Archive (University of Zurich) · with [Matthias Poralla](/cdr-researcher-census/researchers/matthias-poralla-a5077202/), [Axel Michaelowa](/cdr-researcher-census/researchers/axel-michaelowa-a5033882/), Hanna-Mari Ahonen, Anne‐Kathrin Weber</small> | CDR in general | 10 |
 
 ---
 

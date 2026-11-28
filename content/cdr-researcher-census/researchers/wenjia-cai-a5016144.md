@@ -1,7 +1,7 @@
 ---
 title: "Wenjia Cai"
 description: "Wenjia Cai, Tsinghua University, China. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 263 by activity, 50 by citations). 254 publications, h-index 60, 25,417 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/wenjia-cai-a5016144/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 3, Biochar 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: BECCS 3, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Carbon dioxide removal potential of biochar with biomass supply from bioenergy crops in China](https://doi.org/10.1007/s42773-025-00564-x)<br><small>Biochar · with Mengjie Han, Chenyi Yuan, Dabo Guan, [Daniel S. Goll](/cdr-researcher-census/researchers/daniel-s-goll-a5063381/), Jianxiang Shen, Jiaxin Zhou and 12 more</small> | BECCS; Biochar | 2 |
-| 2022 | [Alternative Pathway to Phase Down Coal Power and Achieve Negative Emission in China](https://openalex.org/W4307966237)<br><small>with Binbin Qi, Bowen Cao, [Can Wang](/cdr-researcher-census/researchers/can-wang-a5100428/), Haoran Li, Jia Zhang, Jiang Bian and 14 more</small> | BECCS | 59 |
+| 2022 | [Alternative Pathway to Phase Down Coal Power and Achieve Negative Emission in China](https://doi.org/10.1021/acs.est.2c06004)<br><small>with Binbin Qi, Bowen Cao, [Can Wang](/cdr-researcher-census/researchers/can-wang-a5100428/), Haoran Li, Jia Zhang, Jiang Bian and 14 more</small> | BECCS | 59 |
 | 2021 | [Evaluating the use of BECCS and afforestation under China’s carbon-neutral target for 2060](https://doi.org/10.1016/j.apenergy.2021.117263)<br><small>Applied Energy · with [Yuwei Weng](/cdr-researcher-census/researchers/yuwei-weng-a5044770/), [Can Wang](/cdr-researcher-census/researchers/can-wang-a5100428/)</small> | BECCS | 193 |
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Médéric Grandjean"
 description: "Médéric Grandjean. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 96 by activity, 6611 by citations). 4 publications, h-index n/a, 0 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/mederic-grandjean-a5130005/"
 layout: "researcher"
 pathway: "Biochar"
@@ -34,14 +34,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Biochar 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [PCW Biochar System: Agricultural In-Situ Pyrolysis Combined with Multi-Strata Agroforestry for Large-Scale Carbon Sequestration and Soil Restoration](https://doi.org/10.5281/zenodo.19001161)<br><small>Zenodo (CERN European Organization for Nuclear Research)</small> | Biochar | 0 |
 | 2026 | [PCW Biochar System: Agricultural In-Situ Pyrolysis Combined with Multi-Strata Agroforestry for Large-Scale Carbon Sequestration and Soil Restoration](https://doi.org/10.5281/zenodo.19001162)<br><small>Zenodo (CERN European Organization for Nuclear Research)</small> | Biochar | 0 |
-| 2026 | [PCW Biochar System: Flame-Curtain Pyrolysis Windrow Biochar Production and Carbon Sequestration](https://doi.org/10.5281/zenodo.19023915)<br><small>Zenodo (CERN European Organization for Nuclear Research) (preprint)</small> | Biochar | 0 |
-| 2026 | [PCW Bioactive System V2: A Structured Flame-Curtain Pyrolysis Framework for Carbon Stabilization and Agroecological Soil Regeneration](https://openalex.org/W7138887994)<br><small>preprint</small> | Biochar | 0 |
+| 2026 | [PCW Biochar System: Flame-Curtain Pyrolysis Windrow Biochar Production and Carbon Sequestration](https://doi.org/10.5281/zenodo.19023916)<br><small>Zenodo (CERN European Organization for Nuclear Research) (preprint)</small> | Biochar | 0 |
+| 2026 | [PCW Bioactive System V2: A Structured Flame-Curtain Pyrolysis Framework for Carbon Stabilization and Agroecological Soil Regeneration](https://doi.org/10.5281/zenodo.19118731)<br><small>preprint</small> | Biochar | 0 |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Nicoletta Brazzola"
 description: "Nicoletta Brazzola, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 60 by activity, 708 by citations; Europe rank 21 by activity, 218 by citations). 31 publications, h-index 5, 225 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/nicoletta-brazzola-a5030128/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,20 +44,17 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-11 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 9, CDR in general 2, BECCS 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: DAC 6, CDR in general 2, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Short-term action is key for gigaton-scale Direct Air Capture by 2050](https://openalex.org/W7160696878)<br><small>with Tatjana Zurbriggen, Adrian Odenweller, Falko Ueckerdt, [Joeri Rogelj](/cdr-researcher-census/researchers/joeri-rogelj-a5017820/)</small> | DAC | 5 |
-| 2026 | [Short-term action is key for gigaton-scale Direct Air Capture by 2050](https://openalex.org/W7213522113)<br><small>with Tatjana Zurbriggen, Adrian Odenweller, Falko Ueckerdt, [Joeri Rogelj](/cdr-researcher-census/researchers/joeri-rogelj-a5017820/)</small> | DAC | 0 |
-| 2026 | [Cost effectiveness of synthetic fuel and CO2 removal for net-zero aviation](https://openalex.org/W7221513290)<br><small>with [Katrin Sievert](/cdr-researcher-census/researchers/katrin-sievert-a5094051/), Cyril Brunner, [Reto Knutti](/cdr-researcher-census/researchers/reto-knutti-a5063323/), Tobias S. Schmidt, Yash Dubey, Bjarne Steffen</small> | DAC | 0 |
-| 2026 | [Where to Site Direct Air Capture? Optimal Global Supply Chains from Capture to Storage](https://openalex.org/W7223898745)<br><small>preprint · with [Vittoria Bolongaro](/cdr-researcher-census/researchers/vittoria-bolongaro-a5092617/), Gian Kaufmann, [Tom Terlouw](/cdr-researcher-census/researchers/tom-terlouw-a5036170/), [Vincent Dufour‐Décieux](/cdr-researcher-census/researchers/vincent-dufourdecieux-a5012073/), [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/)</small> | DAC | 0 |
-| 2026 | [Die Integration der CO2-Entnahme in den Emissionshandel der EU](https://openalex.org/W7226023591)<br><small>with Leona Tenkhoff, Darius Sultani</small> | BECCS; DAC | 0 |
+| 2026 | [Short-term action is key for gigaton-scale Direct Air Capture by 2050](https://doi.org/10.1038/s41467-026-72691-3)<br><small>with Tatjana Zurbriggen, Adrian Odenweller, Falko Ueckerdt, [Joeri Rogelj](/cdr-researcher-census/researchers/joeri-rogelj-a5017820/)</small> | DAC | 5 |
+| 2026 | [Cost effectiveness of synthetic fuel and CO2 removal for net-zero aviation](https://doi.org/10.1016/j.joule.2026.102707)<br><small>with [Katrin Sievert](/cdr-researcher-census/researchers/katrin-sievert-a5094051/), Cyril Brunner, [Reto Knutti](/cdr-researcher-census/researchers/reto-knutti-a5063323/), Tobias S. Schmidt, Yash Dubey, Bjarne Steffen</small> | DAC | 0 |
+| 2026 | [Where to Site Direct Air Capture? Optimal Global Supply Chains from Capture to Storage](https://doi.org/10.26434/chemrxiv.15011130/v1)<br><small>preprint · with [Vittoria Bolongaro](/cdr-researcher-census/researchers/vittoria-bolongaro-a5092617/), Gian Kaufmann, [Tom Terlouw](/cdr-researcher-census/researchers/tom-terlouw-a5036170/), [Vincent Dufour‐Décieux](/cdr-researcher-census/researchers/vincent-dufourdecieux-a5012073/), [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/)</small> | DAC | 0 |
+| 2026 | [Die Integration der CO2-Entnahme in den Emissionshandel der EU](https://doi.org/10.18449/2026a56)<br><small>with Leona Tenkhoff, Darius Sultani</small> | BECCS; DAC | 0 |
 | 2025 | [The role of direct air capture in achieving climate-neutral aviation](https://doi.org/10.1038/s41467-024-55482-6)<br><small>Nature Communications · with Amir Meskaldji, Anthony Patt, Tim Tröndle, Christian Moretti</small> | DAC | 59 |
 | 2025 | [Between Mitigation and Capture Deterrence: How Both Technology Optimism and Pessimism May Derail the Energy Transition](https://doi.org/10.2139/ssrn.5276156)<br><small>SSRN Electronic Journal (preprint) · with Jacob Mannhardt, Tim Tröndle, Giovanni Sansavini</small> | CDR in general | 2 |
-| 2025 | [Assessing the Feasibility of Economy-Scale Direct Air Capture Deployment by 2050](https://doi.org/10.21203/rs.3.rs-6165238/v1)<br><small>preprint · with Adrian Odenweller, Falko Ueckerdt, Tatjana Zurbriggen, [Joeri Rogelj](/cdr-researcher-census/researchers/joeri-rogelj-a5017820/)</small> | DAC | 0 |
 | 2024 | [Utilizing CO<sub>2</sub> as a strategy to scale up direct air capture may face fewer short-term barriers than directly storing CO<sub>2</sub>](https://doi.org/10.1088/1748-9326/ad3b1f)<br><small>Environmental Research Letters · with Anthony Patt, Christian Moretti, [Katrin Sievert](/cdr-researcher-census/researchers/katrin-sievert-a5094051/), Johan Lilliestam</small> | DAC | 14 |
-| 2024 | [Synthetic fuels may be a cheaper way to achieve climate-neutral aviation](https://doi.org/10.21203/rs.3.rs-3981416/v1)<br><small>preprint · with Amir Meskaldji, Anthony Patt, Tim Tröndle, Christian Moretti</small> | DAC | 0 |
 | 2021 | [Offsetting unabated agricultural emissions with CO2 removal to achieve ambitious climate targets](https://doi.org/10.1371/journal.pone.0247887)<br><small>PLoS ONE · with Jan Wohland, Anthony Patt</small> | CDR in general | 16 |
 
 ---

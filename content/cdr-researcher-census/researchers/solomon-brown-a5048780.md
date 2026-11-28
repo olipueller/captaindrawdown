@@ -1,7 +1,7 @@
 ---
 title: "Solomon Brown"
 description: "Solomon Brown, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 27 by activity, 865 by citations; Europe rank 20 by activity, 414 by citations). 240 publications, h-index 35, 8,277 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/solomon-brown-a5048780/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: BECCS 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Influence of CDR Price and Economies of Scale for Biohydrogen Production](https://openalex.org/W7220964003)<br><small>with M.D. Wilkes, [Mathew Dennis Wilkes](/cdr-researcher-census/researchers/mathew-dennis-wilkes-a5061155/), J. Gower, S. Brown</small> | BECCS | 0 |
+| 2026 | [Influence of CDR Price and Economies of Scale for Biohydrogen Production](https://doi.org/10.5071/34theubce2026-5bv.6.1)<br><small>with M.D. Wilkes, [Mathew Dennis Wilkes](/cdr-researcher-census/researchers/mathew-dennis-wilkes-a5061155/), J. Gower, S. Brown</small> | BECCS | 0 |
 | 2024 | [Blending biomass fuels for next-generation Power-BECCS plants](https://doi.org/10.1016/j.enconman.2024.119287)<br><small>Energy Conversion and Management · with [Mathew Dennis Wilkes](/cdr-researcher-census/researchers/mathew-dennis-wilkes-a5061155/), Erik Resendiz-Mora</small> | BECCS | 13 |
 | 2024 | [Process simulation of BECCS-to-X: Investigating the potential of Hydrogen and Sustainable Aviation Fuel Production](https://doi.org/10.1016/b978-0-443-28824-1.50355-0)<br><small>Computer-aided chemical engineering/Computer aided chemical engineering · with [Mathew Dennis Wilkes](/cdr-researcher-census/researchers/mathew-dennis-wilkes-a5061155/)</small> | BECCS | 1 |
 | 2024 | [Decarbonizing the Lime &amp;amp; Cement Industry Using BECCS: a Mini-Review](http://doi.org/10.2139/ssrn.5016506)<br><small>SSRN Electronic Journal · with [Mathew Dennis Wilkes](/cdr-researcher-census/researchers/mathew-dennis-wilkes-a5061155/)</small> | BECCS | 1 |

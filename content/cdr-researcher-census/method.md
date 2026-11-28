@@ -77,11 +77,11 @@ Soil carbon through management and forests, peatland and blue carbon are classif
 
 ## What a work is
 
-Articles, reviews, preprints, theses, book chapters, reports and conference papers. Datasets, code archives, supplements, comments, corrections and editorials are not works. Meeting abstracts are not works either. A preprint and its journal version are one work, matched by DOI or title.
+Articles, reviews, preprints, theses, book chapters, reports and conference papers. Datasets, code archives, supplements, comments, corrections and editorials are not works. Meeting abstracts are not works either. A preprint, its journal version and a repository copy are one work: records that OpenAlex has merged, that carry the same DOI, or that have the same title and share an author. The published version stands for the work, with its year, its authors and the highest citation count of the versions.
 
 ## Who is a researcher
 
-Every author of a counted work, in the year of that work; a preprint and its journal version count in the year of the published version. Author records that belong to the same person count once. Records that OpenAlex has deleted and organisations that appear as authors are left out. The pathway pages, the flow charts on the [history page](/directory/history/) and the chart of active researchers on the [census page](/cdr-researcher-census/) all use this one count.
+Every author of a counted work, in the year of that work; a preprint and its journal version count in the year of the published version, with the authors of the published version. Author records that belong to the same person count once. Records that OpenAlex has deleted and organisations that appear as authors are left out. The pathway pages, the flow charts on the [history page](/directory/history/) and the chart of active researchers on the [census page](/cdr-researcher-census/) all use this one count.
 
 ## What is read out of each abstract
 
@@ -93,32 +93,32 @@ The census runs behind the calendar. OpenAlex adds a work weeks to months after 
 
 **Striped bars.** The running year and the running quarter are always striped. A closed quarter stays striped until, at its age, a quarter used to hold 95 % of its works: 59 days after its end a quarter held 92 % of the works it holds a year or more later, after 424 days 96 %. Today 4 closed quarters are striped. The measure is the median over the quarters since 2022 that have had a year longer to fill.
 
-**The projection.** On 28 Nov of 2022 to 2025 the census would have shown 74 to 84 % of what each of those years held twelve months later:
+**The projection.** On 28 Nov of 2022 to 2025 the census would have shown 75 to 86 % of what each of those years held twelve months later:
 
 | Year | Works seen on 28 Nov | Works twelve months later | Share |
 |---|---:|---:|---:|
-| 2022 | 562 | 763 | 74 % |
-| 2023 | 843 | 1,008 | 84 % |
-| 2024 | 1,197 | 1,452 | 82 % |
-| 2025 | 1,535 | 1,962 | 78 % |
+| 2022 | 551 | 736 | 75 % |
+| 2023 | 824 | 958 | 86 % |
+| 2024 | 1,170 | 1,386 | 84 % |
+| 2025 | 1,525 | 1,909 | 80 % |
 
-I divide the count of the running year by the mean share (79.5 %); the smallest and the largest share give the range. The projection appears as a dashed outline on the yearly chart of a pathway and nowhere else: tables, key numbers and headlines carry the counted number. A pathway gets the outline only when the same calculation, made on 28 Nov of 2025 with what was known then, came within 5 % of what 2025 held twelve months later, and when 2025 held at least 50 works.
+I divide the count of the running year by the mean share (81.3 %); the smallest and the largest share give the range. The projection appears as a dashed outline on the yearly chart of a pathway and nowhere else: tables, key numbers and headlines carry the counted number. A pathway gets the outline only when the same calculation, made on 28 Nov of 2025 with what was known then, came within 5 % of what 2025 held twelve months later, and when 2025 held at least 50 works.
 
 | | Projection for 2025, made on 28 Nov 2025 | Works twelve months later | Error | Outline for 2026 |
 |---|---:|---:|---:|---|
-| All pathways | 1,921 | 1,962 | −2.1 % | – |
-| DAC | 597 | 624 | −4.3 % | yes |
-| Biochar | 517 | 510 | +1.3 % | yes |
-| Ocean CDR | 263 | 251 | +4.7 % | yes |
-| BECCS | 151 | 174 | −13.0 % | no |
-| Enhanced weathering | 164 | 166 | −1.2 % | yes |
-| Mineralisation | 111 | 107 | +4.1 % | yes |
-| Biomass burial | 26 | 26 | +1.1 % | no |
-| CDR in general | 198 | 219 | −9.7 % | no |
+| All pathways | 1,865 | 1,909 | −2.3 % | – |
+| DAC | 604 | 622 | −2.9 % | yes |
+| Biochar | 500 | 502 | −0.4 % | yes |
+| Ocean CDR | 236 | 226 | +4.4 % | yes |
+| BECCS | 147 | 169 | −13.2 % | no |
+| Enhanced weathering | 159 | 156 | +1.9 % | yes |
+| Mineralisation | 109 | 105 | +3.7 % | yes |
+| Biomass burial | 24 | 26 | −5.9 % | no |
+| CDR in general | 188 | 212 | −11.2 % | no |
 
-Over all pathways the same test for the years before: 2023 projected 1,144, held 1,008 (+13.5 %, from 1 earlier year); 2024 projected 1,522, held 1,452 (+4.8 %, from 2 earlier years).
+Over all pathways the same test for the years before: 2023 projected 1,101, held 958 (+14.9 %, from 1 earlier year); 2024 projected 1,455, held 1,386 (+4.9 %, from 2 earlier years).
 
-Years that are over still grow: 2024 held 1,452 works twelve months after its cut-off day and holds 1,562 today (enhanced weathering: 101 and 112). The projection therefore aims at what a year holds twelve months after the cut-off day, not at a final number.
+Years that are over still grow: 2024 held 1,386 works twelve months after its cut-off day and holds 1,486 today (enhanced weathering: 92 and 100). The projection therefore aims at what a year holds twelve months after the cut-off day, not at a final number.
 
 ## How the quality is checked
 

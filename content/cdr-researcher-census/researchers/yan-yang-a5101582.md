@@ -1,7 +1,7 @@
 ---
 title: "Yan Yang"
 description: "Yan Yang, Beijing Forestry University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 353 by activity, 59 by citations). 124 publications, h-index 36, 4,907 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/yan-yang-a5101582/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Biochar 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -52,7 +52,6 @@ robots: "index, follow"
 | 2022 | [Biochar stability and impact on soil organic carbon mineralization depend on biochar processing, aging and soil clay content](https://doi.org/10.1016/j.soilbio.2022.108657)<br><small>Soil Biology and Biochemistry · with [Jie Liu](/cdr-researcher-census/researchers/jie-liu-a5100454/), [Ke Sun](/cdr-researcher-census/researchers/ke-sun-a5066774/), [Lanfang Han](/cdr-researcher-census/researchers/lanfang-han-a5068964/), [Yalan Chen](/cdr-researcher-census/researchers/yalan-chen-a5007453/), [Baoshan Xing](/cdr-researcher-census/researchers/baoshan-xing-a5035633/)</small> | Biochar | 296 |
 | 2022 | [Changes in soil properties and CO2 emissions after biochar addition: Role of pyrolysis temperature and aging](https://doi.org/10.1016/j.scitotenv.2022.156333)<br><small>The Science of The Total Environment · with [Jie Liu](/cdr-researcher-census/researchers/jie-liu-a5100454/), [Ke Sun](/cdr-researcher-census/researchers/ke-sun-a5066774/), [Yalan Chen](/cdr-researcher-census/researchers/yalan-chen-a5007453/), [Lanfang Han](/cdr-researcher-census/researchers/lanfang-han-a5068964/)</small> | Biochar | 84 |
 | 2022 | [The preferential preservation of both different minerals and polyethylene microplastics on aromatic or aliphatic carbon fractions within low or high pyrolysis temperature biochar under mineralization](https://doi.org/10.1016/j.rser.2022.112963)<br><small>Renewable and Sustainable Energy Reviews · with Jie Liu, Bo Gao, [Ke Sun](/cdr-researcher-census/researchers/ke-sun-a5066774/), [Yalan Chen](/cdr-researcher-census/researchers/yalan-chen-a5007453/), Zezhen Pan, [Baoshan Xing](/cdr-researcher-census/researchers/baoshan-xing-a5035633/)</small> | Biochar | 9 |
-| 2022 | [The Role of Minerals and Polyethylene Microplastics in Microbial Mineralization of Biochar at Different Pyrolysis Temperatures: Molecular Fractionation and Microbial Community Shift](https://doi.org/10.2139/ssrn.4167068)<br><small>SSRN Electronic Journal · with Jie Liu, Bo Gao, [Ke Sun](/cdr-researcher-census/researchers/ke-sun-a5066774/), [Yalan Chen](/cdr-researcher-census/researchers/yalan-chen-a5007453/), Zezhen Pan, [Baoshan Xing](/cdr-researcher-census/researchers/baoshan-xing-a5035633/)</small> | Biochar | 0 |
 | 2021 | [Soil Clay Content, Biochar Production Temperature and Aging Affected Biochar Stability and its Priming Effect on Soil Organic Carbon Mineralization](https://doi.org/10.2139/ssrn.3981407)<br><small>SSRN Electronic Journal · with [Jie Liu](/cdr-researcher-census/researchers/jie-liu-a5100454/), [Ke Sun](/cdr-researcher-census/researchers/ke-sun-a5066774/), [Lanfang Han](/cdr-researcher-census/researchers/lanfang-han-a5068964/), [Yalan Chen](/cdr-researcher-census/researchers/yalan-chen-a5007453/), [Baoshan Xing](/cdr-researcher-census/researchers/baoshan-xing-a5035633/)</small> | Biochar | 0 |
 
 ---

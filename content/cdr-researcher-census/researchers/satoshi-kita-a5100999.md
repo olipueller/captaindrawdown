@@ -1,7 +1,7 @@
 ---
 title: "Satoshi Kita"
 description: "Satoshi Kita, Sumitomo Forestry Co., Ltd. (Japan), Japan. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 367 by activity, 93 by citations). 12 publications, h-index 4, 238 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/satoshi-kita-a5100999/"
 layout: "researcher"
 pathway: "Biomass Burial"
@@ -41,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biomass Burial 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant works since 2021, by pathway: Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2022 | [Estimation of carbon stocks in wood products for private building companies](https://openalex.org/W4307777476)<br><small>with [Chihiro Kayo](/cdr-researcher-census/researchers/chihiro-kayo-a5062913/), [Christian Lauk](/cdr-researcher-census/researchers/christian-lauk-a5033075/), [Kentaro Nakamura](/cdr-researcher-census/researchers/kentaro-nakamura-a5073995/), [Ryo Funada](/cdr-researcher-census/researchers/ryo-funada-a5057195/), [Ryoto Matsumoto](/cdr-researcher-census/researchers/ryoto-matsumoto-a5053993/)</small> | Biomass Burial | 17 |
+| 2022 | [Estimation of carbon stocks in wood products for private building companies](https://doi.org/10.1038/s41598-022-23112-0)<br><small>with [Chihiro Kayo](/cdr-researcher-census/researchers/chihiro-kayo-a5062913/), [Christian Lauk](/cdr-researcher-census/researchers/christian-lauk-a5033075/), [Kentaro Nakamura](/cdr-researcher-census/researchers/kentaro-nakamura-a5073995/), [Ryo Funada](/cdr-researcher-census/researchers/ryo-funada-a5057195/), [Ryoto Matsumoto](/cdr-researcher-census/researchers/ryoto-matsumoto-a5053993/)</small> | Biomass Burial | 17 |
 
 ---
 

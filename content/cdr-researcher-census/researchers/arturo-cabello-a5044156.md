@@ -1,7 +1,7 @@
 ---
 title: "Arturo Cabello"
 description: "Arturo Cabello, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 81 by activity, 322 by citations). 68 publications, h-index 20, 1,380 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/arturo-cabello-a5044156/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: BECCS 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -53,7 +53,6 @@ robots: "index, follow"
 | 2022 | [Bioenergy with Carbon Capture and Storage (BECCS) developed by coupling a Pressurised Chemical Looping combustor with a turbo expander: How to optimize plant efficiency](https://doi.org/10.1016/j.rser.2022.112851)<br><small>Renewable and Sustainable Energy Reviews · with [Pietro Bartocci](/cdr-researcher-census/researchers/pietro-bartocci-a5082211/), [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), Andrea Taiana, Angela Serra, Cristóbal Cortés, [Haiping Yang](/cdr-researcher-census/researchers/haiping-yang-a5024934/) and 11 more</small> | BECCS | 21 |
 | 2022 | [Evaluation of the effect of pressure and heat transfer on the efficiency of a batch fuel reactor, using Iron-based Oxygen Carrier with a CFD model](https://doi.org/10.1016/j.fuel.2022.126266)<br><small>Fuel · with Lu Wang, [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), [Haiping Yang](/cdr-researcher-census/researchers/haiping-yang-a5024934/), [Hanping Chen](/cdr-researcher-census/researchers/hanping-chen-a5007450/), Liang Wang, [Margarita de Las Obras Loscertales](/cdr-researcher-census/researchers/margarita-de-las-obras-loscertales-a5057397/) and 7 more</small> | BECCS | 8 |
 | 2022 | [Pressurised Chemical Looping Combustion (PCLC): Air Reactor design](https://doi.org/10.1088/1742-6596/2385/1/012127)<br><small>Journal of Physics Conference Series · with [Pietro Bartocci](/cdr-researcher-census/researchers/pietro-bartocci-a5082211/), [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), Aldo Bischi, Gianni Bidini, [Margarita de Las Obras Loscertales](/cdr-researcher-census/researchers/margarita-de-las-obras-loscertales-a5057397/), Mauro Zampilli and 3 more</small> | BECCS | 4 |
-| 2022 | [Bioenergy with Carbon Capture and Storage (BECCS) developed by coupling a Pressurised Chemical Looping combustor with a turbo expander: How to optimize plant efficiency](https://zenodo.org/record/7317240)<br><small>Zenodo (CERN European Organization for Nuclear Research) · with [Pietro Bartocci](/cdr-researcher-census/researchers/pietro-bartocci-a5082211/), [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), Andrea Taiana, Cristóbal Cortés, [Haiping Yang](/cdr-researcher-census/researchers/haiping-yang-a5024934/), Inmaculada Arauzo and 11 more</small> | BECCS | 0 |
 
 ---
 

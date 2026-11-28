@@ -1,7 +1,7 @@
 ---
 title: "Faisal W.K. Khudhur"
 description: "Faisal W.K. Khudhur, University of Edinburgh, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 164 by activity, 97 by citations; Europe rank 32 by activity, 35 by citations). 25 publications, h-index 6, 185 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/faisal-wk-khudhur-a5113985/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -41,13 +41,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 3, Enhanced Weathering 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Mineralization 3, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [Optimizing the management of quarry fines for on-site carbon removal: Implications of grain size and mineralogy on CO2 mineralization](https://doi.org/10.1016/j.ijggc.2025.104344)<br><small>International journal of greenhouse gas control · with [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), Iain Neill, [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), Linzi McDade, Mark Friel, [John MacDonald](/cdr-researcher-census/researchers/john-macdonald-a5040851/)</small> | Enhanced Weathering; Mineralization | 2 |
-| 2023 | [Microstructural analysis of slag properties associated with calcite precipitation due to passive CO2 mineralization](https://openalex.org/W4386303563)<br><small>with [Alice Macente](/cdr-researcher-census/researchers/alice-macente-a5047412/), Claire Wilson, [John MacDonald](/cdr-researcher-census/researchers/john-macdonald-a5040851/), Liene Spruženiece, Luke Daly, Sammy Griffin</small> | Mineralization | 11 |
-| 2022 | [The utilization of alkaline wastes in passive carbon capture and sequestration: Promises, challenges and environmental aspects](https://openalex.org/W4210641068)<br><small>with [Alice Macente](/cdr-researcher-census/researchers/alice-macente-a5047412/), [John MacDonald](/cdr-researcher-census/researchers/john-macdonald-a5040851/), Luke Daly</small> | Mineralization | 76 |
+| 2023 | [Microstructural analysis of slag properties associated with calcite precipitation due to passive CO2 mineralization](https://doi.org/10.1016/j.micron.2023.103532)<br><small>with [Alice Macente](/cdr-researcher-census/researchers/alice-macente-a5047412/), Claire Wilson, [John MacDonald](/cdr-researcher-census/researchers/john-macdonald-a5040851/), Liene Spruženiece, Luke Daly, Sammy Griffin</small> | Mineralization | 11 |
+| 2022 | [The utilization of alkaline wastes in passive carbon capture and sequestration: Promises, challenges and environmental aspects](https://doi.org/10.1016/j.scitotenv.2022.153553)<br><small>with [Alice Macente](/cdr-researcher-census/researchers/alice-macente-a5047412/), [John MacDonald](/cdr-researcher-census/researchers/john-macdonald-a5040851/), Luke Daly</small> | Mineralization | 76 |
 
 ---
 

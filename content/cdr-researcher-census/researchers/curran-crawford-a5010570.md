@@ -1,7 +1,7 @@
 ---
 title: "Curran Crawford"
 description: "Curran Crawford, University of Victoria, Canada. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 65 by activity, 523 by citations), DAC (worldwide rank 79 by activity, 566 by citations). 195 publications, h-index 40, 6,410 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/curran-crawford-a5010570/"
 layout: "researcher"
 pathway: "DAC"
@@ -45,11 +45,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-13 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 12, Mineralization 3, CDR in general 1, Ocean CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+11 CDR-relevant works since 2021, by pathway: DAC 10, Mineralization 2, CDR in general 1, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Negative emission technologies: a way forward?](https://openalex.org/W4412039007)<br><small>with [Haris Ishaq](/cdr-researcher-census/researchers/haris-ishaq-a5047835/)</small> | CDR in general | 23 |
+| 2025 | [Negative emission technologies: a way forward?](https://doi.org/10.1039/d5su00162e)<br><small>with [Haris Ishaq](/cdr-researcher-census/researchers/haris-ishaq-a5047835/)</small> | CDR in general | 23 |
 | 2025 | [Electrochemical approaches for CO2 point source, direct air, and seawater capture: identifying opportunities and synergies](https://doi.org/10.1007/s11356-025-35890-x)<br><small>Environmental Science and Pollution Research · with Mehar U Nisa, [Haris Ishaq](/cdr-researcher-census/researchers/haris-ishaq-a5047835/)</small> | DAC; Ocean CDR | 11 |
 | 2025 | [Solid Carbon – a Gigaton-Scale Ocean Rock Solid Climate Solution](https://doi.org/10.2139/ssrn.5069687)<br><small>SSRN Electronic Journal · with Martin Scherwath, [Adedapo N. Awolayo](/cdr-researcher-census/researchers/adedapo-n-awolayo-a5041138/), [Benjamin M. Tutolo](/cdr-researcher-census/researchers/benjamin-m-tutolo-a5058264/), David Goldberg, Eneanwan Ekpo Johnson, Jessica Stigant and 5 more</small> | DAC; Mineralization | 4 |
 | 2024 | [Storage capacity estimates and site conditions of potential locations for offshore-wind powered carbon dioxide removal and carbon sequestration in ocean basalt](https://doi.org/10.1016/j.ccst.2024.100231)<br><small>Carbon Capture Science & Technology · with Heather Norton, [Devin Todd](/cdr-researcher-census/researchers/devin-todd-a5001197/)</small> | DAC; Mineralization | 12 |
@@ -57,8 +57,6 @@ robots: "index, follow"
 | 2024 | [Ambient wind conditions impact on energy requirements of an offshore direct air capture plant](https://doi.org/10.1088/2515-7655/ad331e)<br><small>Journal of Physics Energy · with Ryan Foxall, [Haris Ishaq](/cdr-researcher-census/researchers/haris-ishaq-a5047835/)</small> | DAC | 9 |
 | 2024 | [Dynamic analysis of a floating wind turbine platform with on-board CO2 direct air capture](https://doi.org/10.1016/j.oceaneng.2024.118205)<br><small>Ocean Engineering · with Gerard Avellaneda Domene</small> | DAC | 8 |
 | 2024 | [Design considerations for the marinisation of offshore direct air capture](https://doi.org/10.1016/j.energy.2024.133864)<br><small>Energy · with Ryan Foxall, [Haris Ishaq](/cdr-researcher-census/researchers/haris-ishaq-a5047835/)</small> | DAC | 2 |
-| 2024 | [A Global Assessment of Potential Locations for Offshore-Wind Powered Carbon Dioxide Removal and Carbon Sequestration in Ocean Basalt](http://dx.doi.org/10.2139/ssrn.4743124)<br><small>SSRN Electronic Journal (preprint) · with Heather Norton, [Devin Todd](/cdr-researcher-census/researchers/devin-todd-a5001197/)</small> | DAC; Mineralization | 0 |
-| 2024 | [Dynamic Modeling and Optimal Control Schemes for an Offshore-Wind Driven Direct Air Capture System Including Energy Storage](http://dx.doi.org/10.2139/ssrn.4944116)<br><small>SSRN Electronic Journal (preprint) · with Muhammad Faisal Shehzad, [Haris Ishaq](/cdr-researcher-census/researchers/haris-ishaq-a5047835/)</small> | DAC | 0 |
 | 2023 | [Offshore wind energy prospects for power-to-direct air capture and power-to-gas](https://doi.org/10.1016/j.ijhydene.2023.06.164)<br><small>International Journal of Hydrogen Energy · with Muhammad Faisal Shehzad, [Haris Ishaq](/cdr-researcher-census/researchers/haris-ishaq-a5047835/)</small> | DAC | 24 |
 | 2023 | [Linear programming model predictive control for offshore wind-direct air capture system using battery storage](http://dx.doi.org/10.23919/ecc57647.2023.10178329)<br><small>with Muhammad Faisal Shehzad, [Haris Ishaq](/cdr-researcher-census/researchers/haris-ishaq-a5047835/)</small> | DAC | 1 |
 | 2022 | [Potential of offshore wind energy for direct air capture](https://doi.org/10.1002/er.8506)<br><small>International Journal of Energy Research · with [Haris Ishaq](/cdr-researcher-census/researchers/haris-ishaq-a5047835/)</small> | DAC | 18 |

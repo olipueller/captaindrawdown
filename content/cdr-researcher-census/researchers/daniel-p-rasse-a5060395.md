@@ -1,7 +1,7 @@
 ---
 title: "Daniel P. Rasse"
 description: "Daniel P. Rasse, Norwegian Institute of Bioeconomy Research, Norway. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 371 by activity, 14 by citations; Europe rank 144 by activity, 8 by citations), Biochar (worldwide rank 20 by activity, 254 by citations; Europe rank 13 by activity, 56 by citations). 173 publications, h-index 44, 14,947 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/daniel-p-rasse-a5060395/"
 layout: "researcher"
 pathway: "Biochar"
@@ -45,20 +45,19 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 10, Biomass Burial 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: Biochar 9, Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Feasible Carbon Sequestration Potential in European Agricultural Mineral Soils Through Improved Management](https://openalex.org/W7163002390)<br><small>with Felix Seidel, Christoph Rosinger, Claudia Di Bene, Daria Seitz, Eugenio Díaz‐Pinés, Florian Schneider and 15 more</small> | Biochar | 3 |
-| 2026 | [Current state of biochar as a carbon dioxide removal solution : status report for Mission Innovation Countries and Beyond](https://openalex.org/W7163677821)<br><small>with Kathrin Yvonne Weber, Alice Erzebet Budai, Erlend Sørmo, Gerard Cornelissen, Harald Bier, Troy Robichaud</small> | Biochar | 1 |
-| 2026 | [Current state of biochar as a carbon dioxide removal solution : status report for Mission Innovation Countries and Beyond](https://openalex.org/W7239103959)<br><small>with Alice Erzebet Budai, Erlend Sørmo, Gerard Cornelissen, Harald Bier, Kathrin Yvonne Weber, Troy Robichaud</small> | Biochar | 0 |
+| 2026 | [Feasible Carbon Sequestration Potential in European Agricultural Mineral Soils Through Improved Management](https://doi.org/10.1111/ejss.70357)<br><small>with Felix Seidel, Christoph Rosinger, Claudia Di Bene, Daria Seitz, Eugenio Díaz‐Pinés, Florian Schneider and 15 more</small> | Biochar | 3 |
+| 2026 | [Current state of biochar as a carbon dioxide removal solution : status report for Mission Innovation Countries and Beyond](https://doi.org/10.82923/m2x5-9q05)<br><small>with Kathrin Yvonne Weber, Alice Erzebet Budai, Erlend Sørmo, Gerard Cornelissen, Harald Bier, Troy Robichaud</small> | Biochar | 1 |
 | 2025 | [Biochar Permanence—A Policy Commentary](https://doi.org/10.1111/gcbb.70092)<br><small>GCB Bioenergy · with [Hans‐Peter Schmidt](/cdr-researcher-census/researchers/hanspeter-schmidt-a5065464/), Andrew R. Zimmerman, [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/), [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), Cornélia Rumpel and 7 more</small> | Biochar | 24 |
-| 2025 | [Biochar reduces early-stage mineralization rates of plant residues more in coarse-textured soils than in fine-textured soils – an artificial-soil approach](https://openalex.org/W4407116493)<br><small>with Franziska B. Bucka, [Simon Weldon](/cdr-researcher-census/researchers/simon-weldon-a5061594/), Thiago Massao Inagaki, Éva Farkas</small> | Biochar | 4 |
+| 2025 | [Biochar reduces early-stage mineralization rates of plant residues more in coarse-textured soils than in fine-textured soils – an artificial-soil approach](https://doi.org/10.5194/soil-11-141-2025)<br><small>with Franziska B. Bucka, [Simon Weldon](/cdr-researcher-census/researchers/simon-weldon-a5061594/), Thiago Massao Inagaki, Éva Farkas</small> | Biochar | 4 |
 | 2024 | [Qualitative evaluation of nine agricultural methods for increasing soil carbon storage in Norway](https://doi.org/10.1111/ejss.13493)<br><small>European Journal of Soil Science · with [Alice Budai](/cdr-researcher-census/researchers/alice-budai-a5036047/), [Adam O’Toole](/cdr-researcher-census/researchers/adam-otoole-a5026418/), Erik J. Joner, Gunnhild Søgaard, Hugh Riley, Ieviņa Stūrīte and 5 more</small> | Biochar | 13 |
 | 2024 | [Biochar mitigation potential in Norway estimated by IPCC Tier 1 and Tier 2 methods](https://doi.org/10.1080/17583004.2024.2410823)<br><small>Carbon Management · with Andreas Hagenbo, [Adam O’Toole](/cdr-researcher-census/researchers/adam-otoole-a5026418/), Rasmus Astrup</small> | Biochar | 6 |
 | 2023 | [Slow pyrolysis of olive mill solid residues as a sustainable valorization strategy for waste biomass](https://doi.org/10.1007/s10163-023-01645-4)<br><small>Journal of Material Cycles and Waste Management · with Lea Piscitelli, Anna Daniela Malerba, Teodoro Miano, Donato Mondelli</small> | Biochar | 10 |
 | 2021 | [Life-cycle assessment to unravel co-benefits and trade-offs of large-scale biochar deployment in Norwegian agriculture](https://doi.org/10.1016/j.resconrec.2021.106030)<br><small>Resources Conservation and Recycling · with [Alexandre Tisserant](/cdr-researcher-census/researchers/alexandre-tisserant-a5077376/), [Adam O’Toole](/cdr-researcher-census/researchers/adam-otoole-a5026418/), [Marjorie Morales](/cdr-researcher-census/researchers/marjorie-morales-a5103436/), [Otávio Cavalett](/cdr-researcher-census/researchers/otavio-cavalett-a5024402/), [Simon Weldon](/cdr-researcher-census/researchers/simon-weldon-a5061594/), [Francesco Cherubini](/cdr-researcher-census/researchers/francesco-cherubini-a5074207/)</small> | Biochar; Biomass Burial | 92 |
-| 2021 | [Climate change mitigation potential of biochar from forestry residues under boreal condition](https://openalex.org/W3205743965)<br><small>with Andreas Hagenbo, Clara Antón‐Fernández, Rasmus Astrup, Ryan M. Bright</small> | Biochar | 42 |
+| 2021 | [Climate change mitigation potential of biochar from forestry residues under boreal condition](https://doi.org/10.1016/j.scitotenv.2021.151044)<br><small>with Andreas Hagenbo, Clara Antón‐Fernández, Rasmus Astrup, Ryan M. Bright</small> | Biochar | 42 |
 
 ---
 

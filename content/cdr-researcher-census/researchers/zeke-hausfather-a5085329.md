@@ -1,7 +1,7 @@
 ---
 title: "Zeke Hausfather"
 description: "Zeke Hausfather, Berkeley Earth, United States. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 73 by activity, 187 by citations). 85 publications, h-index 34, 8,481 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/zeke-hausfather-a5085329/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,16 +44,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 5, DAC 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: CDR in general 5, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Consistent temporal accounting supports credible CDR use](https://doi.org/10.70212/cdrxiv.2026302v1)<br><small>with Bodie Cabiyo, Christopher B. Field, Freya Chay, Kevin Fingerman, Kyle S. Hemes, Claire M. Zarakas</small> | CDR in general | 4 |
-| 2026 | [The Value of Reversible Carbon Storage in a Zero-Emissions World](https://openalex.org/W7163809478)<br><small>with [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/), [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Jerome Dumortier, Eric Slessarev</small> | CDR in general | 2 |
-| 2026 | [Sustained Neutralization of the Warming Response to Emissions through a Portfolio of GHG Mitigation Strategies](https://openalex.org/W7161033092)<br><small>with Ella Hughes, Randall Spock, Christopher Van Arsdale</small> | CDR in general | 0 |
+| 2026 | [The Value of Reversible Carbon Storage in a Zero-Emissions World](https://doi.org/10.1021/acs.est.6c00333)<br><small>with [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/), [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Jerome Dumortier, Eric Slessarev</small> | CDR in general | 3 |
+| 2026 | [Sustained Neutralization of the Warming Response to Emissions through a Portfolio of GHG Mitigation Strategies](https://doi.org/10.70212/cdrxiv.2026521.v1)<br><small>with Ella Hughes, Randall Spock, Christopher Van Arsdale</small> | CDR in general | 0 |
 | 2026 | [The Value of ReversibleCarbon Storage in a Zero-EmissionsWorld](https://openalex.org/W7164179707)<br><small>with [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/), Jennifer Pett-Ridge (587607), Jerome Dumortier, Eric Slessarev</small> | DAC | 0 |
-| 2026 | [Sustained Neutralization of the Warming Response to Emissions through Multiple Mitigation Strategies](https://openalex.org/W7212245609)<br><small>preprint · with Ella Hughes, Randall Spock, Christopher Van Arsdale</small> | CDR in general | 0 |
-| 2025 | [Cost of cooling: The value of reversible carbon storage in a zero-emissions world](https://doi.org/10.70212/cdrxiv.2025348.v1)<br><small>preprint · with [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/), [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Jerome Dumortier, Eric Slessarev</small> | DAC | 3 |
+| 2026 | [Sustained Neutralization of the Warming Response to Emissions through Multiple Mitigation Strategies](https://doi.org/10.70212/cdrxiv.2026521.v2)<br><small>preprint · with Ella Hughes, Randall Spock, Christopher Van Arsdale</small> | CDR in general | 0 |
 | 2024 | [Durability of carbon dioxide removal is critical for Paris climate goals](https://doi.org/10.1038/s43247-024-01808-7)<br><small>Communications Earth & Environment · with Cyril Brunner, [Reto Knutti](/cdr-researcher-census/researchers/reto-knutti-a5063323/)</small> | CDR in general | 102 |
 
 ---

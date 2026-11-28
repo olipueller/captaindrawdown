@@ -1,26 +1,26 @@
 ---
 title: "Research on carbon removal in general"
-description: "1,255 scientific works on carbon removal as a whole: comparisons of methods, policy, markets, verification since 2010, by 2,779 researchers: growth per year, kind of work, evidence and funders."
+description: "1,218 scientific works on carbon removal as a whole: comparisons of methods, policy, markets, verification since 2010, by 2,708 researchers: growth per year, kind of work, evidence and funders."
 url: "/cdr-researcher-census/pathways/cross-cutting-cdr/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--cross-cutting-cdr" aria-hidden="true"></span>CDR in general</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **1,255 scientific works** on carbon removal as a whole: comparisons of methods, policy, markets, verification published since 2010, written by **2,779 researchers**. 2,379 of them have a work since 2021: that is the number in the row above and the base of the [top lists](/data/researchers/cross-cutting-cdr/). A work counts when carbon removal in general is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<span class="cd-pwchip"><span class="cd-pw cd-pw--cross-cutting-cdr" aria-hidden="true"></span>CDR in general</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **1,218 scientific works** on carbon removal as a whole: comparisons of methods, policy, markets, verification published since 2010, written by **2,708 researchers**. 2,379 of them have a work since 2021: that is the number in the row above and the base of the [top lists](/data/researchers/cross-cutting-cdr/). A work counts when carbon removal in general is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
 
-- **219** works in 2025, **64** in 2020 ([factor](/cdr-researcher-census/method/#growth-factor) ×3.4)
-- **267** works in 2026 up to 28 Nov
-- **613** researchers publishing in 2025, **407** of them with their first work in the field
+- **212** works in 2025, **66** in 2020 ([factor](/cdr-researcher-census/method/#growth-factor) ×3.2)
+- **264** works in 2026 up to 28 Nov
+- **578** researchers publishing in 2025, **386** of them with their first work in the field
 
 ## Works per year
 
-219 works appeared in 2025, against 64 in 2020. 2026 stands at 267 up to 28 Nov, 122 % of the whole of 2025.
+212 works appeared in 2025, against 66 in 2020. 2026 stands at 264 up to 28 Nov, 125 % of the whole of 2025.
 
 ![Works per year on carbon removal in general, 2010 to 2026; 2026 is striped because it runs to 28 Nov](/charts/pathways/cross-cutting-cdr-works-per-year.png)
 
-*Striped: 2026 runs to 28 Nov and still gains works. I show no projection of 2026 for this pathway: the same calculation missed 2025 by 10 % ([how the projection works](/cdr-researcher-census/method/#how-the-projection-works)).*
+*Striped: 2026 runs to 28 Nov and still gains works. I show no projection of 2026 for this pathway: the same calculation missed 2025 by 11 % ([how the projection works](/cdr-researcher-census/method/#how-the-projection-works)).*
 
 ## Researchers
 
-613 researchers published on carbon removal in general in 2025; 407 of them had not published in the field before. In 2020 it was 189 researchers.
+578 researchers published on carbon removal in general in 2025; 386 of them had not published in the field before. In 2020 it was 192 researchers.
 
 ![Researchers publishing per year on carbon removal in general; 2026 is striped because it runs to 28 Nov](/charts/pathways/cross-cutting-cdr-researchers-per-year.png)
 
@@ -32,7 +32,7 @@ Quarters show the recent course more finely than years. The striped quarters sti
 
 ## Kind of work
 
-Each work with an abstract is sorted by its main kind: field trial, laboratory experiment, model, assessment, policy study or review. In 2024 to 2026 the largest group is "policy and society" with 44 % of 567 works.
+Each work with an abstract is sorted by its main kind: field trial, laboratory experiment, model, assessment, policy study or review. In 2024 to 2026 the largest group is "policy and society" with 44 % of 550 works.
 
 ![Kind of work on carbon removal in general per period](/charts/pathways/cross-cutting-cdr-kind-of-work.png)
 
@@ -44,12 +44,12 @@ The strongest evidence on the removal that a work itself reports: measured in th
 
 ## Funders
 
-493 of 1,208 works since 2021 name a funder (41 %). Share of those works that name at least one funder from the region: EU and member states 53 %, United States 22 %, China 12 %, United Kingdom 18 %, Other 26 %. A work with funders from two regions counts for both, so the shares add up to more than 100. The source is the funding acknowledgement as [OpenAlex](https://openalex.org/) records it; it holds no amounts, and a work that names no funder is not necessarily unfunded.
+496 of 1,211 works since 2021 name a funder (41 %). Share of those works that name at least one funder from the region: EU and member states 53 %, United States 22 %, China 12 %, United Kingdom 18 %, Other 26 %. A work with funders from two regions counts for both, so the shares add up to more than 100. The source is the funding acknowledgement as [OpenAlex](https://openalex.org/) records it; it holds no amounts, and a work that names no funder is not necessarily unfunded.
 
 | Funder | Works |
 |---|---:|
-| European Commission | 142 |
-| H2020 European Research Council | 57 |
+| European Commission | 144 |
+| H2020 European Research Council | 58 |
 | Horizon 2020 Framework Programme | 56 |
 | National Natural Science Foundation of China | 50 |
 | HORIZON EUROPE Framework Programme | 45 |

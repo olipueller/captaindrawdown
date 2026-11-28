@@ -1,7 +1,7 @@
 ---
 title: "Unnikrishnan Kuzhiumparambil"
 description: "Unnikrishnan Kuzhiumparambil, University of Technology Sydney, Australia. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 329 by activity, 71 by citations). 131 publications, h-index 32, 3,704 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/unnikrishnan-kuzhiumparambil-a5103099/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -42,11 +42,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biomass Burial 1, Ocean CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant works since 2021, by pathway: Biomass Burial 1, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2023 | [Biomasonry products from macroalgae: A design driven approach to developing biomaterials for carbon storage](https://openalex.org/W4387197600)<br><small>with [Geoff Isaac](/cdr-researcher-census/researchers/geoff-isaac-a5061475/), [Kate Scardifield](/cdr-researcher-census/researchers/kate-scardifield-a5081874/), [Nahum McLean](/cdr-researcher-census/researchers/nahum-mclean-a5071564/), [Peter J. Ralph](/cdr-researcher-census/researchers/peter-j-ralph-a5031307/), [Tim Schork](/cdr-researcher-census/researchers/tim-schork-a5089885/)</small> | Biomass Burial; Ocean CDR | 23 |
+| 2023 | [Biomasonry products from macroalgae: A design driven approach to developing biomaterials for carbon storage](https://doi.org/10.1007/s10811-023-03051-7)<br><small>with [Geoff Isaac](/cdr-researcher-census/researchers/geoff-isaac-a5061475/), [Kate Scardifield](/cdr-researcher-census/researchers/kate-scardifield-a5081874/), [Nahum McLean](/cdr-researcher-census/researchers/nahum-mclean-a5071564/), [Peter J. Ralph](/cdr-researcher-census/researchers/peter-j-ralph-a5031307/), [Tim Schork](/cdr-researcher-census/researchers/tim-schork-a5089885/)</small> | Biomass Burial; Ocean CDR | 23 |
 
 ---
 

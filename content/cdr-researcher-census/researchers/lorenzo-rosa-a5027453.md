@@ -1,7 +1,7 @@
 ---
 title: "Lorenzo Rosa"
 description: "Lorenzo Rosa, Carnegie Institution for Science, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 164 by activity, 2 by citations), CDR in general (worldwide rank 2229 by activity, 22 by citations), Mineralization (worldwide rank 1878 by activity, 72 by citations). 185 publications, h-index 41, 9,161 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/lorenzo-rosa-a5027453/"
 layout: "researcher"
 pathway: "BECCS"
@@ -46,11 +46,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 5, Biochar 1, Mineralization 1, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: BECCS 5, Biochar 1, Mineralization 1, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Global potential of decentralized waste biomass to solid carbon for scalable carbon removal](https://openalex.org/W7224847865)<br><small>preprint · with Marco Gigantino, Largus Theodora Angenent, Stefano Mingolla, Matteo Cargnello</small> | Biochar | 0 |
+| 2026 | [Global potential of decentralized waste biomass to solid carbon for scalable carbon removal](https://doi.org/10.26434/chemrxiv.15011322/v1)<br><small>preprint · with Marco Gigantino, Largus Theodora Angenent, Stefano Mingolla, Matteo Cargnello</small> | Biochar | 0 |
 | 2024 | [Global biomethane and carbon dioxide removal potential through anaerobic digestion of waste biomass](https://doi.org/10.1088/1748-9326/ad1e81)<br><small>Environmental Research Letters · with Yanlei Feng</small> | BECCS | 42 |
 | 2022 | [Potential for hydrogen production from sustainable biomass with carbon capture and storage](https://doi.org/10.1016/j.rser.2022.112123)<br><small>Renewable and Sustainable Energy Reviews · with [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | BECCS | 271 |
 | 2022 | [Carbon dioxide mineralization in recycled concrete aggregates can contribute immediately to carbon-neutrality](https://doi.org/10.1016/j.resconrec.2022.106436)<br><small>Resources Conservation and Recycling · with [Alessandro Andreotti](/cdr-researcher-census/researchers/alessandro-andreotti-a5087426/), [Paolo Gabrielli](/cdr-researcher-census/researchers/paolo-gabrielli-a5087723/), [Viola Becattini](/cdr-researcher-census/researchers/viola-becattini-a5055416/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | BECCS; Mineralization | 111 |

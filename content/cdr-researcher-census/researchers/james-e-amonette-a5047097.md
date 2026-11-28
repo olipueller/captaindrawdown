@@ -1,7 +1,7 @@
 ---
 title: "James E. Amonette"
 description: "James E. Amonette, Battelle, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 3944 by activity, 25 by citations). 194 publications, h-index 54, 18,322 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/james-e-amonette-a5047097/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Biochar 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2023 | [Technical Assessment of Potential Climate Impact and Economic Viability of Biochar Technologies for Small-Scale Agriculture in the Pacific Northwest](https://openalex.org/W4386793579)<br><small>with Georgine Yorgey, Sam Schiller, USDOE</small> | Biochar | 7 |
+| 2023 | [Technical Assessment of Potential Climate Impact and Economic Viability of Biochar Technologies for Small-Scale Agriculture in the Pacific Northwest](https://doi.org/10.2172/1999257)<br><small>with Georgine Yorgey, Sam Schiller, USDOE</small> | Biochar | 7 |
 | 2021 | [Biochar in climate change mitigation](https://doi.org/10.1038/s41561-021-00852-8)<br><small>Nature Geoscience · with [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/), [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Caroline A. Masiello](/cdr-researcher-census/researchers/caroline-a-masiello-a5067862/), [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), [Dominic Woolf](/cdr-researcher-census/researchers/dominic-woolf-a5010625/), [Marta Camps Arbestain](/cdr-researcher-census/researchers/marta-camps-arbestain-a5001884/) and 2 more</small> | Biochar | 1,169 |
 
 ---

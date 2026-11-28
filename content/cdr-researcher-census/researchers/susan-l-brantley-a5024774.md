@@ -1,7 +1,7 @@
 ---
 title: "Susan L. Brantley"
 description: "Susan L. Brantley, Pennsylvania State University, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 97 by activity, 366 by citations). 309 publications, h-index 80, 20,487 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/susan-l-brantley-a5024774/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -44,13 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 5. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Enhanced Weathering 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://openalex.org/W7168623015)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 98 more</small> | Enhanced Weathering | 5 |
-| 2026 | [Rates of Mineral Dissolution from the Flask to Enhanced Weathering](https://openalex.org/W7139986848) | Enhanced Weathering | 0 |
-| 2026 | [Strong‐Acid Weathering in a Carbonate‐Siliciclastic Cropland Diminishes Removal of CO 2 From the Atmosphere Without Becoming a CO 2 Source](https://openalex.org/W7215083627)<br><small>with Michael J. Forgeng, Brandon Forsythe, Caitlin Hodges, J. M. Duncan, Jason P. Kaye, Timothy S. White</small> | Enhanced Weathering | 0 |
+| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://doi.org/10.70212/cdrxiv.2026417.v1)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 98 more</small> | Enhanced Weathering | 5 |
+| 2026 | [Rates of Mineral Dissolution from the Flask to Enhanced Weathering](https://doi.org/10.1029/2026eo265012) | Enhanced Weathering | 0 |
+| 2026 | [Strong‐Acid Weathering in a Carbonate‐Siliciclastic Cropland Diminishes Removal of CO 2 From the Atmosphere Without Becoming a CO 2 Source](https://doi.org/10.1029/2025jg009418)<br><small>with Michael J. Forgeng, Brandon Forsythe, Caitlin Hodges, J. M. Duncan, Jason P. Kaye, Timothy S. White</small> | Enhanced Weathering | 0 |
 | 2025 | [Geochemical Drivers of Enhanced Rock Weathering in Soils](https://doi.org/10.1002/9781394204847.ch13)<br><small>with [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/), [Benjamin Möller](/cdr-researcher-census/researchers/benjamin-moller-a5120556/), [Carlos Paulo](/cdr-researcher-census/researchers/carlos-paulo-a5077581/), [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), [Stéphanie Grand](/cdr-researcher-census/researchers/stephanie-grand-a5023581/)</small> | Enhanced Weathering | 18 |
 | 2025 | [Understanding the Lab‐Field Discrepancy in Mineral Dissolution From Flasks to Enhanced Rock Weathering](https://doi.org/10.1029/2025rg000881)<br><small>Reviews of Geophysics</small> | Enhanced Weathering | 17 |
 

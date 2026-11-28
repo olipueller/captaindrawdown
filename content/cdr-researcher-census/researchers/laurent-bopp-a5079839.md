@@ -1,7 +1,7 @@
 ---
 title: "Laurent Bopp"
 description: "Laurent Bopp, IPSL, France. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 79 by activity, 44 by citations; Europe rank 42 by activity, 23 by citations). 653 publications, h-index 116, 80,641 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/laurent-bopp-a5079839/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 9. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: Ocean CDR 9. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Three challenges to marine carbon dioxide removal](https://openalex.org/W7161979500)<br><small>with Victor Brun, Chris Bowler, [David T. Ho](/cdr-researcher-census/researchers/david-t-ho-a5080281/), [Fabrice Pernet](/cdr-researcher-census/researchers/fabrice-pernet-a5076989/), Hans‐Otto Pörtner, [Helen S. Findlay](/cdr-researcher-census/researchers/helen-s-findlay-a5034359/) and 12 more</small> | Ocean CDR | 2 |
-| 2025 | [Efficacy of seaweed-based carbon dioxide removal reduced by iron limitation and nutrient competition with phytoplankton](https://doi.org/10.70212/cdrxiv.2025385.v1)<br><small>preprint · with [Manon Berger](/cdr-researcher-census/researchers/manon-berger-a5040534/), Lester Kwiatkowski, [David T. Ho](/cdr-researcher-census/researchers/david-t-ho-a5080281/)</small> | Ocean CDR | 6 |
+| 2026 | [Efficacy of seaweed-based carbon dioxide removal reduced by iron limitation and nutrient competition with phytoplankton](https://doi.org/10.70212/cdrxiv.2025385.v1)<br><small>preprint · with [Manon Berger](/cdr-researcher-census/researchers/manon-berger-a5040534/), Lester Kwiatkowski, [David T. Ho](/cdr-researcher-census/researchers/david-t-ho-a5080281/)</small> | Ocean CDR | 6 |
+| 2026 | [Three challenges to marine carbon dioxide removal](https://doi.org/10.1038/s44183-026-00198-x)<br><small>with Victor Brun, Chris Bowler, [David T. Ho](/cdr-researcher-census/researchers/david-t-ho-a5080281/), [Fabrice Pernet](/cdr-researcher-census/researchers/fabrice-pernet-a5076989/), Hans‐Otto Pörtner, [Helen S. Findlay](/cdr-researcher-census/researchers/helen-s-findlay-a5034359/) and 12 more</small> | Ocean CDR | 2 |
 | 2025 | [Challenges and opportunities for marine carbon dioxide removal (mCDR)](https://doi.org/10.5194/oos2025-1186)<br><small>preprint · with Victor Brun, [Lisa A. Levin](/cdr-researcher-census/researchers/lisa-a-levin-a5104385/), Loreley Picourt, Marine Lecerf, Olivia Le Gouvello, Robert C. Steenkamp and 1 more</small> | Ocean CDR | 0 |
 | 2025 | [Iron limitation may thwart the carbon dioxide removal potential of macroalgae cultivation](https://doi.org/10.5194/oos2025-1356)<br><small>preprint · with [Manon Berger](/cdr-researcher-census/researchers/manon-berger-a5040534/), [David T. Ho](/cdr-researcher-census/researchers/david-t-ho-a5080281/), Lester Kwiatkowski</small> | Ocean CDR | 0 |
 | 2024 | [Marine carbon dioxide removal may be a future climate solution](https://doi.org/10.1177/29768659241293223)<br><small>Dialogues on climate change. · with [David T. Ho](/cdr-researcher-census/researchers/david-t-ho-a5080281/)</small> | Ocean CDR | 19 |

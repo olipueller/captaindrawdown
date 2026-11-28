@@ -1,7 +1,7 @@
 ---
 title: "Uisung Lee"
 description: "Uisung Lee, Argonne National Laboratory, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 195 by activity, 83 by citations). 86 publications, h-index 34, 3,782 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/uisung-lee-a5020188/"
 layout: "researcher"
 pathway: "BECCS"
@@ -42,11 +42,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 1, Biochar 1, Biomass Burial 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant works since 2021, by pathway: BECCS 1, Biochar 1, Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Best Practices for Life Cycle Assessment (LCA) of Biomass Carbon Removal and Storage (BiCRS) Technologies](https://openalex.org/W7164986973)<br><small>with [Eric C. D. Tan](/cdr-researcher-census/researchers/eric-c-d-tan-a5003973/), [Greg Cooney](/cdr-researcher-census/researchers/greg-cooney-a5110104/), [Hao Cai](/cdr-researcher-census/researchers/hao-cai-a5138781/), Michael Shell, [Michael Wang](/cdr-researcher-census/researchers/michael-wang-a5138760/), [T. H. Hawkins](/cdr-researcher-census/researchers/t-h-hawkins-a5022963/) and 3 more</small> | BECCS; Biochar; Biomass Burial | 17 |
+| 2025 | [Best Practices for Life Cycle Assessment (LCA) of Biomass Carbon Removal and Storage (BiCRS) Technologies](https://doi.org/10.13140/rg.2.2.30891.81448)<br><small>with [Eric C. D. Tan](/cdr-researcher-census/researchers/eric-c-d-tan-a5003973/), [Greg Cooney](/cdr-researcher-census/researchers/greg-cooney-a5110104/), [Hao Cai](/cdr-researcher-census/researchers/hao-cai-a5138781/), Michael Shell, [Michael Wang](/cdr-researcher-census/researchers/michael-wang-a5138760/), [T. H. Hawkins](/cdr-researcher-census/researchers/t-h-hawkins-a5022963/) and 3 more</small> | BECCS; Biochar; Biomass Burial | 17 |
 
 ---
 

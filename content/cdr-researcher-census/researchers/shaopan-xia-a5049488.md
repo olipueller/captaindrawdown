@@ -1,7 +1,7 @@
 ---
 title: "Shaopan Xia"
 description: "Shaopan Xia, Nanjing Agricultural University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 69 by activity, 966 by citations). 56 publications, h-index 19, 2,036 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/shaopan-xia-a5049488/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,15 +44,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 5, Enhanced Weathering 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Biochar 5, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Depth-dependent microbial necromass carbon accumulation responses to long-term biochar amendment in croplands](https://openalex.org/W7136628710)<br><small>with Kaiyue Song, [Jufeng Zheng](/cdr-researcher-census/researchers/jufeng-zheng-a5100736/), Kun Cheng, [Qi Yi](/cdr-researcher-census/researchers/qi-yi-a5103667/), [Rongjun Bian](/cdr-researcher-census/researchers/rongjun-bian-a5072829/), [Ruiling Ma](/cdr-researcher-census/researchers/ruiling-ma-a5064604/) and 4 more</small> | Biochar | 4 |
-| 2026 | [Biochar enhances rice rhizodeposited carbon stabilization through distinct pathways of iron association and aggregate occlusion in two contrasting paddy soils](https://openalex.org/W7161576802)<br><small>with [Ruiling Ma](/cdr-researcher-census/researchers/ruiling-ma-a5064604/), Kun Cheng, [Qi Yi](/cdr-researcher-census/researchers/qi-yi-a5103667/), [Rongjun Bian](/cdr-researcher-census/researchers/rongjun-bian-a5072829/), Ruiyu Wang and 6 more</small> | Biochar | 3 |
-| 2026 | [Investigating the effects of co-applied basalt and biochar on carbon removal efficiency and grain yield in rice paddy](https://openalex.org/W7154597897)<br><small>with Xueliu Gong, Chenglong Ye, Jiarong Wu, Jingsong Qin, Jinkai Zhao, [Jufeng Zheng](/cdr-researcher-census/researchers/jufeng-zheng-a5100736/) and 6 more</small> | Biochar; Enhanced Weathering | 1 |
+| 2026 | [Depth-dependent microbial necromass carbon accumulation responses to long-term biochar amendment in croplands](https://doi.org/10.1007/s42773-026-00577-0)<br><small>with Kaiyue Song, [Jufeng Zheng](/cdr-researcher-census/researchers/jufeng-zheng-a5100736/), Kun Cheng, [Qi Yi](/cdr-researcher-census/researchers/qi-yi-a5103667/), [Rongjun Bian](/cdr-researcher-census/researchers/rongjun-bian-a5072829/), [Ruiling Ma](/cdr-researcher-census/researchers/ruiling-ma-a5064604/) and 4 more</small> | Biochar | 4 |
+| 2026 | [Biochar enhances rice rhizodeposited carbon stabilization through distinct pathways of iron association and aggregate occlusion in two contrasting paddy soils](https://doi.org/10.1007/s00374-026-02018-3)<br><small>with [Ruiling Ma](/cdr-researcher-census/researchers/ruiling-ma-a5064604/), Kun Cheng, [Qi Yi](/cdr-researcher-census/researchers/qi-yi-a5103667/), [Rongjun Bian](/cdr-researcher-census/researchers/rongjun-bian-a5072829/), Ruiyu Wang and 6 more</small> | Biochar | 3 |
+| 2026 | [Investigating the effects of co-applied basalt and biochar on carbon removal efficiency and grain yield in rice paddy](https://doi.org/10.1016/j.jenvman.2026.129708)<br><small>with Xueliu Gong, Chenglong Ye, Jiarong Wu, Jingsong Qin, Jinkai Zhao, [Jufeng Zheng](/cdr-researcher-census/researchers/jufeng-zheng-a5100736/) and 6 more</small> | Biochar; Enhanced Weathering | 1 |
 | 2025 | [Biochar amendment reduced microbial necromass carbon accumulation in a paddy soil profile](https://doi.org/10.1016/j.jia.2025.10.001)<br><small>Journal of Integrative Agriculture · with [Ruiling Ma](/cdr-researcher-census/researchers/ruiling-ma-a5064604/), Dingyao Lei, [Qi Yi](/cdr-researcher-census/researchers/qi-yi-a5103667/), [Rongjun Bian](/cdr-researcher-census/researchers/rongjun-bian-a5072829/), Shuo Jiang, Suping Ji and 5 more</small> | Biochar | 3 |
-| 2024 | [Changes in aggregate-associated carbon pools and chemical composition of topsoil organic matter following crop residue amendment in forms of straw, manure and biochar in a paddy soil](https://openalex.org/W4400601696)<br><small>with Shuotong Chen, Feng Xiao, [Jufeng Zheng](/cdr-researcher-census/researchers/jufeng-zheng-a5100736/), Kun Cheng, [Lianqing Li](/cdr-researcher-census/researchers/lianqing-li-a5077819/), Qingmei Lin and 6 more</small> | Biochar | 59 |
+| 2024 | [Changes in aggregate-associated carbon pools and chemical composition of topsoil organic matter following crop residue amendment in forms of straw, manure and biochar in a paddy soil](https://doi.org/10.1016/j.geoderma.2024.116967)<br><small>with Shuotong Chen, Feng Xiao, [Jufeng Zheng](/cdr-researcher-census/researchers/jufeng-zheng-a5100736/), Kun Cheng, [Lianqing Li](/cdr-researcher-census/researchers/lianqing-li-a5077819/), Qingmei Lin and 6 more</small> | Biochar | 59 |
 
 ---
 

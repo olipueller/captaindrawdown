@@ -1,7 +1,7 @@
 ---
 title: "Kadambot H. M. Siddique"
 description: "Kadambot H. M. Siddique, The University of Western Australia, Australia. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 30 by activity, 418 by citations). 1429 publications, h-index 139, 76,253 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/kadambot-h-m-siddique-a5082109/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,15 +44,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 8, BECCS 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: Biochar 8, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Weathering of biochar: implications to soil health, carbon sequestration and soil remediation](https://openalex.org/W7162297556)<br><small>with [Nanthi Bolan](/cdr-researcher-census/researchers/nanthi-bolan-a5007065/), [Arthur Groß](/cdr-researcher-census/researchers/arthur-gro-a5072098/), David Houben, Joshua T. Padilla, José Lucas Martins Melo, Kurt Arnold Spokas and 5 more</small> | Biochar | 7 |
-| 2026 | [Reconciling soil health benefits with the carbon sequestration potential of organic carbonaceous amendments](https://openalex.org/W7153551221)<br><small>with [Nanthi Bolan](/cdr-researcher-census/researchers/nanthi-bolan-a5007065/), Ch. Srinivasarao, Charles Spillane, Jaishankar Nagarajan, Juhi Gupta, Manish Kumar and 7 more</small> | Biochar | 0 |
-| 2026 | [Long-term straw-derived biochar can improve maize productivity by altering soil aggregation, stoichiometric imbalance and carbon accumulation in semiarid farmland](https://openalex.org/W7238748539)<br><small>with E K Liu, Guoxia Zhou, Lin Sun, Peng Zhang, Shutong Guo, Ting Wei and 2 more</small> | Biochar | 0 |
+| 2026 | [Weathering of biochar: implications to soil health, carbon sequestration and soil remediation](https://doi.org/10.1007/s42773-026-00615-x)<br><small>with [Nanthi Bolan](/cdr-researcher-census/researchers/nanthi-bolan-a5007065/), [Arthur Groß](/cdr-researcher-census/researchers/arthur-gro-a5072098/), David Houben, Joshua T. Padilla, José Lucas Martins Melo, Kurt Arnold Spokas and 5 more</small> | Biochar | 7 |
+| 2026 | [Reconciling soil health benefits with the carbon sequestration potential of organic carbonaceous amendments](https://doi.org/10.1016/bs.agron.2026.03.001)<br><small>with [Nanthi Bolan](/cdr-researcher-census/researchers/nanthi-bolan-a5007065/), Ch. Srinivasarao, Charles Spillane, Jaishankar Nagarajan, Juhi Gupta, Manish Kumar and 7 more</small> | Biochar | 0 |
+| 2026 | [Long-term straw-derived biochar can improve maize productivity by altering soil aggregation, stoichiometric imbalance and carbon accumulation in semiarid farmland](https://doi.org/10.1016/j.fcr.2026.110812)<br><small>with E K Liu, Guoxia Zhou, Lin Sun, Peng Zhang, Shutong Guo, Ting Wei and 2 more</small> | Biochar | 0 |
 | 2025 | [Land-based climate mitigation strategies for achieving net zero emissions in India](https://doi.org/10.3389/fclim.2025.1538816)<br><small>Frontiers in Climate · with Deepak Jaiswal, A. S. Sajitha, Amit Kushwaha, T. R. Jayalekshmi, Sruthi Surendran</small> | BECCS | 11 |
-| 2025 | [Mitigation of Greenhouse Gas Emissions Using Straw Biochar in Arid Regions of Northwest China: Evidence from Field Experiments](https://openalex.org/W4409658466)<br><small>with Dongliang Zhang, Jiayin Pang, Wei Yang, Yonglin Jia, [Zhongyi Qu](/cdr-researcher-census/researchers/zhongyi-qu-a5031916/)</small> | Biochar | 6 |
+| 2025 | [Mitigation of Greenhouse Gas Emissions Using Straw Biochar in Arid Regions of Northwest China: Evidence from Field Experiments](https://doi.org/10.3390/agronomy15051007)<br><small>with Dongliang Zhang, Jiayin Pang, Wei Yang, Yonglin Jia, [Zhongyi Qu](/cdr-researcher-census/researchers/zhongyi-qu-a5031916/)</small> | Biochar | 6 |
 | 2025 | [Biochar and moisture variability shape soil carbon pools via microbial carbon-degrading genes](https://doi.org/10.1016/j.jenvman.2025.128157)<br><small>Journal of Environmental Management · with Yue Pan, Hongpeng Guo, Hongtao Zou, Jie Meng, Na Yu, [Nanthi Bolan](/cdr-researcher-census/researchers/nanthi-bolan-a5007065/) and 5 more</small> | Biochar | 1 |
 | 2023 | [Environment and agricultural practices regulate enhanced biochar-induced soil carbon pools and crop yield: A meta-analysis](https://doi.org/10.1016/j.scitotenv.2023.167290)<br><small>The Science of The Total Environment · with Nanhai Zhang, Enke Liu, Gaoxiang Liu, Qi‐Lin Zhang, Shikun Sun, Xiaolong Ren and 5 more</small> | Biochar | 72 |
 | 2023 | [The response of crop yield, carbon sequestration, and global warming potential to straw and biochar applications: A meta-analysis](https://doi.org/10.1016/j.scitotenv.2023.167884)<br><small>The Science of The Total Environment · with Rong Liu, Hao Feng, Jiawang Zhong, Peng Zhao, Qin’ge Dong, Xiangsheng Zhan and 1 more</small> | Biochar | 42 |

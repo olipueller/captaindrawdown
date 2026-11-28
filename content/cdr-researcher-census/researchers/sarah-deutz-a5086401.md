@@ -1,7 +1,7 @@
 ---
 title: "Sarah Deutz"
 description: "Sarah Deutz, Forschungszentrum Jülich, Germany. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 839 by activity, 37 by citations; Europe rank 204 by activity, 13 by citations). 43 publications, h-index 10, 2,206 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/sarah-deutz-a5086401/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,14 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: DAC 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [From Diverse Perspectives to Informed Policymaking -An Interdisciplinary Perspective on the Assessment of DACCS and Other Terrestrial CDR Technologies](https://doi.org/10.2139/ssrn.5278865)<br><small>SSRN Electronic Journal (preprint) · with Lara Meuleneers, [Daniel Rezo](/cdr-researcher-census/researchers/daniel-rezo-a5093964/), [Detlef Stolten](/cdr-researcher-census/researchers/detlef-stolten-a5004526/), [Freia Harzendorf](/cdr-researcher-census/researchers/freia-harzendorf-a5028836/), Linda Engelmann, Martina Ziefle and 7 more</small> | DAC | 4 |
 | 2024 | [Identifying Data Gaps and Research Needs in Life Cycle Assessment of Direct Air Carbon Capture and Storage](https://doi.org/10.2139/ssrn.5042798)<br><small>SSRN Electronic Journal · with Lara Meuleneers, Carla Esch, [Daniel Rezo](/cdr-researcher-census/researchers/daniel-rezo-a5093964/), Matthias Weßling, [Patrik Postweiler](/cdr-researcher-census/researchers/patrik-postweiler-a5056523/), [Niklas von der Aßen](/cdr-researcher-census/researchers/niklas-von-der-aen-a5054263/)</small> | DAC | 0 |
 | 2021 | [Life-cycle assessment of an industrial direct air capture process based on temperature–vacuum swing adsorption](https://doi.org/10.1038/s41560-020-00771-9)<br><small>Nature Energy · with [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/)</small> | DAC | 703 |
-| 2021 | [How (Carbon) Negative Is Direct Air Capture? Life Cycle Assessment of an Industrial Temperature-Vacuum Swing Adsorption Process](https://openalex.org/W4247874781)<br><small>preprint · with [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/)</small> | DAC | 3 |
+| 2021 | [How (Carbon) Negative Is Direct Air Capture? Life Cycle Assessment of an Industrial Temperature-Vacuum Swing Adsorption Process](https://doi.org/10.26434/chemrxiv.12833747)<br><small>preprint · with [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/)</small> | DAC | 3 |
 
 ---
 

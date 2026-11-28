@@ -1,14 +1,14 @@
 ---
 title: "Research on biomass burial"
-description: "113 scientific works on storing biomass or bio-oil without burning it since 2010, by 413 researchers: growth per year, kind of work, evidence and funders."
+description: "111 scientific works on storing biomass or bio-oil without burning it since 2010, by 413 researchers: growth per year, kind of work, evidence and funders."
 url: "/cdr-researcher-census/pathways/biomass-burial/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--biomass-burial" aria-hidden="true"></span>Biomass burial</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **113 scientific works** on storing biomass or bio-oil without burning it published since 2010, written by **413 researchers**. 381 of them have a work since 2021: that is the number in the row above and the base of the [top lists](/data/researchers/biomass-burial/). A work counts when biomass burial is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<span class="cd-pwchip"><span class="cd-pw cd-pw--biomass-burial" aria-hidden="true"></span>Biomass burial</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **111 scientific works** on storing biomass or bio-oil without burning it published since 2010, written by **413 researchers**. 381 of them have a work since 2021: that is the number in the row above and the base of the [top lists](/data/researchers/biomass-burial/). A work counts when biomass burial is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
 
 - **26** works in 2025, **0** in 2020
 - **32** works in 2026 up to 28 Nov
-- **110** researchers publishing in 2025, **103** of them with their first work in the field
+- **105** researchers publishing in 2025, **100** of them with their first work in the field
 
 ## Works per year
 
@@ -20,7 +20,7 @@ url: "/cdr-researcher-census/pathways/biomass-burial/"
 
 ## Researchers
 
-110 researchers published on biomass burial in 2025; 103 of them had not published in the field before. In 2020 it was 0 researchers.
+105 researchers published on biomass burial in 2025; 100 of them had not published in the field before. In 2020 it was 0 researchers.
 
 ![Researchers publishing per year on biomass burial; 2026 is striped because it runs to 28 Nov](/charts/pathways/biomass-burial-researchers-per-year.png)
 

@@ -1,7 +1,7 @@
 ---
 title: "Soon‐Il An"
 description: "Soon‐Il An, Yonsei University, South Korea. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 21 by activity, 68 by citations). 368 publications, h-index 53, 15,280 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/soonil-an-a5033866/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,15 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-14 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 14. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+13 CDR-relevant works since 2021, by pathway: CDR in general 13. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Responses of extreme fire weather to CO 2 emission reductions and underlying mechanisms](https://openalex.org/W7119820560)<br><small>with Sanjit Kumar Mondal, Seungmok Paik, Seung‐Ki Min, Yujin Kim</small> | CDR in general | 0 |
-| 2026 | [Hysteresis of Global Wind Energy Resources Under Symmetric CO₂ Forcing](https://openalex.org/W7204128681)<br><small>with Young‐Min Yang, Alaa Al Khourdajie, Jae-Heung Park, Bin Wang</small> | CDR in general | 0 |
+| 2026 | [Responses of extreme fire weather to CO 2 emission reductions and underlying mechanisms](https://doi.org/10.1126/sciadv.adw4705)<br><small>with Sanjit Kumar Mondal, Seungmok Paik, Seung‐Ki Min, Yujin Kim</small> | CDR in general | 0 |
+| 2026 | [Hysteresis of Global Wind Energy Resources Under Symmetric CO₂ Forcing](https://doi.org/10.1007/s13143-026-00452-9)<br><small>with Young‐Min Yang, Alaa Al Khourdajie, Jae-Heung Park, Bin Wang</small> | CDR in general | 0 |
 | 2025 | [Continued permafrost ecosystem carbon loss under net-zero and negative emissions](https://doi.org/10.1126/sciadv.adn8819)<br><small>Science Advances · with So‐Won Park, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/), Jin-Hyuk Mun, [Jongsoo Shin](/cdr-researcher-census/researchers/jongsoo-shin-a5079999/), Jung Soo Mun, [Norman Julius Steinert](/cdr-researcher-census/researchers/norman-julius-steinert-a5029222/) and 1 more</small> | CDR in general | 28 |
 | 2025 | [Asymmetric response of Northern Hemisphere near-surface wind speed to CO <sub>2</sub> removal](https://doi.org/10.5194/wcd-6-1107-2025)<br><small>Weather and Climate Dynamics · with Zhibo Li, Chao Liu, César Azorín-Molina, Deliang Chen, [Jongsoo Shin](/cdr-researcher-census/researchers/jongsoo-shin-a5079999/), Xu Yang and 3 more</small> | CDR in general | 3 |
-| 2025 | [Asymmetric response of European near-surface wind speed to CO <sub>2</sub> removal](https://doi.org/10.5194/egusphere-2025-1377)<br><small>preprint · with Zhibo Li, Chao Liu, César Azorín-Molina, Deliang Chen, [Jongsoo Shin](/cdr-researcher-census/researchers/jongsoo-shin-a5079999/), Yang Xu and 2 more</small> | CDR in general | 0 |
 | 2024 | [Pervasive fire danger continued under a negative emission scenario](https://doi.org/10.1038/s41467-024-54339-2)<br><small>Nature Communications · with Hyo-Jeong Kim, Jin‐Soo Kim, Ji‐Hoon Oh, [Jongsoo Shin](/cdr-researcher-census/researchers/jongsoo-shin-a5079999/), [Jong‐Seong Kug](/cdr-researcher-census/researchers/jongseong-kug-a5091389/)</small> | CDR in general | 11 |
 | 2024 | [Strong El Niño and La Niña precipitation—sea surface temperature sensitivity under a carbon removal scenario](https://doi.org/10.1038/s43247-024-01958-8)<br><small>Communications Earth & Environment · with Chao Liu, Soong‐Ki Kim, Zixiang Yan, Seungmok Paik</small> | CDR in general | 9 |
 | 2024 | [Delayed recovery of Atlantic meridional ocean circulation threatens Europe-wide gross primary productivity under positive and negative CO2 emissions](http://dx.doi.org/10.21203/rs.3.rs-3831926/v1)<br><small>Research Square (Research Square) (preprint) · with Young‐Min Yang, Bin Wang, [Jongsoo Shin](/cdr-researcher-census/researchers/jongsoo-shin-a5079999/), [Jong‐Seong Kug](/cdr-researcher-census/researchers/jongseong-kug-a5091389/), June‐Yi Lee, [Sang‐Wook Yeh](/cdr-researcher-census/researchers/sangwook-yeh-a5031307/) and 2 more</small> | CDR in general | 0 |

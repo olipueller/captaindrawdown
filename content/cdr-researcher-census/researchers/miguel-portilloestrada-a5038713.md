@@ -1,7 +1,7 @@
 ---
 title: "Miguel Portillo‐Estrada"
 description: "Miguel Portillo‐Estrada, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 262 by activity, 88 by citations). 70 publications, h-index 24, 2,090 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/miguel-portilloestrada-a5038713/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -44,13 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Enhanced Weathering 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Weathering without realizing inorganic CO <sub>2</sub> removal revealed through base cation monitoring](https://openalex.org/W7152405507)<br><small>with [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), [Harun Niron](/cdr-researcher-census/researchers/harun-niron-a5045276/), J. T. Hartmann, [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/), [Jet Rijnders](/cdr-researcher-census/researchers/jet-rijnders-a5052294/), [Laura Steinwidder](/cdr-researcher-census/researchers/laura-steinwidder-a5058405/) and 7 more</small> | Enhanced Weathering | 25 |
+| 2026 | [Weathering without realizing inorganic CO <sub>2</sub> removal revealed through base cation monitoring](https://doi.org/10.5194/soil-12-421-2026)<br><small>with [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), [Harun Niron](/cdr-researcher-census/researchers/harun-niron-a5045276/), J. T. Hartmann, [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/), [Jet Rijnders](/cdr-researcher-census/researchers/jet-rijnders-a5052294/), [Laura Steinwidder](/cdr-researcher-census/researchers/laura-steinwidder-a5058405/) and 6 more</small> | Enhanced Weathering | 25 |
 | 2023 | [Basalt addition improves the performance of young grassland monocultures under more persistent weather featuring longer dry and wet spells](https://doi.org/10.1016/j.agrformet.2023.109610)<br><small>Agricultural and Forest Meteorology · with Simon Reynaert, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), [Erik Verbruggen](/cdr-researcher-census/researchers/erik-verbruggen-a5085648/), Hans J. De Boeck, [Ivan A. Janssens](/cdr-researcher-census/researchers/ivan-a-janssens-a5013418/), Ivan Nijs and 3 more</small> | Enhanced Weathering | 18 |
-| 2023 | [Basalt Addition Improved Climate Change Adaptation Potential of Young Grassland Monocultures Under More Persistent Precipitation Regimes](http://dx.doi.org/10.2139/ssrn.4409460)<br><small>SSRN Electronic Journal (preprint) · with Simon Reynaert, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), [Erik Verbruggen](/cdr-researcher-census/researchers/erik-verbruggen-a5085648/), Hans J. De Boeck, [Ivan A. Janssens](/cdr-researcher-census/researchers/ivan-a-janssens-a5013418/), Ivan Nijs and 3 more</small> | Enhanced Weathering | 1 |
 | 2022 | [Enhanced Weathering Using Basalt Rock Powder: Carbon Sequestration, Co-benefits and Risks in a Mesocosm Study With Solanum tuberosum](https://doi.org/10.3389/fclim.2022.869456)<br><small>Frontiers in Climate · with [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/), [Peter Wade](/cdr-researcher-census/researchers/peter-wade-a5078655/), Samuel Ijiehon, [Sílvia Poblador](/cdr-researcher-census/researchers/silvia-poblador-a5084556/), [Sara Vicca](/cdr-researcher-census/researchers/sara-vicca-a5006929/)</small> | Enhanced Weathering | 166 |
 
 ---

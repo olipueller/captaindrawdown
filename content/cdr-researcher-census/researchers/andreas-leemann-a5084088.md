@@ -1,7 +1,7 @@
 ---
 title: "Andreas Leemann"
 description: "Andreas Leemann, Empa, Switzerland. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1868 by activity, 21 by citations; Europe rank 364 by activity, 9 by citations). 193 publications, h-index 49, 7,642 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/andreas-leemann-a5084088/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -41,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant works since 2021, by pathway: Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2022 | [CO2 storage in cement and concrete by mineral carbonation](https://openalex.org/W4290052597)<br><small>with [Alexander German](/cdr-researcher-census/researchers/alexander-german-a5007740/), [Barbara Lothenbach](/cdr-researcher-census/researchers/barbara-lothenbach-a5073259/), [Frank Winnefeld](/cdr-researcher-census/researchers/frank-winnefeld-a5014761/)</small> | Mineralization | 233 |
+| 2022 | [CO2 storage in cement and concrete by mineral carbonation](https://doi.org/10.1016/j.cogsc.2022.100672)<br><small>with [Alexander German](/cdr-researcher-census/researchers/alexander-german-a5007740/), [Barbara Lothenbach](/cdr-researcher-census/researchers/barbara-lothenbach-a5073259/), [Frank Winnefeld](/cdr-researcher-census/researchers/frank-winnefeld-a5014761/)</small> | Mineralization | 233 |
 
 ---
 

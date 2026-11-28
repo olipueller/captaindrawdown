@@ -1,7 +1,7 @@
 ---
 title: "Sarah Delmenico"
 description: "Sarah Delmenico, HES-SO Genève, Switzerland. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 44 by activity, 116 by citations; Europe rank 20 by activity, 31 by citations). 3 publications, h-index 1, 9 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/sarah-delmenico-a5114437/"
 layout: "researcher"
 pathway: "Biomass Burial"
@@ -40,11 +40,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biomass Burial 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant works since 2021, by pathway: Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Potential contribution of biogenic materials in new and renovated buildings towards carbon budgets and storage in Switzerland](https://openalex.org/W7124430471)<br><small>with [Guillaume Habert](/cdr-researcher-census/researchers/guillaume-habert-a5027931/), [Lionel Rinquet](/cdr-researcher-census/researchers/lionel-rinquet-a5040008/), [Thomas Jusselme](/cdr-researcher-census/researchers/thomas-jusselme-a5065368/), [Yasmine Dominique Priore](/cdr-researcher-census/researchers/yasmine-dominique-priore-a5032735/)</small> | Biomass Burial | 7 |
+| 2026 | [Potential contribution of biogenic materials in new and renovated buildings towards carbon budgets and storage in Switzerland](https://doi.org/10.1016/j.jclepro.2026.147558)<br><small>with [Guillaume Habert](/cdr-researcher-census/researchers/guillaume-habert-a5027931/), [Lionel Rinquet](/cdr-researcher-census/researchers/lionel-rinquet-a5040008/), [Thomas Jusselme](/cdr-researcher-census/researchers/thomas-jusselme-a5065368/), [Yasmine Dominique Priore](/cdr-researcher-census/researchers/yasmine-dominique-priore-a5032735/)</small> | Biomass Burial | 7 |
 
 ---
 

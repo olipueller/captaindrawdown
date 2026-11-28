@@ -1,7 +1,7 @@
 ---
 title: "Iris Holzer"
 description: "Iris Holzer, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 96 by activity, 94 by citations). 20 publications, h-index 7, 235 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/iris-holzer-a5020373/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 7, Biochar 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Enhanced Weathering 7, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://openalex.org/W7168623015)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 98 more</small> | Enhanced Weathering | 5 |
+| 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://doi.org/10.70212/cdrxiv.2026417.v1)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 98 more</small> | Enhanced Weathering | 5 |
 | 2025 | [Combining organic amendments with enhanced rock weathering shifts soil carbon storage in croplands](https://doi.org/10.1016/j.scitotenv.2025.180179)<br><small>The Science of The Total Environment · with [Jaeeun Sohng](/cdr-researcher-census/researchers/jaeeun-sohng-a5054138/), Anthony Debons, [Benjamin Z. Houlton](/cdr-researcher-census/researchers/benjamin-z-houlton-a5072170/), Heath Goertzen, [Isabel P. Montañez](/cdr-researcher-census/researchers/isabel-p-montanez-a5081538/), Jasquelin Peña and 4 more</small> | Enhanced Weathering | 22 |
 | 2025 | [Preliminary assessment of crushed rock, compost, and biochar amendments on soil physical properties](https://doi.org/10.1002/ael2.70028)<br><small>Agricultural & Environmental Letters · with Sarah A. Costanzo, Amber Davenport, [Benjamin Z. Houlton](/cdr-researcher-census/researchers/benjamin-z-houlton-a5072170/), Nall I. Moonilall, Mallika Nocco</small> | Biochar; Enhanced Weathering | 8 |
 | 2024 | [Reduced accrual of mineral-associated organic matter after two years of enhanced rock weathering in cropland soils, though no net losses of soil organic carbon](https://doi.org/10.1007/s10533-024-01160-0)<br><small>Biogeochemistry · with [Noah W. Sokol](/cdr-researcher-census/researchers/noah-w-sokol-a5011737/), [Benjamin Z. Houlton](/cdr-researcher-census/researchers/benjamin-z-houlton-a5072170/), Emily K. Geoghegan, Eric Slessarev, Heath Goertzen, [Isabel P. Montañez](/cdr-researcher-census/researchers/isabel-p-montanez-a5081538/) and 7 more</small> | Enhanced Weathering | 57 |

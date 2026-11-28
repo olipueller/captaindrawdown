@@ -1,7 +1,7 @@
 ---
 title: "Sonja G. Keel"
 description: "Sonja G. Keel, Agroscope, Switzerland. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 50 by activity, 82 by citations). 86 publications, h-index 23, 3,552 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/sonja-g-keel-a5055705/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,15 +44,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 5. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Biochar 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Feasible Carbon Sequestration Potential in European Agricultural Mineral Soils Through Improved Management](https://openalex.org/W7163002390)<br><small>with Felix Seidel, Christoph Rosinger, Claudia Di Bene, [Daniel P. Rasse](/cdr-researcher-census/researchers/daniel-p-rasse-a5060395/), Daria Seitz, Eugenio Díaz‐Pinés and 15 more</small> | Biochar | 3 |
+| 2026 | [Feasible Carbon Sequestration Potential in European Agricultural Mineral Soils Through Improved Management](https://doi.org/10.1111/ejss.70357)<br><small>with Felix Seidel, Christoph Rosinger, Claudia Di Bene, [Daniel P. Rasse](/cdr-researcher-census/researchers/daniel-p-rasse-a5060395/), Daria Seitz, Eugenio Díaz‐Pinés and 15 more</small> | Biochar | 3 |
 | 2025 | [Efficiency of Plant Biomass Processing Pathways for Long‐Term Soil Carbon Storage](https://doi.org/10.1111/ejss.70074)<br><small>European Journal of Soil Science · with [Alice Budai](/cdr-researcher-census/researchers/alice-budai-a5036047/), Brieuc Hardy, [Claudio Mondini](/cdr-researcher-census/researchers/claudio-mondini-a5039901/), César Plaza, Florent Levavasseur, Lars Elsgaard and 2 more</small> | Biochar | 12 |
 | 2023 | [The importance of biochar quality and pyrolysis yield for soil carbon sequestration in practice](https://doi.org/10.1111/ejss.13396)<br><small>European Journal of Soil Science · with Leonor Rodrigues, [Alice Budai](/cdr-researcher-census/researchers/alice-budai-a5036047/), Brieuc Hardy, [Claudio Mondini](/cdr-researcher-census/researchers/claudio-mondini-a5039901/), César Plaza, Lars Elsgaard and 1 more</small> | Biochar | 98 |
 | 2023 | [Soil carbon sequestration potential bounded by population growth, land availability, food production, and climate change](https://doi.org/10.1080/17583004.2023.2244456)<br><small>Carbon Management · with Albert von Ow, Daniel Bretscher, [Jens Leifeld](/cdr-researcher-census/researchers/jens-leifeld-a5078135/), Chloé Wüst‐Galley</small> | Biochar | 25 |
-| 2023 | [La puissance de la pyrolyse - Qualité et rendement du biochar pour la séquestration du carbone dans le sol en pratique](https://openalex.org/W4414856023)<br><small>with Leonor Rodrigues, [Alice Budai](/cdr-researcher-census/researchers/alice-budai-a5036047/), Brieuc Hardy, [Claudio Mondini](/cdr-researcher-census/researchers/claudio-mondini-a5039901/), César Plaza, Lars Elsgaard and 1 more</small> | Biochar | 1 |
+| 2023 | [La puissance de la pyrolyse - Qualité et rendement du biochar pour la séquestration du carbone dans le sol en pratique](https://doi.org/10.5281/zenodo.14861265)<br><small>with Leonor Rodrigues, [Alice Budai](/cdr-researcher-census/researchers/alice-budai-a5036047/), Brieuc Hardy, [Claudio Mondini](/cdr-researcher-census/researchers/claudio-mondini-a5039901/), César Plaza, Lars Elsgaard and 1 more</small> | Biochar | 1 |
 
 ---
 

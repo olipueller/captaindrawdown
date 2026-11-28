@@ -1,7 +1,7 @@
 ---
 title: "Fengming Xi"
 description: "Fengming Xi, Institute of Applied Ecology, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 58 by activity, 127 by citations). 80 publications, h-index 27, 5,767 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/fengming-xi-a5031813/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -41,13 +41,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: Mineralization 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [Natural Carbonation of Alkaline Industrial Wastes: A Large-Scale, Unaccounted Sink for CO2](https://doi.org/10.21203/rs.3.rs-5763182/v1)<br><small>preprint · with Anlin Shao, Gang Liu, Jiaoyue Wang, Le Niu, Longfei Bing, Mingjing Ma and 3 more</small> | Mineralization | 1 |
-| 2024 | [Carbon uptake by cement in China: Estimation and contribution to carbon neutrality goals](https://openalex.org/W4394759382)<br><small>with Jiaoyue Wang, Le Niu, Mingjing Ma, Wenfeng Zhang, Zhu Liu, Zi Huang</small> | Mineralization | 26 |
-| 2022 | [Quantitative analysis of CO2 uptake by alkaline solid wastes in China](https://openalex.org/W4281773085)<br><small>with Jiaoyue Wang, Le Niu, Longfei Bing, Mingjing Ma, Rui Guo, Wenfeng Zhang and 2 more</small> | Mineralization | 24 |
+| 2024 | [Carbon uptake by cement in China: Estimation and contribution to carbon neutrality goals](https://doi.org/10.1007/s11430-023-1276-6)<br><small>with Jiaoyue Wang, Le Niu, Mingjing Ma, Wenfeng Zhang, Zhu Liu, Zi Huang</small> | Mineralization | 26 |
+| 2022 | [Quantitative analysis of CO2 uptake by alkaline solid wastes in China](https://doi.org/10.1016/j.jclepro.2022.132454)<br><small>with Jiaoyue Wang, Le Niu, Longfei Bing, Mingjing Ma, Rui Guo, Wenfeng Zhang and 2 more</small> | Mineralization | 24 |
 | 2021 | [Calculation method and model of carbon sequestration by urban buildings: An example from Shenyang](https://doi.org/10.1016/j.jclepro.2021.128450)<br><small>Journal of Cleaner Production · with Peiying Li, Longfei Bing, Tiemao Shi, Zitong Wang</small> | Mineralization | 26 |
 
 ---

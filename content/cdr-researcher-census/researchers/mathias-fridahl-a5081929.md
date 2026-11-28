@@ -1,7 +1,7 @@
 ---
 title: "Mathias Fridahl"
 description: "Mathias Fridahl, Linköping University, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 15 by activity, 47 by citations; Europe rank 12 by activity, 26 by citations), CDR in general (worldwide rank 96 by activity, 16 by citations; Europe rank 66 by activity, 14 by citations). 85 publications, h-index 29, 2,303 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/mathias-fridahl-a5081929/"
 layout: "researcher"
 pathway: "BECCS"
@@ -45,11 +45,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-22 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 10, CDR in general 8, Biochar 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+21 CDR-relevant works since 2021, by pathway: BECCS 10, CDR in general 8, Biochar 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [A liability for the climate impact of foods for financing negative emissions](https://openalex.org/W7160820286)<br><small>with Emma Moberg, Anders Lyngfelt</small> | CDR in general | 3 |
+| 2026 | [A liability for the climate impact of foods for financing negative emissions](https://doi.org/10.1177/29768659261449305)<br><small>with Emma Moberg, Anders Lyngfelt</small> | CDR in general | 3 |
 | 2025 | [Bio-CCS i fjärrvärmesektorn](https://openalex.org/W7205543030)<br><small>with Alexander Olsson, Clara Haag Johansson, Emil Nyholm, Gry Møl Mortensen, Håkan Sköldberg, J. Westerberg and 5 more</small> | BECCS | 1 |
 | 2024 | [Forerunner city or net-zero opportunist? Carbon dioxide removal in Stockholm, residual emissions and risks of mitigation deterrence](https://doi.org/10.1016/j.erss.2024.103567)<br><small>Energy Research & Social Science · with Alexander Olsson, Anders Hansson, Emily Rodriguez, Sigrid Jansson</small> | BECCS | 31 |
 | 2024 | [Potential and goal conflicts in reverse auction design for bioenergy with carbon capture and storage (BECCS)](https://doi.org/10.1186/s12302-024-00971-0)<br><small>Environmental Sciences Europe · with [Kenneth Möllersten](/cdr-researcher-census/researchers/kenneth-mollersten-a5081022/), Liv Lundberg, [Wilfried Rickels](/cdr-researcher-census/researchers/wilfried-rickels-a5020112/)</small> | BECCS | 11 |
@@ -69,7 +69,6 @@ robots: "index, follow"
 | 2021 | [Boundary Work and Interpretations in the IPCC Review Process of the Role of Bioenergy With Carbon Capture and Storage (BECCS) in Limiting Global Warming to 1.5°C](https://doi.org/10.3389/fclim.2021.643224)<br><small>Frontiers in Climate · with Anders Hansson, Jonas Anshelm, Simon Haikola</small> | BECCS | 47 |
 | 2021 | [What are the potential paths for carbon capture and storage in Sweden? A multi-level assessment of historical and current developments](https://doi.org/10.1016/j.erss.2021.102452)<br><small>Energy Research & Social Science · with Adrian Lefvert, Emily Rodriguez, Simon Haikola, [Stefan Grönkvist](/cdr-researcher-census/researchers/stefan-gronkvist-a5027184/), Anders Hansson</small> | BECCS | 47 |
 | 2021 | [Biochar Deployment Drivers and Barriers in Least Developed Countries](https://doi.org/10.1007/978-3-030-22759-3_324-1)<br><small>with Peter Msumali Rogers, Simon Haikola, Anders Hansson</small> | Biochar | 26 |
-| 2021 | [Biochar Deployment Drivers and Barriers in Least Developed Countries](https://doi.org/10.1007/978-3-030-57281-5_324)<br><small>with Peter Msumali Rogers, Simon Haikola, Anders Hansson</small> | Biochar | 5 |
 | 2021 | [Aktörspreferenser i design av ett stödsystem för bio-CCS](https://openalex.org/W3182496859)<br><small>with Liv Lundberg</small> | BECCS | 2 |
 
 ---

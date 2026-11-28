@@ -1,7 +1,7 @@
 ---
 title: "Rachel Silcox"
 description: "Rachel Silcox, University of Michigan, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 64 by activity, 1173 by citations). 24 publications, h-index 5, 104 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/rachel-silcox-a5014181/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,18 +44,16 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 8. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Ocean CDR 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Effective Precipitate Cleaning with a Reversible Flow Cell Sustains Stable Energy Intensity for Oceanic CO <sub>2</sub> Removal](https://openalex.org/W7167365258)<br><small>with Fernando Villavicencio, Tavi Kipnis, [Rohini Bala Chandran](/cdr-researcher-census/researchers/rohini-bala-chandran-a5016393/)</small> | Ocean CDR | 1 |
-| 2026 | [Effective Precipitate Cleaning with ReversibleFlow Cell Sustains Stable Energy Intensity forOceanic CO2 Removal](https://doi.org/10.26434/chemrxiv-2026-b66r3)<br><small>with Fernando Villavicencio, Tavi Kipnis, [Rohini Bala Chandran](/cdr-researcher-census/researchers/rohini-bala-chandran-a5016393/)</small> | Ocean CDR | 0 |
-| 2026 | [Modeling and Experimental Evaluation of Electrochemical Reactors for Carbon and Nitrogen Circularity](https://openalex.org/W7162464880) | Ocean CDR | 0 |
+| 2026 | [Effective Precipitate Cleaning with a Reversible Flow Cell Sustains Stable Energy Intensity for Oceanic CO <sub>2</sub> Removal](https://doi.org/10.1021/acs.est.6c06443)<br><small>with Fernando Villavicencio, Tavi Kipnis, [Rohini Bala Chandran](/cdr-researcher-census/researchers/rohini-bala-chandran-a5016393/)</small> | Ocean CDR | 1 |
+| 2026 | [Modeling and Experimental Evaluation of Electrochemical Reactors for Carbon and Nitrogen Circularity](https://doi.org/10.7302/dspace/29701) | Ocean CDR | 0 |
 | 2026 | [EffectivePrecipitateCleaning with a Reversible FlowCell Sustains Stable Energy Intensity for Oceanic CO<sub>2</sub> Removal](https://openalex.org/W7167475952)<br><small>with Fernando Villavicencio, Tavi Kipnis, [Rohini Bala Chandran](/cdr-researcher-census/researchers/rohini-bala-chandran-a5016393/)</small> | Ocean CDR | 0 |
 | 2025 | [Modeling and Experimental Validation of Fouling Removal through Mass Transport Enhancement in a pH-Shifting Electrochemical Device for Oceanic CO <sub>2</sub> Removal](https://doi.org/10.1149/ma2025-02261471mtgabs)<br><small>ECS Meeting Abstracts · with Fernando Villavicencio, Nicole France, Tavi Kipnis, [Rohini Bala Chandran](/cdr-researcher-census/researchers/rohini-bala-chandran-a5016393/)</small> | Ocean CDR | 0 |
 | 2024 | [Demand-side flexibility enables cost savings in a reversible pH-swing electrochemical process for oceanic CO2 removal](http://dx.doi.org/10.1016/j.xcrp.2024.101884)<br><small>Cell Reports Physical Science · with [Rohini Bala Chandran](/cdr-researcher-census/researchers/rohini-bala-chandran-a5016393/)</small> | Ocean CDR | 9 |
 | 2023 | [Modeling and Performance Projections of a Dual-Purpose CO<sub>2</sub> Capture and Energy Storage Device from Oceanwater](https://doi.org/10.1149/ma2023-02472398mtgabs)<br><small>ECS Meeting Abstracts · with [Rohini Bala Chandran](/cdr-researcher-census/researchers/rohini-bala-chandran-a5016393/)</small> | Ocean CDR | 1 |
-| 2023 | [Demand-Side Flexibility Enables Cost Savings for Oceanic CO&lt;sub&gt;2&lt;/sub&gt; Removal: Performance Predictions of a Reversible pH-Swing Electrochemical Process](http://dx.doi.org/10.2139/ssrn.4530814)<br><small>SSRN Electronic Journal (preprint) · with [Rohini Bala Chandran](/cdr-researcher-census/researchers/rohini-bala-chandran-a5016393/)</small> | Ocean CDR | 0 |
 
 ---
 

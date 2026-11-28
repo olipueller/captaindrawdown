@@ -1,7 +1,7 @@
 ---
 title: "Ah‐Hyung Alissa Park"
 description: "Ah‐Hyung Alissa Park, University of California, Los Angeles, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 89 by activity, 1020 by citations). 160 publications, h-index 44, 7,679 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/ahhyung-alissa-park-a5046175/"
 layout: "researcher"
 pathway: "DAC"
@@ -45,14 +45,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-12 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 9, Mineralization 2, Ocean CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+12 CDR-relevant works since 2021, by pathway: DAC 9, Mineralization 2, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Integrated green mechano-chemical assisted recovery of nickel with carbon mineralization of olivine: Mechanisms and life cycle assessment](https://openalex.org/W7138861015)<br><small>with Aaron J. Moment, Braden J. Limb, Dwain Michael Veach, Jason C. Quinn, Jingyao Meng, Sepehr Ghaderi and 1 more</small> | Mineralization | 2 |
-| 2026 | [Dissolution Behaviors and Circular Economy Potential of Waste-to-Energy Fly Ash for Carbon Sequestration and Electrodeposited Zn Recovery](https://openalex.org/W7202194933)<br><small>with Amanda Whai Shin Ooi, Darien Raymond, Hunter B. Vibbert, Kwiyong Kim, Xiao Su, 김용환</small> | Mineralization | 1 |
-| 2026 | [Exploring CO2 Adsorption by Tuning thePore Size in Polyamine-Impregnated Mesoporous Silica for Direct AirCapture](https://openalex.org/W7171348363)<br><small>with M Y Kim, Ingyu Park, Seungin Lee, Yugyeong Sung, Youngjune Park</small> | DAC | 0 |
-| 2026 | [Impregnation of liquid-like nanoparticle organic hybrid materials in mesoporous fiber sorbent with hierarchical structures for scalable direct air capture](https://openalex.org/W7208784480)<br><small>with Yugyeong Sung, [Dong‐Yeun Koh](/cdr-researcher-census/researchers/dongyeun-koh-a5082658/), Ingyu Park, Miseong Kim, Seungin Lee, Yeonwook Kim and 2 more</small> | DAC | 0 |
+| 2026 | [Integrated green mechano-chemical assisted recovery of nickel with carbon mineralization of olivine: Mechanisms and life cycle assessment](https://doi.org/10.1016/j.mineng.2026.110230)<br><small>with Aaron J. Moment, Braden J. Limb, Dwain Michael Veach, Jason C. Quinn, Jingyao Meng, Sepehr Ghaderi and 1 more</small> | Mineralization | 2 |
+| 2026 | [Dissolution Behaviors and Circular Economy Potential of Waste-to-Energy Fly Ash for Carbon Sequestration and Electrodeposited Zn Recovery](https://doi.org/10.1021/acsestengg.6c00391)<br><small>with Amanda Whai Shin Ooi, Darien Raymond, Hunter B. Vibbert, Kwiyong Kim, Xiao Su, 김용환</small> | Mineralization | 1 |
+| 2026 | [Exploring CO2 Adsorption by Tuning thePore Size in Polyamine-Impregnated Mesoporous Silica for Direct AirCapture](https://doi.org/10.1021/acs.energyfuels.6c01421)<br><small>with M Y Kim, Ingyu Park, Seungin Lee, Yugyeong Sung, Youngjune Park</small> | DAC | 0 |
+| 2026 | [Impregnation of liquid-like nanoparticle organic hybrid materials in mesoporous fiber sorbent with hierarchical structures for scalable direct air capture](https://doi.org/10.1016/j.cej.2026.181601)<br><small>with Yugyeong Sung, [Dong‐Yeun Koh](/cdr-researcher-census/researchers/dongyeun-koh-a5082658/), Ingyu Park, Miseong Kim, Seungin Lee, Yeonwook Kim and 2 more</small> | DAC | 0 |
 | 2024 | [A multiphysics model for predicting spatiotemporal temperature profiles in microwave-heated carbon capture processes](https://doi.org/10.1016/j.cej.2024.152977)<br><small>Chemical Engineering Journal · with Raj Bhavsar, Bhavana Bhadriraju, Gahyun Annie Lee, Joseph Sang‐Il Kwon, Satchit Nagpal</small> | DAC | 7 |
 | 2023 | [Water-stable MOFs and hydrophobically encapsulated MOFs for CO2 capture from ambient air and wet flue gas](https://doi.org/10.1016/j.mattod.2023.03.004)<br><small>Materials Today · with Xiaoyang Shi, Ammar Alahmed, Aqil Jamal, Dongjae Kim, Gahyun Annie Lee, Lei Wang and 1 more</small> | DAC | 127 |
 | 2023 | [Encapsulation of Nanoparticle Organic Hybrid Materials within Electrospun Hydrophobic Polymer/Ceramic Fibers for Enhanced CO<sub>2</sub> Capture](https://doi.org/10.1002/adfm.202301649)<br><small>Advanced Functional Materials · with Kyle D. Kersey, Gahyun Annie Lee, Jeffrey H. Xu, [Michelle K. Kidder](/cdr-researcher-census/researchers/michelle-k-kidder-a5064754/), Yong Lak Joo</small> | DAC | 26 |

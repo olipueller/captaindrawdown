@@ -1,7 +1,7 @@
 ---
 title: "Paul de Joannis"
 description: "Paul de Joannis, Université de Lorraine, France. CDR Researcher Census top lists (2026-12): DAC (Europe rank 38 by activity, 419 by citations). 6 publications, h-index 4, 31 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/paul-de-joannis-a5114757/"
 layout: "researcher"
 pathway: "DAC"
@@ -40,17 +40,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 7. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: DAC 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [Techno-economic analysis of packed bed and structured adsorbent for direct air capture](https://doi.org/10.1016/j.ccst.2025.100518)<br><small>Carbon Capture Science & Technology · with Christophe Castel, Mohamed Kanniche, Éric Favre, Olivier Authier</small> | DAC | 15 |
 | 2025 | [Direct Air Capture by Monoethanolamine Absorption with Heat Pump Enhancements](https://doi.org/10.1021/acs.iecr.4c02033)<br><small>Industrial & Engineering Chemistry Research · with Christophe Castel, Mohamed Kanniche, Nicolas Jourdan, Éric Favre, Olivier Authier</small> | DAC | 11 |
 | 2025 | [Techno-Economic Analysis of Hybrid Adsorption–Membrane Separation Processes for Direct Air Capture](https://doi.org/10.3390/chemengineering9050102)<br><small>ChemEngineering · with Christophe Castel, Mohamed Kanniche, Éric Favre, Olivier Authier</small> | DAC | 6 |
-| 2025 | [Intégration de procédés de captage direct du CO₂ dans l'air ambiant dans un système bas-carbone](https://openalex.org/W7154157354) | DAC | 0 |
-| 2025 | [Intégration de procédés de captage direct du CO₂ dans l'air ambiant dans un système bas-carbone](https://openalex.org/W7154548951) | DAC | 0 |
-| 2025 | [Integration of Direct Air Capture (DAC) into a low-carbon system](https://openalex.org/W7154657439) | DAC | 0 |
-| 2024 | [Direct Air Capture by Monoethanolamine Absorption with Heat Pump Enhancements](https://doi.org/10.2139/ssrn.5026318)<br><small>SSRN Electronic Journal · with Christophe Castel, Mohamed Kanniche, Nicolas Jourdan, Éric Favre, Olivier Authier</small> | DAC | 0 |
+| 2025 | [Intégration de procédés de captage direct du CO₂ dans l'air ambiant dans un système bas-carbone](https://doi.org/10.70675/4c4af36czcd88z45afz9540zcee1f67f89ee) | DAC | 0 |
 
 ---
 

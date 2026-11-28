@@ -1,7 +1,7 @@
 ---
 title: "Maximilian Schulte"
 description: "Maximilian Schulte, Wageningen University & Research, Netherlands. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 300 by activity, 98 by citations; Europe rank 117 by activity, 25 by citations). 22 publications, h-index 7, 270 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/maximilian-schulte-a5053884/"
 layout: "researcher"
 pathway: "Biomass Burial"
@@ -41,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biomass Burial 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant works since 2021, by pathway: Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2024 | [Climate change mitigation potentials of wood industry related measures in Hungary](https://openalex.org/W4401529633)<br><small>with [András Polgár](/cdr-researcher-census/researchers/andras-polgar-a5047465/), [Attila Borovics](/cdr-researcher-census/researchers/attila-borovics-a5070492/), [Gábor Kis-Kovács](/cdr-researcher-census/researchers/gabor-kis-kovacs-a5075704/), [Gábor Németh](/cdr-researcher-census/researchers/gabor-nemeth-a5103107/), [Nicklas Forsell](/cdr-researcher-census/researchers/nicklas-forsell-a5027318/), [Péter Kottek](/cdr-researcher-census/researchers/peter-kottek-a5091263/) and 4 more</small> | Biomass Burial | 15 |
+| 2024 | [Climate change mitigation potentials of wood industry related measures in Hungary](https://doi.org/10.1007/s11027-024-10161-1)<br><small>with [András Polgár](/cdr-researcher-census/researchers/andras-polgar-a5047465/), [Attila Borovics](/cdr-researcher-census/researchers/attila-borovics-a5070492/), [Gábor Kis-Kovács](/cdr-researcher-census/researchers/gabor-kis-kovacs-a5075704/), [Gábor Németh](/cdr-researcher-census/researchers/gabor-nemeth-a5103107/), [Nicklas Forsell](/cdr-researcher-census/researchers/nicklas-forsell-a5027318/), [Péter Kottek](/cdr-researcher-census/researchers/peter-kottek-a5091263/) and 4 more</small> | Biomass Burial | 15 |
 
 ---
 

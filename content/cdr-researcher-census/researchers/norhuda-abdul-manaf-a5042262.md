@@ -1,7 +1,7 @@
 ---
 title: "Norhuda Abdul Manaf"
 description: "Norhuda Abdul Manaf, University of Technology Malaysia, Malaysia. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 76 by activity, 1341 by citations). 77 publications, h-index 15, 740 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/norhuda-abdul-manaf-a5042262/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,13 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 3, DAC 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: BECCS 3, DAC 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Operational insights into a biomass gasification with carbon capture as a CO2 removal technology](https://openalex.org/W7138403369)<br><small>with Liew Zheng Liang, Ahmad Aiman Azmi, Ali Abbas, Josephine Hannah Macdonald, [Nilay Shah](/cdr-researcher-census/researchers/nilay-shah-a5078158/), Nursyuhada Kamaruzaman and 1 more</small> | BECCS | 5 |
-| 2026 | [Investment and Operational Optimisation of a Dual Carbon Capture with Bioenergy System](https://openalex.org/W7220857748)<br><small>with Muhammad Fitri Shahrim, Sharmila Loganathan, [Nilay Shah](/cdr-researcher-census/researchers/nilay-shah-a5078158/)</small> | BECCS; DAC | 1 |
-| 2026 | [Synergistic integration of direct air capture in bioenergy systems](https://openalex.org/W7165375642)<br><small>with Nor Syuriaty Jaafar, Noor Fatina Emelin Nor Fadzil, [Nilay Shah](/cdr-researcher-census/researchers/nilay-shah-a5078158/)</small> | BECCS; DAC | 0 |
+| 2026 | [Operational insights into a biomass gasification with carbon capture as a CO2 removal technology](https://doi.org/10.1016/j.energy.2026.140756)<br><small>with Liew Zheng Liang, Ahmad Aiman Azmi, Ali Abbas, Josephine Hannah Macdonald, [Nilay Shah](/cdr-researcher-census/researchers/nilay-shah-a5078158/), Nursyuhada Kamaruzaman and 1 more</small> | BECCS | 5 |
+| 2026 | [Investment and Operational Optimisation of a Dual Carbon Capture with Bioenergy System](https://doi.org/10.1051/epjconf/202639001004)<br><small>with Muhammad Fitri Shahrim, Sharmila Loganathan, [Nilay Shah](/cdr-researcher-census/researchers/nilay-shah-a5078158/)</small> | BECCS; DAC | 1 |
+| 2026 | [Synergistic integration of direct air capture in bioenergy systems](https://doi.org/10.69997/sct.135980)<br><small>with Nor Syuriaty Jaafar, Noor Fatina Emelin Nor Fadzil, [Nilay Shah](/cdr-researcher-census/researchers/nilay-shah-a5078158/)</small> | BECCS; DAC | 0 |
 
 ---
 

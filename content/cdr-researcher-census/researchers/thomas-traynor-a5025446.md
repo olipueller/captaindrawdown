@@ -1,7 +1,7 @@
 ---
 title: "Thomas Traynor"
 description: "Thomas Traynor, Equatic Inc, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 69 by activity, 105 by citations). 4 publications, h-index 1, 83 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/thomas-traynor-a5025446/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -42,14 +42,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 4, Mineralization 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Ocean CDR 3, Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Kinetic insights into measurable marine carbon dioxide removal via carbonation of electrolytically alkalinized seawater](https://openalex.org/W7138849083)<br><small>with Trinh Thao My Nguyen, Aaron Sabin, Arnaud Bouissonnié, [Dante Simonetti](/cdr-researcher-census/researchers/dante-simonetti-a5044603/), Fabian Rosner, [Gaurav Sant](/cdr-researcher-census/researchers/gaurav-sant-a5044493/) and 2 more</small> | Ocean CDR | 0 |
-| 2026 | [Seawater Electrolysis Enables Multipathway Climate Change Mitigation through Atmospheric Carbon Dioxide Removal, Renewable Hydrogen Production, and Cement and Concrete Decarbonization](https://openalex.org/W7213306813)<br><small>with [Xin Chen](/cdr-researcher-census/researchers/xin-chen-a5101654/), Aaron Sabin, Aditya Kumar, Adriano Souza Leão, Camly Tran, Dale P. Prentice and 14 more</small> | Mineralization; Ocean CDR | 0 |
+| 2026 | [Kinetic insights into measurable marine carbon dioxide removal via carbonation of electrolytically alkalinized seawater](https://doi.org/10.1016/j.cej.2026.175396)<br><small>with Trinh Thao My Nguyen, Aaron Sabin, Arnaud Bouissonnié, [Dante Simonetti](/cdr-researcher-census/researchers/dante-simonetti-a5044603/), Fabian Rosner, [Gaurav Sant](/cdr-researcher-census/researchers/gaurav-sant-a5044493/) and 2 more</small> | Ocean CDR | 0 |
+| 2026 | [Seawater Electrolysis Enables Multipathway Climate Change Mitigation through Atmospheric Carbon Dioxide Removal, Renewable Hydrogen Production, and Cement and Concrete Decarbonization](https://doi.org/10.1021/jacs.6c13870)<br><small>with [Xin Chen](/cdr-researcher-census/researchers/xin-chen-a5101654/), Aaron Sabin, Aditya Kumar, Adriano Souza Leão, Camly Tran, Dale P. Prentice and 14 more</small> | Mineralization; Ocean CDR | 0 |
 | 2023 | [Electrolytic Seawater Mineralization and the Mass Balances That Demonstrate Carbon Dioxide Removal](https://doi.org/10.1021/acsestengg.3c00004)<br><small>ACS ES&T Engineering · with [Erika Callagon La Plante](/cdr-researcher-census/researchers/erika-callagon-la-plante-a5071999/), Arnaud Bouissonnié, [Dante Simonetti](/cdr-researcher-census/researchers/dante-simonetti-a5044603/), [David Jassby](/cdr-researcher-census/researchers/david-jassby-a5039178/), [Lorenzo Corsini](/cdr-researcher-census/researchers/lorenzo-corsini-a5076707/), [Steven Bustillos](/cdr-researcher-census/researchers/steven-bustillos-a5078750/) and 2 more</small> | Mineralization; Ocean CDR | 85 |
-| 2023 | [Electrolytic seawater mineralization and how it ensures (net) carbon dioxide removal](https://doi.org/10.26434/chemrxiv-2023-v78q6)<br><small>preprint · with [Erika Callagon La Plante](/cdr-researcher-census/researchers/erika-callagon-la-plante-a5071999/), Arnaud Bouissonnié, [Dante Simonetti](/cdr-researcher-census/researchers/dante-simonetti-a5044603/), [David Jassby](/cdr-researcher-census/researchers/david-jassby-a5039178/), [Lorenzo Corsini](/cdr-researcher-census/researchers/lorenzo-corsini-a5076707/), [Steven Bustillos](/cdr-researcher-census/researchers/steven-bustillos-a5078750/) and 2 more</small> | Mineralization; Ocean CDR | 2 |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Scott L. Stephens"
 description: "Scott L. Stephens, University of California, Berkeley, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 8215 by activity, 20 by citations). 367 publications, h-index 82, 28,695 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/scott-l-stephens-a5000838/"
 layout: "researcher"
 pathway: "Biochar"
@@ -41,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant works since 2021, by pathway: Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2021 | [How biochar works, and when it doesn't: A review of mechanisms controlling soil and plant responses to biochar](https://openalex.org/W3185137361)<br><small>with [Alice Budai](/cdr-researcher-census/researchers/alice-budai-a5036047/), [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Ellen R. Gräber](/cdr-researcher-census/researchers/ellen-r-graber-a5008172/), [James Anthony Ippolito](/cdr-researcher-census/researchers/james-anthony-ippolito-a5048558/), [Jessica G. Shepherd](/cdr-researcher-census/researchers/jessica-g-shepherd-a5039483/), [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/) and 10 more</small> | Biochar | 1,326 |
+| 2021 | [How biochar works, and when it doesn't: A review of mechanisms controlling soil and plant responses to biochar](https://doi.org/10.1111/gcbb.12885)<br><small>with [Alice Budai](/cdr-researcher-census/researchers/alice-budai-a5036047/), [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Ellen R. Gräber](/cdr-researcher-census/researchers/ellen-r-graber-a5008172/), [James Anthony Ippolito](/cdr-researcher-census/researchers/james-anthony-ippolito-a5048558/), [Jessica G. Shepherd](/cdr-researcher-census/researchers/jessica-g-shepherd-a5039483/), [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/) and 10 more</small> | Biochar | 1,326 |
 
 ---
 

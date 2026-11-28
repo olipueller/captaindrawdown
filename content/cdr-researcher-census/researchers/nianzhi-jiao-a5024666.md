@@ -1,7 +1,7 @@
 ---
 title: "Nianzhi Jiao"
 description: "Nianzhi Jiao, Xiamen University, China. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 73 by activity, 66 by citations). 432 publications, h-index 58, 16,821 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/nianzhi-jiao-a5024666/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-11 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 10, Mineralization 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+11 CDR-relevant works since 2021, by pathway: Ocean CDR 10, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -54,9 +54,9 @@ robots: "index, follow"
 | 2024 | [Complexities of regulating climate by promoting marine primary production with ocean iron fertilization](https://doi.org/10.1016/j.earscirev.2024.104675)<br><small>Earth-Science Reviews · with Haibo Jiang, D.A. Hutchins, David A. Hutchins, Ding He, Haoran Zhang, Mark L. Wells and 7 more</small> | Ocean CDR | 41 |
 | 2024 | [Integrating bicarbonate-based microalgal production with alkaline sewage for ocean negative carbon emissions](https://doi.org/10.1016/j.tibtech.2024.06.015)<br><small>Trends in biotechnology · with Chenba Zhu, Chen Hu, [Jihua Liu](/cdr-researcher-census/researchers/jihua-liu-a5100629/), Zhanyou Chi</small> | Ocean CDR | 18 |
 | 2024 | [Synergistic CO <sub>2</sub> Removal via Enhanced Olivine Weathering and Diatom Growth in the Ocean](https://doi.org/10.34133/olar.0047)<br><small>Ocean-Land-Atmosphere Research · with Enquan Zhang, Cong Yu, Dong Liu, [Jihua Liu](/cdr-researcher-census/researchers/jihua-liu-a5100629/), Kunxian Tang, Yiwen Wang and 2 more</small> | Ocean CDR | 13 |
-| 2024 | [Laboratory experiments of carbon mineralization potential of the main terrestrial basalt reservoirs in China](https://openalex.org/W4404136403)<br><small>with Gaoxue Yang, Guochen Dong, Hailiang Jia, Hao Huang, Huiting Zhang, [Jihua Liu](/cdr-researcher-census/researchers/jihua-liu-a5100629/) and 4 more</small> | Mineralization | 13 |
+| 2024 | [Laboratory experiments of carbon mineralization potential of the main terrestrial basalt reservoirs in China](https://doi.org/10.1016/j.gsf.2024.101961)<br><small>with Gaoxue Yang, Guochen Dong, Hailiang Jia, Hao Huang, Huiting Zhang, [Jihua Liu](/cdr-researcher-census/researchers/jihua-liu-a5100629/) and 4 more</small> | Mineralization | 13 |
 | 2024 | [Alkaline earth metal ions affect the dissolution of kaolinite-bearing olivine and its carbon storage effects](https://doi.org/10.1016/j.clay.2024.107394)<br><small>Applied Clay Science · with Yiwen Wang, Enquan Zhang, Mengyuan Li, Qiang Zheng, Rongda Yu, Yunxuan Li and 1 more</small> | Ocean CDR | 5 |
-| 2023 | [Seaweed farming environments do not always function as CO2 sink under synergistic influence of macroalgae and microorganisms](https://openalex.org/W4388925421)<br><small>with Hongmei Li, Jihong Zhang, Lirong Chang, Longfei Lu, Qinsheng Wei, Tianqi Xiong and 6 more</small> | Ocean CDR | 51 |
+| 2023 | [Seaweed farming environments do not always function as CO2 sink under synergistic influence of macroalgae and microorganisms](https://doi.org/10.1016/j.agee.2023.108824)<br><small>with Hongmei Li, Jihong Zhang, Lirong Chang, Longfei Lu, Qinsheng Wei, Tianqi Xiong and 6 more</small> | Ocean CDR | 51 |
 | 2022 | [Wastewater alkalinity addition as a novel approach for ocean negative carbon emissions](https://doi.org/10.1016/j.xinn.2022.100272)<br><small>The Innovation · with Wei‐Jun Cai</small> | Ocean CDR | 38 |
 | 2022 | [Response of a Coastal Microbial Community to Olivine Addition in the Muping Marine Ranch, Yantai](https://doi.org/10.3389/fmicb.2021.805361)<br><small>Frontiers in Microbiology · with Hongwei Ren, Gang Li, [Jihua Liu](/cdr-researcher-census/researchers/jihua-liu-a5100629/), Liang Mou, Qiang Zheng, Yanning Pan and 2 more</small> | Ocean CDR | 31 |
 

@@ -1,7 +1,7 @@
 ---
 title: "Veena Nagaraj"
 description: "Veena Nagaraj, CSIRO, Australia. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 43 by activity, 445 by citations). 13 publications, h-index 8, 366 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/veena-nagaraj-a5024487/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -44,13 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 3, Ocean CDR 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Mineralization 3, Ocean CDR 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Thrombolites as a potential nature-based solution for carbon dioxide removal](https://openalex.org/W7167081079)<br><small>with Anna H. Kaksonen, Daniel Gorman, David Renshaw, F. Hafna Ahmed, Heng Taing, Jason T. Wylie and 10 more</small> | Mineralization; Ocean CDR | 1 |
+| 2026 | [Thrombolites as a potential nature-based solution for carbon dioxide removal](https://doi.org/10.1016/j.ccst.2026.100651)<br><small>with Anna H. Kaksonen, Daniel Gorman, David Renshaw, F. Hafna Ahmed, Heng Taing, Jason T. Wylie and 10 more</small> | Mineralization; Ocean CDR | 1 |
 | 2025 | [Harnessing the biomolecular mechanisms of marine biomineralisation for carbon sequestration](https://doi.org/10.1016/j.biotechadv.2025.108644)<br><small>Biotechnology Advances · with Sanjeev Sanyal, Colin Scott, Robert Speight, F. Hafna Ahmed</small> | Mineralization; Ocean CDR | 12 |
-| 2025 | [Beyond carbonate biomineralization: why prokaryote-driven CO2 sequestration demands holistic evaluation](https://openalex.org/W4416301165)<br><small>with David J. Midgley, Linda Stalker, Nai Tran‐Dinh, Richard Schinteie</small> | Mineralization | 8 |
+| 2025 | [Beyond carbonate biomineralization: why prokaryote-driven CO2 sequestration demands holistic evaluation](https://doi.org/10.3389/fbioe.2025.1690042)<br><small>with David J. Midgley, Linda Stalker, Nai Tran‐Dinh, Richard Schinteie</small> | Mineralization | 8 |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Jan‐Hendrik Hehemann"
 description: "Jan‐Hendrik Hehemann, University of Bremen, Germany. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 57 by activity, 146 by citations; Europe rank 30 by activity, 51 by citations). 217 publications, h-index 44, 8,326 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/janhendrik-hehemann-a5062026/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -45,11 +45,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biomass Burial 1, Ocean CDR 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Biomass Burial 1, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Ideas and perspectives: Max MACS – constraining the potential global scale of Marine Anoxic Carbon Storage for CO 2 removal](https://openalex.org/W7163922739)<br><small>with [Aaron M. Martinez](/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/), [Adrian Stănică](/cdr-researcher-census/researchers/adrian-stanica-a5081011/), [Allison Matzelle](/cdr-researcher-census/researchers/allison-matzelle-a5108934/), [Andreas Neumann](/cdr-researcher-census/researchers/andreas-neumann-a5119531/), [Andrew  K. Sweetman](/cdr-researcher-census/researchers/andrew-k-sweetman-a5136150/), [Antoine Crémière](/cdr-researcher-census/researchers/antoine-cremiere-a5076129/) and 25 more</small> | Biomass Burial | 4 |
+| 2026 | [Ideas and perspectives: Max MACS – constraining the potential global scale of Marine Anoxic Carbon Storage for CO 2 removal](https://doi.org/10.5194/bg-23-3755-2026)<br><small>with [Aaron M. Martinez](/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/), [Adrian Stănică](/cdr-researcher-census/researchers/adrian-stanica-a5081011/), [Allison Matzelle](/cdr-researcher-census/researchers/allison-matzelle-a5108934/), [Andreas Neumann](/cdr-researcher-census/researchers/andreas-neumann-a5119531/), [Andrew  K. Sweetman](/cdr-researcher-census/researchers/andrew-k-sweetman-a5136150/), [Antoine Crémière](/cdr-researcher-census/researchers/antoine-cremiere-a5076129/) and 25 more</small> | Biomass Burial | 4 |
 | 2022 | [Fucoid brown algae inject fucoidan carbon into the ocean](https://doi.org/10.1073/pnas.2210561119)<br><small>Proceedings of the National Academy of Sciences · with Hagen Buck‐Wiese, Camilla Gustafsson, Eero Asmala, Manuel Liebeke, Margot Bligh, Mona A. Andskog and 2 more</small> | Ocean CDR | 124 |
 
 ---

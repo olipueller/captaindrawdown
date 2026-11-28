@@ -1,7 +1,7 @@
 ---
 title: "Andrés F. Clarens"
 description: "Andrés F. Clarens, University of Virginia, United States. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 118 by activity, 52 by citations). 153 publications, h-index 36, 5,656 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/andres-f-clarens-a5019693/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 5, DAC 4, BECCS 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: CDR in general 5, DAC 4, BECCS 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Large-Scale Carbon Removal Will Create Public Health, Economic, and Climate Trade-Offs](https://openalex.org/W7163872837)<br><small>with Parisa Javadi, Daniel H. Loughlin, [Jay Fuhrman](/cdr-researcher-census/researchers/jay-fuhrman-a5034052/), João Ferreira, Patrick O’Rourke, [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/) and 1 more</small> | CDR in general | 2 |
+| 2026 | [Large-Scale Carbon Removal Will Create Public Health, Economic, and Climate Trade-Offs](https://doi.org/10.1021/acs.est.5c17950)<br><small>with Parisa Javadi, Daniel H. Loughlin, [Jay Fuhrman](/cdr-researcher-census/researchers/jay-fuhrman-a5034052/), João Ferreira, Patrick O’Rourke, [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/) and 1 more</small> | CDR in general | 2 |
 | 2026 | [Large-ScaleCarbon Removal Will Create Public Health,Economic, and Climate Trade-Offs](https://openalex.org/W7164528977)<br><small>with Parisa Javadi, Daniel H. Loughlin, [Jay Fuhrman](/cdr-researcher-census/researchers/jay-fuhrman-a5034052/), João Ferreira, Patrick O’Rourke, [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/) and 1 more</small> | CDR in general | 0 |
 | 2024 | [Provincial-scale assessment of direct air capture to meet China’s climate neutrality goal under limited bioenergy supply](https://doi.org/10.1088/1748-9326/ad77e7)<br><small>Environmental Research Letters · with Hanwoong Kim, Andy Miller, Can Wang, [Haewon McJeon](/cdr-researcher-census/researchers/haewon-mcjeon-a5062879/), Hanying Jiang, Jenna Behrendt and 8 more</small> | BECCS; DAC | 18 |
 | 2024 | [The impact of regional resources and technology availability on carbon dioxide removal potential in the United States](https://doi.org/10.1088/2753-3751/ad81fb)<br><small>Environmental Research Energy · with Parisa Javadi, [Haewon McJeon](/cdr-researcher-census/researchers/haewon-mcjeon-a5062879/), [Jay Fuhrman](/cdr-researcher-census/researchers/jay-fuhrman-a5034052/), Patrick O’Rourke, [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/), [William Shobe](/cdr-researcher-census/researchers/william-shobe-a5025016/)</small> | CDR in general | 17 |

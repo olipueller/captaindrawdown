@@ -1,7 +1,7 @@
 ---
 title: "Benjamin Möller"
 description: "Benjamin Möller, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 67 by activity, 103 by citations; Europe rank 44 by activity, 66 by citations). 4 publications, h-index 1, 26 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/benjamin-moller-a5120556/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -43,16 +43,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 7. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Enhanced Weathering 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Uncertainties of enhanced rock weathering for climate-change mitigation](https://doi.org/10.1038/s43017-026-00761-7)<br><small>Nature Reviews Earth & Environment · with Marcus Schiedung, Axel Don, Ennio Facq, Kirsty Harrington, Robert Hilton, Rose Abramoff and 4 more</small> | Enhanced Weathering | 33 |
-| 2026 | [Uncertainties of enhanced rock weathering for climate-change mitigation](https://doi.org/10.3220/253-2026-40)<br><small>OpenAgrar · with Marcus Schiedung, Axel Don, Ennio Facq, Kirsty Harrington, Robert Hilton, Rose Abramoff and 4 more</small> | Enhanced Weathering | 0 |
-| 2026 | [Systematic comparison of major enhanced rock weathering feedstocks highlights agronomic benefits and trace-metal concerns](https://openalex.org/W7224336954)<br><small>preprint · with [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/), Emily E. E. M. te Pas, Emma Bonvin, Favour Etinkumoh, [Ingrid Smet](/cdr-researcher-census/researchers/ingrid-smet-a5101641/), [Jens Hammes](/cdr-researcher-census/researchers/jens-hammes-a5108549/) and 6 more</small> | Enhanced Weathering | 0 |
+| 2026 | [Systematic comparison of major enhanced rock weathering feedstocks highlights agronomic benefits and trace-metal concerns](https://doi.org/10.70212/cdrxiv.2026570.v1)<br><small>preprint · with [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/), Emily E. E. M. te Pas, Emma Bonvin, Favour Etinkumoh, [Ingrid Smet](/cdr-researcher-census/researchers/ingrid-smet-a5101641/), [Jens Hammes](/cdr-researcher-census/researchers/jens-hammes-a5108549/) and 6 more</small> | Enhanced Weathering | 0 |
 | 2025 | [Geochemical Drivers of Enhanced Rock Weathering in Soils](https://doi.org/10.1002/9781394204847.ch13)<br><small>with [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/), Benjamin Möller, [Carlos Paulo](/cdr-researcher-census/researchers/carlos-paulo-a5077581/), [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), [Susan L. Brantley](/cdr-researcher-census/researchers/susan-l-brantley-a5024774/), [Stéphanie Grand](/cdr-researcher-census/researchers/stephanie-grand-a5023581/)</small> | Enhanced Weathering | 18 |
 | 2025 | [Biased selection and incomplete characterization of feedstock materials in enhanced rock weathering experiments](https://doi.org/10.1016/j.apgeochem.2025.106630)<br><small>Applied Geochemistry · with [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/)</small> | Enhanced Weathering | 2 |
-| 2025 | [Biased selection and incomplete characterization of feedstock materials in enhanced rock weathering experiments](http://hdl.handle.net/20.500.11850/787844)<br><small>Repository for Publications and Research Data (ETH Zurich) · with [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/)</small> | Enhanced Weathering | 0 |
 | 2023 | [Potential accumulation of toxic trace elements in soils during enhanced rock weathering](https://doi.org/10.1111/ejss.13343)<br><small>European Journal of Soil Science · with [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/), Benjamin Möller, Philippe C. Baveye, [Stéphanie Grand](/cdr-researcher-census/researchers/stephanie-grand-a5023581/)</small> | Enhanced Weathering | 116 |
 
 ---

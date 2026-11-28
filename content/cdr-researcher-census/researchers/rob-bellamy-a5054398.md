@@ -1,7 +1,7 @@
 ---
 title: "Rob Bellamy"
 description: "Rob Bellamy, University of Manchester, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 31 by activity, 108 by citations; Europe rank 23 by activity, 70 by citations). 72 publications, h-index 26, 2,551 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/rob-bellamy-a5054398/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,23 +44,23 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-13 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 10, Ocean CDR 3, DAC 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+13 CDR-relevant works since 2021, by pathway: CDR in general 10, Ocean CDR 3, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://openalex.org/W7153562439)<br><small>with Sarah Singleton, Abby Lunstrum, [Benedict Probst](/cdr-researcher-census/researchers/benedict-probst-a5091139/), [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/), [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/) and 15 more</small> | CDR in general | 26 |
+| 2026 | [The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://doi.org/10.17605/osf.io/zrd65)<br><small>with Sarah Singleton, Abby Lunstrum, [Benedict Probst](/cdr-researcher-census/researchers/benedict-probst-a5091139/), [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/), [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/) and 15 more</small> | CDR in general | 26 |
 | 2026 | [Chapter 6: Perceptions and Communication, The State of Carbon Dioxide Removal](https://openalex.org/W7172564256)<br><small>with Rob Bellamy, [Chad M. Baum](/cdr-researcher-census/researchers/chad-m-baum-a5057828/), Christine Merk, [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/) and 3 more</small> | CDR in general | 2 |
-| 2026 | [Chapter 6: Perceptions and Communication, The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://openalex.org/W7153597928)<br><small>with [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/), Sarah Singleton, Rob Bellamy</small> | CDR in general | 1 |
+| 2026 | [Chapter 6: Perceptions and Communication, The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://doi.org/10.17605/osf.io/d5jqf)<br><small>with [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/), Sarah Singleton, Rob Bellamy</small> | CDR in general | 1 |
 | 2025 | [Shoreline demos: The contested place of the public in a marine carbon removal trial](https://doi.org/10.1177/25148486251380158)<br><small>Environment and Planning E Nature and Space · with Laurie Waller, [Emily Cox](/cdr-researcher-census/researchers/emily-cox-a5033239/)</small> | Ocean CDR | 11 |
 | 2025 | [Carbon removal support is tempered by concerns over whether biological methods are worth it](https://doi.org/10.1038/s43247-025-02654-x)<br><small>Communications Earth & Environment · with [Emily Cox](/cdr-researcher-census/researchers/emily-cox-a5033239/), James Palmer, Laurie Waller</small> | CDR in general | 7 |
 | 2025 | [Responsible research and innovation of carbon removal: strategies for field trials](https://doi.org/10.3389/fclim.2025.1658453)<br><small>Frontiers in Climate · with Laurie Waller, A. Binner, Alessandro Silvestri, [Carol Morris](/cdr-researcher-census/researchers/carol-morris-a5102821/), Catherine Waddams Price, [Emily Cox](/cdr-researcher-census/researchers/emily-cox-a5033239/) and 7 more</small> | CDR in general | 3 |
-| 2025 | [The UKRI Strategic Priorities Fund Greenhouse Gas Removal Demonstrators (GGR-D) Programme: an overview of key research insights and cross-cutting lessons](https://openalex.org/W7106242324)<br><small>with Alyssa Gilbert, Aoife Brophy Haney, Ian J. Bateman</small> | CDR in general | 2 |
+| 2025 | [The UKRI Strategic Priorities Fund Greenhouse Gas Removal Demonstrators (GGR-D) Programme: an overview of key research insights and cross-cutting lessons](https://doi.org/10.25560/125726)<br><small>with Alyssa Gilbert, Aoife Brophy Haney, Ian J. Bateman</small> | CDR in general | 2 |
 | 2024 | [Public attitudes and emotions toward novel carbon removal methods in alternative sociotechnical scenarios](https://doi.org/10.1088/1748-9326/ad5dd0)<br><small>Environmental Research Letters · with [Emily Cox](/cdr-researcher-census/researchers/emily-cox-a5033239/), Laurie Waller</small> | DAC; Ocean CDR | 32 |
 | 2024 | [Questionable devices: Applying a large language model to deliberate carbon removal](https://doi.org/10.1016/j.envsci.2024.103940)<br><small>Environmental Science & Policy · with Laurie Waller, David Moats, [Emily Cox](/cdr-researcher-census/researchers/emily-cox-a5033239/)</small> | CDR in general | 5 |
 | 2023 | [Communicating carbon removal](https://doi.org/10.3389/fclim.2023.1205388)<br><small>Frontiers in Climate · with [Kaitlin T. Raimi](/cdr-researcher-census/researchers/kaitlin-t-raimi-a5008628/)</small> | CDR in general | 30 |
 | 2023 | [Carbon removal demonstrations and problems of public perception](https://doi.org/10.1002/wcc.857)<br><small>Wiley Interdisciplinary Reviews Climate Change · with Laurie Waller, [Emily Cox](/cdr-researcher-census/researchers/emily-cox-a5033239/)</small> | CDR in general | 30 |
 | 2022 | [Mapping public appraisals of carbon dioxide removal](https://doi.org/10.1016/j.gloenvcha.2022.102593)<br><small>Global Environmental Change</small> | CDR in general | 55 |
-| 2021 | [Casting a Wider Net on Ocean NETs](https://openalex.org/W3127633696)<br><small>with Elspeth Spence, [Emily Cox](/cdr-researcher-census/researchers/emily-cox-a5033239/), [Miranda Boettcher](/cdr-researcher-census/researchers/miranda-boettcher-a5061263/)</small> | Ocean CDR | 45 |
+| 2021 | [Casting a Wider Net on Ocean NETs](https://doi.org/10.3389/fclim.2021.576294)<br><small>with Elspeth Spence, [Emily Cox](/cdr-researcher-census/researchers/emily-cox-a5033239/), [Miranda Boettcher](/cdr-researcher-census/researchers/miranda-boettcher-a5061263/)</small> | Ocean CDR | 45 |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Lina Röschel"
 description: "Lina Röschel, Research Institute for Sustainability at GFZ, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 15 by activity, 448 by citations; Europe rank 8 by activity, 157 by citations). 32 publications, h-index 7, 442 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/lina-roschel-a5025340/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -41,23 +41,19 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-14 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 14. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: Ocean CDR 10. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Marine carbon dioxide removal: an emerging topic for ocean governance and the sustainability agenda](https://openalex.org/W7160529807)<br><small>with [Barbara Neumann](/cdr-researcher-census/researchers/barbara-neumann-a5026993/), [Miranda Boettcher](/cdr-researcher-census/researchers/miranda-boettcher-a5061263/), Neil Craik</small> | Ocean CDR | 2 |
-| 2026 | [20: Marine carbon dioxide removal: an emerging topic for ocean governance and the sustainability agenda](https://openalex.org/W7154931791)<br><small>with [Barbara Neumann](/cdr-researcher-census/researchers/barbara-neumann-a5026993/), M. Böttcher, N. Craik, Global Sustainability Governance</small> | Ocean CDR | 0 |
+| 2026 | [Marine carbon dioxide removal: an emerging topic for ocean governance and the sustainability agenda](https://doi.org/10.4337/9781803923574.00031)<br><small>with [Barbara Neumann](/cdr-researcher-census/researchers/barbara-neumann-a5026993/), [Miranda Boettcher](/cdr-researcher-census/researchers/miranda-boettcher-a5061263/), Neil Craik</small> | Ocean CDR | 2 |
 | 2026 | [Governing Marine Carbon Dioxide Removal (mCDR) in an Unequal Ocean](https://openalex.org/W7163493950) | Ocean CDR | 0 |
-| 2026 | [Is mCDR pollution? Rethinking pollution for the governance of marine carbon dioxide removal](https://openalex.org/W7165145982) | Ocean CDR | 0 |
-| 2026 | [20: Marine carbon dioxide removal: an emerging topic for ocean governance and the sustainability agenda](https://openalex.org/W7214270680)<br><small>with [Barbara Neumann](/cdr-researcher-census/researchers/barbara-neumann-a5026993/), [Miranda Boettcher](/cdr-researcher-census/researchers/miranda-boettcher-a5061263/), Neil Craik</small> | Ocean CDR | 0 |
+| 2026 | [Is mCDR pollution? Rethinking pollution for the governance of marine carbon dioxide removal](https://doi.org/10.1016/j.esg.2026.100341) | Ocean CDR | 0 |
 | 2025 | [Towards system-aware governance of marine carbon dioxide removal: a review of interdependent challenges](https://doi.org/10.1088/1748-9326/ae0493)<br><small>Environmental Research Letters</small> | Ocean CDR | 7 |
 | 2025 | [Prospects and Challenges of Investigating Ocean-Based Negative Emission Technologies: Insights from the OceanNETs Project](https://doi.org/10.3289/oceannets_d7.10-12)<br><small>with Markus Schartau, Adriaan Perrels, Anusha Sathyanadh, [Barbara Neumann](/cdr-researcher-census/researchers/barbara-neumann-a5026993/), Christine Merk, [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/) and 14 more</small> | Ocean CDR | 1 |
 | 2025 | [Governance of marine carbon dioxide removal - gaps, challenges and pathways](https://doi.org/10.5194/oos2025-191)<br><small>preprint · with [Barbara Neumann](/cdr-researcher-census/researchers/barbara-neumann-a5026993/)</small> | Ocean CDR | 0 |
 | 2025 | [Towards Equitable Governance of Marine Carbon Dioxide Removal](https://publications.rifs-potsdam.de/pubman/item/item_6004809)<br><small>Publication Database IASS (Institute for Advanced Sustainability Studies (IASS))</small> | Ocean CDR | 0 |
-| 2025 | [Towards system-aware governance of marine carbon dioxide removal: a review of interdependent challenges](https://publications.rifs-potsdam.de/pubman/item/item_6004719)<br><small>Publication Database IASS (Institute for Advanced Sustainability Studies (IASS))</small> | Ocean CDR | 0 |
-| 2025 | [Deliverable 7](https://publications.rifs-potsdam.de/pubman/item/item_6004726)<br><small>Publication Database IASS (Institute for Advanced Sustainability Studies (IASS)) · with M. Schartau, A. Perrels, A. Sathyanadh, [Barbara Neumann](/cdr-researcher-census/researchers/barbara-neumann-a5026993/), C. M. Fowler, C. Merk and 15 more</small> | Ocean CDR | 0 |
 | 2024 | [Good governance of marine carbon dioxide removal, Policy Brief](http://dx.doi.org/10.3289/oceannets_d2.6)<br><small>with [Barbara Neumann](/cdr-researcher-census/researchers/barbara-neumann-a5026993/)</small> | Ocean CDR | 2 |
-| 2024 | [Report on regional and global governance challenges and opportunities for emerging ocean-based NETs](https://openalex.org/W4401397891)<br><small>with [Barbara Neumann](/cdr-researcher-census/researchers/barbara-neumann-a5026993/)</small> | Ocean CDR | 2 |
+| 2024 | [Report on regional and global governance challenges and opportunities for emerging ocean-based NETs](https://doi.org/10.3289/oceannets_d2.5)<br><small>with [Barbara Neumann](/cdr-researcher-census/researchers/barbara-neumann-a5026993/)</small> | Ocean CDR | 2 |
 | 2023 | [Ocean-based negative emissions technologies: a governance framework review](https://doi.org/10.3389/fmars.2023.995130)<br><small>Frontiers in Marine Science · with [Barbara Neumann](/cdr-researcher-census/researchers/barbara-neumann-a5026993/)</small> | Ocean CDR | 36 |
 
 ---

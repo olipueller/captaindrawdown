@@ -1,7 +1,7 @@
 ---
 title: "Kent O. Kirlikovali"
 description: "Kent O. Kirlikovali, Northwestern University, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 427 by activity, 93 by citations). 248 publications, h-index 48, 8,749 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/kent-o-kirlikovali-a5065187/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,13 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: DAC 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Electrified reversible surface mineralization of CO2 for direct air capture](https://doi.org/10.1038/s41560-026-01989-9)<br><small>Nature Energy · with Zeyan Liu, Bosi Peng, Charles B. Musgrave, Hengzhou Liu, Huajie Ze, Hyun Seung Jung and 6 more</small> | DAC | 16 |
+| 2026 | [Unlocking liquid chemisorption in solid matrices: immobilized deep eutectic solvent-ZIF-8 composites for next-generation CO <sub>2</sub> capture](https://doi.org/10.1039/d5ta07025b)<br><small>Journal of Materials Chemistry A · with Yunsung Yoo, [Edward H. Sargent](/cdr-researcher-census/researchers/edward-h-sargent-a5054680/), Geun‐Ho Han, Haomiao Xie, Ji‐Yoon Song, Justin M. Notestein and 3 more</small> | DAC | 5 |
 | 2025 | [Architecting Metal–Organic Frameworks at Molecular Level toward Direct Air Capture](https://doi.org/10.1021/jacs.4c12200)<br><small>Journal of the American Chemical Society · with Zi‐Ming Ye, [Omar K. Farha](/cdr-researcher-census/researchers/omar-k-farha-a5017714/), Shengchang Xiang, Yi Xie, Banglin Chen</small> | DAC | 113 |
-| 2025 | [Unlocking liquid chemisorption in solid matrices: immobilized deep eutectic solvent-ZIF-8 composites for next-generation CO <sub>2</sub> capture](https://doi.org/10.1039/d5ta07025b)<br><small>Journal of Materials Chemistry A · with Yunsung Yoo, [Edward H. Sargent](/cdr-researcher-census/researchers/edward-h-sargent-a5054680/), Geun‐Ho Han, Haomiao Xie, Ji‐Yoon Song, Justin M. Notestein and 3 more</small> | DAC | 5 |
 | 2023 | [Challenges and Opportunities: Metal–Organic Frameworks for Direct Air Capture](https://doi.org/10.1002/adfm.202307478)<br><small>Advanced Functional Materials · with Saptasree Bose, [Ali Sekizkardes](/cdr-researcher-census/researchers/ali-sekizkardes-a5089033/), Debabrata Sengupta, Thomas M. Rayder, Timur İslamoğlu, Xiaoliang Wang and 1 more</small> | DAC | 224 |
 
 ---

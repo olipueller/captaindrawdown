@@ -1,7 +1,7 @@
 ---
 title: "Zhe Weng"
 description: "Zhe Weng, The University of Adelaide, Australia. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 262 by activity, 10 by citations). 62 publications, h-index 22, 3,398 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/zhe-weng-a5005076/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,15 +44,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 5. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Biochar 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [Estimates vary but credible evidence points to gigaton-scale climate change mitigation potential of biochar](https://doi.org/10.1038/s43247-025-02228-x)<br><small>Communications Earth & Environment · with [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/)</small> | Biochar | 46 |
 | 2024 | [Biochar, greenhouse gas accounting, and climate change mitigation](https://doi.org/10.4324/9781003297673-30)<br><small>with [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Elias Azzi](/cdr-researcher-census/researchers/elias-azzi-a5039260/), [Dominic Woolf](/cdr-researcher-census/researchers/dominic-woolf-a5010625/)</small> | Biochar | 14 |
 | 2023 | [Inducing Inorganic Carbon Accrual in Subsoil through Biochar Application on Calcareous Topsoil](https://doi.org/10.1021/acs.est.2c06419)<br><small>Environmental Science & Technology · with Yang Wang, [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), Baoguo Li, David R. G. Mitchell, Guitong Li, [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/) and 12 more</small> | Biochar | 87 |
-| 2022 | [Microspectroscopic visualization of how biochar lifts the soil organic carbon ceiling](https://openalex.org/W4294266819)<br><small>with Annaleise R. Klein, [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), Ashley E. Franks, [Bhupinder Pal Singh](/cdr-researcher-census/researchers/bhupinder-pal-singh-a5014201/), Bráulio S. Archanjo, Caixian Tang and 14 more</small> | Biochar | 192 |
-| 2021 | [How biochar works, and when it doesn't: A review of mechanisms controlling soil and plant responses to biochar](https://openalex.org/W3185137361)<br><small>with [Alice Budai](/cdr-researcher-census/researchers/alice-budai-a5036047/), [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Ellen R. Gräber](/cdr-researcher-census/researchers/ellen-r-graber-a5008172/), [James Anthony Ippolito](/cdr-researcher-census/researchers/james-anthony-ippolito-a5048558/), [Jessica G. Shepherd](/cdr-researcher-census/researchers/jessica-g-shepherd-a5039483/), [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/) and 10 more</small> | Biochar | 1,326 |
+| 2022 | [Microspectroscopic visualization of how biochar lifts the soil organic carbon ceiling](https://doi.org/10.1038/s41467-022-32819-7)<br><small>with Annaleise R. Klein, [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), Ashley E. Franks, [Bhupinder Pal Singh](/cdr-researcher-census/researchers/bhupinder-pal-singh-a5014201/), Bráulio S. Archanjo, Caixian Tang and 14 more</small> | Biochar | 192 |
+| 2021 | [How biochar works, and when it doesn't: A review of mechanisms controlling soil and plant responses to biochar](https://doi.org/10.1111/gcbb.12885)<br><small>with [Alice Budai](/cdr-researcher-census/researchers/alice-budai-a5036047/), [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Ellen R. Gräber](/cdr-researcher-census/researchers/ellen-r-graber-a5008172/), [James Anthony Ippolito](/cdr-researcher-census/researchers/james-anthony-ippolito-a5048558/), [Jessica G. Shepherd](/cdr-researcher-census/researchers/jessica-g-shepherd-a5039483/), [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/) and 10 more</small> | Biochar | 1,326 |
 
 ---
 

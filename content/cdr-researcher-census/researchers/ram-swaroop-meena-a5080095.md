@@ -1,7 +1,7 @@
 ---
 title: "Ram Swaroop Meena"
 description: "Ram Swaroop Meena, Banaras Hindu University, India. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 67 by activity, 2606 by citations). 377 publications, h-index 70, 13,947 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/ram-swaroop-meena-a5080095/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,13 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 6, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Biochar 5, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Soil microbiomes in carbon farming: Pathways to enhance soil carbon sequestration](https://openalex.org/W7203906592)<br><small>with Debabrata Nath, Vandana Kumari</small> | Biochar | 0 |
+| 2026 | [Soil microbiomes in carbon farming: Pathways to enhance soil carbon sequestration](https://doi.org/10.1016/b978-0-443-33557-0.00019-7)<br><small>with Debabrata Nath, Vandana Kumari</small> | Biochar | 0 |
 | 2025 | [Agronomic approaches to achieving net carbon-negative emissions in Indian agroecosystems](https://doi.org/10.59797/ija.v70.i2.5593)<br><small>Indian Journal of Agronomy · with Anthony Fulford, Anup Kumar Das, Ch. Srinivasa Rao, Gourisankar Pradhan, Sandeep Kumar, Sanjay Singh Rathore and 3 more</small> | Biochar | 1 |
-| 2025 | [Agronomic approaches to achieving net carbon-negative emissions in Indian agroecosystems](https://doi.org/10.59797/ija.v70i2.6543)<br><small>Indian Journal of Agronomy · with Anthony Fulford, Anup Das, Ch. Srinivasa Rao, Gourisankar Pradhan, Sandeep Kumar, Sanjay Singh Rathore and 3 more</small> | Biochar | 0 |
 | 2024 | [Microbial dynamics and carbon stability under biochar-amended soils](https://doi.org/10.1016/b978-0-443-15506-2.00007-9)<br><small>Elsevier eBooks · with Shreyas Bagrecha, Artika Singh, Kadagonda Nithinkumar, Nilutpal Saikia, Shiv Vendra Singh</small> | Biochar | 15 |
 | 2024 | [Biochar enhances carbon stability and regulates greenhouse gas flux under crop production systems](https://doi.org/10.1016/b978-0-443-15506-2.00021-3)<br><small>Elsevier eBooks · with Anamika Barman, Anurag Bera, Priyanka Saha, Saptaparnee Dey, Shiv Vendra Singh, Suman Sen and 1 more</small> | Biochar | 2 |
 | 2024 | [The use of biochar to reduce carbon footprint: toward net zero emission from agriculture](https://doi.org/10.1016/b978-0-443-15506-2.00001-8)<br><small>Elsevier eBooks · with Anurag Bera, Anamika Barman, Priyanka Saha</small> | Biochar | 1 |

@@ -1,7 +1,7 @@
 ---
 title: "Sheng Zhou"
 description: "Sheng Zhou, Shanghai Academy of Agricultural Sciences, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 63 by activity, 964 by citations). 258 publications, h-index 34, 3,663 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/sheng-zhou-a5082049/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,15 +44,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 7. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Biochar 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Biochar Mitigates Root Exudate-Induced Priming of Native SOC Decomposition via Soil Phosphorus Availability and Microbial Structure](https://openalex.org/W7163702182)<br><small>with Zheng Jiang, C Y Wang, Han Sun, [Jining Zhang](/cdr-researcher-census/researchers/jining-zhang-a5051152/), Lingyan Zhou, Liuming Hai and 1 more</small> | Biochar | 2 |
+| 2026 | [Biochar Mitigates Root Exudate-Induced Priming of Native SOC Decomposition via Soil Phosphorus Availability and Microbial Structure](https://doi.org/10.3390/agriculture16111248)<br><small>with Zheng Jiang, C Y Wang, Han Sun, [Jining Zhang](/cdr-researcher-census/researchers/jining-zhang-a5051152/), Lingyan Zhou, Liuming Hai and 1 more</small> | Biochar | 2 |
 | 2025 | [A valorization analysis towards agricultural application of biochar prepared using maize straw grown using organic or chemical fertilizers](https://doi.org/10.1038/s41598-025-96258-2)<br><small>Scientific Reports · with [Jining Zhang](/cdr-researcher-census/researchers/jining-zhang-a5051152/), Cong Wang, Honghui Chen, Huifeng Sun, Jian Huang, Lin Ge and 1 more</small> | Biochar | 10 |
 | 2025 | [Decadal soil carbon sequestration under straw management: Relative roles of stable carbon inputs and microbial carbon pump efficacy](https://doi.org/10.1016/j.jenvman.2025.128398)<br><small>Journal of Environmental Management · with Zheng Jiang, Cong Wang, Huifeng Sun, [Jining Zhang](/cdr-researcher-census/researchers/jining-zhang-a5051152/), Liuming Hai, [Xianxian Zhang](/cdr-researcher-census/researchers/xianxian-zhang-a5082681/)</small> | Biochar | 3 |
 | 2024 | [Production and Subsequent Application of Different Biochar-based Organic Fertilizers to Enhance Vegetable Quality and Soil Carbon Stability](https://doi.org/10.1007/s42729-024-02123-y)<br><small>Journal of soil science and plant nutrition · with [Jining Zhang](/cdr-researcher-census/researchers/jining-zhang-a5051152/), Cong Wang, Honghui Chen, Huifeng Sun, Jian Huang, Lin Ge and 2 more</small> | Biochar | 15 |
-| 2023 | [Composting and Pyrolysis Strategies to Manage Flammulina velutipes Residue and Base Waste Based on the Biodegradability and Carbon Sequestration Potential](https://openalex.org/W4386100691)<br><small>with [Jining Zhang](/cdr-researcher-census/researchers/jining-zhang-a5051152/), Cong Wang, Huifeng Sun, Lehui Wang, Suyun Xu, Wei Jia and 2 more</small> | Biochar | 2 |
+| 2023 | [Composting and Pyrolysis Strategies to Manage Flammulina velutipes Residue and Base Waste Based on the Biodegradability and Carbon Sequestration Potential](https://doi.org/10.1007/s12649-023-02250-0)<br><small>with [Jining Zhang](/cdr-researcher-census/researchers/jining-zhang-a5051152/), Cong Wang, Huifeng Sun, Lehui Wang, Suyun Xu, Wei Jia and 2 more</small> | Biochar | 2 |
 | 2022 | [Carbon sequestration and nutrients improvement meditated by biochar in a 3-year vegetable rotation system](https://doi.org/10.1007/s11368-022-03175-2)<br><small>Journal of Soils and Sediments · with [Jining Zhang](/cdr-researcher-census/researchers/jining-zhang-a5051152/), Cong Wang, Huifeng Sun, [Xianxian Zhang](/cdr-researcher-census/researchers/xianxian-zhang-a5082681/)</small> | Biochar | 25 |
 | 2022 | [Optimal nitrogen fertilizer, which determines straw properties, and pyrolysis temperatures produce desired-biochars that can be used as a soil amendment](https://doi.org/10.1016/j.chemosphere.2022.136572)<br><small>Chemosphere · with [Jining Zhang](/cdr-researcher-census/researchers/jining-zhang-a5051152/), Cong Wang, Huifeng Sun, [Xianxian Zhang](/cdr-researcher-census/researchers/xianxian-zhang-a5082681/)</small> | Biochar | 13 |
 

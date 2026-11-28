@@ -1,7 +1,7 @@
 ---
 title: "Devon B. Cole"
 description: "Devon B. Cole, Montclair Hospital Medical Center, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 94 by activity, 1277 by citations). 51 publications, h-index 23, 2,514 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/devon-b-cole-a5006623/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,16 +44,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Ocean CDR 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Impact on oysters in first-of-its-kind field trial of marine Enhanced Rock Weathering (mERW) with olivine as carbon dioxide removal (CDR) strategy](https://openalex.org/W7161987433)<br><small>with [Emilia Jankowska](/cdr-researcher-census/researchers/emilia-jankowska-a5055160/), [Adam V. Subhas](/cdr-researcher-census/researchers/adam-v-subhas-a5048374/), Bonnie X. Chang, Brian P Jackson, Chloe Leach, Christopher J. Gobler and 6 more</small> | Ocean CDR | 3 |
-| 2026 | [Olivine-based marine carbon dioxide removal field trial shows no adverse effects on the benthic community](https://openalex.org/W7155071152)<br><small>with [Emilia Jankowska](/cdr-researcher-census/researchers/emilia-jankowska-a5055160/), B. G. Jackson, Bonnie X. Chang, Brian P Jackson, Chloe Leach, Hailey Hayes and 4 more</small> | Ocean CDR | 1 |
-| 2026 | [The effects of silicate mineral dissolution on seagrass functioning: Assessing olivine-based approaches to marine carbon dioxide removal](https://openalex.org/W7223674424)<br><small>preprint · with Justin E. Campbell, Carolina Catunda, Cheyenne Moreau, [Emilia Jankowska](/cdr-researcher-census/researchers/emilia-jankowska-a5055160/), Francesc Montserrat, Jeanette Betke and 7 more</small> | Ocean CDR | 0 |
-| 2026 | [Carbon dioxide removal and environmental impacts from the suspended sediment fraction of a mineral-based ocean alkalinity enhancement field trial](https://openalex.org/W7234216028)<br><small>preprint · with Cheyenne Moreau, Chloe Leach, [Emilia Jankowska](/cdr-researcher-census/researchers/emilia-jankowska-a5055160/), Hailey Hayes, Jaclyn E.P. Cetiner, [M. Grace Andrews](/cdr-researcher-census/researchers/m-grace-andrews-a5102775/) and 1 more</small> | Ocean CDR | 0 |
+| 2026 | [Impact on oysters in first-of-its-kind field trial of marine Enhanced Rock Weathering (mERW) with olivine as carbon dioxide removal (CDR) strategy](https://doi.org/10.3389/fclim.2026.1851765)<br><small>with [Emilia Jankowska](/cdr-researcher-census/researchers/emilia-jankowska-a5055160/), [Adam V. Subhas](/cdr-researcher-census/researchers/adam-v-subhas-a5048374/), Bonnie X. Chang, Brian P Jackson, Chloe Leach, Christopher J. Gobler and 6 more</small> | Ocean CDR | 3 |
+| 2026 | [Olivine-based marine carbon dioxide removal field trial shows no adverse effects on the benthic community](https://doi.org/10.70212/cdrxiv.2026327.v1)<br><small>with [Emilia Jankowska](/cdr-researcher-census/researchers/emilia-jankowska-a5055160/), B. G. Jackson, Bonnie X. Chang, Brian P Jackson, Chloe Leach, Hailey Hayes and 4 more</small> | Ocean CDR | 1 |
+| 2026 | [The effects of silicate mineral dissolution on seagrass functioning: Assessing olivine-based approaches to marine carbon dioxide removal](https://doi.org/10.70212/cdrxiv.2026568.v1)<br><small>preprint · with Justin E. Campbell, Carolina Catunda, Cheyenne Moreau, [Emilia Jankowska](/cdr-researcher-census/researchers/emilia-jankowska-a5055160/), Francesc Montserrat, Jeanette Betke and 7 more</small> | Ocean CDR | 0 |
+| 2026 | [Carbon dioxide removal and environmental impacts from the suspended sediment fraction of a mineral-based ocean alkalinity enhancement field trial](https://doi.org/10.70212/cdrxiv.2026585.v1)<br><small>preprint · with Cheyenne Moreau, Chloe Leach, [Emilia Jankowska](/cdr-researcher-census/researchers/emilia-jankowska-a5055160/), Hailey Hayes, Jaclyn E.P. Cetiner, [M. Grace Andrews](/cdr-researcher-census/researchers/m-grace-andrews-a5102775/) and 1 more</small> | Ocean CDR | 0 |
 | 2025 | [Hawaiian beaches as natural analogues for enhanced silicate weathering of olivine](https://doi.org/10.1088/1748-9326/ae130c)<br><small>Environmental Research Letters · with Matthias Kreuzburg, Astrid Hylén, Chandra Widyananda Winardhi, Daniel A. Frick, J. P. Barnett, K. P. Nicolaysen and 3 more</small> | Ocean CDR | 4 |
-| 2025 | [Limited impact on oysters in first-of-its-kind field trial of marine carbon dioxide removal (mCDR) strategy](https://doi.org/10.70212/cdrxiv.2025326.v1)<br><small>preprint · with [Emilia Jankowska](/cdr-researcher-census/researchers/emilia-jankowska-a5055160/), [Adam V. Subhas](/cdr-researcher-census/researchers/adam-v-subhas-a5048374/), B. D. Jackson, Bonnie X. Chang, Chloe Leach, Christopher J. Gobler and 6 more</small> | Ocean CDR | 1 |
 
 ---
 

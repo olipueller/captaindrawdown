@@ -1,7 +1,7 @@
 ---
 title: "Jian Yang"
 description: "Jian Yang, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 3946 by activity, 96 by citations). 1050 publications, h-index 74, 23,620 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/jian-yang-a5087117/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Biochar 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2023 | [Biochar for sustainable construction industry](https://doi.org/10.1016/b978-0-323-91873-2.00015-7)<br><small>Elsevier eBooks · with [Huanyu Li](/cdr-researcher-census/researchers/huanyu-li-a5020963/), [Daniel C.W. Tsang](/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/), [Lei Wang](/cdr-researcher-census/researchers/lei-wang-a5100435/), [Yuying Zhang](/cdr-researcher-census/researchers/yuying-zhang-a5100661/), [Viktor Mechtcherine](/cdr-researcher-census/researchers/viktor-mechtcherine-a5090463/)</small> | Biochar | 48 |
-| 2021 | [Biochar-augmented carbon-negative concrete](https://openalex.org/W3217577262)<br><small>with [Daniel C.W. Tsang](/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/), [Huanyu Li](/cdr-researcher-census/researchers/huanyu-li-a5020963/), Junfeng Chen, [Lei Wang](/cdr-researcher-census/researchers/lei-wang-a5100435/), Liang Chen, [Shaoqin Ruan](/cdr-researcher-census/researchers/shaoqin-ruan-a5007188/) and 2 more</small> | Biochar | 346 |
+| 2021 | [Biochar-augmented carbon-negative concrete](https://doi.org/10.1016/j.cej.2021.133946)<br><small>with [Daniel C.W. Tsang](/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/), [Huanyu Li](/cdr-researcher-census/researchers/huanyu-li-a5020963/), Junfeng Chen, [Lei Wang](/cdr-researcher-census/researchers/lei-wang-a5100435/), Liang Chen, [Shaoqin Ruan](/cdr-researcher-census/researchers/shaoqin-ruan-a5007188/) and 2 more</small> | Biochar | 346 |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Ling Zhao"
 description: "Ling Zhao, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 138 by activity, 55 by citations). 171 publications, h-index 58, 11,907 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/ling-zhao-a5084662/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,13 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 8, Mineralization 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Biochar 7, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2023 | [Converting coastal silt into subgrade soil with biochar as reinforcing agent, CO2 adsorbent, and carbon sequestrating material](https://doi.org/10.1016/j.jenvman.2023.118394)<br><small>Journal of Environmental Management · with Shuwei Fang, Bing Chen, Guoqiang Rong, [Hao Qiu](/cdr-researcher-census/researchers/hao-qiu-a5070423/), [Xiaoyun Xu](/cdr-researcher-census/researchers/xiaoyun-xu-a5067165/), [Xinde Cao](/cdr-researcher-census/researchers/xinde-cao-a5010856/)</small> | Biochar; Mineralization | 23 |
 | 2023 | [New Insights into the Enhancement Effect of Exogenous Calcium on Biochar Stability during Its Aging in Farmland Soil](https://doi.org/10.3390/agronomy13071676)<br><small>Agronomy · with Hongyan Nan, Weiqi Zhou, Yunqiu Jiang, Fan Yang</small> | Biochar | 5 |
-| 2023 | [Converting Coastal Silt into Subgrade Soil with Biochar as Reinforcing Agent, Co2 Adsorbent, and Carbon Sequestrating Material](http://dx.doi.org/10.2139/ssrn.4402076)<br><small>SSRN Electronic Journal · with Shuwei Fang, Bing Chen, Guoqiang Rong, [Hao Qiu](/cdr-researcher-census/researchers/hao-qiu-a5070423/), [Xiaoyun Xu](/cdr-researcher-census/researchers/xiaoyun-xu-a5067165/), [Xinde Cao](/cdr-researcher-census/researchers/xinde-cao-a5010856/)</small> | Biochar | 0 |
 | 2022 | [Evaluation of long-term carbon sequestration of biochar in soil with biogeochemical field model](https://doi.org/10.1016/j.scitotenv.2022.153576)<br><small>The Science of The Total Environment · with Jianxiang Yin, Deping Li, [Hao Qiu](/cdr-researcher-census/researchers/hao-qiu-a5070423/), [Xiaoyun Xu](/cdr-researcher-census/researchers/xiaoyun-xu-a5067165/), [Xinde Cao](/cdr-researcher-census/researchers/xinde-cao-a5010856/)</small> | Biochar | 120 |
 | 2022 | [Biochar as carbon sequestration material combines with sewage sludge incineration ash to prepare lightweight concrete](https://doi.org/10.1016/j.conbuildmat.2022.128116)<br><small>Construction and Building Materials · with Ying Zhang, Bing Chen, Shuwei Fang, Tianbao Guo, Yierfan Maierdan</small> | Biochar | 104 |
 | 2022 | [Minerals: A missing role for enhanced biochar carbon sequestration from the thermal conversion of biomass to the application in soil](https://doi.org/10.1016/j.earscirev.2022.104215)<br><small>Earth-Science Reviews · with Hongyan Nan, Fan Yang, [Hao Qiu](/cdr-researcher-census/researchers/hao-qiu-a5070423/), [Ondřej Mašek](/cdr-researcher-census/researchers/ondrej-masek-a5087096/), [Xiaoyun Xu](/cdr-researcher-census/researchers/xiaoyun-xu-a5067165/), [Xinde Cao](/cdr-researcher-census/researchers/xinde-cao-a5010856/)</small> | Biochar | 65 |

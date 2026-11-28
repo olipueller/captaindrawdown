@@ -1,7 +1,7 @@
 ---
 title: "Stefan Grönkvist"
 description: "Stefan Grönkvist, KTH Royal Institute of Technology, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 201 by activity, 88 by citations; Europe rank 125 by activity, 50 by citations). 81 publications, h-index 22, 2,768 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/stefan-gronkvist-a5027184/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 5, Biochar 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: BECCS 4, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -53,7 +53,6 @@ robots: "index, follow"
 | 2023 | [Smarter ways to capture carbon dioxide – exploring alternatives for small to medium-scale carbon capture in Kraft pulp mills](https://doi.org/10.1016/j.ijggc.2023.103934)<br><small>International journal of greenhouse gas control · with Adrian Lefvert</small> | BECCS | 14 |
 | 2021 | [What are the potential paths for carbon capture and storage in Sweden? A multi-level assessment of historical and current developments](https://doi.org/10.1016/j.erss.2021.102452)<br><small>Energy Research & Social Science · with Adrian Lefvert, Emily Rodriguez, [Mathias Fridahl](/cdr-researcher-census/researchers/mathias-fridahl-a5081929/), Simon Haikola, Anders Hansson</small> | BECCS | 47 |
 | 2021 | [BECCS with combined heat and power: Assessing the energy penalty](https://doi.org/10.1016/j.ijggc.2020.103248)<br><small>International journal of greenhouse gas control · with Kåre Gustafsson, Fabian Levihn, Ramiar Sadegh-Vaziri, [Cecilia Sundberg](/cdr-researcher-census/researchers/cecilia-sundberg-a5031213/)</small> | BECCS | 45 |
-| 2021 | [BECCS with combined heat and power: assessing the energy penalty](https://doi.org/10.1016/j.ijggc.2021.103434)<br><small>International journal of greenhouse gas control · with Kåre Gustafsson, Fabian Levihn, Ramiar Sadegh-Vaziri, [Cecilia Sundberg](/cdr-researcher-census/researchers/cecilia-sundberg-a5031213/)</small> | BECCS | 30 |
 
 ---
 

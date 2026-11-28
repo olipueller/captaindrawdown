@@ -1,7 +1,7 @@
 ---
 title: "David Chiaramonti"
 description: "David Chiaramonti, Politecnico di Torino, Italy. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 28 by activity, 380 by citations; Europe rank 16 by activity, 62 by citations). 311 publications, h-index 49, 8,392 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/david-chiaramonti-a5071729/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 8. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: Biochar 8. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [A unified framework for biochar carbon permanence](https://openalex.org/W7168399221)<br><small>with [Arka Rudra](/cdr-researcher-census/researchers/arka-rudra-a5091328/), [Hamed Sanei](/cdr-researcher-census/researchers/hamed-sanei-a5054476/), [Henrik I. Petersen](/cdr-researcher-census/researchers/henrik-i-petersen-a5016856/), Pål J. Nilsen, Søren B. Nielsen, Zhiheng Zhou</small> | Biochar | 6 |
-| 2026 | [Biochar and carbon variations across diverse industrial crops and cultivated wild plant species: implications for flexible biomass supply chains and Biochar Carbon Removals](https://openalex.org/W7171982860)<br><small>preprint · with David Casini, Efthymia Alexopoulou, Iris Lewandowski, L. Bettucci, Valentin Schlecht, Moritz von Cossel</small> | Biochar | 0 |
+| 2026 | [A unified framework for biochar carbon permanence](https://doi.org/10.1016/j.coal.2026.105075)<br><small>with [Arka Rudra](/cdr-researcher-census/researchers/arka-rudra-a5091328/), [Hamed Sanei](/cdr-researcher-census/researchers/hamed-sanei-a5054476/), [Henrik I. Petersen](/cdr-researcher-census/researchers/henrik-i-petersen-a5016856/), Pål J. Nilsen, Søren B. Nielsen, Zhiheng Zhou</small> | Biochar | 6 |
+| 2026 | [Biochar and carbon variations across diverse industrial crops and cultivated wild plant species: implications for flexible biomass supply chains and Biochar Carbon Removals](https://doi.org/10.1016/j.biombioe.2026.110272)<br><small>preprint · with David Casini, Efthymia Alexopoulou, Iris Lewandowski, L. Bettucci, Valentin Schlecht, Moritz von Cossel</small> | Biochar | 0 |
 | 2025 | [Evaluating the two-pool decay model for biochar carbon permanence](https://doi.org/10.1007/s42773-024-00408-0)<br><small>Biochar · with [Hamed Sanei](/cdr-researcher-census/researchers/hamed-sanei-a5054476/), [Henrik I. Petersen](/cdr-researcher-census/researchers/henrik-i-petersen-a5016856/), [Ondřej Mašek](/cdr-researcher-census/researchers/ondrej-masek-a5087096/)</small> | Biochar | 35 |
 | 2025 | [Is soil sampling appropriate for quantitative carbon accounting for biochar? An experimental investigation to assess soil carbon accumulation](https://doi.org/10.1016/j.biombioe.2025.108537)<br><small>Biomass and Bioenergy · with David Casini, Francesca Tozzi, Francesco Primo Vaccari, Giulia Lotti, [Hamed Sanei](/cdr-researcher-census/researchers/hamed-sanei-a5054476/), Michaela Luconi and 1 more</small> | Biochar | 5 |
 | 2025 | [Quantifying Inertinite Carbon in Biochar](https://doi.org/10.2139/ssrn.5385345)<br><small>SSRN Electronic Journal (preprint) · with [Hamed Sanei](/cdr-researcher-census/researchers/hamed-sanei-a5054476/), Anna Lehner, [Arka Rudra](/cdr-researcher-census/researchers/arka-rudra-a5091328/), Erica Dorr, Fariborz Goodarzi, [Hans‐Peter Schmidt](/cdr-researcher-census/researchers/hanspeter-schmidt-a5065464/) and 10 more</small> | Biochar | 0 |

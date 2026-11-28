@@ -1,7 +1,7 @@
 ---
 title: "Satu Lipiäinen"
 description: "Satu Lipiäinen, Lappeenranta-Lahti University of Technology, Finland. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 82 by activity, 558 by citations). 20 publications, h-index 8, 421 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/satu-lipiainen-a5050689/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: BECCS 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Integrating carbon capture in pulp mills towards negative CO2 emissions: a review and case study on technologies and capture potential](https://openalex.org/W7213546325)<br><small>with Daniel Klüh, Eemeli Anetjärvi, Ekaterina Sermyagina, Esa Vakkilainen, Katja Kuparinen, Kristian Melin and 2 more</small> | BECCS | 1 |
-| 2026 | [Decision-making and coordination in bio-CCUS value chains: Finnish companies, municipalities, and the role of national and EU-level policy](https://openalex.org/W7225117332)<br><small>with Aapo Rautiainen, Aino Assmuth, Antti Mutanen, Erika Winquist, Lauri Kujanpää, Milla Tynkkynen and 3 more</small> | BECCS | 0 |
+| 2026 | [Integrating carbon capture in pulp mills towards negative CO2 emissions: a review and case study on technologies and capture potential](https://doi.org/10.1016/j.ijggc.2026.104790)<br><small>with Daniel Klüh, Eemeli Anetjärvi, Ekaterina Sermyagina, Esa Vakkilainen, Katja Kuparinen, Kristian Melin and 2 more</small> | BECCS | 1 |
+| 2026 | [Decision-making and coordination in bio-CCUS value chains: Finnish companies, municipalities, and the role of national and EU-level policy](https://doi.org/10.1016/j.ijggc.2026.104813)<br><small>with Aapo Rautiainen, Aino Assmuth, Antti Mutanen, Erika Winquist, Lauri Kujanpää, Milla Tynkkynen and 3 more</small> | BECCS | 0 |
 | 2022 | [Effect of biomass-based carbon capture on the sustainability and economics of pulp and paper production in the Nordic mills](https://doi.org/10.1007/s10668-021-02074-9)<br><small>Environment Development and Sustainability · with Katja Kuparinen, Esa Vakkilainen, Timo Laukkanen</small> | BECCS | 33 |
 | 2021 | [Can carbon capture be a new revenue opportunity for the pulp and paper sector?](https://doi.org/10.32964/tj20.8.527)<br><small>TAPPI Journal · with Katja Kuparinen, Esa Vakkilainen</small> | BECCS | 6 |
 

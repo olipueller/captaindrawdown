@@ -1,7 +1,7 @@
 ---
 title: "Robert F. Strzepek"
 description: "Robert F. Strzepek, University of Tasmania, Australia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 87 by activity, 58 by citations). 85 publications, h-index 36, 7,133 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/robert-f-strzepek-a5087477/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,19 +44,17 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 9. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Ocean CDR 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Metal bioaccumulation from diatoms to Antarctic krill under ocean alkalinity enhancement with steel slag](https://openalex.org/W7160237262)<br><small>with Jiaying Guo, Ashley T. Townsend, Kerrie M. Swadling, Lavenia Ratnarajah, Rob King, Scott Meyerink and 1 more</small> | Ocean CDR | 1 |
-| 2026 | [Effects of ocean alkalinity enhancement on Southern Ocean phytoplankton growth and community composition](https://openalex.org/W7155000330)<br><small>with Anita Butterley, Ashley T. Townsend, Pauline Latour, [Philip W. Boyd](/cdr-researcher-census/researchers/philip-w-boyd-a5091179/), Talitha Nelson, [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/)</small> | Ocean CDR | 0 |
+| 2026 | [Metal bioaccumulation from diatoms to Antarctic krill under ocean alkalinity enhancement with steel slag](https://doi.org/10.1093/icesjms/fsag066)<br><small>with Jiaying Guo, Ashley T. Townsend, Kerrie M. Swadling, Lavenia Ratnarajah, Rob King, Scott Meyerink and 1 more</small> | Ocean CDR | 1 |
+| 2026 | [Effects of ocean alkalinity enhancement on Southern Ocean phytoplankton growth and community composition](https://doi.org/10.22541/essoar.15002244/v1)<br><small>with Anita Butterley, Ashley T. Townsend, Pauline Latour, [Philip W. Boyd](/cdr-researcher-census/researchers/philip-w-boyd-a5091179/), Talitha Nelson, [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/)</small> | Ocean CDR | 0 |
 | 2025 | [Effects of ocean alkalinity enhancement on plankton in the Equatorial Pacific](https://doi.org/10.1038/s43247-025-02248-7)<br><small>Communications Earth & Environment · with Jiaying Guo, Ashley T. Townsend, Eric P. Achterberg, Kerrie M. Swadling, Thomas J. Browning, Zhongwei Yuan and 1 more</small> | Ocean CDR | 41 |
 | 2024 | [Influence of ocean alkalinity enhancement with olivine or steel slag on a coastal plankton community in Tasmania](https://doi.org/10.5194/bg-21-2335-2024)<br><small>Biogeosciences · with Jiaying Guo, Ashley T. Townsend, Kerrie M. Swadling, [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/)</small> | Ocean CDR | 61 |
 | 2023 | [Iron limitation of kelp growth may prevent ocean afforestation](https://doi.org/10.1038/s42003-023-04962-4)<br><small>Communications Biology · with [Ellie R. Paine](/cdr-researcher-census/researchers/ellie-r-paine-a5004557/), Elizabeth Brewer, Guillermo Díaz-Pulido, Matthias Schmid, Michael J. Ellwood, [Philip W. Boyd](/cdr-researcher-census/researchers/philip-w-boyd-a5091179/) and 1 more</small> | Ocean CDR | 40 |
 | 2023 | [Identifying the Most (Cost‐)Efficient Regions for CO<sub>2</sub> Removal With Iron Fertilization in the Southern Ocean](https://doi.org/10.1029/2023gb007754)<br><small>Global Biogeochemical Cycles · with [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/), E. C. Laurenceau‐Cornec, Jeffrey McGee, Kimberlee Baldry, [Veronica Tamsitt](/cdr-researcher-census/researchers/veronica-tamsitt-a5037515/), Yinghuan Xie and 1 more</small> | Ocean CDR | 30 |
-| 2023 | [Identifying the most (cost-)efficient regions for CO2 removal with Iron Fertilization in the Southern Ocean](https://doi.org/10.22541/essoar.167979670.07996683/v1)<br><small>preprint · with [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/), E. C. Laurenceau‐Cornec, Jeffrey McGee, Kimberlee Baldry, [Veronica Tamsitt](/cdr-researcher-census/researchers/veronica-tamsitt-a5037515/), Yinghuan Xie and 1 more</small> | Ocean CDR | 1 |
 | 2022 | [Investigating the effect of nickel concentration on phytoplankton growth to assess potential side-effects of ocean alkalinity enhancement](https://doi.org/10.5194/bg-19-3683-2022)<br><small>Biogeosciences · with Jiaying Guo, [Aaron Ferderer](/cdr-researcher-census/researchers/aaron-ferderer-a5058513/), Anusuya Willis, [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/)</small> | Ocean CDR | 76 |
-| 2022 | [Investigating the effect of nickel concentration on phytoplankton growth to inform the assessment of ocean alkalinity enhancement](https://doi.org/10.5194/bg-2021-312)<br><small>preprint · with Jiaying Guo, [Aaron Ferderer](/cdr-researcher-census/researchers/aaron-ferderer-a5058513/), Anusuya Willis, [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/)</small> | Ocean CDR | 4 |
 
 ---
 

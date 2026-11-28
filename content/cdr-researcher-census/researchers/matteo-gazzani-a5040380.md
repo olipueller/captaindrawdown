@@ -1,7 +1,7 @@
 ---
 title: "Matteo Gazzani"
 description: "Matteo Gazzani, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 174 by activity, 19 by citations; Europe rank 45 by activity, 5 by citations). 141 publications, h-index 38, 7,232 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/matteo-gazzani-a5040380/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 9. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: DAC 9. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Flexibility in adsorption-based direct air capture: drivers, mechanisms, and research needs](https://openalex.org/W7214002244)<br><small>with [Patrik Postweiler](/cdr-researcher-census/researchers/patrik-postweiler-a5056523/), [Niklas von der Aßen](/cdr-researcher-census/researchers/niklas-von-der-aen-a5054263/), Carsten Wedler</small> | DAC | 0 |
+| 2026 | [Flexibility in adsorption-based direct air capture: drivers, mechanisms, and research needs](https://doi.org/10.1016/j.coche.2026.101296)<br><small>with [Patrik Postweiler](/cdr-researcher-census/researchers/patrik-postweiler-a5056523/), [Niklas von der Aßen](/cdr-researcher-census/researchers/niklas-von-der-aen-a5054263/), Carsten Wedler</small> | DAC | 0 |
 | 2024 | [Integrating direct air capture with small modular nuclear reactors: understanding performance, cost, and potential](https://doi.org/10.1088/2515-7655/ad2374)<br><small>Journal of Physics Energy · with Luca Bertoni, Luca Riboldi, [Rahul Anantharaman](/cdr-researcher-census/researchers/rahul-anantharaman-a5061021/), [Simon Roussanaly](/cdr-researcher-census/researchers/simon-roussanaly-a5006945/)</small> | DAC | 29 |
 | 2024 | [Cost-Effective Locations for Producing Fuels and Chemicals from Carbon Dioxide and Low-Carbon Hydrogen in the Future](https://doi.org/10.1021/acs.iecr.4c01287)<br><small>Industrial & Engineering Chemistry Research · with Leo Allgoewer, Anthony Patt, Jan F. Wiegner, Paul Grandjean, [Viola Becattini](/cdr-researcher-census/researchers/viola-becattini-a5055416/), Christian Moretti</small> | DAC | 28 |
 | 2024 | [How Would Ideal Sorbents Improve the Technical and Economic Performance of Adsorption-Based Direct Air Capture?](https://doi.org/10.1021/acs.energyfuels.4c01156)<br><small>Energy & Fuels · with [Alexa Grimm](/cdr-researcher-census/researchers/alexa-grimm-a5103982/), [Gert Jan Kramer](/cdr-researcher-census/researchers/gert-jan-kramer-a5057459/)</small> | DAC | 19 |

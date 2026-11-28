@@ -1,7 +1,7 @@
 ---
 title: "Yihong Tang"
 description: "Yihong Tang, Hong Kong University of Science and Technology, Hong Kong. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 42 by activity, 226 by citations). 18 publications, h-index 7, 476 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/yihong-tang-a5066451/"
 layout: "researcher"
 pathway: "Biochar"
@@ -45,12 +45,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 3, Mineralization 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Biochar 2, Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Engineering Biochar-Magnesia Concrete (BMC) for Enhanced Ambient-Level CO2 Sequestration](https://openalex.org/W7213496153) | Biochar; Mineralization | 0 |
-| 2026 | [Engineering Biochar-Magnesia Concrete (BMC) for Enhanced Ambient-Level CO2 Sequestration](https://openalex.org/W7213683828) | Biochar; Mineralization | 0 |
+| 2026 | [Engineering Biochar-Magnesia Concrete (BMC) for Enhanced Ambient-Level CO2 Sequestration](https://doi.org/10.14711/thesis-hdl174814) | Biochar; Mineralization | 0 |
 | 2024 | [CO2-sequestering ability of lightweight concrete based on reactive magnesia cement and high-dosage biochar aggregate](https://doi.org/10.1016/j.jclepro.2024.141922)<br><small>Journal of Cleaner Production · with Jishen Qiu</small> | Biochar; Mineralization | 46 |
 
 ---

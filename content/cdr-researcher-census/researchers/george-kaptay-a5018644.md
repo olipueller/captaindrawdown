@@ -1,7 +1,7 @@
 ---
 title: "George Kaptay"
 description: "George Kaptay, University of Miskolc, Hungary. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1874 by activity, 68 by citations; Europe rank 367 by activity, 22 by citations). 241 publications, h-index 42, 6,066 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/george-kaptay-a5018644/"
 layout: "researcher"
 pathway: "DAC"
@@ -42,12 +42,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 2, Mineralization 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: DAC 2, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2023 | [Identification of Nano-Metal Oxides That Can Be Synthesized by Precipitation-Calcination Method Reacting Their Chloride Solutions with NaOH Solution and Their Application for Carbon Dioxide Capture from Air—A Thermodynamic Analysis](https://openalex.org/W4316038663)<br><small>with [Ei Ei Khine](/cdr-researcher-census/researchers/ei-ei-khine-a5049594/)</small> | DAC | 8 |
-| 2022 | [Synthesis and characterization of calcium oxide nanoparticles for CO2 capture](https://openalex.org/W4283750132)<br><small>with [Dániel Koncz‐Horváth](/cdr-researcher-census/researchers/daniel-konczhorvath-a5070239/), [Ei Ei Khine](/cdr-researcher-census/researchers/ei-ei-khine-a5049594/), [Ferenc Kristály](/cdr-researcher-census/researchers/ferenc-kristaly-a5058387/), [Gábor Karacs](/cdr-researcher-census/researchers/gabor-karacs-a5007663/), [Péter Baumli](/cdr-researcher-census/researchers/peter-baumli-a5035099/)</small> | DAC; Mineralization | 113 |
+| 2023 | [Identification of Nano-Metal Oxides That Can Be Synthesized by Precipitation-Calcination Method Reacting Their Chloride Solutions with NaOH Solution and Their Application for Carbon Dioxide Capture from Air—A Thermodynamic Analysis](https://doi.org/10.3390/ma16020776)<br><small>with [Ei Ei Khine](/cdr-researcher-census/researchers/ei-ei-khine-a5049594/)</small> | DAC | 8 |
+| 2022 | [Synthesis and characterization of calcium oxide nanoparticles for CO2 capture](https://doi.org/10.1007/s11051-022-05518-z)<br><small>with [Dániel Koncz‐Horváth](/cdr-researcher-census/researchers/daniel-konczhorvath-a5070239/), [Ei Ei Khine](/cdr-researcher-census/researchers/ei-ei-khine-a5049594/), [Ferenc Kristály](/cdr-researcher-census/researchers/ferenc-kristaly-a5058387/), [Gábor Karacs](/cdr-researcher-census/researchers/gabor-karacs-a5007663/), [Péter Baumli](/cdr-researcher-census/researchers/peter-baumli-a5035099/)</small> | DAC; Mineralization | 113 |
 
 ---
 

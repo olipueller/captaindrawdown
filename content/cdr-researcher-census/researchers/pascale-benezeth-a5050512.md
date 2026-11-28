@@ -1,7 +1,7 @@
 ---
 title: "Pascale Bénézeth"
 description: "Pascale Bénézeth, Centre National de la Recherche Scientifique, France. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 43 by activity, 224 by citations). 164 publications, h-index 44, 5,247 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/pascale-benezeth-a5050512/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -41,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Impact of cyanobacteria on zinc and carbon sequestration in hydrous magnesium carbonates](https://openalex.org/W4415802162)<br><small>with Aubin Yettou, Lenna Haddadj, Liudmila S. Shirokova, Léna Rossi, Oleg S. Pokrovsky</small> | Mineralization | 2 |
+| 2025 | [Impact of cyanobacteria on zinc and carbon sequestration in hydrous magnesium carbonates](https://doi.org/10.1016/j.scitotenv.2025.180781)<br><small>with Aubin Yettou, Lenna Haddadj, Liudmila S. Shirokova, Léna Rossi, Oleg S. Pokrovsky</small> | Mineralization | 2 |
 | 2025 | [Carbon mineralization from mafic, ultramafic rocks and alkaline industrial waste products](https://openalex.org/W7104183800)<br><small>with Alain Castillo, Chiara Marieni, Giuseppe D. Saldi, Simon Blotevogel</small> | Mineralization | 0 |
 
 ---

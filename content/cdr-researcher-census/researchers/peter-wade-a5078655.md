@@ -1,7 +1,7 @@
 ---
 title: "Peter Wade"
 description: "Peter Wade, UNDO Carbon Ltd, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 415 by activity, 25 by citations; Europe rank 187 by activity, 17 by citations). 11 publications, h-index 7, 1,998 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/peter-wade-a5078655/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -44,12 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Enhanced Weathering 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2024 | [Initial agronomic benefits of enhanced weathering using basalt: A study of spring oat in a temperate climate](https://doi.org/10.1371/journal.pone.0295031)<br><small>PLoS ONE · with [Kirstine Skov](/cdr-researcher-census/researchers/kirstine-skov-a5042164/), [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), Dave George, [David A.C. Manning](/cdr-researcher-census/researchers/david-ac-manning-a5016005/), Ifeoma Edeh, Jez Wardman and 10 more</small> | Enhanced Weathering | 78 |
-| 2023 | [Initial agronomic benefits of enhanced weathering using basalt: A study of spring oat in a temperate climate](https://doi.org/10.5281/zenodo.8158681)<br><small>Zenodo (CERN European Organization for Nuclear Research) · with [Kirstine Skov](/cdr-researcher-census/researchers/kirstine-skov-a5042164/), Amy Lewis, Dave George, [David A.C. Manning](/cdr-researcher-census/researchers/david-ac-manning-a5016005/), Ifeoma Edeh, Jez Wardman and 10 more</small> | Enhanced Weathering | 1 |
 | 2022 | [Enhanced Weathering Using Basalt Rock Powder: Carbon Sequestration, Co-benefits and Risks in a Mesocosm Study With Solanum tuberosum](https://doi.org/10.3389/fclim.2022.869456)<br><small>Frontiers in Climate · with [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/), [Miguel Portillo‐Estrada](/cdr-researcher-census/researchers/miguel-portilloestrada-a5038713/), Samuel Ijiehon, [Sílvia Poblador](/cdr-researcher-census/researchers/silvia-poblador-a5084556/), [Sara Vicca](/cdr-researcher-census/researchers/sara-vicca-a5006929/)</small> | Enhanced Weathering | 166 |
 | 2021 | [Effects of mineralogy, chemistry and physical properties of basalts on carbon capture potential and plant-nutrient element release via enhanced weathering](https://doi.org/10.1016/j.apgeochem.2021.105023)<br><small>Applied Geochemistry · with [Amy L. Lewis](/cdr-researcher-census/researchers/amy-l-lewis-a5050000/), [Binoy Sarkar](/cdr-researcher-census/researchers/binoy-sarkar-a5083577/), [Evan H. DeLucia](/cdr-researcher-census/researchers/evan-h-delucia-a5044416/), [I. B. Kantola](/cdr-researcher-census/researchers/i-b-kantola-a5084112/), [Jonathan R. Leake](/cdr-researcher-census/researchers/jonathan-r-leake-a5082439/), [Kalu Davies](/cdr-researcher-census/researchers/kalu-davies-a5004833/) and 10 more</small> | Enhanced Weathering | 219 |
 

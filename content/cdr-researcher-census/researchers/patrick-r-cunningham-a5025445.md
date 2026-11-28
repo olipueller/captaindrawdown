@@ -1,7 +1,7 @@
 ---
 title: "Patrick R. Cunningham"
 description: "Patrick R. Cunningham, University of California, Germany. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 29 by activity, 197 by citations). 26 publications, h-index 13, 639 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/patrick-r-cunningham-a5025445/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [A review of carbon dioxide removal through concrete carbonation: key parameters and life cycle assessment](https://openalex.org/W7162491428)<br><small>with Kelli A. Knight, Rachel A Reimer, Seth Kane, [Sabbie A. Miller](/cdr-researcher-census/researchers/sabbie-a-miller-a5030953/)</small> | Mineralization | 1 |
-| 2025 | [Lifecycle implications and mechanical properties of carbonated biomass ashes as carbon-storing supplementary cementitious materials](https://openalex.org/W4408340257)<br><small>with Alyson Kim, Bryan M. Jenkins, Li Wang, [Sabbie A. Miller](/cdr-researcher-census/researchers/sabbie-a-miller-a5030953/), Seth Kane</small> | Mineralization | 3 |
+| 2026 | [A review of carbon dioxide removal through concrete carbonation: key parameters and life cycle assessment](https://doi.org/10.1088/2634-4505/ae73b3)<br><small>with Kelli A. Knight, Rachel A Reimer, Seth Kane, [Sabbie A. Miller](/cdr-researcher-census/researchers/sabbie-a-miller-a5030953/)</small> | Mineralization | 1 |
+| 2025 | [Lifecycle implications and mechanical properties of carbonated biomass ashes as carbon-storing supplementary cementitious materials](https://doi.org/10.1016/j.biombioe.2025.107772)<br><small>with Alyson Kim, Bryan M. Jenkins, Li Wang, [Sabbie A. Miller](/cdr-researcher-census/researchers/sabbie-a-miller-a5030953/), Seth Kane</small> | Mineralization | 3 |
 
 ---
 

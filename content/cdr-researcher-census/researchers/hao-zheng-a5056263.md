@@ -1,7 +1,7 @@
 ---
 title: "Hao Zheng"
 description: "Hao Zheng, Ocean University of China, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 81 by activity, 131 by citations). 181 publications, h-index 51, 10,245 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/hao-zheng-a5056263/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Biochar 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Polyethylene microplastics–biochar coexistence induces a positive priming effect on native soil organic carbon mineralization while enhancing glucose retention](https://openalex.org/W7172324471)<br><small>with Feitong Chen, Jiasheng Zou, Junting Wang, Xiangwei You, Yanhui Dai, Yuxuan Zhu and 1 more</small> | Biochar | 0 |
-| 2026 | [Biochar and halophyte litter synergistically enhance recalcitrant organic carbon fractions in coastal salt-affected soil via lignin phenols and microbial necromass carbon](https://openalex.org/W7224624164)<br><small>with 罗先香, Feng‐Min Li, Kun Chen, Liuqingqing Liu, Lize Zhao, Qiang Liu and 3 more</small> | Biochar | 0 |
+| 2026 | [Polyethylene microplastics–biochar coexistence induces a positive priming effect on native soil organic carbon mineralization while enhancing glucose retention](https://doi.org/10.1016/j.jhazmat.2026.143194)<br><small>with Feitong Chen, Jiasheng Zou, Junting Wang, Xiangwei You, Yanhui Dai, Yuxuan Zhu and 1 more</small> | Biochar | 0 |
+| 2026 | [Biochar and halophyte litter synergistically enhance recalcitrant organic carbon fractions in coastal salt-affected soil via lignin phenols and microbial necromass carbon](https://doi.org/10.1007/s42773-026-00660-6)<br><small>with 罗先香, Feng‐Min Li, Kun Chen, Liuqingqing Liu, Lize Zhao, Qiang Liu and 3 more</small> | Biochar | 0 |
 | 2024 | [Variation in microbial communities and network ecological clusters driven by soil organic carbon in an inshore saline soil amended with hydrochar in Yellow River Delta, China](https://doi.org/10.1016/j.envres.2024.120369)<br><small>Environmental Research · with Hui Yao, Qingxian Kong, Rong Zhang, Xiangwei You, Xiao Wang, Yadong Cheng and 2 more</small> | Biochar | 21 |
 | 2023 | [Effects of biochar on the accumulation of necromass-derived carbon, the physical protection and microbial mineralization of soil organic carbon](https://doi.org/10.1080/10643389.2023.2221155)<br><small>Critical Reviews in Environmental Science and Technology · with [Yalan Chen](/cdr-researcher-census/researchers/yalan-chen-a5007453/), Bo Gao, [Ke Sun](/cdr-researcher-census/researchers/ke-sun-a5066774/), [Yan Yang](/cdr-researcher-census/researchers/yan-yang-a5101582/)</small> | Biochar | 149 |
 | 2023 | [Biochar application in remediating salt-affected soil to achieve carbon neutrality and abate climate change](https://doi.org/10.1007/s42773-023-00244-8)<br><small>Biochar · with Qiang Liu, Feng‐Min Li, Kudakwashe Meki, Mengying Shao, Xianxiang Luo, Xiaoyun Li and 3 more</small> | Biochar | 110 |

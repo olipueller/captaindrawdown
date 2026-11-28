@@ -1,7 +1,7 @@
 ---
 title: "Alice Budai"
 description: "Alice Budai, Norwegian Institute of Bioeconomy Research, Norway. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 246 by activity, 13 by citations; Europe rank 79 by activity, 4 by citations). 42 publications, h-index 17, 2,855 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/alice-budai-a5036047/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,15 +44,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 5. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Biochar 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [Efficiency of Plant Biomass Processing Pathways for Long‐Term Soil Carbon Storage](https://doi.org/10.1111/ejss.70074)<br><small>European Journal of Soil Science · with [Sonja G. Keel](/cdr-researcher-census/researchers/sonja-g-keel-a5055705/), Brieuc Hardy, [Claudio Mondini](/cdr-researcher-census/researchers/claudio-mondini-a5039901/), César Plaza, Florent Levavasseur, Lars Elsgaard and 2 more</small> | Biochar | 12 |
 | 2024 | [Qualitative evaluation of nine agricultural methods for increasing soil carbon storage in Norway](https://doi.org/10.1111/ejss.13493)<br><small>European Journal of Soil Science · with [Adam O’Toole](/cdr-researcher-census/researchers/adam-otoole-a5026418/), [Daniel P. Rasse](/cdr-researcher-census/researchers/daniel-p-rasse-a5060395/), Erik J. Joner, Gunnhild Søgaard, Hugh Riley, Ieviņa Stūrīte and 5 more</small> | Biochar | 13 |
 | 2023 | [The importance of biochar quality and pyrolysis yield for soil carbon sequestration in practice](https://doi.org/10.1111/ejss.13396)<br><small>European Journal of Soil Science · with Leonor Rodrigues, Brieuc Hardy, [Claudio Mondini](/cdr-researcher-census/researchers/claudio-mondini-a5039901/), César Plaza, Lars Elsgaard, [Sonja G. Keel](/cdr-researcher-census/researchers/sonja-g-keel-a5055705/) and 1 more</small> | Biochar | 98 |
-| 2023 | [La puissance de la pyrolyse - Qualité et rendement du biochar pour la séquestration du carbone dans le sol en pratique](https://openalex.org/W4414856023)<br><small>with Leonor Rodrigues, Brieuc Hardy, [Claudio Mondini](/cdr-researcher-census/researchers/claudio-mondini-a5039901/), César Plaza, Lars Elsgaard, [Sonja G. Keel](/cdr-researcher-census/researchers/sonja-g-keel-a5055705/) and 1 more</small> | Biochar | 1 |
-| 2021 | [How biochar works, and when it doesn't: A review of mechanisms controlling soil and plant responses to biochar](https://openalex.org/W3185137361)<br><small>with [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Ellen R. Gräber](/cdr-researcher-census/researchers/ellen-r-graber-a5008172/), [James Anthony Ippolito](/cdr-researcher-census/researchers/james-anthony-ippolito-a5048558/), [Jessica G. Shepherd](/cdr-researcher-census/researchers/jessica-g-shepherd-a5039483/), [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/), [Kumuduni Niroshika Palansooriya](/cdr-researcher-census/researchers/kumuduni-niroshika-palansooriya-a5033246/) and 10 more</small> | Biochar | 1,326 |
+| 2023 | [La puissance de la pyrolyse - Qualité et rendement du biochar pour la séquestration du carbone dans le sol en pratique](https://doi.org/10.5281/zenodo.14861265)<br><small>with Leonor Rodrigues, Brieuc Hardy, [Claudio Mondini](/cdr-researcher-census/researchers/claudio-mondini-a5039901/), César Plaza, Lars Elsgaard, [Sonja G. Keel](/cdr-researcher-census/researchers/sonja-g-keel-a5055705/) and 1 more</small> | Biochar | 1 |
+| 2021 | [How biochar works, and when it doesn't: A review of mechanisms controlling soil and plant responses to biochar](https://doi.org/10.1111/gcbb.12885)<br><small>with [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Ellen R. Gräber](/cdr-researcher-census/researchers/ellen-r-graber-a5008172/), [James Anthony Ippolito](/cdr-researcher-census/researchers/james-anthony-ippolito-a5048558/), [Jessica G. Shepherd](/cdr-researcher-census/researchers/jessica-g-shepherd-a5039483/), [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/), [Kumuduni Niroshika Palansooriya](/cdr-researcher-census/researchers/kumuduni-niroshika-palansooriya-a5033246/) and 10 more</small> | Biochar | 1,326 |
 
 ---
 

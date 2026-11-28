@@ -1,7 +1,7 @@
 ---
 title: "Jinjing Zhang"
 description: "Jinjing Zhang, Jilin Agricultural University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 100 by activity, 797 by citations). 81 publications, h-index 28, 2,217 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/jinjing-zhang-a5101530/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 5. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Biochar 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Impacts of Straw and Biochar Amendment on Content and Chemical Composition of Soil Dissolved Organic Matter](https://openalex.org/W7212248688)<br><small>with Zhihan Zhang, Cuilan Li, Hongbin Ma, Xiuhong Xie</small> | Biochar | 0 |
+| 2026 | [Impacts of Straw and Biochar Amendment on Content and Chemical Composition of Soil Dissolved Organic Matter](https://doi.org/10.1007/s42729-026-03559-0)<br><small>with Zhihan Zhang, Cuilan Li, Hongbin Ma, Xiuhong Xie</small> | Biochar | 0 |
 | 2025 | [Soil organic carbon accumulation mechanisms in soil amended with straw and biochar: entombing effect or biochemical protection?](https://doi.org/10.1007/s42773-025-00431-9)<br><small>Biochar · with Yuhan Yuan, Chang Zhang, Cuilan Li, Hang Liu, Hongguang Cai, Jingchao Yuan and 2 more</small> | Biochar | 52 |
 | 2025 | [Insight in the characteristics of humic substances with cotton straw derived organic materials amendments](https://doi.org/10.1186/s13065-025-01418-0)<br><small>BMC Chemistry · with Xiangyun Song, Jianwei Li, Qaiser Hussain, Xinwei Liu, Yihe Fan, ZhongXiang Zhang and 1 more</small> | Biochar | 10 |
 | 2025 | [Influence of straw, compost, and biochar on soil carbon and aggregates in Chernozem](https://doi.org/10.17221/580/2024-pse)<br><small>Plant Soil and Environment · with Yuhan Yuan, Chang Zhang, Hongguang Cai, Jianzhao Liu, Jingchao Yuan, Yao Liang</small> | Biochar | 8 |

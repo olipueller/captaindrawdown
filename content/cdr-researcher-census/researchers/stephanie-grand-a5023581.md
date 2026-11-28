@@ -1,7 +1,7 @@
 ---
 title: "Stéphanie Grand"
 description: "Stéphanie Grand, University of Lausanne, Switzerland. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 55 by activity, 91 by citations; Europe rank 35 by activity, 59 by citations). 58 publications, h-index 18, 2,881 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/stephanie-grand-a5023581/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -44,16 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 8. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Enhanced Weathering 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Basaltic rock powder addition increases soil macrofauna but shows limited impact on microbial communities: insights from a temperate field trial](https://doi.org/10.1016/j.ejsobi.2026.103817)<br><small>European Journal of Soil Biology · with Romane Claustre, David Marchand, Natacha Bodenhausen, Sonja Reinhard, [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/)</small> | Enhanced Weathering | 1 |
-| 2026 | [Basaltic rock powder addition increases soil macrofauna but shows limited impact on microbial communities: insights from a temperate field trial](https://openalex.org/W7140320148)<br><small>with Romane Claustre, David Marchand, Natacha Bodenhausen, Sonja Reinhard, [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/)</small> | Enhanced Weathering | 0 |
-| 2026 | [Field evidence for rapid precipitation of non-crystalline secondary phases during enhanced rock weathering](https://openalex.org/W7220653359)<br><small>preprint · with Emma Bonvin, [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/)</small> | Enhanced Weathering | 0 |
+| 2026 | [Field evidence for rapid precipitation of non-crystalline secondary phases during enhanced rock weathering](https://doi.org/10.21203/rs.3.rs-10166427/v1)<br><small>preprint · with Emma Bonvin, [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/)</small> | Enhanced Weathering | 0 |
 | 2025 | [Geochemical Drivers of Enhanced Rock Weathering in Soils](https://doi.org/10.1002/9781394204847.ch13)<br><small>with [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/), [Benjamin Möller](/cdr-researcher-census/researchers/benjamin-moller-a5120556/), [Carlos Paulo](/cdr-researcher-census/researchers/carlos-paulo-a5077581/), [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), [Susan L. Brantley](/cdr-researcher-census/researchers/susan-l-brantley-a5024774/)</small> | Enhanced Weathering | 18 |
 | 2025 | [Three Years of Field Trials Indicate a Sustained Enhanced Rock Weathering Signal with Limited CO <sub>2</sub> Removal](https://doi.org/10.1021/acs.est.5c09820)<br><small>Environmental Science & Technology · with [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/), [Matteo B. Bertagni](/cdr-researcher-census/researchers/matteo-b-bertagni-a5090007/)</small> | Enhanced Weathering | 18 |
-| 2025 | [Three Years of Field Trials Indicate a Sustained Enhanced Rock Weathering Signal with Limited CO₂ Removal](http://hdl.handle.net/20.500.11850/789952)<br><small>Repository for Publications and Research Data (ETH Zurich) · with [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/), [Matteo B. Bertagni](/cdr-researcher-census/researchers/matteo-b-bertagni-a5090007/)</small> | Enhanced Weathering | 0 |
 | 2024 | [Let the dust settle: Impact of enhanced rock weathering on soil biological, physical, and geochemical fertility](https://doi.org/10.1016/j.scitotenv.2024.176297)<br><small>The Science of The Total Environment · with [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/), Emma Bonvin, Iris Graf, Renée‐Claire Le Bayon, Romane Claustre</small> | Enhanced Weathering | 54 |
 | 2023 | [Potential accumulation of toxic trace elements in soils during enhanced rock weathering](https://doi.org/10.1111/ejss.13343)<br><small>European Journal of Soil Science · with [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/), [Benjamin Möller](/cdr-researcher-census/researchers/benjamin-moller-a5120556/), Philippe C. Baveye</small> | Enhanced Weathering | 116 |
 

@@ -1,7 +1,7 @@
 ---
 title: "Nils Markusson"
 description: "Nils Markusson, Lancaster University, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 23 by activity, 11 by citations; Europe rank 17 by activity, 10 by citations). 85 publications, h-index 24, 2,900 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/nils-markusson-a5004419/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,22 +44,19 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-13 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 13. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: CDR in general 10. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Beyond ‘doing both’—framing carbon removal carefully](https://doi.org/10.3389/fclim.2026.1744296)<br><small>Frontiers in Climate · with [Juanita von Rothkirch](/cdr-researcher-census/researchers/juanita-von-rothkirch-a5030232/), [Kate Dooley](/cdr-researcher-census/researchers/kate-dooley-a5035650/)</small> | CDR in general | 5 |
-| 2026 | [Beyond ‘doing both’ : framing carbon removal carefully](https://openalex.org/W7119559846)<br><small>Lancaster EPrints (Lancaster University) · with Olaf Corry, [Juanita von Rothkirch](/cdr-researcher-census/researchers/juanita-von-rothkirch-a5030232/), [Kate Dooley](/cdr-researcher-census/researchers/kate-dooley-a5035650/)</small> | CDR in general | 0 |
-| 2026 | [Beyond 'doing both'-framing carbon removal carefully](http://hdl.handle.net/20.500.11850/796196)<br><small>Repository for Publications and Research Data (ETH Zurich) · with [Juanita von Rothkirch](/cdr-researcher-census/researchers/juanita-von-rothkirch-a5030232/), [Kate Dooley](/cdr-researcher-census/researchers/kate-dooley-a5035650/)</small> | CDR in general | 0 |
-| 2026 | [Mitigation deterrence in emissions trading schemes: Managing low quality demand for carbon removal](https://openalex.org/W7212355457)<br><small>with [Alina Brad](/cdr-researcher-census/researchers/alina-brad-a5048506/), [Etienne Schneider](/cdr-researcher-census/researchers/etienne-schneider-a5089196/)</small> | CDR in general | 0 |
+| 2026 | [Mitigation deterrence in emissions trading schemes: Managing low quality demand for carbon removal](https://doi.org/10.1016/j.erss.2026.104962)<br><small>with [Alina Brad](/cdr-researcher-census/researchers/alina-brad-a5048506/), [Etienne Schneider](/cdr-researcher-census/researchers/etienne-schneider-a5089196/)</small> | CDR in general | 0 |
 | 2025 | [Little big: Sizing up the risk of mitigation deterrence from carbon removal](https://doi.org/10.1007/s10584-025-03984-7)<br><small>Climatic Change</small> | CDR in general | 7 |
-| 2024 | [Racial capitalism’s role in mitigation deterrence from carbon removal](https://openalex.org/W4401831737)<br><small>with [Holly Jean Buck](/cdr-researcher-census/researchers/holly-jean-buck-a5039348/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/)</small> | CDR in general | 10 |
-| 2023 | [Why residual emissions matter right now](https://doi.org/10.1038/s41558-022-01592-2)<br><small>Nature Climate Change · with [Holly Jean Buck](/cdr-researcher-census/researchers/holly-jean-buck-a5039348/), [Jens Friis Lund](/cdr-researcher-census/researchers/jens-friis-lund-a5005629/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/)</small> | CDR in general | 251 |
+| 2024 | [Racial capitalism’s role in mitigation deterrence from carbon removal](https://doi.org/10.1016/j.envsci.2024.103865)<br><small>with [Holly Jean Buck](/cdr-researcher-census/researchers/holly-jean-buck-a5039348/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/)</small> | CDR in general | 10 |
 | 2023 | [Is carbon removal delaying emission reductions?](https://doi.org/10.1002/wcc.826)<br><small>Wiley Interdisciplinary Reviews Climate Change · with [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/), Inge‐Merete Hougaard, [Jens Friis Lund](/cdr-researcher-census/researchers/jens-friis-lund-a5005629/)</small> | CDR in general | 161 |
-| 2023 | [Countries’ long-term climate strategies fail to define residual emissions](https://openalex.org/W4323659883)<br><small>with [Holly Jean Buck](/cdr-researcher-census/researchers/holly-jean-buck-a5039348/), [Jens Friis Lund](/cdr-researcher-census/researchers/jens-friis-lund-a5005629/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/)</small> | CDR in general | 25 |
-| 2022 | [Natural carbon removal as technology](https://openalex.org/W4210620327) | CDR in general | 28 |
-| 2022 | [Why Residual Emissions Matter Right Now](https://doi.org/10.2139/ssrn.4069521)<br><small>SSRN Electronic Journal · with [Holly Jean Buck](/cdr-researcher-census/researchers/holly-jean-buck-a5039348/), [Jens Friis Lund](/cdr-researcher-census/researchers/jens-friis-lund-a5005629/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/)</small> | CDR in general | 11 |
-| 2021 | [Attractions of delay: Using deliberative engagement to investigate the political and strategic impacts of greenhouse gas removal technologies](https://openalex.org/W3216294407)<br><small>with Bronislaw Szerszynski, David Tyfield, Duncan McLaren, Rebecca Willis</small> | CDR in general | 62 |
+| 2023 | [Countries’ long-term climate strategies fail to define residual emissions](https://doi.org/10.1038/s41558-023-01614-7)<br><small>with [Holly Jean Buck](/cdr-researcher-census/researchers/holly-jean-buck-a5039348/), [Jens Friis Lund](/cdr-researcher-census/researchers/jens-friis-lund-a5005629/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/)</small> | CDR in general | 25 |
+| 2022 | [Why residual emissions matter right now](https://doi.org/10.1038/s41558-022-01592-2)<br><small>Nature Climate Change · with [Holly Jean Buck](/cdr-researcher-census/researchers/holly-jean-buck-a5039348/), [Jens Friis Lund](/cdr-researcher-census/researchers/jens-friis-lund-a5005629/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/)</small> | CDR in general | 251 |
+| 2022 | [Natural carbon removal as technology](https://doi.org/10.1002/wcc.767) | CDR in general | 28 |
+| 2021 | [Attractions of delay: Using deliberative engagement to investigate the political and strategic impacts of greenhouse gas removal technologies](https://doi.org/10.1177/25148486211066238)<br><small>with Bronislaw Szerszynski, David Tyfield, Duncan McLaren, Rebecca Willis</small> | CDR in general | 62 |
 | 2021 | [Balancing a budget or running a deficit? The offset regime of carbon removal and solar geoengineering under a carbon budget](https://doi.org/10.1007/s10584-021-03174-1)<br><small>Climatic Change · with Shinichiro Asayama, Mike Hulme</small> | CDR in general | 14 |
 
 ---

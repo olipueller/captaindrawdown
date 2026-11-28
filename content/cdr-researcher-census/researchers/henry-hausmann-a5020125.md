@@ -1,7 +1,7 @@
 ---
 title: "Henry Hausmann"
 description: "Henry Hausmann, University of Maryland, College Park, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 29 by activity, 33 by citations). 5 publications, h-index 1, 65 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/henry-hausmann-a5020125/"
 layout: "researcher"
 pathway: "Biomass Burial"
@@ -41,13 +41,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biomass Burial 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Biomass Burial 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2024 | [Quantification of biomass availability for wood harvesting and storage in the continental United States with a carbon cycle model](https://openalex.org/W4402942429)<br><small>with [Ning Zeng](/cdr-researcher-census/researchers/ning-zeng-a5081386/), Qixiang Cai</small> | Biomass Burial | 0 |
-| 2023 | [Implementation Guidance for Wood Harvesting and Storage](https://openalex.org/W4386793300)<br><small>preprint · with [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/), Erica Belmont, [Ning Zeng](/cdr-researcher-census/researchers/ning-zeng-a5081386/)</small> | Biomass Burial | 1 |
-| 2022 | [Wood Vault: remove atmospheric CO2 with trees, store wood for carbon sequestration for now and as biomass, bioenergy and carbon reserve for the future](https://openalex.org/W4220818521)<br><small>with [Ning Zeng](/cdr-researcher-census/researchers/ning-zeng-a5081386/)</small> | Biomass Burial | 64 |
+| 2024 | [Quantification of biomass availability for wood harvesting and storage in the continental United States with a carbon cycle model](https://doi.org/10.1186/s13021-024-00270-4)<br><small>with [Ning Zeng](/cdr-researcher-census/researchers/ning-zeng-a5081386/), Qixiang Cai</small> | Biomass Burial | 0 |
+| 2023 | [Implementation Guidance for Wood Harvesting and Storage](https://doi.org/10.48550/arxiv.2309.06529)<br><small>preprint · with [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/), Erica Belmont, [Ning Zeng](/cdr-researcher-census/researchers/ning-zeng-a5081386/)</small> | Biomass Burial | 1 |
+| 2022 | [Wood Vault: remove atmospheric CO2 with trees, store wood for carbon sequestration for now and as biomass, bioenergy and carbon reserve for the future](https://doi.org/10.1186/s13021-022-00202-0)<br><small>with [Ning Zeng](/cdr-researcher-census/researchers/ning-zeng-a5081386/)</small> | Biomass Burial | 64 |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Guillaume Habert"
 description: "Guillaume Habert, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 33 by activity, 6 by citations; Europe rank 11 by activity, 1 by citations). 487 publications, h-index 71, 22,272 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/guillaume-habert-a5027931/"
 layout: "researcher"
 pathway: "Biomass Burial"
@@ -44,13 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biomass Burial 2, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Biomass Burial 2, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Potential contribution of biogenic materials in new and renovated buildings towards carbon budgets and storage in Switzerland](https://openalex.org/W7124430471)<br><small>with [Lionel Rinquet](/cdr-researcher-census/researchers/lionel-rinquet-a5040008/), [Sarah Delmenico](/cdr-researcher-census/researchers/sarah-delmenico-a5114437/), [Thomas Jusselme](/cdr-researcher-census/researchers/thomas-jusselme-a5065368/), [Yasmine Dominique Priore](/cdr-researcher-census/researchers/yasmine-dominique-priore-a5032735/)</small> | Biomass Burial | 7 |
-| 2026 | [Wie lassen sich CO2-Entnahme und -Speicherung regulieren?](https://openalex.org/W7225041627)<br><small>with Astrid Zabel, Esther Thürig, Lea Bernath</small> | CDR in general | 0 |
-| 2022 | [Carbon Footprint Assessment of a Novel Bio-Based Composite for Building Insulation](https://openalex.org/W4210708377)<br><small>with [Francesco Pittau](/cdr-researcher-census/researchers/francesco-pittau-a5067742/), [Ingrid Paoletti](/cdr-researcher-census/researchers/ingrid-paoletti-a5008826/), [Olga Beatrice Carcassi](/cdr-researcher-census/researchers/olga-beatrice-carcassi-a5020135/), [Pietro Minotti](/cdr-researcher-census/researchers/pietro-minotti-a5004390/), [Sophie Claude](/cdr-researcher-census/researchers/sophie-claude-a5074749/)</small> | Biomass Burial | 96 |
+| 2026 | [Potential contribution of biogenic materials in new and renovated buildings towards carbon budgets and storage in Switzerland](https://doi.org/10.1016/j.jclepro.2026.147558)<br><small>with [Lionel Rinquet](/cdr-researcher-census/researchers/lionel-rinquet-a5040008/), [Sarah Delmenico](/cdr-researcher-census/researchers/sarah-delmenico-a5114437/), [Thomas Jusselme](/cdr-researcher-census/researchers/thomas-jusselme-a5065368/), [Yasmine Dominique Priore](/cdr-researcher-census/researchers/yasmine-dominique-priore-a5032735/)</small> | Biomass Burial | 7 |
+| 2026 | [Wie lassen sich CO2-Entnahme und -Speicherung regulieren?](https://doi.org/10.3188/szf.2026.0363)<br><small>with Astrid Zabel, Esther Thürig, Lea Bernath</small> | CDR in general | 0 |
+| 2022 | [Carbon Footprint Assessment of a Novel Bio-Based Composite for Building Insulation](https://doi.org/10.3390/su14031384)<br><small>with [Francesco Pittau](/cdr-researcher-census/researchers/francesco-pittau-a5067742/), [Ingrid Paoletti](/cdr-researcher-census/researchers/ingrid-paoletti-a5008826/), [Olga Beatrice Carcassi](/cdr-researcher-census/researchers/olga-beatrice-carcassi-a5020135/), [Pietro Minotti](/cdr-researcher-census/researchers/pietro-minotti-a5004390/), [Sophie Claude](/cdr-researcher-census/researchers/sophie-claude-a5074749/)</small> | Biomass Burial | 96 |
 
 ---
 

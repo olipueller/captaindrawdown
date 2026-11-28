@@ -1,7 +1,7 @@
 ---
 title: "Jeffrey Amelse"
 description: "Jeffrey Amelse, University of Aveiro, Portugal. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 13 by activity, 110 by citations; Europe rank 4 by activity, 29 by citations). 35 publications, h-index 11, 733 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/jeffrey-amelse-a5013349/"
 layout: "researcher"
 pathway: "Biomass Burial"
@@ -44,15 +44,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biomass Burial 5. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Biomass Burial 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Terrestrial Storage of Biomass (Biomass Burial): A Natural, Carbon-Efficient, and Low-Cost Method for Removing CO2 from Air](https://openalex.org/W4407696043) | Biomass Burial | 2 |
+| 2025 | [Terrestrial Storage of Biomass (Biomass Burial): A Natural, Carbon-Efficient, and Low-Cost Method for Removing CO2 from Air](https://doi.org/10.3390/app15042183) | Biomass Burial | 2 |
 | 2022 | [Sequestering Biomass for Natural, Carbon Efficient, and Low-Cost Direct Air Capture of Carbon Dioxide](https://doi.org/10.15344/2456-351x/2022/194)<br><small>International Journal of Earth & Environmental Sciences</small> | Biomass Burial | 5 |
 | 2021 | [Sequestering Biomass for Natural, Efficient, and Low-Cost Direct Air Capture of Carbon Dioxide (Version 4)](https://doi.org/10.20944/preprints202106.0212.v4)<br><small>Preprints.org (preprint) · with Paul Behrens</small> | Biomass Burial | 2 |
+| 2021 | [Sequestering Biomass for Natural, Efficient, and Low-Cost Direct Air Capture of Carbon Dioxide](https://doi.org/10.2139/ssrn.3861130)<br><small>SSRN Electronic Journal · with Paul Behrens</small> | Biomass Burial | 1 |
 | 2021 | [Sequestering Biomass for Natural, Efficient, and Low-Cost Direct Air Capture of Carbon Dioxide (Version 2)](https://doi.org/10.2139/ssrn.3866924)<br><small>SSRN Electronic Journal</small> | Biomass Burial | 0 |
-| 2021 | [Sequestering Biomass for Natural, Efficient, and Low-Cost Direct Air Capture of Carbon Dioxide](https://doi.org/10.2139/ssrn.3861130)<br><small>SSRN Electronic Journal · with Paul Behrens</small> | Biomass Burial | 0 |
 
 ---
 

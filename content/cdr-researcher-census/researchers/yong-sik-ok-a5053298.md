@@ -1,7 +1,7 @@
 ---
 title: "Yong Sik Ok"
 description: "Yong Sik Ok, Korea University, South Korea. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 145 by activity, 9 by citations). 1325 publications, h-index 188, 132,336 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/yong-sik-ok-a5053298/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 7. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Biochar 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -53,7 +53,7 @@ robots: "index, follow"
 | 2022 | [Biochar affects greenhouse gas emissions in various environments: A critical review](https://doi.org/10.1002/ldr.4405)<br><small>Land Degradation and Development · with Honghong Lyu, Chengfang Zhang, Hui Zhang, Jingchun Tang, Mengwei Chu, [Ondřej Mašek](/cdr-researcher-census/researchers/ondrej-masek-a5087096/) and 1 more</small> | Biochar | 146 |
 | 2022 | [Carbon-negative cement-bonded biochar particleboards](https://doi.org/10.1007/s42773-022-00185-8)<br><small>Biochar · with Liang Chen, [Chi Sun Poon](/cdr-researcher-census/researchers/chi-sun-poon-a5080970/), [Claudia Labianca](/cdr-researcher-census/researchers/claudia-labianca-a5077531/), [Lei Wang](/cdr-researcher-census/researchers/lei-wang-a5100435/), [Shaoqin Ruan](/cdr-researcher-census/researchers/shaoqin-ruan-a5007188/), [Yuying Zhang](/cdr-researcher-census/researchers/yuying-zhang-a5100661/) and 1 more</small> | Biochar | 66 |
 | 2022 | [Improving biochar properties by co-pyrolysis of pig manure with bio-invasive weed for use as the soil amendment](https://doi.org/10.1016/j.chemosphere.2022.137229)<br><small>Chemosphere · with Jing Qiu, Ana A. Robles-Aguilar, Frederik Ronsse, Marcella Fernandes de Souza, Stef Ghysels, Erik Meers</small> | Biochar | 52 |
-| 2021 | [How biochar works, and when it doesn't: A review of mechanisms controlling soil and plant responses to biochar](https://openalex.org/W3185137361)<br><small>with [Alice Budai](/cdr-researcher-census/researchers/alice-budai-a5036047/), [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Ellen R. Gräber](/cdr-researcher-census/researchers/ellen-r-graber-a5008172/), [James Anthony Ippolito](/cdr-researcher-census/researchers/james-anthony-ippolito-a5048558/), [Jessica G. Shepherd](/cdr-researcher-census/researchers/jessica-g-shepherd-a5039483/), [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/) and 10 more</small> | Biochar | 1,326 |
+| 2021 | [How biochar works, and when it doesn't: A review of mechanisms controlling soil and plant responses to biochar](https://doi.org/10.1111/gcbb.12885)<br><small>with [Alice Budai](/cdr-researcher-census/researchers/alice-budai-a5036047/), [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Ellen R. Gräber](/cdr-researcher-census/researchers/ellen-r-graber-a5008172/), [James Anthony Ippolito](/cdr-researcher-census/researchers/james-anthony-ippolito-a5048558/), [Jessica G. Shepherd](/cdr-researcher-census/researchers/jessica-g-shepherd-a5039483/), [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/) and 10 more</small> | Biochar | 1,326 |
 | 2021 | [Stabilization of dissolvable biochar by soil minerals: Release reduction and organo-mineral complexes formation](https://doi.org/10.1016/j.jhazmat.2021.125213)<br><small>Journal of Hazardous Materials · with Fan Yang, [Daniel C.W. Tsang](/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/), [Hao Qiu](/cdr-researcher-census/researchers/hao-qiu-a5070423/), [Ling Zhao](/cdr-researcher-census/researchers/ling-zhao-a5084662/), [Xiaoyun Xu](/cdr-researcher-census/researchers/xiaoyun-xu-a5067165/), Yuandong Huang and 2 more</small> | Biochar | 88 |
 
 ---

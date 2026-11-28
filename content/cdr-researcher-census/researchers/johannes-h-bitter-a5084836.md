@@ -1,7 +1,7 @@
 ---
 title: "Johannes H. Bitter"
 description: "Johannes H. Bitter, Wageningen University & Research, Netherlands. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 34 by activity, 606 by citations; Europe rank 14 by activity, 180 by citations). 457 publications, h-index 66, 17,933 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/johannes-h-bitter-a5084836/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-14 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 14. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+14 CDR-relevant works since 2021, by pathway: DAC 14. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Mechanistic understanding of the direct air capture and conversion of CO2 using Ru-K2CO3 based dual functional materials](https://openalex.org/W7155036553)<br><small>with F. Karaçoban, Anthony Beauvois, Guanna Li, Juan José Delgado, Leane Gros, [Tomas van Haasterecht](/cdr-researcher-census/researchers/tomas-van-haasterecht-a5013459/)</small> | DAC | 5 |
-| 2026 | [Interaction between alkali metal carbonates and Ru in dual functional materials for the direct air capture and conversion of CO2](https://openalex.org/W7237224622)<br><small>with F. Karaçoban, Juan José Delgado, M.W.G.M. (Tiny) Verhoeven, [Tomas van Haasterecht](/cdr-researcher-census/researchers/tomas-van-haasterecht-a5013459/)</small> | DAC | 0 |
+| 2026 | [Mechanistic understanding of the direct air capture and conversion of CO2 using Ru-K2CO3 based dual functional materials](https://doi.org/10.1016/j.apcatb.2026.126850)<br><small>with F. Karaçoban, Anthony Beauvois, Guanna Li, Juan José Delgado, Leane Gros, [Tomas van Haasterecht](/cdr-researcher-census/researchers/tomas-van-haasterecht-a5013459/)</small> | DAC | 5 |
+| 2026 | [Interaction between alkali metal carbonates and Ru in dual functional materials for the direct air capture and conversion of CO2](https://doi.org/10.1016/j.cej.2026.184508)<br><small>with F. Karaçoban, Juan José Delgado, M.W.G.M. (Tiny) Verhoeven, [Tomas van Haasterecht](/cdr-researcher-census/researchers/tomas-van-haasterecht-a5013459/)</small> | DAC | 0 |
 | 2025 | [On the synergy between Ru and K2CO3 supported on carbon nanofibers for the direct air capture and conversion of CO2](https://doi.org/10.1016/j.jcou.2025.103122)<br><small>Journal of CO2 Utilization · with F. Karaçoban, [Tomas van Haasterecht](/cdr-researcher-census/researchers/tomas-van-haasterecht-a5013459/), Yara Bonne</small> | DAC | 10 |
 | 2025 | [Mechanistic insights into carbon supported K2CO3 sorbents for Direct Air Capture with using in-situ XRD](https://research.wur.nl/en/activities/mechanistic-insights-into-carbon-supported-k2co3-sorbents-for-dir)<br><small>Socio-Environmental Systems Modeling · with Torin de Groot, [Tomas van Haasterecht](/cdr-researcher-census/researchers/tomas-van-haasterecht-a5013459/), J.H. Bitter</small> | DAC | 0 |
 | 2025 | [Mechanistic insights into Direct Air Capture with carbon supported K2CO3 sorbents using in-situ XRD](https://research.wur.nl/en/publications/mechanistic-insights-into-direct-air-capture-with-carbon-supporte-2)<br><small>Socio-Environmental Systems Modeling · with Torin de Groot, A. Asadi Tashvigh, Akbar Asadi Tashvigh, [Tomas van Haasterecht](/cdr-researcher-census/researchers/tomas-van-haasterecht-a5013459/), J.H. Bitter</small> | DAC | 0 |
@@ -60,7 +60,7 @@ robots: "index, follow"
 | 2024 | [Pathway of CO2 Conversion over a Ru-K2CO3 Dual Functional Material for Direct Air Capture & Conversion of CO2](https://research.wur.nl/en/publications/pathway-of-co2-conversion-over-a-ru-k2co3-dual-functional-materia)<br><small>Socio-Environmental Systems Modeling · with [Tomas van Haasterecht](/cdr-researcher-census/researchers/tomas-van-haasterecht-a5013459/)</small> | DAC | 0 |
 | 2023 | [Dual Functional Material for Direct Air Capture & Conversion of CO2 : Sorbent-Catalyst interaction](https://research.wur.nl/en/publications/dual-functional-material-for-direct-air-capture-amp-conversion-of)<br><small>Socio-Environmental Systems Modeling · with [Tomas van Haasterecht](/cdr-researcher-census/researchers/tomas-van-haasterecht-a5013459/)</small> | DAC | 0 |
 | 2023 | [Dual Functional Material for Direct Air Capture & Conversion of CO2 : Sorbent-Catalyst interactions](https://research.wur.nl/en/publications/dual-functional-material-for-direct-air-capture-amp-conversion-of-2)<br><small>Socio-Environmental Systems Modeling · with [Tomas van Haasterecht](/cdr-researcher-census/researchers/tomas-van-haasterecht-a5013459/)</small> | DAC | 0 |
-| 2022 | [Shedding Light on Solid Sorbents: Evaluation of Supported Potassium Carbonate Particle Size and Its Effect on CO2 Capture from Air](https://openalex.org/W4296268258)<br><small>with Jan P. Hofmann, Marlene Führer, Nazila Masoud, [Tomas van Haasterecht](/cdr-researcher-census/researchers/tomas-van-haasterecht-a5013459/), Victorien Clement</small> | DAC | 24 |
+| 2022 | [Shedding Light on Solid Sorbents: Evaluation of Supported Potassium Carbonate Particle Size and Its Effect on CO2 Capture from Air](https://doi.org/10.1021/acs.iecr.2c01508)<br><small>with Jan P. Hofmann, Marlene Führer, Nazila Masoud, [Tomas van Haasterecht](/cdr-researcher-census/researchers/tomas-van-haasterecht-a5013459/), Victorien Clement</small> | DAC | 24 |
 | 2021 | [Effect of Support Surface Properties on CO<sub>2</sub> Capture from Air by Carbon-Supported Potassium Carbonate](https://doi.org/10.1021/acs.iecr.1c01229)<br><small>Industrial & Engineering Chemistry Research · with Nazila Masoud, Guillermo Bordanaba-Florit, [Tomas van Haasterecht](/cdr-researcher-census/researchers/tomas-van-haasterecht-a5013459/)</small> | DAC | 53 |
 
 ---

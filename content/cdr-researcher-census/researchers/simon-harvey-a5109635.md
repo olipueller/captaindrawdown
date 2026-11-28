@@ -1,7 +1,7 @@
 ---
 title: "Simon Harvey"
 description: "Simon Harvey, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 9 by activity, 127 by citations; Europe rank 7 by activity, 78 by citations). 218 publications, h-index 32, 2,913 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/simon-harvey-a5109635/"
 layout: "researcher"
 pathway: "BECCS"
@@ -41,18 +41,17 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 8. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: BECCS 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Potential and challenges for CDR in the European pulp and paper sector](https://openalex.org/W7160833246)<br><small>with Kristin Jordal, Chiara Spampinato, [Elin Svensson](/cdr-researcher-census/researchers/elin-svensson-a5078271/), [Michaël Becidan](/cdr-researcher-census/researchers/michael-becidan-a5089920/), [Rahul Anantharaman](/cdr-researcher-census/researchers/rahul-anantharaman-a5061021/), Rubén M. Montañés and 2 more</small> | BECCS | 1 |
+| 2026 | [Potential and challenges for CDR in the European pulp and paper sector](https://doi.org/10.3389/fclim.2026.1834276)<br><small>with Kristin Jordal, Chiara Spampinato, [Elin Svensson](/cdr-researcher-census/researchers/elin-svensson-a5078271/), [Michaël Becidan](/cdr-researcher-census/researchers/michael-becidan-a5089920/), [Rahul Anantharaman](/cdr-researcher-census/researchers/rahul-anantharaman-a5061021/), Rubén M. Montañés and 2 more</small> | BECCS | 1 |
 | 2026 | [Techno-economic assessment of post-combustion capture in pulp and paper mills](https://openalex.org/W7239105261)<br><small>with Eliette Lacaze-Masmonteil, Elin Svensson</small> | BECCS | 0 |
 | 2025 | [D5.4 Opportunities for Carbon Dioxide Removal from European pulp and paper plants](https://doi.org/10.5281/zenodo.17657613)<br><small>Zenodo (CERN European Organization for Nuclear Research) · with [Sebastian Karlsson](/cdr-researcher-census/researchers/sebastian-karlsson-a5018239/), [Elin Svensson](/cdr-researcher-census/researchers/elin-svensson-a5078271/), Luca Riboldi, [Michaël Becidan](/cdr-researcher-census/researchers/michael-becidan-a5089920/), [Rahul Anantharaman](/cdr-researcher-census/researchers/rahul-anantharaman-a5061021/), [Simon Roussanaly](/cdr-researcher-census/researchers/simon-roussanaly-a5006945/) and 1 more</small> | BECCS | 1 |
-| 2025 | [D5.4 Opportunities for Carbon Dioxide Removal from European pulp and paper plants](https://doi.org/10.5281/zenodo.17657612)<br><small>Zenodo (CERN European Organization for Nuclear Research) · with [Sebastian Karlsson](/cdr-researcher-census/researchers/sebastian-karlsson-a5018239/), [Elin Svensson](/cdr-researcher-census/researchers/elin-svensson-a5078271/), Luca Riboldi, [Michaël Becidan](/cdr-researcher-census/researchers/michael-becidan-a5089920/), [Rahul Anantharaman](/cdr-researcher-census/researchers/rahul-anantharaman-a5061021/), [Simon Roussanaly](/cdr-researcher-census/researchers/simon-roussanaly-a5006945/) and 1 more</small> | BECCS | 0 |
 | 2023 | [Plant and system-level performance of combined heat and power plants equipped with different carbon capture technologies](https://doi.org/10.1016/j.apenergy.2023.120927)<br><small>Applied Energy · with Tharun Roshan Kumar, [Johanna Beiron](/cdr-researcher-census/researchers/johanna-beiron-a5012902/), Max Biermann, Henrik Thunman</small> | BECCS | 51 |
 | 2023 | [Integration of carbon capture in a pulp mill—effect of strategic development towards better biomass resource utilization](https://doi.org/10.3389/fther.2023.1282028)<br><small>Frontiers in Thermal Engineering · with Henrik Skoglund, Chao Fu, [Elin Svensson](/cdr-researcher-census/researchers/elin-svensson-a5078271/)</small> | BECCS | 24 |
-| 2022 | [Double Yields and Negative Emissions? Resource, Climate and Cost Efficiencies in Biofuels With Carbon Capture, Storage and Utilization](https://openalex.org/W4283155433)<br><small>with [Elin Svensson](/cdr-researcher-census/researchers/elin-svensson-a5078271/), Elisabeth Wetterlund, Erik Furusjö, Johan Ahlström, Karin Pettersson, Yawer Jafri</small> | BECCS | 30 |
-| 2021 | [Potential for Negative Emissions by Carbon Capture and Storage From a Novel Electric Plasma Calcination Process for Pulp and Paper Mills](https://openalex.org/W3207380499)<br><small>with [Elin Svensson](/cdr-researcher-census/researchers/elin-svensson-a5078271/), Holger Wiertzema</small> | BECCS | 33 |
+| 2022 | [Double Yields and Negative Emissions? Resource, Climate and Cost Efficiencies in Biofuels With Carbon Capture, Storage and Utilization](https://doi.org/10.3389/fenrg.2022.797529)<br><small>with [Elin Svensson](/cdr-researcher-census/researchers/elin-svensson-a5078271/), Elisabeth Wetterlund, Erik Furusjö, Johan Ahlström, Karin Pettersson, Yawer Jafri</small> | BECCS | 30 |
+| 2021 | [Potential for Negative Emissions by Carbon Capture and Storage From a Novel Electric Plasma Calcination Process for Pulp and Paper Mills](https://doi.org/10.3389/fclim.2021.705032)<br><small>with [Elin Svensson](/cdr-researcher-census/researchers/elin-svensson-a5078271/), Holger Wiertzema</small> | BECCS | 33 |
 
 ---
 

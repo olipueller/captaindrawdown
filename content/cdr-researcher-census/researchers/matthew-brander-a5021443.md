@@ -1,7 +1,7 @@
 ---
 title: "Matthew Brander"
 description: "Matthew Brander, University of Edinburgh, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 221 by activity, 93 by citations). 76 publications, h-index 24, 2,025 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/matthew-brander-a5021443/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,14 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: CDR in general 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Clarifying what is meant by greenhouse gas ‘removals’ and categorising types of ‘removal-related activities’](https://doi.org/10.1080/17583004.2026.2625956)<br><small>Carbon Management · with Derik Broekhoff, Maurice Bryson, Maurice C. Bryson</small> | CDR in general | 3 |
 | 2025 | [Considering durability in carbon dioxide removal strategies for climate change mitigation](https://doi.org/10.1080/14693062.2025.2501267)<br><small>Climate Policy · with Charlotte Streck, Christian Barry, Deborah Lawrence, Eve Tamme, Garrett Cullity, Jason Funk and 8 more</small> | CDR in general | 31 |
 | 2024 | [A Review of Life Cycle Assessment Methods to Inform the Scale‐Up of Carbon Dioxide Removal Interventions](https://doi.org/10.1002/wene.540)<br><small>Wiley Interdisciplinary Reviews Energy and Environment · with Isabela Butnar, Astley Hastings, Disni Gamaralalage, John Lynch, Jon McKechnie, [Mirjam Röder](/cdr-researcher-census/researchers/mirjam-roder-a5033669/) and 7 more</small> | CDR in general | 23 |
-| 2021 | [Carbon accounting for negative emissions technologies](https://openalex.org/W3127767660)<br><small>with Francisco Ascui, Simon F. B. Tett, Vivian Scott</small> | CDR in general | 127 |
+| 2021 | [Carbon accounting for negative emissions technologies](https://doi.org/10.1080/14693062.2021.1878009)<br><small>with Francisco Ascui, Simon F. B. Tett, Vivian Scott</small> | CDR in general | 127 |
 
 ---
 

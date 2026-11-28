@@ -1,7 +1,7 @@
 ---
 title: "Ajay Gambhir"
 description: "Ajay Gambhir, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 621 by activity, 57 by citations; Europe rank 322 by activity, 39 by citations). 184 publications, h-index 47, 9,637 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/ajay-gambhir-a5060273/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: CDR in general 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2022 | [Policy incentives for Greenhouse Gas Removal Techniques: the risks of premature inclusion in carbon markets and the need for a multi-pronged policy framework](https://openalex.org/W4224871691) | CDR in general | 60 |
+| 2022 | [Policy incentives for Greenhouse Gas Removal Techniques: the risks of premature inclusion in carbon markets and the need for a multi-pronged policy framework](https://doi.org/10.1016/j.egycc.2022.100074) | CDR in general | 60 |
 | 2021 | [The policy implications of an uncertain carbon dioxide removal potential](https://doi.org/10.1016/j.joule.2021.09.004)<br><small>Joule · with [Neil Grant](/cdr-researcher-census/researchers/neil-grant-a5010564/), [Adam Hawkes](/cdr-researcher-census/researchers/adam-hawkes-a5052354/), [Shivika Mittal](/cdr-researcher-census/researchers/shivika-mittal-a5070616/)</small> | CDR in general | 101 |
 | 2021 | [Confronting mitigation deterrence in low-carbon scenarios](https://doi.org/10.1088/1748-9326/ac0749)<br><small>Environmental Research Letters · with [Neil Grant](/cdr-researcher-census/researchers/neil-grant-a5010564/), [Adam Hawkes](/cdr-researcher-census/researchers/adam-hawkes-a5052354/), [Shivika Mittal](/cdr-researcher-census/researchers/shivika-mittal-a5070616/)</small> | CDR in general | 100 |
 

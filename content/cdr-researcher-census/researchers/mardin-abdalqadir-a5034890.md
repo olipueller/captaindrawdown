@@ -1,7 +1,7 @@
 ---
 title: "Mardin Abdalqadir"
 description: "Mardin Abdalqadir, Teesside University, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 60 by activity, 522 by citations; Europe rank 13 by activity, 119 by citations). 31 publications, h-index 10, 312 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/mardin-abdalqadir-a5034890/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -45,11 +45,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 4, Mineralization 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Enhanced Weathering 4, Mineralization 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Experimental Evaluation of Three Clay Minerals for CO2 Mineralisation:New Pathways for Carbon Sequestration](https://openalex.org/W7163811678)<br><small>with Mardin; id_orcid 0000-0003-1287-3549 Abdalqadir, [Sina Rezaei Gomari](/cdr-researcher-census/researchers/sina-rezaei-gomari-a5079253/), [David Hughes](/cdr-researcher-census/researchers/david-hughes-a5060863/)</small> | Mineralization | 0 |
+| 2026 | [Experimental Evaluation of Three Clay Minerals for CO2 Mineralisation:New Pathways for Carbon Sequestration](https://doi.org/10.3997/2214-4609.2026101559)<br><small>with Mardin; id_orcid 0000-0003-1287-3549 Abdalqadir, [Sina Rezaei Gomari](/cdr-researcher-census/researchers/sina-rezaei-gomari-a5079253/), [David Hughes](/cdr-researcher-census/researchers/david-hughes-a5060863/)</small> | Mineralization | 0 |
 | 2025 | [Divergent responses of carbon and nitrogen functional genes composition to enhanced rock weathering](https://doi.org/10.1038/s43247-025-02455-2)<br><small>Communications Earth & Environment · with [Qiong Chen](/cdr-researcher-census/researchers/qiong-chen-a5100336/), [Boyuan Bi](/cdr-researcher-census/researchers/boyuan-bi-a5047206/), Chenlu Li, [Daniel S. Goll](/cdr-researcher-census/researchers/daniel-s-goll-a5063381/), [Guochen Li](/cdr-researcher-census/researchers/guochen-li-a5006651/), [Tongtong Xu](/cdr-researcher-census/researchers/tongtong-xu-a5088061/) and 7 more</small> | Enhanced Weathering | 9 |
 | 2024 | [A state of the art of review on factors affecting the enhanced weathering in agricultural soil: strategies for carbon sequestration and climate mitigation](https://doi.org/10.1007/s11356-024-32498-5)<br><small>Environmental Science and Pollution Research · with [David Hughes](/cdr-researcher-census/researchers/david-hughes-a5060863/), [Sina Rezaei Gomari](/cdr-researcher-census/researchers/sina-rezaei-gomari-a5079253/), Ubaid Rafiq</small> | Enhanced Weathering | 53 |
 | 2024 | [Feasibility Study of Using Redcar Mudstone Formation in the UK for Mineral Carbonation and Enhanced Weathering](https://doi.org/10.3997/2214-4609.2024101051)<br><small>with [Sina Rezaei Gomari](/cdr-researcher-census/researchers/sina-rezaei-gomari-a5079253/), [David Hughes](/cdr-researcher-census/researchers/david-hughes-a5060863/)</small> | Enhanced Weathering; Mineralization | 0 |

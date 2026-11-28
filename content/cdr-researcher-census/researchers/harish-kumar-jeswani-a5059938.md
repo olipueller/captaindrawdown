@@ -1,7 +1,7 @@
 ---
 title: "Harish Kumar Jeswani"
 description: "Harish Kumar Jeswani, University of Manchester, United Kingdom. CDR Researcher Census top lists (2026-12): Biomass Burial (Europe rank 88 by activity, 42 by citations). 81 publications, h-index 35, 5,714 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/harish-kumar-jeswani-a5059938/"
 layout: "researcher"
 pathway: "BECCS"
@@ -42,7 +42,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 3, Biomass Burial 1, Biochar 1, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: BECCS 3, Biomass Burial 1, Biochar 1, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -50,7 +50,7 @@ robots: "index, follow"
 | 2024 | [Biochar from agricultural wastes: Environmental sustainability, economic viability and the potential as a negative emissions technology in Malaysia](https://doi.org/10.1016/j.scitotenv.2024.170266)<br><small>The Science of The Total Environment · with [Djasmine Mastisya Saharudin](/cdr-researcher-census/researchers/djasmine-mastisya-saharudin-a5071508/), [Adisa Azapagic](/cdr-researcher-census/researchers/adisa-azapagic-a5061314/)</small> | Biochar | 78 |
 | 2023 | [Bioenergy with carbon capture and storage (BECSS): Life cycle environmental and economic assessment of electricity generated from palm oil wastes](https://doi.org/10.1016/j.apenergy.2023.121506)<br><small>Applied Energy · with [Djasmine Mastisya Saharudin](/cdr-researcher-census/researchers/djasmine-mastisya-saharudin-a5071508/), [Adisa Azapagic](/cdr-researcher-census/researchers/adisa-azapagic-a5061314/)</small> | BECCS | 59 |
 | 2022 | [Environmental sustainability of negative emissions technologies: A review](https://doi.org/10.1016/j.spc.2022.06.028)<br><small>Sustainable Production and Consumption · with [Djasmine Mastisya Saharudin](/cdr-researcher-census/researchers/djasmine-mastisya-saharudin-a5071508/), [Adisa Azapagic](/cdr-researcher-census/researchers/adisa-azapagic-a5061314/)</small> | CDR in general | 132 |
-| 2021 | [Techno-economic-environmental assessment of biomass oxy-gasification staged oxy-combustion for negative emission combined heat and power](https://openalex.org/W3175047621)<br><small>with [Dawid P. Hanak](/cdr-researcher-census/researchers/dawid-p-hanak-a5070456/), Navid Khallaghi, Vasilije Manović</small> | BECCS | 32 |
+| 2021 | [Techno-economic-environmental assessment of biomass oxy-gasification staged oxy-combustion for negative emission combined heat and power](https://doi.org/10.1016/j.applthermaleng.2021.117254)<br><small>with [Dawid P. Hanak](/cdr-researcher-census/researchers/dawid-p-hanak-a5070456/), Navid Khallaghi, Vasilije Manović</small> | BECCS | 32 |
 
 ---
 

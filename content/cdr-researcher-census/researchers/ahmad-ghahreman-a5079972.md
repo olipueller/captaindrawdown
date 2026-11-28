@@ -1,7 +1,7 @@
 ---
 title: "Ahmad Ghahreman"
 description: "Ahmad Ghahreman, Queen's University, Canada. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1004 by activity, 93 by citations). 108 publications, h-index 32, 4,939 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/ahmad-ghahreman-a5079972/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -41,12 +41,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2023 | [CO2 Storage Optimization in a Tailings Storage Facility](https://openalex.org/W4387788842)<br><small>with Boyd Davis, [Farzaneh Sadri](/cdr-researcher-census/researchers/farzaneh-sadri-a5026156/), [Stephen Stokreef](/cdr-researcher-census/researchers/stephen-stokreef-a5088588/)</small> | Mineralization | 0 |
-| 2022 | [Mineral carbonation of ultramafic tailings: A review of reaction mechanisms and kinetics, industry case studies, and modelling](https://openalex.org/W4225141062)<br><small>with [Arthur Stokreef](/cdr-researcher-census/researchers/arthur-stokreef-a5032276/), [Farzaneh Sadri](/cdr-researcher-census/researchers/farzaneh-sadri-a5026156/), [Stephen Stokreef](/cdr-researcher-census/researchers/stephen-stokreef-a5088588/)</small> | Mineralization | 90 |
+| 2023 | [CO2 Storage Optimization in a Tailings Storage Facility](https://doi.org/10.1007/978-3-031-38141-6_121)<br><small>with Boyd Davis, [Farzaneh Sadri](/cdr-researcher-census/researchers/farzaneh-sadri-a5026156/), [Stephen Stokreef](/cdr-researcher-census/researchers/stephen-stokreef-a5088588/)</small> | Mineralization | 0 |
+| 2022 | [Mineral carbonation of ultramafic tailings: A review of reaction mechanisms and kinetics, industry case studies, and modelling](https://doi.org/10.1016/j.clet.2022.100491)<br><small>with [Arthur Stokreef](/cdr-researcher-census/researchers/arthur-stokreef-a5032276/), [Farzaneh Sadri](/cdr-researcher-census/researchers/farzaneh-sadri-a5026156/), [Stephen Stokreef](/cdr-researcher-census/researchers/stephen-stokreef-a5088588/)</small> | Mineralization | 90 |
 
 ---
 

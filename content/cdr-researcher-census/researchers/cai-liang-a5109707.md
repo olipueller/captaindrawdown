@@ -1,7 +1,7 @@
 ---
 title: "Cai Liang"
 description: "Cai Liang, Southeast University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 94 by activity, 806 by citations). 156 publications, h-index 24, 2,058 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/cai-liang-a5109707/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,13 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 8. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: DAC 8. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Study on direct air capture using Ti-doped K2CO3/ZrO2 composite adsorbent: A combination of experimental, characterization and first-principles calculations](https://openalex.org/W7150723576)<br><small>with Zhuang Qi, Fengyuan Zhang, [Jiliang Ma](/cdr-researcher-census/researchers/jiliang-ma-a5056033/), X. Grant Chen, Xiaoping Chen, Xiaotong Zhang and 2 more</small> | DAC | 4 |
-| 2026 | [Oxygen vacancy enriched Ti-doped ZrO2 boosts hydrophilicity and lowers interfacial water dissociation barriers for alkali carbonate direct air capture](https://openalex.org/W7160907780)<br><small>with Zhuang Qi, [Jiliang Ma](/cdr-researcher-census/researchers/jiliang-ma-a5056033/), Ke Ren, Xiaoping Chen, Zelin Xu</small> | DAC | 0 |
-| 2026 | [Water-promoted CO2 adsorption on the ZrO2(001) surface: A first-principles mechanistic study](https://openalex.org/W7202255049)<br><small>with Zhuang Qi, [Jiliang Ma](/cdr-researcher-census/researchers/jiliang-ma-a5056033/), Xiaoping Chen, Zelin Xu</small> | DAC | 0 |
+| 2026 | [Study on direct air capture using Ti-doped K2CO3/ZrO2 composite adsorbent: A combination of experimental, characterization and first-principles calculations](https://doi.org/10.1016/j.cej.2026.175943)<br><small>with Zhuang Qi, Fengyuan Zhang, [Jiliang Ma](/cdr-researcher-census/researchers/jiliang-ma-a5056033/), X. Grant Chen, Xiaoping Chen, Xiaotong Zhang and 2 more</small> | DAC | 4 |
+| 2026 | [Oxygen vacancy enriched Ti-doped ZrO2 boosts hydrophilicity and lowers interfacial water dissociation barriers for alkali carbonate direct air capture](https://doi.org/10.1016/j.seppur.2026.138443)<br><small>with Zhuang Qi, [Jiliang Ma](/cdr-researcher-census/researchers/jiliang-ma-a5056033/), Ke Ren, Xiaoping Chen, Zelin Xu</small> | DAC | 0 |
+| 2026 | [Water-promoted CO2 adsorption on the ZrO2(001) surface: A first-principles mechanistic study](https://doi.org/10.1016/j.envres.2026.125468)<br><small>with Zhuang Qi, [Jiliang Ma](/cdr-researcher-census/researchers/jiliang-ma-a5056033/), Xiaoping Chen, Zelin Xu</small> | DAC | 0 |
 | 2025 | [Investigation of the decarbonization performance of K2CO3/ZrO2 adsorbent for direct air capture](https://doi.org/10.1016/j.cej.2025.161420)<br><small>Chemical Engineering Journal · with Zhuang Qi, [Jiliang Ma](/cdr-researcher-census/researchers/jiliang-ma-a5056033/), Xiaoping Chen, Zelin Xu, Zi Liu, Daoyin Liu</small> | DAC | 18 |
 | 2025 | [Techno-economic analysis and multi-objective optimization of a novel direct air capture system integrating concentrating solar power with alkali metal-based solid adsorption technology](https://doi.org/10.1016/j.cej.2025.161253)<br><small>Chemical Engineering Journal · with H. L. Zhang, [Jiliang Ma](/cdr-researcher-census/researchers/jiliang-ma-a5056033/), Wei Liu, Xiaoping Chen, Ying Wu</small> | DAC | 17 |
 | 2025 | [Characterization of the carbonation reaction of potassium-based composite adsorbents for direct air capture of CO2](https://doi.org/10.1016/j.seppur.2025.132099)<br><small>Separation and Purification Technology · with Jianfei Zheng, [Jiliang Ma](/cdr-researcher-census/researchers/jiliang-ma-a5056033/), Xiaoping Chen</small> | DAC | 13 |

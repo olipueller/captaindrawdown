@@ -1,7 +1,7 @@
 ---
 title: "Judit Kockat"
 description: "Judit Kockat, Buildings Performance Institute Europe, Belgium. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 94 by activity, 206 by citations). 52 publications, h-index 5, 142 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/judit-kockat-a5000041/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -42,12 +42,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biomass Burial 1, Mineralization 1, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant works since 2021, by pathway: Biomass Burial 1, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Biogenic carbon dioxide storage and mineral carbonation uptake in EU buildings](https://openalex.org/W7160542110)<br><small>with [Dominik Maierhofer](/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/), [Alessio Mastrucci](/cdr-researcher-census/researchers/alessio-mastrucci-a5090387/), [Alexander Passer](/cdr-researcher-census/researchers/alexander-passer-a5070763/), [Delphine Ramon](/cdr-researcher-census/researchers/delphine-ramon-a5081892/), [J. Zhong](/cdr-researcher-census/researchers/j-zhong-a5109044/), [Karen Allacker](/cdr-researcher-census/researchers/karen-allacker-a5076772/) and 5 more</small> | Biomass Burial; Mineralization | 2 |
-| 2025 | [Carbon Dioxide Storage and Removal in EU Buildings](https://doi.org/10.2139/ssrn.5390549)<br><small>SSRN Electronic Journal (preprint) · with [Dominik Maierhofer](/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/), [Alessio Mastrucci](/cdr-researcher-census/researchers/alessio-mastrucci-a5090387/), [Alexander Passer](/cdr-researcher-census/researchers/alexander-passer-a5070763/), [Delphine Ramon](/cdr-researcher-census/researchers/delphine-ramon-a5081892/), [Karen Allacker](/cdr-researcher-census/researchers/karen-allacker-a5076772/), [Marcella Ruschi Mendes Saade](/cdr-researcher-census/researchers/marcella-ruschi-mendes-saade-a5079046/) and 5 more</small> | CDR in general | 1 |
+| 2026 | [Biogenic carbon dioxide storage and mineral carbonation uptake in EU buildings](https://doi.org/10.1016/j.jenvman.2026.129794)<br><small>with [Dominik Maierhofer](/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/), [Alessio Mastrucci](/cdr-researcher-census/researchers/alessio-mastrucci-a5090387/), [Alexander Passer](/cdr-researcher-census/researchers/alexander-passer-a5070763/), [Delphine Ramon](/cdr-researcher-census/researchers/delphine-ramon-a5081892/), [J. Zhong](/cdr-researcher-census/researchers/j-zhong-a5109044/), [Karen Allacker](/cdr-researcher-census/researchers/karen-allacker-a5076772/) and 5 more</small> | Biomass Burial; Mineralization | 2 |
 
 ---
 

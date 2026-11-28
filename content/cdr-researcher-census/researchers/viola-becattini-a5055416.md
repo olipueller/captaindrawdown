@@ -1,7 +1,7 @@
 ---
 title: "Viola Becattini"
 description: "Viola Becattini, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 483 by activity, 37 by citations; Europe rank 256 by activity, 19 by citations), Mineralization (worldwide rank 1880 by activity, 74 by citations; Europe rank 371 by activity, 26 by citations), DAC (Europe rank 105 by activity, 37 by citations). 56 publications, h-index 19, 2,153 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/viola-becattini-a5055416/"
 layout: "researcher"
 pathway: "DAC"
@@ -46,13 +46,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 5, BECCS 3, CDR in general 1, Mineralization 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: DAC 4, BECCS 3, CDR in general 1, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Carbon footprint of oil produced through enhanced oil recovery using carbon dioxide directly captured from air](https://openalex.org/W4411385641)<br><small>with Antonio Gasós, [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/), [Ronny Pini](/cdr-researcher-census/researchers/ronny-pini-a5039896/)</small> | DAC | 15 |
+| 2025 | [Carbon footprint of oil produced through enhanced oil recovery using carbon dioxide directly captured from air](https://doi.org/10.1039/d5ee01752a)<br><small>with Antonio Gasós, [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/), [Ronny Pini](/cdr-researcher-census/researchers/ronny-pini-a5039896/)</small> | DAC | 15 |
 | 2025 | [Carbon Dioxide Reduction and Removal toward Net-Zero: A Needed Change of Narrative](https://doi.org/10.1021/acs.iecr.5c00684)<br><small>Industrial & Engineering Chemistry Research · with Katrina Kloesel, [Paolo Gabrielli](/cdr-researcher-census/researchers/paolo-gabrielli-a5087723/), [Vittoria Bolongaro](/cdr-researcher-census/researchers/vittoria-bolongaro-a5092617/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | CDR in general | 2 |
-| 2025 | [Enhanced Oil Recovery using carbon dioxide directly captured from air does not enable carbon-neutral oil](https://doi.org/10.31223/x55x4s)<br><small>preprint · with Antonio Gasós, [Ronny Pini](/cdr-researcher-census/researchers/ronny-pini-a5039896/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | DAC | 1 |
 | 2024 | [Assessment of Potential and Techno-Economic Performance of Solid Sorbent Direct Air Capture with CO<sub>2</sub> Storage in Europe](https://doi.org/10.1021/acs.est.3c10041)<br><small>Environmental Science & Technology · with [Tom Terlouw](/cdr-researcher-census/researchers/tom-terlouw-a5036170/), Daniel Pokras, [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | DAC | 79 |
 | 2024 | [Cost-Effective Locations for Producing Fuels and Chemicals from Carbon Dioxide and Low-Carbon Hydrogen in the Future](https://doi.org/10.1021/acs.iecr.4c01287)<br><small>Industrial & Engineering Chemistry Research · with Leo Allgoewer, Anthony Patt, Jan F. Wiegner, [Matteo Gazzani](/cdr-researcher-census/researchers/matteo-gazzani-a5040380/), Paul Grandjean, Christian Moretti</small> | DAC | 28 |
 | 2022 | [Carbon dioxide mineralization in recycled concrete aggregates can contribute immediately to carbon-neutrality](https://doi.org/10.1016/j.resconrec.2022.106436)<br><small>Resources Conservation and Recycling · with [Lorenzo Rosa](/cdr-researcher-census/researchers/lorenzo-rosa-a5027453/), [Alessandro Andreotti](/cdr-researcher-census/researchers/alessandro-andreotti-a5087426/), [Paolo Gabrielli](/cdr-researcher-census/researchers/paolo-gabrielli-a5087723/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | BECCS; Mineralization | 111 |

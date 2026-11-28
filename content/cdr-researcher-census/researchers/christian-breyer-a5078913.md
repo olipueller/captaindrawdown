@@ -1,7 +1,7 @@
 ---
 title: "Christian Breyer"
 description: "Christian Breyer, Lappeenranta-Lahti University of Technology, Finland. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 46 by activity, 78 by citations). 579 publications, h-index 98, 32,083 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/christian-breyer-a5078913/"
 layout: "researcher"
 pathway: "DAC"
@@ -45,13 +45,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 4, CDR in general 4, Mineralization 2, Enhanced Weathering 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: DAC 4, CDR in general 4, Mineralization 2, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Techno-economic assessment of electricity-based graphene production from atmospheric carbon dioxide as a potential negative emission option](https://openalex.org/W7138346193)<br><small>with Maheshika H.K. Premarathna, [Dominik Keiner](/cdr-researcher-census/researchers/dominik-keiner-a5015267/)</small> | DAC | 8 |
-| 2026 | [Allocation of global carbon dioxide removal based on societal preferences between historical responsibility and resource opportunity (presentation)](https://openalex.org/W7170510931)<br><small>with Mohammad H Hasan, [Dominik Keiner](/cdr-researcher-census/researchers/dominik-keiner-a5015267/)</small> | CDR in general | 0 |
-| 2026 | [Carbon dioxide removal enables climate planetary boundary compliance in cost-effective energy-industry transition pathways](https://openalex.org/W7220743598)<br><small>preprint · with [Dominik Keiner](/cdr-researcher-census/researchers/dominik-keiner-a5015267/), Dmitrii Bogdanov, Gabriel Lopez, Jalaluddin Moradimoayyed, Mehdi Khatibi</small> | DAC | 0 |
+| 2026 | [Techno-economic assessment of electricity-based graphene production from atmospheric carbon dioxide as a potential negative emission option](https://doi.org/10.1016/j.jclepro.2026.147945)<br><small>with Maheshika H.K. Premarathna, [Dominik Keiner](/cdr-researcher-census/researchers/dominik-keiner-a5015267/)</small> | DAC | 8 |
+| 2026 | [Allocation of global carbon dioxide removal based on societal preferences between historical responsibility and resource opportunity (presentation)](https://doi.org/10.13140/rg.2.2.31430.64320)<br><small>with Mohammad H Hasan, [Dominik Keiner](/cdr-researcher-census/researchers/dominik-keiner-a5015267/)</small> | CDR in general | 0 |
+| 2026 | [Carbon dioxide removal enables climate planetary boundary compliance in cost-effective energy-industry transition pathways](https://doi.org/10.21203/rs.3.rs-11265299/v1)<br><small>preprint · with [Dominik Keiner](/cdr-researcher-census/researchers/dominik-keiner-a5015267/), Dmitrii Bogdanov, Gabriel Lopez, Jalaluddin Moradimoayyed, Mehdi Khatibi</small> | DAC | 0 |
 | 2025 | [Assessment of technologies and economics for carbon dioxide removal from a portfolio perspective](https://doi.org/10.1016/j.ijggc.2024.104297)<br><small>International journal of greenhouse gas control · with Andreas Mühlbauer, Christoph Gerhards, [Dominik Keiner](/cdr-researcher-census/researchers/dominik-keiner-a5015267/), Michael Sterner, Upeksha Caldera</small> | CDR in general | 39 |
 | 2025 | [Seeking El Dorado: Iceland’s carbon dioxide removal service opportunities to meet global demand and a new lens on overnight transition cost](https://doi.org/10.1016/j.gr.2025.11.016)<br><small>Gondwana Research · with [Dominik Keiner](/cdr-researcher-census/researchers/dominik-keiner-a5015267/), Siavash Khalili, Yousef Pourjamal</small> | Mineralization | 6 |
 | 2025 | [Area demand quantification for energy system-integrated negative emissions based on carbon dioxide removal portfolios](https://doi.org/10.1088/1748-9326/adccd9)<br><small>Environmental Research Letters · with [Dominik Keiner](/cdr-researcher-census/researchers/dominik-keiner-a5015267/), Andreas Mühlbauer, Christoph Gerhards</small> | CDR in general | 5 |

@@ -1,7 +1,7 @@
 ---
 title: "Haozhe Li"
 description: "Haozhe Li, King Abdulaziz City for Science and Technology, Saudi Arabia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 1774 by activity, 36 by citations). 8 publications, h-index 6, 1,152 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/haozhe-li-a5013634/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: DAC 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2024 | [Carbon dioxide capture from open air using covalent organic frameworks](https://openalex.org/W4403680143)<br><small>with [Zihui Zhou](/cdr-researcher-census/researchers/zihui-zhou-a5066774/), [Ali H. Alawadhi](/cdr-researcher-census/researchers/ali-h-alawadhi-a5032842/), [Chuanshuai Li](/cdr-researcher-census/researchers/chuanshuai-li-a5003277/), [H. Zhang](/cdr-researcher-census/researchers/h-zhang-a5004893/), [Joachim Sauer](/cdr-researcher-census/researchers/joachim-sauer-a5079038/), [Kaiyu Wang](/cdr-researcher-census/researchers/kaiyu-wang-a5100626/) and 8 more</small> | DAC | 576 |
+| 2024 | [Carbon dioxide capture from open air using covalent organic frameworks](https://doi.org/10.1038/s41586-024-08080-x)<br><small>with [Zihui Zhou](/cdr-researcher-census/researchers/zihui-zhou-a5066774/), [Ali H. Alawadhi](/cdr-researcher-census/researchers/ali-h-alawadhi-a5032842/), [Chuanshuai Li](/cdr-researcher-census/researchers/chuanshuai-li-a5003277/), [H. Zhang](/cdr-researcher-census/researchers/h-zhang-a5004893/), [Joachim Sauer](/cdr-researcher-census/researchers/joachim-sauer-a5079038/), [Kaiyu Wang](/cdr-researcher-census/researchers/kaiyu-wang-a5100626/) and 8 more</small> | DAC | 576 |
 | 2024 | [Bonding of Polyethylenimine in Covalent Organic Frameworks for CO<sub>2</sub> Capture from Air](https://doi.org/10.1021/jacs.4c14971)<br><small>Journal of the American Chemical Society · with [Ali H. Alawadhi](/cdr-researcher-census/researchers/ali-h-alawadhi-a5032842/), Heyang Zhang, [Kaiyu Wang](/cdr-researcher-census/researchers/kaiyu-wang-a5100626/), [Tianqiong Ma](/cdr-researcher-census/researchers/tianqiong-ma-a5025902/), [Zihui Zhou](/cdr-researcher-census/researchers/zihui-zhou-a5066774/), [Omar M. Yaghi](/cdr-researcher-census/researchers/omar-m-yaghi-a5044268/)</small> | DAC | 147 |
 
 ---

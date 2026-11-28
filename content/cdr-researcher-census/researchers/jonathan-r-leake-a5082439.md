@@ -1,7 +1,7 @@
 ---
 title: "Jonathan R. Leake"
 description: "Jonathan R. Leake, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 244 by activity, 71 by citations). 207 publications, h-index 75, 16,810 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/jonathan-r-leake-a5082439/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -44,12 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Enhanced Weathering 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Enhanced rock weathering in grassland: Impacts of basalt dust on hay meadow soil, forage, and floristic diversity](https://openalex.org/W7162113197)<br><small>with Derek Stuart Bell, [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), [Dimitar Z. Epihov](/cdr-researcher-census/researchers/dimitar-z-epihov-a5056786/), [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/)</small> | Enhanced Weathering | 6 |
-| 2024 | [Enhanced Rock Weathering in Grassland: Benefits and Risks of Basalt Rock Dust to Soils, Forage Production, and Floristic Diversity in a Slightly Acidic Hay Meadow](https://doi.org/10.2139/ssrn.4937540)<br><small>SSRN Electronic Journal (preprint) · with Derek Stuart Bell, [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), [Dimitar Z. Epihov](/cdr-researcher-census/researchers/dimitar-z-epihov-a5056786/), [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/)</small> | Enhanced Weathering | 4 |
+| 2026 | [Enhanced rock weathering in grassland: Impacts of basalt dust on hay meadow soil, forage, and floristic diversity](https://doi.org/10.1016/j.scitotenv.2026.181888)<br><small>with Derek Stuart Bell, [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), [Dimitar Z. Epihov](/cdr-researcher-census/researchers/dimitar-z-epihov-a5056786/), [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/)</small> | Enhanced Weathering | 6 |
 | 2024 | [The role of carbonic anhydrase in rock weathering and pH regulation by the soil bacterium <i>Burkholderia thailandensis</i> E264](http://dx.doi.org/10.1101/2024.11.21.624755)<br><small>preprint · with Derek Stuart Bell, [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), Jurriaan Ton, [Dimitar Z. Epihov](/cdr-researcher-census/researchers/dimitar-z-epihov-a5056786/)</small> | Enhanced Weathering | 0 |
 | 2021 | [Effects of mineralogy, chemistry and physical properties of basalts on carbon capture potential and plant-nutrient element release via enhanced weathering](https://doi.org/10.1016/j.apgeochem.2021.105023)<br><small>Applied Geochemistry · with [Amy L. Lewis](/cdr-researcher-census/researchers/amy-l-lewis-a5050000/), [Binoy Sarkar](/cdr-researcher-census/researchers/binoy-sarkar-a5083577/), [Evan H. DeLucia](/cdr-researcher-census/researchers/evan-h-delucia-a5044416/), [I. B. Kantola](/cdr-researcher-census/researchers/i-b-kantola-a5084112/), [Kalu Davies](/cdr-researcher-census/researchers/kalu-davies-a5004833/), [Kok Loong Yeong](/cdr-researcher-census/researchers/kok-loong-yeong-a5006137/) and 10 more</small> | Enhanced Weathering | 219 |
 

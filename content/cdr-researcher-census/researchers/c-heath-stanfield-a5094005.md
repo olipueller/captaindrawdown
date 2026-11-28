@@ -1,7 +1,7 @@
 ---
 title: "C. Heath Stanfield"
 description: "C. Heath Stanfield, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 50 by activity, 293 by citations). 29 publications, h-index 8, 160 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/c-heath-stanfield-a5094005/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -44,13 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Technoeconomic Potential for Carbon Mineralization with Enhanced Recovery of Critical Minerals in the Pacific Northwest](https://openalex.org/W4409963214)<br><small>with Brad T. Gooch, Ellen G. Polites, [Emily T. Nienhuis](/cdr-researcher-census/researchers/emily-t-nienhuis-a5076183/), [Herbert T. Schaef](/cdr-researcher-census/researchers/herbert-t-schaef-a5038521/), Jian Liu, [Joshua Silverstein](/cdr-researcher-census/researchers/joshua-silverstein-a5003900/) and 6 more</small> | Mineralization | 23 |
+| 2025 | [Technoeconomic Potential for Carbon Mineralization with Enhanced Recovery of Critical Minerals in the Pacific Northwest](https://doi.org/10.1021/acssusresmgt.4c00541)<br><small>with Brad T. Gooch, Ellen G. Polites, [Emily T. Nienhuis](/cdr-researcher-census/researchers/emily-t-nienhuis-a5076183/), [Herbert T. Schaef](/cdr-researcher-census/researchers/herbert-t-schaef-a5038521/), Jian Liu, [Joshua Silverstein](/cdr-researcher-census/researchers/joshua-silverstein-a5003900/) and 6 more</small> | Mineralization | 23 |
 | 2025 | [CO<sub>2</sub>-Based Leaching of Sulfidic Peridotite Drives Critical Mineral Mobilization and Carbonate Precipitation](https://doi.org/10.1021/acs.estlett.5c00603)<br><small>Environmental Science & Technology Letters · with Madeline Murchland, Alexandra B. Nagurney, Connor Mulcahy, [Emily T. Nienhuis](/cdr-researcher-census/researchers/emily-t-nienhuis-a5076183/), [Joshua Silverstein](/cdr-researcher-census/researchers/joshua-silverstein-a5003900/), Mark Engelhard and 4 more</small> | Mineralization | 11 |
-| 2025 | [CO2-Based Leaching of Sulfidic Peridotite Drives Critical Mineral Mobilization and Carbonate Precipitation](https://doi.org/10.31223/x5g150)<br><small>preprint · with Madeline Murchland, Alexandra B. Nagurney, Connor Mulcahy, [Emily T. Nienhuis](/cdr-researcher-census/researchers/emily-t-nienhuis-a5076183/), [Joshua Silverstein](/cdr-researcher-census/researchers/joshua-silverstein-a5003900/), Mark Engelhard and 4 more</small> | Mineralization | 1 |
 
 ---
 

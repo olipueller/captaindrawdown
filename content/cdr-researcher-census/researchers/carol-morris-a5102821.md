@@ -1,7 +1,7 @@
 ---
 title: "Carol Morris"
 description: "Carol Morris, University of Nottingham, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 56 by activity, 1256 by citations; Europe rank 25 by activity, 245 by citations). 101 publications, h-index 34, 6,017 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/carol-morris-a5102821/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,16 +44,16 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 6, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Biochar 6, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Biochar Carbon Removal Standards: A comparative assessment of the EU CRCF, ICVCM and Article 6.4](https://openalex.org/W7165889928)<br><small>with Murali Thoppil, Catherine Price, [Colin E. Snape](/cdr-researcher-census/researchers/colin-e-snape-a5038069/), Evangelos Mouchos, Joanna I. House, Leo Mercer and 2 more</small> | Biochar | 1 |
-| 2026 | [Losing out in Land-Based Greenhouse Gas Removal: A critical justice perspective on biochar](https://openalex.org/W7161783146)<br><small>with Catherine Price</small> | Biochar | 0 |
-| 2026 | [Contesting land-based greenhouse gas removal futures: Emerging sociotechnical visions of biochar in UK agriculture](https://openalex.org/W7215123788)<br><small>with Catherine Waddams Price</small> | Biochar | 0 |
+| 2026 | [Biochar Carbon Removal Standards: A comparative assessment of the EU CRCF, ICVCM and Article 6.4](https://doi.org/10.71706/d0ebc5c4-07d4-4d8f-a00d-26f7b3eafe00)<br><small>with Murali Thoppil, Catherine Price, [Colin E. Snape](/cdr-researcher-census/researchers/colin-e-snape-a5038069/), Evangelos Mouchos, Joanna I. House, Leo Mercer and 2 more</small> | Biochar | 1 |
+| 2026 | [Losing out in Land-Based Greenhouse Gas Removal: A critical justice perspective on biochar](https://doi.org/10.31273/eirj.v13i2.1892)<br><small>with Catherine Price</small> | Biochar | 0 |
+| 2026 | [Contesting land-based greenhouse gas removal futures: Emerging sociotechnical visions of biochar in UK agriculture](https://doi.org/10.1007/s10460-026-10984-5)<br><small>with Catherine Waddams Price</small> | Biochar | 0 |
 | 2025 | [Responsible research and innovation of carbon removal: strategies for field trials](https://doi.org/10.3389/fclim.2025.1658453)<br><small>Frontiers in Climate · with Laurie Waller, A. Binner, Alessandro Silvestri, Catherine Waddams Price, [Emily Cox](/cdr-researcher-census/researchers/emily-cox-a5033239/), Julie Ingram and 7 more</small> | CDR in general | 3 |
 | 2024 | [Biochar carbon markets: A mitigation deterrence threat](https://doi.org/10.1016/j.envsci.2024.103704)<br><small>Environmental Science & Policy · with Catherine Waddams Price, John Morris</small> | Biochar | 26 |
-| 2024 | [Biochar in the UK Print News Media: Issue Frames and Their Implications for Opening up Debate About Land-based Greenhouse Gas Removal](https://openalex.org/W4399190440)<br><small>with Brigitte Nerlich</small> | Biochar | 14 |
+| 2024 | [Biochar in the UK Print News Media: Issue Frames and Their Implications for Opening up Debate About Land-based Greenhouse Gas Removal](https://doi.org/10.1080/17524032.2024.2357318)<br><small>with Brigitte Nerlich</small> | Biochar | 14 |
 | 2023 | [Biochar in the British print news media: an analysis of promissory discourse and the creation of expectations about carbon removal](https://doi.org/10.1080/09505431.2023.2285057)<br><small>Science as Culture · with Brigitte Nerlich, Catherine Waddams Price, H. L. Harris</small> | Biochar | 9 |
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Sebastian Karlsson"
 description: "Sebastian Karlsson, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 52 by activity, 281 by citations; Europe rank 38 by activity, 154 by citations). 12 publications, h-index 5, 97 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/sebastian-karlsson-a5018239/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,14 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: BECCS 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [D5.4 Opportunities for Carbon Dioxide Removal from European pulp and paper plants](https://doi.org/10.5281/zenodo.17657613)<br><small>Zenodo (CERN European Organization for Nuclear Research) · with [Elin Svensson](/cdr-researcher-census/researchers/elin-svensson-a5078271/), Luca Riboldi, [Michaël Becidan](/cdr-researcher-census/researchers/michael-becidan-a5089920/), [Rahul Anantharaman](/cdr-researcher-census/researchers/rahul-anantharaman-a5061021/), [Simon Harvey](/cdr-researcher-census/researchers/simon-harvey-a5109635/), [Simon Roussanaly](/cdr-researcher-census/researchers/simon-roussanaly-a5006945/) and 1 more</small> | BECCS | 1 |
-| 2025 | [D5.4 Opportunities for Carbon Dioxide Removal from European pulp and paper plants](https://doi.org/10.5281/zenodo.17657612)<br><small>Zenodo (CERN European Organization for Nuclear Research) · with [Elin Svensson](/cdr-researcher-census/researchers/elin-svensson-a5078271/), Luca Riboldi, [Michaël Becidan](/cdr-researcher-census/researchers/michael-becidan-a5089920/), [Rahul Anantharaman](/cdr-researcher-census/researchers/rahul-anantharaman-a5061021/), [Simon Harvey](/cdr-researcher-census/researchers/simon-harvey-a5109635/), [Simon Roussanaly](/cdr-researcher-census/researchers/simon-roussanaly-a5006945/) and 1 more</small> | BECCS | 0 |
 | 2024 | [Cost-optimal CO2 capture and transport infrastructure—A case study of Sweden](https://doi.org/10.1016/j.ijggc.2023.104055)<br><small>International journal of greenhouse gas control · with [Fredrik Normann](/cdr-researcher-census/researchers/fredrik-normann-a5037319/), [Filip Johnsson](/cdr-researcher-census/researchers/filip-johnsson-a5027528/)</small> | BECCS | 13 |
-| 2023 | [Modeling the development of a carbon capture and transportation infrastructure for Swedish industry](https://doi.org/10.1016/j.ijggc.2023.103840)<br><small>International journal of greenhouse gas control · with [Fredrik Normann](/cdr-researcher-census/researchers/fredrik-normann-a5037319/), Mikael Odenberger, [Filip Johnsson](/cdr-researcher-census/researchers/filip-johnsson-a5027528/)</small> | BECCS | 29 |
+| 2022 | [Modeling the development of a carbon capture and transportation infrastructure for Swedish industry](https://doi.org/10.1016/j.ijggc.2023.103840)<br><small>International journal of greenhouse gas control · with [Fredrik Normann](/cdr-researcher-census/researchers/fredrik-normann-a5037319/), Mikael Odenberger, [Filip Johnsson](/cdr-researcher-census/researchers/filip-johnsson-a5027528/)</small> | BECCS | 29 |
 | 2021 | [Large-Scale Implementation of Bioenergy With Carbon Capture and Storage in the Swedish Pulp and Paper Industry Involving Biomass Supply at the Regional Level](https://doi.org/10.3389/fenrg.2021.738791)<br><small>Frontiers in Energy Research · with Anders Eriksson, [Fredrik Normann](/cdr-researcher-census/researchers/fredrik-normann-a5037319/), [Filip Johnsson](/cdr-researcher-census/researchers/filip-johnsson-a5027528/)</small> | BECCS | 26 |
 | 2021 | [Ccs in the Pulp and Paper Industry – Implications on Regional Biomass Supply](https://doi.org/10.2139/ssrn.3820355)<br><small>SSRN Electronic Journal · with Anders Eriksson, [Fredrik Normann](/cdr-researcher-census/researchers/fredrik-normann-a5037319/), [Filip Johnsson](/cdr-researcher-census/researchers/filip-johnsson-a5027528/)</small> | BECCS | 8 |
 

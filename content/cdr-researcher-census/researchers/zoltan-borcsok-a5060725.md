@@ -1,7 +1,7 @@
 ---
 title: "Zoltán Börcsök"
 description: "Zoltán Börcsök, University of Sopron, Hungary. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 39 by activity, 50 by citations; Europe rank 16 by activity, 19 by citations). 65 publications, h-index 16, 1,036 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/zoltan-borcsok-a5060725/"
 layout: "researcher"
 pathway: "Biomass Burial"
@@ -41,12 +41,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biomass Burial 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Biomass Burial 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2024 | [Climate change mitigation potentials of wood industry related measures in Hungary](https://openalex.org/W4401529633)<br><small>with [András Polgár](/cdr-researcher-census/researchers/andras-polgar-a5047465/), [Attila Borovics](/cdr-researcher-census/researchers/attila-borovics-a5070492/), [Gábor Kis-Kovács](/cdr-researcher-census/researchers/gabor-kis-kovacs-a5075704/), [Gábor Németh](/cdr-researcher-census/researchers/gabor-nemeth-a5103107/), [Maximilian Schulte](/cdr-researcher-census/researchers/maximilian-schulte-a5053884/), [Nicklas Forsell](/cdr-researcher-census/researchers/nicklas-forsell-a5027318/) and 4 more</small> | Biomass Burial | 15 |
-| 2022 | [Carbon Sequestration in Harvested Wood Products in Hungary an Estimation Based on the IPCC 2019 Refinement](https://openalex.org/W4307623923)<br><small>with [András Polgár](/cdr-researcher-census/researchers/andras-polgar-a5047465/), [Attila Borovics](/cdr-researcher-census/researchers/attila-borovics-a5070492/), [Gábor Németh](/cdr-researcher-census/researchers/gabor-nemeth-a5103107/), [Zoltán Kocsis](/cdr-researcher-census/researchers/zoltan-kocsis-a5069473/), [Éva Király](/cdr-researcher-census/researchers/eva-kiraly-a5070609/)</small> | Biomass Burial | 24 |
+| 2024 | [Climate change mitigation potentials of wood industry related measures in Hungary](https://doi.org/10.1007/s11027-024-10161-1)<br><small>with [András Polgár](/cdr-researcher-census/researchers/andras-polgar-a5047465/), [Attila Borovics](/cdr-researcher-census/researchers/attila-borovics-a5070492/), [Gábor Kis-Kovács](/cdr-researcher-census/researchers/gabor-kis-kovacs-a5075704/), [Gábor Németh](/cdr-researcher-census/researchers/gabor-nemeth-a5103107/), [Maximilian Schulte](/cdr-researcher-census/researchers/maximilian-schulte-a5053884/), [Nicklas Forsell](/cdr-researcher-census/researchers/nicklas-forsell-a5027318/) and 4 more</small> | Biomass Burial | 15 |
+| 2022 | [Carbon Sequestration in Harvested Wood Products in Hungary an Estimation Based on the IPCC 2019 Refinement](https://doi.org/10.3390/f13111809)<br><small>with [András Polgár](/cdr-researcher-census/researchers/andras-polgar-a5047465/), [Attila Borovics](/cdr-researcher-census/researchers/attila-borovics-a5070492/), [Gábor Németh](/cdr-researcher-census/researchers/gabor-nemeth-a5103107/), [Zoltán Kocsis](/cdr-researcher-census/researchers/zoltan-kocsis-a5069473/), [Éva Király](/cdr-researcher-census/researchers/eva-kiraly-a5070609/)</small> | Biomass Burial | 24 |
 
 ---
 

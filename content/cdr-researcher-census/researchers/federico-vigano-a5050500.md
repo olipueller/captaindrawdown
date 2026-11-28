@@ -1,7 +1,7 @@
 ---
 title: "Federico Viganò"
 description: "Federico Viganò, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 83 by activity, 941 by citations). 43 publications, h-index 11, 656 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/federico-vigano-a5050500/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,14 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: BECCS 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Decarbonizing pulp production: a techno-economic study of Carbon Capture from Tomlinson Recovery Boiler flue gas via Molten Carbonate Fuel Cells](https://openalex.org/W4414567322)<br><small>with [Eric D. Larson](/cdr-researcher-census/researchers/eric-d-larson-a5101782/), [Hongxi Luo](/cdr-researcher-census/researchers/hongxi-luo-a5040314/), Letizia Cretarola, Roberto Scaccabarozzi, Stefano Consonni</small> | BECCS | 9 |
+| 2025 | [Decarbonizing pulp production: a techno-economic study of Carbon Capture from Tomlinson Recovery Boiler flue gas via Molten Carbonate Fuel Cells](https://doi.org/10.1016/j.enconman.2025.120525)<br><small>with [Eric D. Larson](/cdr-researcher-census/researchers/eric-d-larson-a5101782/), [Hongxi Luo](/cdr-researcher-census/researchers/hongxi-luo-a5040314/), Letizia Cretarola, Roberto Scaccabarozzi, Stefano Consonni</small> | BECCS | 9 |
 | 2025 | [Comparative Performance Analysis of Bioenergy with Carbon Capture and Storage (BECCS) Technologies](https://doi.org/10.3390/en18184800)<br><small>Energies · with Letizia Cretarola</small> | BECCS | 3 |
 | 2025 | [Achieving Negative CO2 Emissions through BECCS: Performance Analysis of Amine-based Post-Combustion Carbon Capture in Energy-from-Waste Plant](https://doi.org/10.2139/ssrn.5069086)<br><small>SSRN Electronic Journal · with Letizia Cretarola, Manuele Gatti, Riccardo Cremona</small> | BECCS | 0 |
-| 2021 | [Application of CCUS to the WtE sector](https://openalex.org/W3159475552)<br><small>preprint · with Manuele Gatti, Mónica García, Vincenzo Tota</small> | BECCS | 5 |
+| 2021 | [Application of CCUS to the WtE sector](https://doi.org/10.2139/ssrn.3821514)<br><small>preprint · with Manuele Gatti, Mónica García, Vincenzo Tota</small> | BECCS | 5 |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Zhen Huang"
 description: "Zhen Huang, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 43 by activity, 205 by citations). 576 publications, h-index 60, 15,191 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/zhen-huang-a5100778/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-12 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 12. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+11 CDR-relevant works since 2021, by pathway: DAC 11. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Integrating Direct Air Capture and In Situ Reverse Water–Gas Shift over FeNi-Modified CaZr Dual-Functional Materials](https://openalex.org/W7138164757)<br><small>with Yiran Zhang, Cheng Chen, Fudong Wang, Guangzhao Zhou, Jiaqi Feng and 5 more</small> | DAC | 1 |
+| 2026 | [Integrating Direct Air Capture and In Situ Reverse Water–Gas Shift over FeNi-Modified CaZr Dual-Functional Materials](https://doi.org/10.1021/acssuschemeng.6c00380)<br><small>with Yiran Zhang, Cheng Chen, Fudong Wang, Guangzhao Zhou, Jiaqi Feng and 5 more</small> | DAC | 1 |
 | 2025 | [Integrated direct air CO2 capture and utilization via in-situ catalytic conversion to fuels and chemicals using dual functional materials: Recent progresses and perspectives](https://doi.org/10.1007/s11708-025-0977-5)<br><small>Frontiers in Energy · with Yiran Zhang, [Chunfei Wu](/cdr-researcher-census/researchers/chunfei-wu-a5032589/), Jiaqi Feng, Linjia Li, Shu Zhao, Zhen Huang and 1 more</small> | DAC | 16 |
 | 2025 | [Electrically Conductive Amine-Functionalized Adsorbents Driven by Joule Heating for Direct Air Capture](https://doi.org/10.1021/acssuschemeng.5c05203)<br><small>ACS Sustainable Chemistry & Engineering · with Shu Zhao, Fudong Wang, Junfeng Lu, Linjia Li, X. Wang, Yiran Zhang and 3 more</small> | DAC | 16 |
 | 2025 | [Pore-modified mesoporous-carbon-based supported amine adsorbents for direct air capture: Adsorption performance and concerted reaction mechanism](https://doi.org/10.1016/j.seppur.2025.134535)<br><small>Separation and Purification Technology · with Yihang Liu, Qiao Xinqi, Takeshi Hagio, Xinling Li, Yang Liu, Yijun Wang and 2 more</small> | DAC | 7 |
@@ -59,7 +59,6 @@ robots: "index, follow"
 | 2024 | [Review on Advances and Prospectives of Direct Air Capture: Thermodynamic Verification, Optimized Material Selection, and Technical Economic Assessment for the Application](https://doi.org/10.1021/acs.iecr.4c00684)<br><small>Industrial & Engineering Chemistry Research · with Yi Chao, Bin Guan, Chenyu Zhu, Hongtao Dang, Jiangfeng Guo, Jingqiu Hu and 11 more</small> | DAC | 19 |
 | 2024 | [Revealing the correlation between the performance of silica-based DAC adsorbents and their pore natures](https://doi.org/10.1016/j.jgsce.2024.205251)<br><small>Gas Science and Engineering · with Yiran Zhang, Jiaqi Feng, Linjia Li, Shu Zhao, Wei Qiu, Xinling Li and 2 more</small> | DAC | 16 |
 | 2024 | [Solid amine adsorbent with surfactant modification for Direct Air Capture (DAC) under different temperature and humidity conditions](https://doi.org/10.1016/j.jgsce.2024.205453)<br><small>Gas Science and Engineering · with Yuxuan Wang, Takeshi Hagio, Xinling Li, Xinqi Qiao, Yihang Liu, [Yihe Miao](/cdr-researcher-census/researchers/yihe-miao-a5086130/) and 1 more</small> | DAC | 13 |
-| 2024 | [Solid Amine Adsorbent with Surfactant Modification for Dac Under Different Temperature and Humidity Conditions](http://dx.doi.org/10.2139/ssrn.4873769)<br><small>SSRN Electronic Journal (preprint) · with Yuxuan Wang, Takeshi Hagio, Xinling Li, Xinqi Qiao, Yihang Liu, [Yihe Miao](/cdr-researcher-census/researchers/yihe-miao-a5086130/) and 1 more</small> | DAC | 0 |
 
 ---
 

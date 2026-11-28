@@ -1,7 +1,7 @@
 ---
 title: "Burcu Gurkan"
 description: "Burcu Gurkan, Case Western Reserve University, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 201 by activity, 76 by citations). 155 publications, h-index 36, 9,462 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/burcu-gurkan-a5003053/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,14 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 9. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: DAC 8. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [Sorbent Regeneration via Radiofrequency-Assisted Dielectric Heating for Direct Air Capture of CO<sub>2</sub>](https://doi.org/10.1021/acsaenm.5c00202)<br><small>ACS Applied Engineering Materials · with Muhammad Zeeshan</small> | DAC | 7 |
 | 2024 | [Ionic Liquid Functionalizes the Metal Organic Framework for Microwave-Assisted Direct Air Capture of CO<sub>2</sub>](https://doi.org/10.1021/acsmaterialslett.4c00804)<br><small>ACS Materials Letters · with Muhammad Zeeshan, Aidan Klemm, Joshua T. Damron, Kinga A. Unocic, [Michelle K. Kidder](/cdr-researcher-census/researchers/michelle-k-kidder-a5064754/)</small> | DAC | 37 |
 | 2024 | [Ionic Liquid–Glycol Mixtures for Direct Air Capture of CO<sub>2</sub>: Decreased Viscosity and Mitigation of Evaporation Via Encapsulation](https://doi.org/10.1021/acssuschemeng.4c01265)<br><small>ACS Sustainable Chemistry & Engineering · with Cameron D. L. Taylor, Aidan Klemm, B. Jack Bradford, Luma Al-Mahbobi, Emily Pentzer</small> | DAC | 26 |
-| 2024 | [Sorbent Regeneration via Radio Frequency Assisted Dielectric Heating for Direct Air Capture of CO2](https://doi.org/10.26434/chemrxiv-2024-xwfsc)<br><small>preprint · with Muhammad Zeeshan</small> | DAC | 2 |
 | 2023 | [Direct air capture of CO2: from insights into the current and emerging approaches to future opportunities](https://doi.org/10.3389/frsus.2023.1167713)<br><small>Frontiers in Sustainability · with Muhammad Zeeshan, Emily Pentzer, [Michelle K. Kidder](/cdr-researcher-census/researchers/michelle-k-kidder-a5064754/), Rachel B. Getman</small> | DAC | 67 |
 | 2023 | [Microwave Regeneration and Thermal and Oxidative Stability of Imidazolium Cyanopyrrolide Ionic Liquid for Direct Air Capture of Carbon Dioxide](https://doi.org/10.1002/cssc.202300118)<br><small>ChemSusChem · with Yun‐Yang Lee, Aidan Klemm, Eda Cagli, [Michelle K. Kidder](/cdr-researcher-census/researchers/michelle-k-kidder-a5064754/), Ruth Dikki, Yensil Park</small> | DAC | 29 |
 | 2021 | [Deep Eutectic Solvent Formed by Imidazolium Cyanopyrrolide and Ethylene Glycol for Reactive CO<sub>2</sub> Separations](https://doi.org/10.1021/acssuschemeng.0c07217)<br><small>ACS Sustainable Chemistry & Engineering · with Yun‐Yang Lee, Aidan Klemm, Drace Penley, William Dean</small> | DAC | 111 |

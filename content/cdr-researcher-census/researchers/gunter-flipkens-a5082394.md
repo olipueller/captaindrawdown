@@ -1,7 +1,7 @@
 ---
 title: "Gunter Flipkens"
 description: "Gunter Flipkens, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 194 by activity, 82 by citations; Europe rank 85 by activity, 35 by citations). 16 publications, h-index 5, 215 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/gunter-flipkens-a5082394/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Ocean CDR 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [The carbon dioxide removal potential of cement and lime kiln dust via ocean alkalinity enhancement](https://doi.org/10.5194/bg-23-399-2026)<br><small>Biogeosciences · with Greet Lembregts, [Filip J. R. Meysman](/cdr-researcher-census/researchers/filip-j-r-meysman-a5039479/)</small> | Ocean CDR | 5 |
-| 2024 | [Coastal enhanced olivine weathering for climate change mitigation: investigating the CO2 sequestration potential and ecotoxicological risks](https://openalex.org/W4399630070) | Ocean CDR | 0 |
+| 2024 | [Coastal enhanced olivine weathering for climate change mitigation: investigating the CO2 sequestration potential and ecotoxicological risks](https://doi.org/10.63028/10067/2030300151162165141) | Ocean CDR | 0 |
 | 2023 | [Enhanced olivine dissolution in seawater through continuous grain collisions](https://doi.org/10.1016/j.gca.2023.09.002)<br><small>Geochimica et Cosmochimica Acta · with [Filip J. R. Meysman](/cdr-researcher-census/researchers/filip-j-r-meysman-a5039479/), Géraldine Fiers, [Michael Fuhr](/cdr-researcher-census/researchers/michael-fuhr-a5072752/), [Raewyn M. Town](/cdr-researcher-census/researchers/raewyn-m-town-a5062716/), [Ronny Blust](/cdr-researcher-census/researchers/ronny-blust-a5080111/)</small> | Ocean CDR | 57 |
 | 2023 | [Acute bioaccumulation and chronic toxicity of olivine in the marine amphipod Gammarus locusta](https://doi.org/10.1016/j.aquatox.2023.106662)<br><small>Aquatic Toxicology · with Katharina Horoba, Kobe Bostyn, Luna Geerts, [Raewyn M. Town](/cdr-researcher-census/researchers/raewyn-m-town-a5062716/), [Ronny Blust](/cdr-researcher-census/researchers/ronny-blust-a5080111/)</small> | Ocean CDR | 28 |
 | 2023 | [Olivine avoidance behaviour by marine gastropods (Littorina littorea L.) and amphipods (Gammarus locusta L.) within the context of ocean alkalinity enhancement](https://doi.org/10.1016/j.ecoenv.2023.115840)<br><small>Ecotoxicology and Environmental Safety · with Jordy Salden, Kyle T’Jollyn, [Raewyn M. Town](/cdr-researcher-census/researchers/raewyn-m-town-a5062716/), Vincent Dujardin, [Ronny Blust](/cdr-researcher-census/researchers/ronny-blust-a5080111/)</small> | Ocean CDR | 17 |

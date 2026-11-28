@@ -1,7 +1,7 @@
 ---
 title: "Caroline A. Masiello"
 description: "Caroline A. Masiello, Rice University, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 1240 by activity, 26 by citations). 202 publications, h-index 51, 19,344 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/caroline-a-masiello-a5067862/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Biochar 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Evaluating Biochar Crediting Protocols for Durable Carbon Removal](https://openalex.org/W7213455153)<br><small>preprint · with Shreya Mukhopadhyay, Julia Seay, [Saran Sohi](/cdr-researcher-census/researchers/saran-sohi-a5082861/), Thembelihle Chaza, Xiaodong Gao, Kenneth B. Medlock</small> | Biochar | 0 |
+| 2026 | [Evaluating Biochar Crediting Protocols for Durable Carbon Removal](https://doi.org/10.31223/x5x51w)<br><small>preprint · with Shreya Mukhopadhyay, Julia Seay, [Saran Sohi](/cdr-researcher-census/researchers/saran-sohi-a5082861/), Thembelihle Chaza, Xiaodong Gao, Kenneth B. Medlock</small> | Biochar | 0 |
 | 2021 | [Biochar in climate change mitigation](https://doi.org/10.1038/s41561-021-00852-8)<br><small>Nature Geoscience · with [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/), [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), [Dominic Woolf](/cdr-researcher-census/researchers/dominic-woolf-a5010625/), [James E. Amonette](/cdr-researcher-census/researchers/james-e-amonette-a5047097/), [Marta Camps Arbestain](/cdr-researcher-census/researchers/marta-camps-arbestain-a5001884/) and 2 more</small> | Biochar | 1,169 |
 
 ---

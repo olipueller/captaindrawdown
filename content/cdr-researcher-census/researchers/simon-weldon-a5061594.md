@@ -1,7 +1,7 @@
 ---
 title: "Simon Weldon"
 description: "Simon Weldon, Norwegian Institute of Bioeconomy Research, Norway. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 375 by activity, 18 by citations; Europe rank 147 by activity, 11 by citations). 44 publications, h-index 14, 874 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/simon-weldon-a5061594/"
 layout: "researcher"
 pathway: "Biochar"
@@ -45,11 +45,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 3, Biomass Burial 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Biochar 3, Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Biochar reduces early-stage mineralization rates of plant residues more in coarse-textured soils than in fine-textured soils – an artificial-soil approach](https://openalex.org/W4407116493)<br><small>with [Daniel P. Rasse](/cdr-researcher-census/researchers/daniel-p-rasse-a5060395/), Franziska B. Bucka, Thiago Massao Inagaki, Éva Farkas</small> | Biochar | 4 |
+| 2025 | [Biochar reduces early-stage mineralization rates of plant residues more in coarse-textured soils than in fine-textured soils – an artificial-soil approach](https://doi.org/10.5194/soil-11-141-2025)<br><small>with [Daniel P. Rasse](/cdr-researcher-census/researchers/daniel-p-rasse-a5060395/), Franziska B. Bucka, Thiago Massao Inagaki, Éva Farkas</small> | Biochar | 4 |
 | 2024 | [Qualitative evaluation of nine agricultural methods for increasing soil carbon storage in Norway](https://doi.org/10.1111/ejss.13493)<br><small>European Journal of Soil Science · with [Alice Budai](/cdr-researcher-census/researchers/alice-budai-a5036047/), [Adam O’Toole](/cdr-researcher-census/researchers/adam-otoole-a5026418/), [Daniel P. Rasse](/cdr-researcher-census/researchers/daniel-p-rasse-a5060395/), Erik J. Joner, Gunnhild Søgaard, Hugh Riley and 5 more</small> | Biochar | 13 |
 | 2021 | [Life-cycle assessment to unravel co-benefits and trade-offs of large-scale biochar deployment in Norwegian agriculture](https://doi.org/10.1016/j.resconrec.2021.106030)<br><small>Resources Conservation and Recycling · with [Alexandre Tisserant](/cdr-researcher-census/researchers/alexandre-tisserant-a5077376/), [Adam O’Toole](/cdr-researcher-census/researchers/adam-otoole-a5026418/), [Daniel P. Rasse](/cdr-researcher-census/researchers/daniel-p-rasse-a5060395/), [Marjorie Morales](/cdr-researcher-census/researchers/marjorie-morales-a5103436/), [Otávio Cavalett](/cdr-researcher-census/researchers/otavio-cavalett-a5024402/), [Francesco Cherubini](/cdr-researcher-census/researchers/francesco-cherubini-a5074207/)</small> | Biochar; Biomass Burial | 92 |
 

@@ -1,7 +1,7 @@
 ---
 title: "Nadia Petrova"
 description: "Nadia Petrova, Bulgarian Academy of Sciences, Bulgaria. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 50 by activity, 43 by citations). 95 publications, h-index 15, 971 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/nadia-petrova-a5056742/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Toward Carbon-Negative Construction Materials: CO2-Storing Alkali-Activated Waste-Based Binder](https://openalex.org/W7138397488)<br><small>with Aleksandar Nikolov, Alexander Karamanov, Ivan Georgiev, Miryana Raykovska</small> | Mineralization | 2 |
-| 2021 | [Mineral Carbonation of Biomass Ashes in Relation to Their CO2 Capture and Storage Potential](https://openalex.org/W3166573688)<br><small>with [Christina G. Vassileva](/cdr-researcher-census/researchers/christina-g-vassileva-a5041972/), [Stanislav V. Vassilev](/cdr-researcher-census/researchers/stanislav-v-vassilev-a5011931/)</small> | Mineralization | 61 |
+| 2026 | [Toward Carbon-Negative Construction Materials: CO2-Storing Alkali-Activated Waste-Based Binder](https://doi.org/10.3390/buildings16061179)<br><small>with Aleksandar Nikolov, Alexander Karamanov, Ivan Georgiev, Miryana Raykovska</small> | Mineralization | 2 |
+| 2021 | [Mineral Carbonation of Biomass Ashes in Relation to Their CO2 Capture and Storage Potential](https://doi.org/10.1021/acsomega.1c01730)<br><small>with [Christina G. Vassileva](/cdr-researcher-census/researchers/christina-g-vassileva-a5041972/), [Stanislav V. Vassilev](/cdr-researcher-census/researchers/stanislav-v-vassilev-a5011931/)</small> | Mineralization | 61 |
 
 ---
 

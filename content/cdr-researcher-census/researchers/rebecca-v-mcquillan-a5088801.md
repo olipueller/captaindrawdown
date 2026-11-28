@@ -1,7 +1,7 @@
 ---
 title: "Rebecca V. McQuillan"
 description: "Rebecca V. McQuillan, The University of Melbourne, Australia. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 97 by activity, 351 by citations). 20 publications, h-index 10, 441 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/rebecca-v-mcquillan-a5088801/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 9. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: DAC 9. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Catalytic hybrid solvent regeneration in membrane vacuum processes for direct air capture](https://doi.org/10.1038/s41467-026-69542-6)<br><small>Nature Communications · with Arash Momeni, [Ali Zavabeti](/cdr-researcher-census/researchers/ali-zavabeti-a5014874/), Geoffrey W. Stevens, Hossein Anisi, [Masood S. Alivand](/cdr-researcher-census/researchers/masood-s-alivand-a5010731/), R. X. Zhang and 2 more</small> | DAC | 2 |
-| 2026 | [Dielectric Heatingof Ionic Liquids: A SuccessfulStrategy to Enhance Regeneration Kinetics in Direct Air Capture](https://openalex.org/W7172400985)<br><small>with Hossein Anisi, [Ali Zavabeti](/cdr-researcher-census/researchers/ali-zavabeti-a5014874/), Amir Ebrahimi, Geoffrey W. Stevens, Kamran Ghorbani and 2 more</small> | DAC | 0 |
+| 2026 | [Dielectric Heatingof Ionic Liquids: A SuccessfulStrategy to Enhance Regeneration Kinetics in Direct Air Capture](https://doi.org/10.1021/acs.est.5c18272)<br><small>with Hossein Anisi, [Ali Zavabeti](/cdr-researcher-census/researchers/ali-zavabeti-a5014874/), Amir Ebrahimi, Geoffrey W. Stevens, Kamran Ghorbani and 2 more</small> | DAC | 0 |
 | 2025 | [Synergistic Effect of Amino Acid Salt Hybrid Systems for DAC of CO<sub>2</sub>](https://doi.org/10.1021/acssuschemeng.4c08999)<br><small>ACS Sustainable Chemistry & Engineering · with Hossein Anisi, Arash Momeni, Geoffrey W. Stevens, [Masood S. Alivand](/cdr-researcher-census/researchers/masood-s-alivand-a5010731/), Omid Mazaheri, [Kathryn A. Mumford](/cdr-researcher-census/researchers/kathryn-a-mumford-a5091386/)</small> | DAC | 17 |
 | 2025 | [Catalytic Membrane Vacuum Regeneration: Enhancing Energy Efficiency and Renewable Compatibility in Direct Air Capture](https://doi.org/10.1002/smll.202503023)<br><small>Small · with Arash Momeni, [Ali Zavabeti](/cdr-researcher-census/researchers/ali-zavabeti-a5014874/), Geoffrey W. Stevens, Hossein Anisi, [Masood S. Alivand](/cdr-researcher-census/researchers/masood-s-alivand-a5010731/), Seungju Kim and 1 more</small> | DAC | 9 |
 | 2025 | [Employing SO42-/ZrO2 Super-Acid catalysts for Energy-Efficient direct air capture of CO2](https://doi.org/10.1016/j.seppur.2025.133895)<br><small>Separation and Purification Technology · with Ahmad Reza Momeni, [Ali Zavabeti](/cdr-researcher-census/researchers/ali-zavabeti-a5014874/), [Masood S. Alivand](/cdr-researcher-census/researchers/masood-s-alivand-a5010731/), Mohammadreza Jafari, Rui Zhang, Yingjie Niu and 1 more</small> | DAC | 6 |

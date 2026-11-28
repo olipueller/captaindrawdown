@@ -1,7 +1,7 @@
 ---
 title: "Gilles Colinet"
 description: "Gilles Colinet, University of Liège, Belgium. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 290 by activity, 39 by citations). 476 publications, h-index 33, 3,472 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/gilles-colinet-a5015112/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Biochar 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Divergent pathways of straw versus biochar integration with manure to enhance SOC sequestration in coastal saline soils](https://openalex.org/W7221056955)<br><small>with Xiaolong Bai, Haoruo Li, Hongyuan Zhang, Jie Zhou, Jing Wang and 5 more</small> | Biochar | 0 |
+| 2026 | [Divergent pathways of straw versus biochar integration with manure to enhance SOC sequestration in coastal saline soils](https://doi.org/10.1007/s42773-026-00656-2)<br><small>with Xiaolong Bai, Haoruo Li, Hongyuan Zhang, Jie Zhou, Jing Wang and 5 more</small> | Biochar | 0 |
 | 2021 | [Effects of biochar application on crop productivity, soil carbon sequestration, and global warming potential controlled by biochar C:N ratio and soil pH: A global meta-analysis](https://doi.org/10.1016/j.still.2021.105125)<br><small>Soil and Tillage Research · with Hu Xu, Andong Cai, Dong Wu, Guopeng Liang, Jing Xiao, Minggang Xu and 1 more</small> | Biochar | 263 |
 
 ---

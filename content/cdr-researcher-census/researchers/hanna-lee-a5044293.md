@@ -1,7 +1,7 @@
 ---
 title: "Hanna Lee"
 description: "Hanna Lee, Norwegian University of Science and Technology, Norway. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 69 by activity, 124 by citations; Europe rank 47 by activity, 81 by citations). 145 publications, h-index 35, 7,336 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/hanna-lee-a5044293/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,17 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 7. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: CDR in general 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Assessing Earth system responses in mitigation scenarios with activity-driven simulation of carbon dioxide removal](https://openalex.org/W7214319721)<br><small>with [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), Daniele Peano, [Helene Muri](/cdr-researcher-census/researchers/helene-muri-a5010735/), [Julia Pongratz](/cdr-researcher-census/researchers/julia-pongratz-a5054849/), Lars Nieradzik, [Leon Merfort](/cdr-researcher-census/researchers/leon-merfort-a5010129/) and 11 more</small> | CDR in general | 3 |
-| 2026 | [Assessing Earth system responses in deep mitigation scenarios with activity-driven simulation of carbon dioxide removal](https://doi.org/10.5194/egusphere-2026-833)<br><small>with [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), Trond Iversen, Daniele Peano, [Helene Muri](/cdr-researcher-census/researchers/helene-muri-a5010735/), [Julia Pongratz](/cdr-researcher-census/researchers/julia-pongratz-a5054849/), Lars Nieradzik and 13 more</small> | CDR in general | 0 |
+| 2026 | [Assessing Earth system responses in mitigation scenarios with activity-driven simulation of carbon dioxide removal](https://doi.org/10.5194/esd-17-1341-2026)<br><small>with [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), Daniele Peano, [Helene Muri](/cdr-researcher-census/researchers/helene-muri-a5010735/), [Julia Pongratz](/cdr-researcher-census/researchers/julia-pongratz-a5054849/), Lars Nieradzik, [Leon Merfort](/cdr-researcher-census/researchers/leon-merfort-a5010129/) and 11 more</small> | CDR in general | 3 |
 | 2025 | [Continued permafrost ecosystem carbon loss under net-zero and negative emissions](https://doi.org/10.1126/sciadv.adn8819)<br><small>Science Advances · with So‐Won Park, Jin-Hyuk Mun, [Jongsoo Shin](/cdr-researcher-census/researchers/jongsoo-shin-a5079999/), Jung Soo Mun, [Norman Julius Steinert](/cdr-researcher-census/researchers/norman-julius-steinert-a5029222/), [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/) and 1 more</small> | CDR in general | 28 |
 | 2024 | [Carbon cycle feedbacks in an idealized simulation and a scenario simulation of negative emissions in CMIP6 Earth system models](https://doi.org/10.5194/bg-21-411-2024)<br><small>Biogeosciences · with Ali Asaadi, [Jerry Tjiputra](/cdr-researcher-census/researchers/jerry-tjiputra-a5063959/), [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), [Roland Séférian](/cdr-researcher-census/researchers/roland-seferian-a5019912/), Spencer Liddicoat, Tomohiro Hajima and 3 more</small> | CDR in general | 38 |
-| 2023 | [Carbon cycle feedbacks in an idealized and a scenario simulation of negative emissions in CMIP6 Earth system models](https://doi.org/10.5194/egusphere-2023-1127)<br><small>preprint · with Ali Asaadi, [Jerry Tjiputra](/cdr-researcher-census/researchers/jerry-tjiputra-a5063959/), [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), [Roland Séférian](/cdr-researcher-census/researchers/roland-seferian-a5019912/), Spencer Liddicoat, Tomohiro Hajima and 3 more</small> | CDR in general | 2 |
 | 2022 | [Emit now, mitigate later? Earth system reversibility under overshoots of different magnitudes and durations](https://doi.org/10.5194/esd-13-1641-2022)<br><small>Earth System Dynamics · with [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), Ali Asaadi, [Norman Julius Steinert](/cdr-researcher-census/researchers/norman-julius-steinert-a5029222/)</small> | CDR in general | 75 |
-| 2022 | [Emit now, mitigate later? Earth system reversibility under overshoots of different magnitude and duration](https://doi.org/10.5194/esd-2022-39)<br><small>preprint · with [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), Ali Asaadi, [Norman Julius Steinert](/cdr-researcher-census/researchers/norman-julius-steinert-a5029222/)</small> | CDR in general | 1 |
 
 ---
 

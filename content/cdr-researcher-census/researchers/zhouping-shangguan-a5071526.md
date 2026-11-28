@@ -1,7 +1,7 @@
 ---
 title: "Zhouping Shangguan"
 description: "Zhouping Shangguan, 中国科学院水利部水土保持研究所, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 72 by activity, 1057 by citations). 414 publications, h-index 78, 19,570 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/zhouping-shangguan-a5071526/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,14 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Biochar 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Microbial regulation mechanisms of soil organic carbon sequestration by biochar application](https://doi.org/10.1007/s42773-026-00575-2)<br><small>Biochar · with Gehao Zhang, Jianzhao Wu, Lei Deng, Xining Zhao, Yang Liao</small> | Biochar | 11 |
-| 2026 | [Microbial-mediated soil organic carbon sequestration under biochar application in Chinese agricultural soils](https://openalex.org/W7164546056)<br><small>with Gehao Zhang, Jianzhao Wu, Kangyu Wang, Yan Fang, Yang Liao, Yufei Zhang and 1 more</small> | Biochar | 0 |
-| 2026 | [Field Aging of Biochar Drives SOC Accumulation by Promoting Photosynthetic Carbon Input and Shifting Soil Microbial Communities](https://openalex.org/W7237034359)<br><small>with Weiming Yan, Jiwei Li, Ke Cui, Lei Deng, Yangquanwei Zhong</small> | Biochar | 0 |
-| 2023 | [Global patterns and controls of soil greenhouse gas fluxes and crop yield under biochar application](https://openalex.org/W4386294787)<br><small>with Hongze Ma, Jin Liu, Jingyi Yang, Weiguang Chen, Weiming Yan, Xi Chen and 2 more</small> | Biochar | 19 |
+| 2026 | [Microbial-mediated soil organic carbon sequestration under biochar application in Chinese agricultural soils](https://doi.org/10.1007/s44246-026-00290-4)<br><small>with Gehao Zhang, Jianzhao Wu, Kangyu Wang, Yan Fang, Yang Liao, Yufei Zhang and 1 more</small> | Biochar | 0 |
+| 2026 | [Field Aging of Biochar Drives SOC Accumulation by Promoting Photosynthetic Carbon Input and Shifting Soil Microbial Communities](https://doi.org/10.1021/acs.est.6c11100)<br><small>with Weiming Yan, Jiwei Li, Ke Cui, Lei Deng, Yangquanwei Zhong</small> | Biochar | 0 |
+| 2023 | [Global patterns and controls of soil greenhouse gas fluxes and crop yield under biochar application](https://doi.org/10.1002/ldr.4868)<br><small>with Hongze Ma, Jin Liu, Jingyi Yang, Weiguang Chen, Weiming Yan, Xi Chen and 2 more</small> | Biochar | 19 |
 | 2023 | [Antagonistic and synergistic interactions dominate GHGs fluxes, soil properties and yield responses to biochar and N addition](https://doi.org/10.3389/fenvs.2023.1123897)<br><small>Frontiers in Environmental Science · with Xiaoyu Jia, Hongze Ma, Weiming Yan</small> | Biochar | 13 |
 | 2021 | [Applying biochar under topsoil facilitates soil carbon sequestration: A case study in a dryland agricultural system on the Loess Plateau](https://doi.org/10.1016/j.geoderma.2021.115186)<br><small>Geoderma · with Shuailin Li, Changrui Zhou, Qiang Ma, Wantai Yu</small> | Biochar | 22 |
 

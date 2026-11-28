@@ -1,7 +1,7 @@
 ---
 title: "Juanita von Rothkirch"
 description: "Juanita von Rothkirch, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 74 by activity, 661 by citations; Europe rank 49 by activity, 310 by citations). 7 publications, h-index 5, 66 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/juanita-von-rothkirch-a5030232/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,14 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 5. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: CDR in general 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Beyond ‘doing both’—framing carbon removal carefully](https://doi.org/10.3389/fclim.2026.1744296)<br><small>Frontiers in Climate · with [Nils Markusson](/cdr-researcher-census/researchers/nils-markusson-a5004419/), [Kate Dooley](/cdr-researcher-census/researchers/kate-dooley-a5035650/)</small> | CDR in general | 5 |
-| 2026 | [Beyond ‘doing both’ : framing carbon removal carefully](https://openalex.org/W7119559846)<br><small>Lancaster EPrints (Lancaster University) · with [Nils Markusson](/cdr-researcher-census/researchers/nils-markusson-a5004419/), Olaf Corry, [Kate Dooley](/cdr-researcher-census/researchers/kate-dooley-a5035650/)</small> | CDR in general | 0 |
-| 2026 | [Beyond 'doing both'-framing carbon removal carefully](http://hdl.handle.net/20.500.11850/796196)<br><small>Repository for Publications and Research Data (ETH Zurich) · with [Nils Markusson](/cdr-researcher-census/researchers/nils-markusson-a5004419/), [Kate Dooley](/cdr-researcher-census/researchers/kate-dooley-a5035650/)</small> | CDR in general | 0 |
-| 2026 | [Anchoring overshoot in reality](https://openalex.org/W7203742177)<br><small>with K. Weber, Cyril Brunner, [Reto Knutti](/cdr-researcher-census/researchers/reto-knutti-a5063323/)</small> | CDR in general | 0 |
+| 2026 | [Anchoring overshoot in reality](https://doi.org/10.1088/1748-9326/ae9bd8)<br><small>with K. Weber, Cyril Brunner, [Reto Knutti](/cdr-researcher-census/researchers/reto-knutti-a5063323/)</small> | CDR in general | 0 |
 | 2024 | [Carbon dioxide removal: A source of ambition or of delays? Examining expectations for CDR in Swiss climate policy](https://doi.org/10.1016/j.envsci.2023.103659)<br><small>Environmental Science & Policy · with Olivier Ejderyan, Michael Stauffacher</small> | CDR in general | 22 |
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Negar Vakilifard"
 description: "Negar Vakilifard, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 1597 by activity, 74 by citations). 26 publications, h-index 7, 708 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/negar-vakilifard-a5006193/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 2, CDR in general 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Enhanced Weathering 2, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2022 | [Substantial carbon drawdown potential from enhanced rock weathering in the United Kingdom](https://doi.org/10.1038/s41561-022-00925-2)<br><small>Nature Geoscience · with [Euripides P. Kantzas](/cdr-researcher-census/researchers/euripides-p-kantzas-a5051479/), [Amy L. Lewis](/cdr-researcher-census/researchers/amy-l-lewis-a5050000/), [Hector Pollitt](/cdr-researcher-census/researchers/hector-pollitt-a5034117/), Jean-Francois Mecure, [Jean-François Mercure](/cdr-researcher-census/researchers/jean-francois-mercure-a5082655/), [Lyla L. Taylor](/cdr-researcher-census/researchers/lyla-l-taylor-a5001741/) and 11 more</small> | Enhanced Weathering | 194 |
-| 2022 | [Impact of negative and positive CO 2 emissions on global warming metrics using an ensemble of Earth system model simulations](https://openalex.org/W4296117266)<br><small>with [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), Katherine Turner, [Neil R. Edwards](/cdr-researcher-census/researchers/neil-r-edwards-a5032958/), [Philip B. Holden](/cdr-researcher-census/researchers/philip-b-holden-a5000461/), Richard G. Williams</small> | CDR in general | 22 |
+| 2022 | [Impact of negative and positive CO 2 emissions on global warming metrics using an ensemble of Earth system model simulations](https://doi.org/10.5194/bg-19-4249-2022)<br><small>with [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), Katherine Turner, [Neil R. Edwards](/cdr-researcher-census/researchers/neil-r-edwards-a5032958/), [Philip B. Holden](/cdr-researcher-census/researchers/philip-b-holden-a5000461/), Richard G. Williams</small> | CDR in general | 22 |
 | 2021 | [The role of enhanced rock weathering deployment with agriculture in limiting future warming and protecting coral reefs](https://doi.org/10.1088/1748-9326/ac1818)<br><small>Environmental Research Letters · with [Euripides P. Kantzas](/cdr-researcher-census/researchers/euripides-p-kantzas-a5051479/), [Neil R. Edwards](/cdr-researcher-census/researchers/neil-r-edwards-a5032958/), [Philip B. Holden](/cdr-researcher-census/researchers/philip-b-holden-a5000461/), [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/)</small> | Enhanced Weathering | 34 |
 
 ---

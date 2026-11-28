@@ -1,7 +1,7 @@
 ---
 title: "Peter Wade"
 description: "Peter Wade, University of Manchester, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 144 by activity, 77 by citations). 345 publications, h-index 41, 6,832 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/peter-wade-a5048347/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -44,14 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 5. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Enhanced Weathering 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [A Novel Soil Porewater Extraction Technique for Enhanced Rock Weathering Products: SATuration - Centrifugation](https://openalex.org/W7140332432)<br><small>with [Kirstine Skov](/cdr-researcher-census/researchers/kirstine-skov-a5042164/), [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), Amy Frew, [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), Anežka Borčinová Radková, Callum Mitchell and 24 more</small> | Enhanced Weathering | 0 |
-| 2026 | [A novel soil porewater extraction technique for enhanced rock weathering products: SATuration–Centrifugation](https://openalex.org/W7142993039)<br><small>with [Kirstine Skov](/cdr-researcher-census/researchers/kirstine-skov-a5042164/), [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), Amy Frew, [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), Anežka Borčinová Radková, Callum Mitchell and 24 more</small> | Enhanced Weathering | 0 |
+| 2026 | [A novel soil porewater extraction technique for enhanced rock weathering products: SATuration–Centrifugation](https://doi.org/10.1017/cat.2026.10011)<br><small>with [Kirstine Skov](/cdr-researcher-census/researchers/kirstine-skov-a5042164/), [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), Amy Frew, [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), Anežka Borčinová Radková, Callum Mitchell and 24 more</small> | Enhanced Weathering | 0 |
 | 2025 | [Quantifying potential carbon dioxide removal via enhanced weathering using porewater from a field trial in Scotland](https://doi.org/10.3389/fclim.2025.1606574)<br><small>Frontiers in Climate · with [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), Amy Frew, Anežka Borčinová Radková, C. Ainsworth Mitchell, Chieh‐Jhen Chen and 20 more</small> | Enhanced Weathering | 6 |
-| 2024 | [Initial agronomic benefits of enhanced weathering using basalt: A study of spring oat in a temperate climate](https://openalex.org/W7221776519)<br><small>with [Kirstine Skov](/cdr-researcher-census/researchers/kirstine-skov-a5042164/), [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), [David A.C. Manning](/cdr-researcher-census/researchers/david-ac-manning-a5016005/), David George, Ifeoma Edeh, Jez Wardman and 10 more</small> | Enhanced Weathering | 0 |
 | 2021 | [Effects of mineralogy, chemistry and physical properties of basalts on carbon capture potential and plant-nutrient element release via enhanced weathering](https://doi.org/10.1016/j.apgeochem.2021.105023)<br><small>Applied Geochemistry · with [Amy L. Lewis](/cdr-researcher-census/researchers/amy-l-lewis-a5050000/), [Binoy Sarkar](/cdr-researcher-census/researchers/binoy-sarkar-a5083577/), [Evan H. DeLucia](/cdr-researcher-census/researchers/evan-h-delucia-a5044416/), [I. B. Kantola](/cdr-researcher-census/researchers/i-b-kantola-a5084112/), [Jonathan R. Leake](/cdr-researcher-census/researchers/jonathan-r-leake-a5082439/), [Kalu Davies](/cdr-researcher-census/researchers/kalu-davies-a5004833/) and 10 more</small> | Enhanced Weathering | 219 |
 
 ---

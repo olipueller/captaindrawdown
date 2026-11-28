@@ -1,7 +1,7 @@
 ---
 title: "Ralf Peters"
 description: "Ralf Peters, Forschungszentrum Jülich, Germany. CDR Researcher Census top lists (2026-12): DAC (Europe rank 50 by activity, 574 by citations). 263 publications, h-index 36, 4,452 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/ralf-peters-a5047193/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,15 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 5. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: DAC 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Weather-dependent direct air capture process modeling for techno-economic assessments](https://doi.org/10.1016/j.enconman.2025.121003)<br><small>Energy Conversion and Management · with [Aaron Jajjawi](/cdr-researcher-census/researchers/aaron-jajjawi-a5160284/), [Detlef Stolten](/cdr-researcher-census/researchers/detlef-stolten-a5004526/), [Freia Harzendorf](/cdr-researcher-census/researchers/freia-harzendorf-a5028836/), [Henrik Wenzel](/cdr-researcher-census/researchers/henrik-wenzel-a5102746/), [Jann Michael Weinand](/cdr-researcher-census/researchers/jann-michael-weinand-a5064139/)</small> | DAC | 13 |
-| 2026 | [Weather-dependent direct air capture process modeling for techno-economic assessments](https://doi.org/10.18154/rwth-2026-01002)<br><small>RWTH Publications (RWTH Aachen) · with [Aaron Jajjawi](/cdr-researcher-census/researchers/aaron-jajjawi-a5160284/), [Detlef Stolten](/cdr-researcher-census/researchers/detlef-stolten-a5004526/), [Freia Harzendorf](/cdr-researcher-census/researchers/freia-harzendorf-a5028836/), [Henrik Wenzel](/cdr-researcher-census/researchers/henrik-wenzel-a5102746/), [Jann Michael Weinand](/cdr-researcher-census/researchers/jann-michael-weinand-a5064139/)</small> | DAC | 1 |
-| 2026 | [Weather-dependent direct air capture process modeling for techno-economic assessments](https://doi.org/10.34734/fzj-2026-00435)<br><small>JuSER Publikationsportal · with [Aaron Jajjawi](/cdr-researcher-census/researchers/aaron-jajjawi-a5160284/), [Detlef Stolten](/cdr-researcher-census/researchers/detlef-stolten-a5004526/), [Freia Harzendorf](/cdr-researcher-census/researchers/freia-harzendorf-a5028836/), [Henrik Wenzel](/cdr-researcher-census/researchers/henrik-wenzel-a5102746/), [Jann Michael Weinand](/cdr-researcher-census/researchers/jann-michael-weinand-a5064139/)</small> | DAC | 0 |
-| 2026 | [Process-level uncertainties challenge system-level direct air capture assessments](https://openalex.org/W7225061719)<br><small>preprint · with [Henrik Wenzel](/cdr-researcher-census/researchers/henrik-wenzel-a5102746/), [Aaron Jajjawi](/cdr-researcher-census/researchers/aaron-jajjawi-a5160284/), Carsten Wedler, Christoph Winkler, [Daniel Rezo](/cdr-researcher-census/researchers/daniel-rezo-a5093964/), [Jochen Linßen](/cdr-researcher-census/researchers/jochen-linen-a5055909/) and 14 more</small> | DAC | 0 |
-| 2025 | [Exploring Weather Impacts on Direct Air Capture Through Process and Techno-Economic Modeling](https://doi.org/10.2139/ssrn.5230783)<br><small>SSRN Electronic Journal (preprint) · with [Aaron Jajjawi](/cdr-researcher-census/researchers/aaron-jajjawi-a5160284/), [Detlef Stolten](/cdr-researcher-census/researchers/detlef-stolten-a5004526/), [Freia Harzendorf](/cdr-researcher-census/researchers/freia-harzendorf-a5028836/), [Jann Michael Weinand](/cdr-researcher-census/researchers/jann-michael-weinand-a5064139/), Wei He</small> | DAC | 1 |
+| 2026 | [Process-level uncertainties challenge system-level direct air capture assessments](https://doi.org/10.21203/rs.3.rs-11387567/v1)<br><small>preprint · with [Henrik Wenzel](/cdr-researcher-census/researchers/henrik-wenzel-a5102746/), [Aaron Jajjawi](/cdr-researcher-census/researchers/aaron-jajjawi-a5160284/), Carsten Wedler, Christoph Winkler, [Daniel Rezo](/cdr-researcher-census/researchers/daniel-rezo-a5093964/), [Jochen Linßen](/cdr-researcher-census/researchers/jochen-linen-a5055909/) and 14 more</small> | DAC | 0 |
 
 ---
 

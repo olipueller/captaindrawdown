@@ -1,7 +1,7 @@
 ---
 title: "Sunkyu Park"
 description: "Sunkyu Park, North Carolina State University, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 42 by activity, 797 by citations). 214 publications, h-index 52, 12,091 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/sunkyu-park-a5023893/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 4, Mineralization 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: BECCS 4, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Quantifying atmospheric carbon removal at pulp and paper mills: a life cycle assessment across system boundaries](https://doi.org/10.1007/s43979-025-00156-5)<br><small>Carbon Neutrality · with Edgar Carrejo, [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/), Dianne Sanchez, [Kai Lan](/cdr-researcher-census/researchers/kai-lan-a5077259/), Rhonald Ortega, [William Joe Sagues](/cdr-researcher-census/researchers/william-joe-sagues-a5008564/)</small> | BECCS | 6 |
-| 2026 | [Integrating Carbon Capture, Utilization, & Sequestration into Chemical Pulp Mills](https://openalex.org/W7204075608)<br><small>with USDOE Office of Critical Minerals and Energy Innovation (CMEI), Office of Innovation, Affordability, and Consumer Choice (IACC). Industrial Technologies Office (ITO), Energy Efficiency Office. Industrial Efficiency & Decarbonization Office (IEDO) USDOE Office of Energy Efficiency and Renewable Energy (EERE), Fanxing Li, Rachel L. Cook, USDOE Office of Energy Efficiency and Renewable Energy (EERE), [William Joe Sagues](/cdr-researcher-census/researchers/william-joe-sagues-a5008564/) and 1 more</small> | BECCS; Mineralization | 0 |
+| 2026 | [Integrating Carbon Capture, Utilization, & Sequestration into Chemical Pulp Mills](https://doi.org/10.2172/3484504)<br><small>with USDOE Office of Critical Minerals and Energy Innovation (CMEI), Office of Innovation, Affordability, and Consumer Choice (IACC). Industrial Technologies Office (ITO), Energy Efficiency Office. Industrial Efficiency & Decarbonization Office (IEDO) USDOE Office of Energy Efficiency and Renewable Energy (EERE), Fanxing Li, Rachel L. Cook, USDOE Office of Energy Efficiency and Renewable Energy (EERE), [William Joe Sagues](/cdr-researcher-census/researchers/william-joe-sagues-a5008564/) and 1 more</small> | BECCS; Mineralization | 0 |
 | 2025 | [Environmental Life Cycle Assessment and Techno-Economic Analysis of Textile Waste Valorization via Modular Bioenergy with Carbon Capture, Utilization, and Storage](https://doi.org/10.1007/s12155-025-10909-w)<br><small>BioEnergy Research · with Jonathan Morizet-Davis, Jesse Daystar, June Khongpatimakorn, [Kai Lan](/cdr-researcher-census/researchers/kai-lan-a5077259/), [William Joe Sagues](/cdr-researcher-census/researchers/william-joe-sagues-a5008564/), Yaojing Qiu and 1 more</small> | BECCS | 11 |
 | 2025 | [Biogenic carbon capture at pulp mills via sodium spiking and oxy-fuel calcination](https://doi.org/10.1016/j.ijggc.2025.104409)<br><small>International journal of greenhouse gas control · with Edgar Carrejo, Hasan Jameel, [William Joe Sagues](/cdr-researcher-census/researchers/william-joe-sagues-a5008564/)</small> | BECCS | 5 |
 

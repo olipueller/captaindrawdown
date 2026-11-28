@@ -1,7 +1,7 @@
 ---
 title: "Benedict Probst"
 description: "Benedict Probst, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 47 by activity, 118 by citations; Europe rank 35 by activity, 79 by citations). 64 publications, h-index 19, 1,254 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/benedict-probst-a5091139/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,17 +44,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 7. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: CDR in general 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://openalex.org/W7153562439)<br><small>with Sarah Singleton, Abby Lunstrum, [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/), [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/), [Gregory F. Nemet](/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/) and 15 more</small> | CDR in general | 26 |
-| 2026 | [Chapter 4: Voluntary demand for CDR, The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://openalex.org/W7153545592)<br><small>with [Injy Johnstone](/cdr-researcher-census/researchers/injy-johnstone-a5035898/), Sarah Singleton</small> | CDR in general | 3 |
-| 2026 | [Chapter 4: Voluntary demand for CDR, The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://openalex.org/W7166410517)<br><small>with [Injy Johnstone](/cdr-researcher-census/researchers/injy-johnstone-a5035898/)</small> | CDR in general | 0 |
+| 2026 | [The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://doi.org/10.17605/osf.io/zrd65)<br><small>with Sarah Singleton, Abby Lunstrum, [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/), [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/), [Gregory F. Nemet](/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/) and 15 more</small> | CDR in general | 26 |
+| 2026 | [Chapter 4: Voluntary demand for CDR, The State of Carbon Dioxide Removal - 3rd Edition (2026)](https://doi.org/10.17605/osf.io/pqfwz)<br><small>with [Injy Johnstone](/cdr-researcher-census/researchers/injy-johnstone-a5035898/), Sarah Singleton</small> | CDR in general | 3 |
 | 2026 | [Fixing carbon credits requires a new financing model](https://openalex.org/W7167733885)<br><small>with Florian Manuel Egli</small> | CDR in general | 0 |
 | 2025 | [Scientific literature on carbon dioxide removal revealed as much larger through AI-enhanced systematic mapping](https://doi.org/10.1038/s41467-025-61485-8)<br><small>Nature Communications · with [Sarah Lück](/cdr-researcher-census/researchers/sarah-luck-a5041797/), [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), [Daniela Thrän](/cdr-researcher-census/researchers/daniela-thran-a5012569/), David Keller, [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/) and 20 more</small> | CDR in general | 42 |
 | 2024 | [The State of Carbon Dioxide Removal 2024 - A Global, Independent Scientific Assessment of Carbon Dioxide Removal - 2nd Edition](https://openalex.org/W7162905165)<br><small>with S. Smith, B. Probst, E. Cox, [Felix Schenuit](/cdr-researcher-census/researchers/felix-schenuit-a5054371/), [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/), H. Buck and 13 more</small> | CDR in general | 73 |
-| 2024 | [Scientific literature on carbon dioxide removal much larger than previously suggested: insights from an AI-enhanced systematic map](https://doi.org/10.21203/rs.3.rs-4109712/v1)<br><small>Research Square (Research Square) (preprint) · with [Sarah Lück](/cdr-researcher-census/researchers/sarah-luck-a5041797/), [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), [Daniela Thrän](/cdr-researcher-census/researchers/daniela-thran-a5012569/), [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/) and 18 more</small> | CDR in general | 7 |
 
 ---
 

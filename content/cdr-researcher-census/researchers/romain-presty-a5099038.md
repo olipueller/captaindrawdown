@@ -1,7 +1,7 @@
 ---
 title: "Romain Presty"
 description: "Romain Presty, IFP Énergies nouvelles, France. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 60 by activity, 797 by citations; Europe rank 42 by activity, 365 by citations). 11 publications, h-index 2, 14 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/romain-presty-a5099038/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,12 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 7, BECCS 2, DAC 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: CDR in general 7, BECCS 1, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Modeling large-scale carbon dioxide removal deployment : from research to market](https://openalex.org/W7214202992) | CDR in general | 0 |
-| 2026 | [Modélisation du déploiement à grande échelle de l'élimination du dioxyde de carbone : de la recherche au marché](https://openalex.org/W7214566542) | BECCS; DAC | 0 |
+| 2026 | [Modeling large-scale carbon dioxide removal deployment : from research to market](https://doi.org/10.70675/cf59d697z398dz4222zbadfz7e46f58b9925) | CDR in general | 0 |
 | 2025 | [Market Mechanisms for Carbon Dioxide Removals: An Overview](https://doi.org/10.1007/s40518-025-00277-6)<br><small>Current Sustainable/Renewable Energy Reports · with Flore Verbist, Coline Seralta, Emma Jagu Schippers, [Injy Johnstone](/cdr-researcher-census/researchers/injy-johnstone-a5035898/), Antigoni Theocharidou</small> | CDR in general | 5 |
 | 2025 | [Global Collaboration in Carbon Dioxide Removal: Navigating a Fragmented Landscape](https://doi.org/10.1007/s40518-025-00280-x)<br><small>Current Sustainable/Renewable Energy Reports · with [Olivier Massol](/cdr-researcher-census/researchers/olivier-massol-a5063901/), Pascal da Costa</small> | CDR in general | 2 |
 | 2025 | [Optimal Deployment of Engineered Carbon Dioxide Removal (BECCS & DACCS) in the North Sea Region](https://hal.science/hal-05328607)<br><small>SPIRE - Sciences Po Institutional REpository (preprint)</small> | BECCS; DAC | 0 |

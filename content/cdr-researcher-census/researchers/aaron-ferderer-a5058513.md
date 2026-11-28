@@ -1,7 +1,7 @@
 ---
 title: "Aaron Ferderer"
 description: "Aaron Ferderer, Institute for Marine and Antarctic Studies. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 214 by activity, 25 by citations). 19 publications, h-index 7, 383 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/aaron-ferderer-a5058513/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -43,7 +43,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Ocean CDR 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -52,7 +52,6 @@ robots: "index, follow"
 | 2024 | [Technical note: Ocean Alkalinity Enhancement Pelagic Impact Intercomparison Project (OAEPIIP)](https://doi.org/10.5194/bg-21-3665-2024)<br><small>Biogeosciences · with [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/), Julie LaRoche, [Kai G. Schulz](/cdr-researcher-census/researchers/kai-g-schulz-a5091734/)</small> | Ocean CDR | 23 |
 | 2022 | [Assessing the influence of ocean alkalinity enhancement on a coastal phytoplankton community](https://doi.org/10.5194/bg-19-5375-2022)<br><small>Biogeosciences · with Fraser Kennedy, [Kai G. Schulz](/cdr-researcher-census/researchers/kai-g-schulz-a5091734/), [﻿Zanna Chase](/cdr-researcher-census/researchers/zanna-chase-a5008038/), [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/)</small> | Ocean CDR | 185 |
 | 2022 | [Investigating the effect of nickel concentration on phytoplankton growth to assess potential side-effects of ocean alkalinity enhancement](https://doi.org/10.5194/bg-19-3683-2022)<br><small>Biogeosciences · with Jiaying Guo, Anusuya Willis, [Robert F. Strzepek](/cdr-researcher-census/researchers/robert-f-strzepek-a5087477/), [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/)</small> | Ocean CDR | 76 |
-| 2022 | [Investigating the effect of nickel concentration on phytoplankton growth to inform the assessment of ocean alkalinity enhancement](https://doi.org/10.5194/bg-2021-312)<br><small>preprint · with Jiaying Guo, Anusuya Willis, [Robert F. Strzepek](/cdr-researcher-census/researchers/robert-f-strzepek-a5087477/), [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/)</small> | Ocean CDR | 4 |
 
 ---
 

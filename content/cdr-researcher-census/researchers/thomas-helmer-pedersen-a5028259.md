@@ -1,7 +1,7 @@
 ---
 title: "Thomas Helmer Pedersen"
 description: "Thomas Helmer Pedersen, Aalborg University, Denmark. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 77 by activity, 677 by citations; Europe rank 24 by activity, 201 by citations). 135 publications, h-index 32, 3,503 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/thomas-helmer-pedersen-a5028259/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,13 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-12 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 9, BECCS 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+12 CDR-relevant works since 2021, by pathway: DAC 9, BECCS 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Techno-economic assessment of direct air capture using curtailed wind power as a niche application: A prospective outlook](https://doi.org/10.1016/j.enconman.2026.121285)<br><small>Energy Conversion and Management · with A. Pujol, Albert Pujol</small> | DAC | 4 |
-| 2026 | [Solving the Water Loss Challenge in Potassium Hydroxide-Based Liquid Direct Air Capture Systems by Tolerating Concentration Fluctuations](https://openalex.org/W7164821191)<br><small>with Maria Maigaard Paulsen</small> | DAC | 1 |
-| 2026 | [Experimental validation and modeling analysis of an absorption-assisted hollow fiber membrane contactor for direct air capture](https://openalex.org/W7212211849)<br><small>with Sebastian Bruhn Petersen, Reinhard Wimmer, Sulafa Abdalmageed Saadaldeen Mohammed</small> | DAC | 0 |
+| 2026 | [Solving the Water Loss Challenge in Potassium Hydroxide-Based Liquid Direct Air Capture Systems by Tolerating Concentration Fluctuations](https://doi.org/10.1021/acssusresmgt.5c00693)<br><small>with Maria Maigaard Paulsen</small> | DAC | 1 |
+| 2026 | [Experimental validation and modeling analysis of an absorption-assisted hollow fiber membrane contactor for direct air capture](https://doi.org/10.1016/j.seppur.2026.140067)<br><small>with Sebastian Bruhn Petersen, Reinhard Wimmer, Sulafa Abdalmageed Saadaldeen Mohammed</small> | DAC | 0 |
 | 2025 | [Techno-economic analysis of two novel direct air capture-to-urea concepts based on process intensification](https://doi.org/10.1016/j.jclepro.2025.144932)<br><small>Journal of Cleaner Production · with A. Pujol, Mads Heuckendorff</small> | DAC | 16 |
 | 2025 | [Is solid calcium looping a scalable technology for mega-ton carbon dioxide removal?](https://doi.org/10.1016/j.jcou.2025.103255)<br><small>Journal of CO2 Utilization · with Maria Maigaard Paulsen, F.J. Tilsted, Steffen G. Nielsen</small> | DAC | 8 |
 | 2025 | [Prospective life cycle and techno-economic analysis of direct air capture-to-urea production under CBAM](https://doi.org/10.1016/j.jclepro.2025.146984)<br><small>Journal of Cleaner Production · with A. Pujol, Mads Heuckendorff, [Mijndert van der Spek](/cdr-researcher-census/researchers/mijndert-van-der-spek-a5062642/)</small> | DAC | 8 |

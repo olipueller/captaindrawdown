@@ -1,7 +1,7 @@
 ---
 title: "Johannes Bednar"
 description: "Johannes Bednar, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 76 by activity, 69 by citations; Europe rank 51 by activity, 47 by citations). 23 publications, h-index 4, 448 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/johannes-bednar-a5005030/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,14 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: CDR in general 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Stabilizing time-lagged climate impacts requires net-negative emissions for centuries](https://openalex.org/W7118338229)<br><small>with [Artem Baklanov](/cdr-researcher-census/researchers/artem-baklanov-a5010965/), [Jim W. Hall](/cdr-researcher-census/researchers/jim-w-hall-a5071289/), Justin Macinante, [Michael Obersteiner](/cdr-researcher-census/researchers/michael-obersteiner-a5025780/), [Thomas Gasser](/cdr-researcher-census/researchers/thomas-gasser-a5062044/)</small> | CDR in general | 4 |
-| 2026 | [Creating a Framework for Climate System Integrity in the Light of the ICJ Advisory Opinion](https://openalex.org/W7167893988)<br><small>with [Michael Obersteiner](/cdr-researcher-census/researchers/michael-obersteiner-a5025780/)</small> | CDR in general | 0 |
+| 2026 | [Stabilizing time-lagged climate impacts requires net-negative emissions for centuries](https://doi.org/10.1088/1748-9326/ae34ca)<br><small>with [Artem Baklanov](/cdr-researcher-census/researchers/artem-baklanov-a5010965/), [Jim W. Hall](/cdr-researcher-census/researchers/jim-w-hall-a5071289/), Justin Macinante, [Michael Obersteiner](/cdr-researcher-census/researchers/michael-obersteiner-a5025780/), [Thomas Gasser](/cdr-researcher-census/researchers/thomas-gasser-a5062044/)</small> | CDR in general | 4 |
+| 2026 | [Creating a Framework for Climate System Integrity in the Light of the ICJ Advisory Opinion](https://doi.org/10.1080/00139157.2026.2661397)<br><small>with [Michael Obersteiner](/cdr-researcher-census/researchers/michael-obersteiner-a5025780/)</small> | CDR in general | 0 |
 | 2026 | [Perspectives on Switzerland's net-negative target after 2050](https://openalex.org/W7168059200)<br><small>with A. Baklanov, A. Reisinger, [Oliver Geden](/cdr-researcher-census/researchers/oliver-geden-a5016996/)</small> | CDR in general | 0 |
-| 2025 | [The carbon removal obligation: beyond emissions trading to a negative carbon economy](https://openalex.org/W7164945859) | CDR in general | 0 |
+| 2025 | [The carbon removal obligation: beyond emissions trading to a negative carbon economy](https://doi.org/10.5287/ora-xmqnvg47j) | CDR in general | 0 |
 | 2023 | [Beyond emissions trading to a negative carbon economy: a proposed carbon removal obligation and its implementation](https://doi.org/10.1080/14693062.2023.2276858)<br><small>Climate Policy · with [Artem Baklanov](/cdr-researcher-census/researchers/artem-baklanov-a5010965/), [Fabian Wagner](/cdr-researcher-census/researchers/fabian-wagner-a5009773/), [Jim W. Hall](/cdr-researcher-census/researchers/jim-w-hall-a5071289/), Justin Macinante, Navraj Singh Ghaleigh, [Michael Obersteiner](/cdr-researcher-census/researchers/michael-obersteiner-a5025780/)</small> | CDR in general | 27 |
 | 2021 | [Operationalizing the net-negative carbon economy](https://doi.org/10.1038/s41586-021-03723-9)<br><small>Nature · with [Artem Baklanov](/cdr-researcher-census/researchers/artem-baklanov-a5010965/), [Fabian Wagner](/cdr-researcher-census/researchers/fabian-wagner-a5009773/), [Marcus J. Thomson](/cdr-researcher-census/researchers/marcus-j-thomson-a5014030/), [Michael Obersteiner](/cdr-researcher-census/researchers/michael-obersteiner-a5025780/), [Myles Allen](/cdr-researcher-census/researchers/myles-allen-a5090929/), [Oliver Geden](/cdr-researcher-census/researchers/oliver-geden-a5016996/) and 1 more</small> | CDR in general | 202 |
 

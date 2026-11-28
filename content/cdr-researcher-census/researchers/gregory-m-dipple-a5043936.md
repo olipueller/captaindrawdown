@@ -1,7 +1,7 @@
 ---
 title: "Gregory M. Dipple"
 description: "Gregory M. Dipple, University of British Columbia, Canada. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 261 by activity, 82 by citations). 208 publications, h-index 51, 8,947 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/gregory-m-dipple-a5043936/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Mineralization 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2022 | [Rate and capacity of cation release from ultramafic mine tailings for carbon capture and storage](https://openalex.org/W4220978912)<br><small>with Xueya Lu, [Connor Turvey](/cdr-researcher-census/researchers/connor-turvey-a5011973/), Kate Carroll</small> | Mineralization | 63 |
+| 2022 | [Rate and capacity of cation release from ultramafic mine tailings for carbon capture and storage](https://doi.org/10.1016/j.apgeochem.2022.105285)<br><small>with Xueya Lu, [Connor Turvey](/cdr-researcher-census/researchers/connor-turvey-a5011973/), Kate Carroll</small> | Mineralization | 63 |
 | 2022 | [Cation Exchange in Smectites as a New Approach to Mineral Carbonation](https://doi.org/10.3389/fclim.2022.913632)<br><small>Frontiers in Climate · with [Nina Zeyen](/cdr-researcher-census/researchers/nina-zeyen-a5054079/), [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), Antonio Lanzirotti, [Baolin Wang](/cdr-researcher-census/researchers/baolin-wang-a5100648/), [Carlos Paulo](/cdr-researcher-census/researchers/carlos-paulo-a5077581/), [Connor Turvey](/cdr-researcher-census/researchers/connor-turvey-a5011973/) and 8 more</small> | Mineralization | 38 |
 | 2022 | [Measuring CO<sub>2</sub> Exchange over the Hydromagnesite-Magnesite Playas in Atlin, B.C.](https://doi.org/10.46427/gold2022.12407)<br><small>Goldschmidt2022 abstracts · with Anne‐Martine Doucet, Andrew Black, Bethany Ladd, Frances Jones, K. Ulrich Mayer</small> | Mineralization | 0 |
 

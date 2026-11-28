@@ -1,7 +1,7 @@
 ---
 title: "Jingbo Wang"
 description: "Jingbo Wang, University of Liverpool, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1011 by activity, 33 by citations; Europe rank 192 by activity, 14 by citations), Ocean CDR (Europe rank 527 by activity, 48 by citations). 82 publications, h-index 20, 1,592 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/jingbo-wang-a5100456/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -42,12 +42,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 2, Ocean CDR 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Mineralization 2, Ocean CDR 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2023 | [Alkaline cation enrichment and water electrolysis to provide CO&lt;sub&gt;2&lt;/sub&gt; mineralization and global-scale carbon management](https://www.osti.gov/biblio/1924982)<br><small>OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information) · with [Gaurav Sant](/cdr-researcher-census/researchers/gaurav-sant-a5044493/), [Abdulaziz A. Alturki](/cdr-researcher-census/researchers/abdulaziz-a-alturki-a5002659/), [Dante Simonetti](/cdr-researcher-census/researchers/dante-simonetti-a5044603/), [David Jassby](/cdr-researcher-census/researchers/david-jassby-a5039178/), [Erika Callagon La Plante](/cdr-researcher-census/researchers/erika-callagon-la-plante-a5071999/), Xin Chen</small> | Mineralization; Ocean CDR | 0 |
-| 2021 | [Saline Water-Based Mineralization Pathway for Gigatonne-Scale CO 2 Management](https://openalex.org/W3120843838)<br><small>with [Abdulaziz A. Alturki](/cdr-researcher-census/researchers/abdulaziz-a-alturki-a5002659/), [Dante Simonetti](/cdr-researcher-census/researchers/dante-simonetti-a5044603/), [David Jassby](/cdr-researcher-census/researchers/david-jassby-a5039178/), [Erika Callagon La Plante](/cdr-researcher-census/researchers/erika-callagon-la-plante-a5071999/), [Gaurav Sant](/cdr-researcher-census/researchers/gaurav-sant-a5044493/), [Xin Chen](/cdr-researcher-census/researchers/xin-chen-a5101654/)</small> | Mineralization; Ocean CDR | 151 |
+| 2021 | [Saline Water-Based Mineralization Pathway for Gigatonne-Scale CO 2 Management](https://doi.org/10.1021/acssuschemeng.0c08561)<br><small>with [Abdulaziz A. Alturki](/cdr-researcher-census/researchers/abdulaziz-a-alturki-a5002659/), [Dante Simonetti](/cdr-researcher-census/researchers/dante-simonetti-a5044603/), [David Jassby](/cdr-researcher-census/researchers/david-jassby-a5039178/), [Erika Callagon La Plante](/cdr-researcher-census/researchers/erika-callagon-la-plante-a5071999/), [Gaurav Sant](/cdr-researcher-census/researchers/gaurav-sant-a5044493/), [Xin Chen](/cdr-researcher-census/researchers/xin-chen-a5101654/)</small> | Mineralization; Ocean CDR | 151 |
 
 ---
 

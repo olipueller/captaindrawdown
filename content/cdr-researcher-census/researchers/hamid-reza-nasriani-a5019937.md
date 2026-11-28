@@ -1,7 +1,7 @@
 ---
 title: "Hamid Reza Nasriani"
 description: "Hamid Reza Nasriani, University of Lancashire, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (Europe rank 30 by activity, 342 by citations). 67 publications, h-index 17, 789 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/hamid-reza-nasriani-a5019937/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,17 +44,17 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 7. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: DAC 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Process-informed optimal design principles for cooperative step-isotherm adsorbents in direct air capture using ANN-accelerated TVSA modelling](https://openalex.org/W7163364317)<br><small>with [M. Nasiri Ghiri](/cdr-researcher-census/researchers/m-nasiri-ghiri-a5053360/), Leila Khajenoori, Mohammad Bagheri, Samira Mohammadkhani, Andrei Chamchine</small> | DAC | 0 |
-| 2026 | [How Adsorbent Thermodynamics Shape Direct Air Capture Performance: A Global Sensitivity Study](https://openalex.org/W7168269577)<br><small>with [M. Nasiri Ghiri](/cdr-researcher-census/researchers/m-nasiri-ghiri-a5053360/), H.R. Nasriani, L. Khajehnoori, S. Khani Rasmussen</small> | DAC | 0 |
-| 2026 | [Mathematical Formulation of Sigmoidal Water Adsorption: Klotz vs Weighted Dual-Site Langmuir in mmen-Mg2(dobpdc)](https://openalex.org/W7168282757)<br><small>with [M. Nasiri Ghiri](/cdr-researcher-census/researchers/m-nasiri-ghiri-a5053360/), H.R. Nasriani, L. Khajehnoori, S. Khani Rasmussen</small> | DAC | 0 |
-| 2026 | [Assessment of TVSA Cycle Configurations for Cooperative Adsorbents with Step-Shaped Isotherms under Direct Air Capture](https://openalex.org/W7168283901)<br><small>with [M. Nasiri Ghiri](/cdr-researcher-census/researchers/m-nasiri-ghiri-a5053360/), H.R. Nasriani, L. Khajehnoori, S. Khani Rasmussen</small> | DAC | 0 |
+| 2026 | [Process-informed optimal design principles for cooperative step-isotherm adsorbents in direct air capture using ANN-accelerated TVSA modelling](https://doi.org/10.1016/j.ceja.2026.101283)<br><small>with [M. Nasiri Ghiri](/cdr-researcher-census/researchers/m-nasiri-ghiri-a5053360/), Leila Khajenoori, Mohammad Bagheri, Samira Mohammadkhani, Andrei Chamchine</small> | DAC | 0 |
+| 2026 | [How Adsorbent Thermodynamics Shape Direct Air Capture Performance: A Global Sensitivity Study](https://doi.org/10.3997/2214-4609.202622011)<br><small>with [M. Nasiri Ghiri](/cdr-researcher-census/researchers/m-nasiri-ghiri-a5053360/), H.R. Nasriani, L. Khajehnoori, S. Khani Rasmussen</small> | DAC | 0 |
+| 2026 | [Mathematical Formulation of Sigmoidal Water Adsorption: Klotz vs Weighted Dual-Site Langmuir in mmen-Mg2(dobpdc)](https://doi.org/10.3997/2214-4609.202622006)<br><small>with [M. Nasiri Ghiri](/cdr-researcher-census/researchers/m-nasiri-ghiri-a5053360/), H.R. Nasriani, L. Khajehnoori, S. Khani Rasmussen</small> | DAC | 0 |
+| 2026 | [Assessment of TVSA Cycle Configurations for Cooperative Adsorbents with Step-Shaped Isotherms under Direct Air Capture](https://doi.org/10.3997/2214-4609.202622005)<br><small>with [M. Nasiri Ghiri](/cdr-researcher-census/researchers/m-nasiri-ghiri-a5053360/), H.R. Nasriani, L. Khajehnoori, S. Khani Rasmussen</small> | DAC | 0 |
 | 2025 | [Dynamic Temperature–Vacuum Swing Adsorption for Sustainable Direct Air Capture: Parametric Optimisation for High-Purity CO2 Removal](https://doi.org/10.3390/su17156796)<br><small>Sustainability · with [M. Nasiri Ghiri](/cdr-researcher-census/researchers/m-nasiri-ghiri-a5053360/), Leila Khajenoori, Samira Mohammadkhani, Karl Williams</small> | DAC | 26 |
 | 2025 | [Surrogate-assisted cyclic performance optimisation of direct air capture using amine-functionalised metal–organic frameworks](https://doi.org/10.1016/j.seppur.2025.136177)<br><small>Separation and Purification Technology · with [M. Nasiri Ghiri](/cdr-researcher-census/researchers/m-nasiri-ghiri-a5053360/), Leila Khajenoori, Samira Mohammadkhani, Søren K. Rasmussen, Karl Williams</small> | DAC | 13 |
-| 2025 | [Multi-Objective Optimization of CO2 Capture from Ambient Air via TVSA Process Modeling](https://openalex.org/W7162301642)<br><small>with [M. Nasiri Ghiri](/cdr-researcher-census/researchers/m-nasiri-ghiri-a5053360/), H.R. Nasriani, K. S Williams, Karl Williams, L. Khajehnoori, S. Mohammad Khani and 1 more</small> | DAC | 3 |
+| 2025 | [Multi-Objective Optimization of CO2 Capture from Ambient Air via TVSA Process Modeling](https://doi.org/10.3997/2214-4609.202522131)<br><small>with [M. Nasiri Ghiri](/cdr-researcher-census/researchers/m-nasiri-ghiri-a5053360/), H.R. Nasriani, K. S Williams, Karl Williams, L. Khajehnoori, S. Mohammad Khani and 1 more</small> | DAC | 3 |
 
 ---
 

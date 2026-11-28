@@ -1,7 +1,7 @@
 ---
 title: "David Dempsey"
 description: "David Dempsey, University of Canterbury, New Zealand. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 13 by activity, 557 by citations). 201 publications, h-index 23, 1,770 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/david-dempsey-a5023515/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 9, DAC 2, Mineralization 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: BECCS 7, DAC 1, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -52,11 +52,9 @@ robots: "index, follow"
 | 2024 | [From carbon neutral to carbon negative: a theoretical bioenergy and CO <sub>2</sub> removal retrofit at Ngāwhā geothermal power station](https://doi.org/10.1080/03036758.2024.2385807)<br><small>Journal of the Royal Society of New Zealand · with [Karan Titus](/cdr-researcher-census/researchers/karan-titus-a5038428/), [Rebecca Peer](/cdr-researcher-census/researchers/rebecca-peer-a5058126/), Fabian Hanik</small> | BECCS; Mineralization | 5 |
 | 2024 | [Bioenergy-boosting : improving the energy, economic, and emissions profile of marginal geothermal resources.](https://openalex.org/W7140353193)<br><small>with [Karan Titus](/cdr-researcher-census/researchers/karan-titus-a5038428/), [Rebecca Peer](/cdr-researcher-census/researchers/rebecca-peer-a5058126/)</small> | BECCS | 2 |
 | 2023 | [Global Inventory of Dissolved CO2 Sequestration Potential in Geothermal Systems](https://doi.org/10.31223/x52d52)<br><small>preprint · with [Karan Titus](/cdr-researcher-census/researchers/karan-titus-a5038428/), [Rebecca Peer](/cdr-researcher-census/researchers/rebecca-peer-a5058126/)</small> | BECCS | 1 |
-| 2023 | [Carbon Negative Geothermal: Techno-Economic Analysis of Geothermal Energy Combined with Direct and Biomass-Based Carbon Dioxide Removal](https://doi.org/10.2139/ssrn.4655245)<br><small>SSRN Electronic Journal (preprint) · with [Karan Titus](/cdr-researcher-census/researchers/karan-titus-a5038428/), [Rebecca Peer](/cdr-researcher-census/researchers/rebecca-peer-a5058126/), Rosalind Archer</small> | BECCS; DAC | 1 |
 | 2023 | [Carbon negative geothermal : advanced electricity generation cycle featuring geothermal with bioenergy and carbon capture and storage.](https://openalex.org/W7140353830)<br><small>with [Karan Titus](/cdr-researcher-census/researchers/karan-titus-a5038428/), [Rebecca Peer](/cdr-researcher-census/researchers/rebecca-peer-a5058126/), Rosalind Archer</small> | BECCS | 1 |
 | 2023 | [Carbon negative geothermal : theoretical case study for biogenic CO₂ removal at Ngawha power station.](https://openalex.org/W7140352927)<br><small>with [Karan Titus](/cdr-researcher-census/researchers/karan-titus-a5038428/), [Rebecca Peer](/cdr-researcher-census/researchers/rebecca-peer-a5058126/), Fabian Hanik</small> | BECCS | 0 |
-| 2022 | [Carbon negative geothermal: Theoretical efficiency and sequestration potential of geothermal-BECCS energy cycles](https://doi.org/10.1016/j.ijggc.2022.103813)<br><small>International journal of greenhouse gas control · with K.A. Titus, D.E. Dempsey, Robert Peer</small> | BECCS | 13 |
-| 2022 | [Carbon Negative Geothermal: Theoretical Efficiency and Sequestration Potential of Geothermal-Beccs Energy Cycles](https://doi.org/10.2139/ssrn.4091223)<br><small>SSRN Electronic Journal · with [Karan Titus](/cdr-researcher-census/researchers/karan-titus-a5038428/), [Rebecca Peer](/cdr-researcher-census/researchers/rebecca-peer-a5058126/)</small> | BECCS | 2 |
+| 2022 | [Carbon negative geothermal: Theoretical efficiency and sequestration potential of geothermal-BECCS energy cycles](https://doi.org/10.1016/j.ijggc.2022.103813)<br><small>International journal of greenhouse gas control · with [Karan Titus](/cdr-researcher-census/researchers/karan-titus-a5038428/), D.E. Dempsey, Robert Peer</small> | BECCS | 13 |
 
 ---
 

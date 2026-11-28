@@ -1,7 +1,7 @@
 ---
 title: "Daniel G. Pike"
 description: "Daniel G. Pike, NAMMCO – North Atlantic Marine Mammal Commission, Norway. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1013 by activity, 59 by citations; Europe rank 193 by activity, 18 by citations). 32 publications, h-index 14, 607 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/daniel-g-pike-a5088728/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -42,13 +42,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 2, Mineralization 2, Ocean CDR 2, DAC 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Enhanced Weathering 2, Mineralization 2, Ocean CDR 2, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2023 | [A roadmap for achieving scalable, safe, and low-cost direct air carbon capture and storage](https://doi.org/10.1039/d3ee01008b)<br><small>Energy & Environmental Science · with Lukas Küng, [Cara Nichole Maesano](/cdr-researcher-census/researchers/cara-nichole-maesano-a5016028/), [Charithea Charalambous](/cdr-researcher-census/researchers/charithea-charalambous-a5040855/), Fergus Mcilwaine, [John F. Young](/cdr-researcher-census/researchers/john-f-young-a5108406/), Karen Strassel and 5 more</small> | DAC | 139 |
 | 2022 | [Geochemical Negative Emissions Technologies: Part I. Review](https://doi.org/10.3389/fclim.2022.879133)<br><small>Frontiers in Climate · with [James Campbell](/cdr-researcher-census/researchers/james-campbell-a5089134/), [Cara Nichole Maesano](/cdr-researcher-census/researchers/cara-nichole-maesano-a5016028/), [Daniel Goodwin](/cdr-researcher-census/researchers/daniel-goodwin-a5039142/), [Edward S. Boyden](/cdr-researcher-census/researchers/edward-s-boyden-a5109593/), [Loren L. Looger](/cdr-researcher-census/researchers/loren-l-looger-a5054436/), [Olivia Hawrot](/cdr-researcher-census/researchers/olivia-hawrot-a5085624/) and 5 more</small> | Enhanced Weathering; Mineralization; Ocean CDR | 92 |
-| 2022 | [Geochemical Negative Emissions Technologies: Part II. Roadmap](https://openalex.org/W4295093266)<br><small>with [Cara Nichole Maesano](/cdr-researcher-census/researchers/cara-nichole-maesano-a5016028/), [Daniel Goodwin](/cdr-researcher-census/researchers/daniel-goodwin-a5039142/), [Edward S. Boyden](/cdr-researcher-census/researchers/edward-s-boyden-a5109593/), [James Campbell](/cdr-researcher-census/researchers/james-campbell-a5089134/), [Loren L. Looger](/cdr-researcher-census/researchers/loren-l-looger-a5054436/), [Olivia Hawrot](/cdr-researcher-census/researchers/olivia-hawrot-a5085624/) and 5 more</small> | Enhanced Weathering; Mineralization; Ocean CDR | 21 |
+| 2022 | [Geochemical Negative Emissions Technologies: Part II. Roadmap](https://doi.org/10.3389/fclim.2022.945332)<br><small>with [Cara Nichole Maesano](/cdr-researcher-census/researchers/cara-nichole-maesano-a5016028/), [Daniel Goodwin](/cdr-researcher-census/researchers/daniel-goodwin-a5039142/), [Edward S. Boyden](/cdr-researcher-census/researchers/edward-s-boyden-a5109593/), [James Campbell](/cdr-researcher-census/researchers/james-campbell-a5089134/), [Loren L. Looger](/cdr-researcher-census/researchers/loren-l-looger-a5054436/), [Olivia Hawrot](/cdr-researcher-census/researchers/olivia-hawrot-a5085624/) and 5 more</small> | Enhanced Weathering; Mineralization; Ocean CDR | 21 |
 
 ---
 

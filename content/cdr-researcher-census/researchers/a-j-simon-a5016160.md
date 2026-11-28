@@ -1,7 +1,7 @@
 ---
 title: "A. J. Simon"
 description: "A. J. Simon, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 318 by activity, 22 by citations). 38 publications, h-index 12, 593 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/a-j-simon-a5016160/"
 layout: "researcher"
 pathway: "BECCS"
@@ -45,13 +45,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 3, Biochar 2, Biomass Burial 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: BECCS 2, Biochar 1, Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2023 | [Leveraging the bioeconomy for carbon drawdown](https://doi.org/10.1039/d2gc02483g)<br><small>Green Chemistry · with [John Dees](/cdr-researcher-census/researchers/john-dees-a5035642/), [Ethan Woods](/cdr-researcher-census/researchers/ethan-woods-a5055067/), [Hannah Goldstein](/cdr-researcher-census/researchers/hannah-goldstein-a5078253/), [William Joe Sagues](/cdr-researcher-census/researchers/william-joe-sagues-a5008564/), [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/)</small> | BECCS; Biochar; Biomass Burial | 72 |
-| 2023 | [Leveraging the bioeconomy for carbon drawdown](https://doi.org/10.2172/1988214)<br><small>with [John Dees](/cdr-researcher-census/researchers/john-dees-a5035642/), A. Simón, [Ethan Woods](/cdr-researcher-census/researchers/ethan-woods-a5055067/), Hannah Goldsein, USDOE National Nuclear Security Administration (NNSA), [William Joe Sagues](/cdr-researcher-census/researchers/william-joe-sagues-a5008564/) and 1 more</small> | BECCS; Biochar | 0 |
-| 2022 | [Emissions reduction pathways in ethanol mills: carbon capture and storage or electrification?](https://openalex.org/W4312536003)<br><small>preprint · with [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/), [Hannah Goldstein](/cdr-researcher-census/researchers/hannah-goldstein-a5078253/), [John Dees](/cdr-researcher-census/researchers/john-dees-a5035642/), Kafayat Oke, [Sean McCoy](/cdr-researcher-census/researchers/sean-mccoy-a5001684/)</small> | BECCS | 1 |
+| 2022 | [Emissions reduction pathways in ethanol mills: carbon capture and storage or electrification?](https://doi.org/10.2139/ssrn.4285794)<br><small>preprint · with [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/), [Hannah Goldstein](/cdr-researcher-census/researchers/hannah-goldstein-a5078253/), [John Dees](/cdr-researcher-census/researchers/john-dees-a5035642/), Kafayat Oke, [Sean McCoy](/cdr-researcher-census/researchers/sean-mccoy-a5001684/)</small> | BECCS | 1 |
 
 ---
 

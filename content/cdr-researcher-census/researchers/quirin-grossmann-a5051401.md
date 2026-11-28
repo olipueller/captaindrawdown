@@ -1,7 +1,7 @@
 ---
 title: "Quirin Grossmann"
 description: "Quirin Grossmann, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): DAC (Europe rank 32 by activity, 81 by citations). 10 publications, h-index 7, 261 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/quirin-grossmann-a5051401/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,13 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 8. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: DAC 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Structured sorbents for Direct Air Capture: The impact of materials and chemicals on performance](https://openalex.org/W7166531872)<br><small>with [Nicole Ferru](/cdr-researcher-census/researchers/nicole-ferru-a5053323/), [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/), David M. Büchner, Martina Saporito, Moritz Bischof, [Ronny Pini](/cdr-researcher-census/researchers/ronny-pini-a5039896/) and 2 more</small> | DAC | 4 |
-| 2026 | [Structured sorbents for direct air capture: the impact of materials and chemicals on performance](https://openalex.org/W7163847645)<br><small>with [Nicole Ferru](/cdr-researcher-census/researchers/nicole-ferru-a5053323/), [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/), David M. Büchner, Martina Saporito, Moritz Bischof, [Ronny Pini](/cdr-researcher-census/researchers/ronny-pini-a5039896/) and 2 more</small> | DAC | 0 |
-| 2026 | [Structured sorbents for Direct Air Capture: The impact of materials and chemicals on performance](https://openalex.org/W7166680246)<br><small>with [Nicole Ferru](/cdr-researcher-census/researchers/nicole-ferru-a5053323/), [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/), David M. Büchner, Martina Saporito, Moritz Bischof, [Ronny Pini](/cdr-researcher-census/researchers/ronny-pini-a5039896/) and 2 more</small> | DAC | 0 |
+| 2026 | [Structured sorbents for Direct Air Capture: The impact of materials and chemicals on performance](https://doi.org/10.1002/aic.70513)<br><small>with [Nicole Ferru](/cdr-researcher-census/researchers/nicole-ferru-a5053323/), [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/), David M. Büchner, Martina Saporito, Moritz Bischof, [Ronny Pini](/cdr-researcher-census/researchers/ronny-pini-a5039896/) and 2 more</small> | DAC | 4 |
 | 2025 | [Measuring and Modeling Water and Carbon Dioxide Adsorption on Amine Functionalized Alumina under Direct Air Capture Conditions](https://doi.org/10.1021/acs.iecr.4c04581)<br><small>Industrial & Engineering Chemistry Research · with Daryl R. Williams, [Nicole Ferru](/cdr-researcher-census/researchers/nicole-ferru-a5053323/), Paola A. Sáenz-Cavazos, [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | DAC | 33 |
 | 2025 | [Mass Transfer of CO<sub>2</sub> in Amine-Functionalized Structured Contactors in Ultra-Dilute Conditions](https://doi.org/10.1021/acs.iecr.4c04099)<br><small>Industrial & Engineering Chemistry Research · with [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | DAC | 25 |
 | 2024 | [On Comparing Packed Beds and Monoliths for CO<sub>2</sub> Capture from Air Through Experiments, Theory, and Modeling](https://doi.org/10.1021/acs.iecr.4c01392)<br><small>Industrial & Engineering Chemistry Research · with Valentina Stampi-Bombelli, Alba Storione, [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | DAC | 73 |

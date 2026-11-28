@@ -1,7 +1,7 @@
 ---
 title: "Juan Adánez"
 description: "Juan Adánez, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 55 by activity, 417 by citations; Europe rank 41 by activity, 214 by citations). 361 publications, h-index 76, 21,928 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/juan-adanez-a5005651/"
 layout: "researcher"
 pathway: "BECCS"
@@ -44,13 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: BECCS 5. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: BECCS 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Low-cost copper ore oxygen carrier for Bio-CLOU systems: performance assessment and potential for negative-carbon bioenergy (BECCS)](https://openalex.org/W7155034208)<br><small>with TIAGO ROBERTO DA COSTA, [Amirhossein Filsouf](/cdr-researcher-census/researchers/amirhossein-filsouf-a5049241/), Dulce Maria de Araújo Melo, [Iñaki Adánez-Rubio](/cdr-researcher-census/researchers/inaki-adanez-rubio-a5091714/), Renata Martins Braga</small> | BECCS | 1 |
+| 2026 | [Low-cost copper ore oxygen carrier for Bio-CLOU systems: performance assessment and potential for negative-carbon bioenergy (BECCS)](https://doi.org/10.1016/j.biombioe.2026.109460)<br><small>with TIAGO ROBERTO DA COSTA, [Amirhossein Filsouf](/cdr-researcher-census/researchers/amirhossein-filsouf-a5049241/), Dulce Maria de Araújo Melo, [Iñaki Adánez-Rubio](/cdr-researcher-census/researchers/inaki-adanez-rubio-a5091714/), Renata Martins Braga</small> | BECCS | 1 |
 | 2025 | [Negative CO2 emissions through iG-CLC of pinus residue in a continuous unit of 0.5 kWth using a natural Mn-based oxygen carrier](https://doi.org/10.1016/j.biombioe.2025.107681)<br><small>Biomass and Bioenergy · with Gislane Pinho de Oliveira, Dulce Maria de Araújo Melo, [Iñaki Adánez-Rubio](/cdr-researcher-census/researchers/inaki-adanez-rubio-a5091714/), Renata Martins Braga, TIAGO ROBERTO DA COSTA</small> | BECCS | 4 |
-| 2024 | [Ash Interaction with Two Cu-Based Magnetic Oxygen Carriers during Biomass Combustion by the Chemical Looping with Oxygen Uncoupling Process](https://openalex.org/W4403129579)<br><small>with [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), [Amirhossein Filsouf](/cdr-researcher-census/researchers/amirhossein-filsouf-a5049241/), [Iñaki Adánez-Rubio](/cdr-researcher-census/researchers/inaki-adanez-rubio-a5091714/), [Teresa Mendiara](/cdr-researcher-census/researchers/teresa-mendiara-a5039958/)</small> | BECCS | 12 |
+| 2024 | [Ash Interaction with Two Cu-Based Magnetic Oxygen Carriers during Biomass Combustion by the Chemical Looping with Oxygen Uncoupling Process](https://doi.org/10.1021/acs.energyfuels.4c02464)<br><small>with [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), [Amirhossein Filsouf](/cdr-researcher-census/researchers/amirhossein-filsouf-a5049241/), [Iñaki Adánez-Rubio](/cdr-researcher-census/researchers/inaki-adanez-rubio-a5091714/), [Teresa Mendiara](/cdr-researcher-census/researchers/teresa-mendiara-a5039958/)</small> | BECCS | 12 |
 | 2023 | [Reaction kinetics of a NiO-based oxygen carrier with ethanol to be applied in chemical looping processes](https://doi.org/10.1016/j.fuel.2023.128163)<br><small>Fuel · with [Margarita de Las Obras Loscertales](/cdr-researcher-census/researchers/margarita-de-las-obras-loscertales-a5057397/), [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), Francisco García‐Labiano, Juan A.C. Ruiz</small> | BECCS | 17 |
 | 2021 | [Behavior of a manganese-iron mixed oxide doped with titanium in reducing the oxygen demand for CLC of biomass](https://doi.org/10.1016/j.fuel.2021.120381)<br><small>Fuel · with Antón Pérez-Astray, [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), Francisco García‐Labiano, Luis F. de Diego, M.T. Izquierdo, [Teresa Mendiara](/cdr-researcher-census/researchers/teresa-mendiara-a5039958/)</small> | BECCS | 18 |
 

@@ -1,7 +1,7 @@
 ---
 title: "Étienne Tourigny"
 description: "Étienne Tourigny, Barcelona Supercomputing Center, Spain. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 90 by activity, 1232 by citations). 91 publications, h-index 17, 3,711 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/etienne-tourigny-a5026790/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,14 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: CDR in general 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Assessing Earth system responses in mitigation scenarios with activity-driven simulation of carbon dioxide removal](https://openalex.org/W7214319721)<br><small>with [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), Daniele Peano, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/), [Helene Muri](/cdr-researcher-census/researchers/helene-muri-a5010735/), [Julia Pongratz](/cdr-researcher-census/researchers/julia-pongratz-a5054849/), Lars Nieradzik and 11 more</small> | CDR in general | 3 |
-| 2026 | [Assessing Earth system responses in deep mitigation scenarios with activity-driven simulation of carbon dioxide removal](https://doi.org/10.5194/egusphere-2026-833)<br><small>with [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), Trond Iversen, Daniele Peano, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/), [Helene Muri](/cdr-researcher-census/researchers/helene-muri-a5010735/), [Julia Pongratz](/cdr-researcher-census/researchers/julia-pongratz-a5054849/) and 13 more</small> | CDR in general | 0 |
-| 2026 | [Towards a multilevel modelling framework for coproducing feasible and equitable portfolios of land-based climate mitigation technologies](https://openalex.org/W7136237377)<br><small>with Rüdiger Schaldach, David Ismangil, Eise Spijker, Eva Alexandri, Francis X. Johnson, Janina Onigkeit and 7 more</small> | CDR in general | 0 |
-| 2026 | [Towards a multilevel modelling framework for coproducing feasible and equitable portfolios of land-based climate mitigation technologies](https://openalex.org/W7167501504)<br><small>with Rüdiger Schaldach, David Ismangil, Eise Spijker, Eva Alexandri, Francis X. Johnson, Janina Onigkeit and 7 more</small> | CDR in general | 0 |
+| 2026 | [Assessing Earth system responses in mitigation scenarios with activity-driven simulation of carbon dioxide removal](https://doi.org/10.5194/esd-17-1341-2026)<br><small>with [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), Daniele Peano, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/), [Helene Muri](/cdr-researcher-census/researchers/helene-muri-a5010735/), [Julia Pongratz](/cdr-researcher-census/researchers/julia-pongratz-a5054849/), Lars Nieradzik and 11 more</small> | CDR in general | 3 |
+| 2026 | [Towards a multilevel modelling framework for coproducing feasible and equitable portfolios of land-based climate mitigation technologies](https://doi.org/10.1038/s44168-026-00353-7)<br><small>npj Climate Action · with Rüdiger Schaldach, David Ismangil, Eise Spijker, Eva Alexandri, Francis X. Johnson, Janina Onigkeit and 8 more</small> | CDR in general | 0 |
 
 ---
 

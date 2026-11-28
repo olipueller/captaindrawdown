@@ -1,7 +1,7 @@
 ---
 title: "Wanxuan Yao"
 description: "Wanxuan Yao, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 99 by activity, 419 by citations). 20 publications, h-index 8, 185 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/wanxuan-yao-a5069543/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,7 +44,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 7. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Ocean CDR 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -53,7 +53,6 @@ robots: "index, follow"
 | 2025 | [Nearshore Macroalgae Cultivation for Carbon Sequestration by Biomass Harvesting: Evaluating Potential and Impacts With an Earth System Model](https://doi.org/10.1029/2025gl116774)<br><small>Geophysical Research Letters · with Jiajun Wu, [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), [Andreas Oschlies](/cdr-researcher-census/researchers/andreas-oschlies-a5063745/)</small> | Ocean CDR | 9 |
 | 2025 | [Monitoring marine carbon dioxide removal: quantitative analysis of indicators for carbon removed and environmental side-effects](https://doi.org/10.1088/1748-9326/ae1c54)<br><small>Environmental Research Letters · with Teresa Morganti, [Andreas Oschlies](/cdr-researcher-census/researchers/andreas-oschlies-a5063745/), [Nadine Mengis](/cdr-researcher-census/researchers/nadine-mengis-a5079879/), Gregor Rehder</small> | Ocean CDR | 5 |
 | 2025 | [ASMASY -B (GEOMAR): Bewertungsrahmen für marine CO2-Entnahme und Synthese des aktuellen Wissenstandes, Vorhaben: Modellierungsbasierte Evaluierung, Bewertung und Transfer](https://doi.org/10.34657/27769)<br><small>TIB Repositorium · with Ulrike Bernitt</small> | Ocean CDR | 0 |
-| 2025 | [Sachbericht zum Verwendungsnachweis](https://openalex.org/W7213663587)<br><small>with Ulrike Bernitt</small> | Ocean CDR | 0 |
 | 2024 | [The 10 Mt CO2 removal per year challenge for marine Carbon Dioxide Removal options for Germany-creating compariablility for the mCDR implementations](https://orcid.org/0000-0003-3938-1237>,)<br><small>Helmholtz Centre for Ocean Research Kiel (GEOMAR) · with Anna-Adriana Anschütz, Jiajun Wu, M. Borchers, [Ronja Wollnik](/cdr-researcher-census/researchers/ronja-wollnik-a5098773/), T. Morganti, [Nadine Mengis](/cdr-researcher-census/researchers/nadine-mengis-a5079879/)</small> | Ocean CDR | 0 |
 
 ---

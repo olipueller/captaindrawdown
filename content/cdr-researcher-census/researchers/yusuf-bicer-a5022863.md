@@ -1,7 +1,7 @@
 ---
 title: "Yusuf Biçer"
 description: "Yusuf Biçer, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 100 by activity, 260 by citations). 323 publications, h-index 51, 9,889 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/yusuf-bicer-a5022863/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 8. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: DAC 8. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Integrated DAC-HVAC systems for CO <sub>2</sub> capture and sustainable hydrogen production from condensed water](https://doi.org/10.1088/1755-1315/1587/1/012019)<br><small>IOP Conference Series Earth and Environmental Science · with Aliya Banu, [Ikhlas Ghiat](/cdr-researcher-census/researchers/ikhlas-ghiat-a5037973/), T Al-Ansari, [Tareq Al‐Ansari](/cdr-researcher-census/researchers/tareq-alansari-a5086098/), [Yasser M. Abdullatif](/cdr-researcher-census/researchers/yasser-m-abdullatif-a5059366/), [Abdulkarem I. Amhamed](/cdr-researcher-census/researchers/abdulkarem-i-amhamed-a5037947/)</small> | DAC | 1 |
-| 2026 | [Direct air capture integration in ammonia plant: A novel process design for advancing decarbonization and green urea productivity](https://openalex.org/W7221158180)<br><small>with [Abdulkarem I. Amhamed](/cdr-researcher-census/researchers/abdulkarem-i-amhamed-a5037947/), Ibtehal Mohamed Abuzaid, Laurent M. Le Page, Namra Mira, Riham Surkatti and 5 more</small> | DAC | 0 |
+| 2026 | [Direct air capture integration in ammonia plant: A novel process design for advancing decarbonization and green urea productivity](https://doi.org/10.1016/j.nxener.2026.101104)<br><small>with [Abdulkarem I. Amhamed](/cdr-researcher-census/researchers/abdulkarem-i-amhamed-a5037947/), Ibtehal Mohamed Abuzaid, Laurent M. Le Page, Namra Mira, Riham Surkatti and 5 more</small> | DAC | 0 |
 | 2025 | [Life cycle cost analysis of direct air capture integrated with HVAC systems: Utilization routes in formic acid production and agricultural greenhouses](https://doi.org/10.1016/j.jece.2025.116201)<br><small>Journal of environmental chemical engineering · with Aliya Banu, [Abdulkarem I. Amhamed](/cdr-researcher-census/researchers/abdulkarem-i-amhamed-a5037947/), [Ikhlas Ghiat](/cdr-researcher-census/researchers/ikhlas-ghiat-a5037973/), Namra Mir, [Tareq Al‐Ansari](/cdr-researcher-census/researchers/tareq-alansari-a5086098/), [Yasser M. Abdullatif](/cdr-researcher-census/researchers/yasser-m-abdullatif-a5059366/)</small> | DAC | 24 |
 | 2025 | [Advanced direct air capture of CO2 using air conditioning systems: a life cycle assessment](https://doi.org/10.1016/j.tsep.2025.104223)<br><small>Thermal Science and Engineering Progress · with Namra Mir, [Abdulkarem I. Amhamed](/cdr-researcher-census/researchers/abdulkarem-i-amhamed-a5037947/), Aliya Banu, [Yasser M. Abdullatif](/cdr-researcher-census/researchers/yasser-m-abdullatif-a5059366/)</small> | DAC | 9 |
 | 2025 | [Life Cycle Assessment of an Integrated Direct Air Carbon Capture and Utilization System](https://doi.org/10.1002/ese3.70122)<br><small>Energy Science & Engineering · with Aliya Banu, [Abdulkarem I. Amhamed](/cdr-researcher-census/researchers/abdulkarem-i-amhamed-a5037947/), [Muftah H. El‐Naas](/cdr-researcher-census/researchers/muftah-h-elnaas-a5011669/), Namra Mir</small> | DAC | 6 |

@@ -1,7 +1,7 @@
 ---
 title: "Carlos M. Duarte"
 description: "Carlos M. Duarte, King Abdullah University of Science and Technology, Saudi Arabia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 415 by activity, 48 by citations), BECCS (worldwide rank 2364 by activity, 92 by citations). 1595 publications, h-index 181, 157,864 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/carlos-m-duarte-a5087569/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -45,12 +45,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 4, BECCS 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: Ocean CDR 4, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [A critical analysis of marine carbon sequestration opportunities in South Korea](https://doi.org/10.1371/journal.pclm.0000591)<br><small>PLOS Climate · with Peter I. Macreadie, Finnley Ross, Ji Won Hong, Ho‐Sung Yoon</small> | Ocean CDR | 7 |
-| 2024 | [Deep-ocean seaweed dumping for carbon sequestration: Questionable, risky, and not the best use of valuable biomass](https://openalex.org/W4391643517)<br><small>with [Alejandro H. Buschmann](/cdr-researcher-census/researchers/alejandro-h-buschmann-a5051684/), Alexander O. Jueterbock, Aurora M. Ricart, Barry A. Costa‐Pierce, [Catriona L. Hurd](/cdr-researcher-census/researchers/catriona-l-hurd-a5042866/), Charles Yarish and 11 more</small> | Ocean CDR | 37 |
+| 2024 | [Deep-ocean seaweed dumping for carbon sequestration: Questionable, risky, and not the best use of valuable biomass](https://doi.org/10.1016/j.oneear.2024.01.013)<br><small>with [Alejandro H. Buschmann](/cdr-researcher-census/researchers/alejandro-h-buschmann-a5051684/), Alexander O. Jueterbock, Aurora M. Ricart, Barry A. Costa‐Pierce, [Catriona L. Hurd](/cdr-researcher-census/researchers/catriona-l-hurd-a5042866/), Charles Yarish and 11 more</small> | Ocean CDR | 37 |
 | 2022 | [Sinking seaweed in the deep ocean for carbon neutrality is ahead of science and beyond the ethics](https://doi.org/10.1088/1748-9326/ac82ff)<br><small>Environmental Research Letters · with Aurora M. Ricart, Dorte Krause‐Jensen, Kasper Hancke, Nichole N. Price, Pere Masqué</small> | Ocean CDR | 86 |
 | 2021 | [The Potential for Ocean-Based Climate Action: Negative Emissions Technologies and Beyond](https://doi.org/10.3389/fclim.2020.575716)<br><small>Frontiers in Climate · with [Jean‐Pierre Gattuso](/cdr-researcher-census/researchers/jeanpierre-gattuso-a5079156/), [Phillip Williamson](/cdr-researcher-census/researchers/phillip-williamson-a5039444/), [Alexandre Magnan](/cdr-researcher-census/researchers/alexandre-magnan-a5090450/)</small> | BECCS; Ocean CDR | 170 |
 

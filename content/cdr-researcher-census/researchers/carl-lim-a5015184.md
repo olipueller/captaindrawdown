@@ -1,7 +1,7 @@
 ---
 title: "Carl Lim"
 description: "Carl Lim, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 260 by activity, 37 by citations; Europe rank 114 by activity, 19 by citations). 8 publications, h-index 4, 343 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/carl-lim-a5015184/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 4, Enhanced Weathering 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Ocean CDR 4, Enhanced Weathering 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Assessment of solid ikaite release into seawater – implications for ocean alkalinity enhancement](https://openalex.org/W7138876697)<br><small>with Stefan Baltruschat, [Charly A. Moras](/cdr-researcher-census/researchers/charly-a-moras-a5020057/), J. T. Hartmann, [Laura Bastianini](/cdr-researcher-census/researchers/laura-bastianini-a5025578/), [Niels Suitner](/cdr-researcher-census/researchers/niels-suitner-a5035414/), [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/)</small> | Ocean CDR | 1 |
+| 2026 | [Assessment of solid ikaite release into seawater – implications for ocean alkalinity enhancement](https://doi.org/10.1016/j.apgeochem.2026.106781)<br><small>with Stefan Baltruschat, [Charly A. Moras](/cdr-researcher-census/researchers/charly-a-moras-a5020057/), J. T. Hartmann, [Laura Bastianini](/cdr-researcher-census/researchers/laura-bastianini-a5025578/), [Niels Suitner](/cdr-researcher-census/researchers/niels-suitner-a5035414/), [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/)</small> | Ocean CDR | 1 |
 | 2025 | [Stability of alkalinity in the land-ocean transition zone: a geochemical CDR perspective for the Elbe River, Germany](https://doi.org/10.1088/1748-9326/adeeab)<br><small>Environmental Research Letters · with Mingyang Tian, [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/), [Niels Suitner](/cdr-researcher-census/researchers/niels-suitner-a5035414/), Stephan Kempe, [Thorben Amann](/cdr-researcher-census/researchers/thorben-amann-a5051923/), [Charly A. Moras](/cdr-researcher-census/researchers/charly-a-moras-a5020057/)</small> | Enhanced Weathering; Ocean CDR | 7 |
 | 2024 | [Ocean alkalinity enhancement approaches and the predictability of runaway precipitation processes: results of an experimental study to determine critical alkalinity ranges for safe and sustainable application scenarios](https://doi.org/10.5194/bg-21-4587-2024)<br><small>Biogeosciences · with [Niels Suitner](/cdr-researcher-census/researchers/niels-suitner-a5035414/), [Charly A. Moras](/cdr-researcher-census/researchers/charly-a-moras-a5020057/), [Giulia Faucher](/cdr-researcher-census/researchers/giulia-faucher-a5029772/), [Julieta Schneider](/cdr-researcher-census/researchers/julieta-schneider-a5032139/), [Ulf Riebesell](/cdr-researcher-census/researchers/ulf-riebesell-a5005675/), [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/)</small> | Ocean CDR | 71 |
 | 2024 | [Exploratory Review on Environmental Aspects of Enhanced Weathering as a Carbon Dioxide Removal Method](https://doi.org/10.3390/min14010075)<br><small>Minerals · with Veerle Vandeginste, Yukun Ji</small> | Enhanced Weathering | 51 |

@@ -1,7 +1,7 @@
 ---
 title: "Binoy Sarkar"
 description: "Binoy Sarkar, University of South Australia, Australia. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 2014 by activity, 80 by citations). 310 publications, h-index 90, 26,731 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/binoy-sarkar-a5083577/"
 layout: "researcher"
 pathway: "Biochar"
@@ -45,12 +45,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 3, Mineralization 1, Enhanced Weathering 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: Biochar 3, Mineralization 1, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Biochar-driven CO2 mineralization into stable inorganic carbon via mineral carbonation](https://openalex.org/W7213973620)<br><small>with Ga‐Been Lee, Kitae Baek, Shakya Abeysinghe, Won‐Gune Jeong</small> | Biochar; Mineralization | 0 |
-| 2024 | [Biochar Addition Increased Soil Carbon Storage but Did Not Exacerbate Soil Carbon Emission in Young Subtropical Plantation Forest](https://openalex.org/W4399042904)<br><small>with Longbing Sha, Nan Sun, Saiqiang Li, Xiaodong Yang, Xu Luo, Yongchao Gao and 1 more</small> | Biochar | 19 |
+| 2026 | [Biochar-driven CO2 mineralization into stable inorganic carbon via mineral carbonation](https://doi.org/10.1016/j.biombioe.2026.110111)<br><small>with Ga‐Been Lee, Kitae Baek, Shakya Abeysinghe, Won‐Gune Jeong</small> | Biochar; Mineralization | 0 |
+| 2024 | [Biochar Addition Increased Soil Carbon Storage but Did Not Exacerbate Soil Carbon Emission in Young Subtropical Plantation Forest](https://doi.org/10.3390/f15060917)<br><small>with Longbing Sha, Nan Sun, Saiqiang Li, Xiaodong Yang, Xu Luo, Yongchao Gao and 1 more</small> | Biochar | 19 |
 | 2022 | [Meta-Analysis for Quantifying Carbon Sequestration and Greenhouse Gas Emission in Paddy Soils One Year after Biochar Application](https://doi.org/10.3390/agronomy12123065)<br><small>Agronomy · with Fei Bu, [Jun Meng](/cdr-researcher-census/researchers/jun-meng-a5100619/), [Nanthi Bolan](/cdr-researcher-census/researchers/nanthi-bolan-a5007065/), Qiong Nan, Wushuang Li, Hailong Wang</small> | Biochar | 29 |
 | 2021 | [Effects of mineralogy, chemistry and physical properties of basalts on carbon capture potential and plant-nutrient element release via enhanced weathering](https://doi.org/10.1016/j.apgeochem.2021.105023)<br><small>Applied Geochemistry · with [Amy L. Lewis](/cdr-researcher-census/researchers/amy-l-lewis-a5050000/), [Evan H. DeLucia](/cdr-researcher-census/researchers/evan-h-delucia-a5044416/), [I. B. Kantola](/cdr-researcher-census/researchers/i-b-kantola-a5084112/), [Jonathan R. Leake](/cdr-researcher-census/researchers/jonathan-r-leake-a5082439/), [Kalu Davies](/cdr-researcher-census/researchers/kalu-davies-a5004833/), [Kok Loong Yeong](/cdr-researcher-census/researchers/kok-loong-yeong-a5006137/) and 10 more</small> | Enhanced Weathering | 219 |
 

@@ -1,7 +1,7 @@
 ---
 title: "Brooklyn Lash"
 description: "Brooklyn Lash, University of Colorado Boulder, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 290 by activity, 56 by citations). 1 publications, h-index 1, 34 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/brooklyn-lash-a5098945/"
 layout: "researcher"
 pathway: "Biochar"
@@ -42,11 +42,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-1 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 1, Biomass Burial 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant works since 2021, by pathway: Biochar 1, Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2024 | [Effect of Algal Biomass on the Properties of Calcium Sulfoaluminate Cement](https://openalex.org/W4399174045)<br><small>with [B. Cansu Acarturk](/cdr-researcher-census/researchers/b-cansu-acarturk-a5089906/), [Matthew A. Jungclaus](/cdr-researcher-census/researchers/matthew-a-jungclaus-a5095109/), [Wil V. Srubar](/cdr-researcher-census/researchers/wil-v-srubar-a5076986/)</small> | Biochar; Biomass Burial | 34 |
+| 2024 | [Effect of Algal Biomass on the Properties of Calcium Sulfoaluminate Cement](https://doi.org/10.1021/acssuschemeng.4c01007)<br><small>with [B. Cansu Acarturk](/cdr-researcher-census/researchers/b-cansu-acarturk-a5089906/), [Matthew A. Jungclaus](/cdr-researcher-census/researchers/matthew-a-jungclaus-a5095109/), [Wil V. Srubar](/cdr-researcher-census/researchers/wil-v-srubar-a5076986/)</small> | Biochar; Biomass Burial | 34 |
 
 ---
 

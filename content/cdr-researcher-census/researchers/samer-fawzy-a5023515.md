@@ -1,7 +1,7 @@
 ---
 title: "Samer Fawzy"
 description: "Samer Fawzy, Queen's University Belfast, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 275 by activity, 22 by citations; Europe rank 85 by activity, 6 by citations). 30 publications, h-index 18, 7,655 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/samer-fawzy-a5023515/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 5. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Biochar 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Atmospheric carbon removal via industrial biochar systems: a techno-economic-environmental assessment](https://openalex.org/W7154800275) | Biochar | 0 |
+| 2026 | [Atmospheric carbon removal via industrial biochar systems: a techno-economic-environmental assessment](https://doi.org/10.17034/32634348) | Biochar | 0 |
 | 2023 | [Biomass residue to carbon dioxide removal: quantifying the global impact of biochar](https://doi.org/10.1007/s42773-023-00258-2)<br><small>Biochar · with David Lefebvre, [Ahmed I. Osman](/cdr-researcher-census/researchers/ahmed-i-osman-a5035770/), Camila Aquije, Kathleen Draper, Thomas A. Trabold</small> | Biochar | 124 |
 | 2022 | [Biochar for agronomy, animal farming, anaerobic digestion, composting, water treatment, soil remediation, construction, energy storage, and carbon sequestration: a review](https://doi.org/10.1007/s10311-022-01424-x)<br><small>Environmental Chemistry Letters · with [Ahmed I. Osman](/cdr-researcher-census/researchers/ahmed-i-osman-a5035770/), [Abbas Abdullah Ajlan](/cdr-researcher-census/researchers/abbas-abdullah-ajlan-a5070433/), [Ahmed M. Elgarahy](/cdr-researcher-census/researchers/ahmed-m-elgarahy-a5076554/), [M. I. A. Abdel Maksoud](/cdr-researcher-census/researchers/m-i-a-abdel-maksoud-a5091701/), [Mahmoud Yousry](/cdr-researcher-census/researchers/mahmoud-yousry-a5058213/), [Marwa El‐Azazy](/cdr-researcher-census/researchers/marwa-elazazy-a5089720/) and 4 more</small> | Biochar | 585 |
 | 2022 | [Atmospheric carbon removal via industrial biochar systems: A techno-economic-environmental study](https://doi.org/10.1016/j.jclepro.2022.133660)<br><small>Journal of Cleaner Production · with [Ahmed I. Osman](/cdr-researcher-census/researchers/ahmed-i-osman-a5035770/), Ala’a H. Al‐Muhtaseb, Donal Moran, [Neha Mehta](/cdr-researcher-census/researchers/neha-mehta-a5026278/), [David W. Rooney](/cdr-researcher-census/researchers/david-w-rooney-a5103043/)</small> | Biochar | 221 |

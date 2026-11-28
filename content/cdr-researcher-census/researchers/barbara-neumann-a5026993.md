@@ -1,7 +1,7 @@
 ---
 title: "Barbara Neumann"
 description: "Barbara Neumann, Research Institute for Sustainability at GFZ, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 40 by activity, 477 by citations; Europe rank 22 by activity, 168 by citations). 67 publications, h-index 17, 5,178 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/barbara-neumann-a5026993/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,21 +44,18 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-11 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 11. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: Ocean CDR 8. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Marine carbon dioxide removal: an emerging topic for ocean governance and the sustainability agenda](https://openalex.org/W7160529807)<br><small>with [Lina Röschel](/cdr-researcher-census/researchers/lina-roschel-a5025340/), [Miranda Boettcher](/cdr-researcher-census/researchers/miranda-boettcher-a5061263/), Neil Craik</small> | Ocean CDR | 2 |
-| 2026 | [20: Marine carbon dioxide removal: an emerging topic for ocean governance and the sustainability agenda](https://openalex.org/W7154931791)<br><small>with [Lina Röschel](/cdr-researcher-census/researchers/lina-roschel-a5025340/), M. Böttcher, N. Craik, Global Sustainability Governance</small> | Ocean CDR | 0 |
-| 2026 | [20: Marine carbon dioxide removal: an emerging topic for ocean governance and the sustainability agenda](https://openalex.org/W7214270680)<br><small>with [Lina Röschel](/cdr-researcher-census/researchers/lina-roschel-a5025340/), [Miranda Boettcher](/cdr-researcher-census/researchers/miranda-boettcher-a5061263/), Neil Craik</small> | Ocean CDR | 0 |
+| 2026 | [Marine carbon dioxide removal: an emerging topic for ocean governance and the sustainability agenda](https://doi.org/10.4337/9781803923574.00031)<br><small>with [Lina Röschel](/cdr-researcher-census/researchers/lina-roschel-a5025340/), [Miranda Boettcher](/cdr-researcher-census/researchers/miranda-boettcher-a5061263/), Neil Craik</small> | Ocean CDR | 2 |
 | 2025 | [Prospects and Challenges of Investigating Ocean-Based Negative Emission Technologies: Insights from the OceanNETs Project](https://doi.org/10.3289/oceannets_d7.10-12)<br><small>with Markus Schartau, Adriaan Perrels, Anusha Sathyanadh, Christine Merk, [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), GR Andersen and 14 more</small> | Ocean CDR | 1 |
 | 2025 | [Governance of marine carbon dioxide removal - gaps, challenges and pathways](https://doi.org/10.5194/oos2025-191)<br><small>preprint · with [Lina Röschel](/cdr-researcher-census/researchers/lina-roschel-a5025340/)</small> | Ocean CDR | 0 |
-| 2025 | [Deliverable 7](https://publications.rifs-potsdam.de/pubman/item/item_6004726)<br><small>Publication Database IASS (Institute for Advanced Sustainability Studies (IASS)) · with M. Schartau, A. Perrels, A. Sathyanadh, C. M. Fowler, C. Merk, D. Keller and 15 more</small> | Ocean CDR | 0 |
 | 2024 | [Good governance of marine carbon dioxide removal, Policy Brief](http://dx.doi.org/10.3289/oceannets_d2.6)<br><small>with [Lina Röschel](/cdr-researcher-census/researchers/lina-roschel-a5025340/)</small> | Ocean CDR | 2 |
-| 2024 | [Report on regional and global governance challenges and opportunities for emerging ocean-based NETs](https://openalex.org/W4401397891)<br><small>with [Lina Röschel](/cdr-researcher-census/researchers/lina-roschel-a5025340/)</small> | Ocean CDR | 2 |
+| 2024 | [Report on regional and global governance challenges and opportunities for emerging ocean-based NETs](https://doi.org/10.3289/oceannets_d2.5)<br><small>with [Lina Röschel](/cdr-researcher-census/researchers/lina-roschel-a5025340/)</small> | Ocean CDR | 2 |
 | 2023 | [Ocean-based negative emissions technologies: a governance framework review](https://doi.org/10.3389/fmars.2023.995130)<br><small>Frontiers in Marine Science · with [Lina Röschel](/cdr-researcher-census/researchers/lina-roschel-a5025340/)</small> | Ocean CDR | 36 |
 | 2022 | [Achieving Climate Neutrality and Paris Agreement Goals: Opportunities for Ocean-Based Methods of Carbon Dioxide Removal, Science Policy Brief](https://doi.org/10.3289/cdrmare.oceannets_1)<br><small>with [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), Alexander Proelß, [Andreas Oschlies](/cdr-researcher-census/researchers/andreas-oschlies-a5063745/), Judith Meyer, Sandra Ketelhake, [Wilfried Rickels](/cdr-researcher-census/researchers/wilfried-rickels-a5020112/)</small> | Ocean CDR | 4 |
-| 2022 | [Summary report on Workshop 1 on governance for ocean-based negative emissions technologies](https://openalex.org/W4281759560)<br><small>with Linda Röschel</small> | Ocean CDR | 0 |
+| 2022 | [Summary report on Workshop 1 on governance for ocean-based negative emissions technologies](https://doi.org/10.3289/oceannets_d2.3)<br><small>with Linda Röschel</small> | Ocean CDR | 0 |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Huanyu Li"
 description: "Huanyu Li, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 223 by activity, 95 by citations). 101 publications, h-index 34, 3,739 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/huanyu-li-a5020963/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,14 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: Biochar 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Biochar-augmented carbon-negative concrete](https://openalex.org/W7119537669)<br><small>with [Binglin Guo](/cdr-researcher-census/researchers/binglin-guo-a5037100/), Gang Huang, Joseph H. Yan, Lei Wang, [Ping Ye](/cdr-researcher-census/researchers/ping-ye-a5002718/), Yaqian Shi and 1 more</small> | Biochar | 1 |
-| 2026 | [Accelerating construction decarbonization: biochar-Limestone Calcined Clay Cement (LC3) synergy for carbon mitigation and performance enhancement](https://openalex.org/W7219591889)<br><small>with Gang Huang, Junyi Zhang, [Lei Wang](/cdr-researcher-census/researchers/lei-wang-a5100435/), Liang Chen, Ning Zhang, Yan Xia and 2 more</small> | Biochar | 0 |
+| 2026 | [Biochar-augmented carbon-negative concrete](https://doi.org/10.1016/b978-0-443-22037-1.00006-9)<br><small>with [Binglin Guo](/cdr-researcher-census/researchers/binglin-guo-a5037100/), Gang Huang, Joseph H. Yan, [Lei Wang](/cdr-researcher-census/researchers/lei-wang-a5100435/), [Ping Ye](/cdr-researcher-census/researchers/ping-ye-a5002718/), Yaqian Shi and 1 more</small> | Biochar | 1 |
+| 2026 | [Accelerating construction decarbonization: biochar-Limestone Calcined Clay Cement (LC3) synergy for carbon mitigation and performance enhancement](https://doi.org/10.1016/j.jenvman.2026.131073)<br><small>with Gang Huang, Junyi Zhang, [Lei Wang](/cdr-researcher-census/researchers/lei-wang-a5100435/), Liang Chen, Ning Zhang, Yan Xia and 2 more</small> | Biochar | 0 |
 | 2023 | [Biochar for sustainable construction industry](https://doi.org/10.1016/b978-0-323-91873-2.00015-7)<br><small>Elsevier eBooks · with [Daniel C.W. Tsang](/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/), [Jian Yang](/cdr-researcher-census/researchers/jian-yang-a5087117/), [Lei Wang](/cdr-researcher-census/researchers/lei-wang-a5100435/), [Yuying Zhang](/cdr-researcher-census/researchers/yuying-zhang-a5100661/), [Viktor Mechtcherine](/cdr-researcher-census/researchers/viktor-mechtcherine-a5090463/)</small> | Biochar | 48 |
-| 2021 | [Biochar-augmented carbon-negative concrete](https://openalex.org/W3217577262)<br><small>with [Daniel C.W. Tsang](/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/), [Jian Yang](/cdr-researcher-census/researchers/jian-yang-a5087117/), Junfeng Chen, [Lei Wang](/cdr-researcher-census/researchers/lei-wang-a5100435/), Liang Chen, [Shaoqin Ruan](/cdr-researcher-census/researchers/shaoqin-ruan-a5007188/) and 2 more</small> | Biochar | 346 |
+| 2021 | [Biochar-augmented carbon-negative concrete](https://doi.org/10.1016/j.cej.2021.133946)<br><small>with [Daniel C.W. Tsang](/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/), [Jian Yang](/cdr-researcher-census/researchers/jian-yang-a5087117/), Junfeng Chen, [Lei Wang](/cdr-researcher-census/researchers/lei-wang-a5100435/), Liang Chen, [Shaoqin Ruan](/cdr-researcher-census/researchers/shaoqin-ruan-a5007188/) and 2 more</small> | Biochar | 346 |
 
 ---
 

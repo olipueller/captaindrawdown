@@ -1,7 +1,7 @@
 ---
 title: "S. Sivaramakrishnan"
 description: "S. Sivaramakrishnan, Bharathidasan University, India. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 38 by activity, 5907 by citations). 120 publications, h-index 34, 3,987 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/s-sivaramakrishnan-a5001654/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,17 +44,17 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 7. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Biochar 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Economic and social sustainability of biochar](https://openalex.org/W4417060832)<br><small>with [N.D. Shrinithivihahshini](/cdr-researcher-census/researchers/nd-shrinithivihahshini-a5120592/)</small> | Biochar | 1 |
-| 2025 | [Regulatory considerations for biochar](https://openalex.org/W4417060849)<br><small>with [N.D. Shrinithivihahshini](/cdr-researcher-census/researchers/nd-shrinithivihahshini-a5120592/)</small> | Biochar | 0 |
+| 2025 | [Economic and social sustainability of biochar](https://doi.org/10.1016/b978-0-443-43794-6.00005-8)<br><small>with [N.D. Shrinithivihahshini](/cdr-researcher-census/researchers/nd-shrinithivihahshini-a5120592/)</small> | Biochar | 1 |
+| 2025 | [Regulatory considerations for biochar](https://doi.org/10.1016/b978-0-443-43794-6.00009-5)<br><small>with [N.D. Shrinithivihahshini](/cdr-researcher-census/researchers/nd-shrinithivihahshini-a5120592/)</small> | Biochar | 0 |
 | 2025 | [Biochar for carbon sequestration and greenhouse gas mitigation](https://doi.org/10.1016/b978-0-443-43794-6.00011-3)<br><small>Biochar · with [N.D. Shrinithivihahshini](/cdr-researcher-census/researchers/nd-shrinithivihahshini-a5120592/)</small> | Biochar | 0 |
-| 2025 | [Techno-economic assessment of biochar production](https://openalex.org/W4417061097)<br><small>with [N.D. Shrinithivihahshini](/cdr-researcher-census/researchers/nd-shrinithivihahshini-a5120592/)</small> | Biochar | 0 |
-| 2025 | [Summary](https://openalex.org/W4417061118)<br><small>with S. Sivaramakrishnan, [N.D. Shrinithivihahshini](/cdr-researcher-census/researchers/nd-shrinithivihahshini-a5120592/)</small> | Biochar | 0 |
-| 2025 | [Overview](https://openalex.org/W4417061340)<br><small>with [N.D. Shrinithivihahshini](/cdr-researcher-census/researchers/nd-shrinithivihahshini-a5120592/)</small> | Biochar | 0 |
-| 2025 | [Practical guidelines for biochar implementation](https://openalex.org/W4417061664)<br><small>with [N.D. Shrinithivihahshini](/cdr-researcher-census/researchers/nd-shrinithivihahshini-a5120592/)</small> | Biochar | 0 |
+| 2025 | [Techno-economic assessment of biochar production](https://doi.org/10.1016/b978-0-443-43794-6.00004-6)<br><small>with [N.D. Shrinithivihahshini](/cdr-researcher-census/researchers/nd-shrinithivihahshini-a5120592/)</small> | Biochar | 0 |
+| 2025 | [Summary](https://doi.org/10.1016/b978-0-443-43794-6.00002-2)<br><small>with S. Sivaramakrishnan, [N.D. Shrinithivihahshini](/cdr-researcher-census/researchers/nd-shrinithivihahshini-a5120592/)</small> | Biochar | 0 |
+| 2025 | [Overview](https://doi.org/10.1016/b978-0-443-43794-6.00006-x)<br><small>with [N.D. Shrinithivihahshini](/cdr-researcher-census/researchers/nd-shrinithivihahshini-a5120592/)</small> | Biochar | 0 |
+| 2025 | [Practical guidelines for biochar implementation](https://doi.org/10.1016/b978-0-443-43794-6.00003-4)<br><small>with [N.D. Shrinithivihahshini](/cdr-researcher-census/researchers/nd-shrinithivihahshini-a5120592/)</small> | Biochar | 0 |
 
 ---
 

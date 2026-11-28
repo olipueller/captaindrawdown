@@ -1,7 +1,7 @@
 ---
 title: "Yuxuan Chen"
 description: "Yuxuan Chen, Stanford University, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 63 by activity, 123 by citations). 7 publications, h-index 4, 92 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/yuxuan-chen-a5100342/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -44,13 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Mineralization 3, DAC 2, Enhanced Weathering 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Mineralization 2, Enhanced Weathering 1, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [Thermal Ca2+/Mg2+ exchange reactions to synthesize CO2 removal materials](https://doi.org/10.1038/s41586-024-08499-2)<br><small>Nature · with [Matthew W. Kanan](/cdr-researcher-census/researchers/matthew-w-kanan-a5025223/)</small> | Enhanced Weathering; Mineralization | 58 |
-| 2025 | [Membrane-free electrochemical production of acid and base solutions capable of processing ultramafic rocks](https://openalex.org/W4415923512)<br><small>with Benjamin P. Charnay, Ethan R. Sauvé, Jason Misleh, Jestin Gage Wright, [Matthew W. Kanan](/cdr-researcher-census/researchers/matthew-w-kanan-a5025223/), Rishi G. Agarwal and 2 more</small> | DAC; Mineralization | 20 |
-| 2023 | [Thermal Ca^2+/Mg^2+ Exchange Reactions to Transform Abundant Silicates Into Alkaline Materials for Carbon Dioxide Removal](https://doi.org/10.26434/chemrxiv-2023-wvwv9)<br><small>preprint · with [Matthew W. Kanan](/cdr-researcher-census/researchers/matthew-w-kanan-a5025223/)</small> | DAC; Mineralization | 1 |
+| 2025 | [Membrane-free electrochemical production of acid and base solutions capable of processing ultramafic rocks](https://doi.org/10.1038/s41467-025-64595-5)<br><small>with Benjamin P. Charnay, Ethan R. Sauvé, Jason Misleh, Jestin Gage Wright, [Matthew W. Kanan](/cdr-researcher-census/researchers/matthew-w-kanan-a5025223/), Rishi G. Agarwal and 2 more</small> | DAC; Mineralization | 20 |
 
 ---
 

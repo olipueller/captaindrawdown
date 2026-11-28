@@ -1,7 +1,7 @@
 ---
 title: "Wei Wang"
 description: "Wei Wang, Shaoxing University, China. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 78 by activity, 878 by citations). 163 publications, h-index 30, 2,555 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/wei-wang-a5100779/"
 layout: "researcher"
 pathway: "Biochar"
@@ -45,12 +45,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 2, Mineralization 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Biochar 2, Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Preparation of negative carbon cement soil by corn straw biochar collaborative carbonization technology: Mechanical properties, carbon sequestration evaluation, microscopic mechanism](https://openalex.org/W7165862009)<br><small>with Pengfei Wei, Chenjun Wang, Na Li, Ping Jiang, Xukun Ma, Ying Liu and 1 more</small> | Biochar; Mineralization | 5 |
-| 2026 | [Experimental study on mechanical properties, microscopic mechanisms, and carbon sequestration evaluation of cement soil modified with bamboo biochar](https://openalex.org/W7222941169)<br><small>with Hongxiang Wu, Jiajia Fu, Jiawei Yang, Na Li, Xudong Wang, Erlu Wu</small> | Biochar; Mineralization | 0 |
+| 2026 | [Preparation of negative carbon cement soil by corn straw biochar collaborative carbonization technology: Mechanical properties, carbon sequestration evaluation, microscopic mechanism](https://doi.org/10.1016/j.jenvman.2026.130264)<br><small>with Pengfei Wei, Chenjun Wang, Na Li, Ping Jiang, Xukun Ma, Ying Liu and 1 more</small> | Biochar; Mineralization | 5 |
+| 2026 | [Experimental study on mechanical properties, microscopic mechanisms, and carbon sequestration evaluation of cement soil modified with bamboo biochar](https://doi.org/10.1016/j.cscm.2026.e06646)<br><small>with Hongxiang Wu, Jiajia Fu, Jiawei Yang, Na Li, Xudong Wang, Erlu Wu</small> | Biochar; Mineralization | 0 |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "﻿Zanna Chase"
 description: "﻿Zanna Chase, University of Tasmania, Australia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 434 by activity, 60 by citations). 215 publications, h-index 42, 5,584 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/zanna-chase-a5008038/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Ocean CDR 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Monitoring, reporting, and verification of marine carbon dioxide removal: Exploring scientific consensus and divergences across continents](https://openalex.org/W7160088355)<br><small>with Linn J. Hoffmann, Abbie Akinyi Allela, Abubakari Munna, [Adam V. Subhas](/cdr-researcher-census/researchers/adam-v-subhas-a5048374/), Adrienne Sutton, Alicia Karspeck and 77 more</small> | Ocean CDR | 2 |
+| 2026 | [Monitoring, reporting, and verification of marine carbon dioxide removal: Exploring scientific consensus and divergences across continents](https://doi.org/10.1525/elementa.2025.00113)<br><small>with Linn J. Hoffmann, Abbie Akinyi Allela, Abubakari Munna, [Adam V. Subhas](/cdr-researcher-census/researchers/adam-v-subhas-a5048374/), Adrienne Sutton, Alicia Karspeck and 77 more</small> | Ocean CDR | 2 |
 | 2024 | [Investigating the effect of silicate- and calcium-based ocean alkalinity enhancement on diatom silicification](https://doi.org/10.5194/bg-21-2777-2024)<br><small>Biogeosciences · with [Aaron Ferderer](/cdr-researcher-census/researchers/aaron-ferderer-a5058513/), [Kai G. Schulz](/cdr-researcher-census/researchers/kai-g-schulz-a5091734/), Kirralee G. Baker, [Ulf Riebesell](/cdr-researcher-census/researchers/ulf-riebesell-a5005675/), [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/)</small> | Ocean CDR | 62 |
 | 2022 | [Assessing the influence of ocean alkalinity enhancement on a coastal phytoplankton community](https://doi.org/10.5194/bg-19-5375-2022)<br><small>Biogeosciences · with [Aaron Ferderer](/cdr-researcher-census/researchers/aaron-ferderer-a5058513/), Fraser Kennedy, [Kai G. Schulz](/cdr-researcher-census/researchers/kai-g-schulz-a5091734/), [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/)</small> | Ocean CDR | 185 |
 

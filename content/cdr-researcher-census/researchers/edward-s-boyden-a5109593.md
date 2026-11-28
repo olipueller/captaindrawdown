@@ -1,7 +1,7 @@
 ---
 title: "Edward S. Boyden"
 description: "Edward S. Boyden, Howard Hughes Medical Institute, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1015 by activity, 61 by citations). 507 publications, h-index 104, 50,940 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/edward-s-boyden-a5109593/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -42,12 +42,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 2, Mineralization 2, Ocean CDR 2. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Enhanced Weathering 2, Mineralization 2, Ocean CDR 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2022 | [Geochemical Negative Emissions Technologies: Part I. Review](https://doi.org/10.3389/fclim.2022.879133)<br><small>Frontiers in Climate · with [James Campbell](/cdr-researcher-census/researchers/james-campbell-a5089134/), [Cara Nichole Maesano](/cdr-researcher-census/researchers/cara-nichole-maesano-a5016028/), [Daniel G. Pike](/cdr-researcher-census/researchers/daniel-g-pike-a5088728/), [Daniel Goodwin](/cdr-researcher-census/researchers/daniel-goodwin-a5039142/), [Loren L. Looger](/cdr-researcher-census/researchers/loren-l-looger-a5054436/), [Olivia Hawrot](/cdr-researcher-census/researchers/olivia-hawrot-a5085624/) and 5 more</small> | Enhanced Weathering; Mineralization; Ocean CDR | 92 |
-| 2022 | [Geochemical Negative Emissions Technologies: Part II. Roadmap](https://openalex.org/W4295093266)<br><small>with [Cara Nichole Maesano](/cdr-researcher-census/researchers/cara-nichole-maesano-a5016028/), [Daniel G. Pike](/cdr-researcher-census/researchers/daniel-g-pike-a5088728/), [Daniel Goodwin](/cdr-researcher-census/researchers/daniel-goodwin-a5039142/), [James Campbell](/cdr-researcher-census/researchers/james-campbell-a5089134/), [Loren L. Looger](/cdr-researcher-census/researchers/loren-l-looger-a5054436/), [Olivia Hawrot](/cdr-researcher-census/researchers/olivia-hawrot-a5085624/) and 5 more</small> | Enhanced Weathering; Mineralization; Ocean CDR | 21 |
+| 2022 | [Geochemical Negative Emissions Technologies: Part II. Roadmap](https://doi.org/10.3389/fclim.2022.945332)<br><small>with [Cara Nichole Maesano](/cdr-researcher-census/researchers/cara-nichole-maesano-a5016028/), [Daniel G. Pike](/cdr-researcher-census/researchers/daniel-g-pike-a5088728/), [Daniel Goodwin](/cdr-researcher-census/researchers/daniel-goodwin-a5039142/), [James Campbell](/cdr-researcher-census/researchers/james-campbell-a5089134/), [Loren L. Looger](/cdr-researcher-census/researchers/loren-l-looger-a5054436/), [Olivia Hawrot](/cdr-researcher-census/researchers/olivia-hawrot-a5085624/) and 5 more</small> | Enhanced Weathering; Mineralization; Ocean CDR | 21 |
 
 ---
 

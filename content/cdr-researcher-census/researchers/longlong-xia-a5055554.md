@@ -1,7 +1,7 @@
 ---
 title: "Longlong Xia"
 description: "Longlong Xia, State Key Laboratory of Soil and Sustainable Agriculture, Germany. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 206 by activity, 98 by citations; Europe rank 72 by activity, 29 by citations). 119 publications, h-index 42, 7,739 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/longlong-xia-a5055554/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: Biochar 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Biochar saved over half of water and nitrogen compared to conventional management by improving soil structure and organic carbon](https://openalex.org/W7201887346)<br><small>with Sheng Zhang, [Ji Liu](/cdr-researcher-census/researchers/ji-liu-a5100396/), Lihua Xue, Mo Chen, Wei Xue and 6 more</small> | Biochar | 0 |
-| 2025 | [Sustained benefits of long-term biochar application for food security and climate change mitigation](https://openalex.org/W4413109231)<br><small>with Chaopu Ti, Guangmu Tang, Hongguang Cai, Jia Liu, Jingrui Yang, Jun Meng and 15 more</small> | Biochar | 82 |
+| 2026 | [Biochar saved over half of water and nitrogen compared to conventional management by improving soil structure and organic carbon](https://doi.org/10.1016/j.still.2026.107425)<br><small>with Sheng Zhang, [Ji Liu](/cdr-researcher-census/researchers/ji-liu-a5100396/), Lihua Xue, Mo Chen, Wei Xue and 6 more</small> | Biochar | 0 |
+| 2025 | [Sustained benefits of long-term biochar application for food security and climate change mitigation](https://doi.org/10.1073/pnas.2509237122)<br><small>with Chaopu Ti, Guangmu Tang, Hongguang Cai, Jia Liu, Jingrui Yang, Jun Meng and 15 more</small> | Biochar | 82 |
 | 2024 | [Biochar application reduced carbon footprint of maize production in the saline−alkali soils](https://doi.org/10.1016/j.agee.2024.109001)<br><small>Agriculture Ecosystems & Environment · with Sheng Zhang, [Ji Liu](/cdr-researcher-census/researchers/ji-liu-a5100396/), Lihua Xue, Pingping Jia, Xingming Hao, Ying Feng and 1 more</small> | Biochar | 36 |
 | 2023 | [Integrated biochar solutions can achieve carbon-neutral staple crop production](https://doi.org/10.1038/s43016-023-00694-0)<br><small>Nature Food · with Chaopu Ti, [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/), [Kees Jan van Groenigen](/cdr-researcher-census/researchers/kees-jan-van-groenigen-a5048463/), [Klaus Butterbach‐Bahl](/cdr-researcher-census/researchers/klaus-butterbachbahl-a5011061/), Liang Cao and 8 more</small> | Biochar | 262 |
 

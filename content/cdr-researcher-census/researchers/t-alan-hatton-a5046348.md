@@ -1,7 +1,7 @@
 ---
 title: "T. Alan Hatton"
 description: "T. Alan Hatton, Massachusetts Institute of Technology, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 91 by activity, 46 by citations). 623 publications, h-index 111, 42,502 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/t-alan-hatton-a5046348/"
 layout: "researcher"
 pathway: "DAC"
@@ -44,15 +44,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-17 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 12, Ocean CDR 7. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+17 CDR-relevant works since 2021, by pathway: DAC 12, Ocean CDR 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [A Compact Hollow Fiber Electrode Assembly Architecture for Continuous Electrochemical Marine Carbon Dioxide Removal](https://openalex.org/W7165182037)<br><small>with I O Park, Jung Hun Lee, Seung‐Jeong Oh, Young Hun Lee, [Dong‐Yeun Koh](/cdr-researcher-census/researchers/dongyeun-koh-a5082658/)</small> | Ocean CDR | 0 |
-| 2026 | [Bismuth-Driven Flow-Through pH Swing Architecture for Membrane-Free Electrochemical Marine Carbon Removal](https://openalex.org/W7172424872)<br><small>with Alex Koh-Bell, David J. Kim, Dongwoo Kim, Fabian J. Dickhardt, Michael P. Nitzsche, Nikolaos Tsakiris and 2 more</small> | Ocean CDR | 0 |
-| 2026 | [Electrochemically Driven Sorbent-Mediated Recovery of CO2 in Marine Inorganic Carbon Extraction Processes](https://openalex.org/W7202115631)<br><small>with Michael P. Nitzsche, Annlin Su, Kripa K. Varanasi, Michael Massen‐Hane</small> | Ocean CDR | 0 |
+| 2026 | [A Compact Hollow Fiber Electrode Assembly Architecture for Continuous Electrochemical Marine Carbon Dioxide Removal](https://doi.org/10.1002/aenm.71205)<br><small>with I O Park, Jung Hun Lee, Seung‐Jeong Oh, Young Hun Lee, [Dong‐Yeun Koh](/cdr-researcher-census/researchers/dongyeun-koh-a5082658/)</small> | Ocean CDR | 0 |
+| 2026 | [Bismuth-Driven Flow-Through pH Swing Architecture for Membrane-Free Electrochemical Marine Carbon Removal](https://doi.org/10.1021/acselectrochem.6c00128)<br><small>with Alex Koh-Bell, David J. Kim, Dongwoo Kim, Fabian J. Dickhardt, Michael P. Nitzsche, Nikolaos Tsakiris and 2 more</small> | Ocean CDR | 0 |
+| 2026 | [Electrochemically Driven Sorbent-Mediated Recovery of CO2 in Marine Inorganic Carbon Extraction Processes](https://doi.org/10.1021/acs.est.5c14189)<br><small>with Michael P. Nitzsche, Annlin Su, Kripa K. Varanasi, Michael Massen‐Hane</small> | Ocean CDR | 0 |
 | 2025 | [Design of Electrified Fiber Sorbents for Direct Air Capture with Electrically‐Driven Temperature Vacuum Swing Adsorption](https://doi.org/10.1002/adma.202504542)<br><small>Advanced Materials · with Young Hun Lee, Aqil Jamal, Hwajoo Joo, [Injun Park](/cdr-researcher-census/researchers/injun-park-a5065407/), Jung Hun Lee, Michael Massen‐Hane and 2 more</small> | DAC | 24 |
-| 2025 | [Sustainable Electrochemical CO 2 Capture from Air Using Heterogenized Quinones in Aqueous Media](https://openalex.org/W4412475322)<br><small>with Kai‐Jher Tan, Maryam Abdinejad, Mathilde Reffet</small> | DAC | 13 |
+| 2025 | [Sustainable Electrochemical CO 2 Capture from Air Using Heterogenized Quinones in Aqueous Media](https://doi.org/10.1021/acssuschemeng.5c03181)<br><small>with Kai‐Jher Tan, Maryam Abdinejad, Mathilde Reffet</small> | DAC | 13 |
 | 2025 | [Feasibility and Design of Distributed Carbon Dioxide Capture Networks in Urban Environments](https://doi.org/10.1021/acssuschemeng.5c03456)<br><small>ACS Sustainable Chemistry & Engineering · with Alexandra Tavasoli, Betar M. Gallant</small> | DAC | 4 |
 | 2024 | [Visible Light-Driven CO<sub>2</sub> Capture and Release Using Photoactive Pyranine in Water in Continuous Flow](https://doi.org/10.1021/jacs.4c07278)<br><small>Journal of the American Chemical Society · with [Hyowon Seo](/cdr-researcher-census/researchers/hyowon-seo-a5085437/), Johannes Schretter, Michael Massen‐Hane</small> | DAC | 39 |
 | 2024 | [Electrochemical direct air capture and direct ocean capture: The next frontier in carbon removal](https://doi.org/10.1016/j.chempr.2023.12.015)<br><small>Chem · with [Mihrimah Ozkan](/cdr-researcher-census/researchers/mihrimah-ozkan-a5039562/), Amir Shiner, Nadežda Kongi, Steve Oldham, Edward Sanders</small> | DAC; Ocean CDR | 19 |
@@ -64,7 +64,7 @@ robots: "index, follow"
 | 2022 | [Electrochemically Mediated Direct CO<sub>2</sub> Capture by a Stackable Bipolar Cell](https://doi.org/10.1002/cssc.202102533)<br><small>ChemSusChem · with Ali Hemmatifar, Jin Soo Kang, Kai‐Jher Tan, Nil Özbek</small> | DAC | 82 |
 | 2022 | [Rail-based direct air carbon capture](https://doi.org/10.1016/j.joule.2022.06.025)<br><small>Joule · with Eric Bachman, M. Bachman, Alexandra Tavasoli, Alán Aspuru‐Guzik, Christos T. Maravelias, Erik Haites and 3 more</small> | DAC | 33 |
 | 2022 | [Nondimensional Analysis of a Hollow Fiber Membrane Contactor for Direct Air Capture](https://doi.org/10.1021/acs.iecr.2c02206)<br><small>Industrial & Engineering Chemistry Research · with Kyle M. Diederichsen</small> | DAC | 21 |
-| 2022 | [Electrochemically Modulated CO<sub>2</sub> Removal from Oceanwaters](https://openalex.org/W4309811865)<br><small>with Seoni Kim, Jack Lake, Jin Soo Kang, Kripa K. Varanasi, Michael P. Nitzsche and 1 more</small> | Ocean CDR | 0 |
+| 2022 | [Electrochemically Modulated CO<sub>2</sub> Removal from Oceanwaters](https://doi.org/10.1149/ma2022-02271039mtgabs)<br><small>with Seoni Kim, Jack Lake, Jin Soo Kang, Kripa K. Varanasi, Michael P. Nitzsche and 1 more</small> | Ocean CDR | 0 |
 
 ---
 

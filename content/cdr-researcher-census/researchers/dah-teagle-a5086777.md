@@ -1,7 +1,7 @@
 ---
 title: "D.A.H. Teagle"
 description: "D.A.H. Teagle, University of Southampton, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 137 by activity, 91 by citations; Europe rank 26 by activity, 33 by citations). 477 publications, h-index 56, 9,834 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/dah-teagle-a5086777/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -45,11 +45,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 3, Mineralization 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Enhanced Weathering 3, Mineralization 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Dissolution kinetics of platinum mine by-products for nature-based and engineered carbon dioxide removal](https://openalex.org/W7166721625)<br><small>with [Liam A. Bullock](/cdr-researcher-census/researchers/liam-a-bullock-a5076444/), A. Cunningham, D. Hasson, E. M. Mervine, E. Smith, Evelyn M. Mervine and 3 more</small> | Enhanced Weathering; Mineralization | 0 |
+| 2026 | [Dissolution kinetics of platinum mine by-products for nature-based and engineered carbon dioxide removal](https://doi.org/10.1016/j.apgeochem.2026.106964)<br><small>with [Liam A. Bullock](/cdr-researcher-census/researchers/liam-a-bullock-a5076444/), A. Cunningham, D. Hasson, E. M. Mervine, E. Smith, Evelyn M. Mervine and 3 more</small> | Enhanced Weathering; Mineralization | 0 |
 | 2023 | [Utility of Peridotite Host Rocks for Sequestering Atmospheric Carbon Dioxide](https://doi.org/10.22541/au.170319490.09706364/v1)<br><small>preprint · with J. Alexander Speer, [Juerg Matter](/cdr-researcher-census/researchers/juerg-matter-a5022955/), [Manon T. Duret](/cdr-researcher-census/researchers/manon-t-duret-a5089768/), Phil Newman, [Rachael H. James](/cdr-researcher-census/researchers/rachael-h-james-a5075056/), Rachel James and 1 more</small> | Enhanced Weathering; Mineralization | 0 |
 | 2021 | [Global Carbon Dioxide Removal Potential of Waste Materials From Metal and Diamond Mining](https://doi.org/10.3389/fclim.2021.694175)<br><small>Frontiers in Climate · with [Liam A. Bullock](/cdr-researcher-census/researchers/liam-a-bullock-a5076444/), [Juerg Matter](/cdr-researcher-census/researchers/juerg-matter-a5022955/), [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/), [Rachael H. James](/cdr-researcher-census/researchers/rachael-h-james-a5075056/)</small> | Enhanced Weathering; Mineralization | 91 |
 

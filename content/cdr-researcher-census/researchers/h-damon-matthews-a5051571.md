@@ -1,7 +1,7 @@
 ---
 title: "H. Damon Matthews"
 description: "H. Damon Matthews, Concordia University, Canada. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 148 by activity, 58 by citations). 257 publications, h-index 58, 18,623 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/h-damon-matthews-a5051571/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,12 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: CDR in general 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Temporary land carbon storage can avoid slow-responding climate changes](https://doi.org/10.21203/rs.3.rs-8725232/v1)<br><small>preprint · with Mitchell Dickau</small> | CDR in general | 0 |
-| 2026 | [Temporary carbon storage can mitigate slow-responding climate changes](https://openalex.org/W7170076161)<br><small>with Mitchell Dickau</small> | CDR in general | 0 |
+| 2026 | [Temporary carbon storage can mitigate slow-responding climate changes](https://doi.org/10.1038/s41467-026-78620-8)<br><small>with Mitchell Dickau</small> | CDR in general | 0 |
 | 2024 | [Geological Net Zero and the need for disaggregated accounting for carbon sinks](https://doi.org/10.1038/s41586-024-08326-8)<br><small>Nature · with [Myles Allen](/cdr-researcher-census/researchers/myles-allen-a5090929/), Andrew J. Weaver, [Bill Hare](/cdr-researcher-census/researchers/bill-hare-a5009552/), Chris Huntingford, [Chris Jones](/cdr-researcher-census/researchers/chris-jones-a5025928/), David J. Frame and 19 more</small> | CDR in general | 145 |
 | 2023 | [Net-zero approaches must consider Earth system impacts to achieve climate goals](https://doi.org/10.1038/s41558-023-01862-7)<br><small>Nature Climate Change · with [Kirsten Zickfeld](/cdr-researcher-census/researchers/kirsten-zickfeld-a5032945/), Alexander MacIsaac, Annalea Lohila, [Chris Jones](/cdr-researcher-census/researchers/chris-jones-a5025928/), [Glen P. Peters](/cdr-researcher-census/researchers/glen-p-peters-a5040159/), [Joeri Rogelj](/cdr-researcher-census/researchers/joeri-rogelj-a5017820/) and 4 more</small> | CDR in general | 112 |
 

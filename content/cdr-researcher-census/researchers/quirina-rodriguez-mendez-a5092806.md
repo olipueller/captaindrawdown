@@ -1,7 +1,7 @@
 ---
 title: "Quirina Rodriguez Mendez"
 description: "Quirina Rodriguez Mendez, Leibniz Association, Germany. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 63 by activity, 162 by citations; Europe rank 44 by activity, 108 by citations). 15 publications, h-index 3, 113 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/quirina-rodriguez-mendez-a5092806/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -44,18 +44,17 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: CDR in general 7, Enhanced Weathering 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: CDR in general 6, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Guidance on negative emissions for cities](https://openalex.org/W7213444348)<br><small>with BARBERI Matteo, CHEN Jia, Canova Michele, Christiaan Gevers Deynoot, Giulia Ulpiani, LI Junwei and 4 more</small> | CDR in general | 2 |
-| 2026 | [Assessing urban green roofs for CO2 removal via enhanced rock weathering in Europe](https://openalex.org/W7154580618)<br><small>with [Liam A. Bullock](/cdr-researcher-census/researchers/liam-a-bullock-a5076444/), Amy Lewis, Peter-Paul Laarhuis, Rasesh Pokharel, Robert van der Luijt, [Sabine Fuss](/cdr-researcher-census/researchers/sabine-fuss-a5011197/) and 1 more</small> | Enhanced Weathering | 1 |
-| 2026 | [Cities need robust carbon dioxide removal strategies to meet net-zero targets](https://openalex.org/W7203675938)<br><small>with Giulia Ulpiani, Christiaan Gevers Deynoot, Gema Hernández-Moral, Marco Pittalis, Nadja Vetters, [Sabine Fuss](/cdr-researcher-census/researchers/sabine-fuss-a5011197/) and 2 more</small> | CDR in general | 0 |
+| 2026 | [Guidance on negative emissions for cities](https://doi.org/10.2760/5398979)<br><small>with BARBERI Matteo, CHEN Jia, Canova Michele, Christiaan Gevers Deynoot, Giulia Ulpiani, LI Junwei and 4 more</small> | CDR in general | 2 |
+| 2026 | [Assessing urban green roofs for CO2 removal via enhanced rock weathering in Europe](https://doi.org/10.1016/j.envadv.2026.100708)<br><small>with [Liam A. Bullock](/cdr-researcher-census/researchers/liam-a-bullock-a5076444/), Amy Lewis, Peter-Paul Laarhuis, Rasesh Pokharel, Robert van der Luijt, [Sabine Fuss](/cdr-researcher-census/researchers/sabine-fuss-a5011197/) and 1 more</small> | Enhanced Weathering | 1 |
+| 2026 | [Cities need robust carbon dioxide removal strategies to meet net-zero targets](https://doi.org/10.1038/s41558-026-02676-z)<br><small>with Giulia Ulpiani, Christiaan Gevers Deynoot, Gema Hernández-Moral, Marco Pittalis, Nadja Vetters, [Sabine Fuss](/cdr-researcher-census/researchers/sabine-fuss-a5011197/) and 2 more</small> | CDR in general | 0 |
 | 2025 | [Deep uncertainty in carbon dioxide removal portfolios](https://doi.org/10.1088/1748-9326/adc613)<br><small>Environmental Research Letters · with [Felix Creutzig](/cdr-researcher-census/researchers/felix-creutzig-a5078552/), [Sabine Fuss](/cdr-researcher-census/researchers/sabine-fuss-a5011197/)</small> | CDR in general | 24 |
 | 2024 | [Assessing global urban CO2 removal](https://doi.org/10.1038/s44284-024-00069-x)<br><small>Nature Cities · with [Sabine Fuss](/cdr-researcher-census/researchers/sabine-fuss-a5011197/), [Sarah Lück](/cdr-researcher-census/researchers/sarah-luck-a5041797/), [Felix Creutzig](/cdr-researcher-census/researchers/felix-creutzig-a5078552/)</small> | CDR in general | 73 |
-| 2024 | [UK net-zero policy design – from optimisation to robustness](https://openalex.org/W4399419935)<br><small>with Geoff Darch, [Mark Workman](/cdr-researcher-census/researchers/mark-workman-a5041613/)</small> | CDR in general | 4 |
-| 2023 | [Towards carbon-neutral cities: an assessment of urban CO2 removal and albedo management](https://doi.org/10.21203/rs.3.rs-3189692/v1)<br><small>preprint · with [Felix Creutzig](/cdr-researcher-census/researchers/felix-creutzig-a5078552/), [Sabine Fuss](/cdr-researcher-census/researchers/sabine-fuss-a5011197/), [Sarah Lück](/cdr-researcher-census/researchers/sarah-luck-a5041797/)</small> | CDR in general | 3 |
-| 2022 | [UK Net Zero policy design and deep uncertainty – The need for an alternative approach](https://openalex.org/W4387954290)<br><small>with Geoff Darch, [Mark Workman](/cdr-researcher-census/researchers/mark-workman-a5041613/)</small> | CDR in general | 23 |
+| 2024 | [UK net-zero policy design – from optimisation to robustness](https://doi.org/10.1016/j.envsci.2024.103804)<br><small>with Geoff Darch, [Mark Workman](/cdr-researcher-census/researchers/mark-workman-a5041613/)</small> | CDR in general | 4 |
+| 2022 | [UK Net Zero policy design and deep uncertainty – The need for an alternative approach](https://doi.org/10.1016/j.envsci.2023.103619)<br><small>with Geoff Darch, [Mark Workman](/cdr-researcher-census/researchers/mark-workman-a5041613/)</small> | CDR in general | 23 |
 
 ---
 

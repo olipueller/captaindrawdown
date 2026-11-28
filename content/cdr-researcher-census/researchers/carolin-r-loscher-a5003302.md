@@ -1,7 +1,7 @@
 ---
 title: "Carolin R. Löscher"
 description: "Carolin R. Löscher, University of Southern Denmark, Denmark. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 314 by activity, 78 by citations; Europe rank 135 by activity, 33 by citations). 151 publications, h-index 38, 4,756 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/carolin-r-loscher-a5003302/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -44,14 +44,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Ocean CDR 4. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Ocean CDR 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Tackling the technological, environmental, legal, and economic challenges of ocean alkalinity enhancement: A case study from the Baltic sea](https://openalex.org/W7171843486)<br><small>with Anu Lahteenmäki‐Uutela, Anu Lähteenmäki-Uutela, Jari Silander, Jáchym Judl, Markus Latvala and 4 more</small> | Ocean CDR | 1 |
+| 2026 | [Tackling the technological, environmental, legal, and economic challenges of ocean alkalinity enhancement: A case study from the Baltic sea](https://doi.org/10.1016/j.isci.2026.116928)<br><small>with Anu Lahteenmäki‐Uutela, Anu Lähteenmäki-Uutela, Jari Silander, Jáchym Judl, Markus Latvala and 4 more</small> | Ocean CDR | 1 |
 | 2024 | [Response of Marine Primary Producers to Olivine Additions](https://doi.org/10.5194/egusphere-2023-2884)<br><small>preprint · with [Jakob Rønning](/cdr-researcher-census/researchers/jakob-rnning-a5011278/), M. Jacobsen, Zarah J. Kofoed</small> | Ocean CDR | 3 |
 | 2023 | [Assessing the technical aspects of ocean-alkalinity-enhancement approaches](https://doi.org/10.5194/sp-2-oae2023-3-2023)<br><small>State of the Planet · with [Matthew D. Eisaman](/cdr-researcher-census/researchers/matthew-d-eisaman-a5005365/), [Andrew W. Dale](/cdr-researcher-census/researchers/andrew-w-dale-a5042262/), [Greg H. Rau](/cdr-researcher-census/researchers/greg-h-rau-a5035528/), [James Campbell](/cdr-researcher-census/researchers/james-campbell-a5089134/), [Laura Bastianini](/cdr-researcher-census/researchers/laura-bastianini-a5025578/), [Olivia Hawrot](/cdr-researcher-census/researchers/olivia-hawrot-a5085624/) and 5 more</small> | Ocean CDR | 191 |
-| 2023 | [Assessing technical aspects of ocean alkalinity enhancement approaches](https://doi.org/10.5194/sp-2023-1)<br><small>preprint · with [Matthew D. Eisaman](/cdr-researcher-census/researchers/matthew-d-eisaman-a5005365/), [Andrew W. Dale](/cdr-researcher-census/researchers/andrew-w-dale-a5042262/), [Greg H. Rau](/cdr-researcher-census/researchers/greg-h-rau-a5035528/), [James Campbell](/cdr-researcher-census/researchers/james-campbell-a5089134/), [Laura Bastianini](/cdr-researcher-census/researchers/laura-bastianini-a5025578/), [Olivia Hawrot](/cdr-researcher-census/researchers/olivia-hawrot-a5085624/) and 5 more</small> | Ocean CDR | 23 |
 
 ---
 

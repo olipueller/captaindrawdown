@@ -1,7 +1,7 @@
 ---
 title: "Ronghua Kang"
 description: "Ronghua Kang, Chinese Academy of Sciences, China. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 69 by activity, 281 by citations). 62 publications, h-index 14, 668 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/ronghua-kang-a5032068/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Enhanced Weathering 7. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Enhanced Weathering 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [OverlookedSoil Acidity Leads to Significant Overestimationof Carbon Sequestration in Enhanced Rock Weathering](https://openalex.org/W7172516588)<br><small>with Chenxia Su, [Ang Wang](/cdr-researcher-census/researchers/ang-wang-a5055145/), Charles T. Driscoll, [Daniel S. Goll](/cdr-researcher-census/researchers/daniel-s-goll-a5063381/), Weixing Zhu, Wentao Huang and 1 more</small> | Enhanced Weathering | 4 |
-| 2026 | [Effects of wollastonite application doses on rice yield and soil carbon sequestration](https://openalex.org/W7211866026)<br><small>with Fangna Wang, [Ang Wang](/cdr-researcher-census/researchers/ang-wang-a5055145/), [Feifei Zhu](/cdr-researcher-census/researchers/feifei-zhu-a5055232/), Jin Xie, Xin Chen, Xinwen Zhang and 5 more</small> | Enhanced Weathering | 2 |
+| 2026 | [OverlookedSoil Acidity Leads to Significant Overestimationof Carbon Sequestration in Enhanced Rock Weathering](https://doi.org/10.1021/acs.est.6c05139)<br><small>with Chenxia Su, [Ang Wang](/cdr-researcher-census/researchers/ang-wang-a5055145/), Charles T. Driscoll, [Daniel S. Goll](/cdr-researcher-census/researchers/daniel-s-goll-a5063381/), Weixing Zhu, Wentao Huang and 1 more</small> | Enhanced Weathering | 4 |
+| 2026 | [Effects of wollastonite application doses on rice yield and soil carbon sequestration](https://doi.org/10.1016/j.agee.2026.110728)<br><small>with Fangna Wang, [Ang Wang](/cdr-researcher-census/researchers/ang-wang-a5055145/), [Feifei Zhu](/cdr-researcher-census/researchers/feifei-zhu-a5055232/), Jin Xie, Xin Chen, Xinwen Zhang and 5 more</small> | Enhanced Weathering | 2 |
 | 2026 | [Wollastonite enhances microbial diversity and ecological network stability](https://doi.org/10.1016/j.apsoil.2026.106894)<br><small>Applied Soil Ecology · with Yanzhi Wang, A. Wang, [Ang Wang](/cdr-researcher-census/researchers/ang-wang-a5055145/), Chang Liu, Chenxia Su, Chunjie Tian and 9 more</small> | Enhanced Weathering | 1 |
 | 2025 | [Wollastonite improves soybean yield without toxic trace elements enrichment](https://doi.org/10.1007/s10705-025-10437-1)<br><small>Nutrient Cycling in Agroecosystems · with Yanzhi Wang, [Ang Wang](/cdr-researcher-census/researchers/ang-wang-a5055145/), Chang Liu, Chao Gong, Chenxia Su, Dong Liu and 7 more</small> | Enhanced Weathering | 4 |
 | 2025 | [Carbon sequestration induced by enhanced silicate rock weathering in a temperate larch plantation in Northeastern China](https://doi.org/10.1016/j.foreco.2025.123135)<br><small>Forest Ecology and Management · with Zining Wu, [Ang Wang](/cdr-researcher-census/researchers/ang-wang-a5055145/), Chenxia Su, [Daniel S. Goll](/cdr-researcher-census/researchers/daniel-s-goll-a5063381/), Meixia Gao, Qingwei Wang and 3 more</small> | Enhanced Weathering | 4 |

@@ -1,7 +1,7 @@
 ---
 title: "Nouman Rafique Mirza"
 description: "Nouman Rafique Mirza, Commonwealth Scientific and Industrial Research Organisation, Australia. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 37 by activity, 924 by citations). 18 publications, h-index 12, 664 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:29+00:00
+date: 2026-11-28T18:08:52+00:00
 url: "/cdr-researcher-census/researchers/nouman-rafique-mirza-a5036697/"
 layout: "researcher"
 pathway: "DAC"
@@ -45,16 +45,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: DAC 6, Mineralization 3. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: DAC 4, Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Towards the integration of direct air capture and CO2 mineralisation processes employing potassium glycinate, and α- and β- alaninate](https://openalex.org/W7155634468)<br><small>with [Sofia K. Lazareva](/cdr-researcher-census/researchers/sofia-k-lazareva-a5013548/), [Debra Fernandes](/cdr-researcher-census/researchers/debra-fernandes-a5004143/), [Graeme Puxty](/cdr-researcher-census/researchers/graeme-puxty-a5088038/), [Robert D. Bennett](/cdr-researcher-census/researchers/robert-d-bennett-a5037756/), [Sam Chen](/cdr-researcher-census/researchers/sam-chen-a5127848/)</small> | DAC; Mineralization | 3 |
-| 2026 | [Integrated Direct Air Capture – CO2 Mineralisation Process Employing Potassium Glycinate, and α- and β- Alaninate](https://doi.org/10.2139/ssrn.6331975)<br><small>SSRN Electronic Journal (preprint) · with [Sofia K. Lazareva](/cdr-researcher-census/researchers/sofia-k-lazareva-a5013548/), [Debra Fernandes](/cdr-researcher-census/researchers/debra-fernandes-a5004143/), [Graeme Puxty](/cdr-researcher-census/researchers/graeme-puxty-a5088038/), [Robert D. Bennett](/cdr-researcher-census/researchers/robert-d-bennett-a5037756/), [Sam Chen](/cdr-researcher-census/researchers/sam-chen-a5127848/)</small> | DAC; Mineralization | 0 |
-| 2026 | [Evaluation of the potassium salts of a series of five linear aliphatic amino acids for direct air capture](https://openalex.org/W7207749051)<br><small>with [Debra Fernandes](/cdr-researcher-census/researchers/debra-fernandes-a5004143/), [Graeme Puxty](/cdr-researcher-census/researchers/graeme-puxty-a5088038/), [Robert D. Bennett](/cdr-researcher-census/researchers/robert-d-bennett-a5037756/), M. Simone, Michela Iezzi Simone</small> | DAC | 0 |
+| 2026 | [Towards the integration of direct air capture and CO2 mineralisation processes employing potassium glycinate, and α- and β- alaninate](https://doi.org/10.1016/j.jece.2026.122853)<br><small>with [Sofia K. Lazareva](/cdr-researcher-census/researchers/sofia-k-lazareva-a5013548/), [Debra Fernandes](/cdr-researcher-census/researchers/debra-fernandes-a5004143/), [Graeme Puxty](/cdr-researcher-census/researchers/graeme-puxty-a5088038/), [Robert D. Bennett](/cdr-researcher-census/researchers/robert-d-bennett-a5037756/), [Sam Chen](/cdr-researcher-census/researchers/sam-chen-a5127848/)</small> | DAC; Mineralization | 3 |
+| 2026 | [Evaluation of the potassium salts of a series of five linear aliphatic amino acids for direct air capture](https://doi.org/10.1016/j.seppur.2026.139991)<br><small>with [Debra Fernandes](/cdr-researcher-census/researchers/debra-fernandes-a5004143/), [Graeme Puxty](/cdr-researcher-census/researchers/graeme-puxty-a5088038/), [Robert D. Bennett](/cdr-researcher-census/researchers/robert-d-bennett-a5037756/), M. Simone, Michela Iezzi Simone</small> | DAC | 0 |
 | 2025 | [Mineralisation as a carbon sink for DAC: A case-study for solar thermal process integration](https://doi.org/10.1016/j.clet.2025.100974)<br><small>Cleaner Engineering and Technology · with Dia Milani, Geoffrey Drewer, [Graeme Puxty](/cdr-researcher-census/researchers/graeme-puxty-a5088038/), Haftom Weldekidan, Michael Rae, [Paul Feron](/cdr-researcher-census/researchers/paul-feron-a5057846/) and 4 more</small> | DAC; Mineralization | 1 |
 | 2022 | [Reclaiming water from a direct air capture plant using vacuum membrane distillation – A bench-scale study](https://doi.org/10.1016/j.seppur.2022.122418)<br><small>Separation and Purification Technology · with Amr Omar, [Debra Fernandes](/cdr-researcher-census/researchers/debra-fernandes-a5004143/), Jessica Allen, Qiyuan Li, Robert A. Taylor, Shuaifei Zhao and 2 more</small> | DAC | 12 |
-| 2022 | [Reclaiming Water from a Direct Air Capture Plant Using Vacuum Membrane Distillation – a Bench-Scale Study](https://doi.org/10.2139/ssrn.4176064)<br><small>SSRN Electronic Journal · with Amr Omar, [Debra Fernandes](/cdr-researcher-census/researchers/debra-fernandes-a5004143/), Jessica Allen, Qiyuan Li, Robert A. Taylor, Shuaifei Zhao and 2 more</small> | DAC | 1 |
 
 ---
 

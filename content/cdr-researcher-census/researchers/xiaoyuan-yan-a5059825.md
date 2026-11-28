@@ -1,7 +1,7 @@
 ---
 title: "Xiaoyuan Yan"
 description: "Xiaoyuan Yan, State Key Laboratory of Soil and Sustainable Agriculture, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 175 by activity, 94 by citations). 298 publications, h-index 74, 23,187 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/xiaoyuan-yan-a5059825/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,11 +44,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 5. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Biochar 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Sustained benefits of long-term biochar application for food security and climate change mitigation](https://openalex.org/W4413109231)<br><small>with Chaopu Ti, Guangmu Tang, Hongguang Cai, Jia Liu, Jingrui Yang, Jun Meng and 15 more</small> | Biochar | 82 |
+| 2025 | [Sustained benefits of long-term biochar application for food security and climate change mitigation](https://doi.org/10.1073/pnas.2509237122)<br><small>with Chaopu Ti, Guangmu Tang, Hongguang Cai, Jia Liu, Jingrui Yang, Jun Meng and 15 more</small> | Biochar | 82 |
 | 2025 | [Biochar modulates microbial- and plant-derived carbon allocation in soil aggregates to enhance organic carbon sequestration in paddy fields under different water management practices](https://doi.org/10.1016/j.apsoil.2025.106497)<br><small>Applied Soil Ecology · with Yu Han, Guangbin Zhang, Peng Chen, Sicheng Du, Zhijuan Qi, Zhongxue Zhang and 2 more</small> | Biochar | 5 |
 | 2024 | [Straw and Biochar Amendments Over a Decade Differently Modulates Denitrification Gas Products](https://doi.org/10.1007/s11270-024-07580-w)<br><small>Water Air & Soil Pollution · with Quan Tang, Jing Wang, Junqi Niu, Shengsen Wang, Weiqin Yin, Wenxia Dai and 3 more</small> | Biochar | 7 |
 | 2023 | [Integrated biochar solutions can achieve carbon-neutral staple crop production](https://doi.org/10.1038/s43016-023-00694-0)<br><small>Nature Food · with [Longlong Xia](/cdr-researcher-census/researchers/longlong-xia-a5055554/), Chaopu Ti, [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/), [Kees Jan van Groenigen](/cdr-researcher-census/researchers/kees-jan-van-groenigen-a5048463/), [Klaus Butterbach‐Bahl](/cdr-researcher-census/researchers/klaus-butterbachbahl-a5011061/), Liang Cao and 8 more</small> | Biochar | 262 |

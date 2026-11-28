@@ -1,7 +1,7 @@
 ---
 title: "Ehsan Tavakkoli"
 description: "Ehsan Tavakkoli, The University of Adelaide, Australia. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 202 by activity, 67 by citations). 101 publications, h-index 34, 5,322 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/ehsan-tavakkoli-a5011143/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,14 +44,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 6. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Biochar 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [Materials‐Based Approach for Enhanced Soil Carbon (C) Sequestration](https://doi.org/10.1002/smll.202510943)<br><small>Small · with Vibin Perumalsamy, Ajayan Vinu, Edward D. Burton, Muhammad Ibrar Ahmed, [Nanthi Bolan](/cdr-researcher-census/researchers/nanthi-bolan-a5007065/), Zhihao Lei and 1 more</small> | Biochar | 2 |
-| 2024 | [Maize straw increases while its biochar decreases native organic carbon mineralization in a subtropical forest soil](https://openalex.org/W4399189258)<br><small>with Bing Yu, Caixian Tang, Haibo Zhang, Jason C. White, Jiashu Zhou, Junyan Lv and 5 more</small> | Biochar | 63 |
-| 2023 | [Biochar more than stubble management affected carbon allocation and persistence in soil matrix: a 9-year temperate cropland trial](https://openalex.org/W4378532986)<br><small>with Aiping Zhang, Di Wu, Xiao Wang, Xueyang Sun, [Yunying Fang](/cdr-researcher-census/researchers/yunying-fang-a5005260/), Yuyi Li and 1 more</small> | Biochar | 16 |
-| 2022 | [Microspectroscopic visualization of how biochar lifts the soil organic carbon ceiling](https://openalex.org/W4294266819)<br><small>with Annaleise R. Klein, [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), Ashley E. Franks, [Bhupinder Pal Singh](/cdr-researcher-census/researchers/bhupinder-pal-singh-a5014201/), Bráulio S. Archanjo, Caixian Tang and 14 more</small> | Biochar | 192 |
+| 2024 | [Maize straw increases while its biochar decreases native organic carbon mineralization in a subtropical forest soil](https://doi.org/10.1016/j.scitotenv.2024.173606)<br><small>with Bing Yu, Caixian Tang, Haibo Zhang, Jason C. White, Jiashu Zhou, Junyan Lv and 5 more</small> | Biochar | 63 |
+| 2023 | [Biochar more than stubble management affected carbon allocation and persistence in soil matrix: a 9-year temperate cropland trial](https://doi.org/10.1007/s11368-023-03546-3)<br><small>with Aiping Zhang, Di Wu, Xiao Wang, Xueyang Sun, [Yunying Fang](/cdr-researcher-census/researchers/yunying-fang-a5005260/), Yuyi Li and 1 more</small> | Biochar | 16 |
+| 2022 | [Microspectroscopic visualization of how biochar lifts the soil organic carbon ceiling](https://doi.org/10.1038/s41467-022-32819-7)<br><small>with Annaleise R. Klein, [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), Ashley E. Franks, [Bhupinder Pal Singh](/cdr-researcher-census/researchers/bhupinder-pal-singh-a5014201/), Bráulio S. Archanjo, Caixian Tang and 14 more</small> | Biochar | 192 |
 | 2021 | [Priming, stabilization and temperature sensitivity of native SOC is controlled by microbial responses and physicochemical properties of biochar](https://doi.org/10.1016/j.soilbio.2021.108139)<br><small>Soil Biology and Biochemistry · with Guanhong Chen, [Lukas Van Zwieten](/cdr-researcher-census/researchers/lukas-van-zwieten-a5021650/), Xiaojie Wang, Yingxue Xuan, [Yunying Fang](/cdr-researcher-census/researchers/yunying-fang-a5005260/), Renduo Zhang</small> | Biochar | 107 |
 | 2021 | [Effects of nitrogen-enriched biochar on rice growth and yield, iron dynamics, and soil carbon storage and emissions: A tool to improve sustainable rice cultivation](https://doi.org/10.1016/j.envpol.2021.117565)<br><small>Environmental Pollution · with Xiaolei Yin, [Bhupinder Pal Singh](/cdr-researcher-census/researchers/bhupinder-pal-singh-a5014201/), [Jordi Sardans](/cdr-researcher-census/researchers/jordi-sardans-a5061849/), [Josep Peñuelas](/cdr-researcher-census/researchers/josep-penuelas-a5016893/), Liangquan Wu, Xuping Xu and 3 more</small> | Biochar | 84 |
 

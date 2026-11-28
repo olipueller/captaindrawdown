@@ -1,7 +1,7 @@
 ---
 title: "Zhongyi Qu"
 description: "Zhongyi Qu, Inner Mongolia Agricultural University, China. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 66 by activity, 308 by citations). 128 publications, h-index 28, 2,892 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/zhongyi-qu-a5031916/"
 layout: "researcher"
 pathway: "Biochar"
@@ -44,12 +44,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 7. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Biochar 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [Co-application of microalgae and biochar increases yield and mitigates greenhouse gas emissions in saline-alkali soil](https://doi.org/10.1016/j.fcr.2025.109885)<br><small>Field Crops Research · with Chao Ma, Dongliang Zhang, Prashanth Prasanna, Qi Liu, Tao Tang, Wei Yang and 1 more</small> | Biochar | 21 |
-| 2025 | [Mitigation of Greenhouse Gas Emissions Using Straw Biochar in Arid Regions of Northwest China: Evidence from Field Experiments](https://openalex.org/W4409658466)<br><small>with Dongliang Zhang, Jiayin Pang, [Kadambot H. M. Siddique](/cdr-researcher-census/researchers/kadambot-h-m-siddique-a5082109/), Wei Yang, Yonglin Jia</small> | Biochar | 6 |
+| 2025 | [Mitigation of Greenhouse Gas Emissions Using Straw Biochar in Arid Regions of Northwest China: Evidence from Field Experiments](https://doi.org/10.3390/agronomy15051007)<br><small>with Dongliang Zhang, Jiayin Pang, [Kadambot H. M. Siddique](/cdr-researcher-census/researchers/kadambot-h-m-siddique-a5082109/), Wei Yang, Yonglin Jia</small> | Biochar | 6 |
 | 2024 | [Contrasting effects of different straw return modes on net ecosystem carbon budget and carbon footprint in saline-alkali arid farmland](https://doi.org/10.1016/j.still.2024.106031)<br><small>Soil and Tillage Research · with Min Hu, Yue Li, Yunwu Xiong, Guanhua Huang</small> | Biochar | 57 |
 | 2024 | [Evaluation of net carbon sequestration and ecological benefits from single biochar-incorporated sorghum farmland systems in saline-alkali areas of Inner Mongolia, China](https://doi.org/10.1016/j.jenvman.2023.119979)<br><small>Journal of Environmental Management · with Wei Yang, Dongliang Zhang, Liping Wang, Ruxin Zhang, Wen‐Tao Ji, Xiaomin Zhang and 1 more</small> | Biochar | 29 |
 | 2024 | [Evaluating annual soil carbon emissions under biochar-added farmland subjecting from freeze-thaw cycle](https://doi.org/10.1016/j.jenvman.2024.121506)<br><small>Journal of Environmental Management · with Ruxin Zhang, Dongliang Zhang, Junjie Li, Liping Wang, Qi Liu, Tian Qiao and 3 more</small> | Biochar | 14 |

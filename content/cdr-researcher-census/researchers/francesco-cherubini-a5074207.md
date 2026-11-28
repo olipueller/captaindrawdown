@@ -1,7 +1,7 @@
 ---
 title: "Francesco Cherubini"
 description: "Francesco Cherubini, Norwegian University of Science and Technology, Norway. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 372 by activity, 15 by citations; Europe rank 145 by activity, 9 by citations), BECCS (worldwide rank 265 by activity, 55 by citations; Europe rank 154 by activity, 30 by citations). 216 publications, h-index 67, 17,441 citations (OpenAlex, all fields)."
-date: 2026-11-28T17:21:28+00:00
+date: 2026-11-28T18:08:51+00:00
 url: "/cdr-researcher-census/researchers/francesco-cherubini-a5074207/"
 layout: "researcher"
 pathway: "BECCS"
@@ -45,13 +45,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant papers and preprints since 2021 count for the [top lists](/data/researchers/), by pathway: Biochar 4, BECCS 4, Biomass Burial 1. A paper tagged with two pathways counts in both lists. Preprint and journal version are merged where OpenAlex links them; where it does not, both appear. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Biochar 4, BECCS 4, Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Life-cycle environmental analysis of combined biochar and agrivoltaic systems in Andalusian olive groves](https://openalex.org/W7140128286)<br><small>with María Salmerón, Nariê Rinke Dias de Souza</small> | Biochar | 1 |
+| 2026 | [Life-cycle environmental analysis of combined biochar and agrivoltaic systems in Andalusian olive groves](https://doi.org/10.20517/cf.2025.112)<br><small>with María Salmerón, Nariê Rinke Dias de Souza</small> | Biochar | 1 |
 | 2023 | [Potential of land-based climate change mitigation strategies on abandoned cropland](https://doi.org/10.1038/s43247-023-00696-7)<br><small>Communications Earth & Environment · with [Maren Haug Gvein](/cdr-researcher-census/researchers/maren-haug-gvein-a5036066/), Georg Kindermann, [Jan Sandstad Næss](/cdr-researcher-census/researchers/jan-sandstad-nss-a5009427/), [Marcos Djun Barbosa Watanabe](/cdr-researcher-census/researchers/marcos-djun-barbosa-watanabe-a5067736/), Maxime Malbranque, [Otávio Cavalett](/cdr-researcher-census/researchers/otavio-cavalett-a5024402/) and 1 more</small> | BECCS | 112 |
-| 2023 | [Biochar and Its Potential to Deliver Negative Emissions and Better Soil Quality in Europe](https://openalex.org/W4387606851)<br><small>with [Alexandre Tisserant](/cdr-researcher-census/researchers/alexandre-tisserant-a5077376/), Qi Liu, Wenwu Zhao, [Xiangping Hu](/cdr-researcher-census/researchers/xiangping-hu-a5044551/), Zubin Xie</small> | Biochar | 27 |
+| 2023 | [Biochar and Its Potential to Deliver Negative Emissions and Better Soil Quality in Europe](https://doi.org/10.1029/2022ef003246)<br><small>with [Alexandre Tisserant](/cdr-researcher-census/researchers/alexandre-tisserant-a5077376/), Qi Liu, Wenwu Zhao, [Xiangping Hu](/cdr-researcher-census/researchers/xiangping-hu-a5044551/), Zubin Xie</small> | Biochar | 27 |
 | 2022 | [LCA and negative emission potential of retrofitted cement plants under oxyfuel conditions at high biogenic fuel shares](https://doi.org/10.1038/s41598-022-13064-w)<br><small>Scientific Reports · with [Otávio Cavalett](/cdr-researcher-census/researchers/otavio-cavalett-a5024402/), Kristina Fleiger, [Marcos Djun Barbosa Watanabe](/cdr-researcher-census/researchers/marcos-djun-barbosa-watanabe-a5067736/), Volker Hoenig</small> | BECCS | 63 |
 | 2022 | [Climate change mitigation potentials of biofuels produced from perennial crops and natural regrowth on abandoned and degraded cropland in Nordic countries](https://doi.org/10.1016/j.jenvman.2022.116474)<br><small>Journal of Environmental Management · with [Jan Sandstad Næss](/cdr-researcher-census/researchers/jan-sandstad-nss-a5009427/), Baptiste Giroux, Cristina-Maria Iordan, [Maren Haug Gvein](/cdr-researcher-census/researchers/maren-haug-gvein-a5036066/), Martin Dorber, [Otávio Cavalett](/cdr-researcher-census/researchers/otavio-cavalett-a5024402/) and 1 more</small> | BECCS | 59 |
 | 2022 | [Comparing the climate change mitigation potentials of alternative land uses: Crops for biofuels or biochar vs. natural regrowth](https://doi.org/10.1016/j.geosus.2022.11.004)<br><small>Geography and sustainability · with Anne Cecilie Løvenskiold, Wenwu Zhao, [Xiangping Hu](/cdr-researcher-census/researchers/xiangping-hu-a5044551/)</small> | BECCS; Biochar | 10 |
