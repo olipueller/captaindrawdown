@@ -139,10 +139,12 @@ All files of release 2026-12.1 on GitHub: [folder `v1/2026-12.1/`](https://githu
 
 ## Fields
 
-- **researchers_by_country**: country_code, region, listed researchers, share.
-- **researchers_by_pathway, researchers_by_sector, researchers_by_country_pathway**: listed researchers per primary pathway, sector and country-pathway pair.
-- **top100_*, top50_europe_*** (most active): rank, rank_scope (world or europe: the list the two ranks of the row belong to), rank_by_citations, activity_score, name, orcid, institution, institution_source, country_code, region, cdr_papers_2021_2026, papers per year, cdr_citations, h_index_all_fields, profile_url, openalex_id.
-- **top100_cited_*, top50_europe_cited_*** (most cited): the same columns with rank by citations and rank_by_activity.
+| Field | What it holds |
+|---|---|
+| <span id="field-researchers_by_country"></span>`researchers_by_country` | country_code, region, listed researchers, share. |
+| <span id="field-researchers_by_pathway"></span><span id="field-researchers_by_sector"></span><span id="field-researchers_by_country_pathway"></span>`researchers_by_pathway`, `researchers_by_sector`, `researchers_by_country_pathway` | listed researchers per primary pathway, sector and country-pathway pair. |
+| <span id="field-top100_*"></span><span id="field-top50_europe_*"></span>`top100_*`, `top50_europe_*` (most active) | rank, rank_scope (world or europe: the list the two ranks of the row belong to), rank_by_citations, activity_score, name, orcid, institution, institution_source, country_code, region, cdr_papers_2021_2026, papers per year, cdr_citations, h_index_all_fields, profile_url, openalex_id. |
+| <span id="field-top100_cited_*"></span><span id="field-top50_europe_cited_*"></span>`top100_cited_*`, `top50_europe_cited_*` (most cited) | the same columns with rank by citations and rank_by_activity. |
 - The papers behind the lists and the papers per year are the [papers table](/data/papers/).
 
 ## Method

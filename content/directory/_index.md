@@ -958,7 +958,7 @@ wide: true
 
 {{< chart "directory-liveliness-by-pathway" >}}
 
-<figure class="cd-chart"><img src="/charts/directory-size-liveliness-violin.png" alt="Headcount and liveliness per pathway" loading="lazy"><figcaption>Pure-play companies as anonymous dots: headcount on a log scale, colour = liveliness tier.</figcaption></figure></div>
+<figure class="cd-chart"><img src="/charts/directory-size-liveliness-violin.png" alt="Staff and status per pathway, one dot per company" loading="lazy"><figcaption>Companies whose core business is carbon removal, as anonymous dots: estimated staff on a log scale, colour = status.</figcaption></figure></div>
 
 </section>
 

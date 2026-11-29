@@ -15,8 +15,12 @@ ShowShareButtons: false
 <script type="module">
 // Results grouped by kind (layout pass 2026-11-29): the best hits are read from the Pagefind index and sorted
 // into companies, researchers, pages of data and articles by their address; each hit is a title and one line.
+// A company is /directory/<its name>/; the directory itself, its pathway lists, the closed companies and the history
+// page are pages of data, so that no hit under "Companies" carries the title of a list.
+const LISTS = new Set(["beccs", "biochar", "biomass-burial", "cdr-in-general", "closed", "dac", "enhanced-weathering", "history", "mineralization", "ocean-cdr", "enabling-tech"]);
+const isCompany = u => { const m = u.match(/^\/directory\/([^/]+)\/$/); return !!m && !LISTS.has(m[1]); };
 const GROUPS = [
-  ["Companies", u => u.startsWith("/directory/")],
+  ["Companies", isCompany],
   ["Researchers", u => u.startsWith("/cdr-researcher-census/researchers/")],
   ["Pathways, data and method", u => !u.startsWith("/posts/")],
   ["CDR Week and notes", u => true],

@@ -544,3 +544,18 @@ p.cd-showmore .cd-btn { cursor: pointer; font-family: var(--font-sans); }
   .cd-ps-list .t { font-size: 14.5px; line-height: 1.35; }
   .cd-ps-list .a, .cd-ps-list .m { font-size: 12.5px; line-height: 1.4; }
 }
+
+/* ── iteration 19: fields of a data file as a table ── */
+.post-content .cd-tablewrap > table td:first-child code { white-space: nowrap; }
+.post-content h2#fields + .cd-tablewrap td:first-child { width: 30%; }
+.post-content h2#fields + .cd-tablewrap td { vertical-align: top; font-size: 14.5px; line-height: 22px; }
+@media (max-width: 640px) {
+  /* field table on a phone: the names, then what they hold, one under the other */
+  .post-content h2#fields + .cd-tablewrap > table { display: block !important; min-width: 0 !important; width: 100% !important; }
+  .post-content h2#fields + .cd-tablewrap thead { display: none; }
+  .post-content h2#fields + .cd-tablewrap tbody, .post-content h2#fields + .cd-tablewrap tr { display: block; }
+  .post-content h2#fields + .cd-tablewrap tr { padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  .post-content h2#fields + .cd-tablewrap td { display: block; width: auto !important; padding: 0 !important; border: 0 !important; white-space: normal !important; }
+  .post-content h2#fields + .cd-tablewrap td:first-child { margin-bottom: 4px; line-height: 26px; }
+  .post-content h2#fields + .cd-tablewrap td:first-child code { white-space: normal; overflow-wrap: anywhere; }
+}

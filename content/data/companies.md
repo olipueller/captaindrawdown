@@ -113,20 +113,22 @@ All files of release 2026-12.1 on GitHub: [folder `v1/2026-12.1/`](https://githu
 
 ## Fields
 
-- **name, slug, profile_url, url, linkedin_url**: identity and links; the profile page names the dated evidence the status rests on and shows the history of the entry.
-- **country, country_code, region**: head office; ISO 3166-1 alpha-2; region as used in my EU-versus-world tables.
-- **pathway_primary, pathway_secondary**: the pathway the company works on, and further removal pathways it works on; "CDR in general" stands for enabling companies that serve several pathways.
-- **role, role_type**: what the company does. A supplier operates carbon removal and sells, or plans to sell, the certificates; an enabling company supplies equipment and inputs, or services, and removes no carbon itself (role_type says which). An enabling company stands with the pathway it works for.
-- **cdr_focus**: how central carbon removal is for the company: supplier or ecosystem (its core business), division or side_business.
-- **method**: how the company works on its primary pathway, one value from a fixed list per pathway (the lists with their definitions stand on the [pathway lists of the directory](/directory/)).
-- **liveliness_tier, last_evidence_date**: the status and the newest dated evidence it rests on (a day, or a month where the evidence gives no day); see [how the status is set](#status).
-- **size_class**: EU SME staff class (micro under 10, small 10 to 49, medium 50 to 249, large 250 and more), the size of the whole company, read from the size band of the company's own LinkedIn page; for a division or side business it describes the larger company, and it is empty when no page of the company itself is matched.
-- **registries, offsetsdb_issued_tco2**: the carbon registries that list projects under the company's name, and the tonnes issued where the registry publishes them (the public Puro.earth list gives no tonnes). Only methodologies for durable removal count.
-- **related_slugs**: other entries that belong to the same group (parent, subsidiary, plant, project company); each is listed and counted on its own.
-- **former_slugs**: addresses the entry had in earlier releases, and the addresses of entries that were merged into it; use it to join a company with its row in an older file.
-- **date_added, date_updated**: the day the entry came into the directory (not the day the company was founded), and the day a published fact of the entry last changed.
-- **description**: a short description, written by a language model from the company's website and public records and checked against rules for public texts; it may contain errors.
-- **companies_closed** (a file of its own): companies whose end is documented, with closed_on (a day, a month or a year), closed_kind, closed_note and closed_source_url. They are not in `companies`; the list with sources is at [/directory/closed/](/directory/closed/).
+| Field | What it holds |
+|---|---|
+| <span id="field-name"></span><span id="field-slug"></span><span id="field-profile_url"></span><span id="field-url"></span><span id="field-linkedin_url"></span>`name`, `slug`, `profile_url`, `url`, `linkedin_url` | identity and links; the profile page names the dated evidence the status rests on and shows the history of the entry. |
+| <span id="field-country"></span><span id="field-country_code"></span><span id="field-region"></span>`country`, `country_code`, `region` | head office; ISO 3166-1 alpha-2; region as used in my EU-versus-world tables. |
+| <span id="field-pathway_primary"></span><span id="field-pathway_secondary"></span>`pathway_primary`, `pathway_secondary` | the pathway the company works on, and further removal pathways it works on; "CDR in general" stands for enabling companies that serve several pathways. |
+| <span id="field-role"></span><span id="field-role_type"></span>`role`, `role_type` | what the company does. A supplier operates carbon removal and sells, or plans to sell, the certificates; an enabling company supplies equipment and inputs, or services, and removes no carbon itself (role_type says which). An enabling company stands with the pathway it works for. |
+| <span id="field-cdr_focus"></span>`cdr_focus` | how central carbon removal is for the company: supplier or ecosystem (its core business), division or side_business. |
+| <span id="field-method"></span>`method` | how the company works on its primary pathway, one value from a fixed list per pathway (the lists with their definitions stand on the [pathway lists of the directory](/directory/)). |
+| <span id="field-liveliness_tier"></span><span id="field-last_evidence_date"></span>`liveliness_tier`, `last_evidence_date` | the status and the newest dated evidence it rests on (a day, or a month where the evidence gives no day); see [how the status is set](#status). |
+| <span id="field-size_class"></span>`size_class` | EU SME staff class (micro under 10, small 10 to 49, medium 50 to 249, large 250 and more), the size of the whole company, estimated from public company information; for a division or side business it describes the larger company, and it is empty when the company itself could not be matched. |
+| <span id="field-registries"></span><span id="field-offsetsdb_issued_tco2"></span>`registries`, `offsetsdb_issued_tco2` | the carbon registries that list projects under the company's name, and the tonnes issued where the registry publishes them (the public Puro.earth list gives no tonnes). Only methodologies for durable removal count. |
+| <span id="field-related_slugs"></span>`related_slugs` | other entries that belong to the same group (parent, subsidiary, plant, project company); each is listed and counted on its own. |
+| <span id="field-former_slugs"></span>`former_slugs` | addresses the entry had in earlier releases, and the addresses of entries that were merged into it; use it to join a company with its row in an older file. |
+| <span id="field-date_added"></span><span id="field-date_updated"></span>`date_added`, `date_updated` | the day the entry came into the directory (not the day the company was founded), and the day a published fact of the entry last changed. |
+| <span id="field-description"></span>`description` | a short description, written by a language model from the company's website and public records and checked against rules for public texts; it may contain errors. |
+| <span id="field-companies_closed"></span>`companies_closed` (a file of its own) | companies whose end is documented, with closed_on (a day, a month or a year), closed_kind, closed_note and closed_source_url. They are not in `companies`; the list with sources is at [/directory/closed/](/directory/closed/). |
 
 ## Method {#method}
 

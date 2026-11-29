@@ -111,15 +111,17 @@ All files of release 2026-12.1 on GitHub: [folder `v1/2026-12.1/`](https://githu
 
 ## Fields
 
-- **name, slug, profile_url**: the shop as the company directory names it, and its entry there.
-- **url, listing_url**: the checkout page of the shop, and the list on cdr-shops.com.
-- **pathway, method_group, method**: what is sold: the pathway as the directory names it ("Several pathways" for a portfolio), the group used on cdr-shops.com, and the method in the shop's words.
-- **purchase**: one-time, subscription or both.
-- **price_amount, price_max, price_currency, price_text, price_unit**: the price per tonne of CO₂ as a number, the upper end where the shop gives a range, the currency (ISO code) and the price as the shop shows it. Currencies are not converted.
-- **delivery_time**: when the removal is delivered, in one wording ("under 1 year", "about 6 years", "2028 to 2030"); empty where the shop states none.
-- **certifier**: who certifies the removal; empty where my survey names none.
-- **rating_mrv, rating_certification, rating_delivery**: A to C.
-- **note**: a condition of the purchase, for example a fee at checkout.
+| Field | What it holds |
+|---|---|
+| <span id="field-name"></span><span id="field-slug"></span><span id="field-profile_url"></span>`name`, `slug`, `profile_url` | the shop as the company directory names it, and its entry there. |
+| <span id="field-url"></span><span id="field-listing_url"></span>`url`, `listing_url` | the checkout page of the shop, and the list on cdr-shops.com. |
+| <span id="field-pathway"></span><span id="field-method_group"></span><span id="field-method"></span>`pathway`, `method_group`, `method` | what is sold: the pathway as the directory names it ("Several pathways" for a portfolio), the group used on cdr-shops.com, and the method in the shop's words. |
+| <span id="field-purchase"></span>`purchase` | one-time, subscription or both. |
+| <span id="field-price_amount"></span><span id="field-price_max"></span><span id="field-price_currency"></span><span id="field-price_text"></span><span id="field-price_unit"></span>`price_amount`, `price_max`, `price_currency`, `price_text`, `price_unit` | the price per tonne of CO₂ as a number, the upper end where the shop gives a range, the currency (ISO code) and the price as the shop shows it. Currencies are not converted. |
+| <span id="field-delivery_time"></span>`delivery_time` | when the removal is delivered, in one wording ("under 1 year", "about 6 years", "2028 to 2030"); empty where the shop states none. |
+| <span id="field-certifier"></span>`certifier` | who certifies the removal; empty where my survey names none. |
+| <span id="field-rating_mrv"></span><span id="field-rating_certification"></span><span id="field-rating_delivery"></span>`rating_mrv`, `rating_certification`, `rating_delivery` | A to C. |
+| <span id="field-note"></span>`note` | a condition of the purchase, for example a fee at checkout. |
 
 ## Listing rules {#method}
 

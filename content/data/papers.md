@@ -93,8 +93,10 @@ All files of release 2026-12.1 on GitHub: [folder `v1/2026-12.1/`](https://githu
 
 ## Fields
 
-- **cdr_papers_by_year**: year, papers: counted works per publication year from 2021; the sum is the number above.
-- **top100_*_papers**: one row per person and counted work: rank, rank_europe, rank_cited, rank_cited_europe (the person's rank in the four lists of the pathway, empty where the person is not on a list), name, openalex_id, paper_id, year, title (without markup), cited_by_count, paper_pathways, url (the DOI where there is one), counted_with (set when the work counts together with other chapters of one book).
+| Field | What it holds |
+|---|---|
+| <span id="field-cdr_papers_by_year"></span>`cdr_papers_by_year` | year, papers: counted works per publication year from 2021; the sum is the number above. |
+| <span id="field-top100_*_papers"></span>`top100_*_papers` | one row per person and counted work: rank, rank_europe, rank_cited, rank_cited_europe (the person's rank in the four lists of the pathway, empty where the person is not on a list), name, openalex_id, paper_id, year, title (without markup), cited_by_count, paper_pathways, url (the DOI where there is one), counted_with (set when the work counts together with other chapters of one book). |
 
 Titles, years and citation counts are bibliographic facts from [OpenAlex](https://openalex.org/) (CC0). Abstracts are read for the classification and are not part of the data.
 
