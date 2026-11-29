@@ -64,7 +64,11 @@ hideMeta: true
 <summary><h2 id="companies">Companies with the newest evidence <span class="cd-n">of 32</span></h2></summary>
 
 <ul class="cd-rank plain">
-
+<li><span class="t"><a href="/directory/charm-industrial/">Charm Industrial</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Bio-oil injection · United States</span></li>
+<li><span class="t"><a href="/directory/plantd-materials/">Plantd Materials</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biomass in building materials · United States</span></li>
+<li><span class="t"><a href="/directory/vaulted-deep/">Vaulted Deep</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biomass burial on land · United States</span></li>
+<li><span class="t"><a href="/directory/kodama-systems/">Kodama Systems</a></span><span class="v">evidence of 27 Nov 2026</span><span class="m">Biomass burial on land · United States</span></li>
+<li><span class="t"><a href="/directory/underground-forest/">Underground Forest</a></span><span class="v">evidence of 23 Nov 2026</span><span class="m">Biomass burial on land · Netherlands</span></li>
 </ul>
 
 <p class="cd-more"><a href="/directory/biomass-burial/">All 32 companies →</a></p>

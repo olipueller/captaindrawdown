@@ -64,7 +64,11 @@ hideMeta: true
 <summary><h2 id="companies">Companies with the newest evidence <span class="cd-n">of 43</span></h2></summary>
 
 <ul class="cd-rank plain">
-
+<li><span class="t"><a href="/directory/alt-carbon/">Alt Carbon</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Cropland rock application · India</span></li>
+<li><span class="t"><a href="/directory/crew-carbon/">CREW Carbon</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Wastewater alkalinity enhancement · United States</span></li>
+<li><span class="t"><a href="/directory/inplanet/">InPlanet</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Cropland rock application · Brazil</span></li>
+<li><span class="t"><a href="/directory/metalplant/">Metalplant</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Cropland rock application · United States</span></li>
+<li><span class="t"><a href="/directory/planeteers/">Planeteers</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Wastewater alkalinity enhancement · Germany</span></li>
 </ul>
 
 <p class="cd-more"><a href="/directory/enhanced-weathering/">All 43 companies →</a></p>

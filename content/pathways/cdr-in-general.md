@@ -63,7 +63,11 @@ hideMeta: true
 <summary><h2 id="companies">Enabling companies with the newest evidence <span class="cd-n">of 148</span></h2></summary>
 
 <ul class="cd-rank plain">
-
+<li><span class="t"><a href="/directory/alliedoffsets/">AlliedOffsets</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Software and data · United Kingdom · enabling</span></li>
+<li><span class="t"><a href="/directory/atmoz-restore/">Atmoz Restore</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Marketplace and broker · Sweden · enabling</span></li>
+<li><span class="t"><a href="/directory/carbon-containment-lab/">Carbon Containment Lab</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Research and field building · United States · enabling</span></li>
+<li><span class="t"><a href="/directory/carbon-curve-intelligence/">Carbon Curve Intelligence</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Software and data · Canada · enabling</span></li>
+<li><span class="t"><a href="/directory/carbon-removal-canada/">Carbon Removal Canada</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Research and field building · Canada · enabling</span></li>
 </ul>
 
 <p class="cd-more"><a href="/directory/cdr-in-general/">All 148 companies →</a></p>

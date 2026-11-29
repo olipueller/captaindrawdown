@@ -64,7 +64,11 @@ hideMeta: true
 <summary><h2 id="companies">Companies with the newest evidence <span class="cd-n">of 114</span></h2></summary>
 
 <ul class="cd-rank plain">
-
+<li><span class="t"><a href="/directory/280-earth/">280 Earth</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Solid sorbent · United States</span></li>
+<li><span class="t"><a href="/directory/aircapture/">Aircapture</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Solid sorbent · United States</span></li>
+<li><span class="t"><a href="/directory/airmyne/">AirMyne</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Liquid solvent · United States</span></li>
+<li><span class="t"><a href="/directory/arbon/">Arbon</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Solid sorbent · United States</span></li>
+<li><span class="t"><a href="/directory/capture6/">Capture6</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Liquid solvent · United States</span></li>
 </ul>
 
 <p class="cd-more"><a href="/directory/dac/">All 114 companies →</a></p>

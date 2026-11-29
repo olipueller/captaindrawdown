@@ -64,7 +64,11 @@ hideMeta: true
 <summary><h2 id="companies">Companies with the newest evidence <span class="cd-n">of 91</span></h2></summary>
 
 <ul class="cd-rank plain">
-
+<li><span class="t"><a href="/directory/arbor/">Arbor</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biomass power and heat with CCS · United States</span></li>
+<li><span class="t"><a href="/directory/reverion/">Reverion</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biogas and biomethane with CCS · Germany</span></li>
+<li><span class="t"><a href="/directory/svante/">Svante</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Project developer · Canada</span></li>
+<li><span class="t"><a href="/directory/drax/">Drax</a></span><span class="v">evidence of 27 Nov 2026</span><span class="m">Biomass power and heat with CCS · United Kingdom</span></li>
+<li><span class="t"><a href="/directory/aemetis/">Aemetis</a></span><span class="v">evidence of 25 Nov 2026</span><span class="m">Fermentation CO2 with storage · United States</span></li>
 </ul>
 
 <p class="cd-more"><a href="/directory/beccs/">All 91 companies →</a></p>

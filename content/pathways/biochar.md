@@ -64,7 +64,11 @@ hideMeta: true
 <summary><h2 id="companies">Companies with the newest evidence <span class="cd-n">of 421</span></h2></summary>
 
 <ul class="cd-rank plain">
-
+<li><span class="t"><a href="/directory/applied-carbon/">Applied Carbon</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biochar production · United States</span></li>
+<li><span class="t"><a href="/directory/black-bull-biochar/">Black Bull Biochar</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biochar production · United Kingdom</span></li>
+<li><span class="t"><a href="/directory/carba/">Carba</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biochar production · United States</span></li>
+<li><span class="t"><a href="/directory/carbogenics/">Carbogenics</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biochar production · United Kingdom</span></li>
+<li><span class="t"><a href="/directory/carbon-lock-tech/">Carbon Lock Tech</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biochar production · Canada</span></li>
 </ul>
 
 <p class="cd-more"><a href="/directory/biochar/">All 421 companies →</a></p>

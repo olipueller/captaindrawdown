@@ -64,7 +64,11 @@ hideMeta: true
 <summary><h2 id="companies">Companies with the newest evidence <span class="cd-n">of 37</span></h2></summary>
 
 <ul class="cd-rank plain">
-
+<li><span class="t"><a href="/directory/adaptavate/">Adaptavate</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">CO2 in concrete and building materials · United Kingdom</span></li>
+<li><span class="t"><a href="/directory/andes/">Andes</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biological mineralization · United States</span></li>
+<li><span class="t"><a href="/directory/anvil/">Anvil</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Mineral carbonation process · United States</span></li>
+<li><span class="t"><a href="/directory/bloomineral/">Bloomineral</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Carbonation of waste and tailings · France</span></li>
+<li><span class="t"><a href="/directory/carbfix/">Carbfix</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">In-situ mineralization · Iceland</span></li>
 </ul>
 
 <p class="cd-more"><a href="/directory/mineralization/">All 37 companies →</a></p>

@@ -64,7 +64,11 @@ hideMeta: true
 <summary><h2 id="companies">Companies with the newest evidence <span class="cd-n">of 35</span></h2></summary>
 
 <ul class="cd-rank plain">
-
+<li><span class="t"><a href="/directory/captura/">Captura</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Direct ocean removal · United States</span></li>
+<li><span class="t"><a href="/directory/carbon-time/">Carbon Time</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Ocean alkalinity enhancement · France</span></li>
+<li><span class="t"><a href="/directory/ephemeral/">Ephemeral</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Ocean alkalinity enhancement · United States</span></li>
+<li><span class="t"><a href="/directory/planetary/">Planetary</a></span><span class="v">evidence of 26 Nov 2026</span><span class="m">Ocean alkalinity enhancement · Canada</span></li>
+<li><span class="t"><a href="/directory/vesta/">Vesta</a></span><span class="v">evidence of 25 Nov 2026</span><span class="m">Ocean alkalinity enhancement · United States</span></li>
 </ul>
 
 <p class="cd-more"><a href="/directory/ocean-cdr/">All 35 companies →</a></p>
