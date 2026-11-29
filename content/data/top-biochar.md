@@ -1,6 +1,7 @@
 ---
 title: "Top 99 researchers in Biochar"
 description: "The most active and the most cited researchers in Biochar since 2021, worldwide and in Europe."
+lead: "8,398 researchers have a counted work on Biochar since 2021. Listed here: the 99 most active and the 99 most cited, worldwide and in Europe."
 heading: "Top researchers"
 subnav: "/cdr-researcher-census/researchers/"
 url: "/data/researchers/biochar/"

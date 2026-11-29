@@ -35,7 +35,14 @@ hideMeta: true
   pw.addEventListener('change', filter); ce.addEventListener('change', filter);
   // /data/shops/?pathway=Biochar opens with the filter set (the shop numbers of the pathway table link here)
   var want = (new URLSearchParams(location.search).get('pathway') || '').toLowerCase();
-  if (want) { [].forEach.call(pw.options, function (o) { if (o.value.toLowerCase() === want) pw.value = o.value; }); filter(); }
+  if (want) {
+    [].forEach.call(pw.options, function (o) { if (o.value.toLowerCase() === want) pw.value = o.value; });
+    filter();
+    // a pathway without a shop says so instead of showing the whole list as if it were the answer
+    if (!pw.value) count.textContent = 'No shop sells ' + new URLSearchParams(location.search).get('pathway') + ' yet; all ' + rows.length + ' shops are shown';
+    var top = document.getElementById('all-shops') || t;
+    if (top.scrollIntoView) top.scrollIntoView();
+  }
   [].forEach.call(t.tHead.rows[0].cells, function (th, i) {
     if (!th.dataset.sort) return;
     th.tabIndex = 0; th.setAttribute('role', 'button');

@@ -379,7 +379,8 @@
     if (spec.kind === "heatmap") {
       out.push(plain('<span class="cdc-ramp" style="background-image:linear-gradient(90deg,' + spec.scale.join(",") + ')"></span>', "0 to " + fmt(spec.max) + (spec.unit || "")));
     }
-    st.manyKeys = out.length > 3;
+    // keys that carry the numbers of the lines (the phone shows them nowhere else) wrap; they never scroll out of sight
+    st.manyKeys = out.length > 3 && !(spec.series || []).some(function (s) { return s.end_short; });
     return out.join("");
   }
 

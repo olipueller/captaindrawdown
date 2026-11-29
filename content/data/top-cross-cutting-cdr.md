@@ -1,6 +1,7 @@
 ---
 title: "Top 100 researchers on CDR in general"
 description: "The most active and the most cited researchers on CDR in general since 2021, worldwide and in Europe."
+lead: "2,256 researchers have a counted work on CDR in general since 2021. Listed here: the 100 most active and the 99 most cited, worldwide and in Europe."
 heading: "Top researchers"
 subnav: "/cdr-researcher-census/researchers/"
 url: "/data/researchers/cross-cutting-cdr/"

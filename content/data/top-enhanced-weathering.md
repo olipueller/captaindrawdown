@@ -1,6 +1,7 @@
 ---
 title: "Top 97 researchers in Enhanced Weathering"
 description: "The most active and the most cited researchers in Enhanced Weathering since 2021, worldwide and in Europe."
+lead: "1,983 researchers have a counted work on Enhanced Weathering since 2021. Listed here: the 97 most active and the 100 most cited, worldwide and in Europe."
 heading: "Top researchers"
 subnav: "/cdr-researcher-census/researchers/"
 url: "/data/researchers/enhanced-weathering/"

@@ -1,6 +1,7 @@
 ---
 title: "Top 25 researchers in Biomass Burial"
 description: "The most active and the most cited researchers in Biomass Burial since 2021, worldwide and in Europe."
+lead: "327 researchers have a counted work on Biomass Burial since 2021. Listed here: the 25 most active and the 100 most cited, worldwide and in Europe."
 heading: "Top researchers"
 subnav: "/cdr-researcher-census/researchers/"
 url: "/data/researchers/biomass-burial/"
