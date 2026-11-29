@@ -23,3 +23,7 @@
     <a href="{{ $r.url_papers }}"{{ if eq $here "papers" }} aria-current="page"{{ end }}>Papers{{ if not $plain }} <small>{{ lang.FormatNumber 0 $r.works }}</small>{{ end }}</a>
   </div>
 </nav>
+{{- /* On a narrow screen the row of tabs scrolls sideways: bring the page's own tab into view. */ -}}
+{{- if not .hidden }}
+<script>(function(){var n=document.currentScript.previousElementSibling,t=n&&n.querySelector(".tabs"),c=t&&t.querySelector('[aria-current="page"]');if(c&&t.scrollWidth>t.clientWidth)t.scrollLeft=Math.max(0,c.offsetLeft-t.offsetLeft-24);})();</script>
+{{- end }}

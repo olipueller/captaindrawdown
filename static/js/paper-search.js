@@ -76,7 +76,11 @@
   function filtered() { return !!(state.q || state.from || state.to || state.kind || state.study || state.evidence); }
 
   function tabs() {
-    document.querySelectorAll("nav.cd-pwtabs[data-pathway]").forEach(function (n) { n.hidden = n.getAttribute("data-pathway") !== state.pathway; });
+    document.querySelectorAll("nav.cd-pwtabs[data-pathway]").forEach(function (n) {
+      n.hidden = n.getAttribute("data-pathway") !== state.pathway;
+      var t = n.querySelector(".tabs"), c = t && t.querySelector('[aria-current="page"]');      // the row scrolls sideways on a phone
+      if (!n.hidden && c && t.scrollWidth > t.clientWidth) t.scrollLeft = Math.max(0, c.offsetLeft - t.offsetLeft - 24);
+    });
     var sub = document.querySelector("nav.cd-subnav"); if (sub) sub.hidden = !!state.pathway;
   }
 
