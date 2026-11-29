@@ -44,10 +44,10 @@ hideMeta: true
 <summary><h2 id="papers">Most cited works <span class="cd-n">of 1,181</span></h2></summary>
 
 <ol class="cd-rank">
-<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1038/s41586-019-1681-6" rel="noopener">The technological and economic prospects for CO2 utilization and removal</a></span><span class="v"><b>2,751</b> citations</span><span class="m">Cameron Hepburn … Sabine Fuss (9 authors) · 2019</span></li>
-<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1088/1748-9326/aabf9f" rel="noopener">Negative emissions—Part 2: Costs, potentials and side effects</a></span><span class="v"><b>1,887</b> citations</span><span class="m">Felix Creutzig … William F. Lamb (18 authors) · 2018</span></li>
-<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1038/nclimate2870" rel="noopener">Biophysical and economic limits to negative CO2 emissions</a></span><span class="v"><b>1,782</b> citations</span><span class="m">Anand Patwardhan … Yoshiki Yamagata (39 authors) · 2015</span></li>
-<li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1088/1748-9326/aabf9b" rel="noopener">Negative emissions—Part 1: Research landscape and synthesis</a></span><span class="v"><b>1,066</b> citations</span><span class="m">Dominic Lenzi … William F. Lamb (19 authors) · 2018</span></li>
+<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1038/s41586-019-1681-6" rel="noopener">The technological and economic prospects for CO2 utilization and removal</a></span><span class="v"><b>2,751</b> citations</span><span class="m">9 authors · 2019</span></li>
+<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1088/1748-9326/aabf9f" rel="noopener">Negative emissions—Part 2: Costs, potentials and side effects</a></span><span class="v"><b>1,887</b> citations</span><span class="m">18 authors · 2018</span></li>
+<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1038/nclimate2870" rel="noopener">Biophysical and economic limits to negative CO2 emissions</a></span><span class="v"><b>1,782</b> citations</span><span class="m">39 authors · 2015</span></li>
+<li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1088/1748-9326/aabf9b" rel="noopener">Negative emissions—Part 1: Research landscape and synthesis</a></span><span class="v"><b>1,066</b> citations</span><span class="m">19 authors · 2018</span></li>
 <li><span class="n">5</span><span class="t"><a href="https://doi.org/10.17226/25259" rel="noopener">Negative Emissions Technologies and Reliable Sequestration: A Research Agenda</a></span><span class="v"><b>1,032</b> citations</span><span class="m">2018</span></li>
 </ol>
 

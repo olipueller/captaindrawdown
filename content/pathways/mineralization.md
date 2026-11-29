@@ -45,11 +45,11 @@ hideMeta: true
 <summary><h2 id="papers">Most cited works <span class="cd-n">of 653</span></h2></summary>
 
 <ol class="cd-rank">
-<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1146/annurev-earth-092010-152509" rel="noopener">Rates and Mechanisms of Mineral Carbonation in Peridotite: Natural Processes and Recipes for Enhanced, in situ CO 2 Capture and Storage</a></span><span class="v"><b>630</b> citations</span><span class="m">E. Streit … William B Curry (6 authors) · 2011</span></li>
+<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1146/annurev-earth-092010-152509" rel="noopener">Rates and Mechanisms of Mineral Carbonation in Peridotite: Natural Processes and Recipes for Enhanced, in situ CO 2 Capture and Storage</a></span><span class="v"><b>630</b> citations</span><span class="m">6 authors · 2011</span></li>
 <li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1038/s41467-019-09475-5" rel="noopener">The negative emission potential of alkaline materials</a></span><span class="v"><b>483</b> citations</span><span class="m">Phil Renforth · 2019</span></li>
-<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1021/es3012854" rel="noopener">Accelerated Carbonation of Brucite in Mine Tailings for Carbon Sequestration</a></span><span class="v"><b>369</b> citations</span><span class="m">Anna L. Harrison, Gregory M. Dipple, Ian Power · 2012</span></li>
+<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1021/es3012854" rel="noopener">Accelerated Carbonation of Brucite in Mine Tailings for Carbon Sequestration</a></span><span class="v"><b>369</b> citations</span><span class="m">3 authors · 2012</span></li>
 <li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1007/s11367-010-0191-4" rel="noopener">Inclusion of carbonation during the life cycle of built and recycled concrete: influence on their carbon footprint</a></span><span class="v"><b>355</b> citations</span><span class="m">Frank Collins · 2010</span></li>
-<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.2138/rmg.2013.77.9" rel="noopener">Carbon Mineralization: From Natural Analogues to Engineered Systems</a></span><span class="v"><b>353</b> citations</span><span class="m">Anna L. Harrison … Sasha Wilson (7 authors) · 2013</span></li>
+<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.2138/rmg.2013.77.9" rel="noopener">Carbon Mineralization: From Natural Analogues to Engineered Systems</a></span><span class="v"><b>353</b> citations</span><span class="m">7 authors · 2013</span></li>
 </ol>
 
 <p class="cd-more"><a href="/papers/?pathway=mineralization">Search all 653 works →</a> · <a href="/papers/start-here/#mineralization">Ten works to start with →</a></p>

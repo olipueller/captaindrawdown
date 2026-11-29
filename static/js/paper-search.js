@@ -31,7 +31,7 @@
       if (r[12]) r[12].split(";").forEach(function (p) { var i = p.indexOf(":"); linked[+p.slice(0, i)] = p.slice(i + 1); });
       var w = {id: r[0], title: r[1], year: r[2], kind: d.kinds[r[3]] || "", venue: d.venues[r[4]] || "", authors: authors, n: r[6], cited: r[7],
                link: r[8].indexOf("d:") === 0 ? "https://doi.org/" + r[8].slice(2) : r[8], study: d.studies[r[9]] || "", evidence: d.evidence[r[10]] || "",
-               mask: r[11], linked: linked};
+               mask: r[11], linked: linked, ordered: r[13] !== 0};
       w.key = fold(w.title + " | " + authors.join(" | ") + " | " + w.venue);
       w.sortTitle = fold(w.title);
       return w;
@@ -104,7 +104,10 @@
 
   function authorsHtml(w) {
     var name = function (i) { return w.linked[i] ? '<a href="/cdr-researcher-census/researchers/' + esc(w.linked[i]) + '/">' + esc(w.authors[i]) + "</a>" : esc(w.authors[i]); };
-    if (!w.authors.length) return "";
+    if (!w.authors.length) return w.n > 1 ? fmt(w.n) + " authors" : "";
+    var all = ' <button type="button" class="ps-all" data-id="' + esc(w.id) + '" aria-expanded="false">' + fmt(w.n) + " authors</button>";
+    /* no author order in the record: the number, and the names by name behind the button; never a first or last author */
+    if (!w.ordered) return w.n <= 3 && w.authors.length === w.n ? w.authors.map(function (_, i) { return name(i); }).join(", ") : all.trim();
     if (w.n <= 3 && w.authors.length === w.n) return w.authors.map(function (_, i) { return name(i); }).join(", ");
     var last = w.authors.length === w.n ? " … " + name(w.authors.length - 1) : "";
     return name(0) + last + ' <button type="button" class="ps-all" data-id="' + esc(w.id) + '" aria-expanded="false">' + fmt(w.n) + " authors</button>";
@@ -112,7 +115,7 @@
   function allAuthorsHtml(w) {
     var names = w.authors.map(function (_, i) { return w.linked[i] ? '<a href="/cdr-researcher-census/researchers/' + esc(w.linked[i]) + '/">' + esc(w.authors[i]) + "</a>" : esc(w.authors[i]); });
     var rest = w.n - w.authors.length;
-    return names.join(", ") + (rest > 0 ? " and " + fmt(rest) + " more" : "");
+    return (w.ordered ? "" : "By name: ") + names.join(", ") + (rest > 0 ? " and " + fmt(rest) + " more" : "");
   }
   function pathwayTags(w) {
     return meta.pathways.map(function (p, i) {

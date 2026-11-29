@@ -45,11 +45,11 @@ hideMeta: true
 <summary><h2 id="papers">Most cited works <span class="cd-n">of 828</span></h2></summary>
 
 <ol class="cd-rank">
-<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1002/2016rg000533" rel="noopener">Assessing ocean alkalinity for carbon sequestration</a></span><span class="v"><b>787</b> citations</span><span class="m">Gideon M. Henderson, Phil Renforth · 2017</span></li>
-<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1038/nature11229" rel="noopener">Deep carbon export from a Southern Ocean iron-fertilized diatom bloom</a></span><span class="v"><b>543</b> citations</span><span class="m">Adrian Webb … Volker H. Strass (30 authors) · 2012</span></li>
-<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.3389/fclim.2019.00007" rel="noopener">CO2 Removal With Enhanced Weathering and Ocean Alkalinity Enhancement: Potential Risks and Co-benefits for Marine Pelagic Ecosystems</a></span><span class="v"><b>528</b> citations</span><span class="m">Lennart T. Bach … Sophie Gill (5 authors) · 2019</span></li>
+<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1002/2016rg000533" rel="noopener">Assessing ocean alkalinity for carbon sequestration</a></span><span class="v"><b>787</b> citations</span><span class="m">2 authors · 2017</span></li>
+<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1038/nature11229" rel="noopener">Deep carbon export from a Southern Ocean iron-fertilized diatom bloom</a></span><span class="v"><b>543</b> citations</span><span class="m">30 authors · 2012</span></li>
+<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.3389/fclim.2019.00007" rel="noopener">CO2 Removal With Enhanced Weathering and Ocean Alkalinity Enhancement: Potential Risks and Co-benefits for Marine Pelagic Ecosystems</a></span><span class="v"><b>528</b> citations</span><span class="m">5 authors · 2019</span></li>
 <li><span class="n">4</span><span class="t"><a href="https://doi.org/10.17226/26278" rel="noopener">A Research Strategy for Ocean-based Carbon Dioxide Removal and Sequestration</a></span><span class="v"><b>486</b> citations</span><span class="m">2021 · National Academies Press eBooks</span></li>
-<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1021/acs.est.6b05942" rel="noopener">Olivine Dissolution in Seawater: Implications for CO2 Sequestration through Enhanced Weathering in Coastal Environments</a></span><span class="v"><b>395</b> citations</span><span class="m">Filip J. R. Meysman … Pol Knops (6 authors) · 2017</span></li>
+<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1021/acs.est.6b05942" rel="noopener">Olivine Dissolution in Seawater: Implications for CO2 Sequestration through Enhanced Weathering in Coastal Environments</a></span><span class="v"><b>395</b> citations</span><span class="m">6 authors · 2017</span></li>
 </ol>
 
 <p class="cd-more"><a href="/papers/?pathway=ocean-cdr">Search all 828 works →</a> · <a href="/papers/start-here/#ocean-cdr">Ten works to start with →</a></p>

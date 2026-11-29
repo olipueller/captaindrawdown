@@ -45,11 +45,11 @@ hideMeta: true
 <summary><h2 id="papers">Most cited works <span class="cd-n">of 1,286</span></h2></summary>
 
 <ol class="cd-rank">
-<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1039/c7ee00465f" rel="noopener">Can BECCS deliver sustainable and resource efficient negative emissions?</a></span><span class="v"><b>469</b> citations</span><span class="m">Mathilde Fajardy, Niall Mac Dowell · 2017</span></li>
+<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1039/c7ee00465f" rel="noopener">Can BECCS deliver sustainable and resource efficient negative emissions?</a></span><span class="v"><b>469</b> citations</span><span class="m">2 authors · 2017</span></li>
 <li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1016/j.gloenvcha.2021.102262" rel="noopener">The economics of bioenergy with carbon capture and storage (BECCS) deployment in a 1.5 °C or 2 °C world</a></span><span class="v"><b>429</b> citations</span><span class="m">Mathilde Fajardy … Sergey Paltsev (6 authors) · 2021 · Global Environmental Change</span></li>
-<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1038/s41558-017-0064-y" rel="noopener">Biomass-based negative emissions difficult to reconcile with planetary boundaries</a></span><span class="v"><b>416</b> citations</span><span class="m">Alexander Popp … Wolfgang Lucht (4 authors) · 2018</span></li>
+<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1038/s41558-017-0064-y" rel="noopener">Biomass-based negative emissions difficult to reconcile with planetary boundaries</a></span><span class="v"><b>416</b> citations</span><span class="m">4 authors · 2018</span></li>
 <li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1016/j.biortech.2016.03.060" rel="noopener">Atmospheric CO2 capture by algae: Negative carbon dioxide emission path</a></span><span class="v"><b>403</b> citations</span><span class="m">José C.M. Pires · 2016</span></li>
-<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1038/s41467-018-05340-z" rel="noopener">Land-use emissions play a critical role in land-based mitigation for Paris climate targets</a></span><span class="v"><b>402</b> citations</span><span class="m">Ana Bastos … W. J. Collins (26 authors) · 2018</span></li>
+<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1038/s41467-018-05340-z" rel="noopener">Land-use emissions play a critical role in land-based mitigation for Paris climate targets</a></span><span class="v"><b>402</b> citations</span><span class="m">26 authors · 2018</span></li>
 </ol>
 
 <p class="cd-more"><a href="/papers/?pathway=beccs">Search all 1,286 works →</a> · <a href="/papers/start-here/#beccs">Ten works to start with →</a></p>

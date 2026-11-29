@@ -45,10 +45,10 @@ hideMeta: true
 <summary><h2 id="papers">Most cited works <span class="cd-n">of 94</span></h2></summary>
 
 <ol class="cd-rank">
-<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1111/gcbb.12553" rel="noopener">Pyrogenic carbon capture and storage</a></span><span class="v"><b>211</b> citations</span><span class="m">Andrés Anca‐Couce … Wolfgang Lucht (7 authors) · 2018</span></li>
-<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.3390/su14031384" rel="noopener">Carbon Footprint Assessment of a Novel Bio-Based Composite for Building Insulation</a></span><span class="v"><b>96</b> citations</span><span class="m">Francesco Pittau … Sophie Claude (6 authors) · 2022</span></li>
+<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1111/gcbb.12553" rel="noopener">Pyrogenic carbon capture and storage</a></span><span class="v"><b>211</b> citations</span><span class="m">7 authors · 2018</span></li>
+<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.3390/su14031384" rel="noopener">Carbon Footprint Assessment of a Novel Bio-Based Composite for Building Insulation</a></span><span class="v"><b>96</b> citations</span><span class="m">6 authors · 2022</span></li>
 <li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1016/j.resconrec.2021.106030" rel="noopener">Life-cycle assessment to unravel co-benefits and trade-offs of large-scale biochar deployment in Norwegian agriculture</a></span><span class="v"><b>92</b> citations</span><span class="m">Alexandre Tisserant … Francesco Cherubini (7 authors) · 2021 · Resources Conservation and Recycling</span></li>
-<li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1088/1748-9326/aabb0e" rel="noopener">Biogeochemical potential of biomass pyrolysis systems for limiting global warming to 1.5 °C</a></span><span class="v"><b>92</b> citations</span><span class="m">Claudia Kammann … Wolfgang Lucht (4 authors) · 2018</span></li>
+<li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1088/1748-9326/aabb0e" rel="noopener">Biogeochemical potential of biomass pyrolysis systems for limiting global warming to 1.5 °C</a></span><span class="v"><b>92</b> citations</span><span class="m">4 authors · 2018</span></li>
 <li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1039/d2gc02483g" rel="noopener">Leveraging the bioeconomy for carbon drawdown</a></span><span class="v"><b>72</b> citations</span><span class="m">John Dees … Daniel L. Sanchez (6 authors) · 2023 · Green Chemistry</span></li>
 </ol>
 

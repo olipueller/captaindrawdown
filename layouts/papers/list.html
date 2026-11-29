@@ -32,7 +32,7 @@
   <ol class="cd-ps-list" id="ps-list"></ol>
   <p class="cd-ps-more"><button type="button" class="cd-ps-btn" id="ps-more" hidden>Show more</button></p>
   <noscript><p class="cd-ps-empty">The search runs in your browser and needs JavaScript. Without it: the <a href="/papers/most-cited/">most cited works per pathway</a>, the <a href="/papers/landmarks/">landmarks</a> and the <a href="/data/papers/">paper files</a>.</p></noscript>
-  <p class="cd-ps-note">Each row is one work the census counts as research on carbon removal: a journal article, review, book chapter, preprint, thesis or report (<a href="/cdr-researcher-census/method/#what-a-work-is">what counts as a work</a>). Citations as OpenAlex counts them. Authors stand as the bibliographic record names them; the record keeps the first and the last author, those between them are listed by name. A name is a link where the researcher is on a top list. Abstracts are not shown. Corrections and removal: <a href="/privacy/">privacy notice</a>.</p>
+  <p class="cd-ps-note">Each row is one work the census counts as research on carbon removal: a journal article, review, book chapter, preprint, thesis or report (<a href="/cdr-researcher-census/method/#what-a-work-is">what counts as a work</a>). Citations as OpenAlex counts them. Authors stand as the bibliographic record names them; where the record holds no order of the authors, the row gives their number and lists them by name. A name is a link where the researcher is on a top list. Abstracts are not shown. Corrections and removal: <a href="/privacy/">privacy notice</a>.</p>
 </section>
 {{ partial "cite-box.html" . }}
 <script defer src="/js/paper-search.js?v={{ with site.Data.release_facts }}{{ .version }}{{ end }}-2"></script>

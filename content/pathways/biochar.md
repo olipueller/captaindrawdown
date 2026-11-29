@@ -45,11 +45,11 @@ hideMeta: true
 <summary><h2 id="papers">Most cited works <span class="cd-n">of 3,125</span></h2></summary>
 
 <ol class="cd-rank">
-<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1021/es9031419" rel="noopener">Dynamic Molecular Structure of Plant Biomass-Derived Black Carbon (Biochar)</a></span><span class="v"><b>3,591</b> citations</span><span class="m">Marco Keiluweit … Peter Nico (4 authors) · 2010</span></li>
-<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1038/ncomms1053" rel="noopener">Sustainable biochar to mitigate global climate change</a></span><span class="v"><b>3,201</b> citations</span><span class="m">Dominic Woolf … Stephen Joseph (5 authors) · 2010</span></li>
+<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1021/es9031419" rel="noopener">Dynamic Molecular Structure of Plant Biomass-Derived Black Carbon (Biochar)</a></span><span class="v"><b>3,591</b> citations</span><span class="m">4 authors · 2010</span></li>
+<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1038/ncomms1053" rel="noopener">Sustainable biochar to mitigate global climate change</a></span><span class="v"><b>3,201</b> citations</span><span class="m">5 authors · 2010</span></li>
 <li><span class="n">3</span><span class="t"><a href="https://doi.org/10.4324/9780203762264" rel="noopener">Biochar for Environmental Management: Science, Technology and Implementation</a></span><span class="v"><b>3,115</b> citations</span><span class="m">2015</span></li>
-<li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1016/s0065-2113(10)05002-9" rel="noopener">A Review of Biochar and Its Use and Function in Soil</a></span><span class="v"><b>2,711</b> citations</span><span class="m">Elisa López‐Capél … Saran Sohi (4 authors) · 2010</span></li>
-<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1111/gcbb.12266" rel="noopener">Biochar stability in soil: meta‐analysis of decomposition and priming effects</a></span><span class="v"><b>1,502</b> citations</span><span class="m">Jinyang Wang, Yakov Kuzyakov, Zhengqin Xiong · 2015</span></li>
+<li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1016/s0065-2113(10)05002-9" rel="noopener">A Review of Biochar and Its Use and Function in Soil</a></span><span class="v"><b>2,711</b> citations</span><span class="m">4 authors · 2010</span></li>
+<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1111/gcbb.12266" rel="noopener">Biochar stability in soil: meta‐analysis of decomposition and priming effects</a></span><span class="v"><b>1,502</b> citations</span><span class="m">3 authors · 2015</span></li>
 </ol>
 
 <p class="cd-more"><a href="/papers/?pathway=biochar">Search all 3,125 works →</a> · <a href="/papers/start-here/#biochar">Ten works to start with →</a></p>

@@ -45,11 +45,11 @@ hideMeta: true
 <summary><h2 id="papers">Most cited works <span class="cd-n">of 2,527</span></h2></summary>
 
 <ol class="cd-rank">
-<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1021/acs.chemrev.6b00173" rel="noopener">Direct Capture of CO2 from Ambient Air</a></span><span class="v"><b>2,632</b> citations</span><span class="m">Christopher R. Murdock … Stephanie A. Didas (4 authors) · 2016</span></li>
-<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1021/ja300034j" rel="noopener">Capture of Carbon Dioxide from Air and Flue Gas in the Alkylamine-Appended Metal–Organic Framework mmen-Mg 2 (dobpdc)</a></span><span class="v"><b>1,414</b> citations</span><span class="m">Brian M. Wiers … Woo Ram Lee (6 authors) · 2012</span></li>
-<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1016/j.jclepro.2019.03.086" rel="noopener">Techno-economic assessment of CO2 direct air capture plants</a></span><span class="v"><b>1,380</b> citations</span><span class="m">Christian Breyer, Mahdi Fasihi · 2019</span></li>
+<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1021/acs.chemrev.6b00173" rel="noopener">Direct Capture of CO2 from Ambient Air</a></span><span class="v"><b>2,632</b> citations</span><span class="m">4 authors · 2016</span></li>
+<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1021/ja300034j" rel="noopener">Capture of Carbon Dioxide from Air and Flue Gas in the Alkylamine-Appended Metal–Organic Framework mmen-Mg 2 (dobpdc)</a></span><span class="v"><b>1,414</b> citations</span><span class="m">6 authors · 2012</span></li>
+<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1016/j.jclepro.2019.03.086" rel="noopener">Techno-economic assessment of CO2 direct air capture plants</a></span><span class="v"><b>1,380</b> citations</span><span class="m">2 authors · 2019</span></li>
 <li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1088/2516-1083/abf1ce" rel="noopener">A review of direct air capture (DAC): scaling up commercial technologies and innovating for the future</a></span><span class="v"><b>852</b> citations</span><span class="m">Noah McQueen … Jennifer Wilcox (6 authors) · 2021 · Progress in Energy</span></li>
-<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1039/c2ee21586a" rel="noopener">Air as the renewable carbon source of the future: an overview of CO2 capture from the atmosphere</a></span><span class="v"><b>834</b> citations</span><span class="m">Alain Goeppert … Miklós Czaun (4 authors) · 2012</span></li>
+<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1039/c2ee21586a" rel="noopener">Air as the renewable carbon source of the future: an overview of CO2 capture from the atmosphere</a></span><span class="v"><b>834</b> citations</span><span class="m">4 authors · 2012</span></li>
 </ol>
 
 <p class="cd-more"><a href="/papers/?pathway=dac">Search all 2,527 works →</a> · <a href="/papers/start-here/#dac">Ten works to start with →</a></p>
