@@ -1,7 +1,8 @@
-{{- /* scrollable table wrappers are keyboard-reachable (axe scrollable-region-focusable) */ -}}
+{{- /* scrollable table wrappers are keyboard-reachable (axe scrollable-region-focusable) and carry the class
+       is-scroll, so a phone can say that there are more columns to the side (layout of 2026-11-29) */ -}}
 <script>
 document.querySelectorAll('.post-content table, .cd-tablewrap').forEach(function (el) {
-  if (el.scrollWidth > el.clientWidth && !el.hasAttribute('tabindex')) { el.setAttribute('tabindex', '0'); el.setAttribute('role', 'region'); el.setAttribute('aria-label', 'scrollable table'); }
+  if (el.scrollWidth > el.clientWidth && !el.hasAttribute('tabindex')) { el.setAttribute('tabindex', '0'); el.setAttribute('role', 'region'); el.setAttribute('aria-label', 'scrollable table'); (el.closest('.cd-tablewrap') || el).classList.add('is-scroll'); }
 });
 </script>
 {{- /* Lightbox for charts (Dirk 2026-11-05: no new tab). Every chart image becomes a

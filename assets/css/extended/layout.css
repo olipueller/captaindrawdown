@@ -516,3 +516,31 @@ details.cd-sec > summary h2 { margin: 0; }
 .post-content .cd-undernote p, .post-content .cd-undernote p:first-of-type { font-family: var(--font-sans); font-size: 13.5px; line-height: 21px; color: var(--ink-muted); }
 .post-content > .cd-figs + p.cd-figsnote { font-family: var(--font-sans); font-size: 13.5px; line-height: 21px; color: var(--ink-muted); max-width: var(--width-read); }
 .post-content #chord-container { margin-top: var(--space-3) !important; }
+
+/* ── iteration 18: long pages on a phone ── */
+p.cd-showmore, .post-content p.cd-showmore { margin: var(--space-3) 0 0; text-align: center; max-width: none; }
+p.cd-showmore .cd-btn { cursor: pointer; font-family: var(--font-sans); }
+@media (max-width: 640px) {
+  /* a table that is wider than the screen says so */
+  .cd-tablewrap.is-scroll::before { content: "More columns: scroll sideways \2192"; display: block; position: sticky; left: 0; font: 500 11.5px/1 var(--font-sans); color: var(--ink-muted); padding: 7px 10px; border-bottom: 1px solid var(--line); background: var(--surface-2); }
+  /* top lists: one researcher per row as rank, name, institution and two numbers */
+  .post-content section.cd-rank .cd-tablewrap { border: 0; background: none; overflow: visible; margin-top: var(--space-3); }
+  .post-content section.cd-rank .cd-tablewrap > table { display: block !important; min-width: 0 !important; width: 100% !important; }
+  section.cd-rank thead { display: none; }
+  section.cd-rank tbody { display: block; border-top: 1px solid var(--line); }
+  section.cd-rank tbody tr { display: grid; grid-template-columns: 2.7em minmax(0, 1fr) auto; column-gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line); align-items: baseline; background: none !important; }
+  .post-content section.cd-rank tbody td { display: none; padding: 0 !important; border: 0 !important; text-align: left !important; white-space: normal !important; font-family: var(--font-sans); font-size: 12.5px; line-height: 18px; color: var(--ink-muted); min-width: 0; }
+  .post-content section.cd-rank[data-scope="world"] tbody td:nth-child(1), .post-content section.cd-rank[data-scope="europe"] tbody td:nth-child(1) { display: block; grid-column: 1; grid-row: 1 / span 2; font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .post-content section.cd-rank[data-scope="world"] tbody td:nth-child(3), .post-content section.cd-rank[data-scope="europe"] tbody td:nth-child(4) { display: block; grid-column: 2; grid-row: 1; font-size: 15px; line-height: 21px; font-weight: 500; color: var(--ink); }
+  .post-content section.cd-rank[data-scope="world"] tbody td:nth-child(4), .post-content section.cd-rank[data-scope="europe"] tbody td:nth-child(5) { display: block; grid-column: 2; grid-row: 2; }
+  .post-content section.cd-rank[data-rank="active"][data-scope="world"] tbody td:nth-child(6), .post-content section.cd-rank[data-rank="active"][data-scope="europe"] tbody td:nth-child(7),
+  .post-content section.cd-rank[data-rank="cited"][data-scope="world"] tbody td:nth-child(8), .post-content section.cd-rank[data-rank="cited"][data-scope="europe"] tbody td:nth-child(9) { display: block; grid-column: 3; grid-row: 1; text-align: right !important; font-size: 14px; font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .post-content section.cd-rank[data-scope="world"] tbody td:nth-child(7), .post-content section.cd-rank[data-scope="europe"] tbody td:nth-child(8) { display: block; grid-column: 3; grid-row: 2; text-align: right !important; font-variant-numeric: tabular-nums; }
+  section.cd-rank[data-rank="active"][data-scope="world"] tbody td:nth-child(6)::after, section.cd-rank[data-rank="active"][data-scope="europe"] tbody td:nth-child(7)::after { content: " score"; font-weight: 400; font-size: 11.5px; color: var(--ink-muted); }
+  section.cd-rank[data-rank="cited"][data-scope="world"] tbody td:nth-child(8)::after, section.cd-rank[data-rank="cited"][data-scope="europe"] tbody td:nth-child(9)::after { content: " cit."; font-weight: 400; font-size: 11.5px; color: var(--ink-muted); }
+  section.cd-rank[data-scope="world"] tbody td:nth-child(7)::after, section.cd-rank[data-scope="europe"] tbody td:nth-child(8)::after { content: " works"; }
+  /* paper search: tighter rows */
+  .cd-ps-list > li { padding: 9px 0; }
+  .cd-ps-list .t { font-size: 14.5px; line-height: 1.35; }
+  .cd-ps-list .a, .cd-ps-list .m { font-size: 12.5px; line-height: 1.4; }
+}

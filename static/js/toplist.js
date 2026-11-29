@@ -8,7 +8,9 @@
   var bar = document.getElementById('rankbar');
   if (!secs.length || !bar) return;
   var q = document.getElementById('rank-q'), count = document.getElementById('rank-count');
-  var state = { rank: secs[0].dataset.rank, scope: secs[0].dataset.scope };
+  var state = { rank: secs[0].dataset.rank, scope: secs[0].dataset.scope, all: false };
+  // On a phone a list opens with its first 25 rows and a button for the rest (a top 100 was 9,000 px long).
+  var narrow = !!(window.matchMedia && matchMedia('(max-width: 640px)').matches), FIRST = 25;
   function fold(s) { return (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[‐-―]/g, '-').replace(/[‘’]/g, "'").toLowerCase(); }
   function current() {
     for (var i = 0; i < secs.length; i++) if (secs[i].dataset.rank === state.rank && secs[i].dataset.scope === state.scope) return secs[i];
@@ -18,9 +20,17 @@
     var cur = current(), t = fold((q && q.value || '').trim()), n = 0, rows = cur.querySelectorAll('tbody tr');
     for (var i = 0; i < rows.length; i++) {
       var ok = !t || fold(rows[i].textContent).indexOf(t) !== -1;
-      rows[i].hidden = !ok;
       if (ok) n++;
+      rows[i].hidden = !ok || (narrow && !t && !state.all && n > FIRST);
     }
+    var more = cur.querySelector('.cd-showmore');
+    if (narrow && !more) {
+      more = document.createElement('p'); more.className = 'cd-showmore';
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'cd-btn';
+      b.addEventListener('click', function () { state.all = true; filter(); });
+      more.appendChild(b); cur.appendChild(more);
+    }
+    if (more) { more.hidden = !(narrow && !t && !state.all && rows.length > FIRST); more.firstChild.textContent = 'Show all ' + rows.length; }
     if (count) count.textContent = t ? n + ' of ' + rows.length : rows.length + (rows.length === 1 ? ' researcher' : ' researchers');
   }
   function show(write) {

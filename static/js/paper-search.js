@@ -5,7 +5,7 @@
 (function () {
   "use strict";
   var root = document.getElementById("cd-ps"); if (!root) return;
-  var BASE = root.getAttribute("data-base"), PAGE = 50;
+  var BASE = root.getAttribute("data-base"), PAGE = (window.matchMedia && matchMedia("(max-width: 640px)").matches) ? 20 : 50;   // a phone shows 20 at a time
   var $ = function (id) { return document.getElementById(id); };
   var el = {q: $("ps-q"), pathway: $("ps-pathway"), from: $("ps-from"), to: $("ps-to"), kind: $("ps-kind"), study: $("ps-study"),
             evidence: $("ps-evidence"), sort: $("ps-sort"), reset: $("ps-reset"), count: $("ps-count"), csv: $("ps-csv"),

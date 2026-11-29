@@ -23,6 +23,10 @@
   // The slim bars of the head (pathway, region, status) filter the table; the region has no select of its own.
   const facets = document.getElementById('dir-facets');
   let region = '';
+  // On a phone the table shows 40 rows at a time (667 suppliers as cards were 56,000 px); a filter or a sort starts over.
+  const narrow = !!(window.matchMedia && matchMedia('(max-width: 640px)').matches);
+  const STEP = 40;
+  let limit = STEP, keepLimit = false, moreBtn = null;
   // Table or map and charts: one of the two sections shows (the links are jump marks without JavaScript).
   const viewSw = document.getElementById('dir-view');
   function showView(v) {
@@ -49,14 +53,16 @@
     const ro = selRole ? selRole.value : '';
     // the table opens with the suppliers; `other` counts what the role filter alone holds back
     let shown = 0, other = 0;
-    for (const r of rows) {
+    if (!keepLimit) limit = STEP;
+    keepLimit = false;
+    for (const r of tbody.rows) {
       const d = r.dataset;
       const rest = (!term || d.text.indexOf(term) !== -1) && (!pw || d.pathway === pw) && (!me || d.method === me) && (!co || d.country === co)
         && (!st || d.status === st) && (!sz || d.size === sz) && (!region || d.region === region);
       const ok = rest && (!ro || d.role === ro);
       if (rest && !ok) other++;
-      r.hidden = !ok;
       if (ok) shown++;
+      r.hidden = !ok || (narrow && shown > limit);
     }
     if (count) {
       const noun = ro === 'supplier' ? (shown === 1 ? ' supplier' : ' suppliers') : ro === 'enabling' ? (shown === 1 ? ' enabling company' : ' enabling companies') : (shown === 1 ? ' company' : ' companies');
@@ -70,6 +76,20 @@
       }
     }
     if (empty) empty.hidden = shown > 0;
+    if (narrow) {
+      if (!moreBtn) {
+        const p = document.createElement('p');
+        p.className = 'cd-showmore';
+        moreBtn = document.createElement('button');
+        moreBtn.type = 'button';
+        moreBtn.className = 'cd-btn';
+        moreBtn.addEventListener('click', () => { limit += STEP; keepLimit = true; apply(); });
+        p.appendChild(moreBtn);
+        (table.closest('.cd-tablewrap') || table).insertAdjacentElement('afterend', p);
+      }
+      moreBtn.parentNode.hidden = shown <= limit;
+      moreBtn.textContent = 'Show ' + Math.min(STEP, shown - limit) + ' more of ' + (shown - limit).toLocaleString('en');
+    }
     // The numbers on the bars follow the table: each bar counts what the other filters (role included) leave,
     // so the head and the rows never disagree (the table opens with the suppliers).
     if (facets) {
@@ -119,6 +139,7 @@
       return a.dataset.name < b.dataset.name ? -1 : 1;
     });
     for (const r of sorted) tbody.appendChild(r);
+    if (narrow) { keepLimit = false; apply(); }
     for (const th of table.tHead.rows[0].cells) {
       if (!th.dataset.sort) continue;
       th.setAttribute('aria-sort', th.dataset.sort === sortKey ? (sortDir === 1 ? 'ascending' : 'descending') : 'none');
