@@ -1,5 +1,7 @@
 ---
 title: "Biochar companies"
+heading: "CDR Company Directory"
+subnav: "/directory/"
 layout: "single"
 type: "directory"
 description: "Companies whose pathway is Biochar: the suppliers first, the companies that equip and serve them one click away, with method, country and status."

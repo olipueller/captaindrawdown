@@ -1,6 +1,42 @@
 {{- define "main" }}
-{{- /* /pathways/: the eight pathways with the navigation table; each name leads to its hub. */ -}}
+{{- /*
+  /pathways/, the entry page of the pathways (structure of 2026-11-29): one sentence, one line of key figures,
+  the bird's-eye view (the eight pathways side by side, each a small chart of its papers, researchers and
+  companies over the years, drawn from data/pathway_tiles.json), then the table of pathways and databases and
+  the doors. A tile is the door to its pathway.
+*/ -}}
+{{- $m := site.Data.pathway_matrix }}{{ $tiles := site.Data.pathway_tiles }}
 {{ partial "page-head.html" (dict "page" .) }}
+{{- with $m }}
+<ul class="cd-figs" aria-label="Key figures">
+  <li><span><b>{{ len .rows }}</b> pathways</span></li>
+  <li><a href="{{ .totals.url_papers }}"><b>{{ lang.FormatNumber 0 .totals.works }}</b> works since {{ .year_from }}</a></li>
+  <li><a href="{{ .totals.url_researchers }}"><b>{{ lang.FormatNumber 0 .totals.researchers }}</b> researchers since 2021</a></li>
+  <li><a href="{{ .totals.url_companies }}"><b>{{ lang.FormatNumber 0 (add .totals.companies .totals.enabling) }}</b> companies</a></li>
+  <li><a href="{{ .totals.url_shops }}"><b>{{ .totals.shops }}</b> shops</a></li>
+</ul>
+{{- end }}
+{{- with $tiles }}
+<section class="cd-pwtiles" aria-label="The eight pathways over the years">
+  <p class="cd-tilekey"><span class="k k--p"></span>Papers <span class="k k--r"></span>Researchers <span class="k k--c"></span>Companies <span class="cd-fine">· each line set to 100 in {{ .base_note }}, each chart on its own scale; the numbers are the real counts of {{ .year_done }}</span></p>
+  <div class="cd-tiles">
+    {{- range .tiles }}
+    <a class="cd-tile" href="{{ .url }}" style="--c: var(--pathway-{{ .token }})">
+      <span class="nm"><span class="cd-dot" aria-hidden="true"></span>{{ .label }}</span>
+      <svg viewBox="0 0 {{ $tiles.w }} {{ $tiles.h }}" role="img" aria-label="{{ .label }}: papers, researchers and companies per year as an index, {{ .base }} = 100" preserveAspectRatio="none">
+        <line class="b" x1="0" x2="{{ $tiles.w }}" y1="{{ .y100 }}" y2="{{ .y100 }}"/>
+        <path class="c" d="{{ .companies_path }}"/>
+        <path class="r" d="{{ .researchers_path }}"/>
+        <path class="p" d="{{ .papers_path }}"/>
+      </svg>
+      <span class="nums"><span><b>{{ lang.FormatNumber 0 .papers }}</b> papers</span><span><b>{{ lang.FormatNumber 0 .researchers }}</b> researchers</span><span><b>{{ lang.FormatNumber 0 .companies }}</b> companies</span></span>
+      <span class="what">{{ .what }}</span>
+    </a>
+    {{- end }}
+  </div>
+</section>
+{{- end }}
+<h2 class="cd-h" id="table">The pathways in the four databases</h2>
 {{ partial "pathway-matrix.html" . }}
 {{- if .Content }}
 <div class="post-content">

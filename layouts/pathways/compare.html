@@ -1,0 +1,11 @@
+{{- define "main" }}
+{{- /* /pathways/compare/: the research of the eight pathways side by side (until 2026-11-29 at
+       /cdr-researcher-census/pathways/). A page under Pathways, written by scripts/generate-pathway-pages.py. */ -}}
+<article class="post-single">
+  {{ partial "page-head.html" (dict "page" . "class" "post-header") }}
+  <div class="post-content">
+    {{ .Content }}
+  </div>
+  {{ partial "cite-box.html" . }}
+</article>
+{{- end }}

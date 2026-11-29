@@ -1,19 +1,21 @@
 ---
-title: "CDR research by pathway"
+title: "Compare the pathways"
 description: "How research on each carbon removal pathway grew since 2010: works and researchers per year, kind of work, evidence and funders, with a page per pathway."
-url: "/cdr-researcher-census/pathways/"
+url: "/pathways/compare/"
+aliases: ["/cdr-researcher-census/pathways/"]
+layout: "compare"
 ---
 
 | Pathway | Works since 2010 | Works 2025 | Factor 2020 to 2025 | Researchers 2025 |
 |---|---:|---:|---:|---:|
-| [<span class="cd-pwchip"><span class="cd-pw cd-pw--dac" aria-hidden="true"></span>DAC</span>](/cdr-researcher-census/pathways/dac/) | 2,455 | 481 | ×5.8 | 1,912 |
-| [<span class="cd-pwchip"><span class="cd-pw cd-pw--biochar" aria-hidden="true"></span>Biochar</span>](/cdr-researcher-census/pathways/biochar/) | 3,087 | 475 | ×3.7 | 2,360 |
-| [<span class="cd-pwchip"><span class="cd-pw cd-pw--cross-cutting-cdr" aria-hidden="true"></span>CDR in general</span>](/cdr-researcher-census/pathways/cross-cutting-cdr/) | 1,154 | 189 | ×2.9 | 563 |
-| [<span class="cd-pwchip"><span class="cd-pw cd-pw--ocean-cdr" aria-hidden="true"></span>Ocean CDR</span>](/cdr-researcher-census/pathways/ocean-cdr/) | 806 | 171 | ×14.2 | 763 |
-| [<span class="cd-pwchip"><span class="cd-pw cd-pw--enhanced-weathering" aria-hidden="true"></span>Enhanced weathering</span>](/cdr-researcher-census/pathways/enhanced-weathering/) | 682 | 151 | ×8.9 | 643 |
-| [<span class="cd-pwchip"><span class="cd-pw cd-pw--beccs" aria-hidden="true"></span>BECCS</span>](/cdr-researcher-census/pathways/beccs/) | 1,254 | 150 | ×1.5 | 612 |
-| [<span class="cd-pwchip"><span class="cd-pw cd-pw--mineralization" aria-hidden="true"></span>Mineralization</span>](/cdr-researcher-census/pathways/mineralization/) | 639 | 100 | ×5.9 | 430 |
-| [<span class="cd-pwchip"><span class="cd-pw cd-pw--biomass-burial" aria-hidden="true"></span>Biomass burial</span>](/cdr-researcher-census/pathways/biomass-burial/) | 93 | 22 | 0 → 22 | 88 |
+| [<span class="cd-pwchip"><span class="cd-pw cd-pw--dac" aria-hidden="true"></span>DAC</span>](/pathways/dac/) | 2,455 | 481 | ×5.8 | 1,912 |
+| [<span class="cd-pwchip"><span class="cd-pw cd-pw--biochar" aria-hidden="true"></span>Biochar</span>](/pathways/biochar/) | 3,087 | 475 | ×3.7 | 2,360 |
+| [<span class="cd-pwchip"><span class="cd-pw cd-pw--cross-cutting-cdr" aria-hidden="true"></span>CDR in general</span>](/pathways/cdr-in-general/) | 1,154 | 189 | ×2.9 | 563 |
+| [<span class="cd-pwchip"><span class="cd-pw cd-pw--ocean-cdr" aria-hidden="true"></span>Ocean CDR</span>](/pathways/ocean-cdr/) | 806 | 171 | ×14.2 | 763 |
+| [<span class="cd-pwchip"><span class="cd-pw cd-pw--enhanced-weathering" aria-hidden="true"></span>Enhanced weathering</span>](/pathways/enhanced-weathering/) | 682 | 151 | ×8.9 | 643 |
+| [<span class="cd-pwchip"><span class="cd-pw cd-pw--beccs" aria-hidden="true"></span>BECCS</span>](/pathways/beccs/) | 1,254 | 150 | ×1.5 | 612 |
+| [<span class="cd-pwchip"><span class="cd-pw cd-pw--mineralization" aria-hidden="true"></span>Mineralization</span>](/pathways/mineralization/) | 639 | 100 | ×5.9 | 430 |
+| [<span class="cd-pwchip"><span class="cd-pw cd-pw--biomass-burial" aria-hidden="true"></span>Biomass burial</span>](/pathways/biomass-burial/) | 93 | 22 | 0 → 22 | 88 |
 
 <p class="cd-tablenote">From the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: a work counts for a pathway when that pathway is its subject. The series start in 2010; 2026 runs up to 28 Nov. How the columns are counted: <a href="/cdr-researcher-census/method/#work">works</a>, <a href="/cdr-researcher-census/method/#growth-factor">growth factor</a>, <a href="/cdr-researcher-census/method/#active-researcher">researchers of a year</a>.</p>
 

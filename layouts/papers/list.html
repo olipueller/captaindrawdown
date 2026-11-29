@@ -3,13 +3,14 @@
   Paper search (/papers/, 2026-11-29): the counted works of the census as a list to search, filter, sort and
   export. Data: static/data/papers/ (scripts/generate-paper-pages.py), read by static/js/paper-search.js;
   nothing is sent to a server. The state of the search stands in the address, so a view can be shared and
-  the hubs link to /papers/?pathway=<slug>. With a pathway chosen the page shows that pathway's tab bar.
+  the pathway pages link to /papers/?pathway=<slug>. With a pathway chosen the page names it as a filter.
 */ -}}
 {{- $m := site.Data.pathway_matrix }}
 {{ partial "page-head.html" (dict "page" .) }}
 {{ partial "section-subnav.html" . }}
+{{- /* With a pathway chosen the page shows it as a filter (one hidden line per pathway, the script shows the chosen one). */}}
 {{- with $m }}{{ range .rows }}
-{{ partial "pathway-tabs.html" (dict "row" . "here" "papers" "hidden" true) }}
+{{ partial "pathway-filter.html" (dict "row" . "kind" "papers" "hidden" true) }}
 {{- end }}{{ end }}
 <section class="cd-ps" id="cd-ps" data-base="/data/papers/">
   <form class="cd-ps-form" role="search" aria-label="Search the papers" onsubmit="return false">

@@ -1,6 +1,8 @@
 ---
 title: "Top 98 researchers in BECCS"
 description: "The most active and the most cited researchers in BECCS since 2021, worldwide and in Europe."
+heading: "Top researchers"
+subnav: "/data/researchers/"
 url: "/data/researchers/beccs/"
 hideMeta: true
 ShowToc: false

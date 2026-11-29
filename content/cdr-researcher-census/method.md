@@ -8,7 +8,7 @@ url: "/cdr-researcher-census/method/"
 <script>if (window.matchMedia('(max-width: 980px)').matches) document.querySelector('details.cd-toc').open = false;</script>
 <ul class="cd-figs cd-figs--method"><li><a href="#how-the-quality-is-checked"><b>759</b> works in the check</a></li><li><a href="#how-the-quality-is-checked"><b>94.9 %</b> same verdict, removal or not</a></li><li><a href="#how-the-quality-is-checked"><b>92.1 %</b> same level</a></li><li><a href="#how-the-quality-is-checked"><b>97.6 %</b> same main pathway</a></li></ul>
 
-The [CDR Researcher Census](/cdr-researcher-census/) and the [pathway pages](/cdr-researcher-census/pathways/) rest on one decision per work: is carbon dioxide removal its subject, and which pathway. This page says how I make it, and how every number on the site is counted.
+The [CDR Researcher Census](/cdr-researcher-census/) and the [pathway pages](/pathways/) rest on one decision per work: is carbon dioxide removal its subject, and which pathway. This page says how I make it, and how every number on the site is counted.
 
 ## How each number is counted {#how-each-number-is-counted}
 

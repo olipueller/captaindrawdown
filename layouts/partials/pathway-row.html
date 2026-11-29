@@ -12,9 +12,8 @@
                             pathway only; the row then says "ranked here")
     /directory/<slug>/      the list of the pathway's companies       -> companies
     /data/researchers/<slug>/  the top lists of the pathway           -> researchers
-    /cdr-researcher-census/pathways/<slug>/  the research page        -> the pathway itself
-  The last three are pages of the pathway as a whole: they get the tab bar (partials/pathway-tabs.html)
-  instead of the row, and the name in the row leads to the hub /pathways/<slug>/.
+  The last two are the database with the pathway chosen: they get the pathway filter
+  (partials/pathway-filter.html) instead of the row. The name in the row leads to /pathways/<slug>/.
   Call: partial "pathway-row.html" (dict "page" .)
 */ -}}
 {{- $p := .page }}{{ $row := false }}{{ $here := "" }}{{ $one := false }}
@@ -28,15 +27,13 @@
       {{- if and (eq $p.Params.layout "researcher") (eq .census_name $own) }}{{ $row = . }}{{ $here = "researchers" }}{{ $one = true }}{{ end }}
     {{- else if eq $rel .url_companies }}{{ $row = . }}{{ $here = "companies" }}
     {{- else if eq $rel .url_researchers }}{{ $row = . }}{{ $here = "researchers" }}
-    {{- else if eq $rel .url_research }}{{ $row = . }}{{ $here = "pathway" }}
     {{- end }}
   {{- end }}
 {{- end }}
-{{- /* A page of the pathway itself (its research page, its top lists, its company list) carries the tab bar of
-       the pathway; the row with the numbers stays on the pages of one company and one researcher. */}}
+{{- /* The company list and the top lists of one pathway are the database with that pathway chosen: they carry
+       the pathway as a filter (partials/pathway-filter.html), not a second menu. */}}
 {{- if and $row (not $one) }}
-  {{- $tab := cond (eq $here "pathway") "research" $here }}
-  {{ partial "pathway-tabs.html" (dict "row" $row "here" $tab) }}
+  {{ partial "pathway-filter.html" (dict "row" $row "kind" $here) }}
   {{- $row = false }}
 {{- end }}
 {{- with $row }}

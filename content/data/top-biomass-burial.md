@@ -1,6 +1,8 @@
 ---
 title: "Top 25 researchers in Biomass Burial"
 description: "The most active and the most cited researchers in Biomass Burial since 2021, worldwide and in Europe."
+heading: "Top researchers"
+subnav: "/data/researchers/"
 url: "/data/researchers/biomass-burial/"
 hideMeta: true
 ShowToc: false

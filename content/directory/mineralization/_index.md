@@ -1,5 +1,7 @@
 ---
 title: "Mineralization companies"
+heading: "CDR Company Directory"
+subnav: "/directory/"
 layout: "single"
 type: "directory"
 description: "Companies whose pathway is Mineralization, with method, country and status."

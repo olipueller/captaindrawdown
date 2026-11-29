@@ -15,8 +15,9 @@
          profiles, the company list and the top lists of a pathway and its research
          page show the same row of the navigation table, so the papers, researchers,
          companies and shops of the pathway are one click away from every one of them. */}}
-  {{ partial "pathway-row.html" (dict "page" .) }}
+  {{- /* A page of a database with a pathway chosen: the second level of the database first, then the pathway as its filter. */}}
   {{ partial "section-subnav.html" . }}
+  {{ partial "pathway-row.html" (dict "page" .) }}
   {{- $isHidden := (.Param "cover.hiddenInSingle") | default (.Param "cover.hidden") | default false }}
   {{- partial "cover.html" (dict "cxt" . "IsSingle" true "isHidden" $isHidden) }}
   {{- if (.Param "ShowToc") }}

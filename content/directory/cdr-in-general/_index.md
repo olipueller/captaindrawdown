@@ -1,5 +1,7 @@
 ---
 title: "CDR in general: companies that serve several pathways"
+heading: "CDR Company Directory"
+subnav: "/directory/"
 layout: "single"
 type: "directory"
 description: "Companies that serve several carbon removal pathways and remove no carbon themselves: marketplaces, registries, measurement, finance, CO2 transport and storage. An enabling company that works for one pathway only is on the list of that pathway."

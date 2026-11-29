@@ -24,7 +24,7 @@
 .cd-head .cd-asof { margin: var(--space-3) 0 0; }
 .cd-head .cd-rss { color: var(--ink-muted); margin-left: 6px; }
 .cd-head + .post-meta { margin: calc(-1 * var(--space-3)) 0 var(--space-5); }
-.cd-head + .cd-subnav, .cd-head + .cd-pwtabs { margin-top: 0; }
+.cd-head + .cd-subnav, .cd-head + .cd-pwfilter { margin-top: 0; }
 
 /* — one lead: the sentence under the title. The first paragraph of the text is ordinary text — */
 .post-content > p:first-of-type, .post-content .cd-lead { font-size: 18px; line-height: 29px; }

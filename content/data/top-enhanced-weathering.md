@@ -1,6 +1,8 @@
 ---
 title: "Top 97 researchers in Enhanced Weathering"
 description: "The most active and the most cited researchers in Enhanced Weathering since 2021, worldwide and in Europe."
+heading: "Top researchers"
+subnav: "/data/researchers/"
 url: "/data/researchers/enhanced-weathering/"
 hideMeta: true
 ShowToc: false

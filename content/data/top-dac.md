@@ -1,6 +1,8 @@
 ---
 title: "Top 100 researchers in DAC"
 description: "The most active and the most cited researchers in DAC since 2021, worldwide and in Europe."
+heading: "Top researchers"
+subnav: "/data/researchers/"
 url: "/data/researchers/dac/"
 hideMeta: true
 ShowToc: false

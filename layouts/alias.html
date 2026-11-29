@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>{{ .Permalink }}</title>
+    <link rel="canonical" href="{{ .Permalink }}">
+    <meta http-equiv="refresh" content="0; url={{ .Permalink }}">
+    <meta name="robots" content="noindex">
+    <meta charset="utf-8">
+    {{- /* An old address keeps its jump mark (structure of 2026-11-29): the research page of a pathway is the
+           Research half of the pathway page now. The script runs while the page is read, before the refresh above. */}}
+    <script>(function(){var h=location.hash,p=location.pathname;if(!h&&/^\/cdr-researcher-census\/pathways\/[^\/]+\/?$/.test(p))h="#research";location.replace({{ .Permalink }}+h);})();</script>
+  </head>
+</html>

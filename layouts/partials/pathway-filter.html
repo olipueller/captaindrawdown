@@ -1,0 +1,26 @@
+{{- /*
+  A pathway as a filter of a database page (structure of 2026-11-29, "one word, one place"). The main menu
+  names the databases; a pathway is no second menu with the same words but the chosen filter of the page:
+  the chip names it, the cross leads back to all pathways, "Change pathway" to the same view of another
+  one, and "About this pathway" to the page of the pathway. Works without JavaScript (a <details> of links).
+  Call: partial "pathway-filter.html" (dict "row" $row "kind" "companies" ["hidden" true])
+        kind: companies (/directory/<slug>/) | researchers (/data/researchers/<slug>/) | papers (/papers/?pathway=<slug>)
+        "hidden" true writes it hidden: the paper search holds one per pathway and shows the chosen one.
+*/ -}}
+{{- $r := .row }}{{ $kind := .kind }}
+{{- $all := cond (eq $kind "companies") "/directory/" (cond (eq $kind "researchers") "/data/researchers/" "/papers/") }}
+{{- $what := cond (eq $kind "companies") "companies" (cond (eq $kind "researchers") "top lists" "papers") }}
+<nav class="cd-pwfilter" style="--c: var(--pathway-{{ $r.token }})" aria-label="Pathway filter" data-pathway="{{ $r.hub_slug }}"{{ if .hidden }} hidden{{ end }}>
+  <span class="lbl">Pathway</span>
+  <span class="chip"><span class="cd-dot" aria-hidden="true"></span><b>{{ $r.label }}</b> <a class="x" href="{{ $all }}" title="Show the {{ $what }} of all pathways" aria-label="Clear the filter: {{ $what }} of all pathways">✕</a></span>
+  <details class="chg"><summary>Change pathway</summary>
+    <ul>
+      {{- range site.Data.pathway_matrix.rows }}
+      {{- $u := cond (eq $kind "companies") .url_companies (cond (eq $kind "researchers") .url_researchers .url_papers) }}
+      <li><a href="{{ $u }}"{{ if eq .hub_slug $r.hub_slug }} aria-current="true"{{ end }} style="--c: var(--pathway-{{ .token }})"><span class="cd-dot" aria-hidden="true"></span>{{ .label }}</a></li>
+      {{- end }}
+      <li><a class="all" href="{{ $all }}">All pathways</a></li>
+    </ul>
+  </details>
+  <a class="about" href="{{ $r.url_pathway }}">About this pathway <span aria-hidden="true">→</span></a>
+</nav>

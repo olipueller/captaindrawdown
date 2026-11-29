@@ -1,5 +1,7 @@
 ---
 title: "BECCS companies"
+heading: "CDR Company Directory"
+subnav: "/directory/"
 layout: "single"
 type: "directory"
 description: "Companies whose pathway is BECCS: the suppliers first, the companies that equip and serve them one click away, with method, country and status."

@@ -1,6 +1,8 @@
 ---
 title: "Top 99 researchers in Biochar"
 description: "The most active and the most cited researchers in Biochar since 2021, worldwide and in Europe."
+heading: "Top researchers"
+subnav: "/data/researchers/"
 url: "/data/researchers/biochar/"
 hideMeta: true
 ShowToc: false

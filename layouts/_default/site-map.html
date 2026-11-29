@@ -17,9 +17,9 @@
       <ul>
         <li><a href="/pathways/">All pathways</a><small>the table of pathways and databases</small></li>
         {{- range $rows }}
-        <li><a href="{{ .url_pathway }}">{{ .label }}</a><small>overview</small> <a href="{{ .url_research }}">research</a><small>{{ lang.FormatNumber 0 .works }} works</small></li>
+        <li><a href="{{ .url_pathway }}">{{ .label }}</a><small>research and industry · {{ lang.FormatNumber 0 .works }} works, {{ lang.FormatNumber 0 (add .companies .enabling) }} companies</small></li>
         {{- end }}
-        <li><a href="/cdr-researcher-census/pathways/">Research of the pathways compared</a><small>growth, kind of work, evidence, funders</small></li>
+        <li><a href="/pathways/compare/">Compare the pathways</a><small>growth, kind of work, evidence, funders</small></li>
       </ul>
     </section>
     <section>

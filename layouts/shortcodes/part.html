@@ -1,0 +1,4 @@
+{{- /* A part of a page that lives in a content file of its own and is never rendered alone (front matter
+       build.render: never): {{< part "pathway-parts/dac" >}} puts its content here. The further research charts
+       of a pathway page come this way from scripts/generate-pathway-pages.py. */ -}}
+{{- with site.GetPage (.Get 0) }}{{ .Content }}{{ end -}}

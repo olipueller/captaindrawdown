@@ -15,7 +15,6 @@
   (dict "label" "Researchers" "items" (slice
     (dict "name" "Census" "url" "/cdr-researcher-census/")
     (dict "name" "Top researchers" "url" "/data/researchers/")
-    (dict "name" "Research by pathway" "url" "/cdr-researcher-census/pathways/" "link" true)
     (dict "name" "Lookup" "url" "/cdr-researcher-census/lookup/")
     (dict "name" "Collaboration atlas" "url" "/cdr-researcher-census/collaboration/")
     (dict "name" "Method" "url" "/cdr-researcher-census/method/")))
@@ -24,9 +23,10 @@
     (dict "name" "Most cited" "url" "/papers/most-cited/")
     (dict "name" "Landmarks" "url" "/papers/landmarks/")
     (dict "name" "Start here" "url" "/papers/start-here/")
-    (dict "name" "Data" "url" "/data/papers/" "link" true)))
+    (dict "name" "Paper files" "url" "/data/papers/" "link" true)))
 }}
-{{- $rel := .RelPermalink }}
+{{- /* A page of the database with a pathway chosen names its entry in front matter `subnav`. */ -}}
+{{- $rel := .Params.subnav | default .RelPermalink }}
 {{- range $groups }}
   {{- $show := false }}
   {{- range .items }}{{ if and (eq .url $rel) (not .link) }}{{ $show = true }}{{ end }}{{ end }}

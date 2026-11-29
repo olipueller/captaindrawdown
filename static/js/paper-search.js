@@ -78,12 +78,10 @@
   function filtered() { return !!(state.q || state.from || state.to || state.kind || state.study || state.evidence); }
 
   function tabs() {
-    document.querySelectorAll("nav.cd-pwtabs[data-pathway]").forEach(function (n) {
+    // the chosen pathway shows as a filter line (partials/pathway-filter.html); nav.cd-pwtabs is the markup before 2026-11-29
+    document.querySelectorAll("nav.cd-pwfilter[data-pathway], nav.cd-pwtabs[data-pathway]").forEach(function (n) {
       n.hidden = n.getAttribute("data-pathway") !== state.pathway;
-      var t = n.querySelector(".tabs"), c = t && t.querySelector('[aria-current="page"]');      // the row scrolls sideways on a phone
-      if (!n.hidden && c && t.scrollWidth > t.clientWidth) t.scrollLeft = Math.max(0, c.offsetLeft - t.offsetLeft - 24);
     });
-    var sub = document.querySelector("nav.cd-subnav"); if (sub) sub.hidden = !!state.pathway;
   }
 
   function match(rows) {

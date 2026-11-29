@@ -56,24 +56,24 @@ hideMeta: true
 }
 </script>
 
-<p class="cd-keyline"><a href="#download"><b>7,198</b><span>counted works since 2021</span></a><a href="#by-pathway"><b>2,600</b><span>listed by title</span></a><a href="/cdr-researcher-census/pathways/"><b>8</b><span>pathways</span></a></p>
+<p class="cd-keyline"><a href="#download"><b>7,198</b><span>counted works since 2021</span></a><a href="#by-pathway"><b>2,600</b><span>listed by title</span></a><a href="/pathways/compare/"><b>8</b><span>pathways</span></a></p>
 
 A work counts when carbon removal is its subject, each work once ([how a work counts](/cdr-researcher-census/method/#work)). 2,600 works are listed by title: every work that counts for a researcher on one of the top lists, one row per person and work.
 
-Works per year since 2010 with their kind and evidence stand on the [pathway pages](/cdr-researcher-census/pathways/). Every counted work since 2010 can be searched by title, author and journal in the [paper search](/papers/); its rows are the files under /data/papers/ that [meta.json](/data/papers/meta.json) names, and the table of all counted works joins the release files with the next release.
+Works per year since 2010 with their kind and evidence stand on the [pathway pages](/pathways/compare/). Every counted work since 2010 can be searched by title, author and journal in the [paper search](/papers/); its rows are the files under /data/papers/ that [meta.json](/data/papers/meta.json) names, and the table of all counted works joins the release files with the next release.
 
 ## Works behind the top lists {#by-pathway}
 
 | Pathway | Works of the listed researchers | See also |
 |---|---|---|
-| DAC | [CSV](/data/v1/2026-12.2/top100_dac_papers.csv) · [JSON](/data/v1/2026-12.2/top100_dac_papers.json) | [top researchers](/data/researchers/dac/) · [pathway page](/cdr-researcher-census/pathways/dac/) |
-| BECCS | [CSV](/data/v1/2026-12.2/top100_beccs_papers.csv) · [JSON](/data/v1/2026-12.2/top100_beccs_papers.json) | [top researchers](/data/researchers/beccs/) · [pathway page](/cdr-researcher-census/pathways/beccs/) |
-| Enhanced Weathering | [CSV](/data/v1/2026-12.2/top100_enhanced-weathering_papers.csv) · [JSON](/data/v1/2026-12.2/top100_enhanced-weathering_papers.json) | [top researchers](/data/researchers/enhanced-weathering/) · [pathway page](/cdr-researcher-census/pathways/enhanced-weathering/) |
-| Ocean CDR | [CSV](/data/v1/2026-12.2/top100_ocean-cdr_papers.csv) · [JSON](/data/v1/2026-12.2/top100_ocean-cdr_papers.json) | [top researchers](/data/researchers/ocean-cdr/) · [pathway page](/cdr-researcher-census/pathways/ocean-cdr/) |
-| Biochar | [CSV](/data/v1/2026-12.2/top100_biochar_papers.csv) · [JSON](/data/v1/2026-12.2/top100_biochar_papers.json) | [top researchers](/data/researchers/biochar/) · [pathway page](/cdr-researcher-census/pathways/biochar/) |
-| Mineralization | [CSV](/data/v1/2026-12.2/top100_mineralization_papers.csv) · [JSON](/data/v1/2026-12.2/top100_mineralization_papers.json) | [top researchers](/data/researchers/mineralization/) · [pathway page](/cdr-researcher-census/pathways/mineralization/) |
-| Biomass Burial | [CSV](/data/v1/2026-12.2/top100_biomass-burial_papers.csv) · [JSON](/data/v1/2026-12.2/top100_biomass-burial_papers.json) | [top researchers](/data/researchers/biomass-burial/) · [pathway page](/cdr-researcher-census/pathways/biomass-burial/) |
-| CDR in general | [CSV](/data/v1/2026-12.2/top100_cross-cutting-cdr_papers.csv) · [JSON](/data/v1/2026-12.2/top100_cross-cutting-cdr_papers.json) | [top researchers](/data/researchers/cross-cutting-cdr/) · [pathway page](/cdr-researcher-census/pathways/cross-cutting-cdr/) |
+| DAC | [CSV](/data/v1/2026-12.2/top100_dac_papers.csv) · [JSON](/data/v1/2026-12.2/top100_dac_papers.json) | [top researchers](/data/researchers/dac/) · [pathway page](/pathways/dac/#research) |
+| BECCS | [CSV](/data/v1/2026-12.2/top100_beccs_papers.csv) · [JSON](/data/v1/2026-12.2/top100_beccs_papers.json) | [top researchers](/data/researchers/beccs/) · [pathway page](/pathways/beccs/#research) |
+| Enhanced Weathering | [CSV](/data/v1/2026-12.2/top100_enhanced-weathering_papers.csv) · [JSON](/data/v1/2026-12.2/top100_enhanced-weathering_papers.json) | [top researchers](/data/researchers/enhanced-weathering/) · [pathway page](/pathways/enhanced-weathering/#research) |
+| Ocean CDR | [CSV](/data/v1/2026-12.2/top100_ocean-cdr_papers.csv) · [JSON](/data/v1/2026-12.2/top100_ocean-cdr_papers.json) | [top researchers](/data/researchers/ocean-cdr/) · [pathway page](/pathways/ocean-cdr/#research) |
+| Biochar | [CSV](/data/v1/2026-12.2/top100_biochar_papers.csv) · [JSON](/data/v1/2026-12.2/top100_biochar_papers.json) | [top researchers](/data/researchers/biochar/) · [pathway page](/pathways/biochar/#research) |
+| Mineralization | [CSV](/data/v1/2026-12.2/top100_mineralization_papers.csv) · [JSON](/data/v1/2026-12.2/top100_mineralization_papers.json) | [top researchers](/data/researchers/mineralization/) · [pathway page](/pathways/mineralization/#research) |
+| Biomass Burial | [CSV](/data/v1/2026-12.2/top100_biomass-burial_papers.csv) · [JSON](/data/v1/2026-12.2/top100_biomass-burial_papers.json) | [top researchers](/data/researchers/biomass-burial/) · [pathway page](/pathways/biomass-burial/#research) |
+| CDR in general | [CSV](/data/v1/2026-12.2/top100_cross-cutting-cdr_papers.csv) · [JSON](/data/v1/2026-12.2/top100_cross-cutting-cdr_papers.json) | [top researchers](/data/researchers/cross-cutting-cdr/) · [pathway page](/pathways/cdr-in-general/#research) |
 
 ## Download {#download}
 

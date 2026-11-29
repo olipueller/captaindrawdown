@@ -113,7 +113,7 @@ For scale: [Lück et al. (2025)](https://doi.org/10.1038/s41467-025-56166-9) map
 <details class="cd-more">
 <summary>Papers per year as a table</summary>
 
-Papers and preprints with carbon removal as their subject, by publication year. 2026 runs to 28 Nov; it and 2025 still gain papers, because indexing lags behind publication. Per pathway and back to 2010: [research by pathway](/cdr-researcher-census/pathways/).
+Papers and preprints with carbon removal as their subject, by publication year. 2026 runs to 28 Nov; it and 2025 still gain papers, because indexing lags behind publication. Per pathway and back to 2010: [research by pathway](/pathways/compare/).
 
 | Year | Papers |
 |---|---:|

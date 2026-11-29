@@ -14,7 +14,7 @@
     {{- range $i, $t := . }}{{ if $i }}<span class="sep" aria-hidden="true">›</span>{{ end }}<a href="{{ $t.url }}">{{ $t.name }}</a>{{ end }}
   </nav>
   {{- end }}
-  <h1 class="post-title">{{ with .mark }}{{ . | safeHTML }}{{ end }}{{ $p.Title }}
+  <h1 class="post-title">{{ with .mark }}{{ . | safeHTML }}{{ end }}{{ $p.Params.heading | default $p.Title }}
     {{- if .rss }}{{ with $p.OutputFormats.Get "rss" }} <a class="cd-rss" href="{{ .RelPermalink }}" title="RSS" aria-label="RSS"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" height="20"><path d="M4 11a9 9 0 0 1 9 9" /><path d="M4 4a16 16 0 0 1 16 16" /><circle cx="5" cy="19" r="1" /></svg></a>{{ end }}{{ end }}
     {{- if $p.Draft }} <span class="entry-hint" title="Draft">draft</span>{{ end }}</h1>
   {{- /* The sentence under the title: front matter `lead` when a page sets one, else its description. A

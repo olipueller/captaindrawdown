@@ -25,7 +25,7 @@ _Note on the striped bars: the most recent ~3 years are visibly understated. Sta
 
 ## Academic attention: works per pathway
 
-Scientific works per year that have the pathway as their subject, from my [CDR Researcher Census](/cdr-researcher-census/). Every work is read, title and abstract, before it counts ([method](/cdr-researcher-census/method/)), which keeps out the thousands of agricultural biochar papers that never mention removal. A preprint and its journal version count once, a work on two pathways counts for both. The series start in 2010 and end with the last complete year. Growth, kind of work, evidence and funders of each pathway are on [research by pathway](/cdr-researcher-census/pathways/).
+Scientific works per year that have the pathway as their subject, from my [CDR Researcher Census](/cdr-researcher-census/). Every work is read, title and abstract, before it counts ([method](/cdr-researcher-census/method/)), which keeps out the thousands of agricultural biochar papers that never mention removal. A preprint and its journal version count once, a work on two pathways counts for both. The series start in 2010 and end with the last complete year. Growth, kind of work, evidence and funders of each pathway are on [research by pathway](/pathways/compare/).
 
 ![Works per year by pathway since 2010](/charts/pathways/all-works-per-year.png)
 

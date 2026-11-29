@@ -2,8 +2,9 @@
   Where a page lives in the main menu and which way leads back up (layout pass 2026-11-29):
   one rule by address for the lit menu entry (partials/header.html) and for the breadcrumb
   (partials/page-head.html), so both say the same. The content tree is not the menu: the
-  top lists live under /data/ but belong to Researchers, and a page that carries the tab
-  bar of a pathway (its research page, its top lists, its company list) belongs to Pathways.
+  top lists live under /data/ but belong to Researchers. Since the structure of 2026-11-29
+  a pathway is a filter of a database page: the company list and the top lists of one pathway
+  belong to Companies and Researchers, as the same pages without the filter do.
   Call: {{ $s := partial "page-section.html" . }} -> dict "menu" url of the lit entry ("" = by address)
                                                           "trail" slice of dict "name" "url"
 */ -}}
@@ -13,15 +14,10 @@
 {{- $re := dict "name" "Researchers" "url" "/cdr-researcher-census/" }}
 {{- $pa := dict "name" "Papers" "url" "/papers/" }}
 {{- $da := dict "name" "Data" "url" "/data/" }}
-{{- $row := false }}
-{{- with site.Data.pathway_matrix }}{{ range .rows }}
-  {{- if or (eq $rel .url_research) (eq $rel .url_researchers) (eq $rel .url_companies) }}{{ $row = . }}{{ end }}
-{{- end }}{{ end }}
-{{- if $row }}{{ $menu = "/pathways/" }}{{ $trail = slice $pw (dict "name" $row.label "url" $row.url_pathway) }}
-{{- else if and (hasPrefix $rel "/pathways/") (ne $rel "/pathways/") }}{{ $trail = slice $pw }}
+{{- if and (hasPrefix $rel "/pathways/") (ne $rel "/pathways/") }}{{ $trail = slice $pw }}
 {{- else if hasPrefix $rel "/cdr-researcher-census/researchers/" }}{{ $trail = slice $re (dict "name" "Top researchers" "url" "/data/researchers/") }}
-{{- else if eq $rel "/cdr-researcher-census/pathways/" }}{{ $menu = "/pathways/" }}{{ $trail = slice $pw }}
 {{- else if and (hasPrefix $rel "/cdr-researcher-census/") (ne $rel "/cdr-researcher-census/") }}{{ $trail = slice $re }}
+{{- else if eq $rel "/data/researchers/" }}{{ $menu = "/cdr-researcher-census/" }}{{ $trail = slice $re }}
 {{- else if hasPrefix $rel "/data/researchers/" }}{{ $menu = "/cdr-researcher-census/" }}{{ $trail = slice $re }}
 {{- else if hasPrefix $rel "/data/companies/" }}{{ $menu = "/directory/" }}{{ $trail = slice $co }}
 {{- else if hasPrefix $rel "/data/papers/" }}{{ $menu = "/papers/" }}{{ $trail = slice $pa }}

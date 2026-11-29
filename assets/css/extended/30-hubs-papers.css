@@ -2,28 +2,6 @@
    One rule for these pages: what the visitor came for stands in the first screen, a line of key figures
    instead of boxes, one data width. Colours from the tokens only; --c is the colour of the pathway. */
 
-/* ── tab bar of a pathway ─────────────────────────────────────────────── */
-.cd-pwtabs { display: flex; align-items: stretch; gap: var(--space-4); margin: 0 0 var(--space-4); border-bottom: 1px solid var(--line);
-  font-family: var(--font-sans); min-width: 0; }
-.cd-pwtabs[hidden] { display: none; }
-.cd-pwtabs .pw { display: inline-flex; align-items: center; gap: 8px; padding: 10px 0; font-weight: 600; font-size: 15px; color: var(--ink);
-  text-decoration: none; white-space: nowrap; flex: none; }
-.cd-pwtabs .cd-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--c, var(--petrol)); flex: none; }
-.cd-pwtabs .tabs { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: thin; min-width: 0; margin-left: auto; }
-.cd-pwtabs .tabs a { display: inline-flex; align-items: baseline; gap: 6px; padding: 10px 12px; font-size: 14.5px; font-weight: 500; color: var(--ink-muted);
-  text-decoration: none; white-space: nowrap; border-bottom: 3px solid transparent; margin-bottom: -1px; }
-.cd-pwtabs .tabs a:hover { color: var(--ink); border-bottom-color: var(--line); }
-.cd-pwtabs .tabs a[aria-current="page"] { color: var(--ink); font-weight: 600; border-bottom-color: var(--c, var(--petrol)); }
-.cd-pwtabs .tabs small { font-size: 12px; font-weight: 400; color: var(--ink-muted); font-variant-numeric: tabular-nums; }
-.cd-hub .cd-pwtabs .pw { display: none; }          /* the hub's headline is the name */
-.cd-hub .cd-pwtabs .tabs { margin-left: 0; }
-@media (max-width: 720px) {
-  .cd-pwtabs { flex-direction: column; gap: 0; }
-  .cd-pwtabs .pw { padding: 6px 0 0; }
-  .cd-pwtabs .tabs { margin-left: -10px; }
-  .cd-pwtabs .tabs a { padding: 9px 10px; }
-}
-
 /* ── hub ──────────────────────────────────────────────────────────────── */
 .cd-hub .cd-hub-head { margin-bottom: var(--space-3); }
 .cd-hub .cd-hub-head h1 { display: flex; align-items: center; gap: 12px; margin: 0 0 var(--space-2); }

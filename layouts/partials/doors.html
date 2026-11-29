@@ -1,0 +1,15 @@
+{{- /*
+  The doors of an entry page (structure of 2026-11-29): after the bird's-eye view, three to five ways on,
+  each with its title, a number where there is one, and one line that says what is behind it, so that
+  nobody has to guess what a word of the navigation leads to. One look on every entry page; generators
+  write the same markup with scripts/lib/doors.py.
+  Call: partial "doors.html" (dict "items" (slice (dict "title" "…" "url" "…" "n" "903" "text" "…")) ["label" "Where to go from here"])
+*/ -}}
+<nav class="cd-doors" aria-label="{{ .label | default "Where to go from here" }}">
+  {{- range .items }}
+  <a class="cd-door" href="{{ .url }}"{{ with .style }} style="{{ . | safeCSS }}"{{ end }}>
+    <span class="t">{{ .title }}{{ with .n }} <span class="n">{{ . }}</span>{{ end }} <span class="go" aria-hidden="true">→</span></span>
+    <span class="d">{{ .text }}</span>
+  </a>
+  {{- end }}
+</nav>
