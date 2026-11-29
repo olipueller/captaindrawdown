@@ -64,11 +64,6 @@ hideMeta: true
 <li><span class="t"><a href="/directory/cur8/">CUR8</a></span><span class="v">evidence of Mar 2026</span><span class="m">Advisory and project development · United Kingdom · enabling</span></li>
 <li><span class="t"><a href="/directory/sylvera/">Sylvera</a></span><span class="v">evidence of Mar 2026</span><span class="m">Rating and insurance · United Kingdom · enabling</span></li>
 <li><span class="t"><a href="/directory/ceezer/">Ceezer</a></span><span class="v">evidence of Feb 2026</span><span class="m">Marketplace and broker · Germany · enabling</span></li>
-<li><span class="t"><a href="/directory/patch/">Patch</a></span><span class="v">evidence of Feb 2026</span><span class="m">Marketplace and broker · United States · enabling</span></li>
-<li><span class="t"><a href="/directory/puro-earth/">Puro.earth</a></span><span class="v">evidence of Feb 2026</span><span class="m">Registry and standard · Finland · enabling</span></li>
-<li><span class="t"><a href="/directory/relae/">Relae</a></span><span class="v">evidence of Feb 2026</span><span class="m">Advisory and project development · United States · enabling</span></li>
-<li><span class="t"><a href="/directory/supercritical/">Supercritical</a></span><span class="v">evidence of Feb 2026</span><span class="m">Marketplace and broker · United Kingdom · enabling</span></li>
-<li><span class="t"><a href="/directory/act-group/">ACT Group</a></span><span class="v">evidence of Jan 2026</span><span class="m">Marketplace and broker · Netherlands · enabling</span></li>
 </ul>
 
 <p class="cd-more"><a href="/directory/cdr-in-general/">All 148 companies →</a></p>

@@ -65,11 +65,6 @@ hideMeta: true
 <li><span class="t"><a href="/directory/lillianah-technologies/">Lillianah Technologies</a></span><span class="v">evidence of Mar 2026</span><span class="m">Ocean fertilization · United States</span></li>
 <li><span class="t"><a href="/directory/nuwa-solutions/">NuWa Solutions</a></span><span class="v">evidence of Mar 2026</span><span class="m">Ocean alkalinity enhancement · United States</span></li>
 <li><span class="t"><a href="/directory/vycarb/">Vycarb</a></span><span class="v">evidence of Mar 2026</span><span class="m">Ocean alkalinity enhancement · United States</span></li>
-<li><span class="t"><a href="/directory/phathom/">pHathom</a></span><span class="v">evidence of Feb 2026</span><span class="m">Ocean alkalinity enhancement · Canada</span></li>
-<li><span class="t"><a href="/directory/ecomerit-technologies/">Ecomerit Technologies</a></span><span class="v">evidence of Jan 2026</span><span class="m">Ocean alkalinity enhancement · United States</span></li>
-<li><span class="t"><a href="/directory/gigablue/">Gigablue</a></span><span class="v">evidence of Jan 2026</span><span class="m">Ocean fertilization · United States</span></li>
-<li><span class="t"><a href="/directory/pronoe/">Pronoe</a></span><span class="v">evidence of Jan 2026</span><span class="m">Ocean alkalinity enhancement · France</span></li>
-<li><span class="t"><a href="/directory/vesta/">Vesta</a></span><span class="v">evidence of Jan 2026</span><span class="m">Ocean alkalinity enhancement · United States</span></li>
 </ul>
 
 <p class="cd-more"><a href="/directory/ocean-cdr/">All 35 companies →</a></p>

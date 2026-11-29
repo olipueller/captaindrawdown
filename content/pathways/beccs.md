@@ -65,11 +65,6 @@ hideMeta: true
 <li><span class="t"><a href="/directory/sungas-renewables/">SunGas Renewables</a></span><span class="v">evidence of Mar 2026</span><span class="m">Biomass to hydrogen or fuels with CCS · United States</span></li>
 <li><span class="t"><a href="/directory/svante/">Svante</a></span><span class="v">evidence of Mar 2026</span><span class="m">Project developer · Canada</span></li>
 <li><span class="t"><a href="/directory/soderenergi/">Söderenergi</a></span><span class="v">evidence of Mar 2026</span><span class="m">Biomass power and heat with CCS · Sweden</span></li>
-<li><span class="t"><a href="/directory/carbon-america/">Carbon America</a></span><span class="v">evidence of Feb 2026</span><span class="m">Fermentation CO2 with storage · United States</span></li>
-<li><span class="t"><a href="/directory/cardinal-ethanol/">Cardinal Ethanol</a></span><span class="v">evidence of Feb 2026</span><span class="m">Fermentation CO2 with storage · United States</span></li>
-<li><span class="t"><a href="/directory/hafslund-celsio/">Hafslund Celsio</a></span><span class="v">evidence of Feb 2026</span><span class="m">Waste-to-energy with CCS · Norway</span></li>
-<li><span class="t"><a href="/directory/northstar-clean-energy/">NorthStar Clean Energy</a></span><span class="v">evidence of Feb 2026</span><span class="m">Biomass power and heat with CCS · United States</span></li>
-<li><span class="t"><a href="/directory/poet/">POET</a></span><span class="v">evidence of Feb 2026</span><span class="m">Fermentation CO2 with storage · United States</span></li>
 </ul>
 
 <p class="cd-more"><a href="/directory/beccs/">All 91 companies →</a></p>

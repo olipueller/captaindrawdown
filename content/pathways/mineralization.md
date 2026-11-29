@@ -65,11 +65,6 @@ hideMeta: true
 <li><span class="t"><a href="/directory/blue-planet/">Blue Planet</a></span><span class="v">evidence of Feb 2026</span><span class="m">CO2 in concrete and building materials · United States</span></li>
 <li><span class="t"><a href="/directory/co-reactive/">Co-reactive</a></span><span class="v">evidence of Feb 2026</span><span class="m">CO2 in concrete and building materials · Germany</span></li>
 <li><span class="t"><a href="/directory/oco-technology/">O.C.O Technology</a></span><span class="v">evidence of Feb 2026</span><span class="m">Carbonation of waste and tailings · United Kingdom</span></li>
-<li><span class="t"><a href="/directory/carbonaide/">Carbonaide</a></span><span class="v">evidence of Jan 2026</span><span class="m">CO2 in concrete and building materials · Finland</span></li>
-<li><span class="t"><a href="/directory/paebbl/">Paebbl</a></span><span class="v">evidence of Jan 2026</span><span class="m">CO2 in concrete and building materials · Netherlands</span></li>
-<li><span class="t"><a href="/directory/andes/">Andes</a></span><span class="v">evidence of Dec 2025</span><span class="m">Biological mineralization · United States</span></li>
-<li><span class="t"><a href="/directory/carbon-to-stone/">Carbon To Stone</a></span><span class="v">evidence of Dec 2025</span><span class="m">Carbonation of waste and tailings · United States</span></li>
-<li><span class="t"><a href="/directory/neustark/">Neustark</a></span><span class="v">evidence of Dec 2025</span><span class="m">Carbonation of waste and tailings · Switzerland</span></li>
 </ul>
 
 <p class="cd-more"><a href="/directory/mineralization/">All 37 companies →</a></p>

@@ -65,11 +65,6 @@ hideMeta: true
 <li><span class="t"><a href="/directory/vaulted-deep/">Vaulted Deep</a></span><span class="v">evidence of Feb 2026</span><span class="m">Biomass burial on land · United States</span></li>
 <li><span class="t"><a href="/directory/arrhenius/">Arrhenius</a></span><span class="v">evidence of Jan 2026</span><span class="m">Biomass burial on land · Switzerland</span></li>
 <li><span class="t"><a href="/directory/carbonsate/">Carbonsate</a></span><span class="v">evidence of Jan 2026</span><span class="m">Biomass burial on land · Germany</span></li>
-<li><span class="t"><a href="/directory/mast-reforestation/">Mast Reforestation</a></span><span class="v">evidence of Jan 2026</span><span class="m">Biomass burial on land · United States</span></li>
-<li><span class="t"><a href="/directory/nulife-greentech/">NULIFE GreenTech</a></span><span class="v">evidence of Jan 2026</span><span class="m">Bio-oil injection · Canada</span></li>
-<li><span class="t"><a href="/directory/tivano-carbon/">Tivano Carbon</a></span><span class="v">evidence of Jan 2026</span><span class="m">Biomass burial on land · Namibia</span></li>
-<li><span class="t"><a href="/directory/graphyte/">Graphyte</a></span><span class="v">evidence of Dec 2025</span><span class="m">Biomass processing and storage · United States</span></li>
-<li><span class="t"><a href="/directory/rewind/">Rewind</a></span><span class="v">evidence of Nov 2025</span><span class="m">Biomass burial on land · Israel</span></li>
 </ul>
 
 <p class="cd-more"><a href="/directory/biomass-burial/">All 32 companies →</a></p>

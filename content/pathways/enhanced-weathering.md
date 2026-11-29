@@ -65,11 +65,6 @@ hideMeta: true
 <li><span class="t"><a href="/directory/terradot/">Terradot</a></span><span class="v">evidence of Mar 2026</span><span class="m">Cropland rock application · United States</span></li>
 <li><span class="t"><a href="/directory/alt-carbon/">Alt Carbon</a></span><span class="v">evidence of Feb 2026</span><span class="m">Cropland rock application · India</span></li>
 <li><span class="t"><a href="/directory/carbondrop/">Carbondrop</a></span><span class="v">evidence of Feb 2026</span><span class="m">Cropland rock application · Austria</span></li>
-<li><span class="t"><a href="/directory/crew-carbon/">CREW Carbon</a></span><span class="v">evidence of Feb 2026</span><span class="m">Wastewater alkalinity enhancement · United States</span></li>
-<li><span class="t"><a href="/directory/metalplant/">Metalplant</a></span><span class="v">evidence of Jan 2026</span><span class="m">Cropland rock application · United States</span></li>
-<li><span class="t"><a href="/directory/tropicarbon/">Tropicarbon</a></span><span class="v">evidence of Jan 2026</span><span class="m">Cropland rock application · Colombia</span></li>
-<li><span class="t"><a href="/directory/anglo-american/">Anglo American</a></span><span class="v">evidence of Dec 2025</span><span class="m">Cropland rock application · United Kingdom</span></li>
-<li><span class="t"><a href="/directory/carbon-bank/">Carbon Bank</a></span><span class="v">evidence of Dec 2025</span><span class="m">Cropland rock application · United Kingdom</span></li>
 </ul>
 
 <p class="cd-more"><a href="/directory/enhanced-weathering/">All 43 companies →</a></p>

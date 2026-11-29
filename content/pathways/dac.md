@@ -65,11 +65,6 @@ hideMeta: true
 <li><span class="t"><a href="/directory/airmyne/">AirMyne</a></span><span class="v">evidence of Mar 2026</span><span class="m">Liquid solvent · United States</span></li>
 <li><span class="t"><a href="/directory/atmosfuture/">Atmosfuture</a></span><span class="v">evidence of Mar 2026</span><span class="m">Cryogenic · United Kingdom</span></li>
 <li><span class="t"><a href="/directory/carboncapture/">CarbonCapture</a></span><span class="v">evidence of Mar 2026</span><span class="m">Solid sorbent · United States</span></li>
-<li><span class="t"><a href="/directory/deep-sky/">Deep Sky</a></span><span class="v">evidence of Mar 2026</span><span class="m">Project developer · Canada</span></li>
-<li><span class="t"><a href="/directory/mission-zero/">Mission Zero</a></span><span class="v">evidence of Mar 2026</span><span class="m">Electrochemical · United Kingdom</span></li>
-<li><span class="t"><a href="/directory/mk-collect/">MK Collect</a></span><span class="v">evidence of Mar 2026</span><span class="m">Liquid solvent · Australia</span></li>
-<li><span class="t"><a href="/directory/oraquel/">Oraquel</a></span><span class="v">evidence of Mar 2026</span><span class="m">Solid sorbent · Poland</span></li>
-<li><span class="t"><a href="/directory/oxy/">Oxy</a></span><span class="v">evidence of Mar 2026</span><span class="m">Liquid solvent · United States</span></li>
 </ul>
 
 <p class="cd-more"><a href="/directory/dac/">All 114 companies →</a></p>

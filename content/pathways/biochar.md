@@ -65,11 +65,6 @@ hideMeta: true
 <li><span class="t"><a href="/directory/biochar-earth/">Biochar Earth</a></span><span class="v">evidence of Mar 2026</span><span class="m">Biochar production · United States</span></li>
 <li><span class="t"><a href="/directory/charline/">CharLine</a></span><span class="v">evidence of Mar 2026</span><span class="m">Biochar production · Austria</span></li>
 <li><span class="t"><a href="/directory/exomad-green/">Exomad Green</a></span><span class="v">evidence of Mar 2026</span><span class="m">Biochar production · Bolivia</span></li>
-<li><span class="t"><a href="/directory/industrielle-werke-basel/">Industrielle Werke Basel</a></span><span class="v">evidence of Mar 2026</span><span class="m">Biochar production · Switzerland</span></li>
-<li><span class="t"><a href="/directory/ny-carbon/">NY Carbon</a></span><span class="v">evidence of Mar 2026</span><span class="m">Biochar production · United States</span></li>
-<li><span class="t"><a href="/directory/pull-to-refresh/">Pull to Refresh</a></span><span class="v">evidence of Mar 2026</span><span class="m">Biochar production · United States</span></li>
-<li><span class="t"><a href="/directory/pyrogen/">Pyrogen</a></span><span class="v">evidence of Mar 2026</span><span class="m">Biochar in materials · Kenya</span></li>
-<li><span class="t"><a href="/directory/releaf-earth/">Releaf Earth</a></span><span class="v">evidence of Mar 2026</span><span class="m">Biochar production · Nigeria</span></li>
 </ul>
 
 <p class="cd-more"><a href="/directory/biochar/">All 421 companies →</a></p>
