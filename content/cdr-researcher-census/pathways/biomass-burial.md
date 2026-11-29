@@ -4,11 +4,11 @@ description: "How the research on storing biomass or bio-oil without burning it 
 url: "/cdr-researcher-census/pathways/biomass-burial/"
 ---
 
-<ul class="cd-figs" aria-label="Works and researchers"><li><a href="/papers/?pathway=biomass-burial"><b>94</b> works since 2010</a></li><li><span><b>360</b> researchers with a work since 2010</span></li><li><a href="/data/researchers/biomass-burial/"><b>329</b> of them with a work since 2021, the base of the top lists</a></li></ul>
+<ul class="cd-figs" aria-label="Works and researchers"><li><a href="/papers/?pathway=biomass-burial"><b>93</b> works since 2010</a></li><li><span><b>358</b> researchers with a work since 2010</span></li><li><a href="/data/researchers/biomass-burial/"><b>329</b> of them with a work since 2021, the base of the top lists</a></li></ul>
 
 ## 22 works in 2025, 0 in 2020 {#works-per-year}
 
-2026 stands at 31 up to 28 Nov, 141 % of the whole of 2025.
+2026 stands at 32 up to 28 Nov, 145 % of the whole of 2025.
 
 {{< chart "pathways/biomass-burial-works-per-year" >}}
 
@@ -22,35 +22,36 @@ In 2020 it was 0 researchers. The lighter part of each bar is who had not publis
 
 ## Kind of work
 
-Each work with an abstract is sorted by its main kind: field trial, laboratory experiment, model, assessment, policy study or review. In 2024 to 2026 the largest group is "cost and life-cycle assessment" with 30 % of 50 works.
+Each work with an abstract is sorted by its main kind: field trial, laboratory experiment, model, assessment, policy study or review. In 2024 to 2026 the largest group is "cost and life-cycle assessment" with 35 % of 60 works.
 
 {{< chart "pathways/biomass-burial-kind-of-work" >}}
 
 ## Evidence on the removal
 
-The strongest evidence on the removal that a work itself reports: measured in the field or a plant, measured in the laboratory, modelled, or not quantified. In 2024 to 2026, 4 % of the works report removal measured in the field or in a plant.
+The strongest evidence on the removal that a work itself reports: measured in the field or a plant, measured in the laboratory, modelled, or not quantified. In 2024 to 2026, 3 % of the works report removal measured in the field or in a plant.
 
 {{< chart "pathways/biomass-burial-evidence" >}}
 
 ## Variants
 
-What the 75 works with an abstract are about, by variant of the method.
+What the 86 works with an abstract are about, by variant of the method.
 
 | Variant | Works | Share |
 |---|---:|---:|
-| Wood burial | 17 | 23 % |
-| Ocean sinking | 9 | 12 % |
-| Bio-oil | 3 | 4 % |
-| Several variants | 4 | 5 % |
-| Other | 42 | 56 % |
+| Wood burial | 16 | 19 % |
+| Ocean sinking | 9 | 10 % |
+| Bio-oil | 3 | 3 % |
+| Several variants | 3 | 3 % |
+| Other | 35 | 41 % |
+| Not specified | 20 | 23 % |
 
 ## Funders
 
-47 of 100 works since 2021 name a funder (47 %). Share of those works that name at least one funder from the region: EU and member states 28 %, United States 49 %, China 6 %, United Kingdom 6 %, Other 30 %. A work with funders from two regions counts for both, so the shares add up to more than 100. The source is the funding acknowledgement as [OpenAlex](https://openalex.org/) records it; it holds no amounts, and a work that names no funder is not necessarily unfunded.
+45 of 84 works since 2021 name a funder (54 %). Share of those works that name at least one funder from the region: EU and member states 27 %, United States 49 %, China 7 %, United Kingdom 7 %, Other 31 %. A work with funders from two regions counts for both, so the shares add up to more than 100. The source is the funding acknowledgement as [OpenAlex](https://openalex.org/) records it; it holds no amounts, and a work that names no funder is not necessarily unfunded.
 
 | Funder | Works |
 |---|---:|
-| U.S. Department of Energy | 9 |
+| U.S. Department of Energy | 8 |
 | European Commission | 4 |
 | Grantham Foundation for the Protection of the Environment | 4 |
 | Climate Program Office | 3 |

@@ -1,6 +1,6 @@
 ---
 title: "Papers"
-description: "9,840 scientific works on carbon removal since 2010: search by title, author or journal, filter by pathway, year, kind and evidence."
+description: "9,634 scientific works on carbon removal since 2010: search by title, author or journal, filter by pathway, year, kind and evidence."
 url: "/papers/"
 hideMeta: true
 ---

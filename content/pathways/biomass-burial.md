@@ -12,8 +12,8 @@ hideMeta: true
 <ul class="cd-keys">
 <li><b>22 works</b> appeared in 2025; 2020 had none. <a href="#chart-biomass-burial-works-per-year">chart →</a></li>
 <li><b>83 of the 88 researchers</b> who published in 2025 had not published on biomass burial before. <a href="/cdr-researcher-census/pathways/biomass-burial/#researchers">researchers per year →</a></li>
-<li><b>4 % of the works</b> of 2023 to 2025 report removal measured in the field or in a plant (57 works with an abstract). <a href="#evidence">evidence →</a></li>
-<li><b>49 % of the funded works</b> since 2021 name a funder from the United States (47 works name a funder). <a href="/cdr-researcher-census/pathways/biomass-burial/#funders">funders →</a></li>
+<li><b>5 % of the works</b> of 2023 to 2025 report removal measured in the field or in a plant (39 works with an abstract). <a href="#evidence">evidence →</a></li>
+<li><b>49 % of the funded works</b> since 2021 name a funder from the United States (45 works name a funder). <a href="/cdr-researcher-census/pathways/biomass-burial/#funders">funders →</a></li>
 <li><b>32 suppliers</b> and 0 enabling companies are listed; the most common method is biomass burial on land (19). <a href="#companies">companies →</a></li>
 </ul>
 
@@ -30,11 +30,11 @@ hideMeta: true
 <summary><h2 id="researchers">Most active researchers <span class="cd-n">of 329</span></h2></summary>
 
 <ol class="cd-rank">
-<li><span class="n">1</span><span class="t"><a href="/cdr-researcher-census/researchers/ning-zeng-a5081386/">Ning Zeng</a></span><span class="v"><b>6</b> works</span><span class="m">University of Maryland, College Park, US</span></li>
-<li><span class="n">2</span><span class="t"><a href="/cdr-researcher-census/researchers/leah-k-clayton-a5040720/">Leah K. Clayton</a></span><span class="v"><b>4</b> works</span><span class="m">Yale University, US</span></li>
-<li><span class="n">2</span><span class="t"><a href="/cdr-researcher-census/researchers/sinead-m-crotty-a5057400/">Sinéad M. Crotty</a></span><span class="v"><b>4</b> works</span><span class="m">Yale University, US</span></li>
-<li><span class="n">4</span><span class="t"><a href="/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/">Daniel L. Sanchez</a></span><span class="v"><b>5</b> works</span><span class="m">University of California, Berkeley, US</span></li>
-<li><span class="n">5</span><span class="t"><a href="/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/">Dominik Maierhofer</a></span><span class="v"><b>3</b> works</span><span class="m">Graz University of Technology, AT</span></li>
+<li><span class="n">1</span><span class="t"><a href="/cdr-researcher-census/researchers/ning-zeng-a5081386/">Ning Zeng</a></span><span class="v"><b>4.2</b> activity</span><span class="m">University of Maryland, College Park, US · 6 works since 2021</span></li>
+<li><span class="n">2</span><span class="t"><a href="/cdr-researcher-census/researchers/leah-k-clayton-a5040720/">Leah K. Clayton</a></span><span class="v"><b>3.6</b> activity</span><span class="m">Yale University, US · 4 works since 2021</span></li>
+<li><span class="n">2</span><span class="t"><a href="/cdr-researcher-census/researchers/sinead-m-crotty-a5057400/">Sinéad M. Crotty</a></span><span class="v"><b>3.6</b> activity</span><span class="m">Yale University, US · 4 works since 2021</span></li>
+<li><span class="n">4</span><span class="t"><a href="/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/">Daniel L. Sanchez</a></span><span class="v"><b>3.3</b> activity</span><span class="m">University of California, Berkeley, US · 5 works since 2021</span></li>
+<li><span class="n">5</span><span class="t"><a href="/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/">Dominik Maierhofer</a></span><span class="v"><b>2.8</b> activity</span><span class="m">Graz University of Technology, AT · 3 works since 2021</span></li>
 </ol>
 
 <p class="cd-more"><a href="/data/researchers/biomass-burial/">All top lists: most active, most cited, Europe →</a></p>
@@ -45,11 +45,11 @@ hideMeta: true
 <summary><h2 id="papers">Most cited works <span class="cd-n">of 94</span></h2></summary>
 
 <ol class="cd-rank">
-<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1111/gcbb.12553" rel="noopener">Pyrogenic carbon capture and storage</a></span><span class="v"><b>211</b> citations</span><span class="m">7 authors · 2018</span></li>
-<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.3390/su14031384" rel="noopener">Carbon Footprint Assessment of a Novel Bio-Based Composite for Building Insulation</a></span><span class="v"><b>96</b> citations</span><span class="m">6 authors · 2022</span></li>
-<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1016/j.resconrec.2021.106030" rel="noopener">Life-cycle assessment to unravel co-benefits and trade-offs of large-scale biochar deployment in Norwegian agriculture</a></span><span class="v"><b>92</b> citations</span><span class="m">Alexandre Tisserant … Francesco Cherubini (7 authors) · 2021 · Resources Conservation and Recycling</span></li>
-<li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1088/1748-9326/aabb0e" rel="noopener">Biogeochemical potential of biomass pyrolysis systems for limiting global warming to 1.5 °C</a></span><span class="v"><b>92</b> citations</span><span class="m">4 authors · 2018</span></li>
-<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1039/d2gc02483g" rel="noopener">Leveraging the bioeconomy for carbon drawdown</a></span><span class="v"><b>72</b> citations</span><span class="m">John Dees … Daniel L. Sanchez (6 authors) · 2023 · Green Chemistry</span></li>
+<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.3390/su14031384" rel="noopener">Carbon Footprint Assessment of a Novel Bio-Based Composite for Building Insulation</a></span><span class="v"><b>96</b> citations</span><span class="m">Olga Beatrice Carcassi … Francesco Pittau (6 authors) · 2022 · Sustainability</span></li>
+<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1039/d2gc02483g" rel="noopener">Leveraging the bioeconomy for carbon drawdown</a></span><span class="v"><b>72</b> citations</span><span class="m">John Dees … Daniel L. Sanchez (6 authors) · 2023 · Green Chemistry</span></li>
+<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1186/s13021-022-00202-0" rel="noopener">Wood Vault: remove atmospheric CO2 with trees, store wood for carbon sequestration for now and as biomass, bioenergy and carbon reserve for the future</a></span><span class="v"><b>64</b> citations</span><span class="m">Ning Zeng, Henry Hausmann · 2022 · Carbon Balance and Management</span></li>
+<li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1007/s10584-012-0624-0" rel="noopener">Carbon sequestration via wood harvest and storage: An assessment of its harvest potential</a></span><span class="v"><b>54</b> citations</span><span class="m">Ning Zeng … Dan Kirk-Davidoff (7 authors) · 2012 · Climatic Change</span></li>
+<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1002/2016ef000486" rel="noopener">Geoengineering, marine microalgae, and climate stabilization in the 21st century</a></span><span class="v"><b>49</b> citations</span><span class="m">Charles H. Greene … Michael J. Walsh (8 authors) · 2017 · Earth's Future</span></li>
 </ol>
 
 <p class="cd-more"><a href="/papers/?pathway=biomass-burial">Search all 94 works →</a> · <a href="/papers/start-here/#biomass-burial">Ten works to start with →</a></p>
@@ -64,11 +64,7 @@ hideMeta: true
 <summary><h2 id="companies">Companies with the newest evidence <span class="cd-n">of 32</span></h2></summary>
 
 <ul class="cd-rank plain">
-<li><span class="t"><a href="/directory/sinkco-labs/">Sinkco Labs</a></span><span class="v">evidence of Mar 2026</span><span class="m">Biomass sinking at sea · United States</span></li>
-<li><span class="t"><a href="/directory/charm-industrial/">Charm Industrial</a></span><span class="v">evidence of Feb 2026</span><span class="m">Bio-oil injection · United States</span></li>
-<li><span class="t"><a href="/directory/vaulted-deep/">Vaulted Deep</a></span><span class="v">evidence of Feb 2026</span><span class="m">Biomass burial on land · United States</span></li>
-<li><span class="t"><a href="/directory/arrhenius/">Arrhenius</a></span><span class="v">evidence of Jan 2026</span><span class="m">Biomass burial on land · Switzerland</span></li>
-<li><span class="t"><a href="/directory/carbonsate/">Carbonsate</a></span><span class="v">evidence of Jan 2026</span><span class="m">Biomass burial on land · Germany</span></li>
+
 </ul>
 
 <p class="cd-more"><a href="/directory/biomass-burial/">All 32 companies →</a></p>
