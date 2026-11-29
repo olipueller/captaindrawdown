@@ -21,6 +21,9 @@
 {{- end }}
 
 {{- $pages := union .RegularPages .Sections }}
+{{- /* A page of data that only has children by its address (/data/ with its table pages and top lists) does not
+       list them as cards under its content: its own table leads to them (layout pass 2026-11-29). */}}
+{{- if .Param "hideChildren" }}{{ $pages = first 0 $pages }}{{ end }}
 
 {{- if .IsHome }}
 {{- $pages = where site.RegularPages "Type" "in" site.Params.mainSections }}

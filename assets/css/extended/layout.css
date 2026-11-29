@@ -276,3 +276,46 @@
   .post-content table.cd-cfacts tbody { grid-template-columns: minmax(0, 1fr); }
   .post-content table.cd-cfacts tr { grid-template-columns: 118px minmax(0, 1fr); }
 }
+
+/* — citation box at the end of a page: one line that unfolds — */
+details.cd-cite { padding: 0; margin-top: var(--space-6); }
+details.cd-cite > summary { cursor: pointer; list-style: none; font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 600; color: var(--ink); padding: 12px var(--space-5); display: flex; align-items: center; gap: 10px; }
+details.cd-cite > summary::-webkit-details-marker { display: none; }
+details.cd-cite > summary::before { content: "+"; flex: none; width: 18px; height: 18px; line-height: 17px; text-align: center; border: 1px solid var(--line); border-radius: var(--radius-xs); color: var(--petrol); font-weight: 500; }
+details.cd-cite[open] > summary::before { content: "\2212"; }
+details.cd-cite[open] > summary { border-bottom: 1px solid var(--line); }
+details.cd-cite > .cd-cite-item, details.cd-cite > .note { margin-left: var(--space-5); margin-right: var(--space-5); }
+details.cd-cite > .cd-cite-item:first-of-type { margin-top: var(--space-4); }
+details.cd-cite > .note { margin-bottom: var(--space-4); }
+@media (max-width: 640px) { details.cd-cite > summary { padding: 12px var(--space-4); } details.cd-cite > .cd-cite-item, details.cd-cite > .note { margin-left: var(--space-4); margin-right: var(--space-4); } }
+
+/* — data page: the four tables, ways to use the data, the changelog as a list — */
+.post-content table.cd-datasets { display: table; width: 100%; margin: 0; font-family: var(--font-sans); font-size: 14.5px; line-height: 21px; }
+.post-content table.cd-datasets tbody th { text-transform: none; letter-spacing: 0; font-size: 15px; font-weight: 600; white-space: nowrap; color: var(--ink); }
+.post-content table.cd-datasets td.n { white-space: nowrap; color: var(--ink-muted); font-size: 13px; }
+.post-content table.cd-datasets td.n b { font-size: 20px; line-height: 24px; color: var(--petrol); font-variant-numeric: tabular-nums; margin-right: 4px; }
+.post-content table.cd-datasets td.lic, .post-content table.cd-datasets td.go { white-space: nowrap; }
+.post-content .cd-use { border-top: 1px solid var(--line); margin: 0 0 var(--space-4); font-family: var(--font-sans); font-size: 14.5px; line-height: 22px; max-width: 96ch; }
+.post-content .cd-use > div { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.post-content .cd-use b { font-size: 12px; line-height: 22px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-muted); }
+.post-content .cd-use span { overflow-wrap: anywhere; }
+.post-content .cd-use a { color: var(--petrol); text-decoration: underline; text-underline-offset: 3px; }
+/* a code block without a language was set in a light grey on a grey ground */
+.post-content pre, .post-content pre code { color: var(--ink); }
+.post-content details.cd-rel { max-width: 86ch; }
+.post-content details.cd-rel > summary { gap: 12px; flex-wrap: wrap; }
+.post-content details.cd-rel > summary .when, .post-content details.cd-rel > summary .ds { font-weight: 400; font-size: 13px; color: var(--ink-muted); }
+.post-content details.cd-rel > summary .ds { margin-left: auto; }
+.post-content details.cd-rel > ul { margin: 0 0 var(--space-4) 28px; }
+.post-content details.cd-rel li { font-family: var(--font-serif); font-size: 16px; line-height: 25px; margin-bottom: 6px; max-width: none; }
+@media (max-width: 640px) {
+  .post-content table.cd-datasets thead { display: none; }
+  .post-content table.cd-datasets, .post-content table.cd-datasets tbody { display: block; border: 0; background: none; }
+  .post-content table.cd-datasets tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .post-content table.cd-datasets th, .post-content table.cd-datasets td { display: block; padding: 0 !important; border: 0 !important; background: none !important; white-space: normal; }
+  .post-content table.cd-datasets td.what { grid-column: 1 / -1; }
+  .post-content table.cd-datasets td.n { text-align: right; }
+  .post-content table.cd-datasets td.lic { font-size: 12.5px; color: var(--ink-muted); }
+  .post-content table.cd-datasets td.go { text-align: right; font-size: 13px; }
+  .post-content .cd-use > div { grid-template-columns: minmax(0, 1fr); gap: 0; }
+}
