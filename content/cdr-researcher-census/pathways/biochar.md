@@ -4,7 +4,7 @@ description: "3,125 scientific works on biochar as a store of carbon since 2010,
 url: "/cdr-researcher-census/pathways/biochar/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--biochar" aria-hidden="true"></span>Biochar</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **3,125 scientific works** on biochar as a store of carbon published since 2010, written by **10,854 researchers**. 8,679 of them have a work since 2021: that is the number in the row above and the base of the [top lists](/data/researchers/biochar/). A work counts when biochar carbon removal is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<span class="cd-pwchip"><span class="cd-pw cd-pw--biochar" aria-hidden="true"></span>Biochar</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **3,125 scientific works** on biochar as a store of carbon published since 2010, written by **10,854 researchers**. 8,485 of them have a work since 2021: that is the number on the tab above and the base of the [top lists](/data/researchers/biochar/). A work counts when biochar carbon removal is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
 
 - **484** works in 2025, **131** in 2020 ([factor](/cdr-researcher-census/method/#growth-factor) ×3.7)
 - **629** works in 2026 up to 28 Nov
@@ -69,8 +69,8 @@ What the 2,934 works with an abstract are about, by variant of the method.
 | Fundamental Research Funds for the Central Universities | 39 |
 | National Science Foundation | 35 |
 | China Postdoctoral Science Foundation | 35 |
-| National Institute of Food and Agriculture | 24 |
 | U.S. Department of Energy | 24 |
+| National Institute of Food and Agriculture | 24 |
 | Chinese Academy of Sciences | 24 |
 
 ## More

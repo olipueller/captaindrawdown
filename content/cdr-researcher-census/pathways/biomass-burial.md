@@ -4,7 +4,7 @@ description: "94 scientific works on storing biomass or bio-oil without burning 
 url: "/cdr-researcher-census/pathways/biomass-burial/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--biomass-burial" aria-hidden="true"></span>Biomass burial</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **94 scientific works** on storing biomass or bio-oil without burning it published since 2010, written by **360 researchers**. A work counts when biomass burial is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<span class="cd-pwchip"><span class="cd-pw cd-pw--biomass-burial" aria-hidden="true"></span>Biomass burial</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **94 scientific works** on storing biomass or bio-oil without burning it published since 2010, written by **360 researchers**. 329 of them have a work since 2021: that is the number on the tab above and the base of the [top lists](/data/researchers/biomass-burial/). A work counts when biomass burial is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
 
 - **22** works in 2025, **0** in 2020
 - **31** works in 2026 up to 28 Nov

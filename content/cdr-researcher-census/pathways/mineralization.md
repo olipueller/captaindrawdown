@@ -4,7 +4,7 @@ description: "653 scientific works on binding CO2 in rock, tailings, slag and co
 url: "/cdr-researcher-census/pathways/mineralization/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--mineralization" aria-hidden="true"></span>Mineralization</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **653 scientific works** on binding CO2 in rock, tailings, slag and concrete published since 2010, written by **2,260 researchers**. 2,035 of them have a work since 2021: that is the number in the row above and the base of the [top lists](/data/researchers/mineralization/). A work counts when carbon mineralisation is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<span class="cd-pwchip"><span class="cd-pw cd-pw--mineralization" aria-hidden="true"></span>Mineralization</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **653 scientific works** on binding CO2 in rock, tailings, slag and concrete published since 2010, written by **2,260 researchers**. 1,981 of them have a work since 2021: that is the number on the tab above and the base of the [top lists](/data/researchers/mineralization/). A work counts when carbon mineralisation is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
 
 - **104** works in 2025, **17** in 2020 ([factor](/cdr-researcher-census/method/#growth-factor) ×6.1)
 - **176** works in 2026 up to 28 Nov

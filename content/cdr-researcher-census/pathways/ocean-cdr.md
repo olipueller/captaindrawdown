@@ -4,7 +4,7 @@ description: "828 scientific works on removing CO2 through the ocean since 2010,
 url: "/cdr-researcher-census/pathways/ocean-cdr/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--ocean-cdr" aria-hidden="true"></span>Ocean CDR</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **828 scientific works** on removing CO2 through the ocean published since 2010, written by **2,691 researchers**. A work counts when ocean carbon removal is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<span class="cd-pwchip"><span class="cd-pw cd-pw--ocean-cdr" aria-hidden="true"></span>Ocean CDR</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **828 scientific works** on removing CO2 through the ocean published since 2010, written by **2,691 researchers**. 2,479 of them have a work since 2021: that is the number on the tab above and the base of the [top lists](/data/researchers/ocean-cdr/). A work counts when ocean carbon removal is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
 
 - **174** works in 2025, **16** in 2020 ([factor](/cdr-researcher-census/method/#growth-factor) ×10.9)
 - **257** works in 2026 up to 28 Nov

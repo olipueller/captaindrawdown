@@ -463,7 +463,8 @@ body.cd-lightbox-open { overflow: hidden; }
 @media (max-width: 1000px) { :root { --hsearch-w: 34px !important; } }
 .cd-navt, .cd-navbtn { display: none; }
 /* below 860 px six entries and the wordmark no longer fit on one line */
-@media (max-width: 860px) {
+/* seven menu entries and the search field need 940 px in one row (Papers joined on 2026-11-29) */
+@media (max-width: 940px) {
   .nav { position: relative; min-height: var(--header-height); align-items: center; }
   .cd-hsearch:focus-within::before { left: 10px; right: auto; }
   .cd-navbtn { display: inline-flex; align-items: center; gap: 9px; height: 38px; margin: auto var(--gap) auto auto; padding: 0 12px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface-1); color: var(--ink); font: 600 14px/1 var(--font-sans); cursor: pointer; }
@@ -543,14 +544,14 @@ body.cd-lightbox-open { overflow: hidden; }
 
 /* — six questions under the navigation table — */
 .cd-q-title { font-family: var(--font-sans); font-size: 21px; line-height: 28px; font-weight: 700; letter-spacing: -0.01em; margin: var(--space-6) 0 var(--space-3); }
-.cd-qgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-3); margin: 0 0 var(--space-6); }
+.cd-qgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-3); margin: 0 0 var(--space-6); }
 .cd-qcard { display: flex; flex-direction: column; gap: 6px; background: var(--surface-1); border: 1px solid var(--line); border-radius: var(--radius-md); padding: var(--space-4); text-decoration: none; color: var(--ink); font-family: var(--font-sans); }
 .cd-qcard:hover { border-color: var(--petrol); text-decoration: none; }
 .cd-qcard b { font-size: 16px; line-height: 22px; font-weight: 600; }
 .cd-qcard span { font-size: 14px; line-height: 21px; color: var(--ink-muted); }
 .cd-qcard em { font-style: normal; font-size: 14px; font-weight: 600; color: var(--petrol); margin-top: auto; padding-top: 4px; }
 .cd-qcard em::after { content: " →"; }
-@media (max-width: 860px) { .cd-qgrid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 1000px) { .cd-qgrid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .cd-qgrid { grid-template-columns: 1fr; } }
 .cd-hero-band--slim img { height: clamp(110px, 16vw, 176px); object-fit: cover; object-position: center 30%; }
 

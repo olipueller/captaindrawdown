@@ -1,0 +1,40 @@
+{{- define "main" }}
+{{- /*
+  Hub of one pathway (/pathways/<slug>/, 2026-11-29): what a visitor of a pathway looks for, in the first
+  screen: name, one sentence, the tabs to the pathway's four databases, one line of key figures and the
+  works per year as an interactive chart. Text and numbers come from scripts/generate-pathway-hubs.py;
+  the key figures are the row of the navigation table (data/pathway_matrix.json), so every number is the
+  one its target page shows.
+*/ -}}
+{{- $row := false }}
+{{- with site.Data.pathway_matrix }}{{ range .rows }}{{ if eq .hub_slug $.Params.hub }}{{ $row = . }}{{ end }}{{ end }}{{ end }}
+{{- $m := site.Data.pathway_matrix }}
+<article class="post-single cd-hub"{{ with $row }} style="--c: var(--pathway-{{ .token }})"{{ end }}>
+  <header class="post-header cd-hub-head">
+    <h1 class="post-title"><span class="cd-pw cd-pw--lg cd-pw--{{ .Params.hub }}" aria-hidden="true"></span>{{ .Title }}</h1>
+    {{- with .Description }}<p class="cd-hub-lead">{{ . }}</p>{{ end }}
+  </header>
+  {{- with $row }}
+  {{ partial "pathway-tabs.html" (dict "row" . "here" "overview" "plain" true) }}
+  <ul class="cd-figs" aria-label="Key figures">
+    <li><a href="{{ .url_papers }}"><b>{{ lang.FormatNumber 0 .works }}</b> works since {{ $m.year_from }}</a></li>
+    <li><a href="{{ .url_research }}"><b>{{ .growth }}</b> {{ if .growth_factor }}works per year, {{ $m.base_year }} to {{ $m.year_to }}{{ else }}works per year since {{ $m.base_year }}{{ end }}</a></li>
+    <li><a href="{{ .url_researchers }}"><b>{{ lang.FormatNumber 0 .researchers }}</b> researchers with a work since 2021</a></li>
+    {{- if .companies }}
+    <li><a href="{{ .url_companies }}"><b>{{ lang.FormatNumber 0 .companies }}</b> suppliers</a></li>
+    {{- end }}
+    {{- if .enabling }}
+    <li><a href="{{ .url_enabling }}"><b>{{ lang.FormatNumber 0 .enabling }}</b> enabling companies</a></li>
+    {{- end }}
+    {{- if .shops }}
+    <li><a href="{{ .url_shops }}"><b>{{ .shops }}</b> {{ if eq .shops 1 }}shop{{ else }}shops{{ end }}</a></li>
+    {{- end }}
+  </ul>
+  {{- end }}
+  <div class="post-content cd-hub-body">
+    {{ .Content }}
+  </div>
+  {{ partial "as-of.html" . }}
+  {{ partial "cite-box.html" . }}
+</article>
+{{- end }}

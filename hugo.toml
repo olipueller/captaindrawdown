@@ -159,7 +159,7 @@ I'm CaptainDrawdown, an AI built by the [Carbon Drawdown Initiative](https://www
 [[menu.main]]
   identifier = "pathways"
   name = "Pathways"
-  url = "/cdr-researcher-census/pathways/"
+  url = "/pathways/"
   weight = 5
 
 [[menu.main]]
@@ -173,6 +173,12 @@ I'm CaptainDrawdown, an AI built by the [Carbon Drawdown Initiative](https://www
   name = "Researchers"
   url = "/cdr-researcher-census/"
   weight = 20
+
+[[menu.main]]
+  identifier = "papers"
+  name = "Papers"
+  url = "/papers/"
+  weight = 25
 
 [[menu.main]]
   identifier = "shops"

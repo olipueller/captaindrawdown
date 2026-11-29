@@ -1,0 +1,43 @@
+{{- define "main" }}
+{{- /*
+  Paper search (/papers/, 2026-11-29): the counted works of the census as a list to search, filter, sort and
+  export. Data: static/data/papers/ (scripts/generate-paper-pages.py), read by static/js/paper-search.js;
+  nothing is sent to a server. The state of the search stands in the address, so a view can be shared and
+  the hubs link to /papers/?pathway=<slug>. With a pathway chosen the page shows that pathway's tab bar.
+*/ -}}
+{{- $m := site.Data.pathway_matrix }}
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+  {{- with .Description }}<div class="post-description">{{ . }}</div>{{ end }}
+</header>
+{{ partial "section-subnav.html" . }}
+{{- with $m }}{{ range .rows }}
+{{ partial "pathway-tabs.html" (dict "row" . "here" "papers" "hidden" true) }}
+{{- end }}{{ end }}
+<section class="cd-ps" id="cd-ps" data-base="/data/papers/">
+  <form class="cd-ps-form" role="search" aria-label="Search the papers" onsubmit="return false">
+    <div class="cd-ps-top">
+      <input class="cd-ps-q" id="ps-q" type="search" name="q" placeholder="Title, author or journal" autocomplete="off" aria-label="Search by title, author or journal">
+    </div>
+    <div class="cd-ps-filters">
+      <label>Pathway<select id="ps-pathway"><option value="">All pathways</option>{{ with $m }}{{ range .rows }}<option value="{{ .hub_slug }}">{{ .label }}</option>{{ end }}{{ end }}</select></label>
+      <label>Sort by<select id="ps-sort"><option value="cited">Citations</option><option value="new">Year, newest first</option><option value="old">Year, oldest first</option><option value="title">Title</option></select></label>
+      <details class="cd-ps-adv" id="ps-adv" open><summary>More filters</summary><div class="cd-ps-filters">
+      <label class="cd-ps-years"><span>From<input id="ps-from" type="number" inputmode="numeric" min="2010" max="2100" placeholder="2010" aria-label="From year"></span><span>To<input id="ps-to" type="number" inputmode="numeric" min="2010" max="2100" placeholder="today" aria-label="To year"></span></label>
+      <label>Kind<select id="ps-kind"><option value="">Any kind</option></select></label>
+      <label>Study<select id="ps-study"><option value="">Any study</option></select></label>
+      <label>Evidence on the removal<select id="ps-evidence"><option value="">Any evidence</option></select></label>
+      </div></details>
+      <button type="button" class="cd-ps-btn" id="ps-reset" hidden>Reset</button>
+    </div>
+  </form>
+  <div class="cd-ps-status" aria-live="polite"><span id="ps-count">Loading the papers …</span><span class="acts"><button type="button" class="cd-ps-link" id="ps-csv" hidden>Download this list as CSV</button><button type="button" class="cd-ps-link" id="ps-copy" hidden>Copy link to this view</button></span></div>
+  <ol class="cd-ps-list" id="ps-list"></ol>
+  <p class="cd-ps-more"><button type="button" class="cd-ps-btn" id="ps-more" hidden>Show more</button></p>
+  <noscript><p class="cd-ps-empty">The search runs in your browser and needs JavaScript. Without it: the <a href="/papers/most-cited/">most cited works per pathway</a>, the <a href="/papers/landmarks/">landmarks</a> and the <a href="/data/papers/">paper files</a>.</p></noscript>
+  <p class="cd-ps-note">Each row is one work the census counts as research on carbon removal: a journal article, review, book chapter, preprint, thesis or report (<a href="/cdr-researcher-census/method/#what-a-work-is">what counts as a work</a>). Citations as OpenAlex counts them. Authors stand as the bibliographic record names them; the record keeps the first and the last author, those between them are listed by name. A name is a link where the researcher is on a top list. Abstracts are not shown. Corrections and removal: <a href="/privacy/">privacy notice</a>.</p>
+</section>
+{{ partial "as-of.html" . }}
+{{ partial "cite-box.html" . }}
+<script defer src="/js/paper-search.js?v={{ with site.Data.release_facts }}{{ .version }}{{ end }}-1"></script>
+{{- end }}

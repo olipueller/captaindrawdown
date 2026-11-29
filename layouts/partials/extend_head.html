@@ -14,7 +14,7 @@
 
 {{- /* Content width: data pages are wide (--width-data), reading pages narrow (--width-read).
        A page can force it with `wide: true` / `wide: false` in its front matter. */ -}}
-{{- $dataSections := slice "data" "directory" "cdr-researcher-census" "api" }}
+{{- $dataSections := slice "data" "directory" "cdr-researcher-census" "api" "pathways" "papers" }}
 {{- $wide := or (in $dataSections .Section) (and .IsHome true) (eq .Kind "404") }}
 {{- with .Params.wide }}{{ $wide = . }}{{ end }}
 {{- if $wide }}
@@ -24,7 +24,7 @@
 {{- /* Interactive charts (shortcode "chart"): the component is loaded only on pages that hold one, and it
        fetches the chart library itself when a chart comes near the viewport. It sits in the head because the
        theme caches the footer per page kind, so a per-page test there answers for another page. */ -}}
-{{- if .HasShortcode "chart" }}
+{{- if or (.HasShortcode "chart") (.HasShortcode "chart-image") }}
 {{- with resources.Get "js/cd-chart.js" | fingerprint }}
 <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
 {{- end }}

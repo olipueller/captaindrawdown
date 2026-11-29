@@ -1,0 +1,18 @@
+{{- /*
+  A chart that stays a picture (the flow charts), in the chart frame: caption, "Zoom to full", "Download PNG".
+  The picture carries its own title, source and logo (lib/web_chart.save_web), so the frame adds none.
+  {{< chart-image "census-trajectory-dac" "Alt text" "One sentence on how to read it." >}}
+  assets/js/cd-chart.js wires the zoom button; without JavaScript the picture and the download stay.
+*/ -}}
+{{- $name := .Get 0 -}}{{ $alt := .Get 1 }}{{ $how := .Get 2 }}
+{{- $file := printf "static/charts/%s.png" $name -}}
+{{- if not (fileExists $file) -}}
+  {{- errorf "chart-image shortcode: %s is missing (%s)" $file .Position -}}
+{{- else -}}
+{{- $img := imageConfig $file -}}
+<figure class="cdc cdc--live cdc--image" id="chart-{{ path.Base $name }}" data-title="{{ $alt }}">
+<div class="cdc-bar">{{ with $how }}<p class="cdc-sub">{{ . }}</p>{{ end }}<div class="cdc-tools"><button type="button" class="cdc-btn cdc-zoom" aria-expanded="false" hidden><span aria-hidden="true">⤢</span> <span class="cdc-zoom-t">Zoom to full</span></button></div></div>
+<div class="cdc-pic"><img src="/charts/{{ $name }}.png" alt="{{ $alt }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy"></div>
+<div class="cdc-foot"><div class="cdc-srcbox"><div class="cdc-actions"><a class="cdc-act" href="/charts/{{ $name }}.png" download>Download PNG</a></div></div></div>
+</figure>
+{{- end -}}

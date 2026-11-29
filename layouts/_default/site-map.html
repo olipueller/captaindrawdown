@@ -16,12 +16,13 @@
   <p class="cd-links">{{ with $r }}Release {{ .version }} · data to {{ (time .as_of).Format "2 Jan 2006" }} · {{ end }}{{ lang.FormatNumber 0 (len site.RegularPages) }} pages in all · <a href="/sitemap.xml">sitemap.xml</a> for search engines</p>
   <div class="cd-smgrid">
     <section>
-      <h2>Pathways <span>{{ add (len $rows) 1 }} pages</span></h2>
+      <h2>Pathways <span>{{ add (mul (len $rows) 2) 2 }} pages</span></h2>
       <ul>
-        <li><a href="/cdr-researcher-census/pathways/">All pathways compared</a><small>growth, kind of work, evidence, funders</small></li>
+        <li><a href="/pathways/">All pathways</a><small>the table of pathways and databases</small></li>
         {{- range $rows }}
-        <li><a href="{{ .url_pathway }}">{{ .label }}</a><small>{{ lang.FormatNumber 0 .works }} works</small></li>
+        <li><a href="{{ .url_pathway }}">{{ .label }}</a><small>overview</small> <a href="{{ .url_research }}">research</a><small>{{ lang.FormatNumber 0 .works }} works</small></li>
         {{- end }}
+        <li><a href="/cdr-researcher-census/pathways/">Research of the pathways compared</a><small>growth, kind of work, evidence, funders</small></li>
       </ul>
     </section>
     <section>
@@ -60,6 +61,12 @@
         <li><a href="/data/companies/">Company data</a><small>CSV, JSON</small></li>
         <li><a href="/data/researchers/">Researcher data</a><small>CSV, JSON</small></li>
         <li><a href="/data/papers/">Paper data</a><small>CSV, JSON</small></li>
+        {{- with site.GetPage "/papers" }}
+        <li><a href="/papers/">Paper search</a><small>{{ with site.Data.pathway_matrix }}{{ lang.FormatNumber 0 .totals.works }} works since {{ .year_from }}{{ end }}</small></li>
+        <li><a href="/papers/most-cited/">Most cited works</a><small>25 per pathway</small></li>
+        <li><a href="/papers/landmarks/">Landmarks</a><small>the most cited work of each year</small></li>
+        <li><a href="/papers/start-here/">Start here</a><small>ten works per pathway</small></li>
+        {{- end }}
         <li><a href="/api/">JSON API</a><small>read-only</small></li>
         <li><a href="/data/changelog/">Changelog</a><small>what changed in each release</small></li>
         <li><a href="https://github.com/dirkpaessler/cdr-databases">Downloads on GitHub</a><small>every release</small></li>

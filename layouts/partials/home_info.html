@@ -1,7 +1,7 @@
 {{- /*
   Captain Drawdown's CDR Databases — homepage head (navigation concept of
   2026-11-28, option B): H1, one sentence, the sender line, the navigation
-  table (pathways × databases, partials/pathway-matrix.html), six questions as
+  table (pathways × databases, partials/pathway-matrix.html), eight questions as
   a second way in for visitors who do not think in pathways, the hero band,
   then the stream of the newest posts (list.html renders it compactly below
   this partial). Every number comes from data/release.json,
@@ -20,9 +20,11 @@
   {{- with $m }}{{ $fast = first 2 (sort (where .rows "growth_factor" "gt" 0) "growth_factor" "desc") }}{{ end }}
   {{- $profiles := len (where site.RegularPages "Params.layout" "researcher") }}
   <div class="cd-qgrid">
+    <a class="cd-qcard" href="/pathways/"><b>What are the pathways?</b><span>Eight ways to take carbon out of the air, each with its research, researchers, companies and papers on one page.</span><em>Pathways</em></a>
     <a class="cd-qcard" href="/cdr-researcher-census/pathways/"><b>How fast is the research growing?</b><span>{{ range $i, $p := $fast }}{{ if $i }} and {{ lower $p.label }}{{ else }}{{ $p.label }}{{ end }} {{ $p.growth }}{{ end }}{{ with $m }} between {{ .base_year }} and {{ .year_to }}{{ end }}.</span><em>Compare the pathways</em></a>
     <a class="cd-qcard" href="/data/researchers/"><b>Who are the leading researchers?</b><span>The most active and the most cited per pathway, {{ lang.FormatNumber 0 $profiles }} profiles.</span><em>Top researchers</em></a>
     <a class="cd-qcard" href="/cdr-researcher-census/"><b>Where is the research done?</b><span>{{ with $r }}{{ lang.FormatNumber 0 .headline.researchers.total }} researchers in {{ .headline.researchers.countries }} countries and {{ lang.FormatNumber 0 .headline.researchers.institutions }} institutions.{{ end }}</span><em>Researcher census</em></a>
+    <a class="cd-qcard" href="/papers/"><b>What has been published?</b><span>{{ with $m }}{{ lang.FormatNumber 0 .totals.works }} works since {{ .year_from }} to search by title, author and journal; the most cited and ten to start with per pathway.{{ end }}</span><em>Papers</em></a>
     <a class="cd-qcard" href="/directory/"><b>Which companies are active?</b><span>{{ with $m }}{{ lang.FormatNumber 0 .totals.companies }} suppliers and {{ lang.FormatNumber 0 .totals.enabling }} enabling companies{{ with .totals.company_countries }} in {{ . }} countries{{ end }}, each checked for signs of life.{{ end }}</span><em>Company directory</em></a>
     <a class="cd-qcard" href="/data/shops/"><b>Where can I buy removal?</b><span>{{ with $r }}{{ .headline.shops.count }} shops with a live checkout, with the price per tonne and the certifier.{{ end }}</span><em>Shops</em></a>
     <a class="cd-qcard" href="/data/"><b>Can I use the data?</b><span>CSV, JSON, API and MCP server. Open licences, a DOI per release.</span><em>Data and API</em></a>

@@ -1,0 +1,25 @@
+{{- /*
+  Tab bar of one pathway (2026-11-29): the same five tabs on every page of a
+  pathway, the page's own tab marked. Overview is the hub /pathways/<slug>/;
+  Research the page with works per year, kind of work, evidence and funders;
+  Researchers the top lists; Companies the list in the directory; Papers the
+  paper search with the pathway chosen. The numbers are those of the
+  navigation table (data/pathway_matrix.json), so each stands once on a page:
+  where the tabs stand, the row of the pathway (partials/pathway-row.html) does not.
+  Call: partial "pathway-tabs.html" (dict "row" $row "here" "overview")
+        here: overview | research | researchers | companies | papers
+        "hidden" true writes the bar hidden (the paper search shows the one it needs);
+        "plain" true leaves the numbers out (the hub names them in its line of key figures).
+*/ -}}
+{{- $r := .row }}{{ $here := .here }}{{ $plain := .plain }}
+{{- $firms := add $r.companies $r.enabling }}
+<nav class="cd-pwtabs" style="--c: var(--pathway-{{ $r.token }})" aria-label="{{ $r.label }}" data-pathway="{{ $r.hub_slug }}"{{ if .hidden }} hidden{{ end }}>
+  <a class="pw" href="{{ $r.url_pathway }}"><span class="cd-dot" aria-hidden="true"></span>{{ $r.label }}</a>
+  <div class="tabs">
+    <a href="{{ $r.url_pathway }}"{{ if eq $here "overview" }} aria-current="page"{{ end }}>Overview</a>
+    <a href="{{ $r.url_research }}"{{ if eq $here "research" }} aria-current="page"{{ end }}>Research</a>
+    <a href="{{ $r.url_researchers }}"{{ if eq $here "researchers" }} aria-current="page"{{ end }}>Researchers{{ if not $plain }} <small>{{ lang.FormatNumber 0 $r.researchers }}</small>{{ end }}</a>
+    <a href="{{ $r.url_companies }}"{{ if eq $here "companies" }} aria-current="page"{{ end }}>Companies{{ if not $plain }} <small>{{ lang.FormatNumber 0 $firms }}</small>{{ end }}</a>
+    <a href="{{ $r.url_papers }}"{{ if eq $here "papers" }} aria-current="page"{{ end }}>Papers{{ if not $plain }} <small>{{ lang.FormatNumber 0 $r.works }}</small>{{ end }}</a>
+  </div>
+</nav>

@@ -60,7 +60,7 @@ hideMeta: true
 
 A work counts when carbon removal is its subject, each work once ([how a work counts](/cdr-researcher-census/method/#work)). 2,637 works are listed by title: every work that counts for a researcher on one of the top lists, one row per person and work.
 
-Works per year since 2010 with their kind and evidence stand on the [pathway pages](/cdr-researcher-census/pathways/).
+Works per year since 2010 with their kind and evidence stand on the [pathway pages](/cdr-researcher-census/pathways/). Every counted work since 2010 can be searched by title, author and journal in the [paper search](/papers/); its rows are the files under /data/papers/ that [meta.json](/data/papers/meta.json) names, and the table of all counted works joins the release files with the next release.
 
 ## Works behind the top lists {#by-pathway}
 

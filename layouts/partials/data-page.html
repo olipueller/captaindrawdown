@@ -20,6 +20,8 @@
 {{- else if hasPrefix $rel "/cdr-researcher-census/" }}{{ $asof = true }}{{ $cite = slice "researchers" }}
 {{- else if eq $rel "/directory/history/" }}{{ $cite = slice "companies" "researchers" }}
 {{- else if eq $rel "/api/" }}{{ $asof = true }}
+{{- else if hasPrefix $rel "/papers/" }}{{ $asof = true }}{{ $cite = slice "researchers" }}
+{{- else if hasPrefix $rel "/pathways/" }}{{ $asof = true }}{{ $cite = slice "researchers" "companies" }}
 {{- end }}
 {{- if isset .Params "asof" }}{{ $asof = .Params.asof }}{{ end }}
 {{- if isset .Params "cite" }}{{ $cite = .Params.cite }}{{ end }}

@@ -4,7 +4,7 @@ description: "692 scientific works on spreading rock on land to remove CO2 since
 url: "/cdr-researcher-census/pathways/enhanced-weathering/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--enhanced-weathering" aria-hidden="true"></span>Enhanced weathering</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **692 scientific works** on spreading rock on land to remove CO2 published since 2010, written by **2,142 researchers**. 2,064 of them have a work since 2021: that is the number in the row above and the base of the [top lists](/data/researchers/enhanced-weathering/). A work counts when enhanced rock weathering is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<span class="cd-pwchip"><span class="cd-pw cd-pw--enhanced-weathering" aria-hidden="true"></span>Enhanced weathering</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **692 scientific works** on spreading rock on land to remove CO2 published since 2010, written by **2,142 researchers**. 2,001 of them have a work since 2021: that is the number on the tab above and the base of the [top lists](/data/researchers/enhanced-weathering/). A work counts when enhanced rock weathering is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
 
 - **148** works in 2025, **17** in 2020 ([factor](/cdr-researcher-census/method/#growth-factor) ×8.7)
 - **216** works in 2026 up to 28 Nov

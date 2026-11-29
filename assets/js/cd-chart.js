@@ -583,7 +583,38 @@
     });
   }
 
+  /* ── a chart that stays a picture (shortcode "chart-image"): the frame's zoom, nothing else ───── */
+
+  function mountImage(fig) {
+    var btn = fig.querySelector(".cdc-zoom"); if (!btn || fig.getAttribute("data-wired")) return;
+    fig.setAttribute("data-wired", "1"); btn.hidden = false;
+    var hold = null, full = false;
+    var set = function (on) {
+      if (on) {
+        hold = document.createElement("div"); hold.style.height = fig.offsetHeight + "px"; hold.className = "cdc-hold";
+        fig.parentNode.insertBefore(hold, fig);
+        fig.classList.add("cdc--full"); fig.setAttribute("role", "dialog"); fig.setAttribute("aria-modal", "true");
+        fig.setAttribute("aria-label", fig.getAttribute("data-title") || "Chart");
+        document.body.classList.add("cdc-full-open");
+      } else {
+        fig.classList.remove("cdc--full"); fig.removeAttribute("role"); fig.removeAttribute("aria-modal"); fig.removeAttribute("aria-label");
+        if (hold) { hold.remove(); hold = null; }
+        document.body.classList.remove("cdc-full-open");
+      }
+      full = on;
+      btn.setAttribute("aria-expanded", String(on));
+      btn.querySelector(".cdc-zoom-t").textContent = on ? "Close" : "Zoom to full";
+      btn.firstElementChild.textContent = on ? "×" : "⤢";
+      btn.focus();
+    };
+    btn.addEventListener("click", function () { set(!full); });
+    document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && full) set(false); });
+  }
+
   window.CDChart = {mount: mount, renderStatic: renderStatic, csvText: csvText};
-  function all() { document.querySelectorAll("figure.cdc").forEach(mount); }
+  function all() {
+    document.querySelectorAll("figure.cdc").forEach(mount);
+    document.querySelectorAll("figure.cdc--image").forEach(mountImage);
+  }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", all); else all();
 })();
