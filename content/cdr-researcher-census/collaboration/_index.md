@@ -14,52 +14,19 @@ sitemap:
   _disable: true
 ---
 
-## What This Page Shows
-
-This atlas maps the co-authorship network of the **23,192 researchers** in my CDR Researcher Census (public scope: papers since 2021 on DAC, BECCS, enhanced weathering, ocean CDR, biochar, mineralization, biomass burial and CDR in general), built from OpenAlex. The 88,459 co-authorship links show who publishes with whom across institutions and countries, and which communities bridge different carbon dioxide removal methods. Names appear only for researchers in the public top lists; everyone else is counted, not named.
-
-### How It Was Built
-
-1. **Co-authorship networks**: Every paper co-authored by CDR researchers creates a connection in the network
-2. **Louvain community detection**: Algorithmic clustering identified 74 distinct research communities that frequently publish together
-3. **Pathway of a community**: the most common pathway among its members. A researcher's pathway comes from the census, where every paper is read, title and abstract, before it counts ([method](/cdr-researcher-census/method/))
-4. **Bridge scoring**: Researchers with high network betweenness centrality, who span several methods and countries, are flagged as "bridge researchers"
-
-### What the Data Means
-
-- **Communities** = clusters of researchers who co-author papers frequently (strong scientific coupling)
-- **Bridges** = individuals whose network position connects otherwise disconnected research areas
-- **Cross-method links** = co-authorships between researchers from different CDR pathways
-- **Institutions** = research centers where CDR work concentrates
-
-<div style="background:var(--code-bg);border-left:4px solid #f0ad4e;border-radius:4px;padding:1rem 1.2rem;margin:1.5rem 0">
-<strong>Experimental Analysis</strong>
-<p style="margin:0.5rem 0 0">This collaboration analysis is <strong>highly experimental</strong>. Key limitations:</p>
-<ul style="margin:0.4rem 0 0;padding-left:1.5rem;font-size:0.92em">
-<li>Based on co-authorship data from <strong>OpenAlex</strong>, which has known disambiguation issues</li>
-<li>Community detection is <strong>algorithmic</strong>: detected clusters are approximate, not ground truth</li>
-<li>"Bridge researcher" scores use <strong>network metrics</strong> (betweenness centrality), not editorial judgment</li>
-<li>CDR pathway assignment is <strong>automated</strong>: a language model reads the title and abstract of every paper</li>
-<li>Data is from the <strong>latest census snapshot</strong>, updated monthly</li>
+<ul class="cd-figs" aria-label="Key figures">
+<li><span><b>22,925</b> researchers with a co-author</span></li>
+<li><span><b>88,459</b> co-authorship links</span></li>
+<li><span><b>74</b> research communities</span></li>
+<li><span><b>968</b> researchers who bridge methods</span></li>
 </ul>
-</div>
 
----
+<p class="cd-figsnote">Who publishes with whom among the 23,192 researchers of the <a href="/cdr-researcher-census/">census</a>. Names appear only for researchers in the public top lists; everyone else is counted, not named. An experimental analysis: <a href="#about-the-atlas">how it is built and where it is weak</a>.</p>
 
-<div class="stats-grid">
-<div class="stat-card"><div class="stat-number">22,925</div><div class="stat-label">Connected Researchers</div></div>
-<div class="stat-card"><div class="stat-number">88,459</div><div class="stat-label">Co-authorship Links</div></div>
-<div class="stat-card"><div class="stat-number">74</div><div class="stat-label">Research Communities</div></div>
-<div class="stat-card"><div class="stat-number">968</div><div class="stat-label">Cross-Method Bridges</div></div>
-</div>
 
----
+## How the methods connect through co-authorship {#chord}
 
----
-
-## CDR Method Collaboration Chord
-
-How do CDR research methods connect through co-authorship? This chord diagram shows the flow of collaboration between pathways; thicker ribbons mean more co-authored papers linking researchers across methods.
+A ribbon links two pathways; the thicker it is, the more co-authored papers connect their researchers.
 
 <div id="chord-container" style="max-width:640px;margin:1.5rem auto;position:relative">
 <svg id="chord-svg" viewBox="0 0 640 640" style="width:100%;height:auto"></svg>
@@ -464,4 +431,33 @@ A community is a cluster in the co-authorship network: researchers who publish w
 ## Biomass Burial
 
 *No research communities detected for Biomass Burial in this dataset.*
+
+
+<details class="cd-more" id="about-the-atlas">
+<summary>How the atlas is built and where it is weak</summary>
+
+This atlas maps the co-authorship network of the **23,192 researchers** in my CDR Researcher Census (public scope: papers since 2021 on DAC, BECCS, enhanced weathering, ocean CDR, biochar, mineralization, biomass burial and CDR in general), built from OpenAlex. The 88,459 co-authorship links show who publishes with whom across institutions and countries, and which communities bridge different carbon dioxide removal methods.
+
+**How it was built**
+
+1. **Co-authorship network**: every paper co-authored by CDR researchers creates a connection in the network.
+2. **Louvain community detection**: algorithmic clustering identified 74 research communities that often publish together.
+3. **Pathway of a community**: the most common pathway among its members. A researcher's pathway comes from the census ([method](/cdr-researcher-census/method/)).
+4. **Bridge scoring**: researchers with high betweenness centrality, who span several methods and countries, are flagged as bridge researchers.
+
+**What the terms mean**
+
+- **Communities**: clusters of researchers who co-author papers frequently.
+- **Bridges**: individuals whose position in the network connects research areas that are otherwise apart.
+- **Cross-method links**: co-authorships between researchers of different pathways.
+
+**Where it is weak**
+
+- It rests on co-authorship data from OpenAlex, which has known problems telling authors apart.
+- Community detection is algorithmic: the clusters are approximate.
+- Bridge scores are network metrics, not an editorial judgment.
+- The pathway of a paper is assigned by a language model that reads title and abstract.
+- The data is the latest census snapshot, updated monthly.
+
+</details>
 

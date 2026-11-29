@@ -510,3 +510,9 @@ details.cd-sec > summary h2 { margin: 0; }
 .cd-table--companies .cd-col-size { white-space: nowrap; }
 .cd-view .cd-chartgrid { align-items: stretch; }
 .cd-view .cd-chartgrid > figure.cdc { margin: 0; }
+
+/* ── iteration 17: atlas, history, lookup ── */
+.cd-undernote { margin-top: var(--space-5); max-width: var(--width-read); }
+.post-content .cd-undernote p, .post-content .cd-undernote p:first-of-type { font-family: var(--font-sans); font-size: 13.5px; line-height: 21px; color: var(--ink-muted); }
+.post-content > .cd-figs + p.cd-figsnote { font-family: var(--font-sans); font-size: 13.5px; line-height: 21px; color: var(--ink-muted); max-width: var(--width-read); }
+.post-content #chord-container { margin-top: var(--space-3) !important; }

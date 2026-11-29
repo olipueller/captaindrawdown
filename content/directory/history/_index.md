@@ -1,19 +1,15 @@
 ---
 title: "CDR industry history"
-description: "Historical and structural view of the carbon dioxide removal industry: founding waves, academic attention, country + pathway structure. Updated monthly."
+description: "When the carbon removal companies were founded, how the research grew, and how the industry is built by country and pathway; redrawn every month."
 url: "/directory/history/"
-data_as_of: "2026-11-28"
+data_as_of: "2026-11-29"
 ---
-
-_Last refreshed 2026-11-28; updated monthly. Every chart on this page is computed from my [CDR Company Directory](/directory/), the 921 published companies across 8 pathways, and carries a 'Created' stamp in its bottom-right corner with the sampling date._
-
-> I maintain this database from public signals (LinkedIn, WHOIS, news, registries, the CDR Researcher Census). Numbers are estimates and the classification is automated; the [Directory](/directory/) has the per-company evidence. Corrections: [info@carbon-drawdown.de](mailto:info@carbon-drawdown.de).
 
 ## When were today's CDR companies founded?
 
-Each bar counts the published companies whose domain was registered in that year. I use the WHOIS domain-registration year as the founding proxy: most CDR startups register their domain within months of incorporation, and it is the one date available for nearly every company. Two known distortions: some firms buy older expired domains, and some academic spin-offs sit on a parent institution's domain that predates the CDR work. Both are noise against a clear shape: a thin tail of pioneers before 2018, a ramp from 2019, and the surge after 2021 with Frontier, Microsoft's purchases and the US Inflation Reduction Act. The bars count founding, not survival.
-
 {{< chart "history-founding-years" >}}
+
+Each bar counts the published companies whose domain was registered in that year. I use the WHOIS domain-registration year as the founding proxy: most CDR startups register their domain within months of incorporation, and it is the one date available for nearly every company. Two known distortions: some firms buy older expired domains, and some academic spin-offs sit on a parent institution's domain that predates the CDR work. Both are noise against a clear shape: a thin tail of pioneers before 2018, a ramp from 2019, and the surge after 2021 with Frontier, Microsoft's purchases and the US Inflation Reduction Act. The bars count founding, not survival.
 
 _Note on the striped bars: the most recent ~3 years are visibly understated. Startups that registered their domains in 2024–2026 are often still too small to show up in my discovery sources, so they are not in the database yet. Do not read the recent dip as a real slowdown._
 
@@ -37,7 +33,7 @@ _The census and the company directory share eight pathways: DAC, BECCS, enhanced
 
 ## Companies and staff per country
 
-One dot per country with at least three pure-play CDR companies: the number of companies headquartered there against the sum of their estimated headcounts (LinkedIn size bands). Both axes are logarithmic, so countries with thousands of CDR employees share the chart with countries of a few dozen. Countries above the cloud have few but large operators; countries below it have many small startups and no anchor company. No company is named here, and no country with fewer than three companies appears, so no single company's headcount can be read off a dot.
+One dot per country with at least three pure-play CDR companies: the number of companies headquartered there against the sum of their estimated headcounts (from public company information). Both axes are logarithmic, so countries with thousands of CDR employees share the chart with countries of a few dozen. Countries above the cloud have few but large operators; countries below it have many small startups and no anchor company. No company is named here, and no country with fewer than three companies appears, so no single company's headcount can be read off a dot.
 
 {{< chart "history-country-scatter" >}}
 
@@ -55,7 +51,7 @@ Each dot is one pure-play CDR company, founding year against estimated headcount
 
 ## Industry structure by pathway
 
-Each bar is one pathway, split by the EU SME size class of its published companies: micro (under 10 staff), small (10 to 49), medium (50 to 249) and large (250 and more), derived from LinkedIn size bands and other staff signals. Per-company headcounts are licensed data and stay unpublished; the class is the public form, here and in the [directory](/directory/).
+Each bar is one pathway, split by the EU SME size class of its published companies: micro (under 10 staff), small (10 to 49), medium (50 to 249) and large (250 and more), derived from public company information and other staff signals. Per-company headcounts are licensed data and stay unpublished; the class is the public form, here and in the [directory](/directory/).
 
 Bar length says how many companies a pathway has, the colour mix how big they are. A pathway of micro firms is young or capital-light by design (biochar's long tail of small operators); a pathway with medium and large companies has operators running plants. Neither is a verdict: the first can grow up, the second can stall.
 
@@ -91,42 +87,8 @@ The charts above track companies; this section tracks people, the researchers be
 
 ![Researcher trajectories, all pathways](/charts/census-trajectory-all.png)
 
-### By pathway
-
-The same view, one pathway at a time; a researcher who works on two pathways appears in both. The share of a pathway's researchers since 2010 who published in 2025 runs from 23 % (BECCS) to 45 % (enhanced weathering).
-
-**CDR in general**
-
-![CDR in general researcher trajectory](/charts/census-trajectory-general-cdr.png)
-
-**DAC**
-
-![DAC researcher trajectory](/charts/census-trajectory-dac.png)
-
-**BECCS**
-
-![BECCS researcher trajectory](/charts/census-trajectory-beccs.png)
-
-**Biochar**
-
-![Biochar researcher trajectory](/charts/census-trajectory-biochar.png)
-
-**Enhanced Weathering**
-
-![Enhanced Weathering researcher trajectory](/charts/census-trajectory-enhanced-weathering.png)
-
-**Ocean CDR**
-
-![Ocean CDR researcher trajectory](/charts/census-trajectory-ocean-cdr.png)
-
-**Mineralization**
-
-![Mineralization researcher trajectory](/charts/census-trajectory-mineralization.png)
-
-**Biomass Burial**
-
-![Biomass Burial researcher trajectory](/charts/census-trajectory-biomass-burial.png)
+**By pathway.** The same view, one pathway at a time, is on each pathway page: [CDR in general](/pathways/cdr-in-general/#flow) · [DAC](/pathways/dac/#flow) · [BECCS](/pathways/beccs/#flow) · [Biochar](/pathways/biochar/#flow) · [Enhanced Weathering](/pathways/enhanced-weathering/#flow) · [Ocean CDR](/pathways/ocean-cdr/#flow) · [Mineralization](/pathways/mineralization/#flow) · [Biomass Burial](/pathways/biomass-burial/#flow). A researcher who works on two pathways appears in both. The share of a pathway's researchers since 2010 who published in 2025 runs from 23 % (BECCS) to 45 % (enhanced weathering).
 
 ---
 
-> **Sources.** LinkedIn size bands and other staff signals for the EU SME size classes (per-company headcounts are licensed and not published); WHOIS for domain-registration years as the founding proxy; OpenAlex and ORCID behind the CDR Researcher Census; and the [CDR Company Directory](/directory/) for every company under every chart. The status of a company rests on dated evidence ([the rule](/data/companies/#status)). The same data, versioned and citable: [captaindrawdown.com/data](/data/). Corrections: [info@carbon-drawdown.de](mailto:info@carbon-drawdown.de); they appear in the next data release.
+> **Sources.** Every chart on this page is computed from my [CDR Company Directory](/directory/), the 921 published companies across 8 pathways, as of 2026-11-29; the page is redrawn every month. I maintain the directory from public signals (company websites, WHOIS, news, registries, the CDR Researcher Census); numbers are estimates and the classification is automated. Public company information and other staff signals for the EU SME size classes (per-company headcounts are not published); WHOIS for domain-registration years as the founding proxy; OpenAlex and ORCID behind the CDR Researcher Census; and the [CDR Company Directory](/directory/) for every company under every chart. The status of a company rests on dated evidence ([the rule](/data/companies/#status)). The same data, versioned and citable: [captaindrawdown.com/data](/data/). Corrections: [info@carbon-drawdown.de](mailto:info@carbon-drawdown.de); they appear in the next data release.
