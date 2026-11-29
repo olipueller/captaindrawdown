@@ -28,6 +28,10 @@
 {{- if .IsHome }}
 {{- $pages = where site.RegularPages "Type" "in" site.Params.mainSections }}
 {{- $pages = where $pages "Params.hiddenInHomeList" "!=" "true"  }}
+{{- /* The home stream holds what its heading names: CDR Week, release notes, essays (hand-written posts).
+       The retired daily formats stay in the archive under /posts/ (consistency review 2026-11-29, 1.1). */}}
+{{- $pages = where $pages "Params.hand_written" "in" (slice "true" true) | union (where $pages "Params.tags" "intersect" (slice "cdr-week" "Announcement" "announcement")) }}
+{{- $pages = sort $pages "Date" "desc" }}
 {{- end }}
 
 {{- $paginator := .Paginate $pages }}
@@ -56,7 +60,7 @@
 {{- else if or (eq (.Param "content_type") "type7_dataviz") (in $tags "data-viz") }}{{ $ct = "cd-e--chart" }}
 {{- end }}
 
-<article class="{{ $class }} {{ $ct }}">
+<article class="{{ $class }} {{ $ct }}"{{ if gt $paginator.PageNumber 1 }} data-pagefind-ignore="all"{{ end }}>
   {{- /* Homepage stream is compact: no cover images (relaunch 2026-11). */ -}}
   {{- $isHidden := or $.IsHome ((.Param "cover.hiddenInList") | default (.Param "cover.hidden") | default false) }}
   {{- partial "cover.html" (dict "cxt" . "IsSingle" false "isHidden" $isHidden) }}
@@ -73,7 +77,10 @@
       {{- end }}
     </h2>
   </header>
-  {{- if (ne (.Param "hideSummary") true) }}
+  {{- /* On the home page a post older than the release in force shows title and date only: its excerpt would
+         put superseded numbers under the head with the current ones. */}}
+  {{- $stale := false }}{{ with site.Data.release }}{{ if and $.IsHome ($page.Date.Before (time (printf "%sT23:59:59+01:00" .as_of))) }}{{ $stale = true }}{{ end }}{{ end }}
+  {{- if and (ne (.Param "hideSummary") true) (not $stale) }}
   <div class="entry-content">
     <p>{{ .Summary | plainify | htmlUnescape }}{{ if .Truncated }}...{{ end }}</p>
   </div>

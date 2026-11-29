@@ -36,44 +36,33 @@
   {{- end }}
   "sameAs": [
     "https://bsky.app/profile/captaindrawdown.bsky.social",
-    "https://www.linkedin.com/company/captaindrawdown"
+    "https://www.linkedin.com/company/112017596/"
   ]
 }
 </script>
 {{- else if (or .IsPage .IsSection) }}
-{{/* BreadcrumbList */}}
-{{- $url := replace .Parent.Permalink ( printf "%s" site.Home.Permalink) "" }}
-{{- $lang_url := strings.TrimPrefix ( printf "%s/" .Lang) $url }}
-{{- $bc_list := (split $lang_url "/")}}
-
-{{- $scratch := newScratch }}
+{{/* BreadcrumbList: the same trail the page head shows (partials/page-section.html), so the structured
+     breadcrumb and the visible one cannot differ (consistency review 2026-11-29, 7.4). */}}
+{{- $sec := partial "page-section.html" . }}
+{{- $crumbs := slice (dict "name" "Home" "url" "/") }}
+{{- range $sec.trail }}{{ $crumbs = $crumbs | append . }}{{ end }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-  {{- range $index, $element := $bc_list }}
-
-    {{- $scratch.Add "path" (printf "%s/" $element ) | safeJS }}
-    {{- $bc_pg := site.GetPage ($scratch.Get "path") -}}
-
-    {{- if (and ($bc_pg) (gt (len . ) 0))}}
-    {{- if (and $index)}}, {{end }}
+  {{- range $index, $c := $crumbs }}
     {
       "@type": "ListItem",
-      "position": {{ add 1 $index  }},
-      "name": {{ $bc_pg.Name }},
-      "item": {{ $bc_pg.Permalink | safeHTML }}
-    }
-    {{- end }}
-
+      "position": {{ add 1 $index }},
+      "name": {{ $c.name }},
+      "item": {{ $c.url | absURL | safeHTML }}
+    },
   {{- end }}
-  {{- /*  self-page addition  */ -}}
-  {{- if (ge (len $bc_list) 2) }}, {{end }}
     {
       "@type": "ListItem",
-      "position": {{len $bc_list}},
-      "name": {{ .Name }},
+      "position": {{ add 1 (len $crumbs) }},
+      "name": {{ .Title | plainify }},
       "item": {{ .Permalink | safeHTML }}
     }
   ]
@@ -119,8 +108,9 @@
   }
 }
 </script>
-{{- else if .IsPage }}
-{{- /* Specialize @type by tag (Dirk 2026-05-14): pathway-101 posts get
+{{- else if and .IsPage (eq .Section "posts") }}
+{{- /* An article is a post; data pages, profiles, hubs and lists carry their own Dataset or WebPage block or none.
+       Specialize @type by tag (Dirk 2026-05-14): pathway-101 posts get
        TechArticle, everything else stays BlogPosting (PaperMod default). */ -}}
 {{- $tags := .Params.tags | default (slice) -}}
 {{- $isPathway101 := in $tags "pathway-101" -}}

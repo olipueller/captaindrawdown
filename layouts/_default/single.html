@@ -34,6 +34,17 @@
   </div>
   {{- end }}
 
+  {{- /* A post written under an earlier release says so in one line (consistency review 2026-11-29, 8.3 and 8.4).
+         No word of the post changes; the line is computed from the release in force. */}}
+  {{- with site.Data.release }}{{ $rel := . }}
+  {{- if and (eq $.Section "posts") (not ($.Date.Before (time "2026-11-04T00:00:00+01:00"))) ($.Date.Before (time (printf "%sT00:00:00+01:00" $rel.as_of))) }}
+  <p class="cd-fine cd-fine--rule cd-asof">Numbers as of {{ $.Date.Format "2 Jan 2006" }}. The databases have been corrected and extended since; current data: <a href="/data/">release {{ $rel.version }}</a>.</p>
+  {{- end }}{{ end }}
+  {{- $tags := $.Params.tags | default slice }}
+  {{- if and (eq .Section "posts") (or (eq (.Param "content_type") "type7_dataviz") (in $tags "data-viz")) (not (findRE "<img" .Content)) }}
+  <p class="cd-fine cd-fine--rule cd-asof">The chart this post was written for is no longer shown here; the charts on the data pages are drawn from the current release. Current data: <a href="/data/">/data/</a>.</p>
+  {{- end }}
+
   {{- if .Content }}
   <div class="post-content">
     {{- if not (.Param "disableAnchoredHeadings") }}

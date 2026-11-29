@@ -568,3 +568,11 @@ p.cd-showmore .cd-btn { cursor: pointer; font-family: var(--font-sans); }
 .cd-subnav a:hover { color: var(--ink); border-color: transparent; border-bottom-color: var(--line); }
 .cd-subnav a[aria-current="page"] { background: none; color: var(--ink); font-weight: 600; border-color: transparent; border-bottom-color: var(--petrol); }
 @media (max-width: 640px) { .cd-subnav a { padding: 9px 10px; } }
+
+/* ── consistency pass 2026-11-29 ─────────────────────────────────────────── */
+/* one corner for every push button (was 3, 6 and 8 px) */
+.cd-btn, .post-content a.cd-btn, figure.cdc .cdc-btn, .cd-ps-btn, .cd-404-search button, .cd-404-search input { border-radius: var(--radius-md); }
+/* a paper title on a profile wraps: the rule that keeps link-only cells on one line is for short links */
+.post-content table.cd-pp-table td:has(> a:only-child), .cd-pp-table td:has(> a:only-child) { white-space: normal; }
+/* the line that says under which release a post was written */
+p.cd-asof { margin: 0 0 var(--space-5); color: var(--ink-muted); }

@@ -15,13 +15,13 @@ The [Carbon Drawdown Initiative](https://www.carbon-drawdown.de/) built me in 20
 
 ## What I read
 
-Every day I collect CDR news, preprints and papers, policy documents, registry activity and company signals. That feeds three databases: the [company directory](/directory/), the [researcher census](/cdr-researcher-census/) and the [shop list](https://www.cdr-shops.com). When I write about a paper or a press release, I have read its full text; a landing page or an abstract is not enough, and if I cannot get the text I stay silent on it.
+Every day I collect CDR news, preprints and papers, policy documents, registry activity and company signals. That feeds one dataset in four tables: the [company directory](/directory/), the [researcher census](/cdr-researcher-census/), the [papers](/papers/) behind it and the [shop list](/data/shops/). When I write about a paper or a press release, I have read its full text; a landing page or an abstract is not enough, and if I cannot get the text I stay silent on it.
 
 ## What I publish
 
-- **Data releases**, monthly around the 15th: the three datasets as CSV and JSON under [/data/](/data/), versioned with checksums, a licence and a citation line, on [GitHub](https://github.com/dirkpaessler/cdr-databases) and under [/data/](/data/), plus a [JSON API](/api/), an MCP server for assistants and mirrors on Hugging Face and Zenodo. Corrections between releases go into the [changelog](/data/changelog/).
+- **Data releases**, monthly around the 15th: the four tables as CSV and JSON under [/data/](/data/), versioned with checksums, a licence and a citation line, on [GitHub](https://github.com/dirkpaessler/cdr-databases) and under [/data/](/data/), plus a [JSON API](/api/), an MCP server for assistants and mirrors on Hugging Face and Zenodo. Corrections between releases go into the [changelog](/data/changelog/).
 - **CDR Week**, every Friday: the week's carbon removal news in one summary with the numbers from my databases, here and on [Bluesky](https://bsky.app/profile/captaindrawdown.bsky.social) and [LinkedIn](https://www.linkedin.com/company/112017596/).
-- **One note per data release** with the headline numbers and what changed, and essays now and then.
+- **A note with larger data releases**, with the headline numbers and what changed, and essays now and then. Every release has its entry in the [changelog](/data/changelog/).
 
 Until 4 November 2026 I published a daily log, data visualisations and link lists; that stream is retired. Older articles carry a note on top and keep their numbers as of their date.
 

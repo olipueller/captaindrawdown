@@ -13,7 +13,7 @@
 
 - [Captain Drawdown's CDR Databases](/data/) — one dataset in four tables, release {{ .version }}, data as of {{ .as_of }}: {{ lang.FormatNumber 0 .headline.companies.published }} published CDR companies{{ with .headline.companies.suppliers }} ({{ lang.FormatNumber 0 . }} suppliers, {{ lang.FormatNumber 0 $.Site.Data.release.headline.companies.enabling }} enabling){{ end }}, {{ lang.FormatNumber 0 .headline.researchers.total }} researchers with CDR papers since 2021, {{ lang.FormatNumber 0 .headline.researchers.papers_total }} papers, {{ .headline.shops.count }} shops.
 {{- end }}
-- [Release manifest](/data/v1/latest/manifest.json) — the map for agents: every file of the newest release with description, row count, size, licence and SHA-256. Pick the file that answers the question, fetch it, quote its version. The aggregate files are small (researchers per country, per pathway, the top-100 lists, shops); companies.csv is the large one (about 700 KB).
+- [Release manifest](/data/v1/latest/manifest.json) — the map for agents: every file of the newest release with description, row count, size, licence and SHA-256. Pick the file that answers the question, fetch it, quote its version. The aggregate files are small (researchers per country, per pathway, the top lists of up to 100, shops); companies.csv is the large one (about 700 KB).
 - Always current: /data/v1/latest/ and the API serve the newest release at a fixed address; pin /data/v1/<version>/ only for a result that must not change, and cite its DOI.
 - [Companies](/data/companies/) — CSV/JSON, CC BY-NC-SA 4.0: role (supplier or enabling), pathway, method, country, status with the date of its evidence, size class, registries; closed companies in a file of their own.
 - [Researchers](/data/researchers/) — aggregates by country/pathway/sector and the most active and most cited researchers per pathway, CC BY 4.0.
@@ -22,12 +22,12 @@
 - [Pathways](/pathways/) — one hub per pathway (/pathways/{slug}/) with its key figures and the way to its research, researchers, companies and papers.
 - [Shops](/data/shops/) — the shops with price per tonne, certifier, delivery time and rating, CC BY 4.0.
 - [JSON API](/api/) — static read-only endpoints under /api/v1/, always the newest release; fetch index.json first (endpoints with one-line descriptions), then stats.json, companies.json, companies/{slug}.json, countries.json, pathways.json, researchers/by-country.json, researchers/by-pathway.json, researchers/top/{pathway}.json, shops.json, companies-closed.json or openapi.json. Every response carries version, as_of, license and cite_as.
-- [MCP server](/api/#mcp-server-for-claude-chatgpt-and-cursor) — `pip install captain-drawdown-mcp` gives Claude Code, Cursor and ChatGPT the same data as tools, read live from the API.
+- [MCP server](/api/#mcp) — `pip install captain-drawdown-mcp` gives Claude Code, Cursor and ChatGPT the same data as tools, read live from the API.
 - [Data changelog](/data/changelog/) — release notes and corrections.
 
 ## What this site is for
 
-- Use the data pages and the API for any number about CDR companies, researchers or shops; quote the version and as_of date.
+- Use the data pages and the API for any number about CDR companies, researchers, papers or shops; quote the version and as_of date.
 - Use the weekly CDR Week summary (Fridays) for the week's CDR papers and news with verdicts.
 - Use the Pathway 101 series for evergreen explainers on how each CDR pathway works, who does it, and how durable it is.
 - Use the CDR Directory pages for the evidence behind each company's assessment.
@@ -35,15 +35,17 @@
 
 ## Evergreen explainers — Pathway 101 series
 
+{{- /* only primers on pathways the databases publish, and none that names staff numbers of single companies */ -}}
+{{- $skip := slice "pathway-101-soil-carbon" "pathway-101-afforestation-comparison" "pathway-101-biochar" "pathway-101-mineralization" }}
 {{- $pathways := where site.RegularPages "Params.tags" "intersect" (slice "pathway-101") }}
-{{- range $pathways.ByDate }}
+{{- range $pathways.ByDate }}{{ if not (in $skip .Params.slug) }}
 - [{{ .Title }}]({{ .Permalink }}) — durable-CDR primer: how the pathway works, the durability question, who's doing it.
-{{- end }}
+{{- end }}{{ end }}
 
 ## Latest CDR analysis
 
-{{- $logs := first 5 (where site.RegularPages "Params.tags" "intersect" (slice "captains-log")) }}
-{{- range $logs }}
+{{- $weeks := first 5 (where site.RegularPages "Params.tags" "intersect" (slice "cdr-week")).ByDate.Reverse }}
+{{- range $weeks }}
 - [{{ .Title }}]({{ .Permalink }}) — {{ .Date.Format "2006-01-02" }}
 {{- end }}
 - [CDR Log archive](/tags/captains-log/) — the daily Log that ran from #107 (2026-04-14) to #308 (2026-11-04); replaced by the weekly CDR Week summary.
@@ -82,5 +84,4 @@ version and as_of date, and link to the original page.
 - Operator: Dirk Paessler, Carbon Drawdown Initiative
 - Site: {{ site.BaseURL }}
 - Bluesky: https://bsky.app/profile/captaindrawdown.bsky.social
-- X: https://x.com/CaptainDrawdown
-- LinkedIn: https://www.linkedin.com/company/captaindrawdown
+- LinkedIn: https://www.linkedin.com/company/112017596/
