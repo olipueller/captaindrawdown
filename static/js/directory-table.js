@@ -23,6 +23,12 @@
   // The slim bars of the head (pathway, region, status) filter the table; the region has no select of its own.
   const facets = document.getElementById('dir-facets');
   let region = '';
+  // Until a filter is touched the bars count every company of the list (the figures above say 921); afterwards they
+  // follow the table, role included, and the line under them says which view they count.
+  let touched = false;
+  const facetNote = facets ? facets.querySelector('.cd-facet-note') : null;
+  const facetView = facets ? document.createElement('p') : null;
+  if (facetView) { facetView.className = 'cd-facet-note cd-facet-view'; facets.appendChild(facetView); }
   // On a phone the table shows 40 rows at a time (667 suppliers as cards were 56,000 px); a filter or a sort starts over.
   const narrow = !!(window.matchMedia && matchMedia('(max-width: 640px)').matches);
   const STEP = 40;
@@ -71,7 +77,7 @@
         const a = document.createElement('a');
         a.href = '?role=all#dir-filters';
         a.textContent = 'show ' + other.toLocaleString('en') + (ro === 'supplier' ? ' enabling' : ' more') + ' too';
-        a.addEventListener('click', e => { e.preventDefault(); selRole.value = ''; apply(); });
+        a.addEventListener('click', e => { e.preventDefault(); selRole.value = ''; touched = true; apply(); });
         count.append(' · ', a);
       }
     }
@@ -94,9 +100,11 @@
     // so the head and the rows never disagree (the table opens with the suppliers).
     if (facets) {
       const n = { pathway: {}, region: {}, status: {} };
+      let counted = 0, noRegion = 0;
       for (const r of rows) {
         const d = r.dataset;
-        if (!((!term || d.text.indexOf(term) !== -1) && (!me || d.method === me) && (!co || d.country === co) && (!sz || d.size === sz) && (!ro || d.role === ro))) continue;
+        if (!((!term || d.text.indexOf(term) !== -1) && (!me || d.method === me) && (!co || d.country === co) && (!sz || d.size === sz) && (!touched || !ro || d.role === ro))) continue;
+        counted++; if (!d.region) noRegion++;
         const okPw = !pw || d.pathway === pw, okSt = !st || d.status === st, okRe = !region || d.region === region;
         if (okSt && okRe) n.pathway[d.pathway] = (n.pathway[d.pathway] || 0) + 1;
         if (okPw && okSt) n.region[d.region] = (n.region[d.region] || 0) + 1;
@@ -107,6 +115,11 @@
         if (num) num.textContent = c.toLocaleString('en');
         seg.style.flexGrow = String(c);
         seg.classList.toggle('cd-seg--none', c === 0);
+      }
+      if (facetNote) { facetNote.hidden = noRegion === 0; facetNote.textContent = noRegion + (noRegion === 1 ? ' company' : ' companies') + ' without a known head-office country ' + (noRegion === 1 ? 'is' : 'are') + ' in no region.'; }
+      if (facetView) {
+        const what = !touched || !ro ? (counted === 1 ? ' company' : ' companies') : ro === 'supplier' ? (counted === 1 ? ' supplier' : ' suppliers') : (counted === 1 ? ' enabling company' : ' enabling companies');
+        facetView.textContent = 'The bars count ' + counted.toLocaleString('en') + what + (touched ? ' of the current view' : '') + '. A click on a bar filters the table.';
       }
     }
     const params = new URLSearchParams();
@@ -192,6 +205,13 @@
   if (facets) facets.addEventListener('click', e => {
     const seg = e.target.closest('.cd-seg');
     if (!seg) return;
+    // a pathway, region or status that holds no supplier (CDR in general) opens with every role
+    if (!touched && selRole && selRole.value === roleDefault && roleDefault) {
+      const f0 = seg.closest('.cd-facet').dataset.facet, v0 = seg.dataset.value;
+      const any = rows.some(r => r.dataset[f0] === v0 && r.dataset.role === roleDefault);
+      if (!any) selRole.value = '';
+    }
+    touched = true;
     const f = seg.closest('.cd-facet').dataset.facet, v = seg.dataset.value;
     if (f === 'region') { region = region === v ? '' : v; if (selCountry) selCountry.value = ''; }
     else if (f === 'status' && selStatus) selStatus.value = selStatus.value === v ? '' : v;
@@ -221,7 +241,9 @@
   if (selStatus && init.get('status')) selStatus.value = init.get('status');
   if (selSize && init.get('size')) selSize.value = init.get('size');
   if (init.get('region')) region = init.get('region');
+  touched = Array.from(init.keys()).length > 0;
   apply();
+  for (const el of [q, selPathway, selMethod, selCountry, selStatus, selSize, selRole]) if (el) el.addEventListener('input', () => { if (!touched) { touched = true; apply(); } });
 
   // Country map: the chart component draws it (shortcode "chart", static/charts/directory-companies-world.json)
   // and announces a click on a country; the table is filtered by it.
@@ -231,6 +253,7 @@
     if (!selCountry || !Array.from(selCountry.options).some(o => o.value === name)) return;
     selCountry.value = name;
     region = '';
+    touched = true;
     apply();
     showView('table');
     history.replaceState(null, '', location.pathname + location.search);

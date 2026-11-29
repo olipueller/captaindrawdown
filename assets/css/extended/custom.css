@@ -216,6 +216,7 @@ hr { border-color: var(--line); }
 .cd-filters input[type="search"] { flex: 1 1 200px; }
 .cd-filters input, .cd-filters select { padding: 8px 12px; border-radius: var(--radius-md); border: 1px solid var(--line); background: var(--surface-1); color: var(--ink); font: 500 15px/22px var(--font-sans); min-height: 40px; }
 .cd-filters select { max-width: 220px; min-width: 0; }
+.cd-filters select#dir-role { max-width: 290px; }
 .cd-count { font-size: 14px; color: var(--ink-muted); margin-left: auto; white-space: nowrap; }
 .cd-legend, .post-content .cd-legend { font-family: var(--font-sans); font-size: 13px; line-height: 20px; color: var(--ink-muted); margin: 0 0 var(--space-3); max-width: none; }
 .cd-legend-item { margin-right: var(--space-3); }  /* wraps on phones; the badge itself stays on one line */
@@ -233,13 +234,20 @@ hr { border-color: var(--line); }
 .cd-table tbody tr:hover td { background: var(--surface-2); }
 .cd-table td a { color: var(--petrol); }
 .cd-table--companies { table-layout: fixed; }
-.cd-table--companies .cd-col-company { width: 30%; }
-.cd-table--companies .cd-col-pathway { width: 12%; }
-.cd-table--companies .cd-col-role { width: 9%; }
-.cd-table--companies .cd-col-method { width: 18%; }
-.cd-table--companies .cd-col-country { width: 11%; }
-.cd-table--companies .cd-col-status { width: 10%; }
+.cd-table--companies .cd-col-company { width: 23%; }
+.cd-table--companies .cd-col-pathway { width: 18%; }
+.cd-table--companies .cd-col-role { width: 10%; }
+.cd-table--companies .cd-col-method { width: 14%; }
+.cd-table--companies .cd-col-country { width: 12%; }
+.cd-table--companies .cd-col-status { width: 13%; }
 .cd-table--companies .cd-col-size { width: 10%; }
+/* fixed columns: a long status ("No recent evidence") or pathway wraps inside its cell and never prints over the next
+   (consistency review 2026-11-29, 7.1); the narrow columns are set a little smaller so that no word has to break */
+.cd-table--companies th, .cd-table--companies td { padding-inline: 8px; overflow-wrap: break-word; }
+.cd-table--companies td:not(.cd-col-company) { font-size: 13px; }
+.cd-table--companies .cd-tier, .cd-table--companies .cd-pwchip { white-space: normal; font-size: 13px; }
+.cd-table--companies .cd-pwchip { display: inline; }
+.cd-table--companies .cd-pwchip .cd-pw { margin-right: 6px; vertical-align: -0.15em; }
 /* role: who removes carbon and who supplies those who do */
 .cd-role { font-size: 13px; line-height: 18px; color: var(--ink); }
 .cd-role--enabling { color: var(--ink-muted); }
@@ -271,7 +279,7 @@ hr { border-color: var(--line); }
 .cd-methodlist-def { color: var(--ink-muted); font-size: 14px; }
 @media (max-width: 900px) { .cd-method-m { display: block; } }
 @media (max-width: 640px) { .post-content ul.cd-methodlist li { grid-template-columns: 1fr 40px; } .cd-methodlist-def { grid-column: 1 / -1; } }
-@media (max-width: 900px) { .cd-table--companies .cd-col-method, .cd-table--companies .cd-col-role { display: none; } .cd-table--companies .cd-col-company { width: 45%; } }
+@media (max-width: 900px) { .cd-table--companies .cd-col-method, .cd-table--companies .cd-col-role { display: none; } .cd-table--companies .cd-col-company { width: 34%; } .cd-table--companies .cd-col-pathway { width: 22%; } .cd-table--companies .cd-col-country { width: 15%; } .cd-table--companies .cd-col-status { width: 17%; } .cd-table--companies .cd-col-size { width: 12%; } }
 @media (max-width: 640px) { .cd-table--companies .cd-col-size, .cd-table--companies .cd-col-pathway, .cd-table--companies .cd-col-country { display: none; } .cd-table--companies .cd-col-company { width: 66%; } .cd-table--companies .cd-col-status { width: 34%; } .cd-filters select { max-width: 100%; flex: 1 1 45%; } .cd-tier { white-space: normal; } }
 
 /* — badges — */
