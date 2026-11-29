@@ -4,7 +4,7 @@ description: "How the research on storing biomass or bio-oil without burning it 
 url: "/cdr-researcher-census/pathways/biomass-burial/"
 ---
 
-<ul class="cd-figs" aria-label="Researchers"><li><span><b>360</b> researchers with a work since 2010</span></li><li><a href="/data/researchers/biomass-burial/"><b>329</b> of them with a work since 2021, the base of the top lists</a></li></ul>
+<ul class="cd-figs" aria-label="Works and researchers"><li><a href="/papers/?pathway=biomass-burial"><b>94</b> works since 2010</a></li><li><span><b>360</b> researchers with a work since 2010</span></li><li><a href="/data/researchers/biomass-burial/"><b>329</b> of them with a work since 2021, the base of the top lists</a></li></ul>
 
 ## 22 works in 2025, 0 in 2020 {#works-per-year}
 

@@ -126,10 +126,10 @@
 .post-content details.cd-more--bar:last-of-type { border-bottom: 1px solid var(--line); margin-bottom: var(--space-4); }
 .post-content details.cd-more--bar > summary { padding: 9px 0; font-size: 14px; }
 .post-content details.cd-more--bar .cd-aside { position: static; }
-.post-content details.cd-more--bar .cd-panel { border: 0; box-shadow: none; background: none; padding: 0 0 var(--space-4); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 var(--space-6); align-items: start; }
-.post-content details.cd-more--bar .cd-panel > * { grid-column: 1; }
-.post-content details.cd-more--bar .cd-panel h4 { margin-top: var(--space-3); }
-@media (max-width: 760px) { .post-content details.cd-more--bar .cd-panel { display: block; } }
+.post-content details.cd-more--bar .cd-panel { border: 0; box-shadow: none; background: none; padding: 0 0 var(--space-4); columns: 3 260px; column-gap: var(--space-6); }
+.post-content details.cd-more--bar .cd-panel > * { break-inside: avoid; }
+.post-content details.cd-more--bar .cd-panel h4 { margin-top: var(--space-3); break-after: avoid; }
+.post-content details.cd-more--bar .cd-panel h4:first-child { margin-top: var(--space-3); }
 
 /* The theme's reset gives section, nav, figure and aside `display: block`, and an author rule beats the browser's
    own rule for the hidden attribute: a hidden section stayed visible. Hidden means hidden. */
@@ -138,7 +138,7 @@
 /* — homepage: title, one sentence, the four tables in one line with their change, the navigation table, a chart — */
 .cd-home { margin-top: var(--space-4); }
 .cd-h1 { font-size: 38px; line-height: 44px; margin-bottom: var(--space-2); }
-.cd-home > .cd-lead { font-size: 19px; line-height: 29px; color: var(--ink-muted); max-width: 68ch; margin: 0 0 var(--space-4); }
+.cd-home > .cd-lead { font-size: 19px; line-height: 29px; color: var(--ink-muted); max-width: none; margin: 0 0 var(--space-3); }
 .cd-figs--home { gap: 6px 32px; margin-bottom: var(--space-4); }
 .cd-figs--home li { display: inline-flex; align-items: baseline; gap: 8px; }
 .cd-figs--home b { font-size: 26px; }

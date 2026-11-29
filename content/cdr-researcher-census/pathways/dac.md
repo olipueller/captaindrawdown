@@ -4,7 +4,7 @@ description: "How the research on capturing CO2 from ambient air grows: works an
 url: "/cdr-researcher-census/pathways/dac/"
 ---
 
-<ul class="cd-figs" aria-label="Researchers"><li><span><b>7,144</b> researchers with a work since 2010</span></li><li><a href="/data/researchers/dac/"><b>6,451</b> of them with a work since 2021, the base of the top lists</a></li></ul>
+<ul class="cd-figs" aria-label="Works and researchers"><li><a href="/papers/?pathway=dac"><b>2,527</b> works since 2010</a></li><li><span><b>7,144</b> researchers with a work since 2010</span></li><li><a href="/data/researchers/dac/"><b>6,451</b> of them with a work since 2021, the base of the top lists</a></li></ul>
 
 ## 493 works in 2025, 85 in 2020 {#works-per-year}
 

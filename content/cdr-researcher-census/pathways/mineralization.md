@@ -4,7 +4,7 @@ description: "How the research on binding CO2 in rock, tailings, slag and concre
 url: "/cdr-researcher-census/pathways/mineralization/"
 ---
 
-<ul class="cd-figs" aria-label="Researchers"><li><span><b>2,260</b> researchers with a work since 2010</span></li><li><a href="/data/researchers/mineralization/"><b>1,981</b> of them with a work since 2021, the base of the top lists</a></li></ul>
+<ul class="cd-figs" aria-label="Works and researchers"><li><a href="/papers/?pathway=mineralization"><b>653</b> works since 2010</a></li><li><span><b>2,260</b> researchers with a work since 2010</span></li><li><a href="/data/researchers/mineralization/"><b>1,981</b> of them with a work since 2021, the base of the top lists</a></li></ul>
 
 ## 104 works in 2025, 17 in 2020 {#works-per-year}
 

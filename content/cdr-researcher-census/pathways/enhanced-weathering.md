@@ -4,7 +4,7 @@ description: "How the research on spreading rock on land to remove CO2 grows: wo
 url: "/cdr-researcher-census/pathways/enhanced-weathering/"
 ---
 
-<ul class="cd-figs" aria-label="Researchers"><li><span><b>2,142</b> researchers with a work since 2010</span></li><li><a href="/data/researchers/enhanced-weathering/"><b>2,001</b> of them with a work since 2021, the base of the top lists</a></li></ul>
+<ul class="cd-figs" aria-label="Works and researchers"><li><a href="/papers/?pathway=enhanced-weathering"><b>692</b> works since 2010</a></li><li><span><b>2,142</b> researchers with a work since 2010</span></li><li><a href="/data/researchers/enhanced-weathering/"><b>2,001</b> of them with a work since 2021, the base of the top lists</a></li></ul>
 
 ## 148 works in 2025, 17 in 2020 {#works-per-year}
 
