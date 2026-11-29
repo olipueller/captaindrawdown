@@ -17,14 +17,17 @@ hideMeta: true
 <li><b>36 suppliers</b> and 7 enabling companies are listed; the most common method is cropland rock application (31). <a href="#companies">companies →</a></li>
 </ul>
 
-## Where the researchers come from and go {#flow}
+<details class="cd-sec" open>
+<summary><h2 id="flow">Where the researchers come from and go</h2></summary>
 
 {{< chart-image "census-trajectory-enhanced-weathering" "Flow of researchers on enhanced rock weathering between periods" "Each band is a group of researchers. Read it from left to right: where the people who published in one period stood in the next, who came new and who did not publish again." >}}
 
-<div class="cd-two">
-<div>
+</details>
 
-## Most active researchers {#researchers}
+<div class="cd-two">
+
+<details class="cd-sec" open>
+<summary><h2 id="researchers">Most active researchers <span class="cd-n">of 2,001</span></h2></summary>
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/">Noah J. Planavsky</a></span><span class="v"><b>45</b> works</span><span class="m">Yale University, US</span></li>
@@ -36,10 +39,10 @@ hideMeta: true
 
 <p class="cd-more"><a href="/data/researchers/enhanced-weathering/">All top lists: most active, most cited, Europe →</a></p>
 
-</div>
-<div>
+</details>
 
-## Most cited works {#papers}
+<details class="cd-sec" open>
+<summary><h2 id="papers">Most cited works <span class="cd-n">of 692</span></h2></summary>
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1038/s41586-020-2448-9" rel="noopener">Potential for large-scale CO2 removal via enhanced rock weathering with croplands</a></span><span class="v"><b>897</b> citations</span><span class="m">Binoy Sarkar … Steven A. Banwart (21 authors) · 2020</span></li>
@@ -51,13 +54,14 @@ hideMeta: true
 
 <p class="cd-more"><a href="/papers/?pathway=enhanced-weathering">Search all 692 works →</a> · <a href="/papers/start-here/#enhanced-weathering">Ten works to start with →</a></p>
 
-</div>
+</details>
+
 </div>
 
 <div class="cd-two">
-<div>
 
-## Companies with the newest evidence {#companies}
+<details class="cd-sec" open>
+<summary><h2 id="companies">Companies with the newest evidence <span class="cd-n">of 43</span></h2></summary>
 
 <ul class="cd-rank plain">
 <li><span class="t"><a href="/directory/carbonrun/">CarbonRun</a></span><span class="v">evidence of Mar 2026</span><span class="m">River alkalinity enhancement · Canada</span></li>
@@ -69,20 +73,21 @@ hideMeta: true
 
 <p class="cd-more"><a href="/directory/enhanced-weathering/">All 43 companies →</a></p>
 
-</div>
-<div>
+</details>
 
-## Methods {#methods}
+<details class="cd-sec" open>
+<summary><h2 id="methods">Methods</h2></summary>
 
 {{< chart "pathways/enhanced-weathering-company-methods" >}}
 
-</div>
+</details>
+
 </div>
 
 <div class="cd-two">
-<div>
 
-## Evidence on the removal {#evidence}
+<details class="cd-sec" open>
+<summary><h2 id="evidence">Evidence on the removal</h2></summary>
 
 The strongest evidence a work itself reports: measured in the field or a plant, measured in the laboratory, modelled, or not quantified.
 
@@ -90,10 +95,10 @@ The strongest evidence a work itself reports: measured in the field or a plant, 
 
 <p class="cd-more"><a href="/cdr-researcher-census/pathways/enhanced-weathering/#kind-of-work">Kind of work, variants and quarters →</a></p>
 
-</div>
-<div>
+</details>
 
-## Funders {#funders}
+<details class="cd-sec" open>
+<summary><h2 id="funders">Funders</h2></summary>
 
 Who the works thank for funding, by region of the funder; the source holds no amounts.
 
@@ -101,5 +106,6 @@ Who the works thank for funding, by region of the funder; the source holds no am
 
 <p class="cd-more"><a href="/cdr-researcher-census/pathways/enhanced-weathering/#funders">The funders named most often →</a></p>
 
-</div>
+</details>
+
 </div>

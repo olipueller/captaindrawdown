@@ -17,14 +17,17 @@ hideMeta: true
 <li><b>96 suppliers</b> and 18 enabling companies are listed; the most common method is solid sorbent (49). <a href="#companies">companies →</a></li>
 </ul>
 
-## Where the researchers come from and go {#flow}
+<details class="cd-sec" open>
+<summary><h2 id="flow">Where the researchers come from and go</h2></summary>
 
 {{< chart-image "census-trajectory-dac" "Flow of researchers on direct air capture between periods" "Each band is a group of researchers. Read it from left to right: where the people who published in one period stood in the next, who came new and who did not publish again." >}}
 
-<div class="cd-two">
-<div>
+</details>
 
-## Most active researchers {#researchers}
+<div class="cd-two">
+
+<details class="cd-sec" open>
+<summary><h2 id="researchers">Most active researchers <span class="cd-n">of 6,451</span></h2></summary>
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="/cdr-researcher-census/researchers/christopher-w-jones-a5052807/">Christopher W. Jones</a></span><span class="v"><b>48</b> works</span><span class="m">Georgia Institute of Technology, US</span></li>
@@ -36,10 +39,10 @@ hideMeta: true
 
 <p class="cd-more"><a href="/data/researchers/dac/">All top lists: most active, most cited, Europe →</a></p>
 
-</div>
-<div>
+</details>
 
-## Most cited works {#papers}
+<details class="cd-sec" open>
+<summary><h2 id="papers">Most cited works <span class="cd-n">of 2,527</span></h2></summary>
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1021/acs.chemrev.6b00173" rel="noopener">Direct Capture of CO2 from Ambient Air</a></span><span class="v"><b>2,632</b> citations</span><span class="m">Christopher R. Murdock … Stephanie A. Didas (4 authors) · 2016</span></li>
@@ -51,13 +54,14 @@ hideMeta: true
 
 <p class="cd-more"><a href="/papers/?pathway=dac">Search all 2,527 works →</a> · <a href="/papers/start-here/#dac">Ten works to start with →</a></p>
 
-</div>
+</details>
+
 </div>
 
 <div class="cd-two">
-<div>
 
-## Companies with the newest evidence {#companies}
+<details class="cd-sec" open>
+<summary><h2 id="companies">Companies with the newest evidence <span class="cd-n">of 114</span></h2></summary>
 
 <ul class="cd-rank plain">
 <li><span class="t"><a href="/directory/280-earth/">280 Earth</a></span><span class="v">evidence of Mar 2026</span><span class="m">Solid sorbent · United States</span></li>
@@ -69,20 +73,21 @@ hideMeta: true
 
 <p class="cd-more"><a href="/directory/dac/">All 114 companies →</a></p>
 
-</div>
-<div>
+</details>
 
-## Methods {#methods}
+<details class="cd-sec" open>
+<summary><h2 id="methods">Methods</h2></summary>
 
 {{< chart "pathways/dac-company-methods" >}}
 
-</div>
+</details>
+
 </div>
 
 <div class="cd-two">
-<div>
 
-## Evidence on the removal {#evidence}
+<details class="cd-sec" open>
+<summary><h2 id="evidence">Evidence on the removal</h2></summary>
 
 The strongest evidence a work itself reports: measured in the field or a plant, measured in the laboratory, modelled, or not quantified.
 
@@ -90,10 +95,10 @@ The strongest evidence a work itself reports: measured in the field or a plant, 
 
 <p class="cd-more"><a href="/cdr-researcher-census/pathways/dac/#kind-of-work">Kind of work, variants and quarters →</a></p>
 
-</div>
-<div>
+</details>
 
-## Funders {#funders}
+<details class="cd-sec" open>
+<summary><h2 id="funders">Funders</h2></summary>
 
 Who the works thank for funding, by region of the funder; the source holds no amounts.
 
@@ -101,5 +106,6 @@ Who the works thank for funding, by region of the funder; the source holds no am
 
 <p class="cd-more"><a href="/cdr-researcher-census/pathways/dac/#funders">The funders named most often →</a></p>
 
-</div>
+</details>
+
 </div>

@@ -31,6 +31,9 @@
   <div class="post-content cd-hub-body">
     {{ .Content }}
   </div>
+  {{- /* The sections under the chart are <details open>; a phone starts with them closed, so the page is a list of
+         headings with their numbers under the chart and the key statements (layout of 2026-11-29). */}}
+  <script>if (window.matchMedia && matchMedia("(max-width: 640px)").matches) { document.querySelectorAll(".cd-hub-body details.cd-sec").forEach(function (d) { d.open = false; }); if (location.hash) { var t = document.getElementById(location.hash.slice(1)); var d = t && t.closest("details.cd-sec"); if (d) d.open = true; } }</script>
   {{ partial "cite-box.html" . }}
 </article>
 {{- end }}

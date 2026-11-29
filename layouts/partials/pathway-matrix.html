@@ -4,10 +4,11 @@
   that slice. Data: data/pathway_matrix.json, written with each release
   (scripts/lib/pathway_matrix.py). Below 720 px the table gives way to one card
   per pathway. The bars behind the numbers compare within a column.
-  Call: partial "pathway-matrix.html" . ; the homepage passes (dict "delta" true)
-  and gets the change against the release before between table and notes.
+  Call: partial "pathway-matrix.html" . ; the homepage passes (dict "notes" false)
+  and writes the change against the release before and the reading notes itself,
+  under its chart (partials/pathway-matrix-note.html).
 */ -}}
-{{- $delta := false }}{{ if reflect.IsMap . }}{{ $delta = .delta }}{{ end }}
+{{- $delta := false }}{{ $notes := true }}{{ if reflect.IsMap . }}{{ $delta = .delta }}{{ if isset . "notes" }}{{ $notes = .notes }}{{ end }}{{ end }}
 {{- /* Each column head leads to the paragraph of the method page that says how the number is counted. */ -}}
 {{- $how := dict }}{{ with site.Data.release_facts }}{{ $how = .how }}{{ end }}
 {{- with site.Data.pathway_matrix }}
@@ -56,7 +57,7 @@
     </div>
   </div>
 </div>
-{{ if $delta }}{{ partial "release-delta.html" . }}{{ end }}
-<p class="cd-mx-note"><span>Each curve is scaled to its own maximum<span class="tbl">; bars compare within a column</span>.</span> <span>A work or a researcher on two pathways counts in both rows; the last row counts each once.</span> <span>Suppliers remove carbon and sell the certificates; enabling companies supply them with equipment, inputs or services and stand with their pathway.</span> <span>CDR in general lists the enabling companies that serve several pathways, and portfolio shops.</span>{{ with $how }} <span class="how">How these are counted: <a href="{{ .work }}">papers</a>, <a href="{{ .researcher }}">researchers</a>, <a href="{{ .company }}">companies</a>, <a href="{{ .shop }}">shops</a>, <a href="{{ index . "growth-factor" }}">growth</a>.</span>{{ end }}</p>
+{{ if $notes }}{{ if $delta }}{{ partial "release-delta.html" . }}{{ end }}
+{{ partial "pathway-matrix-note.html" . }}{{ end }}
 </div>
 {{- end }}

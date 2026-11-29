@@ -1,0 +1,7 @@
+{{- /*
+  The reading notes of the navigation table (partials/pathway-matrix.html): how curves and bars are scaled, what
+  a row counts, what the roles mean, where each number is defined. Its own partial since 2026-11-29, so that the
+  homepage can set it under its chart.
+*/ -}}
+{{- $how := dict }}{{ with site.Data.release_facts }}{{ $how = .how }}{{ end }}
+<p class="cd-mx-note"><span>Each curve is scaled to its own maximum<span class="tbl">; bars compare within a column</span>.</span> <span>A work or a researcher on two pathways counts in both rows; the last row counts each once.</span> <span>Suppliers remove carbon and sell the certificates; enabling companies supply them with equipment, inputs or services and stand with their pathway.</span> <span>CDR in general lists the enabling companies that serve several pathways, and portfolio shops.</span>{{ with $how }} <span class="how">How these are counted: <a href="{{ .work }}">papers</a>, <a href="{{ .researcher }}">researchers</a>, <a href="{{ .company }}">companies</a>, <a href="{{ .shop }}">shops</a>, <a href="{{ index . "growth-factor" }}">growth</a>.</span>{{ end }}</p>

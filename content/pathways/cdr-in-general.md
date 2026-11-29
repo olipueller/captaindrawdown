@@ -16,14 +16,17 @@ hideMeta: true
 <li><b>148 enabling companies</b> serve several pathways; the largest group is marketplace and broker (55). <a href="#companies">companies →</a></li>
 </ul>
 
-## Where the researchers come from and go {#flow}
+<details class="cd-sec" open>
+<summary><h2 id="flow">Where the researchers come from and go</h2></summary>
 
 {{< chart-image "census-trajectory-general-cdr" "Flow of researchers on carbon removal in general between periods" "Each band is a group of researchers. Read it from left to right: where the people who published in one period stood in the next, who came new and who did not publish again." >}}
 
-<div class="cd-two">
-<div>
+</details>
 
-## Most active researchers {#researchers}
+<div class="cd-two">
+
+<details class="cd-sec" open>
+<summary><h2 id="researchers">Most active researchers <span class="cd-n">of 2,278</span></h2></summary>
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/">Benjamin K. Sovacool</a></span><span class="v"><b>34</b> works</span><span class="m">Boston University, US</span></li>
@@ -35,10 +38,10 @@ hideMeta: true
 
 <p class="cd-more"><a href="/data/researchers/cross-cutting-cdr/">All top lists: most active, most cited, Europe →</a></p>
 
-</div>
-<div>
+</details>
 
-## Most cited works {#papers}
+<details class="cd-sec" open>
+<summary><h2 id="papers">Most cited works <span class="cd-n">of 1,181</span></h2></summary>
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1038/s41586-019-1681-6" rel="noopener">The technological and economic prospects for CO2 utilization and removal</a></span><span class="v"><b>2,751</b> citations</span><span class="m">Cameron Hepburn … Sabine Fuss (9 authors) · 2019</span></li>
@@ -50,13 +53,14 @@ hideMeta: true
 
 <p class="cd-more"><a href="/papers/?pathway=cdr-in-general">Search all 1,181 works →</a> · <a href="/papers/start-here/#cdr-in-general">Ten works to start with →</a></p>
 
-</div>
+</details>
+
 </div>
 
 <div class="cd-two">
-<div>
 
-## Enabling companies with the newest evidence {#companies}
+<details class="cd-sec" open>
+<summary><h2 id="companies">Enabling companies with the newest evidence <span class="cd-n">of 148</span></h2></summary>
 
 <ul class="cd-rank plain">
 <li><span class="t"><a href="/directory/carbon-containment-lab/">Carbon Containment Lab</a></span><span class="v">evidence of Aug 2026</span><span class="m">Research and field building · United States · enabling</span></li>
@@ -68,20 +72,21 @@ hideMeta: true
 
 <p class="cd-more"><a href="/directory/cdr-in-general/">All 148 companies →</a></p>
 
-</div>
-<div>
+</details>
 
-## Methods {#methods}
+<details class="cd-sec" open>
+<summary><h2 id="methods">Methods</h2></summary>
 
 {{< chart "pathways/cross-cutting-cdr-company-methods" >}}
 
-</div>
+</details>
+
 </div>
 
 <div class="cd-two">
-<div>
 
-## Evidence on the removal {#evidence}
+<details class="cd-sec" open>
+<summary><h2 id="evidence">Evidence on the removal</h2></summary>
 
 The strongest evidence a work itself reports: measured in the field or a plant, measured in the laboratory, modelled, or not quantified.
 
@@ -89,10 +94,10 @@ The strongest evidence a work itself reports: measured in the field or a plant, 
 
 <p class="cd-more"><a href="/cdr-researcher-census/pathways/cross-cutting-cdr/#kind-of-work">Kind of work, variants and quarters →</a></p>
 
-</div>
-<div>
+</details>
 
-## Funders {#funders}
+<details class="cd-sec" open>
+<summary><h2 id="funders">Funders</h2></summary>
 
 Who the works thank for funding, by region of the funder; the source holds no amounts.
 
@@ -100,5 +105,6 @@ Who the works thank for funding, by region of the funder; the source holds no am
 
 <p class="cd-more"><a href="/cdr-researcher-census/pathways/cross-cutting-cdr/#funders">The funders named most often →</a></p>
 
-</div>
+</details>
+
 </div>
