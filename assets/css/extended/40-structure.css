@@ -89,7 +89,7 @@ p.cd-tilekey .k:first-child { margin-left: 0; }
 p.cd-tilekey .k--p { background: var(--ink); } p.cd-tilekey .k--r { background: var(--petrol); } p.cd-tilekey .k--c { background: var(--signal); }
 p.cd-tilekey .cd-fine { color: var(--ink-muted); font-size: 12.5px; }
 .cd-tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-5) var(--space-5); }
-a.cd-tile { display: grid; gap: 6px; padding: 12px 0 0; border-top: 2px solid var(--c, var(--ink)); color: var(--ink); text-decoration: none; font-family: var(--font-sans); min-width: 0; }
+a.cd-tile { display: grid; align-content: start; gap: 6px; padding: 12px 0 0; border-top: 2px solid var(--c, var(--ink)); color: var(--ink); text-decoration: none; font-family: var(--font-sans); min-width: 0; }
 .cd-tile .nm { display: flex; align-items: center; gap: 8px; font-size: 16px; line-height: 22px; font-weight: 600; }
 .cd-tile .cd-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--c, var(--petrol)); flex: none; }
 .cd-tile svg { display: block; width: 100%; height: 84px; background: var(--surface-1); border: 1px solid var(--line); border-radius: var(--radius-xs); }
@@ -97,7 +97,7 @@ a.cd-tile { display: grid; gap: 6px; padding: 12px 0 0; border-top: 2px solid va
 .cd-tile svg .p { stroke: var(--c, var(--ink)); stroke-width: 2.4; } .cd-tile svg .r { stroke: var(--petrol); } .cd-tile svg .c { stroke: var(--signal); }
 .cd-tile svg .b { stroke: var(--ink-muted); stroke-width: 1; stroke-dasharray: 2 3; vector-effect: non-scaling-stroke; }
 /* where the three lines of a tile meet: a ring at the base year and 100%, with the label above (Dirk, 2026-11-29) */
-.cd-tile .gfx { position: relative; display: block; }
+.cd-tile .gfx { position: relative; display: block; align-self: start; }   /* never stretched: the ring is placed in percent of it */
 .cd-tile .mk { position: absolute; width: 10px; height: 10px; margin: -5px 0 0 -5px; box-sizing: border-box; border-radius: 50%; background: var(--surface-1); border: 2px solid var(--ink); }
 /* the label in two lines, the year above the value; mk--<place> puts it where it covers no line */
 .cd-tile .mk .t { position: absolute; bottom: 9px; left: 50%; transform: translateX(-50%); font: 400 10px/11px var(--font-sans); color: var(--ink-muted); white-space: nowrap; text-align: center; background: rgba(255, 255, 255, 0.92); padding: 1px 3px; border-radius: 2px; }
