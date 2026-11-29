@@ -1,26 +1,22 @@
 ---
 title: "Research on BECCS"
-description: "1,286 scientific works on bioenergy with CO2 capture and storage since 2010, by 3,278 researchers: growth per year, kind of work, evidence and funders."
+description: "How the research on bioenergy with CO2 capture and storage grows: works and researchers per year, kind of work, evidence and funders."
 url: "/cdr-researcher-census/pathways/beccs/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--beccs" aria-hidden="true"></span>BECCS</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **1,286 scientific works** on bioenergy with CO2 capture and storage published since 2010, written by **3,278 researchers**. 2,468 of them have a work since 2021: that is the number on the tab above and the base of the [top lists](/data/researchers/beccs/). A work counts when BECCS is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<ul class="cd-figs" aria-label="Researchers"><li><span><b>3,278</b> researchers with a work since 2010</span></li><li><a href="/data/researchers/beccs/"><b>2,468</b> of them with a work since 2021, the base of the top lists</a></li></ul>
 
-- **156** works in 2025, **104** in 2020 ([factor](/cdr-researcher-census/method/#growth-factor) ×1.5)
-- **167** works in 2026 up to 28 Nov
-- **634** researchers publishing in 2025, **477** of them with their first work in the field
+## 156 works in 2025, 104 in 2020 {#works-per-year}
 
-## Works per year
-
-156 works appeared in 2025, against 104 in 2020. 2026 stands at 167 up to 28 Nov, 107 % of the whole of 2025.
+2026 stands at 167 up to 28 Nov, 107 % of the whole of 2025; the [factor](/cdr-researcher-census/method/#growth-factor) from 2020 to 2025 is ×1.5.
 
 {{< chart "pathways/beccs-works-per-year" >}}
 
 *I show no projection of 2026 for this pathway: the same calculation missed 2025 by 12 % ([how the projection works](/cdr-researcher-census/method/#how-the-projection-works)).*
 
-## Researchers
+## 634 researchers published in 2025, 477 of them for the first time {#researchers}
 
-634 researchers published on BECCS in 2025; 477 of them had not published in the field before. In 2020 it was 414 researchers.
+In 2020 it was 414 researchers. The lighter part of each bar is who had not published on BECCS before.
 
 {{< chart "pathways/beccs-researchers-per-year" >}}
 
@@ -75,9 +71,6 @@ What the 1,092 works with an abstract are about, by variant of the method.
 | HORIZON EUROPE Framework Programme | 18 |
 | Norges Forskningsråd | 18 |
 
-## More
+## How this is counted {#more}
 
-- [Top researchers on BECCS](/data/researchers/beccs/): most active, most cited, Europe.
-- [All pathways compared](/cdr-researcher-census/pathways/)
-- [Method](/cdr-researcher-census/method/): what counts as a work on carbon removal and how the works are read.
-- [Data and API](/data/researchers/)
+A work counts when BECCS is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher); the full [method](/cdr-researcher-census/method/)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/). The numbers as files: [data and API](/data/researchers/).

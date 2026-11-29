@@ -110,3 +110,27 @@
 .post-content details.cd-more--legend .cd-legend { font-size: 13px; line-height: 20px; }
 .post-content details.cd-methods .cd-methodlist { margin-bottom: var(--space-3); }
 .post-content details.cd-more--legend + details.cd-more--legend { margin-top: calc(-1 * var(--space-2)); }
+
+/* — top lists: one list at a time, chosen by two switches, with a field that filters it — */
+.cd-rankbar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); margin: 0 0 var(--space-4); font-family: var(--font-sans); }
+.cd-rankbar .cd-viewsw { margin: 0; }
+.cd-rankbar input[type="search"] { flex: 1 1 220px; max-width: 340px; padding: 7px 12px; min-height: 36px; border-radius: var(--radius-md); border: 1px solid var(--line); background: var(--surface-1); color: var(--ink); font: 500 14px/20px var(--font-sans); }
+.cd-rankbar .cd-count { margin-left: auto; }
+.post-content section.cd-rank > h2 { margin-top: 0; font-size: 20px; line-height: 26px; }
+.post-content section.cd-rank > p { font-family: var(--font-sans); font-size: 14px; line-height: 21px; color: var(--ink-muted); max-width: 86ch; }
+.post-content section.cd-rank + section.cd-rank { margin-top: var(--space-6); }
+.post-content p.cd-disclose { font-family: var(--font-sans); font-size: 14px; line-height: 21px; color: var(--ink); max-width: 100ch; margin: 0 0 var(--space-3); padding: 8px 12px; background: var(--surface-2); border-radius: var(--radius-xs); }
+
+/* — download and citation fold into a bar above the data: the panel of a dataset page laid out in columns — */
+.post-content details.cd-more--bar { max-width: none; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface-1); margin: 0 0 var(--space-4); padding: 0 var(--space-4); }
+.post-content details.cd-more--bar:last-of-type { border-bottom: 1px solid var(--line); margin-bottom: var(--space-4); }
+.post-content details.cd-more--bar > summary { padding: 9px 0; font-size: 14px; }
+.post-content details.cd-more--bar .cd-aside { position: static; }
+.post-content details.cd-more--bar .cd-panel { border: 0; box-shadow: none; background: none; padding: 0 0 var(--space-4); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 var(--space-6); align-items: start; }
+.post-content details.cd-more--bar .cd-panel > * { grid-column: 1; }
+.post-content details.cd-more--bar .cd-panel h4 { margin-top: var(--space-3); }
+@media (max-width: 760px) { .post-content details.cd-more--bar .cd-panel { display: block; } }
+
+/* The theme's reset gives section, nav, figure and aside `display: block`, and an author rule beats the browser's
+   own rule for the hidden attribute: a hidden section stayed visible. Hidden means hidden. */
+[hidden] { display: none !important; }

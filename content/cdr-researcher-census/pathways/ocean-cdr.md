@@ -1,26 +1,22 @@
 ---
 title: "Research on ocean carbon removal"
-description: "828 scientific works on removing CO2 through the ocean since 2010, by 2,691 researchers: growth per year, kind of work, evidence and funders."
+description: "How the research on removing CO2 through the ocean grows: works and researchers per year, kind of work, evidence and funders."
 url: "/cdr-researcher-census/pathways/ocean-cdr/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--ocean-cdr" aria-hidden="true"></span>Ocean CDR</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **828 scientific works** on removing CO2 through the ocean published since 2010, written by **2,691 researchers**. 2,479 of them have a work since 2021: that is the number on the tab above and the base of the [top lists](/data/researchers/ocean-cdr/). A work counts when ocean carbon removal is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<ul class="cd-figs" aria-label="Researchers"><li><span><b>2,691</b> researchers with a work since 2010</span></li><li><a href="/data/researchers/ocean-cdr/"><b>2,479</b> of them with a work since 2021, the base of the top lists</a></li></ul>
 
-- **174** works in 2025, **16** in 2020 ([factor](/cdr-researcher-census/method/#growth-factor) ×10.9)
-- **257** works in 2026 up to 28 Nov
-- **772** researchers publishing in 2025, **554** of them with their first work in the field
+## 174 works in 2025, 16 in 2020 {#works-per-year}
 
-## Works per year
-
-174 works appeared in 2025, against 16 in 2020. 2026 stands at 257 up to 28 Nov, 148 % of the whole of 2025.
+2026 stands at 257 up to 28 Nov, 148 % of the whole of 2025; the [factor](/cdr-researcher-census/method/#growth-factor) from 2020 to 2025 is ×10.9.
 
 {{< chart "pathways/ocean-cdr-works-per-year" >}}
 
 *Dashed outline: about 320 works expected for all of 2026 (300 to 340), scaled from how much of earlier years was visible on the same day. The same calculation missed 2025 by 4.4 % ([how the projection works](/cdr-researcher-census/method/#how-the-projection-works)).*
 
-## Researchers
+## 772 researchers published in 2025, 554 of them for the first time {#researchers}
 
-772 researchers published on ocean carbon removal in 2025; 554 of them had not published in the field before. In 2020 it was 50 researchers.
+In 2020 it was 50 researchers. The lighter part of each bar is who had not published on ocean carbon removal before.
 
 {{< chart "pathways/ocean-cdr-researchers-per-year" >}}
 
@@ -75,9 +71,6 @@ What the 781 works with an abstract are about, by variant of the method.
 | National Oceanic and Atmospheric Administration | 30 |
 | National Key Research and Development Program of China | 29 |
 
-## More
+## How this is counted {#more}
 
-- [Top researchers on ocean carbon removal](/data/researchers/ocean-cdr/): most active, most cited, Europe.
-- [All pathways compared](/cdr-researcher-census/pathways/)
-- [Method](/cdr-researcher-census/method/): what counts as a work on carbon removal and how the works are read.
-- [Data and API](/data/researchers/)
+A work counts when ocean carbon removal is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher); the full [method](/cdr-researcher-census/method/)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/). The numbers as files: [data and API](/data/researchers/).

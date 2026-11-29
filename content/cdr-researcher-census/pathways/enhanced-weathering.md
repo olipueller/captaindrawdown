@@ -1,26 +1,22 @@
 ---
 title: "Research on enhanced rock weathering"
-description: "692 scientific works on spreading rock on land to remove CO2 since 2010, by 2,142 researchers: growth per year, kind of work, evidence and funders."
+description: "How the research on spreading rock on land to remove CO2 grows: works and researchers per year, kind of work, evidence and funders."
 url: "/cdr-researcher-census/pathways/enhanced-weathering/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--enhanced-weathering" aria-hidden="true"></span>Enhanced weathering</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **692 scientific works** on spreading rock on land to remove CO2 published since 2010, written by **2,142 researchers**. 2,001 of them have a work since 2021: that is the number on the tab above and the base of the [top lists](/data/researchers/enhanced-weathering/). A work counts when enhanced rock weathering is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<ul class="cd-figs" aria-label="Researchers"><li><span><b>2,142</b> researchers with a work since 2010</span></li><li><a href="/data/researchers/enhanced-weathering/"><b>2,001</b> of them with a work since 2021, the base of the top lists</a></li></ul>
 
-- **148** works in 2025, **17** in 2020 ([factor](/cdr-researcher-census/method/#growth-factor) ×8.7)
-- **216** works in 2026 up to 28 Nov
-- **641** researchers publishing in 2025, **448** of them with their first work in the field
+## 148 works in 2025, 17 in 2020 {#works-per-year}
 
-## Works per year
-
-148 works appeared in 2025, against 17 in 2020. 2026 stands at 216 up to 28 Nov, 146 % of the whole of 2025.
+2026 stands at 216 up to 28 Nov, 146 % of the whole of 2025; the [factor](/cdr-researcher-census/method/#growth-factor) from 2020 to 2025 is ×8.7.
 
 {{< chart "pathways/enhanced-weathering-works-per-year" >}}
 
 *Dashed outline: about 270 works expected for all of 2026 (250 to 290), scaled from how much of earlier years was visible on the same day. The same calculation missed 2025 by 1.3 % ([how the projection works](/cdr-researcher-census/method/#how-the-projection-works)).*
 
-## Researchers
+## 641 researchers published in 2025, 448 of them for the first time {#researchers}
 
-641 researchers published on enhanced rock weathering in 2025; 448 of them had not published in the field before. In 2020 it was 72 researchers.
+In 2020 it was 72 researchers. The lighter part of each bar is who had not published on enhanced rock weathering before.
 
 {{< chart "pathways/enhanced-weathering-researchers-per-year" >}}
 
@@ -77,9 +73,6 @@ What the 571 works with an abstract are about, by variant of the method.
 | Fonds Wetenschappelijk Onderzoek | 24 |
 | Horizon 2020 Framework Programme | 23 |
 
-## More
+## How this is counted {#more}
 
-- [Top researchers on enhanced rock weathering](/data/researchers/enhanced-weathering/): most active, most cited, Europe.
-- [All pathways compared](/cdr-researcher-census/pathways/)
-- [Method](/cdr-researcher-census/method/): what counts as a work on carbon removal and how the works are read.
-- [Data and API](/data/researchers/)
+A work counts when enhanced rock weathering is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher); the full [method](/cdr-researcher-census/method/)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/). The numbers as files: [data and API](/data/researchers/).

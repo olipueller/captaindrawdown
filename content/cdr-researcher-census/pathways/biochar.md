@@ -1,26 +1,22 @@
 ---
 title: "Research on biochar carbon removal"
-description: "3,125 scientific works on biochar as a store of carbon since 2010, by 10,854 researchers: growth per year, kind of work, evidence and funders."
+description: "How the research on biochar as a store of carbon grows: works and researchers per year, kind of work, evidence and funders."
 url: "/cdr-researcher-census/pathways/biochar/"
 ---
 
-<span class="cd-pwchip"><span class="cd-pw cd-pw--biochar" aria-hidden="true"></span>Biochar</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **3,125 scientific works** on biochar as a store of carbon published since 2010, written by **10,854 researchers**. 8,485 of them have a work since 2021: that is the number on the tab above and the base of the [top lists](/data/researchers/biochar/). A work counts when biochar carbon removal is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).
+<ul class="cd-figs" aria-label="Researchers"><li><span><b>10,854</b> researchers with a work since 2010</span></li><li><a href="/data/researchers/biochar/"><b>8,485</b> of them with a work since 2021, the base of the top lists</a></li></ul>
 
-- **484** works in 2025, **131** in 2020 ([factor](/cdr-researcher-census/method/#growth-factor) ×3.7)
-- **629** works in 2026 up to 28 Nov
-- **2,399** researchers publishing in 2025, **1,913** of them with their first work in the field
+## 484 works in 2025, 131 in 2020 {#works-per-year}
 
-## Works per year
-
-484 works appeared in 2025, against 131 in 2020. 2026 stands at 629 up to 28 Nov, 130 % of the whole of 2025.
+2026 stands at 629 up to 28 Nov, 130 % of the whole of 2025; the [factor](/cdr-researcher-census/method/#growth-factor) from 2020 to 2025 is ×3.7.
 
 {{< chart "pathways/biochar-works-per-year" >}}
 
 *Dashed outline: about 770 works expected for all of 2026 (730 to 840), scaled from how much of earlier years was visible on the same day. The same calculation missed 2025 by 0.3 % ([how the projection works](/cdr-researcher-census/method/#how-the-projection-works)).*
 
-## Researchers
+## 2,399 researchers published in 2025, 1,913 of them for the first time {#researchers}
 
-2,399 researchers published on biochar carbon removal in 2025; 1,913 of them had not published in the field before. In 2020 it was 626 researchers.
+In 2020 it was 626 researchers. The lighter part of each bar is who had not published on biochar carbon removal before.
 
 {{< chart "pathways/biochar-researchers-per-year" >}}
 
@@ -73,9 +69,6 @@ What the 2,934 works with an abstract are about, by variant of the method.
 | National Institute of Food and Agriculture | 24 |
 | U.S. Department of Energy | 24 |
 
-## More
+## How this is counted {#more}
 
-- [Top researchers on biochar carbon removal](/data/researchers/biochar/): most active, most cited, Europe.
-- [All pathways compared](/cdr-researcher-census/pathways/)
-- [Method](/cdr-researcher-census/method/): what counts as a work on carbon removal and how the works are read.
-- [Data and API](/data/researchers/)
+A work counts when biochar carbon removal is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher); the full [method](/cdr-researcher-census/method/)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/). The numbers as files: [data and API](/data/researchers/).

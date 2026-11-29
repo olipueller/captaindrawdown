@@ -17,7 +17,15 @@
   <h1 class="post-title">{{ with .mark }}{{ . | safeHTML }}{{ end }}{{ $p.Title }}
     {{- if .rss }}{{ with $p.OutputFormats.Get "rss" }} <a class="cd-rss" href="{{ .RelPermalink }}" title="RSS" aria-label="RSS"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" height="20"><path d="M4 11a9 9 0 0 1 9 9" /><path d="M4 4a16 16 0 0 1 16 16" /><circle cx="5" cy="19" r="1" /></svg></a>{{ end }}{{ end }}
     {{- if $p.Draft }} <span class="entry-hint" title="Draft">draft</span>{{ end }}</h1>
-  {{- with $p.Description }}
+  {{- /* The sentence under the title: front matter `lead` when a page sets one, else its description. A
+         researcher profile carries a long description for search engines (name, institution, every rank);
+         under the title stand institution and country only, the ranks are in the table below. */}}
+  {{- $lead := $p.Params.lead | default $p.Description }}
+  {{- if and (eq $p.Params.layout "researcher") (not $p.Params.lead) }}
+    {{- $lead = strings.TrimPrefix (printf "%s, " $p.Title) (index (split $p.Description ". CDR Researcher Census") 0) }}
+    {{- if eq $lead $p.Title }}{{ $lead = "" }}{{ end }}
+  {{- end }}
+  {{- with $lead }}
   <p class="post-description cd-headlead">{{ . | markdownify }}</p>
   {{- end }}
   {{ partial "as-of.html" $p }}
