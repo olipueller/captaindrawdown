@@ -16,23 +16,29 @@ company_country: "Bolivia"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar work of the CarbonX unit counts as carbon removal here. Empacar's packaging, plastics recycling and other divisions do not.</p></div>
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-22</span> <span class="why">Rests on a public mention on 2026-07-22.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.empacar.com.bo/" target="_blank" rel="noopener">empacar.com.bo <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/empacarbolivia/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Bolivia</td></tr>
-  <tr><th>Website</th><td><a href="https://www.empacar.com.bo/" target="_blank" rel="noopener">https://www.empacar.com.bo/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/empacarbolivia/" target="_blank" rel="noopener">empacarbolivia</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-07-22)</small><br><small>Rests on a public mention on 2026-07-22. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Empacar S.A. is a packaging and recycling company founded in 1977 and based in Santa Cruz de la Sierra, Bolivia, that makes PET bottles, corrugated boxes, kraft bags and recycled plastic resins. In 2026 it launched a business unit called CarbonX, which is developing biochar production facilities, starting in Ascención de Guarayos, to turn sawmill and agricultural residues into biochar for carbon removal. The company expects its first credits to be issued under the Puro standard in 2027.
 
-![Empacar website](/screenshots/empacar.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/empacar.png" alt="Homepage of Empacar" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
@@ -47,6 +53,4 @@ Empacar S.A. is a packaging and recycling company founded in 1977 and based in S
 - **2026-04-19:** Website address added
 - **2026-04-19:** Added to the directory
 
----
-
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

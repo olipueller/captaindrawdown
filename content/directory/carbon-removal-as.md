@@ -15,24 +15,30 @@ aliases: ["/directory/carbon-removal-asnordic-dac-group/"]
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-02-10</span> <span class="why">Rests on a registry entry of 2026-02-10.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonremoval.no/" target="_blank" rel="noopener">carbonremoval.no <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbon-removal/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Project developer<br><small>Builds or operates DAC plants and hubs with capture technology licensed from others.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Project developer</td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
-  <tr><th>Website</th><td><a href="https://www.carbonremoval.no/" target="_blank" rel="noopener">https://www.carbonremoval.no/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-removal/" target="_blank" rel="noopener">carbon-removal</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-02-10)</small><br><small>Rests on a registry entry of 2026-02-10. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Related entries</th><td><a href="/directory/nordic-dac-group/">Nordic DAC Group</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Project developer.</strong> Builds or operates DAC plants and hubs with capture technology licensed from others.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Carbon Removal AS is a Norwegian company that develops direct air capture (DAC) plants in Norway, with the captured CO2 to be stored permanently in an offshore saline aquifer. Its first project, NorDAC Kollsnes in Øygarden, is at the site of the Northern Lights CO2 terminal, and the company signed a memorandum of understanding with Northern Lights in 2022. The plant is to use technology from its partner Phlair, which captures CO2 with a liquid solvent and releases it through electrochemical desorption, and the two companies agreed on project implementation cooperation in July 2025. The project received Enova support in 2024, and Yinson Production and ClimatePoint invested in the company in 2023.
 
-![Carbon Removal AS website](/screenshots/carbon-removal-as.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/carbon-removal-as.png" alt="Homepage of Carbon Removal AS" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
@@ -48,6 +54,4 @@ Carbon Removal AS is a Norwegian company that develops direct air capture (DAC) 
 - **2026-04-18:** Classified as DAC, supplier ([source](https://www.carbonremoval.no/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
----
-
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

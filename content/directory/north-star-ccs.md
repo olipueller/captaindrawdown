@@ -13,26 +13,36 @@ company_country: "Canada"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-29</span> <span class="why">Rests on a public mention on 2026-08-29.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonalpha.com/northstar" target="_blank" rel="noopener">carbonalpha.com/northstar <span aria-hidden="true">↗</span></a> <small>(website of the parent company)</small></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Biomass power and heat with CCS</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
-  <tr><th>Website</th><td><a href="https://www.carbonalpha.com/northstar" target="_blank" rel="noopener">https://www.carbonalpha.com/northstar</a> <small>(website of the parent company)</small></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-29)</small><br><small>Rests on a public mention on 2026-08-29. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Related entries</th><td><a href="/directory/svante/">Svante</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>a division of a larger company</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biomass power and heat with CCS.</strong> Burns biomass for power or heat, captures the CO2 and stores it underground.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 North Star is a bioenergy with carbon capture and storage (BECCS) project in Meadow Lake, Saskatchewan, developed by the Meadow Lake Tribal Council and Carbon Alpha, a Svante company. It is designed to capture biogenic CO2 from the existing MLTC Bioenergy Centre and inject it deep underground for permanent storage. The centre burns waste wood from the MLTC-owned NorSask Forest Products sawmill. According to its website, the project aims to generate 90,000 carbon removal credits, is listed on Puro.earth, and is Canada's first majority Indigenous-owned carbon removal project.
 
-![North Star CCS website](/screenshots/north-star-ccs.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/north-star-ccs.png" alt="Homepage of North Star CCS" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -45,11 +55,15 @@ North Star is a bioenergy with carbon capture and storage (BECCS) project in Mea
 - **2026-04-19:** Website address added
 - **2026-04-19:** Added to the directory ([source](https://www.gasworld.com/story/microsoft-signs-15-year-beccs-credit-deal-in-canada/2244832.article/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-08-29:** North Star CCS: A New Chapter for Carbon ([source](https://www.linkedin.com/company/carbon-alpha/#post-7d83a9f1a71e))
 - **2026-08-14:** North Star CCS: A New Chapter for Carbon Alpha: Joining Forces with Svante! We are thrilled to ... ([source](https://www.linkedin.com/company/carbon-alpha/#post-529edf72eeb8))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

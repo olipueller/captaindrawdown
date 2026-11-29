@@ -14,24 +14,30 @@ company_country: "Australia"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2028-03-31 (registry read 2026-11-16) and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.biocareprojects.com/" target="_blank" rel="noopener">biocareprojects.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/biocare-projects/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
-  <tr><th>Website</th><td><a href="https://www.biocareprojects.com/" target="_blank" rel="noopener">https://www.biocareprojects.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biocare-projects/" target="_blank" rel="noopener">biocare-projects</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2028-03-31 (registry read 2026-11-16) and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2028-03-31)</small></td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Biocare is an engineering-focused developer of biochar carbon removal projects with technical expertise and project delivery capability across Asia, Australia, North America and South America, designing large-scale biochar systems that transform locally available agricultural and forestry residues into biochar. The company provides end-to-end project development services, including engineering, design and technology, registry compliance, financing and sale of CDR credits. Its flagship engagement is the Kiland Kangaroo Island project converting bushfire-damaged timber into biochar, with additional initiatives in Vietnam's Mekong Delta, Peru, Argentina, and South Australia.
 
-![Biocare website](/screenshots/biocare.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/biocare.png" alt="Homepage of Biocare" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 ## Registry Activity
 
@@ -42,8 +48,10 @@ Projects that carbon-credit registries list under this company's name:
 
 <small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). Refreshed monthly.</small>
 
-
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -51,12 +59,16 @@ Projects that carbon-credit registries list under this company's name:
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://www.biocareprojects.com/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-09-06:** Biocare: I’m proud to share our new publication, Quantifying Inertinite Carbon in Biochar ... ([source](https://www.linkedin.com/company/biocare-projects/#post-50041fc3192d))
 - **2026-08-30:** Biocare: At Biocare , we are proud to be working on Project Carbonchip: a pioneering initiative in ... ([source](https://www.linkedin.com/company/biocare-projects/#post-1f5c7fc08580))
 - **2026-07-25:** Biocare: Advancing Climate Solutions in Argentina Biocare Projects, in partnership with GMF ... ([source](https://www.linkedin.com/company/biocare-projects/#post-214ddba4f507))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

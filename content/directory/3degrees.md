@@ -14,25 +14,31 @@ company_country: "United States"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-24</span> <span class="why">Rests on a public mention on 2026-10-24.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://3degreesinc.com/" target="_blank" rel="noopener">3degreesinc.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/3degrees/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar, Enhanced Weathering, Mineralization</td></tr>
-  <tr><th>Method</th><td>Marketplace and broker<br><small>Sells or brokers removal credits from several suppliers.</small></td></tr>
+  <tr><th>Method</th><td>Marketplace and broker</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://3degreesinc.com/" target="_blank" rel="noopener">https://3degreesinc.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/3degrees/" target="_blank" rel="noopener">3degrees</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-24)</small><br><small>Rests on a public mention on 2026-10-24. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
   <tr><th>Listed on registries</th><td>Climate Action Reserve</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Marketplace and broker.</strong> Sells or brokers removal credits from several suppliers.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 3Degrees is a US climate consultancy and environmental commodities firm that helps companies set climate targets, measure emissions and buy energy attribute certificates, carbon credits, renewable thermal certificates and clean fuel credits, with market access in more than 100 countries according to its website. It also advises on renewable natural gas and power purchase agreements and runs an online marketplace called 3Degrees Meridian. Carbon removal is one of its service lines, and in August 2026 PayPal announced it was expanding its net zero strategy with a 3Degrees carbon removal portfolio. Four projects linked to the company are listed with the Climate Action Reserve.
 
-![3Degrees website](/screenshots/3degrees.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/3degrees.png" alt="Homepage of 3Degrees" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 ## Registry Activity
 
@@ -43,8 +49,10 @@ Projects that carbon-credit registries list under this company's name:
 
 <small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). Refreshed monthly.</small>
 
-
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -55,6 +63,9 @@ Projects that carbon-credit registries list under this company's name:
 - **2026-04-18:** Classified as Enabling Tech ([source](https://3degreesinc.com/what-we-do/implement-your-strategy/carbon-credits/carbon-removal-suite/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-08-19:** 3Degrees: Tackling hard-to-abate upstream emissions requires a new approach to value chain ... ([source](https://www.linkedin.com/company/3degrees/#post-532adc5273d7))
@@ -63,6 +74,7 @@ Projects that carbon-credit registries list under this company's name:
 - **2026-07-29:** 3Degrees: We're pleased to announce a new partnership with 3Degrees to provide biomethane to ... ([source](https://www.linkedin.com/company/3degrees/#post-e2cbdc51d0c7))
 - **2026-06-25:** The biochar ecosystem (infographic) / Insights / 3Degrees ([source](https://3degreesinc.com/insights/biochar-ecosystem/))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

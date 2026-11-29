@@ -13,25 +13,35 @@ company_country: "United Kingdom"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-27</span> <span class="why">Rests on a post dated 2026-11-27 on its website and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonunboundeurope.com/" target="_blank" rel="noopener">carbonunboundeurope.com <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Research and field building</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Website</th><td><a href="https://www.carbonunboundeurope.com/" target="_blank" rel="noopener">https://www.carbonunboundeurope.com/</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-27)</small><br><small>Rests on a post dated 2026-11-27 on its website and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Research and field building.</strong> Non-profits, alliances and research organisations that build the field.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Carbon Unbound is a CDR-focused events organization that runs the Carbon Unbound Europe and Carbon Unbound USA summits, bringing together business leaders, investors, buyers and policymakers in the carbon removal industry. They also run Buyers' Workshop series and industry showcases. Their main business is convening the CDR ecosystem, not removing carbon themselves.
 
-![Carbon Unbound website](/screenshots/carbon-unbound.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/carbon-unbound.png" alt="Homepage of Carbon Unbound" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -43,6 +53,9 @@ Carbon Unbound is a CDR-focused events organization that runs the Carbon Unbound
 - **2026-04-19:** Website address added
 - **2026-04-19:** Added to the directory
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-10-19:** Pricing & Tickets // Carbon Unbound Europe 2026 ([source](https://www.carbonunbound.com/events/europe/pricing))
@@ -53,6 +66,7 @@ Carbon Unbound is a CDR-focused events organization that runs the Carbon Unbound
 
 <details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-05-16:</strong> The Carbon Business Council team heads to New York next week for Carbon Unbound East Coast. We ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7461079211177365504/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-15:</strong> The most important questions in carbon markets are on the agenda at Carbon Unbound East Coast next ... (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7460984850229972992/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-12:</strong> Isometric will be at Carbon Unbound East Coast. Here's where you can find the team. On ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7458506946460127232/" rel="noopener nofollow">source</a>)</li></ul></details>
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

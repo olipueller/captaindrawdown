@@ -16,27 +16,36 @@ company_country: "United States"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biogenic CO2 from Aemetis' biofuel operations that is injected into its planned Class VI wells in California would count as removal; its fuels, the CO2 sold for food, beverage and refrigeration uses, and any third-party fossil CO2 do not count.</p></div>
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-25</span> <span class="why">Rests on a public mention on 2026-11-25 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.aemetis.com" target="_blank" rel="noopener">aemetis.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/aemetis/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Fermentation CO2 with storage<br><small>Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Fermentation CO2 with storage</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://www.aemetis.com" target="_blank" rel="noopener">https://www.aemetis.com</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aemetis/" target="_blank" rel="noopener">aemetis</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-25)</small><br><small>Rests on a public mention on 2026-11-25 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Fermentation CO2 with storage.</strong> Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Aemetis (NASDAQ: AMTX) is a Cupertino, California-based renewable natural gas, ethanol, and biofuels company operating a 65-million-gallon-per-year ethanol facility near Modesto and a dairy biogas digester network. Its Aemetis Carbon Capture subsidiary is permitting CCS injection wells at a 24-acre Riverbank site to sequester CO2 from its biofuels operations and third-party industrial sources, having received the first CO2 sequestration characterization well permit issued by California in 2023.
 
-![Aemetis website](/screenshots/aemetis.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/aemetis.png" alt="Homepage of Aemetis" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -45,12 +54,16 @@ Aemetis (NASDAQ: AMTX) is a Cupertino, California-based renewable natural gas, e
 - **2026-04-18:** Classified as BECCS, division of a larger company ([source](https://www.aemetis.com/products/carbon-capture/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-11-25:** Aemetis: Aemetis Biogas Receives CARB Approval for Six Dairy RNG Pathways. https://lnkd.in/gp9Hqsaz ... ([source](https://www.linkedin.com/company/aemetis/#post-7032f746c967))
 - **2026-09-19:** Aemetis: This week, we’re installing six 3,500-horsepower turbofans for the mechanical vapor ... ([source](https://www.linkedin.com/company/aemetis/#post-0032a81c842a))
 - **2026-08-13:** Aemetis: Progress on our mechanical vapor recompression system at the Keyes, California, ethanol ... ([source](https://www.linkedin.com/company/aemetis/#post-599f11e96d6a))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

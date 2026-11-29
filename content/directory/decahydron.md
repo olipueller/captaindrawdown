@@ -16,27 +16,36 @@ company_country: "Ireland"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the mineralisation of biogenic or air-captured CO2 would count as removal. The storage of fossil and process CO2 from cement plants and other emitters, such as the PITHOS pilot with Holcim's HERACLES plant, does not count, and neither does natural hydrogen production, the company's other main product.</p></div>
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-08</span> <span class="why">Rests on a public mention on 2026-08-08.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.decahydron.com/" target="_blank" rel="noopener">decahydron.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/decahydron/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>CO2 transport and storage<br><small>Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>CO2 transport and storage</td></tr>
   <tr><th>Country</th><td>Ireland</td></tr>
-  <tr><th>Website</th><td><a href="https://www.decahydron.com/" target="_blank" rel="noopener">https://www.decahydron.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/decahydron/" target="_blank" rel="noopener">decahydron</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-08)</small><br><small>Rests on a public mention on 2026-08-08. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>CO2 transport and storage.</strong> Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Decahydron is an Irish startup developing an integrated natural hydrogen extraction and CO2 mineralization process in ultramafic rock formations, primarily in the UAE (Ras Al Khaimah, Sharjah) and wider MENA. Natural hydrogen production is its principal commercial product, with CO2 mineralization coupled as a climate co-benefit of the same well operations. Backed by a November 2025 strategic investment from Weatherford and collaborating with SNOC, Siemens Energy, and RAK Petroleum Authority.
 
-![Decahydron website](/screenshots/decahydron.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/decahydron.png" alt="Homepage of Decahydron" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -49,6 +58,9 @@ Decahydron is an Irish startup developing an integrated natural hydrogen extract
 - **2026-04-19:** Website address added
 - **2026-04-19:** Added to the directory
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-08-08:** Decahydron: Natural Hydrogen in Ophiolitic Settings Four publications this week converge on a ... ([source](https://www.linkedin.com/company/decahydron/#post-c3ecbafa9c5b))
@@ -56,6 +68,7 @@ Decahydron is an Irish startup developing an integrated natural hydrogen extract
 - **2026-08-08:** Decahydron: This Week in Natural Hydrogen Research (W10) For the first time, scientists have ... ([source](https://www.linkedin.com/company/decahydron/#post-b7236fd3dd4c))
 - **2026-08-08:** Decahydron: This Week in Natural Hydrogen Research (W14) Two modelling papers this week, both ... ([source](https://www.linkedin.com/company/decahydron/#post-903d407d3d6c))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

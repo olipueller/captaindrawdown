@@ -14,23 +14,29 @@ company_country: "United Kingdom"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-01-06</span> <span class="why">Rests on a dated post on its website of 2026-01-06.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.carbongold.com/" target="_blank" rel="noopener">carbongold.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbon-gold-ltd/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Biochar products<br><small>Blends, packages or trades biochar made by others (soil blends, feed, filters) and sells no removal itself.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Biochar products</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Website</th><td><a href="https://www.carbongold.com/" target="_blank" rel="noopener">https://www.carbongold.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-gold-ltd/" target="_blank" rel="noopener">carbon-gold-ltd</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-01-06)</small><br><small>Rests on a dated post on its website of 2026-01-06. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Biochar products.</strong> Blends, packages or trades biochar made by others (soil blends, feed, filters) and sells no removal itself.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Carbon Gold is a UK-based biochar supplier founded in 2007 and headquartered in Bristol, selling Soil Association-approved biochar-enriched composts, fertilisers and tree-care products to commercial growers, landscapers and (via a 2024 Westland Horticulture partnership) home gardeners. The company is B-Corp certified, holds a Royal Warrant, and positions biochar as a negative-emissions soil amendment.
 
-![Carbon Gold website](/screenshots/carbon-gold.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/carbon-gold.png" alt="Homepage of Carbon Gold" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
@@ -44,6 +50,4 @@ Carbon Gold is a UK-based biochar supplier founded in 2007 and headquartered in 
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://www.carbongold.com/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
----
-
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

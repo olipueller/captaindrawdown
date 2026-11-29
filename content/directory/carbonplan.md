@@ -14,27 +14,36 @@ company_country: "United States"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-25</span> <span class="why">Rests on a public mention on 2026-10-25 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://carbonplan.org/" target="_blank" rel="noopener">carbonplan.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbonplan/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Research and field building</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://carbonplan.org/" target="_blank" rel="noopener">https://carbonplan.org/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonplan/" target="_blank" rel="noopener">carbonplan</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-25)</small><br><small>Rests on a public mention on 2026-10-25 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Research and field building.</strong> Non-profits, alliances and research organisations that build the field.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 CarbonPlan is a U.S. nonprofit (California public benefit corporation) that produces open data, analyses, and tools evaluating the scientific integrity of carbon removal and carbon offset programs. It does not remove CO2 itself but is a core part of the CDR ecosystem through its transparency research, MRV commentary, and offsets database work.
 
-![CarbonPlan website](/screenshots/carbonplan.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/carbonplan.png" alt="Homepage of CarbonPlan" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -46,6 +55,9 @@ CarbonPlan is a U.S. nonprofit (California public benefit corporation) that prod
 - **2026-04-19:** Website address added
 - **2026-04-19:** Added to the directory
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-10-25:** @tykukla.bsky.social is a geochemist who’s a Research Scientist at @carbonplan.org. His work ... ([source](https://bsky.app/profile/davidho.bsky.social/post/3myqbmawm4s2r))
@@ -56,6 +68,7 @@ CarbonPlan is a U.S. nonprofit (California public benefit corporation) that prod
 
 <details class="cd-older-news"><summary>Older news (5)</summary><ul><li><strong>2026-07-29:</strong> Research Associate at CarbonPlan - $115K+ - Climate Jobs (<a href="https://climate.jobs/company/carbonplan/research-associate" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-28:</strong> Research Associate at CarbonPlan - United States Remote (<a href="https://www.remoterocketship.com/company/carbonplan/jobs/research-associate-united-states-remote/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-23:</strong> CarbonPlan: OffsetsDB just got bigger. Today, we added two new offset registries, Isometric and ... (<a href="https://www.linkedin.com/company/carbonplan/#post-733584e38031" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-23:</strong> CarbonPlan: In enhanced weathering models, the surface area of the crushed rock is a primary ... (<a href="https://www.linkedin.com/company/carbonplan/#post-0124b9c8c5ed" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-28:</strong> Job: Executive Director at CarbonPlan - Jobs - Pangeo (<a href="https://discourse.pangeo.io/t/job-executive-director-at-carbonplan/5572" rel="noopener nofollow">source</a>)</li></ul></details>
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

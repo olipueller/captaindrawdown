@@ -13,22 +13,29 @@ company_country: "Singapore"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-20</span> <span class="why">Rests on a public mention on 2026-11-20 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://alcomcm.com" target="_blank" rel="noopener">alcomcm.com <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
-  <tr><th>Website</th><td><a href="https://alcomcm.com" target="_blank" rel="noopener">https://alcomcm.com</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-20)</small><br><small>Rests on a public mention on 2026-11-20 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2027-06-09)</small></td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Alcom Carbon Markets (ACM) is a Singapore-based climate-tech project developer that operates rice-husk gasifier/biochar facilities in the Philippines, including the NuevaChar plant which is Puro.earth-certified. It is the carbon project development arm of Alcom Pte Ltd (an energy/biofuels trader) and produces biochar CDR credits plus biofuel-based reduction credits under a Gold Standard methodology.
 
-![Alcom Carbon Markets website](/screenshots/alcom-carbon-markets.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/alcom-carbon-markets.png" alt="Homepage of Alcom Carbon Markets" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 ## Registry Activity
 
@@ -39,11 +46,10 @@ Projects that carbon-credit registries list under this company's name:
 
 <small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). Refreshed monthly.</small>
 
-## Registry Memberships
-
-- Puro.earth
-
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -56,12 +62,16 @@ Projects that carbon-credit registries list under this company's name:
 - **2026-04-19:** Classified as Biochar, supplier ([source](https://www.alcomsg.com/carbon-removal))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-11-20:** Alcom Carbon Markets: Fertilizers support the hands that feed the world. The next step is making ... ([source](https://www.linkedin.com/company/alcom-pte-ltd/#post-0aa69f489b73))
 - **2026-10-12:** Alcom Carbon Markets: On 3 October 2026, Alcom inaugurated VitaNim, the Philippines' first ... ([source](https://www.linkedin.com/company/alcom-pte-ltd/#post-f12cc4be3039))
 - **2026-09-06:** Alcom Carbon Markets: 1,100+ tonnes of CO2 permanently removed. Every tonne started as rice husk. ... ([source](https://www.linkedin.com/company/alcom-pte-ltd/#post-60a3eb69c3a4))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

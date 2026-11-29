@@ -14,27 +14,36 @@ company_country: "Colombia"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-31</span> <span class="why">Rests on a public mention on 2026-10-31.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://biodiversal.com/" target="_blank" rel="noopener">biodiversal.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/biodiversal/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Smallholder kiln projects<br><small>Organises many small kilns with farmers or communities and aggregates their credits.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Smallholder kiln projects</td></tr>
   <tr><th>Country</th><td>Colombia</td></tr>
-  <tr><th>Website</th><td><a href="https://biodiversal.com/" target="_blank" rel="noopener">https://biodiversal.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/biodiversal/" target="_blank" rel="noopener">biodiversal</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-31)</small><br><small>Rests on a public mention on 2026-10-31. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Smallholder kiln projects.</strong> Organises many small kilns with farmers or communities and aggregates their credits.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Biodiversal is a Colombian regenerative agriculture company founded in 2018 that sells biostimulants and plant-nutrition products and provides technical assistance to smallholder coffee farmers. Since 2024 it has co-coordinated the Coffee Biochar Project with Planboo and Circular Agro, training farmers to pyrolyze coffee pruning residues into biochar and generating durable carbon removal credits endorsed by Carbon Standards International.
 
-![Biodiversal website](/screenshots/biodiversal.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/biodiversal.png" alt="Homepage of Biodiversal" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -45,10 +54,14 @@ Biodiversal is a Colombian regenerative agriculture company founded in 2018 that
 - **2026-04-19:** Website address added
 - **2026-04-19:** Added to the directory
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-10-31:** Biodiversal: 2026 Q1: 6 clusters. 560 families. 72 production sites. From Pitalito (Huila) to ... ([source](https://www.linkedin.com/company/biodiversal/#post-a2497b8e5fe9))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

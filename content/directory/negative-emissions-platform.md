@@ -14,27 +14,36 @@ company_country: "Belgium"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-25</span> <span class="why">Rests on a public mention on 2026-11-25.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.negative-emissions.org" target="_blank" rel="noopener">negative-emissions.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/negative-emissions-platform/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Research and field building</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
-  <tr><th>Website</th><td><a href="https://www.negative-emissions.org" target="_blank" rel="noopener">https://www.negative-emissions.org</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/negative-emissions-platform/" target="_blank" rel="noopener">negative-emissions-platform</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-25)</small><br><small>Rests on a public mention on 2026-11-25. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Research and field building.</strong> Non-profits, alliances and research organisations that build the field.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 The Negative Emissions Platform (NEP) is a Brussels-based non-profit membership association (ASBL) representing the carbon dioxide removal industry before EU institutions. It does not remove CO2 itself; it engages in policy advocacy, publishes position papers, convenes the Negative Emissions Summit, and initiated the CDR30 Pavilion at COP30. Its sole purpose is to support the CDR ecosystem.
 
-![Negative Emissions Platform website](/screenshots/negative-emissions-platform.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/negative-emissions-platform.png" alt="Homepage of Negative Emissions Platform" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -42,6 +51,9 @@ The Negative Emissions Platform (NEP) is a Brussels-based non-profit membership 
 - **2026-11-28:** Method set to Research and field building ([source](https://www.negative-emissions.org))
 - **2026-04-18:** Classified as Enabling Tech, enabling company ([source](https://www.negative-emissions.org/))
 - **2026-04-18:** Added to the directory ([source](https://www.negative-emissions.org/updates/the-italian-carbon-removal-network-is-live))
+
+</div>
+<div>
 
 ### News that name the company
 
@@ -53,6 +65,7 @@ The Negative Emissions Platform (NEP) is a Brussels-based non-profit membership 
 
 <details class="cd-older-news"><summary>Older news (20)</summary><ul><li><strong>2026-11-05:</strong> Heading to COP31? Swipe for a preview of what’s on at the Think Negative - Carbon Dioxide Removal ... (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7523761524612624384/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-01:</strong> Negative Emissions Platform: You may have heard the good news coming from Sweden! Our member Sysav ... (<a href="https://www.linkedin.com/company/negative-emissions-platform/#post-520a3d63b1e2" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-12:</strong> Terradot joins the Negative Emissions Platform (<a href="https://www.negative-emissions.org/updates/terradot-joins-the-negative-emissions-platform" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-08:</strong> Europe’s emissions cap is shrinking, Negative Emissions Platform (<a href="https://www.negative-emissions.org/europes-emissions-cap-is-shrinking" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-02:</strong> We’re hiring: Secretary-General of the Negative Emissions Platform (<a href="https://www.negative-emissions.org/updates/were-hiring-new-secretary-general-of-the-negative-emissions-platform" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-25:</strong> Negative Emissions Platform: As MEP Peter Liese publishes his draft report on the EU ETS, the ... (<a href="https://www.linkedin.com/company/negative-emissions-platform/#post-312a139b4ed5" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-23:</strong> Financing the Price Gap: Making 250 Mean 250 in the EU ETS | Negative Emissions Platform (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7508097369582948353/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-16:</strong> Exomad Green joins the Negative Emissions Platform | Negative Emissions Platform (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7505949087230218241/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-16:</strong> Exomad Green joins the Negative Emissions Platform (<a href="https://www.negative-emissions.org/updates/exomad-green-joins-the-negative-emissions-platform" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-09:</strong> Sysav joins the Negative Emissions Platform (<a href="https://www.negative-emissions.org/updates/sysav-joins-the-negative-emissions-platform" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-09:</strong> The Negative Emissions Platform has published a new position paper on integrating permanent carbon ... (<a href="https://www.negative-emissions.org/updates/the-negative-emissions-platform-has-published-a-new-position-paper-on-integrating-permanent-carbon-removals-into-the-eu-ets" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-07:</strong> Pre-2031 CDR delivery timeline | Negative Emissions Platform (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7502683295449628673/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-02:</strong> BlueLayer joins the Negative Emissions Platform (<a href="https://www.negative-emissions.org/updates/bluelayer-joins-the-negative-emissions-platform" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-29:</strong> CDR Momentum, Edition III, August | Negative Emissions Platform (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7498298438246273024/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-22:</strong> CDR Supply Showcases, nasdaq, Stockholm | Negative Emissions Platform (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7496548530556366848/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-20:</strong> Negative Emissions Platform: Permanent carbon removal is becoming part of how European cities plan ... (<a href="https://www.linkedin.com/company/negative-emissions-platform/#post-bfef587c91d5" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-14:</strong> What will shape Europe's carbon removal market? | Negative Emissions Platform (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7493671284963328000/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-13:</strong> Negative Emissions Platform: It’s official: carbon removal is returning to the Blue Zone at COP. ... (<a href="https://www.linkedin.com/company/negative-emissions-platform/#post-fee5837e7e65" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-30:</strong> Negative Emissions Platform: CDR Momentum, Edition 2 This month brought important milestones ... (<a href="https://www.linkedin.com/company/negative-emissions-platform/#post-76f853a73091" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-30:</strong> CDR Momentum Series, Edition II | Negative Emissions Platform (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7488154993414291456/" rel="noopener nofollow">source</a>)</li></ul></details>
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

@@ -14,27 +14,36 @@ company_country: "United States"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-21</span> <span class="why">Rests on a public mention on 2026-11-21 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://biochar-international.org/" target="_blank" rel="noopener">biochar-international.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/international-biochar-initiative/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Services and field building</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://biochar-international.org/" target="_blank" rel="noopener">https://biochar-international.org/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/international-biochar-initiative/" target="_blank" rel="noopener">international-biochar-initiative</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-21)</small><br><small>Rests on a public mention on 2026-11-21 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Services and field building.</strong> Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 The International Biochar Initiative (IBI) is a U.S.-based 501(c)(3) nonprofit member organization founded in 2006 that serves as a global industry platform for the biochar sector. It develops standards, publishes market reports, runs educational programs, and advocates for biochar as a CDR technology, but does not physically produce biochar itself.
 
-![International Biochar Initiative website](/screenshots/international-biochar-initiative.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/international-biochar-initiative.png" alt="Homepage of International Biochar Initiative" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -43,6 +52,9 @@ The International Biochar Initiative (IBI) is a U.S.-based 501(c)(3) nonprofit m
 - **2026-04-19:** Classified as Biochar, enabling company ([source](https://biochar-international.org/))
 - **2026-04-19:** Website address added
 - **2026-04-19:** Added to the directory
+
+</div>
+<div>
 
 ### News that name the company
 
@@ -54,6 +66,7 @@ The International Biochar Initiative (IBI) is a U.S.-based 501(c)(3) nonprofit m
 
 <details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-07-14:</strong> We're joining the International Biochar Initiative on 21 July for a webinar built for ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7482690374163996672/" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-27:</strong> Introducing the Biochar Operator Course - International Biochar Initiative (<a href="https://biochar-international.org/event/introducing-the-biochar-operator-course/" rel="noopener nofollow">source</a>)</li></ul></details>
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

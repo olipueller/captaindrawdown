@@ -14,27 +14,36 @@ company_country: "Norway"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-30</span> <span class="why">Rests on a public mention on 2026-08-30.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.accend.earth/" target="_blank" rel="noopener">accend.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/accend-conusulting/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Services and field building</td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
-  <tr><th>Website</th><td><a href="https://www.accend.earth/" target="_blank" rel="noopener">https://www.accend.earth/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/accend-conusulting/" target="_blank" rel="noopener">accend-conusulting</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-08-30)</small><br><small>Rests on a public mention on 2026-08-30. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Services and field building.</strong> Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Accend advises companies with carbon-negative products on the CORC markets and offers a full-service process including pre-qualification, registration, life cycle analysis, account management, certificate marketing, sales and settlement. They work with leading standards, including as a Puro.earth-accredited partner and C-sink trader, to bring projects to certification and market. They do not operate pyrolysis plants themselves but support biochar and timber producers across Europe and North America.
 
-![Accend website](/screenshots/accend.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/accend.png" alt="Homepage of Accend" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -47,10 +56,14 @@ Accend advises companies with carbon-negative products on the CORC markets and o
 - **2026-04-18:** Classified as Biochar, enabling company ([source](https://puro.earth/blog/partners/accend))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-08-30:** Accend AS: Proud to have supported Brodie Biomass along this journey, from early feasibility ... ([source](https://www.linkedin.com/company/accend-conusulting/#post-2b823706ecf9))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

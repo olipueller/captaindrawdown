@@ -14,24 +14,30 @@ company_country: "Germany"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://carbonauten.com/en/" target="_blank" rel="noopener">carbonauten.com/en <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbonauten-polymers/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
-  <tr><th>Website</th><td><a href="https://carbonauten.com/en/" target="_blank" rel="noopener">https://carbonauten.com/en/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonauten-polymers/" target="_blank" rel="noopener">carbonauten-polymers</a></td></tr>
-  <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Related entries</th><td><a href="/directory/climatecarbon/">ClimateCarbon</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Carbonauten is a German company headquartered in Giengen an der Brenz that turns woody biomass residues into biochar through slow pyrolysis in its own directly heated batch retort process. Its first plant, the "minus CO2 factory 001" in Eberswalde near Berlin, serves as a production and research site. On its website the company reports that construction of a second plant began in Chibi, China, in November 2023. The biochar is processed into what it calls NET Materials for plastics, construction and agriculture, and it reports injection molding seat shells and armrests for ICE trains from plastic with 33% biochar content in 2024.
 
-![Carbonauten website](/screenshots/carbonauten.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/carbonauten.png" alt="Homepage of Carbonauten" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
@@ -44,6 +50,4 @@ Carbonauten is a German company headquartered in Giengen an der Brenz that turns
 - **2026-04-19:** Classified as Biochar, supplier ([source](https://ndion.de/en/carbonauten-biochar/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
----
-
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

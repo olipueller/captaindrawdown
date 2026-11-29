@@ -17,27 +17,36 @@ aliases: ["/directory/ecofix-kenya/"]
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar made from nut-processing residues counts as durable carbon removal. The oil, animal feed, fertilizer and biostimulant products are not removal.</p></div>
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-27</span> <span class="why">Rests on a public mention on 2026-11-27.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.efk.co.ke/" target="_blank" rel="noopener">efk.co.ke <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/ecofix-kenya/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Kenya</td></tr>
-  <tr><th>Website</th><td><a href="https://www.efk.co.ke/" target="_blank" rel="noopener">https://www.efk.co.ke/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ecofix-kenya/" target="_blank" rel="noopener">ecofix-kenya</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-27)</small><br><small>Rests on a public mention on 2026-11-27. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 EcoFix Kenya (EcoFix(K), formerly Ecofuels Kenya) is a social enterprise based in Nanyuki, Kenya, that sources Croton megalocarpus nuts from local farmer groups. It processes them into Megalo Oil, animal feed, organic fertilizer and a foliar biostimulant. Together with Terraton, it turns residues from nut processing into biochar at a facility on its site. Terraton reports that the facility produced its first batches of biochar in mid-2026, and Offstream reported its first carbon removal in November 2026.
 
-![EcoFix Kenya website](/screenshots/ecofix.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/ecofix.png" alt="Homepage of EcoFix Kenya" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -48,6 +57,9 @@ EcoFix Kenya (EcoFix(K), formerly Ecofuels Kenya) is a social enterprise based i
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/ecofix-kenya-biochar-176))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-11-27:** Offstream: Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal ... ([source](https://www.linkedin.com/company/useoffstream/#post-b19f0a7b7d90))
@@ -56,6 +68,7 @@ EcoFix Kenya (EcoFix(K), formerly Ecofuels Kenya) is a social enterprise based i
 - **2026-07-27:** Sanbra Foods: A quick look at the EcoFix Kenya Ltd (EFK) biochar facility as commissioning is ... ([source](https://www.linkedin.com/company/sanbrafoods/#post-f788c2bc9d89))
 - **2026-07-24:** Terraton Industrial Inc.: Another milestone at the EcoFix Kenya Ltd (EFK) facility: the site visit ... ([source](https://www.linkedin.com/company/terraton/#post-1376ddde6a5d))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

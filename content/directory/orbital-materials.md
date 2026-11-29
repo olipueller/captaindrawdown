@@ -13,21 +13,28 @@ company_country: "United Kingdom"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2025-12-02</span> <span class="why">Rests on a registry entry of 2025-12-02.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.orbitalmaterials.com" target="_blank" rel="noopener">orbitalmaterials.com <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Solid sorbent</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Website</th><td><a href="https://www.orbitalmaterials.com" target="_blank" rel="noopener">https://www.orbitalmaterials.com</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2025-12-02)</small><br><small>Rests on a registry entry of 2025-12-02. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Solid sorbent.</strong> Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Orbital Materials is an AI-for-materials company founded in late 2022, headquartered in London with an R&D lab in Princeton, NJ. Its flagship commercial product is a data-center-integrated direct air capture (DAC) system using an AI-designed sorbent that operates on server waste heat. The company has active pilot partnerships with AWS (announced Dec 2024) and UK cloud provider Civo (April 2025) to deploy its carbon removal technology at partner data centers by end of 2025.
 
-![Orbital Materials website](/screenshots/orbital-materials.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/orbital-materials.png" alt="Homepage of Orbital Materials" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
@@ -42,6 +49,4 @@ Orbital Materials is an AI-for-materials company founded in late 2022, headquart
 - **2026-04-18:** Classified as DAC ([source](https://www.crunchbase.com/organization/orbital-materials))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
----
-
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

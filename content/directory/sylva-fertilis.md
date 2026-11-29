@@ -14,23 +14,29 @@ company_country: "France"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-18</span> <span class="why">Rests on a public mention on 2026-11-18.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://terrafertilis.com/" target="_blank" rel="noopener">terrafertilis.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/terra-fertilis/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>France</td></tr>
-  <tr><th>Website</th><td><a href="https://terrafertilis.com/" target="_blank" rel="noopener">https://terrafertilis.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/terra-fertilis/" target="_blank" rel="noopener">terra-fertilis</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-18)</small><br><small>Rests on a public mention on 2026-11-18. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Sylva Fertilis is a French biochar producer based in Argentan, Normandy, operating as part of the SLB Group forestry consortium. The company produces biochar via slow pyrolysis of sustainably-sourced French wood pellets and sells it as a soil amendment under the Terra Fertilis brand to agriculture, viticulture, municipalities, forestry, and golf courses. They are Puro.earth certified and in 2024 consolidated Group biochar activities into Sylva Fertilis International.
 
-![Sylva Fertilis website](/screenshots/sylva-fertilis.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/sylva-fertilis.png" alt="Homepage of Sylva Fertilis" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 ## Registry Memberships
@@ -38,6 +44,9 @@ Sylva Fertilis is a French biochar producer based in Argentan, Normandy, operati
 - Puro.earth
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -48,11 +57,15 @@ Sylva Fertilis is a French biochar producer based in Argentan, Normandy, operati
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://terrafertilis.com/qui-sommes-nous/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-11-18:** Sylva Fertilis: ’ADEME vient de publier son avis d’experts sur les biochars. Voici ce qu’il faut en ... ([source](https://www.linkedin.com/company/terra-fertilis/#post-7995b128d3e6))
 - **2026-08-13:** Sylva Fertilis, Argentan, FR - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/sylva-fertilis-argentan-fr/))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

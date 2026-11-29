@@ -15,28 +15,37 @@ aliases: ["/directory/carbon-direct/"]
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 3 open roles on the cdrjobs board on 2026-11-28 and 3 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://relae.co" target="_blank" rel="noopener">relae.co <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbon-direct/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Advisory and project development</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://relae.co" target="_blank" rel="noopener">https://relae.co</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbon-direct/" target="_blank" rel="noopener">carbon-direct</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 3 open roles on the cdrjobs board on 2026-11-28 and 3 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Advisory and project development.</strong> Advises buyers or suppliers, or develops projects across several pathways.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Relae, known as Carbon Direct until September 2026, is a US advisory firm founded in 2020 that helps companies buy and assess carbon credits, including carbon dioxide removal. It reviews CDR projects for buyers, sells access to these reviews through its Diligence Collection, and also advises on clean power, energy strategy and nature risk. With Microsoft it publishes criteria for high-quality carbon dioxide removal, whose sixth edition in September 2026 added a delivery risk framework. It does not remove carbon itself.
 
-![Relae website](/screenshots/relae.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/relae.png" alt="Homepage of Relae" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -46,6 +55,9 @@ Relae, known as Carbon Direct until September 2026, is a US advisory firm founde
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Enabling Tech, enabling company ([source](https://www.carbon-direct.com/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+</div>
+<div>
 
 ### News that name the company
 
@@ -57,6 +69,7 @@ Relae, known as Carbon Direct until September 2026, is a US advisory firm founde
 
 <details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-08-26:</strong> Carbon Direct: Carbon Direct is proud that our scientist Katherine Vaz Gomes contributed to ... (<a href="https://www.linkedin.com/company/carbon-direct/#post-a37a2b531353" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-21:</strong> Carbon Direct: We’re excited to announce our first agroforestry deal: carbon removal offtakes with ... (<a href="https://www.linkedin.com/company/carbon-direct/#post-a35d064c1843" rel="noopener nofollow">source</a>)</li></ul></details>
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

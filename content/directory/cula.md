@@ -14,29 +14,38 @@ company_country: "Germany"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 4 open roles on the cdrjobs board on 2026-11-28 and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.cula.tech/" target="_blank" rel="noopener">cula.tech <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/cula-technologies/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
+  <tr><th>Method</th><td>Measurement and verification</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
-  <tr><th>Website</th><td><a href="https://www.cula.tech/" target="_blank" rel="noopener">https://www.cula.tech/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cula-technologies/" target="_blank" rel="noopener">cula-technologies</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 4 open roles on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>4 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Measurement and verification.</strong> Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Cula Technologies is a digital MRV (Monitoring, Reporting and Verification) software provider for carbon removal projects, founded in 2023 by Hasso-Plattner-Institut and HHL Leipzig alumni. The platform integrates machine, IoT, and sensor data from CDR producers—primarily biochar, with BECCS and DAC support—and automates credit issuance into registries such as Puro.earth and Carbon Standards International. Cula itself does not remove CO2 but provides the digital infrastructure that enables verification of removals.
 
-![Cula website](/screenshots/cula.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/cula.png" alt="Homepage of Cula" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -44,6 +53,9 @@ Cula Technologies is a digital MRV (Monitoring, Reporting and Verification) soft
 - **2026-11-28:** Method set to Measurement and verification ([source](https://www.cula.tech/))
 - **2026-04-18:** Classified as Enabling Tech, enabling company ([source](https://www.cula.tech/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+</div>
+<div>
 
 ### News that name the company
 
@@ -55,6 +67,7 @@ Cula Technologies is a digital MRV (Monitoring, Reporting and Verification) soft
 
 <details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-07-31:</strong> Cula: First credits issued! Isometric has certified 2,821 carbon removal certificates for Biochar ... (<a href="https://www.linkedin.com/company/cula-technologies/#post-3fc5e9092baa" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-12:</strong> We're happy to announce that Cula Technologies is a Carbon Removal Leader partner at the ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7457750344320684033/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-05:</strong> Inkoh, Puro.earth, Cula, and First Climate Demonstrate Scalable Carbon Removal at Climate Week ... (<a href="https://biochartoday.com/news/inkoh-puro-earth-cula-and-first-climate-demonstrate-scalable-carbon-removal-at-climate-week-zurich/" rel="noopener nofollow">source</a>)</li></ul></details>
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

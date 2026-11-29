@@ -14,32 +14,44 @@ company_country: "United States"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-26</span> <span class="why">Rests on a public mention on 2026-11-26 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://verra.org" target="_blank" rel="noopener">verra.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/verrastandards/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Registry and standard</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://verra.org" target="_blank" rel="noopener">https://verra.org</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/verrastandards/" target="_blank" rel="noopener">verrastandards</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-26)</small><br><small>Rests on a public mention on 2026-11-26 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Registry and standard.</strong> Issues credits or writes the rules they are issued under.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Verra is a nonprofit based in Washington, DC, that runs the Verified Carbon Standard (VCS) Program, a voluntary greenhouse gas crediting program, and the Verra Registry, where approved projects are issued Verified Carbon Units. It writes and approves methodologies, including VM0049 for carbon capture and storage, and projects go through validation and verification on its online Project Hub. In November 2026 a Texas carbon capture project received its first credits under a new Verra standard. Verra also runs standards for jurisdictional REDD+, Scope 3 interventions, community and biodiversity benefits, sustainable development impacts and plastic waste reduction.
 
-![Verra website](/screenshots/verra.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/verra.png" alt="Homepage of Verra" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
 
+<div class="cd-two">
+<div>
+
 ### The entry
 
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
 - **2026-11-28:** Method set to Registry and standard ([source](https://verra.org))
+
+</div>
+<div>
 
 ### News that name the company
 
@@ -51,6 +63,7 @@ Verra is a nonprofit based in Washington, DC, that runs the Verified Carbon Stan
 
 <details class="cd-older-news"><summary>Older news (20)</summary><ul><li><strong>2026-10-09:</strong> Seqana: Verra has launched its new Scope 3 Standard (S3S), and VM0042 is one of the first two ... (<a href="https://www.linkedin.com/company/cquest-ai/#post-8815aa43f62a" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-06:</strong> Verra Launches Scope 3 Standard Program: What Companies Can Do Now, and What Comes Next - Climate ... (<a href="https://www.mondaq.com/unitedstates/climate-change/1851252/verra-launches-scope-3-standard-program-what-companies-can-do-nowand-what-comes-next" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-30:</strong> Verra CCS Methodology Gets ICVCM Approval as Carbon Removal Market Grows • Carbon Credits (<a href="https://carboncredits.com/verra-ccs-methodology-gets-icvcm-approval-as-carbon-removal-market-grows/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-18:</strong> Rainforest Builder: Rainforest Builder announces Project Buffalo's registration by Verra. This is ... (<a href="https://www.linkedin.com/company/rainforest-builder/#post-d0908cdd8cb5" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-07:</strong> Verra Wins Integrity Council Approval for VCS Version 5 Program Standards – Biochar ... (<a href="https://biochartoday.com/news/verra-wins-integrity-council-approval-for-vcs-version-5-program-standards/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-04:</strong> Verra’s Latest Carbon Standard Gains Eligibility Under ICVCM’s Core Principles (<a href="https://carbonherald.com/verras-latest-carbon-standard-gains-eligibility-under-icvcms-core-principles/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-28:</strong> CarbonPool: We are live! Our Reversal Insurance Policy is officially approved by Verra under the ... (<a href="https://www.linkedin.com/company/carbonpool/#post-61ec18ed1398" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-26:</strong> Verra Authorizes Artio Insurance Policy For VCS Durability Pilot (<a href="https://carbonherald.com/verra-authorizes-artio-insurance-policy-for-vcs-durability-pilot/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-25:</strong> Verra: Gold Standard and Verra have launched a new tool to help host countries report ... (<a href="https://www.linkedin.com/company/verrastandards/#post-009dc314f731" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-25:</strong> Verra: Verra has released updated versions (v1.1) of Verified Carbon Standard (VCS) methodology ... (<a href="https://www.linkedin.com/company/verrastandards/#post-c05d1b9c00d5" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-20:</strong> Gold Standard And Verra Launch Tool To Simplify Article 6.2 Carbon Reporting (<a href="https://carbonherald.com/gold-standard-and-verra-launch-tool-to-simplify-article-6-2-carbon-reporting/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-18:</strong> Verra: Two more Verra methodologies have been approved by The Integrity Council for the ... (<a href="https://www.linkedin.com/company/verrastandards/#post-8de779625624" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-11:</strong> Verra: Experts wanted to review a proposed major revision to VM0043, Verra's Verified Carbon ... (<a href="https://www.linkedin.com/company/verrastandards/#post-4f2a0064e8c8" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-11:</strong> Verra: Verra seeks independent experts to review a proposed major revision to Verra's biochar ... (<a href="https://www.linkedin.com/company/verrastandards/#post-3b32162d4111" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-04:</strong> Verra: Two more weeks to share your feedback! Verra has opened a public consultation on a major ... (<a href="https://www.linkedin.com/company/verrastandards/#post-9a8dce58fb96" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-31:</strong> Carbon Limit: We’re proud to share that we are officially registered on the Verra Standards. (<a href="https://www.linkedin.com/company/carbonlimit/#post-6bf37ba2d5f2" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-30:</strong> Verra Launches Rebuilt Carbon Registry With S&amp;P Global In Biggest Platform Upgrade In Its ... (<a href="https://carbonherald.com/verra-launches-rebuilt-carbon-registry-with-sp-global-in-biggest-platform-upgrade-in-its-history/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-30:</strong> CarbonPool: BIG NEWS: We are Verra approved! CarbonPool is delighted to announce that Verra has ... (<a href="https://www.linkedin.com/company/carbonpool/#post-e21c4a2a9c8f" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-30:</strong> Verra outlines new registry rollout, details dMRV and durability safeguards « Carbon ... (<a href="https://carbon-pulse.com/536786/?site=cpp" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-28:</strong> Verra: Verra has released a CORSIA insurance criteria checklist to enable the efficient ... (<a href="https://www.linkedin.com/company/verrastandards/#post-7410c31140ef" rel="noopener nofollow">source</a>)</li></ul></details>
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

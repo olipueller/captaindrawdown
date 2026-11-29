@@ -16,28 +16,37 @@ company_country: "Kenya"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> CO2 that Zen Carbon mineralizes in concrete counts as removal only where it was captured from the air or from biogenic sources; CO2 from fossil industrial sources and the cement savings count as avoided emissions, not removal.</p></div>
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-18</span> <span class="why">Rests on a public mention on 2026-11-18.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.zencarbon.org/" target="_blank" rel="noopener">zencarbon.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/zencarbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>CO2 in concrete and building materials<br><small>Binds CO2 as carbonate in concrete, aggregates or other building products.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>CO2 in concrete and building materials</td></tr>
   <tr><th>Country</th><td>Kenya</td></tr>
-  <tr><th>Website</th><td><a href="https://www.zencarbon.org/" target="_blank" rel="noopener">https://www.zencarbon.org/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/zencarbon/" target="_blank" rel="noopener">zencarbon</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-18)</small><br><small>Rests on a public mention on 2026-11-18. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>CDI portfolio</th><td>yes <small>(a portfolio company of Carbon Drawdown Initiative, which publishes this website)</small></td></tr>
   <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>CO2 in concrete and building materials.</strong> Binds CO2 as carbonate in concrete, aggregates or other building products.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 ZEN Carbon is a Nairobi-based startup developing reactor-driven CO₂ mineralization technology that injects CO₂ into ready-mix concrete during mixing, forming stable calcium carbonate minerals and enabling reduced cement content. In late 2025 the company moved from pilot to industrial deployment via a partnership with Flamingo Concrete, and it is backed by the Carbon Drawdown Initiative. The company is also hiring technical staff (e.g. concrete chemistry and control/automation leads) as of early 2026.
 
-![ZEN Carbon website](/screenshots/zen-carbon.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/zen-carbon.png" alt="Homepage of ZEN Carbon" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -45,6 +54,9 @@ ZEN Carbon is a Nairobi-based startup developing reactor-driven CO₂ mineraliza
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Mineralization, supplier ([source](https://www.zencarbon.org/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+</div>
+<div>
 
 ### News that name the company
 
@@ -54,6 +66,7 @@ ZEN Carbon is a Nairobi-based startup developing reactor-driven CO₂ mineraliza
 - **2026-07-27:** ZEN Carbon: History isn't always written in books. Sometimes, it's poured in concrete. For years ... ([source](https://www.linkedin.com/company/clitruct/#post-13aba80a54ff))
 - **2026-06-05:** The carbon removal ecosystem we imagined is beginning to take shape. At ZEN Carbon, we’ve always ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7468611921219317761/))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

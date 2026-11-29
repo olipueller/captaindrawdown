@@ -14,27 +14,36 @@ company_country: "United Kingdom"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-19</span> <span class="why">Rests on a public mention on 2026-11-19 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://bezerocarbon.com/" target="_blank" rel="noopener">bezerocarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/bezero-carbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Rating and insurance<br><small>Rates removal projects or insures their delivery.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Rating and insurance</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Website</th><td><a href="https://bezerocarbon.com/" target="_blank" rel="noopener">https://bezerocarbon.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bezero-carbon/" target="_blank" rel="noopener">bezero-carbon</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-19)</small><br><small>Rests on a public mention on 2026-11-19 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Rating and insurance.</strong> Rates removal projects or insures their delivery.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 BeZero Carbon is a global ratings agency for the Voluntary Carbon Market whose carbon credit ratings allow market participants to price and manage risk. It is headquartered in London with subsidiaries in New York and Singapore. In January 2025 it closed a US$32 million Series C investment round led by Temasek-founded GenZero, a Singapore-based decarbonisation investment firm.
 
-![BeZero website](/screenshots/bezero.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/bezero.png" alt="Homepage of BeZero" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -47,6 +56,9 @@ BeZero Carbon is a global ratings agency for the Voluntary Carbon Market whose c
 - **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://bezerocarbon.com/))
 - **2026-04-18:** Added to the directory ([source](https://bioenergytimes.com/mast-sells-out-carbon-credits-from-montana-biomass-burial-project-in-under-six-weeks/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-11-16:** Varaha’s Community Biochar Project Gets BeZero A.pre Rating Ahead of 2027 Credit Issuance • Carbon ... ([source](https://carboncredits.com/varahas-community-biochar-project-gets-bezero-a-pre-rating-ahead-of-2027-credit-issuance/))
@@ -57,6 +69,7 @@ BeZero Carbon is a global ratings agency for the Voluntary Carbon Market whose c
 
 <details class="cd-older-news"><summary>Older news (14)</summary><ul><li><strong>2026-10-29:</strong> BeZero: As El Niño intensifies, what are we seeing across Indonesia's forest and peatland carbon ... (<a href="https://www.linkedin.com/company/bezero-carbon/#post-57c368e76d06" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-22:</strong> Cool Effect Inc: Mitti Labs has received an 'A' rating from BeZero Carbon , placing the project in ... (<a href="https://www.linkedin.com/company/cool-effect-carbon-offset/#post-18ccff9e558e" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-14:</strong> Groundwork BioAg receives a ‘BBB’ carbon rating from BeZero for its mycorrhizal inoculants program ... (<a href="https://bsky.app/profile/kevinleecaster.bsky.social/post/3mxtxczmlc22e" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-14:</strong> Groundwork BioAg Secures A ‘BBB’ Carbon Rating By BeZero (<a href="https://carbonherald.com/groundwork-bioag-secures-a-bbb-carbon-rating-by-bezero/" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-08:</strong> Higher-Rated Carbon Credits Command Growing Price Premium, BeZero Finds (<a href="https://carbonherald.com/higher-rated-carbon-credits-command-growing-price-premium-bezero-finds/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-23:</strong> BeZero Carbon: New research published in Nature Communications, co-authored by BeZero's Senior ... (<a href="https://www.linkedin.com/company/bezero-carbon/#post-090f79d1c787" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-01:</strong> Desired Future Conditions: BeZero Carbon just published ex ante risk ratings on 14 carbon removal ... (<a href="https://www.linkedin.com/company/desired-future-conditions/#post-34f936a86852" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-20:</strong> BeZero Offers A Unique Look Inside Microsoft’s CDR Risk Ratings (<a href="https://carbonherald.com/bezero-offers-a-unique-look-inside-microsofts-cdr-risk-ratings/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-19:</strong> BeZero Carbon: BeZero has published 14 ex ante rating reports on projects from Microsoft 's carbon ... (<a href="https://www.linkedin.com/company/bezero-carbon/#post-176fa419f995" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-28:</strong> BeZero Carbon: BeZero Carbon has partnered with the State of Wildfires Project, co-led by the ... (<a href="https://www.linkedin.com/company/bezero-carbon/#post-8c02bb02c676" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-28:</strong> BeZero Carbon: BeZero Carbon has officially notified ESMA under Article 51 of Regulation (EU) ... (<a href="https://www.linkedin.com/company/bezero-carbon/#post-f5e2e13d3e1f" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-23:</strong> Agreena Carbon Project Earns BBB BeZero Rating, Reinforcing Confidence in Nature-Based Carbon ... (<a href="https://carboncredits.com/agreena-carbon-project-earns-bbb-bezero-rating-reinforcing-confidence-in-nature-based-carbon-credits/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-21:</strong> BeZero Carbon: The European Commission has unveiled its proposed overhaul of the EU Emissions ... (<a href="https://www.linkedin.com/company/bezero-carbon/#post-b28790022b2f" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-29:</strong> BeZero Expands Its Platform By Acquiring Cedar (<a href="https://carbonherald.com/bezero-expands-its-platform-by-acquiring-cedar/" rel="noopener nofollow">source</a>)</li></ul></details>
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

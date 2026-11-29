@@ -15,23 +15,29 @@ aliases: ["/directory/pure-carbon-partners-pcp/"]
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.purecarbon.partners/" target="_blank" rel="noopener">purecarbon.partners <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/pure-carbon-partners/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Advisory and project development</td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
-  <tr><th>Website</th><td><a href="https://www.purecarbon.partners/" target="_blank" rel="noopener">https://www.purecarbon.partners/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/pure-carbon-partners/" target="_blank" rel="noopener">pure-carbon-partners</a></td></tr>
-  <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Advisory and project development.</strong> Advises buyers or suppliers, or develops projects across several pathways.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Pure Carbon Partners ApS is a commercial development consultancy based in Aarhus, Denmark, that works with cleantech founders and project developers in the Nordics and the EU. It identifies buyers, industrial partners and pilot sites, negotiates offtake terms and prepares the commercial case for investors, lenders and grant bodies. Its markets include CCS, pyrolysis and carbon removal, where it helps sell stored CO2, biochar and carbon removal credits. It also serves biogas, biofuels, SAF and Power-to-X e-fuel projects, and it does not remove CO2 itself.
 
-![Pure Carbon Partners website](/screenshots/pure-carbon-partners.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/pure-carbon-partners.png" alt="Homepage of Pure Carbon Partners" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
@@ -47,6 +53,4 @@ Pure Carbon Partners ApS is a commercial development consultancy based in Aarhus
 - **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.purecarbon.partners/))
 - **2026-04-19:** Added to the directory
 
----
-
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

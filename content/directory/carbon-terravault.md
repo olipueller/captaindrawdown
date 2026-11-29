@@ -15,16 +15,18 @@ company_country: "United States"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Storage of CO2 from direct air capture projects, such as the planned California DAC Hub, counts as carbon removal; storage of fossil CO2 from CRC's gas plant and other industrial sources does not.</p></div>
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.crc.com/carbon-terravault" target="_blank" rel="noopener">crc.com/carbon-terravault <span aria-hidden="true">↗</span></a> <small>(website of the parent company)</small></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
   <tr><th>Secondary pathways</th><td>DAC, Mineralization</td></tr>
-  <tr><th>Method</th><td>CO2 transport and storage<br><small>Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</small></td></tr>
+  <tr><th>Method</th><td>CO2 transport and storage</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://www.crc.com/carbon-terravault" target="_blank" rel="noopener">https://www.crc.com/carbon-terravault</a> <small>(website of the parent company)</small></td></tr>
-  <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>CO2 transport and storage.</strong> Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</p></details>
 
 ## About
 
@@ -42,6 +44,4 @@ Carbon TerraVault Holdings (CTV) is the carbon management subsidiary of oil and 
 - **2026-11-16:** Classified as Mineralization, division of a larger company ([source](https://www.crc.com/news-releases/news-release-details/carbon-terravault-provides-2025-update))
 - **2026-11-16:** Added to the directory ([source](https://www.paloaltoonline.com/calmatters/2026/11/05/californias-first-carbon-capture-project-shot-down-in-court-in-setback-for-climate-policy/))
 
----
-
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

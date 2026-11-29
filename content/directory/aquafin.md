@@ -16,23 +16,29 @@ company_country: "Belgium"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar made from sewage sludge at the Menen site counts as durable carbon removal. Aquafin's wastewater treatment, sewer and other sludge activities do not.</p></div>
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-01-22</span> <span class="why">Rests on news about the company of 2026-01-22.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.aquafin.be/" target="_blank" rel="noopener">aquafin.be <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/aquafin/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
-  <tr><th>Website</th><td><a href="https://www.aquafin.be/" target="_blank" rel="noopener">https://www.aquafin.be/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aquafin/" target="_blank" rel="noopener">aquafin</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-01-22)</small><br><small>Rests on news about the company of 2026-01-22. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Aquafin is the Flemish wastewater treatment company, headquartered in Aartselaar, Belgium, which treats the wastewater of 88% of the inhabitants of Flanders and also builds sewers and rainwater infrastructure. It is developing a drying and pyrolysis unit at its Menen treatment plant that turns sewage sludge into biochar, in partnership with Ebema and D-CRBN, according to a January 2026 news report. Wastewater treatment is its main business, and the biochar unit is one part of its wider work on recovering energy and materials from sludge.
 
-![Aquafin website](/screenshots/aquafin.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/aquafin.png" alt="Homepage of Aquafin" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
@@ -47,6 +53,4 @@ Aquafin is the Flemish wastewater treatment company, headquartered in Aartselaar
 - **2026-04-18:** Classified as Biochar, division of a larger company ([source](https://carbonherald.com/belgian-wastewater-treatment-expert-aquafin-to-develop-a-biochar-project/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
----
-
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

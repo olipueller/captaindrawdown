@@ -15,16 +15,17 @@ company_country: "Canada"
 
 <div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> According to its website, Hempalta changed its name to Next Phase Ventures Ltd. and wound down its operating activities during a corporate reset completed within the past year; it now presents itself only as a public company platform for a strategic transaction. (<a href="https://www.hempalta.com/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
 
-<table class="company-facts">
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.hempalta.com/" target="_blank" rel="noopener">hempalta.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/hemp-alta/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
   <tr><th>Secondary pathways</th><td>Afforestation</td></tr>
-  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</small></td></tr>
+  <tr><th>Method</th><td>Services and field building</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
-  <tr><th>Website</th><td><a href="https://www.hempalta.com/" target="_blank" rel="noopener">https://www.hempalta.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/hemp-alta/" target="_blank" rel="noopener">hemp-alta</a></td></tr>
   <tr><th>Status</th><td>Closed (2026)</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Services and field building.</strong> Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</p></details>
 
 ## About
 
@@ -42,6 +43,4 @@ Hempalta Corp. (TSXV: HEMP) is a Calgary-based AgTech and climate-technology com
 - **2026-04-19:** Classified as Biochar, supplier ([source](https://www.cantechletter.com/newswires/hempalta-announces-2-million-private-placement-proposed-share-consolidation-and-expanding-nature-based-carbon-program/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
----
-
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

@@ -14,27 +14,36 @@ company_country: "United Kingdom"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-25</span> <span class="why">Rests on a post dated 2026-11-25 on its website and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.missionzero.tech/" target="_blank" rel="noopener">missionzero.tech <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/missionzerotech/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Electrochemical<br><small>Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Electrochemical</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Website</th><td><a href="https://www.missionzero.tech/" target="_blank" rel="noopener">https://www.missionzero.tech/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/missionzerotech/" target="_blank" rel="noopener">missionzerotech</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-25)</small><br><small>Rests on a post dated 2026-11-25 on its website and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Electrochemical.</strong> Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Mission Zero Technologies is a UK-based company that develops electrochemical direct air capture (DAC) technology inspired by biological reactions that manage CO₂ in the body. The company had three DAC facilities operational by end of 2025, including a Norfolk DAC-to-limestone plant with O.C.O Technology and a third unit at Deep Sky's Alpha site in Alberta, Canada.
 
-![Mission Zero website](/screenshots/mission-zero.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/mission-zero.png" alt="Homepage of Mission Zero" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -43,6 +52,9 @@ Mission Zero Technologies is a UK-based company that develops electrochemical di
 - **2026-04-19:** Merged with a duplicate entry: Mission Zero Technologies
 - **2026-04-18:** Classified as DAC, supplier ([source](https://www.missionzero.tech/lab-notes/our-second-direct-air-capture-plant))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+</div>
+<div>
 
 ### News that name the company
 
@@ -54,6 +66,7 @@ Mission Zero Technologies is a UK-based company that develops electrochemical di
 
 <details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-07-29:</strong> Mission Zero Technologies: Huge congratulations to our PhD alumni, Shiladitya Ghosh and Jasper ... (<a href="https://www.linkedin.com/company/mission-zero/#post-c98522899895" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-11:</strong> Mission Zero, Airhive, Progressive Energy To Build World-Class DAC Plant In The UK (<a href="https://carbonherald.com/mission-zero-airhive-progressive-energy-to-build-world-class-dac-plant-in-the-uk/" rel="noopener nofollow">source</a>)</li></ul></details>
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

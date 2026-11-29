@@ -14,33 +14,45 @@ company_country: "Canada"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-05</span> <span class="why">Rests on a public mention on 2026-11-05 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://skyrenu.com/" target="_blank" rel="noopener">skyrenu.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/skyrenu-technologies/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Solid sorbent</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
-  <tr><th>Website</th><td><a href="https://skyrenu.com/" target="_blank" rel="noopener">https://skyrenu.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/skyrenu-technologies/" target="_blank" rel="noopener">skyrenu-technologies</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-05)</small><br><small>Rests on a public mention on 2026-11-05 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Solid sorbent.</strong> Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Skyrenu Technologies is a Quebec-based direct air capture company developing compact, scalable DAC systems, spun out of Sherbrooke University as a product of the XPRIZE Carbon Removal student competition which it won in 2021, and later ranked among the top 20 finalists in the overall XPRIZE Carbon Removal competition. In August 2025 the company, partnered with Deep Sky, became the first to permanently store CO2 captured directly from the air in North America at Deep Sky Alpha in Innisfail, Alberta. Skyrenu is now scaling to a 125 tCO₂/year Bellevue Class unit with advanced solid-sorbent structured filters in a reactor-less moving cell design, supplying captured CO₂ to CarbiCrete for carbon-negative concrete.
 
-![Skyrenu website](/screenshots/skyrenu.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/skyrenu.png" alt="Homepage of Skyrenu" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
 - **2026-11-28:** Method set to Solid sorbent ([source](https://skyrenu.com/))
 - **2026-04-18:** Classified as DAC, supplier ([source](https://skyrenu.com/en/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+</div>
+<div>
 
 ### News that name the company
 
@@ -50,6 +62,7 @@ Skyrenu Technologies is a Quebec-based direct air capture company developing com
 - **2026-08-15:** Skyrenu: Demand was never the hard part of carbon removal. Supply is. Last week, Frontier ... ([source](https://www.linkedin.com/company/skyrenu-technologies/#post-bc59f25c1e41))
 - **2026-07-25:** Skyrenu: Build, prove, deliver. Our partner Deep Sky just showed the carbon removal industry what ... ([source](https://www.linkedin.com/company/skyrenu-technologies/#post-cd925b4c4b2a))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

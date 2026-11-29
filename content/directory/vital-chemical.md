@@ -14,27 +14,36 @@ company_country: "Australia"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-31</span> <span class="why">Rests on a public mention on 2026-07-31.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://vitalindustries.com.au/" target="_blank" rel="noopener">vitalindustries.com.au <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/vitalchemical/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Biochar products<br><small>Blends, packages or trades biochar made by others (soil blends, feed, filters) and sells no removal itself.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Biochar products</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
-  <tr><th>Website</th><td><a href="https://vitalindustries.com.au/" target="_blank" rel="noopener">https://vitalindustries.com.au/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/vitalchemical/" target="_blank" rel="noopener">vitalchemical</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-07-31)</small><br><small>Rests on a public mention on 2026-07-31. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Biochar products.</strong> Blends, packages or trades biochar made by others (soil blends, feed, filters) and sells no removal itself.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Vital Chemical is a ~50-year-old Australian environmental products manufacturer based in Darra, Queensland, whose core business is erosion control, dust suppression, water treatment, and revegetation for mining, civil construction, and infrastructure sectors. Vital Biochar, pyrolyzed from reclaimed construction timber and forestry residues, is one product within a broader portfolio and is often blended into their hydromulch and revegetation products (e.g. VE Char-Matt). The company would continue to exist without the biochar line.
 
-![Vital Chemical website](/screenshots/vital-chemical.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/vital-chemical.png" alt="Homepage of Vital Chemical" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -43,10 +52,14 @@ Vital Chemical is a ~50-year-old Australian environmental products manufacturer 
 - **2026-04-19:** Classified as Biochar, supplier ([source](https://vitalindustries.com.au/products/vital-biochar/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-07-31:** Vital Chemical: Vital Chemical has released its Sustainability Impact Report for VE Geo-Loc Made ... ([source](https://www.linkedin.com/company/vitalchemical/#post-0a0307de76b8))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

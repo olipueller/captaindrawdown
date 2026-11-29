@@ -16,29 +16,38 @@ company_country: "Japan"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Capture at waste-to-energy plants collects both biogenic and fossil CO2, and only the stored biogenic share counts as carbon removal. The group's other businesses, such as machinery, water treatment and methanation, are not carbon removal.</p></div>
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-01</span> <span class="why">Rests on a public mention on 2026-09-01.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.kanadevia.com/english/" target="_blank" rel="noopener">kanadevia.com/english <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/kanadevia/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Capture technology<br><small>Supplies capture equipment for biogenic CO2 sources and runs no storage project of its own.</small></td></tr>
+  <tr><th>Method</th><td>Capture technology</td></tr>
   <tr><th>Country</th><td>Japan</td></tr>
-  <tr><th>Website</th><td><a href="https://www.kanadevia.com/english/" target="_blank" rel="noopener">https://www.kanadevia.com/english/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/kanadevia/" target="_blank" rel="noopener">kanadevia</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-01)</small><br><small>Rests on a public mention on 2026-09-01. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Related entries</th><td><a href="/directory/kanadevia-inova/">Kanadevia Inova</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Works for</th><td>companies on the BECCS pathway</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: equipment and inputs.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Capture technology.</strong> Supplies capture equipment for biogenic CO2 sources and runs no storage project of its own.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Kanadevia Corporation, formerly Hitachi Zosen, is a Japanese engineering company based in Osaka whose businesses include environmental systems, waste-to-energy plants, energy, water treatment, machinery and carbon neutral solutions. Through its Swiss subsidiary Kanadevia Inova, it supplies amine-scrubbing carbon capture systems as an engineering, procurement and construction contractor for waste-to-energy plants. This includes the carbon capture project at the Protos Energy Recovery Facility in the United Kingdom, which received notice to proceed in October 2025, with the captured CO2 intended for permanent geological storage.
 
-![Kanadevia website](/screenshots/kanadevia.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/kanadevia.png" alt="Homepage of Kanadevia" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -51,10 +60,14 @@ Kanadevia Corporation, formerly Hitachi Zosen, is a Japanese engineering company
 - **2026-04-19:** Website address added
 - **2026-04-19:** Added to the directory
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-09-01:** Kanadevia Inova: We competed on a landfill tender with a Waste-to-X solution, and we won on price. ... ([source](https://www.linkedin.com/company/kanadevia-inova/#post-8750bb8ab464))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

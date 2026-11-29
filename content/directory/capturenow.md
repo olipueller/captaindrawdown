@@ -15,27 +15,36 @@ aliases: ["/directory/capturenow-limited/"]
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-28</span> <span class="why">Rests on a public mention on 2026-07-28.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.capturenow.ai/" target="_blank" rel="noopener">capturenow.ai <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/capture-now-ai/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Finance and investment<br><small>Funds removal projects or companies, or structures the purchase agreements.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Finance and investment</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Website</th><td><a href="https://www.capturenow.ai/" target="_blank" rel="noopener">https://www.capturenow.ai/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/capture-now-ai/" target="_blank" rel="noopener">capture-now-ai</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-07-28)</small><br><small>Rests on a public mention on 2026-07-28. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Finance and investment.</strong> Funds removal projects or companies, or structures the purchase agreements.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 CaptureNow (legal name CAPTURENOW LIMITED) is a London-based pre-seed startup that structures long-term (15-25 year) carbon removal offtake agreements for hard-to-abate sectors such as aviation, logistics, steel, cement, and government. The company acts as a financial intermediary/broker, aggregating demand and hedging against future carbon price increases rather than physically removing CO2 itself. Founded by Ante Kotarac and Michael Harte and backed by Mouro Capital.
 
-![CaptureNow website](/screenshots/capturenow.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/capturenow.png" alt="Homepage of CaptureNow" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -47,10 +56,14 @@ CaptureNow (legal name CAPTURENOW LIMITED) is a London-based pre-seed startup th
 - **2026-04-19:** Website address added
 - **2026-04-19:** Added to the directory
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-07-28:** CAPTURENOW LIMITED: Exciting news out of Innovate4Climate at Ecosperity Week: On a panel with Marc ... ([source](https://www.linkedin.com/company/capture-now-ai/#post-57ead58d314f))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

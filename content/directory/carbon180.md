@@ -14,28 +14,37 @@ company_country: "United States"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-22</span> <span class="why">Rests on a public mention on 2026-11-22.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://carbon180.org" target="_blank" rel="noopener">carbon180.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/the-center-for-carbon-removal/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
   <tr><th>Secondary pathways</th><td>DAC, Enhanced Weathering</td></tr>
-  <tr><th>Method</th><td>Research and field building<br><small>Non-profits, alliances and research organisations that build the field.</small></td></tr>
+  <tr><th>Method</th><td>Research and field building</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://carbon180.org" target="_blank" rel="noopener">https://carbon180.org</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/the-center-for-carbon-removal/" target="_blank" rel="noopener">the-center-for-carbon-removal</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-22)</small><br><small>Rests on a public mention on 2026-11-22. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Research and field building.</strong> Non-profits, alliances and research organisations that build the field.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Carbon180 is a Washington, D.C.-based nonprofit, nonpartisan climate NGO founded in 2015 (formerly the Center for Carbon Removal) that advocates for federal carbon removal policy, appropriations, and R&D funding across DAC, ocean CDR, soil carbon, and forestry. It runs programs including the New Carbon Economy Consortium, environmental-justice regranting, and an Entrepreneur in Residence program (which spun out the Carbon Removal Standards Initiative).
 
-![Carbon180 website](/screenshots/carbon180.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/carbon180.png" alt="Homepage of Carbon180" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -44,6 +53,9 @@ Carbon180 is a Washington, D.C.-based nonprofit, nonpartisan climate NGO founded
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Enabling Tech, enabling company ([source](https://carbon180.org/))
 - **2026-04-18:** Added to the directory ([source](https://carbonherald.com/carbon180-unveils-a-first-of-its-kind-framework-for-responsible-cdr/))
+
+</div>
+<div>
 
 ### News that name the company
 
@@ -55,6 +67,7 @@ Carbon180 is a Washington, D.C.-based nonprofit, nonpartisan climate NGO founded
 
 <details class="cd-older-news"><summary>Older news (6)</summary><ul><li><strong>2026-10-21:</strong> Carbon180 Presents New Roadmap For Scaling Removals On Agricultural Land In The U.S. (<a href="https://carbonherald.com/carbon180-presents-new-roadmap-for-scaling-removals-on-agricultural-land-in-the-u-s/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-05:</strong> Congress reintroduces federal purchasing bill | Carbon180 (<a href="https://carbon180.org/blog/congress-reintroduces-federal-purchasing-bill/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-05:</strong> Carbon180: We applaud Representatives Tonko and Peters and Senators Whitehouse and Coons for their ... (<a href="https://www.linkedin.com/company/the-center-for-carbon-removal/#post-6f65f0aa4219" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-24:</strong> Carbon180’s Making Waves named to Fast Company’s World Changing Ideas | ... (<a href="https://carbon180.org/blog/carbon180s-making-waves-named-to-fast-companys-world-changing-ideas/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-03:</strong> A US Federal Policy Roadmap | Carbon180 (<a href="https://carbon180.org/ocean-policy-roadmap/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-12:</strong> Carbon180 had the honor of participating in Innovate Cordova convened by Senator Murkowski in ... (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7458245871869030408/" rel="noopener nofollow">source</a>)</li></ul></details>
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

@@ -14,28 +14,37 @@ company_country: "United States"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-02</span> <span class="why">Rests on a public mention on 2026-09-02.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.climeco.com/" target="_blank" rel="noopener">climeco.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/climeco/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Advisory and project development<br><small>Advises buyers or suppliers, or develops projects across several pathways.</small></td></tr>
+  <tr><th>Method</th><td>Advisory and project development</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://www.climeco.com/" target="_blank" rel="noopener">https://www.climeco.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/climeco/" target="_blank" rel="noopener">climeco</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-02)</small><br><small>Rests on a public mention on 2026-09-02. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Advisory and project development.</strong> Advises buyers or suppliers, or develops projects across several pathways.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 ClimeCo is a US-based global sustainability and decarbonization solutions firm providing climate strategy consulting, carbon project development, environmental credit trading (carbon offsets, RECs, plastic credits), and certification programs. Founded in 2009, it pioneered US N2O abatement projects and now develops and markets a broad portfolio of tech-based and nature-based credits, including some CDR pathways such as biochar and nature-based solutions, acting primarily as a project developer, broker, and advisor rather than a direct CO2 removal operator.
 
-![ClimeCo website](/screenshots/climeco.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/climeco.png" alt="Homepage of ClimeCo" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -48,11 +57,15 @@ ClimeCo is a US-based global sustainability and decarbonization solutions firm p
 - **2026-04-19:** Website address added
 - **2026-04-19:** Added to the directory
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-08-27:** ClimeCo: ClimeCo and Marsoft Global Carbon Solutions are excited to announce the first issuance of ... ([source](https://www.linkedin.com/company/climeco/#post-c31d924ad087))
 - **2026-08-21:** ClimeCo Launches AI Insetting Engine And Hires SBTi Co-Founder Cynthia Cummis ([source](https://carbonherald.com/climeco-launches-ai-insetting-engine-and-hires-sbti-co-founder-cynthia-cummis/))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

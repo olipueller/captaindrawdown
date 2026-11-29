@@ -14,28 +14,37 @@ company_country: "United Kingdom"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-18</span> <span class="why">Rests on a public mention on 2026-09-18.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://evident.global" target="_blank" rel="noopener">evident.global <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/evidentstaffingmn/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Registry and standard</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Website</th><td><a href="https://evident.global" target="_blank" rel="noopener">https://evident.global</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/evidentstaffingmn/" target="_blank" rel="noopener">evidentstaffingmn</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-18)</small><br><small>Rests on a public mention on 2026-09-18. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Related entries</th><td><a href="/directory/c-capsule/">C-Capsule</a>, <a href="/directory/xpansiv/">Xpansiv</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Registry and standard.</strong> Issues credits or writes the rules they are issued under.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Evident is a Sheffield, UK-based certification and registry provider, best known for operating the I-REC(E) renewable energy certificate registry in over 140 countries. Its C-Capsule product is a standard and registry for durable Carbon Dioxide Removal, accredited by the I-TRACK Foundation, that issues Carbon Removal Units for verified CDR activities including biochar, DAC, mineralization, and enhanced weathering. Evident joined Xpansiv in late 2025 to form a combined clean energy registry leader.
 
-![Evident website](/screenshots/evident.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/evident.png" alt="Homepage of Evident" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -44,6 +53,9 @@ Evident is a Sheffield, UK-based certification and registry provider, best known
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Enabling Tech, enabling company ([source](https://evident.global/carbon))
 - **2026-04-18:** Added to the directory ([source](https://carbonherald.com/cowboy-clean-fuels-absolute-climate-and-evident-team-up-for-high-integrity-cdr/))
+
+</div>
+<div>
 
 ### News that name the company
 
@@ -55,6 +67,7 @@ Evident is a Sheffield, UK-based certification and registry provider, best known
 
 <details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-07-22:</strong> Evident: We’re excited to announce the launch of the I-TRACK(G) Registry, a global certification ... (<a href="https://www.linkedin.com/company/international-rec-services/#post-bc46c849d624" rel="noopener nofollow">source</a>)</li></ul></details>
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

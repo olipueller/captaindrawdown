@@ -14,25 +14,31 @@ company_country: "Canada"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-21</span> <span class="why">Rests on a public mention on 2026-11-21 and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://nulifegreentech.com/" target="_blank" rel="noopener">nulifegreentech.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/nulife-greentech/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Bio-oil injection<br><small>Turns biomass into bio-oil by pyrolysis and injects it underground.</small></td></tr>
+  <tr><th>Method</th><td>Bio-oil injection</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
-  <tr><th>Website</th><td><a href="https://nulifegreentech.com/" target="_blank" rel="noopener">https://nulifegreentech.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/nulife-greentech/" target="_blank" rel="noopener">nulife-greentech</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-21)</small><br><small>Rests on a public mention on 2026-11-21 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Isometric <small>(last issuance: 2025-09-30)</small></td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Bio-oil injection.</strong> Turns biomass into bio-oil by pyrolysis and injects it underground.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 NULIFE GreenTech is a Canadian climate-tech company delivering permanent, Isometric-verified carbon removal through hydrothermal liquefaction (HTL), a form of biomass carbon removal and storage (BiCRS), operating modular HTL facilities close to biomass feedstock sources. The Saskatoon-based company converts biowaste into a concentrated bio-oil and stores the CO₂ geologically in licensed salt caverns, and Frontier buyers are paying NULIFE USD $44.2 million to remove 122,000 tons of CO₂ between 2026 and 2030.
 
-![NULIFE GreenTech website](/screenshots/nulife-greentech.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/nulife-greentech.png" alt="Homepage of NULIFE GreenTech" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 ## Registry Activity
 
@@ -43,17 +49,19 @@ Projects that carbon-credit registries list under this company's name:
 
 <small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). Refreshed monthly.</small>
 
-## Registry Memberships
-
-- [Isometric](https://registry.isometric.com/)
-
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
 - **2026-11-28:** Method set to Bio-oil injection ([source](https://nulifegreentech.com/))
 - **2026-04-19:** Classified as Biomass Burial, supplier ([source](https://nulifegreentech.com/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+</div>
+<div>
 
 ### News that name the company
 
@@ -62,6 +70,7 @@ Projects that carbon-credit registries list under this company's name:
 - **2026-07-25:** NULIFE GreenTech: Who would have thought that a bunch of pipes in a snowy Canadian winter equals ... ([source](https://www.linkedin.com/company/nulife-greentech/#post-8b0b35e7d985))
 - **2026-05-23:** In 2024, Frontier buyers became NULIFE GreenTech's first customers, signing a prepurchase ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7463622319115063296/))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

@@ -14,28 +14,37 @@ company_country: "Canada"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-25</span> <span class="why">Rests on a public mention on 2026-11-25.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://carbonengineering.com/" target="_blank" rel="noopener">carbonengineering.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbonengineering/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Liquid solvent<br><small>Air contacts a liquid (hydroxide or amino-acid solution) that binds CO2; heat regenerates the liquid.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Liquid solvent</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
-  <tr><th>Website</th><td><a href="https://carbonengineering.com/" target="_blank" rel="noopener">https://carbonengineering.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonengineering/" target="_blank" rel="noopener">carbonengineering</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-25)</small><br><small>Rests on a public mention on 2026-11-25. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Related entries</th><td><a href="/directory/oxy/">Oxy</a>, <a href="/directory/1pointfive/">1PointFive</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>a division of a larger company</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Liquid solvent.</strong> Air contacts a liquid (hydroxide or amino-acid solution) that binds CO2; heat regenerates the liquid.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Carbon Engineering is a Canadian DAC technology developer headquartered in Squamish, British Columbia, founded in 2009 and acquired by Occidental's Oxy Low Carbon Ventures for approximately US$1.1 billion in 2023. Its liquid-solvent DAC technology is being deployed at commercial scale via the Stratos plant in Ector County, Texas and the South Texas DAC Hub, and in July 2025 it advanced plans for an expanded R&D campus in Squamish.
 
-![Carbon Engineering website](/screenshots/carbon-engineering.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/carbon-engineering.png" alt="Homepage of Carbon Engineering" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -47,12 +56,16 @@ Carbon Engineering is a Canadian DAC technology developer headquartered in Squam
 - **2026-04-19:** Classified as DAC, division of a larger company ([source](https://www.oxy.com/news/news-releases/occidental-enters-into-agreement-to-acquire-direct-air-capture-technology-innovator-carbon-engineering/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-08-20:** What do we mean when we say the system is “modular”? At Carbon Engineering (CE), modularity is ... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7495960954652831745/))
 - **2026-07-17:** How does Direct Air Capture (DAC) technology work? At Carbon Engineering, we pull CO2 from the ... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7483571425384112128/))
 - **2026-05-01:** As part of Carbon Engineering’s (CE) earth month activities, the team came together for an ... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7455697369603514369/))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

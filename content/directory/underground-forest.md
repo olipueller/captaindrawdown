@@ -14,27 +14,36 @@ company_country: "Netherlands"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-23</span> <span class="why">Rests on a public mention on 2026-11-23.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.undergroundforest.nl" target="_blank" rel="noopener">undergroundforest.nl <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/underground-forest-b-v/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land</td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
-  <tr><th>Website</th><td><a href="https://www.undergroundforest.nl" target="_blank" rel="noopener">https://www.undergroundforest.nl</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/underground-forest-b-v/" target="_blank" rel="noopener">underground-forest-b-v</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-23)</small><br><small>Rests on a public mention on 2026-11-23. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biomass burial on land.</strong> Buries or vaults wood or other biomass so that it does not decay.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Underground Forest BV is a Rotterdam-based CDR company founded in 2023 by Kees de Gruiter that sources Norway spruce from sustainably managed forests in the Belgian Ardennes and drives the logs deep into anoxic Dutch clay and peat soils for long-term carbon storage, often combined with building foundations. The firm has registered projects on the Oncra registry, is in the process of issuing CORCs via Puro.earth, and received a loan from CarbonFix to finance its first kiloton-scale removal.
 
-![Underground Forest website](/screenshots/underground-forest.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/underground-forest.png" alt="Homepage of Underground Forest" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -42,6 +51,9 @@ Underground Forest BV is a Rotterdam-based CDR company founded in 2023 by Kees d
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Biomass Burial, supplier ([source](https://www.undergroundforest.nl/html/home/en/index.html))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+</div>
+<div>
 
 ### News that name the company
 
@@ -53,6 +65,7 @@ Underground Forest BV is a Rotterdam-based CDR company founded in 2023 by Kees d
 
 <details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-08-03:</strong> Underground Forest: 20 tonnes of CO2 permanently stored in buildings. Earlier this month, we ... (<a href="https://www.linkedin.com/company/underground-forest-b-v/#post-917801f7aa43" rel="noopener nofollow">source</a>)</li></ul></details>
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

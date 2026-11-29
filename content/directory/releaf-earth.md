@@ -14,27 +14,36 @@ company_country: "Nigeria"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a public mention on 2026-11-16 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.wereleaf.earth/" target="_blank" rel="noopener">wereleaf.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/releaf-earth/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Nigeria</td></tr>
-  <tr><th>Website</th><td><a href="https://www.wereleaf.earth/" target="_blank" rel="noopener">https://www.wereleaf.earth/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/releaf-earth/" target="_blank" rel="noopener">releaf-earth</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a public mention on 2026-11-16 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Releaf Earth is a Nigerian climate-agritech company that processes palm nuts from smallholder farmers using its proprietary Kraken de-sheller, producing palm oil products while converting the resulting palm kernel shell waste into biochar via pyrolysis. In May 2025 it launched Nigeria's first industrial-scale biochar carbon removal facility in Iwuru, Cross River State, targeting 40 ktCO2e removal by 2030, with credits verified through the Riverse registry. The company is backed by Y Combinator, Breakthrough Energy Ventures, and AirMiners.
 
-![Releaf Earth website](/screenshots/releaf-earth.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/releaf-earth.png" alt="Homepage of Releaf Earth" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -43,6 +52,9 @@ Releaf Earth is a Nigerian climate-agritech company that processes palm nuts fro
 - **2026-04-19:** Now listed as side business ([source](https://www.wereleaf.earth/))
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://www.wereleaf.earth/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+</div>
+<div>
 
 ### News that name the company
 
@@ -54,6 +66,7 @@ Releaf Earth is a Nigerian climate-agritech company that processes palm nuts fro
 
 <details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-07-20:</strong> Biochar Industrial Group Partners with Releaf Earth to Commercialize Agricultural Waste in Nigeria ... (<a href="https://biochartoday.com/news/biochar-industrial-group-partners-with-releaf-earth-to-commercialize-agricultural-waste-in-nigeria/" rel="noopener nofollow">source</a>)</li></ul></details>
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

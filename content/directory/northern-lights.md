@@ -14,28 +14,37 @@ company_country: "Norway"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-21</span> <span class="why">Rests on a public mention on 2026-11-21.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://norlights.com" target="_blank" rel="noopener">norlights.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/northern-lights-jv/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>CO2 transport and storage<br><small>Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</small></td></tr>
+  <tr><th>Method</th><td>CO2 transport and storage</td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
-  <tr><th>Website</th><td><a href="https://norlights.com" target="_blank" rel="noopener">https://norlights.com</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/northern-lights-jv/" target="_blank" rel="noopener">northern-lights-jv</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-21)</small><br><small>Rests on a public mention on 2026-11-21. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>CO2 transport and storage.</strong> Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Northern Lights is a joint venture equally owned by Equinor, Shell, and TotalEnergies that provides commercial CO2 transport and permanent geological storage as a service from its Øygarden, Norway terminal, injecting CO2 into a reservoir 2,600 m below the North Sea seabed. Phase 1 (1.5 Mt/yr capacity) began operations in August 2025 with CO2 from Heidelberg Materials' Brevik cement plant, and Phase 2 (expanding to 5+ Mt/yr by 2028) reached FID in March 2025 following a 15-year contract with Stockholm Exergi for 900,000 t/yr of biogenic CO2 from its BECCS facility.
 
-![Northern Lights website](/screenshots/northern-lights.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/northern-lights.png" alt="Homepage of Northern Lights" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -44,6 +53,9 @@ Northern Lights is a joint venture equally owned by Equinor, Shell, and TotalEne
 - **2026-04-19:** Now listed as division of a larger company ([source](https://norlights.com/news/green-light-for-co2-injection-and-storage/))
 - **2026-04-19:** Classified as BECCS, supplier ([source](https://norlights.com/news/northern-lights-jv-has-successfully-stored-first-co%E2%82%82/))
 - **2026-04-18:** Added to the directory ([source](https://www.carboncapturejournal.com/news/third-co2-vessels-added-to-northern-lights-fleet/7212.aspx))
+
+</div>
+<div>
 
 ### News that name the company
 
@@ -55,6 +67,7 @@ Northern Lights is a joint venture equally owned by Equinor, Shell, and TotalEne
 
 <details class="cd-older-news"><summary>Older news (6)</summary><ul><li><strong>2026-07-29:</strong> Northern Lights: A pleasure to welcome CINEA to Øygarden! Just over a year after Northern Lights ... (<a href="https://www.linkedin.com/company/northern-lights-jv/#post-ba76027e3acb" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-29:</strong> Northern Lights: Today, Northern Lights is permanently storing CO2 captured by Heidelberg ... (<a href="https://www.linkedin.com/company/northern-lights-jv/#post-41d9cb53a855" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-27:</strong> Inherit: We have delivered 1,000 tonnes of CO2 to Northern Lights JV for permanent storage under ... (<a href="https://www.linkedin.com/company/agero-carbon-solutions/#post-95c1548d5aa9" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-21:</strong> Northern Lights: This short timelapse captures the progress of Northern Lights Phase 2 in Øygarden. (<a href="https://www.linkedin.com/company/northern-lights-jv/#post-6fdc01174fbb" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-04:</strong> MISC And K LINE Secure Second Northern Lights Charter For CO2 Carrier (<a href="https://carbonherald.com/misc-and-k-line-secure-second-northern-lights-charter-for-co2-carrier/" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-23:</strong> Northern Lights Expands CO2 Shipping Fleet With Third Carrier (<a href="https://carbonherald.com/northern-lights-expands-co2-shipping-fleet-with-third-carrier/" rel="noopener nofollow">source</a>)</li></ul></details>
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

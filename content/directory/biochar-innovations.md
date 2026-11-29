@@ -14,21 +14,28 @@ aliases: ["/directory/biochar-innovations-limited/"]
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.biocharinnovations.co.uk" target="_blank" rel="noopener">biocharinnovations.co.uk <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Biochar products<br><small>Blends, packages or trades biochar made by others (soil blends, feed, filters) and sells no removal itself.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Biochar products</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Website</th><td><a href="https://www.biocharinnovations.co.uk" target="_blank" rel="noopener">https://www.biocharinnovations.co.uk</a></td></tr>
-  <tr><th>Status</th><td>No recent evidence<br><small>No dated sign of activity in the last 12 months. That says nothing against the company. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Biochar products.</strong> Blends, packages or trades biochar made by others (soil blends, feed, filters) and sells no removal itself.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Biochar Innovations Limited is a small UK startup founded in 2022 (Companies House no. 14173416, registered in Halifax, England), with ties to North Berwick, Scotland. With Innovate UK support and the University of Edinburgh's School of Geosciences, it has developed a biochar-based, carbon-negative fertiliser. In 2023 it raised about £116k from Apollo investors, matched by a £316k Innovate UK grant.
 
-![Biochar Innovations website](/screenshots/biochar-innovations.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/biochar-innovations.png" alt="Homepage of Biochar Innovations" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
@@ -42,6 +49,4 @@ Biochar Innovations Limited is a small UK startup founded in 2022 (Companies Hou
 - **2026-11-16:** Classified as Biochar, supplier ([source](https://www.biocharinnovations.co.uk/))
 - **2026-11-16:** Added to the directory ([source](https://www.linkedin.com/company/biochar-innovations-limited))
 
----
-
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

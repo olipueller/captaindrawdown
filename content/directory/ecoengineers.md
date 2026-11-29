@@ -14,27 +14,36 @@ company_country: "United States"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-23</span> <span class="why">Rests on a post dated 2026-11-23 on its website and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.ecoengineers.us/" target="_blank" rel="noopener">ecoengineers.us <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/ecoengineers/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Measurement and verification</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://www.ecoengineers.us/" target="_blank" rel="noopener">https://www.ecoengineers.us/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ecoengineers/" target="_blank" rel="noopener">ecoengineers</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-23)</small><br><small>Rests on a post dated 2026-11-23 on its website and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Measurement and verification.</strong> Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 EcoEngineers is a US consulting, auditing and advisory firm founded in 2009 that works on low-carbon fuels, greenhouse gas accounting and carbon markets. It does third-party verification under accreditation from the ANSI National Accreditation Board, life-cycle analysis, and project development in voluntary and compliance carbon markets. Since 2022 it has developed methodologies for carbon dioxide removal technologies such as ocean-based removal and mineralization. The British assurance company LRQA acquired it in 2025.
 
-![EcoEngineers website](/screenshots/ecoengineers.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/ecoengineers.png" alt="Homepage of EcoEngineers" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -46,11 +55,15 @@ EcoEngineers is a US consulting, auditing and advisory firm founded in 2009 that
 - **2026-04-19:** Website address added
 - **2026-04-19:** Added to the directory
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-09-03:** EcoEngineers: We’re proud to share that EcoEngineers, an LRQA company, has been named a qualified ... ([source](https://www.linkedin.com/company/ecoengineers/#post-c84a55bcd980))
 - **2026-09-03:** EcoEngineers: As an approved auditor under the Ammonia Energy Association ’s Ammonia Certification ... ([source](https://www.linkedin.com/company/ecoengineers/#post-8c4fa8764daa))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

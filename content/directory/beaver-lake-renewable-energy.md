@@ -15,15 +15,16 @@ company_country: "United States"
 
 <div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> SunGas Renewables announced on 12 June 2026 that it ceases further development of the Beaver Lake Biofuels project in Louisiana. (<a href="https://sungasrenewables.com/sungas-announces-cessation-of-beaver-lake-biofuels-project/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
 
-<table class="company-facts">
+<p class="cd-cbtns"><a class="cd-btn" href="https://beaverlakerenewable.com/" target="_blank" rel="noopener">beaverlakerenewable.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/beaver-lake-renewable-energy/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Biomass to hydrogen or fuels with CCS<br><small>Gasifies or converts biomass into hydrogen or fuels and stores the CO2 of the process.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Biomass to hydrogen or fuels with CCS</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://beaverlakerenewable.com/" target="_blank" rel="noopener">https://beaverlakerenewable.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/beaver-lake-renewable-energy/" target="_blank" rel="noopener">beaver-lake-renewable-energy</a></td></tr>
   <tr><th>Status</th><td>Closed (12 June 2026)</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biomass to hydrogen or fuels with CCS.</strong> Gasifies or converts biomass into hydrogen or fuels and stores the CO2 of the process.</p></details>
 
 ## About
 
@@ -43,6 +44,4 @@ Beaver Lake Renewable Energy LLC is a wholly-owned subsidiary of SunGas Renewabl
 - **2026-04-19:** Website address added
 - **2026-04-19:** Added to the directory
 
----
-
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

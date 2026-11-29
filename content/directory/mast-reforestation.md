@@ -16,24 +16,30 @@ company_country: "United States"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biomass burial projects (MT1 and the planned OR1) count as durable carbon removal here. Reforestation, the Silvaseed and Cal Forest nurseries, and forest carbon credits such as those from the Henry Creek project in Oregon do not.</p></div>
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2030-03-31 (registry read 2026-11-16) and 3 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.mastreforest.com/" target="_blank" rel="noopener">mastreforest.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/mast-reforest/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://www.mastreforest.com/" target="_blank" rel="noopener">https://www.mastreforest.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/mast-reforest/" target="_blank" rel="noopener">mast-reforest</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2030-03-31 (registry read 2026-11-16) and 3 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2030-03-31)</small></td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biomass burial on land.</strong> Buries or vaults wood or other biomass so that it does not decay.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Mast Reforestation is a Seattle-based public benefit corporation that buries fire-killed trees from wildfire sites in low-oxygen chambers on land and uses the carbon credit revenue to replant the burned areas. Its first site, Wood Preserve MT1 in Bighorn County, Montana, delivered 4,277 Puro.earth CORCs in the first quarter of 2026, with buyers including Royal Bank of Canada and CNaught. A second burial project, OR1 in Oregon, targets more than 60,000 tonnes of credits by the second quarter of 2028, according to its website. The company also runs reforestation projects and the Silvaseed and Cal Forest conifer nurseries.
 
-![Mast Reforestation website](/screenshots/mast-reforestation.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/mast-reforestation.png" alt="Homepage of Mast Reforestation" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 ## Registry Activity
 
@@ -44,11 +50,10 @@ Projects that carbon-credit registries list under this company's name:
 
 <small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). Refreshed monthly.</small>
 
-## Registry Memberships
-
-- Puro.earth
-
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -57,11 +62,15 @@ Projects that carbon-credit registries list under this company's name:
 - **2026-04-18:** Classified as Biomass Burial, supplier ([source](https://www.prnewswire.com/news-releases/mast-reforestation-sells-out-mt1-biomass-burial-credits-with-bain--company-and-bmo-joining-as-buyers-302742040.html))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-08-02:** Tau Carbon: Congratulations to Mast Reforestation on selling out MT1 in under six weeks. Bain ... ([source](https://www.linkedin.com/company/tau-carbon/#post-1ba07a1544b4))
 - **2026-05-22:** EFM, Anew Climate And Mast Reforestation Issue Verified Credits From Henry Creek Project ([source](https://carbonherald.com/efm-anew-climate-and-mast-reforestation-issue-verified-credits-from-henry-creek-project/))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

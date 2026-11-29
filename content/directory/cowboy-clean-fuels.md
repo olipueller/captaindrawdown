@@ -16,28 +16,37 @@ company_country: "United States"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biogenic CO2 that stays adsorbed in the Powder River Basin coal seams counts as removal; the methane that is produced and sold as renewable natural gas is burned again and does not count.</p></div>
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-05</span> <span class="why">Rests on a public mention on 2026-11-05 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://cowboycleanfuels.com/" target="_blank" rel="noopener">cowboycleanfuels.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/cowboy-clean-fuels/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>Biomass processing and storage<br><small>Dries, compacts or otherwise stabilises biomass for long-term storage, or stores its carbon in another durable form.</small></td></tr>
+  <tr><th>Method</th><td>Biomass processing and storage</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://cowboycleanfuels.com/" target="_blank" rel="noopener">https://cowboycleanfuels.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cowboy-clean-fuels/" target="_blank" rel="noopener">cowboy-clean-fuels</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-05)</small><br><small>Rests on a public mention on 2026-11-05 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biomass processing and storage.</strong> Dries, compacts or otherwise stabilises biomass for long-term storage, or stores its carbon in another durable form.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Cowboy Clean Fuels is a Denver-headquartered climate-tech company spun out of the University of Wyoming in 2020 that commercializes a patented BiCRS+RNG process: biomass is injected into depleted coalbed methane wells in Wyoming's Powder River Basin, where microbes convert it to renewable natural gas while CO2 is adsorbed and stored in the coal seam. Its Triangle Unit (TRECCS) Project began commercial injection in 2024, and in 2025 CCF signed a 10-year offtake agreement with Mercuria, released an ISO 14064-2 aligned BiCRS+RNG methodology with EcoEngineers, and partnered with Mangrove Systems on digital MRV.
 
-![Cowboy Clean Fuels website](/screenshots/cowboy-clean-fuels.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/cowboy-clean-fuels.png" alt="Homepage of Cowboy Clean Fuels" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -45,6 +54,9 @@ Cowboy Clean Fuels is a Denver-headquartered climate-tech company spun out of th
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Biomass Burial, supplier ([source](https://cowboycleanfuels.com/cdr/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+</div>
+<div>
 
 ### News that name the company
 
@@ -56,6 +68,7 @@ Cowboy Clean Fuels is a Denver-headquartered climate-tech company spun out of th
 
 <details class="cd-older-news"><summary>Older news (7)</summary><ul><li><strong>2026-09-28:</strong> Cowboy Clean Fuels Completes First CDR Credit Sale via Milkywire, Backed by Salesforce | ... (<a href="https://www.kucoin.com/news/flash/cowboy-clean-fuels-completes-first-cdr-credit-sale-via-milkywire-backed-by-salesforce" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-07:</strong> C-Capsule: We’re excited to support Cowboy Clean Fuels and Absolute Climate raising the bar for ... (<a href="https://www.linkedin.com/company/c-capsule/#post-97784a80b61f" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-30:</strong> C-Capsule: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership to ... (<a href="https://www.linkedin.com/company/c-capsule/#post-c510d507effe" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-08:</strong> Absolute Climate: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a ... (<a href="https://www.linkedin.com/company/we-are-absolute-climate/#post-858b925b990d" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-29:</strong> Evident: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership to ... (<a href="https://www.linkedin.com/company/international-rec-services/#post-72161c507b55" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-22:</strong> Evident: We’re excited to support Cowboy Clean Fuels and Absolute Climate raising the bar for ... (<a href="https://www.linkedin.com/company/international-rec-services/#post-7c39e486f22e" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-22:</strong> Cowboy Clean Fuels announces its carbon credits are verified and ready for purchase | Local News | ... (<a href="https://www.gillettenewsrecord.com/news/local/article_f60a873d-3134-4f24-874d-103605a9f340.html" rel="noopener nofollow">source</a>)</li></ul></details>
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

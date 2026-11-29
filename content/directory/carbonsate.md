@@ -14,25 +14,31 @@ company_country: "Germany"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2029-12-31 (registry read 2026-11-16) and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonsate.com/" target="_blank" rel="noopener">carbonsate.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbonsate/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Biomass burial on land<br><small>Buries or vaults wood or other biomass so that it does not decay.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
-  <tr><th>Website</th><td><a href="https://www.carbonsate.com/" target="_blank" rel="noopener">https://www.carbonsate.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonsate/" target="_blank" rel="noopener">carbonsate</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-16)</small><br><small>Rests on a Puro.earth project with a crediting period running until 2029-12-31 (registry read 2026-11-16) and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>CDI portfolio</th><td>yes <small>(a portfolio company of Carbon Drawdown Initiative, which publishes this website)</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2029-12-31)</small></td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biomass burial on land.</strong> Buries or vaults wood or other biomass so that it does not decay.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Carbonsate is a Berlin-based carbon removal supplier founded in 2023 that develops terrestrial biomass storage projects in Namibia, Cameroon, Colombia, and Bulgaria. Its flagship Otjiwarongo project in Namibia harvests encroaching bush and stores it in sealed, oxygen-free underground pits, and in January 2026 issued its first 799 Puro.earth-certified credits as the 100th certified facility on the registry.
 
-![Carbonsate website](/screenshots/carbonsate.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/carbonsate.png" alt="Homepage of Carbonsate" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 ## Registry Activity
 
@@ -43,17 +49,19 @@ Projects that carbon-credit registries list under this company's name:
 
 <small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). Refreshed monthly.</small>
 
-## Registry Memberships
-
-- Puro.earth
-
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
 - **2026-11-28:** Method set to Biomass burial on land ([source](https://www.carbonsate.com/))
 - **2026-04-18:** Classified as Biomass Burial, supplier ([source](https://carbonherald.com/carbonsate-marks-first-credit-issuance-from-its-puro-earth-certified-biomass-storage-project/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+</div>
+<div>
 
 ### News that name the company
 
@@ -65,6 +73,7 @@ Projects that carbon-credit registries list under this company's name:
 
 <details class="cd-older-news"><summary>Older news (8)</summary><ul><li><strong>2026-08-18:</strong> Senken and Carbonsate Sign 50,000-Tonne Biomass Storage Deal in Namibia (<a href="https://igrownews.com/senken-latest-news/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-17:</strong> Senken and Carbonsate Sign EU's Largest Biomass Storage Deal: 50,000 Tonnes of Permanent Carbon ... (<a href="https://uk.advfn.com/stock-market/share-news/Senken-and-Carbonsate-Sign-EUs-Largest-Biomass-Sto/99133239" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-17:</strong> Senken et Carbonsate signent le plus important contrat de stockage de biomasse de l'Union ... (<a href="https://www.prnewswire.com/news-releases/senken-et-carbonsate-signent-le-plus-important-contrat-de-stockage-de-biomasse-de-lunion-europeenne--50-000-tonnes-de-carbone-eliminees-de-maniere-permanente-302851879.html" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-17:</strong> Senken und Carbonsate unterzeichnen Europas größten Deal für Biomasse-Speicherung: 50.000 Tonnen ... (<a href="https://www.prnewswire.com/news-releases/senken-und-carbonsate-unterzeichnen-europas-groWten-deal-fur-biomasse-speicherung-50-000-tonnen-permanentes-co2-removal-302851903.html" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-17:</strong> Senken And Carbonsate Ink Europe’s Largest Biomass Storage Deal To Date (<a href="https://carbonherald.com/senken-and-carbonsate-ink-europes-largest-biomass-storage-deal-to-date/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-03:</strong> Carbonsate: Carbonsate is part of the Carbon Business Council’s Direct Biomass Storage Coalition ... (<a href="https://www.linkedin.com/company/carbonsate/#post-c6dbd5ade4d8" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-24:</strong> #vivatech #carbonremoval #climatetech #innovation | Carbonsate (<a href="https://www.linkedin.com/feed/update/urn:li:share:7474808390699909121/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-24:</strong> #gitexeurope #climatetech #carbonremoval #innovation | Carbonsate (<a href="https://www.linkedin.com/feed/update/urn:li:share:7474819543136362496/" rel="noopener nofollow">source</a>)</li></ul></details>
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

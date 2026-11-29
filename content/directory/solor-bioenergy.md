@@ -17,28 +17,37 @@ aliases: ["/directory/solör-bioenergy/"]
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar from the pyrolysis units, when it is used in a way that keeps the carbon stored, counts as carbon removal. Heat, steam, electricity, pellets and briquettes come from burning biomass and are not removal.</p></div>
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-14</span> <span class="why">Rests on a public mention on 2026-09-14.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://solorbioenergi.com/" target="_blank" rel="noopener">solorbioenergi.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/sol%C3%B6r-bioenergi-ab/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
-  <tr><th>Website</th><td><a href="https://solorbioenergi.com/" target="_blank" rel="noopener">https://solorbioenergi.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/sol%C3%B6r-bioenergi-ab/" target="_blank" rel="noopener">sol%C3%B6r-bioenergi-ab</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-14)</small><br><small>Rests on a public mention on 2026-09-14. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Open roles</th><td>2 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Solör Bioenergi is an energy company that produces district heating, steam and electricity from forestry by-products and recovered wood at about 300 locations, mainly in Sweden and Norway. It also makes wood pellets and briquettes, recovers energy from impregnated waste wood and runs water, heating and cooling systems for customers. At several of its district heating plants, including Skurup, Svedala, Munka-Ljungby, Herrljunga and Ulricehamn, pyrolysis units produce biochar alongside heat. District heating is the main business, and biochar is a side stream.
 
-![Solör Bioenergy website](/screenshots/solor-bioenergy.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/solor-bioenergy.png" alt="Homepage of Solör Bioenergy" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -52,10 +61,14 @@ Solör Bioenergi is an energy company that produces district heating, steam and 
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://bioenergyinternational.com/solor-bioenergi-enters-biochar-production-collaboration/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-09-14:** Solör Bioenergy: https://lnkd.in/e7muktQE Solör Bioenergi Utility Solutions förvärvar Trosabygdens ... ([source](https://www.linkedin.com/company/sol%c3%b6r-bioenergi-ab/#post-3e3d727cb22c))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

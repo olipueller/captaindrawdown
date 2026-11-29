@@ -16,23 +16,29 @@ company_country: "United States"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the fermentation CO2 that is captured and injected underground counts as durable carbon removal. The ethanol itself is sold as fuel and burned, so ethanol production is not removal.</p></div>
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--suspect"><span class="cd-sdot" aria-hidden="true"></span><b>Suspect</b> <span class="when">newest dated evidence 2026-07-04</span> <span class="why">Has a public mention on 2026-07-04, but its website shows a parked or abandoned domain (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.cardinalethanol.com/" target="_blank" rel="noopener">cardinalethanol.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/cardinal-ethanol-llc/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Fermentation CO2 with storage<br><small>Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Fermentation CO2 with storage</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://www.cardinalethanol.com/" target="_blank" rel="noopener">https://www.cardinalethanol.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/cardinal-ethanol-llc/" target="_blank" rel="noopener">cardinal-ethanol-llc</a></td></tr>
-  <tr><th>Status</th><td>Suspect <small>(newest dated evidence: 2026-07-04)</small><br><small>Has a public mention on 2026-07-04, but its website shows a parked or abandoned domain (2026-11-28). <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Fermentation CO2 with storage.</strong> Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Cardinal Ethanol produces corn ethanol at its plant in Union City, Indiana, with a capacity of roughly 135 to 140 million gallons per year. Through One Carbon Partnership, a 50/50 joint venture with Vault 44.01, it is developing a project to capture the biogenic CO2 released during fermentation and inject it into a deep saline formation for permanent storage. In April 2026 EPA Region 5 issued a final Class VI permit for the project allowing injection of up to 450,000 tonnes of CO2 per year.
 
-![Cardinal Ethanol website](/screenshots/cardinal-ethanol.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/cardinal-ethanol.png" alt="Homepage of Cardinal Ethanol" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
@@ -46,6 +52,4 @@ Cardinal Ethanol produces corn ethanol at its plant in Union City, Indiana, with
 - **2026-04-19:** Classified as BECCS, supplier ([source](https://www.epa.gov/newsreleases/epa-approves-carbon-storage-permit-randolph-county-indiana))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
----
-
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

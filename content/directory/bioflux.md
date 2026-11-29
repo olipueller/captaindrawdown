@@ -14,27 +14,36 @@ company_country: "Netherlands"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-17</span> <span class="why">Rests on a public mention on 2026-10-17.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.bioflux.earth/" target="_blank" rel="noopener">bioflux.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/bioflux-eu/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Services and field building</td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
-  <tr><th>Website</th><td><a href="https://www.bioflux.earth/" target="_blank" rel="noopener">https://www.bioflux.earth/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bioflux-eu/" target="_blank" rel="noopener">bioflux-eu</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-17)</small><br><small>Rests on a public mention on 2026-10-17. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Services and field building.</strong> Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 BioFlux is a consultancy focused on biochar carbon removal project development. It guides project developers and empowers existing biochar producers by working on topics related to biomass waste streams, biochar, pyrolysis, and carbon credits. Services include designing pathways from production to certified carbon credits, including LCAs, project design documentation, MRV system setup, and registry submission support for Puro.Earth, Isometric, Riverse, CSI and VERRA.
 
-![BioFlux website](/screenshots/bioflux.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/bioflux.png" alt="Homepage of BioFlux" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -42,10 +51,14 @@ BioFlux is a consultancy focused on biochar carbon removal project development. 
 - **2026-04-19:** Classified as Biochar, enabling company ([source](https://www.bioflux.earth/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-09-01:** IDH, reVive, and BioFlux Publish Report on In-Setting Biochar Applications Across Agricultural ... ([source](https://biochartoday.com/news/idh-revive-and-bioflux-publish-report-on-in-setting-biochar-applications-across-agricultural-supply-chains/))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

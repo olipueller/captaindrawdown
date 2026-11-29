@@ -15,23 +15,29 @@ aliases: ["/directory/c-capture-ltd/"]
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-04</span> <span class="why">Rests on a post dated 2026-04 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://c-capture.co.uk/" target="_blank" rel="noopener">c-capture.co.uk <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/c-capture-ltd-university-of-leeds/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Capture technology<br><small>Supplies capture equipment for biogenic CO2 sources and runs no storage project of its own.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs</td></tr>
+  <tr><th>Method</th><td>Capture technology</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Website</th><td><a href="https://c-capture.co.uk/" target="_blank" rel="noopener">https://c-capture.co.uk/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/c-capture-ltd-university-of-leeds/" target="_blank" rel="noopener">c-capture-ltd-university-of-leeds</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-04)</small><br><small>Rests on a post dated 2026-04 on its website. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on the BECCS pathway</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: equipment and inputs.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Capture technology.</strong> Supplies capture equipment for biogenic CO2 sources and runs no storage project of its own.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 C-Capture is a 2009 University of Leeds spinout based in Leeds, UK, developing a low-hazard, non-amine solvent system for post-combustion CO2 capture from industrial flue gases, with pilot deployments at Drax Power Station for BECCS and at Heidelberg Materials and Pilkington sites. In March 2025 the company carried out mass redundancies after cancelling a planned 2025 fundraise; Drax is providing bridging funding to keep the firm solvent while a buyer is sought, and only a small number of staff have been retained.
 
-![C-Capture website](/screenshots/c-capture.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/c-capture.png" alt="Homepage of C-Capture" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
@@ -48,6 +54,4 @@ C-Capture is a 2009 University of Leeds spinout based in Leeds, UK, developing a
 - **2026-04-19:** Website address added
 - **2026-04-19:** Added to the directory
 
----
-
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

@@ -14,27 +14,36 @@ company_country: "Denmark"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-02</span> <span class="why">Rests on a public mention on 2026-11-02.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.gaia-ccs.dk/" target="_blank" rel="noopener">gaia-ccs.dk <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/gaia_3/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Waste-to-energy with CCS<br><small>Captures CO2 at waste incinerators; the biogenic share counts as removal.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Waste-to-energy with CCS</td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
-  <tr><th>Website</th><td><a href="https://www.gaia-ccs.dk/" target="_blank" rel="noopener">https://www.gaia-ccs.dk/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/gaia_3/" target="_blank" rel="noopener">gaia_3</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-02)</small><br><small>Rests on a public mention on 2026-11-02. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a division of a larger company</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Waste-to-energy with CCS.</strong> Captures CO2 at waste incinerators; the biogenic share counts as removal.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Gaia is a Danish joint venture (Gaia ProjectCo P/S) between Copenhagen Infrastructure Partners' Energy Transition Fund (majority) and municipal waste-to-energy operator Vestforbrænding, developing a full-scale amine-based carbon capture retrofit at the Glostrup incineration facility. The project targets up to 500,000 tonnes of CO₂ captured annually from 2029, with the biogenic portion sold as carbon removal credits; Microsoft signed a 2.95 Mt offtake agreement in July 2025.
 
-![Gaia website](/screenshots/gaia.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/gaia.png" alt="Homepage of Gaia" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -47,11 +56,15 @@ Gaia is a Danish joint venture (Gaia ProjectCo P/S) between Copenhagen Infrastru
 - **2026-04-19:** Classified as BECCS, supplier ([source](https://www.gaia-ccs.dk/about-us/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-11-02:** Applied Gaia: Biochar is a shovel-ready climate solution, but regulatory frameworks were built for ... ([source](https://www.linkedin.com/company/appliedgaia-corporation/#post-b467342fc1b5))
 - **2026-10-17:** Treeconomy: Today we’re announcing a new contract with the European Space Agency. Project GAIA-M ... ([source](https://www.linkedin.com/company/treeconomyltd/#post-d79ce7d68800))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

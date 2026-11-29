@@ -16,27 +16,36 @@ company_country: "Switzerland"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Most projects certified under Gold Standard are emission reductions and do not count as removal. The durable removal part is its biochar carbon removal methodology.</p></div>
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-22</span> <span class="why">Rests on a public mention on 2026-11-22.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.goldstandard.org/" target="_blank" rel="noopener">goldstandard.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/gold-standard/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Registry and standard</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
-  <tr><th>Website</th><td><a href="https://www.goldstandard.org/" target="_blank" rel="noopener">https://www.goldstandard.org/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/gold-standard/" target="_blank" rel="noopener">gold-standard</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-22)</small><br><small>Rests on a public mention on 2026-11-22. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Registry and standard.</strong> Issues credits or writes the rules they are issued under.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Gold Standard is an independent NGO based in Châtelaine, Geneva, Switzerland. It sets standards and methodologies for certifying climate and sustainable development projects, covering both emission reductions and carbon removals. It operates the Impact Registry, a public record of certified projects and issued credits, and a marketplace that connects buyers with projects. In November 2026 it published a biochar methodology for durable carbon removal at distributed and industrial scales, which news reports describe as including a 200-year storage test.
 
-![Gold Standard website](/screenshots/gold-standard.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/gold-standard.png" alt="Homepage of Gold Standard" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -48,6 +57,9 @@ Gold Standard is an independent NGO based in Châtelaine, Geneva, Switzerland. I
 - **2026-04-19:** Website address added
 - **2026-04-19:** Added to the directory
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-11-20:** Gold Standard: Chile has recognised Gold Standard as an eligible programme under its Article 6 ... ([source](https://www.linkedin.com/company/gold-standard/#post-ec54238503ec))
@@ -58,6 +70,7 @@ Gold Standard is an independent NGO based in Châtelaine, Geneva, Switzerland. I
 
 <details class="cd-older-news"><summary>Older news (20)</summary><ul><li><strong>2026-11-03:</strong> Gold Standard Unveils First Biochar Methodology For Projects Of All Scales (<a href="https://carbonherald.com/gold-standard-unveils-first-biochar-methodology-for-projects-of-all-scales/" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-15:</strong> Combined Verra, Gold Standard carbon credit retirements down 9% in H1 2026 -report « Carbon ... (<a href="https://carbon-pulse.com/560555/" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-14:</strong> CarbonMeld: Gold Standard has revised Paris alignment rules for 2026 vintages, easing the ... (<a href="https://www.linkedin.com/company/carbonmeld/#post-c778bdeb3c7d" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-09:</strong> Europe Issues First Gold Standard Soil Carbon Credits (<a href="https://serrarigroup.com/europe-issues-first-gold-standard-soil-carbon-credits/" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-08:</strong> Europe’s Soil Carbon Market Gets a First: Gold Standard Credits Issued in France and ... (<a href="https://carboncredits.com/europe-soil-carbon-market-gold-standard-credits/" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-08:</strong> First European Credits Under Gold Standard’s Soil Organic CO2 Framework Methodology Now Available ... (<a href="https://carbonherald.com/first-european-credits-under-gold-standards-soil-organic-co2-framework-methodology-now-available-on-the-market/" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-07:</strong> South Pole, Gaïago Issue Europe’s First Gold Standard Soil Carbon Credits - ESG News (<a href="https://esgnews.com/south-pole-gaiago-issue-europes-first-gold-standard-soil-carbon-credits/" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-07:</strong> Gold Standard: Without healthy soil, life on our planet cannot thrive. It is not only a critical ... (<a href="https://www.linkedin.com/company/gold-standard/#post-1d2a7c299ecb" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-02:</strong> Gold Standard: Hard-to-abate sectors need real action today, not just 2050 targets We are seeing ... (<a href="https://www.linkedin.com/company/gold-standard/#post-981c9cca2bfb" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-02:</strong> Gold Standard: Carbon markets are evolving quickly, with rising integrity expectations. Here are ... (<a href="https://www.linkedin.com/company/gold-standard/#post-e25e47dea997" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-29:</strong> Andes: We’re excited to share that Gold Standard’s Microbial Carbon Dioxide Mineralisation ... (<a href="https://www.linkedin.com/company/andesbio/#post-7b4f2165608b" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-26:</strong> Gold Standard: New Gold Standard tool strengthens requirements to demonstrate that climate ... (<a href="https://www.linkedin.com/company/gold-standard/#post-cb6406cb6d93" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-25:</strong> Verra: Gold Standard and Verra have launched a new tool to help host countries report ... (<a href="https://www.linkedin.com/company/verrastandards/#post-009dc314f731" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-20:</strong> Gold Standard And Verra Launch Tool To Simplify Article 6.2 Carbon Reporting (<a href="https://carbonherald.com/gold-standard-and-verra-launch-tool-to-simplify-article-6-2-carbon-reporting/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-06:</strong> Phlair: Interview: EU should reform #ETS to include direct air capture, the “gold standard” for ... (<a href="https://www.linkedin.com/company/phlair/#post-9e960680a651" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-04:</strong> Gold Standard: July technical round-up Carbon markets are evolving quickly, with rising ... (<a href="https://www.linkedin.com/company/gold-standard/#post-a76823a92e29" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-25:</strong> Agasco: Agasco’s Nigerian Cookstove Project Awarded Gold Standard’s CCP Label! Agasco is proud to ... (<a href="https://www.linkedin.com/company/agasco/#post-a207691b9e1d" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-25:</strong> Agasco: Gold Standard is pleased to announce that we have labelled the first ICVCM Core Carbon ... (<a href="https://www.linkedin.com/company/agasco/#post-10c27d58b1ad" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-07:</strong> Gold Standard Adds First Traditional Political Risk Insurer To CORSIA-Approved List (<a href="https://carbonherald.com/gold-standard-adds-first-traditional-political-risk-insurer-to-corsia-approved-list/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-03:</strong> EU should reform carbon market to include direct air capture, the “gold standard” for removals ... (<a href="https://www.cleanenergywire.org/news/eu-should-reform-carbon-market-include-direct-air-capture-gold-standard-removals-start-ceo" rel="noopener nofollow">source</a>)</li></ul></details>
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

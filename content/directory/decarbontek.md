@@ -15,28 +15,37 @@ aliases: ["/directory/decarbon/"]
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 1 open role on the cdrjobs board on 2026-11-28 and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.decarbon.tech/" target="_blank" rel="noopener">decarbon.tech <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/decarbontek/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Sorbents and components<br><small>Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs</td></tr>
+  <tr><th>Method</th><td>Sorbents and components</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://www.decarbon.tech/" target="_blank" rel="noopener">https://www.decarbon.tech/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/decarbontek/" target="_blank" rel="noopener">decarbontek</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-28)</small><br><small>Rests on 1 open role on the cdrjobs board on 2026-11-28 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
   <tr><th>Works for</th><td>companies on the DAC pathway</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: equipment and inputs.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Sorbents and components.</strong> Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Decarbontek, Inc. is a Woburn, Massachusetts company that makes solid carbon capture materials and equipment. Its core material is DCF-1, a metal-organic framework built from zinc and citrate. The company winds it into structured fiber contactors that run fast swing adsorption cycles and regenerate with waste heat or renewable power. It sells modular capture units for industrial point sources and for direct air capture, offers capture as a service, and sells DCF-1 adsorbents and cartridges directly. In 2026 it tested its system at the National Carbon Capture Center, was selected for the Holcim MAQER Ventures Accelerator, and received the CleanTech Materials Innovation Award.
 
-![Decarbontek website](/screenshots/decarbontek.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/decarbontek.png" alt="Homepage of Decarbontek" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -46,11 +55,15 @@ Decarbontek, Inc. is a Woburn, Massachusetts company that makes solid carbon cap
 - **2026-04-19:** Classified as DAC, supplier ([source](https://www.decarbon.tech/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-11-05:** Decarbon: Another milestone reached! Decarbontek has successfully completed parametric testing ... ([source](https://www.linkedin.com/company/decarbontek/#post-ac6a1076e07b))
 - **2026-08-15:** Decarbon: A significant milestone for our team. We’re at the National Carbon Capture Center ... ([source](https://www.linkedin.com/company/decarbontek/#post-518b81487b4f))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

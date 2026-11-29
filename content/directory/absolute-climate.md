@@ -14,27 +14,36 @@ company_country: "United States"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-12</span> <span class="why">Rests on a public mention on 2026-11-12.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.absoluteclimate.com" target="_blank" rel="noopener">absoluteclimate.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/we-are-absolute-climate/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Registry and standard<br><small>Issues credits or writes the rules they are issued under.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Registry and standard</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://www.absoluteclimate.com" target="_blank" rel="noopener">https://www.absoluteclimate.com</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/we-are-absolute-climate/" target="_blank" rel="noopener">we-are-absolute-climate</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-12)</small><br><small>Rests on a public mention on 2026-11-12. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Registry and standard.</strong> Issues credits or writes the rules they are issued under.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Absolute Climate is an independent quality-assurance and standards developer for carbon dioxide removal, headquartered in San Francisco. Its flagship Absolute Carbon Standard (ACS) is a pathway-agnostic framework for certifying CDR credits, deliberately separating standard-setting from credit issuance by partnering with registries such as Evident's C-Capsule and the Northern Trust Carbon Ecosystem. In 2026 it expanded into certification of low-carbon products (e.g. concrete, green steel, SAF) via Environmental Attribute Certificates.
 
-![Absolute Climate website](/screenshots/absolute-climate.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/absolute-climate.png" alt="Homepage of Absolute Climate" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -46,6 +55,9 @@ Absolute Climate is an independent quality-assurance and standards developer for
 - **2026-04-18:** Classified as Enabling Tech, enabling company ([source](https://www.absoluteclimate.com/))
 - **2026-04-18:** Added to the directory ([source](https://carbonherald.com/cowboy-clean-fuels-absolute-climate-and-evident-team-up-for-high-integrity-cdr/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-11-12:** Absolute Climate: Version 2.3 of the Absolute Carbon Standard (ACS) has been published for public ... ([source](https://www.linkedin.com/company/we-are-absolute-climate/#post-d28c79478e9b))
@@ -56,6 +68,7 @@ Absolute Climate is an independent quality-assurance and standards developer for
 
 <details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-08-08:</strong> Absolute Climate: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a ... (<a href="https://www.linkedin.com/company/we-are-absolute-climate/#post-858b925b990d" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-29:</strong> Evident: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership to ... (<a href="https://www.linkedin.com/company/international-rec-services/#post-72161c507b55" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-22:</strong> Evident: We’re excited to support Cowboy Clean Fuels and Absolute Climate raising the bar for ... (<a href="https://www.linkedin.com/company/international-rec-services/#post-7c39e486f22e" rel="noopener nofollow">source</a>)</li></ul></details>
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

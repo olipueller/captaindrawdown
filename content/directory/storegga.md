@@ -17,28 +17,37 @@ aliases: ["/directory/storeggapale-blue-dot-energy/"]
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> CO2 transport and geological storage at Acorn counts as enabling carbon removal only where the stored CO2 is biogenic or captured from the air. Storage of fossil industrial CO2 and the hydrogen projects are not removal.</p></div>
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--suspect"><span class="cd-sdot" aria-hidden="true"></span><b>Suspect</b> <span class="when">newest dated evidence 2026-07-22</span> <span class="why">Has a public mention on 2026-07-22, but its website returns not found (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://storegga.earth/" target="_blank" rel="noopener">storegga.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/storegga/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
-  <tr><th>Method</th><td>CO2 transport and storage<br><small>Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</small></td></tr>
+  <tr><th>Method</th><td>CO2 transport and storage</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Website</th><td><a href="https://storegga.earth/" target="_blank" rel="noopener">https://storegga.earth/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/storegga/" target="_blank" rel="noopener">storegga</a></td></tr>
-  <tr><th>Status</th><td>Suspect <small>(newest dated evidence: 2026-07-22)</small><br><small>Has a public mention on 2026-07-22, but its website returns not found (2026-11-28). <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>CO2 transport and storage.</strong> Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Storegga is a UK developer of carbon capture and storage and hydrogen projects and the holding company of Pale Blue Dot Energy. It is the lead developer of the Acorn CCS project at St Fergus in Aberdeenshire, which plans to transport CO2 and store it in geological formations under the North Sea. Storegga has also partnered with Carbon Engineering on direct air capture plans in north-east Scotland. In December 2025 the company announced a sales process for its portfolio of assets, including its 30% stake in Acorn.
 
-![Storegga website](/screenshots/storegga.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/storegga.png" alt="Homepage of Storegga" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -52,10 +61,14 @@ Storegga is a UK developer of carbon capture and storage and hydrogen projects a
 - **2026-04-18:** Classified as DAC, supplier ([source](https://storegga.earth/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-07-22:** Storegga/Pale Blue Dot Energy: Today, we welcomed Chancellor of the Exchequer, Rt Hon Rachel ... ([source](https://www.linkedin.com/company/storegga-geotechnologies/#post-acb6b9fc0770))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

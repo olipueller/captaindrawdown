@@ -16,27 +16,36 @@ company_country: "United Kingdom"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the stored CO2 from the biogenic share of the waste, about half according to the company, counts as durable carbon removal. Capturing fossil CO2 from the plastic and other fossil waste is an emissions reduction, and the core waste treatment and power business is not removal.</p></div>
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-09</span> <span class="why">Rests on a public mention on 2026-11-09.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://enfinium.co.uk/" target="_blank" rel="noopener">enfinium.co.uk <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/enfiniumuk/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Waste-to-energy with CCS<br><small>Captures CO2 at waste incinerators; the biogenic share counts as removal.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Waste-to-energy with CCS</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Website</th><td><a href="https://enfinium.co.uk/" target="_blank" rel="noopener">https://enfinium.co.uk/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/enfiniumuk/" target="_blank" rel="noopener">enfiniumuk</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-09)</small><br><small>Rests on a public mention on 2026-11-09. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Waste-to-energy with CCS.</strong> Captures CO2 at waste incinerators; the biogenic share counts as removal.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 enfinium operates energy-from-waste plants in the UK that burn unrecyclable waste to generate electricity and heat. It runs five facilities, including Ferrybridge 1 and 2 in West Yorkshire and Parc Adfer, with a sixth under construction. The company is adding carbon capture and storage to these plants. Flintshire County Council has approved its planning application for a carbon capture plant at Parc Adfer, and it has opened a public consultation on carbon capture at Ferrybridge 1 and 2. Around half of the waste it receives is biogenic, so storing the captured CO2 from that share would count as carbon removal.
 
-![enfinium website](/screenshots/enfinium.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/enfinium.png" alt="Homepage of enfinium" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -46,6 +55,9 @@ enfinium operates energy-from-waste plants in the UK that burn unrecyclable wast
 - **2026-04-19:** Website address added
 - **2026-04-19:** Classified as BECCS, supplier ([source](https://enfinium.co.uk/nuadas-next-generation-carbon-capture-technology-goes-live-at-enfiniums-energy-from-waste-plant/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+</div>
+<div>
 
 ### News that name the company
 
@@ -57,6 +69,7 @@ enfinium operates energy-from-waste plants in the UK that burn unrecyclable wast
 
 <details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-09-24:</strong> enfinium: This time last week, we were in Parliament with UK technology firm Nuada to showcase our ... (<a href="https://www.linkedin.com/company/enfiniumuk/#post-64f5bb86e9b6" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-19:</strong> enfinium limited: A new partnership to manage residual waste and generate homegrown energy. We’re ... (<a href="https://www.linkedin.com/company/enfiniumuk/#post-b0fc8e75fa07" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-22:</strong> enfinium: A major milestone for enfinium Kelvin! This week, our new Kelvin Energy from Waste ... (<a href="https://www.linkedin.com/company/enfiniumuk/#post-308bdb42d904" rel="noopener nofollow">source</a>)</li></ul></details>
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

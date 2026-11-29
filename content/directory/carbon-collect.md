@@ -14,27 +14,36 @@ company_country: "Ireland"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-03</span> <span class="why">Rests on a public mention on 2026-10-03.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://carboncollect.com/" target="_blank" rel="noopener">carboncollect.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/mechanical-tree/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Solid sorbent<br><small>Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Solid sorbent</td></tr>
   <tr><th>Country</th><td>Ireland</td></tr>
-  <tr><th>Website</th><td><a href="https://carboncollect.com/" target="_blank" rel="noopener">https://carboncollect.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/mechanical-tree/" target="_blank" rel="noopener">mechanical-tree</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-03)</small><br><small>Rests on a public mention on 2026-10-03. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Solid sorbent.</strong> Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Carbon Collect is headquartered in Dublin, Ireland with a wholly owned subsidiary, Carbon Collect Inc. in Delaware, United States, commercializing the MechanicalTree passive DAC technology developed with ASU. In 2025, Carbon Collect installed its Gen-II MechanicalTree, marking a major advance for the DAC field. In January 2025, ASU received an $11.2 million grant to build a carbon capture hub in the Southwest, in partnership with Carbon Collect.
 
-![Carbon Collect website](/screenshots/carbon-collect.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/carbon-collect.png" alt="Homepage of Carbon Collect" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -43,11 +52,15 @@ Carbon Collect is headquartered in Dublin, Ireland with a wholly owned subsidiar
 - **2026-04-18:** Classified as DAC, supplier ([source](https://carboncollect.com/mechanical-tree/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-10-03:** Carbon Collect: Scaling Direct Air Capture Requires Capture Technology, Infrastructure, and an ... ([source](https://www.linkedin.com/company/mechanical-tree/#post-15cad5cce81d))
 - **2026-08-22:** Carbon Collect: June 2026: Carbon Collect launches capital raise to advance next-generation ... ([source](https://www.linkedin.com/company/mechanical-tree/#post-fc27c0b25f71))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

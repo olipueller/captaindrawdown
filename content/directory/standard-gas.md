@@ -17,23 +17,29 @@ aliases: ["/directory/carbon-char-store/", "/directory/standard-gascarbon-char-s
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biochar made from biogenic waste and stored in soil or building materials counts as durable removal. The syngas, the main product, is used as fuel or energy, and char from fossil-derived residual waste does not remove carbon from the atmosphere.</p></div>
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-22</span> <span class="why">Rests on a public mention on 2026-09-22.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://standardgas.com/" target="_blank" rel="noopener">standardgas.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/standardgas/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Biochar as a co-product<br><small>Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Biochar as a co-product</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Website</th><td><a href="https://standardgas.com/" target="_blank" rel="noopener">https://standardgas.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/standardgas/" target="_blank" rel="noopener">standardgas</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-09-22)</small><br><small>Rests on a public mention on 2026-09-22. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar as a co-product.</strong> Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Standard Gas (Standard Gas Technologies Limited) is a London-based company that has developed the SG100, a plant that combines pyrolysis and gas cracking to treat biogenic and residual non-recyclable waste without burning it. Each SG100 is designed to process up to 48,000 tonnes of waste a year into syngas, used for power, transport fuel, hydrogen or chemicals, and into biochar, which makes up 10 to 15% of the output and is meant for soil applications and for cement and concrete. The company offers this biochar as carbon removal through its Carbon Char Store. Its syngas holds End of Waste certification from the UK Environment Agency, and its website quotes Munich Re as having visited its demonstration plant.
 
-![Standard Gas website](/screenshots/standard-gas.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/standard-gas.png" alt="Homepage of Standard Gas" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
@@ -53,6 +59,4 @@ Standard Gas (Standard Gas Technologies Limited) is a London-based company that 
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://standardgas.com/sg100-technology/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
----
-
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

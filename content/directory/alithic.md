@@ -14,28 +14,37 @@ company_country: "United States"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-30</span> <span class="why">Rests on a public mention on 2026-10-30.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://alithic.com/" target="_blank" rel="noopener">alithic.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/alithic/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
-  <tr><th>Method</th><td>Liquid solvent<br><small>Air contacts a liquid (hydroxide or amino-acid solution) that binds CO2; heat regenerates the liquid.</small></td></tr>
+  <tr><th>Method</th><td>Liquid solvent</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://alithic.com/" target="_blank" rel="noopener">https://alithic.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/alithic/" target="_blank" rel="noopener">alithic</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-30)</small><br><small>Rests on a public mention on 2026-10-30. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Liquid solvent.</strong> Air contacts a liquid (hydroxide or amino-acid solution) that binds CO2; heat regenerates the liquid.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Alithic (formerly Earth RepAIR) is a University of Wisconsin–Madison spinout commercializing an integrated DAC + mineralization process that captures CO2 and locks it into a carbon-negative cement replacement. It was selected in Frontier's Fall 2024 prepurchase round and has raised ~$2M+ from investors including Kiko/Clim8 Ventures, IP Group, and WARF.
 
-![Alithic website](/screenshots/alithic.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/alithic.png" alt="Homepage of Alithic" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -48,11 +57,15 @@ Alithic (formerly Earth RepAIR) is a University of Wisconsin–Madison spinout c
 - **2026-04-19:** Classified as DAC, supplier ([source](https://frontierclimate.com/writing/fall-2024-prepurchases))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-10-30:** Alithic: A year ago, we commissioned Alithic's demonstration facility in Madison, Wisconsin. That ... ([source](https://www.linkedin.com/company/alithic/#post-e14b14926baa))
 - **2026-08-23:** Alithic: Our one-year-old eats mineral waste, stores CO2, and has a nameplate capacity of 50 ... ([source](https://www.linkedin.com/company/alithic/#post-68f159b5c647))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

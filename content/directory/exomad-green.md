@@ -14,24 +14,30 @@ company_country: "Bolivia"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-27</span> <span class="why">Rests on a public mention on 2026-11-27 and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.exomadgreen.com/" target="_blank" rel="noopener">exomadgreen.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/exomadgreen/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Biochar production<br><small>Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Bolivia</td></tr>
-  <tr><th>Website</th><td><a href="https://www.exomadgreen.com/" target="_blank" rel="noopener">https://www.exomadgreen.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/exomadgreen/" target="_blank" rel="noopener">exomadgreen</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-27)</small><br><small>Rests on a public mention on 2026-11-27 and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a division of a larger company</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2029-07-16)</small></td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Exomad Green is a specialized division of Exomad, the largest wood exporter in Bolivia. It operates biochar pyrolysis facilities at Riberalta and Concepción with a third under construction in Guarayos, and has surpassed 300,000 delivered CO₂ Removal Certificates (CORCs) certified by Puro.earth, close to 20% of all carbon removal issued to date under the Puro Registry. Under a May 2025 agreement, Microsoft committed to remove at least 1.24 million tonnes of CO₂ over the next decade with Exomad Green.
 
-![Exomad Green website](/screenshots/exomad-green.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/exomad-green.png" alt="Homepage of Exomad Green" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 ## Registry Activity
 
@@ -42,17 +48,19 @@ Projects that carbon-credit registries list under this company's name:
 
 <small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). Refreshed monthly.</small>
 
-## Registry Memberships
-
-- [Puro.earth](https://registry.puro.earth/)
-
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
 - **2026-11-28:** Method set to Biochar production ([source](https://www.exomadgreen.com/))
 - **2026-04-18:** Classified as Biochar, division of a larger company ([source](https://www.exomadgreen.com/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+</div>
+<div>
 
 ### News that name the company
 
@@ -64,6 +72,7 @@ Projects that carbon-credit registries list under this company's name:
 
 <details class="cd-older-news"><summary>Older news (10)</summary><ul><li><strong>2026-09-22:</strong> Exomad Green and Carbonfuture Boost Biochar Carbon Removal Supply (<a href="https://biochartoday.com/news/exomad-green-and-carbonfuture-lock-in-1-1-million-tonnes-of-biochar-carbon-removal-supply-through-2035/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-22:</strong> Biochar LATAM Launches to Accelerate High-Integrity Biochar and Carbon Removal Across Latin ... (<a href="https://www.exomadgreen.com/post/biochar-latam-launches-to-accelerate-high-integrity-biochar-and-carbon-removal-across-latin-america" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-19:</strong> Exomad Green: Agreement secured with Carbonfuture . When we partnered in mid-2023, Carbonfuture ... (<a href="https://www.linkedin.com/company/exomadgreen/#post-37e0b8c705a7" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-18:</strong> Exomad Green And Carbonfuture Expand Biochar Supply Deal To Over 1.1M Tons (<a href="https://carbonherald.com/exomad-green-and-carbonfuture-expand-biochar-supply-deal-to-over-1-1m-tons/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-18:</strong> Exomad Green and Carbonfuture Expand Long-Term Supply as Buyers Prioritize Proven ... (<a href="https://www.exomadgreen.com/post/exomad-green-and-carbonfuture-expand-long-term-supply-as-buyers-prioritize-proven-delivery" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-18:</strong> Exomad Green and Carbonfuture Expand Long-Term Supply | Carbonfuture (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7506327115110473728/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-16:</strong> Exomad Green joins the Negative Emissions Platform | Negative Emissions Platform (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7505949087230218241/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-16:</strong> Exomad Green joins the Negative Emissions Platform (<a href="https://www.negative-emissions.org/updates/exomad-green-joins-the-negative-emissions-platform" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-13:</strong> Exomad Green: Milestone Alert We are proud to announce that Exomad Green has surpassed the ... (<a href="https://www.linkedin.com/company/exomad-green/#post-e3af480a6480" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-20:</strong> Exomad Green, Supercritical Sign 500,000-Ton Biochar Carbon Removal Agreement - ESG Today (<a href="https://www.esgtoday.com/exomad-green-supercritical-sign-500000-ton-biochar-carbon-removal-agreement/" rel="noopener nofollow">source</a>)</li></ul></details>
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

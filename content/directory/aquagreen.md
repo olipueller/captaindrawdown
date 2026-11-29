@@ -14,27 +14,36 @@ company_country: "Denmark"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-25</span> <span class="why">Rests on a public mention on 2026-11-25 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://aquagreen.dk/" target="_blank" rel="noopener">aquagreen.dk <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/aquagreenaps/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonization plants and kilns for biochar producers.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment</td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
-  <tr><th>Website</th><td><a href="https://aquagreen.dk/" target="_blank" rel="noopener">https://aquagreen.dk/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/aquagreenaps/" target="_blank" rel="noopener">aquagreenaps</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-11-25)</small><br><small>Rests on a public mention on 2026-11-25 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: equipment and inputs.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Pyrolysis equipment.</strong> Builds pyrolysis or carbonization plants and kilns for biochar producers.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 AquaGreen is a Danish cleantech company that develops and sells HECLA® integrated steam-drying and pyrolysis systems, primarily for municipal wastewater sludge, producing biochar, renewable thermal energy, and carbon removal credits. The company has raised ~DKK 60M from Marubeni, Nordic Alpha Partners and others, has commercial plants operating in Denmark and Sweden, and signed a 2025 MoU with Alfa Laval for joint market development.
 
-![AquaGreen website](/screenshots/aquagreen.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/aquagreen.png" alt="Homepage of AquaGreen" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -46,6 +55,9 @@ AquaGreen is a Danish cleantech company that develops and sells HECLA® integrat
 - **2026-04-19:** Website address added
 - **2026-04-19:** Added to the directory
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-11-25:** AquaGreen: One plant. Three test settings. Data the whole sector can use. Yesterday at the European ... ([source](https://www.linkedin.com/company/aquagreenaps/#post-91a491a9115f))
@@ -54,6 +66,7 @@ AquaGreen is a Danish cleantech company that develops and sells HECLA® integrat
 - **2026-08-28:** AquaGreen: Congratulations to Severn Trent on leading this pioneering research. Sewage sludge is ... ([source](https://www.linkedin.com/company/aquagreenaps/#post-939b7ca0f0de))
 - **2026-08-14:** AquaGreen: On 3 February 2026, the European Commission adopted the first #CRCF certification ... ([source](https://www.linkedin.com/company/aquagreenaps/#post-b7c26a8fc830))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

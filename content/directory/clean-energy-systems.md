@@ -16,27 +16,36 @@ company_country: "United States"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the bioenergy projects that store biogenic CO2, such as Mendota BECCS, count as durable carbon removal. Capturing and storing CO2 from natural gas, as in the ZEUS project, reduces fossil emissions but is not removal.</p></div>
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-24</span> <span class="why">Rests on a public mention on 2026-07-24.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.cleanenergysystems.com/" target="_blank" rel="noopener">cleanenergysystems.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/parimal-clean-energy-systems/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Biomass power and heat with CCS<br><small>Burns biomass for power or heat, captures the CO2 and stores it underground.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Biomass power and heat with CCS</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://www.cleanenergysystems.com/" target="_blank" rel="noopener">https://www.cleanenergysystems.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/parimal-clean-energy-systems/" target="_blank" rel="noopener">parimal-clean-energy-systems</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-07-24)</small><br><small>Rests on a public mention on 2026-07-24. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biomass power and heat with CCS.</strong> Burns biomass for power or heat, captures the CO2 and stores it underground.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Clean Energy Systems, based in Rancho Cordova, California, develops oxy-fuel combustion systems derived from rocket engine designs. They burn natural gas, syngas or biomass-derived gas with pure oxygen and produce a stream of steam and CO2 from which the CO2 can be captured for geologic storage. Its bioenergy work centers on the Mendota BECCS project in California, which it develops with Chevron, SLB and Microsoft, as reported in 2024. The company also applies the technology to fossil gas with CCS, including the ZEUS project with Petronas, MISC and Aker Solutions, and it operates the Kimberlina oxy-combustion test facility.
 
-![Clean Energy Systems website](/screenshots/clean-energy-systems.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/clean-energy-systems.png" alt="Homepage of Clean Energy Systems" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -46,10 +55,14 @@ Clean Energy Systems, based in Rancho Cordova, California, develops oxy-fuel com
 - **2026-04-18:** Classified as BECCS, supplier ([source](https://www.cleanenergysystems.com/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-07-24:** Clean Energy Systems: ZEUS Agreement Signed at Energy Asia 2025, Accelerating Pathway to ... ([source](https://www.linkedin.com/company/clean-energy-systems-inc./#post-ff04be7e8dda))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

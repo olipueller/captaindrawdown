@@ -14,27 +14,36 @@ company_country: "Sweden"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-04</span> <span class="why">Rests on a public mention on 2026-10-04.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://catch23.se/" target="_blank" rel="noopener">catch23.se <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/catch-23se/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Services and field building</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
-  <tr><th>Website</th><td><a href="https://catch23.se/" target="_blank" rel="noopener">https://catch23.se/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/catch-23se/" target="_blank" rel="noopener">catch-23se</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-04)</small><br><small>Rests on a public mention on 2026-10-04. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on the BECCS pathway</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Services and field building.</strong> Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Catch 23 AB is a Swedish reseller/broker of carbon removal certificates (CRCs), founded in 2020/2021 and headquartered in Stockholm. The company has an agreement with Stockholm Exergi to market and sell CRCs from the latter's planned Värtan BECCS facility to Nordic corporate buyers seeking to neutralize hard-to-abate emissions. Catch 23 does not physically capture or store CO2 itself — it operates purely as a brokerage/retail intermediary in the CDR value chain.
 
-![Catch 23 website](/screenshots/catch-23.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/catch-23.png" alt="Homepage of Catch 23" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -43,10 +52,14 @@ Catch 23 AB is a Swedish reseller/broker of carbon removal certificates (CRCs), 
 - **2026-04-18:** Classified as BECCS, enabling company ([source](https://www.catch23.se/news-1))
 - **2026-04-18:** Added to the directory ([source](https://catch23.se/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-10-04:** Catch 23: Historic day for carbon removals in Europe! The European Commission today proposed ... ([source](https://www.linkedin.com/company/catch-23se/#post-54c56eac8ff8))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

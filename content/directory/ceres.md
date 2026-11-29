@@ -14,27 +14,36 @@ company_country: "Germany"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-31</span> <span class="why">Rests on a public mention on 2026-10-31 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.ceres-cert.de" target="_blank" rel="noopener">ceres-cert.de <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/ceres-certification-of-environmental-standards-gmbh/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Services and field building<br><small>Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Services and field building</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
-  <tr><th>Website</th><td><a href="https://www.ceres-cert.de" target="_blank" rel="noopener">https://www.ceres-cert.de</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/ceres-certification-of-environmental-standards-gmbh/" target="_blank" rel="noopener">ceres-certification-of-environmental-standards-gmbh</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-31)</small><br><small>Rests on a public mention on 2026-10-31 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Services and field building.</strong> Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 CERES (CERtification of Environmental Standards GmbH) is an inspection and certification body based in Hersbruck, Germany, working mainly in organic food, sustainable textiles, GLOBALG.A.P. and food sustainability standards. Its Swiss sister company CERES-CERT AG in Frick is an accredited validation and verification body for carbon removal, climate and environmental standards. These include the European Biochar Certificate (EBC), the Global Biochar, Artisan, Construction and Tree C-Sink standards, CO2-Land and the World-Climate Farm Standard. CERES belongs to the EASY-CERT group, which also includes the standard developer Carbon Standards International AG.
 
-![CERES website](/screenshots/ceres.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/ceres.png" alt="Homepage of CERES" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -44,10 +53,14 @@ CERES (CERtification of Environmental Standards GmbH) is an inspection and certi
 - **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.ceres-cert.de/en/home))
 - **2026-04-19:** Added to the directory ([source](https://www.cdrjobs.earth/job-board))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-09-12:** CERES: One year ago, we introduced the Rainforest Alliance Regenerative Agriculture Standard! ... ([source](https://www.linkedin.com/company/ceres-certification-of-environmental-standards-gmbh/#post-4eed4d5ac375))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

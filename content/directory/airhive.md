@@ -14,27 +14,36 @@ company_country: "United Kingdom"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-21</span> <span class="why">Rests on a post dated 2026-10-21 on its website and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.airhive.earth/" target="_blank" rel="noopener">airhive.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbonnet-limited/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Mineral looping<br><small>Lime or another mineral binds CO2 from open air and is regenerated in a kiln, again and again.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Mineral looping</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Website</th><td><a href="https://www.airhive.earth/" target="_blank" rel="noopener">https://www.airhive.earth/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/carbonnet-limited/" target="_blank" rel="noopener">carbonnet-limited</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-21)</small><br><small>Rests on a post dated 2026-10-21 on its website and 2 more dated signs. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Mineral looping.</strong> Lime or another mineral binds CO2 from open air and is regenerated in a kiln, again and again.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Airhive, founded in 2022, is a UK-based DAC company developing a low-cost, energy-efficient and rapidly scalable technology to capture carbon from the atmosphere. The company is now capturing CO2 from the atmosphere with its system in Alberta, Canada, using a novel DAC method based on fluidised beds combined with heat recovery to dramatically lower costs. Commercial pilots include a 1,000 t/y unit being integrated with a Coca-Cola Europacific Partners bottling plant.
 
-![Airhive website](/screenshots/airhive.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/airhive.png" alt="Homepage of Airhive" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -42,6 +51,9 @@ Airhive, founded in 2022, is a UK-based DAC company developing a low-cost, energ
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as DAC, supplier ([source](https://www.airhive.earth/publications/airhive-opens-one-of-the-worlds-largest-and-lowest-cost-direct-air-capture-systems))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+</div>
+<div>
 
 ### News that name the company
 
@@ -53,6 +65,7 @@ Airhive, founded in 2022, is a UK-based DAC company developing a low-cost, energ
 
 <details class="cd-older-news"><summary>Older news (7)</summary><ul><li><strong>2026-08-29:</strong> Airhive: Welcome to the Airhive team, Carbyon ! Building DAC at commercial scale has never been ... (<a href="https://www.linkedin.com/company/carbonnet-limited/#post-ac68b7f0ced4" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-27:</strong> Mission Zero Technologies: Mission Zero, Airhive And Progressive Energy Partner On Major UK DAC ... (<a href="https://www.linkedin.com/company/mission-zero/#post-a791c567416b" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-21:</strong> Airhive: Following our acquisition of Carbyon (blog link in comments), we were excited to bring ... (<a href="https://www.linkedin.com/company/carbonnet-limited/#post-4ca21ef4abf7" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-15:</strong> Airhive acquires Carbyon, creating a European leader in low-cost direct air capture technology ... (<a href="https://www.carbyon.com/news/airhive-acquires-carbyon" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-15:</strong> London's Airhive acquires Dutch carbon capture competitor Carbyon (<a href="https://ioplus.nl/en/posts/londons-airhive-acquires-dutch-carbon-capture-competitor-carbyon" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-14:</strong> Airhive Acquires Carbyon to Forge European Direct Air Capture Powerhouse (<a href="https://carbonherald.com/airhive-acquires-carbyon-to-forge-european-direct-air-capture-powerhouse/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-11:</strong> Mission Zero, Airhive, Progressive Energy To Build World-Class DAC Plant In The UK (<a href="https://carbonherald.com/mission-zero-airhive-progressive-energy-to-build-world-class-dac-plant-in-the-uk/" rel="noopener nofollow">source</a>)</li></ul></details>
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

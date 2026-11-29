@@ -14,23 +14,29 @@ company_country: "Switzerland"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-03-03</span> <span class="why">Rests on a registry entry of 2026-03-03.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://bchar.earth/" target="_blank" rel="noopener">bchar.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/bchar/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Enabling: equipment and inputs<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Pyrolysis equipment<br><small>Builds pyrolysis or carbonization plants and kilns for biochar producers.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs</td></tr>
+  <tr><th>Method</th><td>Pyrolysis equipment</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
-  <tr><th>Website</th><td><a href="https://bchar.earth/" target="_blank" rel="noopener">https://bchar.earth/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/bchar/" target="_blank" rel="noopener">bchar</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-03-03)</small><br><small>Rests on a registry entry of 2026-03-03. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: equipment and inputs.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Pyrolysis equipment.</strong> Builds pyrolysis or carbonization plants and kilns for biochar producers.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 BCHAR AG was founded in 2023 and is headquartered in Zürich, Switzerland. The company builds turn-key biochar production systems combining pyrolysis hardware with integrated MRV software, and has run a pilot using coconut husks in Thailand. It has raised approximately $743K from investors including Riceberg Ventures, BlueLion Incubator, SICTIC, Rockstart and Founderful Campus.
 
-![BCHAR website](/screenshots/bchar.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/bchar.png" alt="Homepage of BCHAR" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
@@ -44,6 +50,4 @@ BCHAR AG was founded in 2023 and is headquartered in Zürich, Switzerland. The c
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://bchar.earth/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
----
-
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

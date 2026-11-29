@@ -14,27 +14,36 @@ company_country: "United States"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-15</span> <span class="why">Rests on a public mention on 2026-10-15.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.taucarbon.com/" target="_blank" rel="noopener">taucarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/tau-carbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
-  <tr><th>Role</th><td>Supplier<br><small>Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</small></td></tr>
-  <tr><th>Method</th><td>Biomass processing and storage<br><small>Dries, compacts or otherwise stabilises biomass for long-term storage, or stores its carbon in another durable form.</small></td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>Biomass processing and storage</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://www.taucarbon.com/" target="_blank" rel="noopener">https://www.taucarbon.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/tau-carbon/" target="_blank" rel="noopener">tau-carbon</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-15)</small><br><small>Rests on a public mention on 2026-10-15. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biomass processing and storage.</strong> Dries, compacts or otherwise stabilises biomass for long-term storage, or stores its carbon in another durable form.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 Tau Carbon was founded by John Lin and Dr. Amber Janda, who developed the idea of removing CO₂ from the atmosphere by stopping the decomposition of wood while researching CO₂-to-fuels catalysts at Stanford. The California-based company stores wood biomass aboveground in modular, stackable containers, claiming a 25-meter stack can store 100,000 dry tonnes of wood waste (equivalent to 180,000 tonnes of CO2) on 2.5 acres. The firm sells credits under Puro.earth's Terrestrial Storage of Biomass methodology.
 
-![Tau Carbon website](/screenshots/tau-carbon.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/tau-carbon.png" alt="Homepage of Tau Carbon" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -42,6 +51,9 @@ Tau Carbon was founded by John Lin and Dr. Amber Janda, who developed the idea o
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Classified as Biomass Burial, supplier ([source](https://www.taucarbon.com/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+</div>
+<div>
 
 ### News that name the company
 
@@ -53,6 +65,7 @@ Tau Carbon was founded by John Lin and Dr. Amber Janda, who developed the idea o
 
 <details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-08-02:</strong> Tau Carbon: Congratulations to Mast Reforestation on selling out MT1 in under six weeks. Bain ... (<a href="https://www.linkedin.com/company/tau-carbon/#post-1ba07a1544b4" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-25:</strong> Tau Carbon: Sumitomo Corporation to Participate in CDR Project Through Joint Venture with ... (<a href="https://www.linkedin.com/company/tau-carbon/#post-e5f54f46f2d9" rel="noopener nofollow">source</a>)</li></ul></details>
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

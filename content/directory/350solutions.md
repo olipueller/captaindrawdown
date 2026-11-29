@@ -14,27 +14,36 @@ company_country: "United States"
 ---
 
 
-<table class="company-facts">
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-29</span> <span class="why">Rests on a public mention on 2026-10-29 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://350solutions.com/" target="_blank" rel="noopener">350solutions.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/350solutions/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
-  <tr><th>Role</th><td>Enabling: services<br><small>Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</small></td></tr>
-  <tr><th>Method</th><td>Measurement and verification<br><small>Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</small></td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Measurement and verification</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Website</th><td><a href="https://350solutions.com/" target="_blank" rel="noopener">https://350solutions.com/</a></td></tr>
-  <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/company/350solutions/" target="_blank" rel="noopener">350solutions</a></td></tr>
-  <tr><th>Status</th><td>Active <small>(newest dated evidence: 2026-10-29)</small><br><small>Rests on a public mention on 2026-10-29 and 1 more dated sign. <a href="/data/companies/#status">How the status is set</a>.</small></td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Measurement and verification.</strong> Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</p></details>
+
+<div class="cd-cabout">
+<div>
 
 ## About
 
 350Solutions provides independent evaluation of novel low-carbon and clean technologies, with a focus on emerging carbon removal (CDR) technologies, serving as an approved validation and verification body for leading carbon removal registries and providing due diligence to CDR credit buyers and project investors. They are accredited by ANAB under ISO 17020 for Environmental Technology Verification via ISO 14034 and are approved by both Puro and Isometric as VVBs. They are headquartered in Raleigh, North Carolina and do not physically remove CO2.
 
-![350solutions website](/screenshots/350solutions.png)
+</div>
+<figure class="cd-cshot"><img src="/screenshots/350solutions.png" alt="Homepage of 350solutions" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
 ## History
+
+<div class="cd-two">
+<div>
 
 ### The entry
 
@@ -44,6 +53,9 @@ company_country: "United States"
 - **2026-04-18:** Classified as Enabling Tech, supplier ([source](https://350solutions.com/solutions/carbon-removal-verification/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
+</div>
+<div>
+
 ### News that name the company
 
 - **2026-10-29:** 350solutions: We're thrilled to announce BC Biocarbon 's second Puro.earth CORC issuance from our ... ([source](https://www.linkedin.com/company/350solutions/#post-29b0bc4c75d4))
@@ -52,6 +64,7 @@ company_country: "United States"
 - **2026-08-01:** 350solutions: Here they are! The first CDR credits issued through Isometric ’s River Alkalinity ... ([source](https://www.linkedin.com/company/350solutions/#post-e944827d38bf))
 - **2026-07-25:** 350solutions: March was a crazy month for Enhanced Rock Weathering ( #ERW )! The 350 team was busy ... ([source](https://www.linkedin.com/company/350solutions/#post-4a43938f1559))
 
----
+</div>
+</div>
 
-<div class="cd-notice"><p><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p></div>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>
