@@ -1,7 +1,7 @@
 ---
 title: "Luping Tang"
 description: "Luping Tang, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12.1): Mineralization (Europe rank 44 by citations). 264 publications, h-index 44, 6,886 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/luping-tang-a5049775/"
 layout: "researcher"
 lead: "Chalmers University of Technology, Sweden"

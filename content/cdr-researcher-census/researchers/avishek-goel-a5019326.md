@@ -1,7 +1,7 @@
 ---
 title: "Avishek Goel"
 description: "Avishek Goel, Tampere University, Finland. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 66 by citations; Europe rank 37 by citations). 12 publications, h-index 6, 387 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/avishek-goel-a5019326/"
 layout: "researcher"
 lead: "Tampere University, Finland"
@@ -43,7 +43,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2022" data-c="200" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.enconman.2022.116020">Biomass chemical looping gasification for high-quality syngas: A critical review and technological outlooks</a><small>with <a href="/cdr-researcher-census/researchers/chao-hui-he-a5009406/">Chao Hui He</a>, <a href="/cdr-researcher-census/researchers/elyas-m-moghaddam-a5046444/">Elyas M. Moghaddam</a>, <a href="/cdr-researcher-census/researchers/jukka-konttinen-a5070416/">Jukka Konttinen</a>, <a href="/cdr-researcher-census/researchers/wen-liu-a5100626/">Wen Liu</a></small></td><td class="pw">BECCS</td><td class="num">200</td></tr>
+<tr data-y="2022" data-c="200" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.enconman.2022.116020">Biomass chemical looping gasification for high-quality syngas: A critical review and technological outlooks</a><small>Energy Conversion and Management · with <a href="/cdr-researcher-census/researchers/chao-hui-he-a5009406/">Chao Hui He</a>, <a href="/cdr-researcher-census/researchers/elyas-m-moghaddam-a5046444/">Elyas M. Moghaddam</a>, <a href="/cdr-researcher-census/researchers/jukka-konttinen-a5070416/">Jukka Konttinen</a>, <a href="/cdr-researcher-census/researchers/wen-liu-a5100626/">Wen Liu</a></small></td><td class="pw">BECCS</td><td class="num">200</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

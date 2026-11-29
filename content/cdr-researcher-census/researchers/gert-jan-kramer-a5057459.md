@@ -1,7 +1,7 @@
 ---
 title: "Gert Jan Kramer"
 description: "Gert Jan Kramer, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 1558 by activity, 67 by citations; Europe rank 326 by activity, 22 by citations). 207 publications, h-index 51, 12,579 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/gert-jan-kramer-a5057459/"
 layout: "researcher"
 lead: "Utrecht University, Netherlands"

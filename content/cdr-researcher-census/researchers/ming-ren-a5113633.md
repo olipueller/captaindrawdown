@@ -1,7 +1,7 @@
 ---
 title: "Ming Ren"
 description: "Ming Ren, Renmin University of China, China. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 422 by activity, 75 by citations). 18 publications, h-index 11, 699 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/ming-ren-a5113633/"
 layout: "researcher"
 lead: "Renmin University of China, China"

@@ -1,7 +1,7 @@
 ---
 title: "Fausto Gallucci"
 description: "Fausto Gallucci, Eindhoven University of Technology, Netherlands. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 1632 by activity, 62 by citations; Europe rank 343 by activity, 20 by citations). 595 publications, h-index 73, 17,942 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/fausto-gallucci-a5085988/"
 layout: "researcher"
 lead: "Eindhoven University of Technology, Netherlands"

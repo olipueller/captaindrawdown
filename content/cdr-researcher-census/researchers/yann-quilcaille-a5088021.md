@@ -1,7 +1,7 @@
 ---
 title: "Yann Quilcaille"
 description: "Yann Quilcaille, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 305 by activity, 55 by citations). 92 publications, h-index 17, 1,671 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/yann-quilcaille-a5088021/"
 layout: "researcher"
 lead: "ETH Zurich, Switzerland"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>CDR in general</option><option>BECCS</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2024</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="CDR in general"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.5194/egusphere-2026-5520">Is Anthropogenic Climate Change Reversible? Results from CDRMIP on transient Earth system response under atmospheric CO 2 increase and decrease</a><small>preprint · with <a href="/cdr-researcher-census/researchers/david-p-keller-a5068205/">David P. Keller</a>, A. Yamamoto, Andrew Lenton, Andy Wiltshire and 28 more</small></td><td class="pw">CDR in general</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="CDR in general"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.5194/egusphere-2026-5520">Is Anthropogenic Climate Change Reversible? Results from CDRMIP on transient Earth system response under atmospheric CO2 increase and decrease</a><small>with <a href="/cdr-researcher-census/researchers/david-p-keller-a5068205/">David P. Keller</a>, A. Yamamoto, Andrew Lenton, Andy Wiltshire and 28 more</small></td><td class="pw">CDR in general</td><td class="num">0</td></tr>
 <tr data-y="2024" data-c="285" data-pw="CDR in general"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1038/s41586-024-08020-9">Overconfidence in climate overshoot</a><small>Nature · with <a href="/cdr-researcher-census/researchers/carlfriedrich-schleussner-a5033036/">Carl‐Friedrich Schleussner</a>, <a href="/cdr-researcher-census/researchers/benjamin-m-sanderson-a5018906/">Benjamin M. Sanderson</a>, <a href="/cdr-researcher-census/researchers/biqing-zhu-a5049041/">Biqing Zhu</a>, <a href="/cdr-researcher-census/researchers/chahan-m-kropf-a5041755/">Chahan M. Kropf</a> and 25 more</small></td><td class="pw">CDR in general</td><td class="num">285</td></tr>
 <tr data-y="2021" data-c="51" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.5194/esd-13-779-2022">Impact of bioenergy crop expansion on climate–carbon cycle feedbacks in overshoot scenarios</a><small>Earth System Dynamics · with <a href="/cdr-researcher-census/researchers/katsumasa-tanaka-a5033739/">Katsumasa Tanaka</a>, <a href="/cdr-researcher-census/researchers/olivier-boucher-a5077051/">Oliviér Boucher</a>, Irina Melnikova, Hideo Shiogama and 8 more</small></td><td class="pw">BECCS</td><td class="num">51</td></tr>
 </tbody></table>

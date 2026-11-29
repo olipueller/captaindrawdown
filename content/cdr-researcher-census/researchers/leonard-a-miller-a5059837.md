@@ -1,7 +1,7 @@
 ---
 title: "Leonard A. Miller"
 description: "Leonard A. Miller. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 86 by citations). 26 publications, h-index 3, 21 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/leonard-a-miller-a5059837/"
 layout: "researcher"
 lead: ""

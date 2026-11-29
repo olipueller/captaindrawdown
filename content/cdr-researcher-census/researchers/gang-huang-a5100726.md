@@ -1,10 +1,10 @@
 ---
 title: "Gang Huang"
-description: "Gang Huang, Shanghai University of Medicine and Health Sciences, China. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 69 by activity, 246 by citations). 609 publications, h-index 61, 15,264 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+description: "Gang Huang, Hunan University of Science and Technology, China. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 69 by activity, 246 by citations). 609 publications, h-index 61, 15,264 citations (OpenAlex, all fields)."
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/gang-huang-a5100726/"
 layout: "researcher"
-lead: "Shanghai University of Medicine and Health Sciences, China"
+lead: "Hunan University of Science and Technology, China"
 pathway: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -18,7 +18,7 @@ robots: "index, follow"
   "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/gang-huang-a5100726/",
   "affiliation": {
     "@type": "Organization",
-    "name": "Shanghai University of Medicine and Health Sciences"
+    "name": "Hunan University of Science and Technology"
   },
   "sameAs": [
     "https://orcid.org/0000-0002-5786-7110",
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="CDR in general"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1029/2026jd047086">Asymmetric Response of Land Precipitation Variability Under Carbon Dioxide Removal</a><small>with Ruyu Gan, Kaiming Hu, Qi Liu, Suqin Zhang</small></td><td class="pw">CDR in general</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="CDR in general"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1029/2026jd047086">Asymmetric Response of Land Precipitation Variability Under Carbon Dioxide Removal</a><small>Journal of Geophysical Research Atmospheres · with Ruyu Gan, Kaiming Hu, Qi Liu, Suqin Zhang</small></td><td class="pw">CDR in general</td><td class="num">0</td></tr>
 <tr data-y="2025" data-c="4" data-pw="CDR in general"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1029/2025gl116756">The Reversibility of Antarctic Sea Ice Loss Under CO<sub>2</sub> Removal Scenarios</a><small>Geophysical Research Letters · with Sirui Li, Kaiming Hu, Xiao‐Tong Zheng</small></td><td class="pw">CDR in general</td><td class="num">4</td></tr>
 <tr data-y="2024" data-c="6" data-pw="CDR in general"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.jes.2024.05.035">Reduced rainfall over the Amazon basin in an idealized CO2 removal scenario: Remote dynamic processes</a><small>Journal of Environmental Sciences · with Suqin Zhang, Xia Qü, Peng Hu</small></td><td class="pw">CDR in general</td><td class="num">6</td></tr>
 <tr data-y="2023" data-c="39" data-pw="CDR in general"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1038/s41612-023-00338-x">Asymmetric response of South Asian summer monsoon rainfall in a carbon dioxide removal scenario</a><small>npj Climate and Atmospheric Science · with Suqin Zhang, Xia Qü, Peng Hu</small></td><td class="pw">CDR in general</td><td class="num">39</td></tr>

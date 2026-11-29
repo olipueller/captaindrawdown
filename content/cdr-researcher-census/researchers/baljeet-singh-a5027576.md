@@ -1,7 +1,7 @@
 ---
 title: "Baljeet Singh"
 description: "Baljeet Singh, University of Helsinki, Finland. CDR Researcher Census top lists (2026-12.1): DAC (Europe rank 37 by activity, 140 by citations). 34 publications, h-index 18, 1,719 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/baljeet-singh-a5027576/"
 layout: "researcher"
 lead: "University of Helsinki, Finland"
@@ -43,7 +43,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.jcou.2026.103537">Engineering Structured Solid Amine Sorbents from Industrial Slag-Derived Nanocomposites for CO2 Capture</a><small>preprint · with Bhavesh Parmar, Elijah Adesanya, Faranak Heshmatnia, Marianna Kemell and 3 more</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.jcou.2026.103537">Engineering Structured Solid Amine Sorbents from Industrial Slag-Derived Nanocomposites for CO2 Capture</a><small>Journal of CO2 Utilization (preprint) · with Bhavesh Parmar, Elijah Adesanya, Faranak Heshmatnia, Marianna Kemell and 3 more</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
 <tr data-y="2025" data-c="25" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.cej.2025.159416">Indoor direct air capture using amorphous MOF pellets from blast furnace slag: Waste to porous functional materials</a><small>Chemical Engineering Journal · with Marianna Kemell, Mikko Heikkilä, <a href="/cdr-researcher-census/researchers/timo-repo-a5030844/">Timo Repo</a></small></td><td class="pw">DAC</td><td class="num">25</td></tr>
 <tr data-y="2025" data-c="9" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.ccst.2025.100497">Harnessing humidity for direct air capture: Moisture-swing sorbent design and mechanisms</a><small>Carbon Capture Science &amp; Technology · with Luc Charbonneau, Zahra Eshaghi Gorji, <a href="/cdr-researcher-census/researchers/timo-repo-a5030844/">Timo Repo</a></small></td><td class="pw">DAC</td><td class="num">9</td></tr>
 <tr data-y="2025" data-c="3" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/acs.est.5c13908">Direct Air Capture: Recyclability and Exceptional CO<sub>2</sub> Uptake Using a Superbase</a><small>Environmental Science &amp; Technology · with Zahra Eshaghi Gorji, Antti Lempinen, <a href="/cdr-researcher-census/researchers/timo-repo-a5030844/">Timo Repo</a></small></td><td class="pw">DAC</td><td class="num">3</td></tr>

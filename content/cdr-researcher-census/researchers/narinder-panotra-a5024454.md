@@ -1,7 +1,7 @@
 ---
 title: "Narinder Panotra"
 description: "Narinder Panotra, Sher-e-Kashmir University of Agricultural Sciences and Technology of Jammu, India. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 40 by activity, 4239 by citations). 113 publications, h-index 9, 454 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/narinder-panotra-a5024454/"
 layout: "researcher"
 lead: "Sher-e-Kashmir University of Agricultural Sciences and Technology of Jammu, India"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>Biochar</option><option>Enhanced Weathering</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.9734/jabb/2026/v29i104518">Soil Carbon Sequestration Potential of Climate-Smart Agronomic Practices: A Critical Review</a><small>with V. V. Namitha, Ananya Priyadarshinee, Gayatri Jamwal, Mayank Kumar and 5 more</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.9734/jabb/2026/v29i104518">Soil Carbon Sequestration Potential of Climate-Smart Agronomic Practices: A Critical Review</a><small>Journal of Advances in Biology &amp; Biotechnology · with V. V. Namitha, Ananya Priyadarshinee, Gayatri Jamwal, Mayank Kumar and 5 more</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>
 <tr data-y="2025" data-c="4" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.9734/jsrr/2025/v31i53097">Biochar: A Sustainable Solution for Soil Health and Climate Change Mitigation</a><small>Journal of Scientific Research and Reports · with Lalita Kumar Mohanty, A.K. Singh, Nikhil Kumar Singh, Opinder Singh Sandhu and 5 more</small></td><td class="pw">Biochar</td><td class="num">4</td></tr>
 <tr data-y="2025" data-c="1" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.9734/jsrr/2025/v31i53073">The Black Gold: How Biochar Can Save Our Soils and Climate</a><small>Journal of Scientific Research and Reports · with P Ashoka, Hari Singh, Kamal Kishore, Lalita Kumar Mohanty and 5 more</small></td><td class="pw">Biochar</td><td class="num">1</td></tr>
 <tr data-y="2025" data-c="1" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.9734/acri/2025/v25i61279">The Economics of Carbon Sequestration and Climate Change Mitigation Potential of Different Soil Management Practices</a><small>Archives of Current Research International · with Dishant Dongre, Anisha Jendre, Kalyani Pradhan, Lalita Kumar Mohanty and 5 more</small></td><td class="pw">Biochar</td><td class="num">1</td></tr>

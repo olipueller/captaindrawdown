@@ -42,7 +42,7 @@ hideMeta: true
 </details>
 
 <details class="cd-sec" open>
-<summary><h2 id="papers">Most cited works <span class="cd-n">of 94</span></h2></summary>
+<summary><h2 id="papers">Most cited works <span class="cd-n">of 93</span></h2></summary>
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="https://doi.org/10.3390/su14031384" rel="noopener">Carbon Footprint Assessment of a Novel Bio-Based Composite for Building Insulation</a></span><span class="v"><b>96</b> citations</span><span class="m">Olga Beatrice Carcassi … Francesco Pittau (6 authors) · 2022 · Sustainability</span></li>
@@ -52,7 +52,7 @@ hideMeta: true
 <li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1002/2016ef000486" rel="noopener">Geoengineering, marine microalgae, and climate stabilization in the 21st century</a></span><span class="v"><b>49</b> citations</span><span class="m">Charles H. Greene … Michael J. Walsh (8 authors) · 2017 · Earth's Future</span></li>
 </ol>
 
-<p class="cd-more"><a href="/papers/?pathway=biomass-burial">Search all 94 works →</a> · <a href="/papers/start-here/#biomass-burial">Ten works to start with →</a></p>
+<p class="cd-more"><a href="/papers/?pathway=biomass-burial">Search all 93 works →</a> · <a href="/papers/start-here/#biomass-burial">Ten works to start with →</a></p>
 
 </details>
 

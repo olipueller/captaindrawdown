@@ -1,7 +1,7 @@
 ---
 title: "Stanislav V. Vassilev"
 description: "Stanislav V. Vassilev, Bulgarian Academy of Sciences, Bulgaria. CDR Researcher Census top lists (2026-12.1): Mineralization (Europe rank 45 by citations). 106 publications, h-index 45, 13,453 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/stanislav-v-vassilev-a5011931/"
 layout: "researcher"
 lead: "Bulgarian Academy of Sciences, Bulgaria"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2021" data-c="61" data-pw="Mineralization"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1021/acsomega.1c01730">Mineral Carbonation of Biomass Ashes in Relation to Their CO2 Capture and Storage Potential</a><small>with <a href="/cdr-researcher-census/researchers/christina-g-vassileva-a5041972/">Christina G. Vassileva</a>, <a href="/cdr-researcher-census/researchers/nadia-petrova-a5056742/">Nadia Petrova</a></small></td><td class="pw">Mineralization</td><td class="num">61</td></tr>
+<tr data-y="2021" data-c="61" data-pw="Mineralization"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1021/acsomega.1c01730">Mineral Carbonation of Biomass Ashes in Relation to Their CO2 Capture and Storage Potential</a><small>ACS Omega · with <a href="/cdr-researcher-census/researchers/christina-g-vassileva-a5041972/">Christina G. Vassileva</a>, <a href="/cdr-researcher-census/researchers/nadia-petrova-a5056742/">Nadia Petrova</a></small></td><td class="pw">Mineralization</td><td class="num">61</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

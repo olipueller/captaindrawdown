@@ -1,7 +1,7 @@
 ---
 title: "Sarah J. Thorne"
 description: "Sarah J. Thorne, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 75 by citations). 21 publications, h-index 9, 603 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/sarah-j-thorne-a5076381/"
 layout: "researcher"
 lead: "University of Sheffield, United Kingdom"

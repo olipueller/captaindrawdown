@@ -1,7 +1,7 @@
 ---
 title: "David Casini"
 description: "David Casini, Consorzio Re-Cord, Italy. CDR Researcher Census top lists (2026-12.1): Biochar (Europe rank 40 by activity, 418 by citations). 40 publications, h-index 10, 931 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/david-casini-a5015905/"
 layout: "researcher"
 lead: "Consorzio Re-Cord, Italy"
@@ -46,9 +46,9 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.biombioe.2026.110272">Biochar and carbon variations across diverse industrial crops and cultivated wild plant species: implications for flexible biomass supply chains and Biochar Carbon Removals</a><small>preprint · with <a href="/cdr-researcher-census/researchers/david-chiaramonti-a5071729/">David Chiaramonti</a>, Efthymia Alexopoulou, Iris Lewandowski, L. Bettucci and 2 more</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.biombioe.2026.110272">Biochar and carbon variations across diverse industrial crops and cultivated wild plant species: implications for flexible biomass supply chains and Biochar Carbon Removals</a><small>Biomass and Bioenergy (preprint) · with <a href="/cdr-researcher-census/researchers/david-chiaramonti-a5071729/">David Chiaramonti</a>, Efthymia Alexopoulou, Iris Lewandowski, L. Bettucci and 2 more</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>
 <tr data-y="2025" data-c="5" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.biombioe.2025.108537">Is soil sampling appropriate for quantitative carbon accounting for biochar? An experimental investigation to assess soil carbon accumulation</a><small>Biomass and Bioenergy · with <a href="/cdr-researcher-census/researchers/david-chiaramonti-a5071729/">David Chiaramonti</a>, <a href="/cdr-researcher-census/researchers/francesco-primo-vaccari-a5010574/">Francesco Primo Vaccari</a>, <a href="/cdr-researcher-census/researchers/hamed-sanei-a5054476/">Hamed Sanei</a>, Francesca Tozzi and 3 more</small></td><td class="pw">Biochar</td><td class="num">5</td></tr>
-<tr data-y="2025" data-c="0" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.5281/zenodo.17789184">Biochar for Productive Soil: Biochar stability / Valorization of Biochar as a Fertilizer</a></td><td class="pw">Biochar</td><td class="num">0</td></tr>
+<tr data-y="2025" data-c="0" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.5281/zenodo.17789184">Biochar for Productive Soil: Biochar stability / Valorization of Biochar as a Fertilizer</a><small>Zenodo (repository)</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>
 <tr data-y="2024" data-c="21" data-pw="Biochar"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1111/gcbb.13117">Woody and herbaceous invasive alien plant species‐derived biochars are potentially optimal for soil amendment, soil remediation, and carbon storage</a><small>GCB Bioenergy · with Alex Ceriani, Bruno Enrico Leone Cerabolini, Gustavo Agosto, L. Bettucci and 4 more</small></td><td class="pw">Biochar</td><td class="num">21</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

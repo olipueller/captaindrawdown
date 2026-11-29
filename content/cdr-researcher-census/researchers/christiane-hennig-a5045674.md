@@ -1,7 +1,7 @@
 ---
 title: "Christiane Hennig"
 description: "Christiane Hennig, Deutsches Biomasseforschungszentrum, Germany. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 67 by activity, 1294 by citations). 59 publications, h-index 11, 728 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/christiane-hennig-a5045674/"
 layout: "researcher"
 lead: "Deutsches Biomasseforschungszentrum, Germany"
@@ -43,9 +43,9 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>BECCS</option><option>CDR in general</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="6" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1038/s43247-026-03333-1">Cascading wood use into bioenergy with carbon capture and storage ensures continuous and enduring temperature reduction</a><small>with <a href="/cdr-researcher-census/researchers/annette-cowie-a5018651/">Annette Cowie</a>, George D. Bishop, Colm Duffy, Göran Berndes and 5 more</small></td><td class="pw">BECCS</td><td class="num">6</td></tr>
-<tr data-y="2026" data-c="0" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://openalex.org/W7154658841">Bioenergy with carbon capture and storage/utilization (BECCUS)</a></td><td class="pw">BECCS</td><td class="num">0</td></tr>
-<tr data-y="2026" data-c="0" data-pw="CDR in general"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.5281/zenodo.19817109">Impulse für eine Forschungsagenda zu Negativemissionstechnologien in der Energiesystemanalyse</a><small>with <a href="/cdr-researcher-census/researchers/niklas-hartmann-a5005409/">Niklas Hartmann</a>, <a href="/cdr-researcher-census/researchers/anna-sandhaas-a5067217/">Anna Sandhaas</a>, Anna Flora Schade, Anne-Marie Thomas and 17 more</small></td><td class="pw">CDR in general</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="6" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1038/s43247-026-03333-1">Cascading wood use into bioenergy with carbon capture and storage ensures continuous and enduring temperature reduction</a><small>Communications Earth &amp; Environment · with <a href="/cdr-researcher-census/researchers/annette-cowie-a5018651/">Annette Cowie</a>, George D. Bishop, Colm Duffy, Göran Berndes and 5 more</small></td><td class="pw">BECCS</td><td class="num">6</td></tr>
+<tr data-y="2026" data-c="0" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://www.openagrar.de/receive/openagrar_mods_00115370">Bioenergy with carbon capture and storage/utilization (BECCUS)</a><small>OpenAgrar</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="CDR in general"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.5281/zenodo.19817109">Impulse für eine Forschungsagenda zu Negativemissionstechnologien in der Energiesystemanalyse</a><small>JuSER (Forschungszentrum Jülich) · with <a href="/cdr-researcher-census/researchers/niklas-hartmann-a5005409/">Niklas Hartmann</a>, <a href="/cdr-researcher-census/researchers/anna-sandhaas-a5067217/">Anna Sandhaas</a>, Anna Flora Schade, Anne-Marie Thomas and 17 more</small></td><td class="pw">CDR in general</td><td class="num">0</td></tr>
 <tr data-y="2024" data-c="0" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://www.openagrar.de/receive/openagrar_mods_00114334">Bioenergy with carbon capture and storage or utilization (BECCUS): From innovation to deployment</a><small>OpenAgrar · with Christian Bang</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

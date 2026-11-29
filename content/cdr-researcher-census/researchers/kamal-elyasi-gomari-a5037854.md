@@ -1,7 +1,7 @@
 ---
 title: "Kamal Elyasi Gomari"
 description: "Kamal Elyasi Gomari, Teesside University, United Kingdom. CDR Researcher Census top lists (2026-12.1): Mineralization (Europe rank 56 by activity, 37 by citations). 11 publications, h-index 8, 195 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/kamal-elyasi-gomari-a5037854/"
 layout: "researcher"
 lead: "Teesside University, United Kingdom"
@@ -44,7 +44,7 @@ robots: "index, follow"
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2023" data-c="85" data-pw="Mineralization"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/j.jenvman.2023.119835">Exploring the potential of steel slag waste for carbon sequestration through mineral carbonation: A comparative study of blast-furnace slag and ladle slag</a><small>Journal of Environmental Management · with <a href="/cdr-researcher-census/researchers/david-hughes-a5060863/">David Hughes</a>, <a href="/cdr-researcher-census/researchers/sina-rezaei-gomari-a5079253/">Sina Rezaei Gomari</a>, <a href="/cdr-researcher-census/researchers/tariq-ahmed-a5059615/">Tariq Ahmed</a></small></td><td class="pw">Mineralization</td><td class="num">85</td></tr>
-<tr data-y="2023" data-c="0" data-pw="Mineralization"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.21595/bcf.2023.23559">Steel slag wastes to fight the climate change</a><small>with <a href="/cdr-researcher-census/researchers/david-hughes-a5060863/">David Hughes</a>, <a href="/cdr-researcher-census/researchers/sina-rezaei-gomari-a5079253/">Sina Rezaei Gomari</a></small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
+<tr data-y="2023" data-c="0" data-pw="Mineralization"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.21595/bcf.2023.23559">Steel slag wastes to fight the climate change</a><small>Baltic Carbon Forum · with <a href="/cdr-researcher-census/researchers/david-hughes-a5060863/">David Hughes</a>, <a href="/cdr-researcher-census/researchers/sina-rezaei-gomari-a5079253/">Sina Rezaei Gomari</a></small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

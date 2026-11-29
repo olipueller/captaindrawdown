@@ -1,7 +1,7 @@
 ---
 title: "Wenjia Cai"
 description: "Wenjia Cai, Tsinghua University, China. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 198 by activity, 51 by citations). 254 publications, h-index 60, 25,417 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/wenjia-cai-a5016144/"
 layout: "researcher"
 lead: "Tsinghua University, China"
@@ -47,7 +47,7 @@ robots: "index, follow"
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>BECCS</option><option>Biochar</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2022</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2026" data-c="2" data-pw="BECCS; Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1007/s42773-025-00564-x">Carbon dioxide removal potential of biochar with biomass supply from bioenergy crops in China</a><small>Biochar · with <a href="/cdr-researcher-census/researchers/daniel-s-goll-a5063381/">Daniel S. Goll</a>, Mengjie Han, Chenyi Yuan, Dabo Guan and 13 more</small></td><td class="pw">BECCS; Biochar</td><td class="num">2</td></tr>
-<tr data-y="2022" data-c="59" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1021/acs.est.2c06004">Alternative Pathway to Phase Down Coal Power and Achieve Negative Emission in China</a><small>with <a href="/cdr-researcher-census/researchers/can-wang-a5100428/">Can Wang</a>, Binbin Qi, Bowen Cao, Haoran Li and 16 more</small></td><td class="pw">BECCS</td><td class="num">59</td></tr>
+<tr data-y="2022" data-c="59" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1021/acs.est.2c06004">Alternative Pathway to Phase Down Coal Power and Achieve Negative Emission in China</a><small>Environmental Science &amp; Technology · with <a href="/cdr-researcher-census/researchers/can-wang-a5100428/">Can Wang</a>, Binbin Qi, Bowen Cao, Haoran Li and 16 more</small></td><td class="pw">BECCS</td><td class="num">59</td></tr>
 <tr data-y="2021" data-c="193" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.apenergy.2021.117263">Evaluating the use of BECCS and afforestation under China’s carbon-neutral target for 2060</a><small>Applied Energy · with <a href="/cdr-researcher-census/researchers/yuwei-weng-a5044770/">Yuwei Weng</a>, <a href="/cdr-researcher-census/researchers/can-wang-a5100428/">Can Wang</a></small></td><td class="pw">BECCS</td><td class="num">193</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

@@ -1,7 +1,7 @@
 ---
 title: "Chen Fang"
 description: "Chen Fang, Tsinghua University, China. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 422 by activity, 75 by citations). 6 publications, h-index 3, 187 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/chen-fang-a5018989/"
 layout: "researcher"
 lead: "Tsinghua University, China"

@@ -1,7 +1,7 @@
 ---
 title: "Boyuan Bi"
 description: "Boyuan Bi, Northwestern Polytechnical University, China. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 117 by activity, 82 by citations). 28 publications, h-index 11, 545 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/boyuan-bi-a5047206/"
 layout: "researcher"
 lead: "Northwestern Polytechnical University, China"

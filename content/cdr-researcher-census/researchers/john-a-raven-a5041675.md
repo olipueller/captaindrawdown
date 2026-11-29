@@ -1,7 +1,7 @@
 ---
 title: "John A. Raven"
 description: "John A. Raven, University of Dundee, United Kingdom. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 678 by activity, 35 by citations; Europe rank 262 by activity, 20 by citations). 670 publications, h-index 124, 60,062 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/john-a-raven-a5041675/"
 layout: "researcher"
 lead: "University of Dundee, United Kingdom"

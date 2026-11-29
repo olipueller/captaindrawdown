@@ -1,7 +1,7 @@
 ---
 title: "Ayanne de Oliveira Maciel"
 description: "Ayanne de Oliveira Maciel, Luleå University of Technology, Sweden. CDR Researcher Census top lists (2026-12.1): Mineralization (Europe rank 31 by activity, 148 by citations). 12 publications, h-index 5, 215 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/ayanne-de-oliveira-maciel-a5088560/"
 layout: "researcher"
 lead: "Luleå University of Technology, Sweden"
@@ -43,7 +43,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://openalex.org/W7203962495">Enzyme-Assisted Accelerated Weathering of Industrial Residues for Carbon Capture and Storage</a></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="http://urn.kb.se/resolve?urn=urn:nbn:se:ltu:diva-117637">Enzyme-Assisted Accelerated Weathering of Industrial Residues for Carbon Capture and Storage</a></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
 <tr data-y="2024" data-c="13" data-pw="Mineralization"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1039/d3ra06927c">Enzyme-accelerated CO<sub>2</sub> capture and storage (CCS) using paper and pulp residues as co-sequestrating agents</a><small>RSC Advances · with Paul Christakopoulos, Ulrika Rova, Io Antonopoulou</small></td><td class="pw">Mineralization</td><td class="num">13</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

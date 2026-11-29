@@ -1,7 +1,7 @@
 ---
 title: "Geoffrey J. Blanford"
 description: "Geoffrey J. Blanford, Electric Power Research Institute, United States. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 71 by citations). 77 publications, h-index 30, 3,387 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/geoffrey-j-blanford-a5000988/"
 layout: "researcher"
 lead: "Electric Power Research Institute, United States"

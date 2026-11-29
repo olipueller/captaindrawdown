@@ -1,7 +1,7 @@
 ---
 title: "Wanying Wu"
 description: "Wanying Wu, University of Wyoming, United States. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 78 by activity, 1294 by citations). 5 publications, h-index 2, 129 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/wanying-wu-a5100032/"
 layout: "researcher"
 lead: "University of Wyoming, United States"
@@ -46,9 +46,9 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="6" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ijggc.2026.104653">Life cycle assessment of co-firing biomass at coal-fired power plants with carbon capture and storage toward net-zero emissions</a><small>with <a href="/cdr-researcher-census/researchers/haibo-zhai-a5073584/">Haibo Zhai</a></small></td><td class="pw">BECCS</td><td class="num">6</td></tr>
-<tr data-y="2025" data-c="0" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.2172/3027796">Systems Analysis of Biomass and Coal Co-firing Power Plants with Deep Carbon Capture Toward Net-zero Emissions</a><small>with <a href="/cdr-researcher-census/researchers/haibo-zhai-a5073584/">Haibo Zhai</a>, Asad Ullah, Ayush Singh, Dengfeng Qin and 1 more</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
-<tr data-y="2024" data-c="0" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.2172/3027795">Life Cycle Greenhouse Gas Emissions of Coal-Biomass Co-Firing Power Plants with Carbon Capture and Storage</a><small>with <a href="/cdr-researcher-census/researchers/haibo-zhai-a5073584/">Haibo Zhai</a></small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="6" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ijggc.2026.104653">Life cycle assessment of co-firing biomass at coal-fired power plants with carbon capture and storage toward net-zero emissions</a><small>International journal of greenhouse gas control · with <a href="/cdr-researcher-census/researchers/haibo-zhai-a5073584/">Haibo Zhai</a></small></td><td class="pw">BECCS</td><td class="num">6</td></tr>
+<tr data-y="2025" data-c="0" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.2172/3027796">Systems Analysis of Biomass and Coal Co-firing Power Plants with Deep Carbon Capture Toward Net-zero Emissions</a><small>OSTI OAI (repository) · with <a href="/cdr-researcher-census/researchers/haibo-zhai-a5073584/">Haibo Zhai</a>, Asad Ullah, Ayush Singh, Dengfeng Qin and 1 more</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
+<tr data-y="2024" data-c="0" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.2172/3027795">Life Cycle Greenhouse Gas Emissions of Coal-Biomass Co-Firing Power Plants with Carbon Capture and Storage</a><small>OSTI OAI (repository) · with <a href="/cdr-researcher-census/researchers/haibo-zhai-a5073584/">Haibo Zhai</a></small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

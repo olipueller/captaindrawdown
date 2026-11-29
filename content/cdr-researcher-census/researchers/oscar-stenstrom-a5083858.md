@@ -1,7 +1,7 @@
 ---
 title: "Oscar Stenström"
 description: "Oscar Stenström, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 42 by activity, 723 by citations; Europe rank 29 by activity, 341 by citations). 10 publications, h-index 2, 26 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/oscar-stenstrom-a5083858/"
 layout: "researcher"
 lead: "Chalmers University of Technology, Sweden"
@@ -46,9 +46,9 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ijggc.2026.104661">Regretting Carbon Capture from Bioenergy – A Case Study</a><small>SSRN Electronic Journal (preprint) · with <a href="/cdr-researcher-census/researchers/magnus-ryden-a5041687/">Magnus Rydén</a></small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ijggc.2026.104661">Regretting Carbon Capture from Bioenergy – A Case Study</a><small>International journal of greenhouse gas control (preprint) · with <a href="/cdr-researcher-census/researchers/magnus-ryden-a5041687/">Magnus Rydén</a></small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
 <tr data-y="2025" data-c="6" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.ijggc.2025.104411">A million scenarios to identify conditions for robust bioenergy carbon capture in Sweden</a><small>International journal of greenhouse gas control · with Tharun Roshan Kumar, <a href="/cdr-researcher-census/researchers/magnus-ryden-a5041687/">Magnus Rydén</a></small></td><td class="pw">BECCS</td><td class="num">6</td></tr>
-<tr data-y="2025" data-c="0" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://openalex.org/W7205151119">Decision making beyond models of bioenergy with carbon capture and storage</a></td><td class="pw">BECCS</td><td class="num">0</td></tr>
+<tr data-y="2025" data-c="0" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://research.chalmers.se/en/publication/549569">Decision making beyond models of bioenergy with carbon capture and storage</a><small>Chalmers Research (Chalmers University of Technology)</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
 <tr data-y="2024" data-c="19" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.3389/fenrg.2023.1250537">A robust investment decision to deploy bioenergy carbon capture and storage—exploring the case of Stockholm Exergi</a><small>Frontiers in Energy Research · with Dilip Khatiwada, Fabian Levihn, Will Usher, <a href="/cdr-researcher-census/researchers/magnus-ryden-a5041687/">Magnus Rydén</a></small></td><td class="pw">BECCS</td><td class="num">19</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

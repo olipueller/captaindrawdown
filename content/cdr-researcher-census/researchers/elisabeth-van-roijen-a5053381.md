@@ -1,7 +1,7 @@
 ---
 title: "Elisabeth Van Roijen"
 description: "Elisabeth Van Roijen, University of California, Davis, United States. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 43 by citations). 18 publications, h-index 10, 622 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/elisabeth-van-roijen-a5053381/"
 layout: "researcher"
 lead: "University of California, Davis, United States"
@@ -47,7 +47,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>Biochar</option><option>Biomass Burial</option><option>CDR in general</option><option>Mineralization</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="Biochar; Biomass Burial"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1021/acs.est.6c05063">Missed Opportunities Forgo One-Third of Mass Timber’s Carbon Storage Potential</a><small>with <a href="/cdr-researcher-census/researchers/corinne-d-scown-a5018132/">Corinne D. Scown</a>, <a href="/cdr-researcher-census/researchers/sabbie-a-miller-a5030953/">Sabbie A. Miller</a>, Ahmad Bin Thaneya, Arpad Horvath and 4 more</small></td><td class="pw">Biochar; Biomass Burial</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Biochar; Biomass Burial"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1021/acs.est.6c05063">Missed Opportunities Forgo One-Third of Mass Timber’s Carbon Storage Potential</a><small>Environmental Science &amp; Technology · with <a href="/cdr-researcher-census/researchers/corinne-d-scown-a5018132/">Corinne D. Scown</a>, <a href="/cdr-researcher-census/researchers/sabbie-a-miller-a5030953/">Sabbie A. Miller</a>, Ahmad Bin Thaneya, Arpad Horvath and 4 more</small></td><td class="pw">Biochar; Biomass Burial</td><td class="num">0</td></tr>
 <tr data-y="2025" data-c="137" data-pw="CDR in general"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1126/science.adq8594">Building materials could store more than 16 billion tonnes of CO<sub>2</sub> annually</a><small>Science · with <a href="/cdr-researcher-census/researchers/sabbie-a-miller-a5030953/">Sabbie A. Miller</a>, Steven J. Davis</small></td><td class="pw">CDR in general</td><td class="num">137</td></tr>
 <tr data-y="2024" data-c="120" data-pw="Mineralization"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1038/s41467-024-48965-z">The climate benefits from cement carbonation are being overestimated</a><small>Nature Communications · with <a href="/cdr-researcher-census/researchers/alissa-kendall-a5004099/">Alissa Kendall</a>, <a href="/cdr-researcher-census/researchers/kati-sethares-a5099036/">Kati Sethares</a>, <a href="/cdr-researcher-census/researchers/sabbie-a-miller-a5030953/">Sabbie A. Miller</a></small></td><td class="pw">Mineralization</td><td class="num">120</td></tr>
 </tbody></table>

@@ -1,7 +1,7 @@
 ---
 title: "Frances M. Wang"
-description: "Frances M. Wang, Quadrature Climate Foundation, United Kingdom. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 445 by activity, 52 by citations; Europe rank 231 by activity, 41 by citations). 2 publications, h-index n/a, 0 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+description: "Frances M. Wang, Quadrature Climate Foundation, United Kingdom. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 445 by activity, 52 by citations; Europe rank 231 by activity, 41 by citations). 2 publications"
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/frances-m-wang-a5001180/"
 layout: "researcher"
 lead: "Quadrature Climate Foundation, United Kingdom"
@@ -27,7 +27,7 @@ robots: "index, follow"
 }
 </script>
 
-<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>2</b> counted works since 2021</a></li><li><span><b>0</b> citations</span></li><li><span><b>n/a</b> h-index</span></li><li><span><b>2</b> publications</span></li></ul>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>2</b> counted works since 2021</a></li><li><span><b>2</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-8823-3735">ORCID</a> · <a href="https://openalex.org/A5001180618">OpenAlex</a>.</p>
 
 <table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/cross-cutting-cdr/">CDR in general</a> <small>main pathway</small></th><td class="num off" title="beyond the end of the list">445</td><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">52</a></td><td class="num off" title="beyond the end of the list">231</td><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">41</a></td></tr></tbody></table>

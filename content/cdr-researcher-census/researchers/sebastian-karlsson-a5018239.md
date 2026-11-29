@@ -1,7 +1,7 @@
 ---
 title: "Sebastian Karlsson"
 description: "Sebastian Karlsson, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 73 by activity, 275 by citations). 12 publications, h-index 5, 97 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/sebastian-karlsson-a5018239/"
 layout: "researcher"
 lead: "Chalmers University of Technology, Sweden"
@@ -50,7 +50,7 @@ robots: "index, follow"
 <tr data-y="2024" data-c="13" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.ijggc.2023.104055">Cost-optimal CO2 capture and transport infrastructure—A case study of Sweden</a><small>International journal of greenhouse gas control · with <a href="/cdr-researcher-census/researchers/fredrik-normann-a5037319/">Fredrik Normann</a>, <a href="/cdr-researcher-census/researchers/filip-johnsson-a5027528/">Filip Johnsson</a></small></td><td class="pw">BECCS</td><td class="num">13</td></tr>
 <tr data-y="2022" data-c="29" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.ijggc.2023.103840">Modeling the development of a carbon capture and transportation infrastructure for Swedish industry</a><small>International journal of greenhouse gas control · with <a href="/cdr-researcher-census/researchers/fredrik-normann-a5037319/">Fredrik Normann</a>, Mikael Odenberger, <a href="/cdr-researcher-census/researchers/filip-johnsson-a5027528/">Filip Johnsson</a></small></td><td class="pw">BECCS</td><td class="num">29</td></tr>
 <tr data-y="2021" data-c="26" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.3389/fenrg.2021.738791">Large-Scale Implementation of Bioenergy With Carbon Capture and Storage in the Swedish Pulp and Paper Industry Involving Biomass Supply at the Regional Level</a><small>Frontiers in Energy Research · with Anders Eriksson, <a href="/cdr-researcher-census/researchers/fredrik-normann-a5037319/">Fredrik Normann</a>, <a href="/cdr-researcher-census/researchers/filip-johnsson-a5027528/">Filip Johnsson</a></small></td><td class="pw">BECCS</td><td class="num">26</td></tr>
-<tr data-y="2021" data-c="8" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.2139/ssrn.3820355">Ccs in the Pulp and Paper Industry – Implications on Regional Biomass Supply</a><small>SSRN Electronic Journal (repository) · with Anders Eriksson, <a href="/cdr-researcher-census/researchers/fredrik-normann-a5037319/">Fredrik Normann</a>, <a href="/cdr-researcher-census/researchers/filip-johnsson-a5027528/">Filip Johnsson</a></small></td><td class="pw">BECCS</td><td class="num">8</td></tr>
+<tr data-y="2021" data-c="8" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.2139/ssrn.3820355">Ccs in the Pulp and Paper Industry – Implications on Regional Biomass Supply</a><small>SSRN (repository) · with Anders Eriksson, <a href="/cdr-researcher-census/researchers/fredrik-normann-a5037319/">Fredrik Normann</a>, <a href="/cdr-researcher-census/researchers/filip-johnsson-a5027528/">Filip Johnsson</a></small></td><td class="pw">BECCS</td><td class="num">8</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

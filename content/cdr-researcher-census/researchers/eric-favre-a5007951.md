@@ -1,7 +1,7 @@
 ---
 title: "Éric Favre"
 description: "Éric Favre, Université de Lorraine, France. CDR Researcher Census top lists (2026-12.1): DAC (Europe rank 43 by activity, 95 by citations). 288 publications, h-index 46, 7,645 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/eric-favre-a5007951/"
 layout: "researcher"
 lead: "Université de Lorraine, France"
@@ -50,7 +50,7 @@ robots: "index, follow"
 <tr data-y="2025" data-c="6" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.3390/chemengineering9050102">Techno-Economic Analysis of Hybrid Adsorption–Membrane Separation Processes for Direct Air Capture</a><small>ChemEngineering · with Paul de Joannis, <a href="/cdr-researcher-census/researchers/christophe-castel-a5061472/">Christophe Castel</a>, Mohamed Kanniche, Olivier Authier</small></td><td class="pw">DAC</td><td class="num">6</td></tr>
 <tr data-y="2025" data-c="4" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.ccst.2025.100541">Graphene-doped membranes for direct air capture (m-DAC) of CO2</a><small>Carbon Capture Science &amp; Technology · with <a href="/cdr-researcher-census/researchers/christophe-castel-a5061472/">Christophe Castel</a>, Omnya Al Yafiee, Dionysios Vroulias, George E. Romanos and 8 more</small></td><td class="pw">DAC</td><td class="num">4</td></tr>
 <tr data-y="2024" data-c="11" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1021/acs.iecr.4c02033">Direct Air Capture by Monoethanolamine Absorption with Heat Pump Enhancements</a><small>Industrial &amp; Engineering Chemistry Research · with <a href="/cdr-researcher-census/researchers/christophe-castel-a5061472/">Christophe Castel</a>, Paul de Joannis, Mohamed Kanniche, Nicolas Jourdan and 1 more</small></td><td class="pw">DAC</td><td class="num">11</td></tr>
-<tr data-y="2024" data-c="0" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.2139/ssrn.5019579">EDF CO2 Lab: A New Facility to Advance CO2 Capture from Flue Gases and Ambient Air</a><small>preprint · with Nicolas Jourdan, Antony Vanheghe, <a href="/cdr-researcher-census/researchers/christophe-castel-a5061472/">Christophe Castel</a>, Serena Delgado</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
+<tr data-y="2024" data-c="0" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.2139/ssrn.5019579">EDF CO2 Lab: A New Facility to Advance CO2 Capture from Flue Gases and Ambient Air</a><small>SSRN (preprint) · with Nicolas Jourdan, Antony Vanheghe, <a href="/cdr-researcher-census/researchers/christophe-castel-a5061472/">Christophe Castel</a>, Serena Delgado</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
 <tr data-y="2021" data-c="130" data-pw="DAC"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.3389/fceng.2021.668867">Membrane Processes for Direct Carbon Dioxide Capture From Air: Possibilities and Limitations</a><small>Frontiers in Chemical Engineering · with <a href="/cdr-researcher-census/researchers/christophe-castel-a5061472/">Christophe Castel</a>, Roda Bounaceur</small></td><td class="pw">DAC</td><td class="num">130</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

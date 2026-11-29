@@ -1,7 +1,7 @@
 ---
 title: "Nikol Kirova"
 description: "Nikol Kirova, Institute for Advanced Architecture of Catalonia, Spain. CDR Researcher Census top lists (2026-12.1): Biochar (Europe rank 44 by activity, 729 by citations). 10 publications, h-index 3, 11 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/nikol-kirova-a5042136/"
 layout: "researcher"
 lead: "Institute for Advanced Architecture of Catalonia, Spain"
@@ -43,8 +43,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1007/978-981-92-0615-5_27">Forming Heterogeneities: Fabricating Graded Low-Carbon CharCrete Building Elements</a></td><td class="pw">Biochar</td><td class="num">0</td></tr>
-<tr data-y="2026" data-c="0" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.5281/zenodo.21770362">Decarbonizing with Charcrete</a></td><td class="pw">Biochar</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1007/978-981-92-0615-5_27">Forming Heterogeneities: Fabricating Graded Low-Carbon CharCrete Building Elements</a><small>Springer eBooks</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.5281/zenodo.21770362">Decarbonizing with Charcrete</a><small>Zenodo (repository)</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>
 <tr data-y="2023" data-c="7" data-pw="Biochar"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1007/978-3-031-36922-3_31">A Study on Biochar-Cementitious Composites Toward Carbon–Neutral Architecture</a><small>Lecture notes in mechanical engineering · with Areti Markopoulou</small></td><td class="pw">Biochar</td><td class="num">7</td></tr>
 <tr data-y="2023" data-c="3" data-pw="Biochar"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1007/978-3-031-36554-6_33">A Study on Carbon-Neutral Biochar-Cementitious Composites</a><small>Sustainable development goals series · with Areti Markopoulou, Jane Burry, Mehrnoush Latifi</small></td><td class="pw">Biochar</td><td class="num">3</td></tr>
 </tbody></table>

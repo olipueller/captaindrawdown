@@ -1,7 +1,7 @@
 ---
 title: "Qiong Chen"
 description: "Qiong Chen, Northwestern Polytechnical University, China. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 117 by activity, 82 by citations). 92 publications, h-index 28, 2,318 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/qiong-chen-a5100336/"
 layout: "researcher"
 lead: "Northwestern Polytechnical University, China"

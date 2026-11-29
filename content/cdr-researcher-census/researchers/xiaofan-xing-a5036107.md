@@ -1,7 +1,7 @@
 ---
 title: "Xiaofan Xing"
 description: "Xiaofan Xing, Fudan University, China. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 284 by activity, 30 by citations). 18 publications, h-index 11, 1,894 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/xiaofan-xing-a5036107/"
 layout: "researcher"
 lead: "Fudan University, China"

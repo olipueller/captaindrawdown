@@ -1,7 +1,7 @@
 ---
 title: "Michael I. Bird"
 description: "Michael I. Bird, James Cook University, Australia. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 417 by activity, 48 by citations). 458 publications, h-index 88, 28,606 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/michael-i-bird-a5061584/"
 layout: "researcher"
 lead: "James Cook University, Australia"
@@ -47,7 +47,7 @@ robots: "index, follow"
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2024</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2024" data-c="63" data-pw="Enhanced Weathering"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.scitotenv.2024.176568">In-field carbon dioxide removal via weathering of crushed basalt applied to acidic tropical agricultural soil</a><small>The Science of The Total Environment · with <a href="/cdr-researcher-census/researchers/david-j-beerling-a5073877/">David J. Beerling</a>, <a href="/cdr-researcher-census/researchers/kalu-davies-a5004833/">Kalu Davies</a>, <a href="/cdr-researcher-census/researchers/paul-n-nelson-a5042039/">Paul N. Nelson</a>, F Holden and 2 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">63</td></tr>
-<tr data-y="2024" data-c="0" data-pw="Enhanced Weathering"><td class="y">2024</td><td class="t"><a href="https://openalex.org/W7111892651">Removal of carbon dioxide through enhanced weathering of basalt in acidic soils under sugarcane</a><small>ResearchOnline - JCU (James Cook University)</small></td><td class="pw">Enhanced Weathering</td><td class="num">0</td></tr>
+<tr data-y="2024" data-c="0" data-pw="Enhanced Weathering"><td class="y">2024</td><td class="t"><a href="https://researchonline.jcu.edu.au/87361/1/87361.pdf">Removal of carbon dioxide through enhanced weathering of basalt in acidic soils under sugarcane</a><small>ResearchOnline - JCU (James Cook University)</small></td><td class="pw">Enhanced Weathering</td><td class="num">0</td></tr>
 <tr data-y="2021" data-c="219" data-pw="Enhanced Weathering"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.apgeochem.2021.105023">Effects of mineralogy, chemistry and physical properties of basalts on carbon capture potential and plant-nutrient element release via enhanced weathering</a><small>Applied Geochemistry · with <a href="/cdr-researcher-census/researchers/amy-l-lewis-a5050000/">Amy L. Lewis</a>, <a href="/cdr-researcher-census/researchers/binoy-sarkar-a5083577/">Binoy Sarkar</a>, <a href="/cdr-researcher-census/researchers/evan-h-delucia-a5044416/">Evan H. DeLucia</a>, <a href="/cdr-researcher-census/researchers/i-b-kantola-a5084112/">I. B. Kantola</a> and 11 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">219</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

@@ -1,7 +1,7 @@
 ---
 title: "Paul J. Dauenhauer"
 description: "Paul J. Dauenhauer, University of Minnesota, United States. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 29 by citations). 231 publications, h-index 53, 9,737 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/paul-j-dauenhauer-a5003718/"
 layout: "researcher"
 lead: "University of Minnesota, United States"
@@ -47,7 +47,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>Biochar</option><option>Biomass Burial</option><option>DAC</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.26434/chemrxiv.15006279/v1">Techno-economic Analysis of Biomass-Based Carbon Dioxide Removal Process</a><small>preprint · with Aratrika Ghose, Matthew M. Mettler, Timothy A. Barckholtz, Xi Zhang and 2 more</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.26434/chemrxiv.15006279/v1">Techno-economic Analysis of Biomass-Based Carbon Dioxide Removal Process</a><small>ChemRxiv (preprint) · with Aratrika Ghose, Matthew M. Mettler, Timothy A. Barckholtz, Xi Zhang and 2 more</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>
 <tr data-y="2023" data-c="47" data-pw="Biomass Burial; DAC"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1021/acsengineeringau.2c00043">Overcoming the Entropy Penalty of Direct Air Capture for Efficient Gigatonne Removal of Carbon Dioxide</a><small>ACS Engineering Au · with <a href="/cdr-researcher-census/researchers/jimmy-k-soeherman-a5033704/">Jimmy K. Soeherman</a>, <a href="/cdr-researcher-census/researchers/andrew-jones-a5040203/">Andrew Jones</a></small></td><td class="pw">Biomass Burial; DAC</td><td class="num">47</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

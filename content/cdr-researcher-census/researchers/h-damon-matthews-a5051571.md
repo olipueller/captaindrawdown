@@ -1,7 +1,7 @@
 ---
 title: "H. Damon Matthews"
 description: "H. Damon Matthews, Concordia University, Canada. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 198 by activity, 81 by citations). 257 publications, h-index 58, 18,623 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/h-damon-matthews-a5051571/"
 layout: "researcher"
 lead: "Concordia University, Canada"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2024</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="CDR in general"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1038/s41467-026-78620-8">Temporary carbon storage can mitigate slow-responding climate changes</a><small>with Mitchell Dickau</small></td><td class="pw">CDR in general</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="CDR in general"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1038/s41467-026-78620-8">Temporary carbon storage can mitigate slow-responding climate changes</a><small>Nature Communications · with Mitchell Dickau</small></td><td class="pw">CDR in general</td><td class="num">0</td></tr>
 <tr data-y="2024" data-c="145" data-pw="CDR in general"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1038/s41586-024-08326-8">Geological Net Zero and the need for disaggregated accounting for carbon sinks</a><small>Nature · with <a href="/cdr-researcher-census/researchers/myles-allen-a5090929/">Myles Allen</a>, <a href="/cdr-researcher-census/researchers/bill-hare-a5009552/">Bill Hare</a>, <a href="/cdr-researcher-census/researchers/chris-jones-a5025928/">Chris Jones</a>, Andrew J. Weaver and 20 more</small></td><td class="pw">CDR in general</td><td class="num">145</td></tr>
 <tr data-y="2023" data-c="112" data-pw="CDR in general"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1038/s41558-023-01862-7">Net-zero approaches must consider Earth system impacts to achieve climate goals</a><small>Nature Climate Change · with <a href="/cdr-researcher-census/researchers/kirsten-zickfeld-a5032945/">Kirsten Zickfeld</a>, <a href="/cdr-researcher-census/researchers/chris-jones-a5025928/">Chris Jones</a>, <a href="/cdr-researcher-census/researchers/glen-p-peters-a5040159/">Glen P. Peters</a>, <a href="/cdr-researcher-census/researchers/joeri-rogelj-a5017820/">Joeri Rogelj</a> and 6 more</small></td><td class="pw">CDR in general</td><td class="num">112</td></tr>
 </tbody></table>

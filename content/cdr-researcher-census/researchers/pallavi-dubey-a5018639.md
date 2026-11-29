@@ -1,7 +1,7 @@
 ---
 title: "Pallavi Dubey"
 description: "Pallavi Dubey, Iowa State University, United States. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 13 by activity, 77 by citations). 19 publications, h-index 5, 66 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/pallavi-dubey-a5018639/"
 layout: "researcher"
 lead: "Iowa State University, United States"
@@ -47,7 +47,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>Biochar</option><option>Biomass Burial</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="Biochar; Biomass Burial"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1088/2753-3751/aeada5">Regional specificity in pyrolysis-based carbon capture and sequestration: optimizing techno-economic and environmental performance</a><small>with Kingsley Okoli, <a href="/cdr-researcher-census/researchers/mark-mba-wright-a5032583/">Mark Mba Wright</a></small></td><td class="pw">Biochar; Biomass Burial</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Biochar; Biomass Burial"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1088/2753-3751/aeada5">Regional specificity in pyrolysis-based carbon capture and sequestration: optimizing techno-economic and environmental performance</a><small>Environmental Research Energy · with Kingsley Okoli, <a href="/cdr-researcher-census/researchers/mark-mba-wright-a5032583/">Mark Mba Wright</a></small></td><td class="pw">Biochar; Biomass Burial</td><td class="num">0</td></tr>
 <tr data-y="2025" data-c="12" data-pw="Biochar; Biomass Burial"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.enconman.2025.119980">Enhancing carbon removal via scalable on-site pyrolysis and well-plugging systems</a><small>Energy Conversion and Management · with <a href="/cdr-researcher-census/researchers/samirah-gnangbe-a5105065/">Samirah Gnangbe</a>, <a href="/cdr-researcher-census/researchers/mark-mba-wright-a5032583/">Mark Mba Wright</a></small></td><td class="pw">Biochar; Biomass Burial</td><td class="num">12</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

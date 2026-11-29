@@ -42,7 +42,7 @@ hideMeta: true
 </details>
 
 <details class="cd-sec" open>
-<summary><h2 id="papers">Most cited works <span class="cd-n">of 1,286</span></h2></summary>
+<summary><h2 id="papers">Most cited works <span class="cd-n">of 1,254</span></h2></summary>
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1038/nclimate2392" rel="noopener">Betting on negative emissions</a></span><span class="v"><b>1,382</b> citations</span><span class="m">Sabine Fuss … Yoshiki Yamagata (15 authors) · 2014 · Nature Climate Change</span></li>
@@ -52,7 +52,7 @@ hideMeta: true
 <li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1016/j.biortech.2016.03.060" rel="noopener">Atmospheric CO2 capture by algae: Negative carbon dioxide emission path</a></span><span class="v"><b>403</b> citations</span><span class="m">Diana Moreira, José C.M. Pires · 2016 · Bioresource Technology</span></li>
 </ol>
 
-<p class="cd-more"><a href="/papers/?pathway=beccs">Search all 1,286 works →</a> · <a href="/papers/start-here/#beccs">Ten works to start with →</a></p>
+<p class="cd-more"><a href="/papers/?pathway=beccs">Search all 1,254 works →</a> · <a href="/papers/start-here/#beccs">Ten works to start with →</a></p>
 
 </details>
 

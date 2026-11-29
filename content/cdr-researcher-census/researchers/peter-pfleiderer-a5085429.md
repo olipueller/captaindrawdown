@@ -1,7 +1,7 @@
 ---
 title: "Peter Pfleiderer"
 description: "Peter Pfleiderer, Leipzig University, Germany. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 55 by citations). 97 publications, h-index 18, 1,725 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/peter-pfleiderer-a5085429/"
 layout: "researcher"
 lead: "Leipzig University, Germany"

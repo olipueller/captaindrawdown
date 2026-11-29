@@ -1,7 +1,7 @@
 ---
 title: "Shu-Yuan Pan"
 description: "Shu-Yuan Pan, National Taiwan University, Taiwan. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 76 by citations). 193 publications, h-index 61, 13,935 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/shu-yuan-pan-a5073623/"
 layout: "researcher"
 lead: "National Taiwan University, Taiwan"
@@ -48,7 +48,7 @@ robots: "index, follow"
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>Biochar</option><option>Mineralization</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2021" data-c="129" data-pw="Biochar"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.3390/su13105612">The Role of Biochar in Regulating the Carbon, Phosphorus, and Nitrogen Cycles Exemplified by Soil Systems</a><small>Sustainability · with Cheng‐Di Dong, Chin‐Pao Huang, Chiu-Wen Chen, Hyunook Kim and 4 more</small></td><td class="pw">Biochar</td><td class="num">129</td></tr>
-<tr data-y="2021" data-c="108" data-pw="Mineralization"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.conbuildmat.2021.123876">Comparative life cycle assessment to maximize CO2 sequestration of steel slag products</a><small>with <a href="/cdr-researcher-census/researchers/lufan-li-a5011320/">Lufan Li</a>, <a href="/cdr-researcher-census/researchers/tungchai-ling-a5043422/">Tung‐Chai Ling</a>, <a href="/cdr-researcher-census/researchers/yi-jiang-a5010788/">Yi Jiang</a></small></td><td class="pw">Mineralization</td><td class="num">108</td></tr>
+<tr data-y="2021" data-c="108" data-pw="Mineralization"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.conbuildmat.2021.123876">Comparative life cycle assessment to maximize CO2 sequestration of steel slag products</a><small>Construction and Building Materials · with <a href="/cdr-researcher-census/researchers/lufan-li-a5011320/">Lufan Li</a>, <a href="/cdr-researcher-census/researchers/tungchai-ling-a5043422/">Tung‐Chai Ling</a>, <a href="/cdr-researcher-census/researchers/yi-jiang-a5010788/">Yi Jiang</a></small></td><td class="pw">Mineralization</td><td class="num">108</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

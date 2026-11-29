@@ -1,7 +1,7 @@
 ---
 title: "Arthur Stokreef"
 description: "Arthur Stokreef, Glencore (Canada), Canada. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 94 by citations). 4 publications, h-index 3, 99 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/arthur-stokreef-a5032276/"
 layout: "researcher"
 lead: "Glencore (Canada), Canada"
@@ -43,7 +43,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2022" data-c="90" data-pw="Mineralization"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.clet.2022.100491">Mineral carbonation of ultramafic tailings: A review of reaction mechanisms and kinetics, industry case studies, and modelling</a><small>with <a href="/cdr-researcher-census/researchers/ahmad-ghahreman-a5079972/">Ahmad Ghahreman</a>, <a href="/cdr-researcher-census/researchers/farzaneh-sadri-a5026156/">Farzaneh Sadri</a>, <a href="/cdr-researcher-census/researchers/stephen-stokreef-a5088588/">Stephen Stokreef</a></small></td><td class="pw">Mineralization</td><td class="num">90</td></tr>
+<tr data-y="2022" data-c="90" data-pw="Mineralization"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.clet.2022.100491">Mineral carbonation of ultramafic tailings: A review of reaction mechanisms and kinetics, industry case studies, and modelling</a><small>Cleaner Engineering and Technology · with <a href="/cdr-researcher-census/researchers/ahmad-ghahreman-a5079972/">Ahmad Ghahreman</a>, <a href="/cdr-researcher-census/researchers/farzaneh-sadri-a5026156/">Farzaneh Sadri</a>, <a href="/cdr-researcher-census/researchers/stephen-stokreef-a5088588/">Stephen Stokreef</a></small></td><td class="pw">Mineralization</td><td class="num">90</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

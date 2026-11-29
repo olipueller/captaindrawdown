@@ -1,7 +1,7 @@
 ---
 title: "J. Kotowicz"
 description: "J. Kotowicz, Silesian University of Technology, Poland. CDR Researcher Census top lists (2026-12.1): DAC (Europe rank 37 by activity, 207 by citations). 216 publications, h-index 31, 2,994 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/j-kotowicz-a5021293/"
 layout: "researcher"
 lead: "Silesian University of Technology, Poland"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="3" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.energy.2026.141583">Towards net-zero emissions: Hybrid amine-membrane CO2 capture combining CCS and DAC strategies</a><small>with <a href="/cdr-researcher-census/researchers/kamil-niesporek-a5093792/">Kamil Niesporek</a>, Adam Tatarczuk</small></td><td class="pw">DAC</td><td class="num">3</td></tr>
+<tr data-y="2026" data-c="3" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.energy.2026.141583">Towards net-zero emissions: Hybrid amine-membrane CO2 capture combining CCS and DAC strategies</a><small>Energy · with <a href="/cdr-researcher-census/researchers/kamil-niesporek-a5093792/">Kamil Niesporek</a>, Adam Tatarczuk</small></td><td class="pw">DAC</td><td class="num">3</td></tr>
 <tr data-y="2025" data-c="41" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.3390/en18030496">Advancements and Challenges in Direct Air Capture Technologies: Energy Intensity, Novel Methods, Economics, and Location Strategies</a><small>Energies · with <a href="/cdr-researcher-census/researchers/kamil-niesporek-a5093792/">Kamil Niesporek</a>, <a href="/cdr-researcher-census/researchers/oliwia-baszczenska-a5093792/">Oliwia Baszczeńska</a></small></td><td class="pw">DAC</td><td class="num">41</td></tr>
 <tr data-y="2025" data-c="12" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.energy.2025.137437">Integration of membrane-based atmospheric CO2 capture with a combined cycle power plant: A novel hybrid CCS/DAC process concept</a><small>Energy · with <a href="/cdr-researcher-census/researchers/kamil-niesporek-a5093792/">Kamil Niesporek</a>, <a href="/cdr-researcher-census/researchers/oliwia-baszczenska-a5093792/">Oliwia Baszczeńska</a></small></td><td class="pw">DAC</td><td class="num">12</td></tr>
 <tr data-y="2025" data-c="6" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.3390/en18133422">Effect of Humidity on the Energy and CO2 Separation Characteristics of Membranes in Direct Air Capture Technology</a><small>Energies · with <a href="/cdr-researcher-census/researchers/kamil-niesporek-a5093792/">Kamil Niesporek</a>, Grzegorz Wiciak, <a href="/cdr-researcher-census/researchers/oliwia-baszczenska-a5093792/">Oliwia Baszczeńska</a></small></td><td class="pw">DAC</td><td class="num">6</td></tr>

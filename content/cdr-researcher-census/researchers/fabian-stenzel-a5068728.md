@@ -1,7 +1,7 @@
 ---
 title: "Fabian Stenzel"
 description: "Fabian Stenzel, Potsdam-Institut für Klimafolgenforschung  eV, Germany. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 192 by activity, 86 by citations; Europe rank 111 by activity, 49 by citations). 75 publications, h-index 13, 726 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/fabian-stenzel-a5068728/"
 layout: "researcher"
 lead: "Potsdam-Institut für Klimafolgenforschung  eV, Germany"

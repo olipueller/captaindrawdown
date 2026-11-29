@@ -1,7 +1,7 @@
 ---
 title: "Sarah Seabrook"
 description: "Sarah Seabrook, NIWA - The National Institute of Water and Atmospheric Research Ltd., New Zealand. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 74 by citations). 54 publications, h-index 15, 692 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/sarah-seabrook-a5065604/"
 layout: "researcher"
 lead: "NIWA - The National Institute of Water and Atmospheric Research Ltd., New Zealand"

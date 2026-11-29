@@ -1,7 +1,7 @@
 ---
 title: "Fabien Maussion"
 description: "Fabien Maussion, The University of Bristol, United Kingdom. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 55 by citations). 286 publications, h-index 38, 10,674 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/fabien-maussion-a5089344/"
 layout: "researcher"
 lead: "The University of Bristol, United Kingdom"

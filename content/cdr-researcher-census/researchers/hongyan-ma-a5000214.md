@@ -1,7 +1,7 @@
 ---
 title: "Hongyan Ma"
 description: "Hongyan Ma, Missouri University of Science and Technology, United States. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 57 by activity, 1010 by citations). 217 publications, h-index 58, 10,328 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/hongyan-ma-a5000214/"
 layout: "researcher"
 lead: "Missouri University of Science and Technology, United States"
@@ -43,8 +43,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="3" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.cemconcomp.2026.106754">Reactor-controlled carbonation of basic oxygen furnace steel slag for CO2 uptake and reactivity enhancement as a potentially carbon-negative supplementary cementitious material</a><small>with Jiaqi Li, Ruoxi Yang, Yuyan Huang</small></td><td class="pw">Mineralization</td><td class="num">3</td></tr>
-<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://openalex.org/W7163727145">Carbon-negative supplementary cementitious materials produced from high-calcium coal ashes</a></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="3" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.cemconcomp.2026.106754">Reactor-controlled carbonation of basic oxygen furnace steel slag for CO2 uptake and reactivity enhancement as a potentially carbon-negative supplementary cementitious material</a><small>Cement and Concrete Composites · with Jiaqi Li, Ruoxi Yang, Yuyan Huang</small></td><td class="pw">Mineralization</td><td class="num">3</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://uknowledge.uky.edu/woca/woca2026/day2/12">Carbon-negative supplementary cementitious materials produced from high-calcium coal ashes</a><small>UKnowledge (University of Kentucky)</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

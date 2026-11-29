@@ -1,7 +1,7 @@
 ---
 title: "Madina Bekchanova"
 description: "Madina Bekchanova, Research Group Environmental Economics, Uzbekistan. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 1165 by activity, 83 by citations). 31 publications, h-index 4, 530 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/madina-bekchanova-a5051291/"
 layout: "researcher"
 lead: "Research Group Environmental Economics, Uzbekistan"

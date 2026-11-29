@@ -1,7 +1,7 @@
 ---
 title: "Lijun Yu"
 description: "Lijun Yu, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 89 by activity, 178 by citations). 89 publications, h-index 27, 2,434 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/lijun-yu-a5101774/"
 layout: "researcher"
 lead: "Shanghai Jiao Tong University, China"
@@ -54,7 +54,7 @@ robots: "index, follow"
 <tr data-y="2023" data-c="71" data-pw="DAC"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1002/advs.202207253">Mixed Diethanolamine and Polyethyleneimine with Enhanced CO<sub>2</sub> Capture Capacity from Air</a><small>Advanced Science · with <a href="/cdr-researcher-census/researchers/yihe-miao-a5086130/">Yihe Miao</a>, <a href="/cdr-researcher-census/researchers/bingyao-ge-a5024012/">Bingyao Ge</a>, <a href="/cdr-researcher-census/researchers/jia-li-a5100613/">Jia Li</a>, <a href="/cdr-researcher-census/researchers/xuancan-zhu-a5072713/">Xuancan Zhu</a> and 3 more</small></td><td class="pw">DAC</td><td class="num">71</td></tr>
 <tr data-y="2023" data-c="36" data-pw="DAC"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1002/sus2.141">Additives enhancing supported amines performance in CO<sub>2</sub> capture from air</a><small>SusMat · with <a href="/cdr-researcher-census/researchers/bingyao-ge-a5024012/">Bingyao Ge</a>, <a href="/cdr-researcher-census/researchers/jia-li-a5100613/">Jia Li</a>, <a href="/cdr-researcher-census/researchers/xuancan-zhu-a5072713/">Xuancan Zhu</a>, <a href="/cdr-researcher-census/researchers/yihe-miao-a5086130/">Yihe Miao</a> and 3 more</small></td><td class="pw">DAC</td><td class="num">36</td></tr>
 <tr data-y="2022" data-c="30" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.seppur.2022.121583">Minimizing the effect of oxygen on supported polyamine for direct air capture</a><small>Separation and Purification Technology · with <a href="/cdr-researcher-census/researchers/yihe-miao-a5086130/">Yihe Miao</a>, <a href="/cdr-researcher-census/researchers/xuancan-zhu-a5072713/">Xuancan Zhu</a>, <a href="/cdr-researcher-census/researchers/jia-li-a5100613/">Jia Li</a>, Wei Chen and 2 more</small></td><td class="pw">DAC</td><td class="num">30</td></tr>
-<tr data-y="2022" data-c="6" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.2139/ssrn.4108848">Cost Assessment of Direct Air Capture: Based on Learning Curve and Net Present Value</a><small>SSRN Electronic Journal (repository) · with E.A. Young, <a href="/cdr-researcher-census/researchers/jia-li-a5100613/">Jia Li</a></small></td><td class="pw">DAC</td><td class="num">6</td></tr>
+<tr data-y="2022" data-c="6" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.2139/ssrn.4108848">Cost Assessment of Direct Air Capture: Based on Learning Curve and Net Present Value</a><small>SSRN (repository) · with E.A. Young, <a href="/cdr-researcher-census/researchers/jia-li-a5100613/">Jia Li</a></small></td><td class="pw">DAC</td><td class="num">6</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

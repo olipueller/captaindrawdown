@@ -1,7 +1,7 @@
 ---
 title: "Rosanne Martyr-Koller"
 description: "Rosanne Martyr-Koller, Climate Analytics, Germany. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 55 by citations). 24 publications, h-index 8, 807 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/rosanne-martyr-koller-a5014721/"
 layout: "researcher"
 lead: "Climate Analytics, Germany"

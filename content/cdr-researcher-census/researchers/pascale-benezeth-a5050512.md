@@ -1,7 +1,7 @@
 ---
 title: "Pascale Bénézeth"
 description: "Pascale Bénézeth, Centre National de la Recherche Scientifique, France. CDR Researcher Census top lists (2026-12.1): Mineralization (Europe rank 39 by activity, 224 by citations). 164 publications, h-index 44, 5,247 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/pascale-benezeth-a5050512/"
 layout: "researcher"
 lead: "Centre National de la Recherche Scientifique, France"
@@ -43,8 +43,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2025" data-c="2" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.scitotenv.2025.180781">Impact of cyanobacteria on zinc and carbon sequestration in hydrous magnesium carbonates</a><small>with Aubin Yettou, Lenna Haddadj, Liudmila S. Shirokova, Léna Rossi and 1 more</small></td><td class="pw">Mineralization</td><td class="num">2</td></tr>
-<tr data-y="2025" data-c="0" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://openalex.org/W7104183800">Carbon mineralization from mafic, ultramafic rocks and alkaline industrial waste products</a><small>with Alain Castillo, Chiara Marieni, Giuseppe D. Saldi, Simon Blotevogel</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
+<tr data-y="2025" data-c="2" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.scitotenv.2025.180781">Impact of cyanobacteria on zinc and carbon sequestration in hydrous magnesium carbonates</a><small>The Science of The Total Environment · with Aubin Yettou, Lenna Haddadj, Liudmila S. Shirokova, Léna Rossi and 1 more</small></td><td class="pw">Mineralization</td><td class="num">2</td></tr>
+<tr data-y="2025" data-c="0" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://hal.science/hal-05336274v1">Carbon mineralization from mafic, ultramafic rocks and alkaline industrial waste products</a><small>HAL (repository) · with Alain Castillo, Chiara Marieni, Giuseppe D. Saldi, Simon Blotevogel</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

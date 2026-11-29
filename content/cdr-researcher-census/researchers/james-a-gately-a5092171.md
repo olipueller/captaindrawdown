@@ -1,7 +1,7 @@
 ---
 title: "James A. Gately"
-description: "James A. Gately, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 304 by activity, 96 by citations). 9 publications, h-index 2, 141 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+description: "James A. Gately, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 304 by activity, 96 by citations). 9 publications, h-index 2 (OpenAlex, all fields)."
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/james-a-gately-a5092171/"
 layout: "researcher"
 lead: "University of California, Santa Barbara, United States"
@@ -27,7 +27,7 @@ robots: "index, follow"
 }
 </script>
 
-<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>3</b> counted works since 2021</a></li><li><span><b>141</b> citations</span></li><li><span><b>2</b> h-index</span></li><li><span><b>9</b> publications</span></li></ul>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>3</b> counted works since 2021</a></li><li><span><b>2</b> h-index</span></li><li><span><b>9</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-6343-8208">ORCID</a> · <a href="https://openalex.org/A5092171161">OpenAlex</a>.</p>
 
 <table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/ocean-cdr/">Ocean CDR</a> <small>main pathway</small></th><td class="num off" title="beyond the end of the list">304</td><td class="num"><a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">96</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="Ocean CDR"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1093/icesjms/fsag063">Abrupt alkalinization alters microbial diversity and promotes the proliferation of marine parasites in coastal microcosm experiments</a><small>with Angela Larson, Benjamin Jin, Dylan Catlett, Joaquín Martínez Martínez and 5 more</small></td><td class="pw">Ocean CDR</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Ocean CDR"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1093/icesjms/fsag063">Abrupt alkalinization alters microbial diversity and promotes the proliferation of marine parasites in coastal microcosm experiments</a><small>ICES Journal of Marine Science · with Angela Larson, Benjamin Jin, Dylan Catlett, Joaquín Martínez Martínez and 5 more</small></td><td class="pw">Ocean CDR</td><td class="num">0</td></tr>
 <tr data-y="2023" data-c="108" data-pw="Ocean CDR"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1126/sciadv.adg6066">Coccolithophores and diatoms resilient to ocean alkalinity enhancement: A glimpse of hope?</a><small>Science Advances · with Benjamin Jin, Mark A. Brzezinski, S. M. Kim, <a href="/cdr-researcher-census/researchers/maria-debora-iglesias-rodriguez-a5103195/">Maria Debora Iglesias-Rodriguez</a></small></td><td class="pw">Ocean CDR</td><td class="num">108</td></tr>
 <tr data-y="2023" data-c="46" data-pw="Ocean CDR"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.5194/sp-2-oae2023-5-2023">Laboratory experiments in ocean alkalinity enhancement research</a><small>State of the Planet · with <a href="/cdr-researcher-census/researchers/maria-debora-iglesias-rodriguez-a5103195/">Maria Debora Iglesias-Rodriguez</a>, Maria Debora Iglesias-Rodríguez, <a href="/cdr-researcher-census/researchers/arvind-singh-a5055204/">Arvind Singh</a>, <a href="/cdr-researcher-census/researchers/rosalind-e-m-rickaby-a5082449/">Rosalind E. M. Rickaby</a></small></td><td class="pw">Ocean CDR</td><td class="num">46</td></tr>
 </tbody></table>

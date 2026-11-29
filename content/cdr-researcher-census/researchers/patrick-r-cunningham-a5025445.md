@@ -1,7 +1,7 @@
 ---
 title: "Patrick R. Cunningham"
 description: "Patrick R. Cunningham, University of California, Germany. CDR Researcher Census top lists (2026-12.1): Mineralization (Europe rank 26 by activity, 201 by citations). 26 publications, h-index 13, 639 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/patrick-r-cunningham-a5025445/"
 layout: "researcher"
 lead: "University of California, Germany"
@@ -46,8 +46,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="1" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1088/2634-4505/ae73b3">A review of carbon dioxide removal through concrete carbonation: key parameters and life cycle assessment</a><small>with Kelli A. Knight, Rachel A Reimer, Seth Kane, <a href="/cdr-researcher-census/researchers/sabbie-a-miller-a5030953/">Sabbie A. Miller</a></small></td><td class="pw">Mineralization</td><td class="num">1</td></tr>
-<tr data-y="2025" data-c="3" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.biombioe.2025.107772">Lifecycle implications and mechanical properties of carbonated biomass ashes as carbon-storing supplementary cementitious materials</a><small>with <a href="/cdr-researcher-census/researchers/sabbie-a-miller-a5030953/">Sabbie A. Miller</a>, Alyson Kim, Bryan M. Jenkins, Li Wang and 1 more</small></td><td class="pw">Mineralization</td><td class="num">3</td></tr>
+<tr data-y="2026" data-c="1" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1088/2634-4505/ae73b3">A review of carbon dioxide removal through concrete carbonation: key parameters and life cycle assessment</a><small>Environmental Research Infrastructure and Sustainability · with Kelli A. Knight, Rachel A Reimer, Seth Kane, <a href="/cdr-researcher-census/researchers/sabbie-a-miller-a5030953/">Sabbie A. Miller</a></small></td><td class="pw">Mineralization</td><td class="num">1</td></tr>
+<tr data-y="2025" data-c="3" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.biombioe.2025.107772">Lifecycle implications and mechanical properties of carbonated biomass ashes as carbon-storing supplementary cementitious materials</a><small>Biomass and Bioenergy · with <a href="/cdr-researcher-census/researchers/sabbie-a-miller-a5030953/">Sabbie A. Miller</a>, Alyson Kim, Bryan M. Jenkins, Li Wang and 1 more</small></td><td class="pw">Mineralization</td><td class="num">3</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

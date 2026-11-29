@@ -1,7 +1,7 @@
 ---
 title: "Heath Hasemer"
 description: "Heath Hasemer, Research School of Biology, Australia. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 373 by activity, 96 by citations). 5 publications, h-index 4, 238 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/heath-hasemer-a5080400/"
 layout: "researcher"
 lead: "Research School of Biology, Australia"

@@ -1,7 +1,7 @@
 ---
 title: "David Sandalow"
 description: "David Sandalow, Center on Global Energy Policy, United States. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 22 by citations). 21 publications, h-index 11, 1,457 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/david-sandalow-a5000876/"
 layout: "researcher"
 lead: "Center on Global Energy Policy, United States"
@@ -44,8 +44,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>BECCS</option><option>Biomass Burial</option><option>Mineralization</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2021" data-c="70" data-pw="BECCS; Biomass Burial"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.2172/1763937">Biomass Carbon Removal and Storage (BiRCS) Roadmap</a><small>with <a href="/cdr-researcher-census/researchers/colin-mccormick-a5064487/">Colin McCormick</a>, <a href="/cdr-researcher-census/researchers/julio-friedmann-a5085135/">Julio Friedmann</a>, <a href="/cdr-researcher-census/researchers/roger-d-aines-a5055698/">Roger D. Aines</a>, <a href="/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/">Daniel L. Sanchez</a></small></td><td class="pw">BECCS; Biomass Burial</td><td class="num">70</td></tr>
-<tr data-y="2021" data-c="38" data-pw="Mineralization"><td class="y">2021</td><td class="t"><a href="https://openalex.org/W4286910708">Carbon Mineralization Roadmap Draft October 2021</a><small>with <a href="/cdr-researcher-census/researchers/colin-mccormick-a5064487/">Colin McCormick</a>, <a href="/cdr-researcher-census/researchers/ian-power-a5058336/">Ian Power</a>, <a href="/cdr-researcher-census/researchers/julio-friedmann-a5085135/">Julio Friedmann</a>, <a href="/cdr-researcher-census/researchers/roger-d-aines-a5055698/">Roger D. Aines</a> and 3 more</small></td><td class="pw">Mineralization</td><td class="num">38</td></tr>
+<tr data-y="2021" data-c="70" data-pw="BECCS; Biomass Burial"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.2172/1763937">Biomass Carbon Removal and Storage (BiRCS) Roadmap</a><small>OSTI OAI (repository) · with <a href="/cdr-researcher-census/researchers/colin-mccormick-a5064487/">Colin McCormick</a>, <a href="/cdr-researcher-census/researchers/julio-friedmann-a5085135/">Julio Friedmann</a>, <a href="/cdr-researcher-census/researchers/roger-d-aines-a5055698/">Roger D. Aines</a>, <a href="/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/">Daniel L. Sanchez</a></small></td><td class="pw">BECCS; Biomass Burial</td><td class="num">70</td></tr>
+<tr data-y="2021" data-c="38" data-pw="Mineralization"><td class="y">2021</td><td class="t"><a href="https://www.osti.gov/biblio/1829577">Carbon Mineralization Roadmap Draft October 2021</a><small>OSTI OAI (repository) · with <a href="/cdr-researcher-census/researchers/colin-mccormick-a5064487/">Colin McCormick</a>, <a href="/cdr-researcher-census/researchers/ian-power-a5058336/">Ian Power</a>, <a href="/cdr-researcher-census/researchers/julio-friedmann-a5085135/">Julio Friedmann</a>, <a href="/cdr-researcher-census/researchers/roger-d-aines-a5055698/">Roger D. Aines</a> and 3 more</small></td><td class="pw">Mineralization</td><td class="num">38</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

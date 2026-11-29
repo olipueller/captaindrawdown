@@ -1,7 +1,7 @@
 ---
 title: "Sabrina Marecos"
 description: "Sabrina Marecos, Cornell University, United States. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 88 by activity, 293 by citations). 10 publications, h-index 6, 112 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/sabrina-marecos-a5083234/"
 layout: "researcher"
 lead: "Cornell University, United States"
@@ -46,9 +46,9 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2025</option><option>2022</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2025" data-c="15" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1038/s41598-025-99655-9">Bio-accelerated weathering of ultramafic minerals with Gluconobacter oxydans</a><small>with <a href="/cdr-researcher-census/researchers/buz-barstow-a5008906/">Buz Barstow</a>, <a href="/cdr-researcher-census/researchers/esteban-gazel-a5038716/">Esteban Gazel</a>, <a href="/cdr-researcher-census/researchers/jacob-d-klug-a5087611/">Jacob D. Klug</a>, <a href="/cdr-researcher-census/researchers/luke-plante-a5041316/">Luke Plante</a> and 4 more</small></td><td class="pw">Mineralization</td><td class="num">15</td></tr>
+<tr data-y="2025" data-c="15" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1038/s41598-025-99655-9">Bio-accelerated weathering of ultramafic minerals with Gluconobacter oxydans</a><small>Scientific Reports · with <a href="/cdr-researcher-census/researchers/buz-barstow-a5008906/">Buz Barstow</a>, <a href="/cdr-researcher-census/researchers/esteban-gazel-a5038716/">Esteban Gazel</a>, <a href="/cdr-researcher-census/researchers/jacob-d-klug-a5087611/">Jacob D. Klug</a>, <a href="/cdr-researcher-census/researchers/luke-plante-a5041316/">Luke Plante</a> and 4 more</small></td><td class="pw">Mineralization</td><td class="num">15</td></tr>
 <tr data-y="2025" data-c="7" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1038/s41598-025-14369-2">Cross-species comparison of ultramafic rock bio-accelerated weathering performance</a><small>Scientific Reports · with <a href="/cdr-researcher-census/researchers/luke-plante-a5041316/">Luke Plante</a>, <a href="/cdr-researcher-census/researchers/esteban-gazel-a5038716/">Esteban Gazel</a>, <a href="/cdr-researcher-census/researchers/jacob-d-klug-a5087611/">Jacob D. Klug</a>, Adrian Hornby and 4 more</small></td><td class="pw">Mineralization</td><td class="num">7</td></tr>
-<tr data-y="2022" data-c="13" data-pw="Mineralization"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.isci.2022.104769">Practical and thermodynamic constraints on electromicrobially accelerated CO2 mineralization</a><small>with <a href="/cdr-researcher-census/researchers/buz-barstow-a5008906/">Buz Barstow</a>, Alexa M. Schmitz, Anastacia E Dressel, Indira Tjokorda and 5 more</small></td><td class="pw">Mineralization</td><td class="num">13</td></tr>
+<tr data-y="2022" data-c="13" data-pw="Mineralization"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.isci.2022.104769">Practical and thermodynamic constraints on electromicrobially accelerated CO2 mineralization</a><small>iScience · with <a href="/cdr-researcher-census/researchers/buz-barstow-a5008906/">Buz Barstow</a>, Alexa M. Schmitz, Anastacia E Dressel, Indira Tjokorda and 5 more</small></td><td class="pw">Mineralization</td><td class="num">13</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

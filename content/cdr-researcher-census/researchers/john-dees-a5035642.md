@@ -1,7 +1,7 @@
 ---
 title: "John Dees"
 description: "John Dees, University of California, Berkeley, United States. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 18 by citations). 9 publications, h-index 5, 172 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/john-dees-a5035642/"
 layout: "researcher"
 lead: "University of California, Berkeley, United States"
@@ -48,7 +48,7 @@ robots: "index, follow"
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>BECCS</option><option>Biochar</option><option>Biomass Burial</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2023</option><option>2022</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2023" data-c="72" data-pw="BECCS; Biochar; Biomass Burial"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1039/d2gc02483g">Leveraging the bioeconomy for carbon drawdown</a><small>Green Chemistry · with <a href="/cdr-researcher-census/researchers/a-j-simon-a5016160/">A. J. Simon</a>, <a href="/cdr-researcher-census/researchers/ethan-woods-a5055067/">Ethan Woods</a>, <a href="/cdr-researcher-census/researchers/hannah-goldstein-a5078253/">Hannah Goldstein</a>, <a href="/cdr-researcher-census/researchers/william-joe-sagues-a5008564/">William Joe Sagues</a> and 1 more</small></td><td class="pw">BECCS; Biochar; Biomass Burial</td><td class="num">72</td></tr>
-<tr data-y="2022" data-c="1" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.2139/ssrn.4285794">Emissions reduction pathways in ethanol mills: carbon capture and storage or electrification?</a><small>preprint · with <a href="/cdr-researcher-census/researchers/a-j-simon-a5016160/">A. J. Simon</a>, <a href="/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/">Daniel L. Sanchez</a>, <a href="/cdr-researcher-census/researchers/hannah-goldstein-a5078253/">Hannah Goldstein</a>, <a href="/cdr-researcher-census/researchers/sean-mccoy-a5001684/">Sean McCoy</a> and 1 more</small></td><td class="pw">BECCS</td><td class="num">1</td></tr>
+<tr data-y="2022" data-c="1" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.2139/ssrn.4285794">Emissions reduction pathways in ethanol mills: carbon capture and storage or electrification?</a><small>SSRN (preprint) · with <a href="/cdr-researcher-census/researchers/a-j-simon-a5016160/">A. J. Simon</a>, <a href="/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/">Daniel L. Sanchez</a>, <a href="/cdr-researcher-census/researchers/hannah-goldstein-a5078253/">Hannah Goldstein</a>, <a href="/cdr-researcher-census/researchers/sean-mccoy-a5001684/">Sean McCoy</a> and 1 more</small></td><td class="pw">BECCS</td><td class="num">1</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

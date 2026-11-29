@@ -1,7 +1,7 @@
 ---
 title: "Wei Wang"
 description: "Wei Wang, Shaoxing University, China. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 57 by activity, 885 by citations). 163 publications, h-index 30, 2,555 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/wei-wang-a5100779/"
 layout: "researcher"
 lead: "Shaoxing University, China"
@@ -47,8 +47,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>Biochar</option><option>Mineralization</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="5" data-pw="Biochar; Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.jenvman.2026.130264">Preparation of negative carbon cement soil by corn straw biochar collaborative carbonization technology: Mechanical properties, carbon sequestration evaluation, microscopic mechanism</a><small>with Pengfei Wei, Chenjun Wang, Na Li, Ping Jiang and 3 more</small></td><td class="pw">Biochar; Mineralization</td><td class="num">5</td></tr>
-<tr data-y="2026" data-c="0" data-pw="Biochar; Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.cscm.2026.e06646">Experimental study on mechanical properties, microscopic mechanisms, and carbon sequestration evaluation of cement soil modified with bamboo biochar</a><small>with Hongxiang Wu, Jiajia Fu, Jiawei Yang, Na Li and 2 more</small></td><td class="pw">Biochar; Mineralization</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="5" data-pw="Biochar; Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.jenvman.2026.130264">Preparation of negative carbon cement soil by corn straw biochar collaborative carbonization technology: Mechanical properties, carbon sequestration evaluation, microscopic mechanism</a><small>Journal of Environmental Management · with Pengfei Wei, Chenjun Wang, Na Li, Ping Jiang and 3 more</small></td><td class="pw">Biochar; Mineralization</td><td class="num">5</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Biochar; Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.cscm.2026.e06646">Experimental study on mechanical properties, microscopic mechanisms, and carbon sequestration evaluation of cement soil modified with bamboo biochar</a><small>Case Studies in Construction Materials · with Hongxiang Wu, Jiajia Fu, Jiawei Yang, Na Li and 2 more</small></td><td class="pw">Biochar; Mineralization</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

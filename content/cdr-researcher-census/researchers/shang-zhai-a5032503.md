@@ -1,7 +1,7 @@
 ---
 title: "Shang Zhai"
 description: "Shang Zhai, The Ohio State University, United States. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 57 by activity, 805 by citations). 27 publications, h-index 9, 1,330 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/shang-zhai-a5032503/"
 layout: "researcher"
 lead: "The Ohio State University, United States"
@@ -47,8 +47,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>DAC</option><option>Mineralization</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="6" data-pw="DAC; Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1039/d5ee07347b">Looping-accelerated CO 2 mineralization for cost-competitive cementitious materials and hydrogen</a><small>with <a href="/cdr-researcher-census/researchers/kyle-shank-a5011944/">Kyle Shank</a>, Ahmad Kermani, Hefei Xu, Jiangzhou Qin and 1 more</small></td><td class="pw">DAC; Mineralization</td><td class="num">6</td></tr>
-<tr data-y="2026" data-c="1" data-pw="DAC; Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1039/d5su00924c">Large scale valorization of steel slag combined with membrane-based direct air capture for carbon mineralization: a techno-economic evaluation</a><small>with <a href="/cdr-researcher-census/researchers/kyle-shank-a5011944/">Kyle Shank</a>, Vitor Gama, Fernando V. Lima, Madison Morgan and 3 more</small></td><td class="pw">DAC; Mineralization</td><td class="num">1</td></tr>
+<tr data-y="2026" data-c="6" data-pw="DAC; Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1039/d5ee07347b">Looping-accelerated CO2 mineralization for cost-competitive cementitious materials and hydrogen</a><small>Energy &amp; Environmental Science · with <a href="/cdr-researcher-census/researchers/kyle-shank-a5011944/">Kyle Shank</a>, Ahmad Kermani, Hefei Xu, Jiangzhou Qin and 1 more</small></td><td class="pw">DAC; Mineralization</td><td class="num">6</td></tr>
+<tr data-y="2026" data-c="1" data-pw="DAC; Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1039/d5su00924c">Large scale valorization of steel slag combined with membrane-based direct air capture for carbon mineralization: a techno-economic evaluation</a><small>RSC Sustainability · with <a href="/cdr-researcher-census/researchers/kyle-shank-a5011944/">Kyle Shank</a>, Vitor Gama, Fernando V. Lima, Madison Morgan and 3 more</small></td><td class="pw">DAC; Mineralization</td><td class="num">1</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

@@ -1,7 +1,7 @@
 ---
 title: "Cristina Lenardi"
 description: "Cristina Lenardi, Istituto Nazionale di Fisica Nucleare, Italy. CDR Researcher Census top lists (2026-12.1): Mineralization (Europe rank 31 by activity, 183 by citations). 302 publications, h-index 46, 7,598 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/cristina-lenardi-a5008278/"
 layout: "researcher"
 lead: "Istituto Nazionale di Fisica Nucleare, Italy"
@@ -43,8 +43,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="1" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1021/acs.energyfuels.6c01123">Tailored Calcium Silicates Thin Films for Sustainable Carbon Capture Applications</a><small>with <a href="/cdr-researcher-census/researchers/alberto-calloni-a5035253/">Alberto Calloni</a>, Alberto Casu, Andrea Falqui, Andrea Li Bassi and 8 more</small></td><td class="pw">Mineralization</td><td class="num">1</td></tr>
-<tr data-y="2024" data-c="6" data-pw="Mineralization"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1002/ppsc.202400063">Olivine nanoparticles for Fast Atmospheric CO2 capture at Ambient Conditions</a><small>with <a href="/cdr-researcher-census/researchers/alberto-calloni-a5035253/">Alberto Calloni</a>, <a href="/cdr-researcher-census/researchers/gianlorenzo-bussetti-a5012213/">Gianlorenzo Bussetti</a>, <a href="/cdr-researcher-census/researchers/manuel-l-iozzia-a5100012/">Manuel L. Iozzia</a>, Alessandro Podestà and 3 more</small></td><td class="pw">Mineralization</td><td class="num">6</td></tr>
+<tr data-y="2026" data-c="1" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1021/acs.energyfuels.6c01123">Tailored Calcium Silicates Thin Films for Sustainable Carbon Capture Applications</a><small>Energy &amp; Fuels · with <a href="/cdr-researcher-census/researchers/alberto-calloni-a5035253/">Alberto Calloni</a>, Alberto Casu, Andrea Falqui, Andrea Li Bassi and 8 more</small></td><td class="pw">Mineralization</td><td class="num">1</td></tr>
+<tr data-y="2024" data-c="6" data-pw="Mineralization"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1002/ppsc.202400063">Olivine nanoparticles for Fast Atmospheric CO2 capture at Ambient Conditions</a><small>Particle &amp; Particle Systems Characterization · with <a href="/cdr-researcher-census/researchers/alberto-calloni-a5035253/">Alberto Calloni</a>, <a href="/cdr-researcher-census/researchers/gianlorenzo-bussetti-a5012213/">Gianlorenzo Bussetti</a>, <a href="/cdr-researcher-census/researchers/manuel-l-iozzia-a5100012/">Manuel L. Iozzia</a>, Alessandro Podestà and 3 more</small></td><td class="pw">Mineralization</td><td class="num">6</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

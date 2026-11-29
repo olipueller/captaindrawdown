@@ -42,7 +42,7 @@ hideMeta: true
 </details>
 
 <details class="cd-sec" open>
-<summary><h2 id="papers">Most cited works <span class="cd-n">of 692</span></h2></summary>
+<summary><h2 id="papers">Most cited works <span class="cd-n">of 682</span></h2></summary>
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1038/s41586-020-2448-9" rel="noopener">Potential for large-scale CO2 removal via enhanced rock weathering with croplands</a></span><span class="v"><b>897</b> citations</span><span class="m">David J. Beerling … Steven A. Banwart (21 authors) · 2020 · Nature</span></li>
@@ -52,7 +52,7 @@ hideMeta: true
 <li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1088/1748-9326/aaa9c4" rel="noopener">Potential and costs of carbon dioxide removal by enhanced weathering of rocks</a></span><span class="v"><b>451</b> citations</span><span class="m">Jessica Strefler … Jens Hartmann (5 authors) · 2018 · Environmental Research Letters</span></li>
 </ol>
 
-<p class="cd-more"><a href="/papers/?pathway=enhanced-weathering">Search all 692 works →</a> · <a href="/papers/start-here/#enhanced-weathering">Ten works to start with →</a></p>
+<p class="cd-more"><a href="/papers/?pathway=enhanced-weathering">Search all 682 works →</a> · <a href="/papers/start-here/#enhanced-weathering">Ten works to start with →</a></p>
 
 </details>
 

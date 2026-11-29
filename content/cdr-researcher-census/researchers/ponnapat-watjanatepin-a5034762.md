@@ -1,7 +1,7 @@
 ---
 title: "Ponnapat Watjanatepin"
 description: "Ponnapat Watjanatepin, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 57 by activity, 683 by citations; Europe rank 16 by activity, 167 by citations). 27 publications, h-index 7, 175 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/ponnapat-watjanatepin-a5034762/"
 layout: "researcher"
 lead: "KU Leuven, Belgium"
@@ -48,7 +48,7 @@ robots: "index, follow"
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>Enhanced Weathering</option><option>Mineralization</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2026" data-c="11" data-pw="Enhanced Weathering; Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1111/gcb.70666">Higher Inorganic CO<sub>2</sub> Removal Despite Slower Weathering in an Enhanced Weathering Experiment With Steel Slags and Basalt</a><small>Global Change Biology · with <a href="/cdr-researcher-census/researchers/laura-steinwidder-a5058405/">Laura Steinwidder</a>, <a href="/cdr-researcher-census/researchers/arthur-vienne-a5086565/">Arthur Vienne</a>, <a href="/cdr-researcher-census/researchers/harun-niron-a5045276/">Harun Niron</a>, <a href="/cdr-researcher-census/researchers/jasper-roussard-a5094096/">Jasper Roussard</a> and 8 more</small></td><td class="pw">Enhanced Weathering; Mineralization</td><td class="num">11</td></tr>
-<tr data-y="2026" data-c="0" data-pw="Enhanced Weathering; Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.13044/j.sdewes.d14.0744">Integrated Environmental Impact Assessment with Dynamic Life Cycle Assessment Framework for Mineral Carbonation of Steel Slags as a Carbon Capture, Utilization and Storage Technology in Agriculture</a><small>with <a href="/cdr-researcher-census/researchers/karel-van-acker-a5020224/">Karel Van Acker</a>, <a href="/cdr-researcher-census/researchers/laura-steinwidder-a5058405/">Laura Steinwidder</a>, <a href="/cdr-researcher-census/researchers/luka-ceyssens-a5106462/">Luka Ceyssens</a>, Christiane Plociennik and 7 more</small></td><td class="pw">Enhanced Weathering; Mineralization</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Enhanced Weathering; Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.13044/j.sdewes.d14.0744">Integrated Environmental Impact Assessment with Dynamic Life Cycle Assessment Framework for Mineral Carbonation of Steel Slags as a Carbon Capture, Utilization and Storage Technology in Agriculture</a><small>Journal of Sustainable Development of Energy Water and Environment Systems · with <a href="/cdr-researcher-census/researchers/karel-van-acker-a5020224/">Karel Van Acker</a>, <a href="/cdr-researcher-census/researchers/laura-steinwidder-a5058405/">Laura Steinwidder</a>, <a href="/cdr-researcher-census/researchers/luka-ceyssens-a5106462/">Luka Ceyssens</a>, Christiane Plociennik and 7 more</small></td><td class="pw">Enhanced Weathering; Mineralization</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

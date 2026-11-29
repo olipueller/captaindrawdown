@@ -1,7 +1,7 @@
 ---
 title: "Jan Sandstad Næss"
 description: "Jan Sandstad Næss, Norwegian University of Science and Technology, Norway. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 241 by activity, 83 by citations; Europe rank 138 by activity, 48 by citations). 38 publications, h-index 11, 781 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/jan-sandstad-nss-a5009427/"
 layout: "researcher"
 lead: "Norwegian University of Science and Technology, Norway"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2024</option><option>2023</option><option>2022</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2024" data-c="8" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1029/2023ef003849">Bridging Quantitative and Qualitative Science for BECCS in Abandoned Croplands</a><small>Earth s Future · with Ida Marie Henriksen, Tomas Moe Skjølsvold</small></td><td class="pw">BECCS</td><td class="num">8</td></tr>
+<tr data-y="2024" data-c="8" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1029/2023ef003849">Bridging Quantitative and Qualitative Science for BECCS in Abandoned Croplands</a><small>Earth&#x27;s Future · with Ida Marie Henriksen, Tomas Moe Skjølsvold</small></td><td class="pw">BECCS</td><td class="num">8</td></tr>
 <tr data-y="2023" data-c="112" data-pw="BECCS"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1038/s43247-023-00696-7">Potential of land-based climate change mitigation strategies on abandoned cropland</a><small>Communications Earth &amp; Environment · with <a href="/cdr-researcher-census/researchers/maren-haug-gvein-a5036066/">Maren Haug Gvein</a>, <a href="/cdr-researcher-census/researchers/marcos-djun-barbosa-watanabe-a5067736/">Marcos Djun Barbosa Watanabe</a>, <a href="/cdr-researcher-census/researchers/otavio-cavalett-a5024402/">Otávio Cavalett</a>, <a href="/cdr-researcher-census/researchers/xiangping-hu-a5044551/">Xiangping Hu</a> and 3 more</small></td><td class="pw">BECCS</td><td class="num">112</td></tr>
 <tr data-y="2022" data-c="59" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.jenvman.2022.116474">Climate change mitigation potentials of biofuels produced from perennial crops and natural regrowth on abandoned and degraded cropland in Nordic countries</a><small>Journal of Environmental Management · with <a href="/cdr-researcher-census/researchers/maren-haug-gvein-a5036066/">Maren Haug Gvein</a>, <a href="/cdr-researcher-census/researchers/otavio-cavalett-a5024402/">Otávio Cavalett</a>, <a href="/cdr-researcher-census/researchers/xiangping-hu-a5044551/">Xiangping Hu</a>, Baptiste Giroux and 3 more</small></td><td class="pw">BECCS</td><td class="num">59</td></tr>
 </tbody></table>

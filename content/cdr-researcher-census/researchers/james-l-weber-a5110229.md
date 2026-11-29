@@ -1,7 +1,7 @@
 ---
 title: "James L. Weber"
 description: "James L. Weber, University of Reading, United Kingdom. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 75 by citations). 135 publications, h-index 59, 21,669 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/james-l-weber-a5110229/"
 layout: "researcher"
 lead: "University of Reading, United Kingdom"

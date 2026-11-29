@@ -1,7 +1,7 @@
 ---
 title: "Nikolaos Zarokanellos"
 description: "Nikolaos Zarokanellos, Balearic Islands Coastal Observing and Forecasting System, Spain. CDR Researcher Census top lists (2026-12.1): Biomass Burial (Europe rank 29 by citations). 110 publications, h-index 14, 693 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/nikolaos-zarokanellos-a5062846/"
 layout: "researcher"
 lead: "Balearic Islands Coastal Observing and Forecasting System, Spain"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="4" data-pw="Biomass Burial"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.5194/bg-23-3755-2026">Ideas and perspectives: Max MACS – constraining the potential global scale of Marine Anoxic Carbon Storage for CO 2 removal</a><small>with <a href="/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/">Aaron M. Martinez</a>, <a href="/cdr-researcher-census/researchers/adrian-stanica-a5081011/">Adrian Stănică</a>, <a href="/cdr-researcher-census/researchers/andreas-neumann-a5119531/">Andreas Neumann</a>, <a href="/cdr-researcher-census/researchers/andrew-k-sweetman-a5136150/">Andrew K. Sweetman</a> and 27 more</small></td><td class="pw">Biomass Burial</td><td class="num">4</td></tr>
+<tr data-y="2026" data-c="4" data-pw="Biomass Burial"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.5194/bg-23-3755-2026">Ideas and perspectives: Max MACS – constraining the potential global scale of Marine Anoxic Carbon Storage for CO2 removal</a><small>Biogeosciences · with <a href="/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/">Aaron M. Martinez</a>, <a href="/cdr-researcher-census/researchers/adrian-stanica-a5081011/">Adrian Stănică</a>, <a href="/cdr-researcher-census/researchers/andreas-neumann-a5119531/">Andreas Neumann</a>, <a href="/cdr-researcher-census/researchers/andrew-k-sweetman-a5136150/">Andrew K. Sweetman</a> and 27 more</small></td><td class="pw">Biomass Burial</td><td class="num">4</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

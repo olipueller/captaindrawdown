@@ -1,7 +1,7 @@
 ---
 title: "Robert P. Freckleton"
 description: "Robert P. Freckleton, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 507 by activity, 40 by citations; Europe rank 200 by activity, 30 by citations). 287 publications, h-index 82, 31,725 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/robert-p-freckleton-a5039391/"
 layout: "researcher"
 lead: "University of Sheffield, United Kingdom"

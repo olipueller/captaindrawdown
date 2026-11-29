@@ -1,7 +1,7 @@
 ---
 title: "Olga Beatrice Carcassi"
 description: "Olga Beatrice Carcassi, Columbia University, United States. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 4 by citations). 34 publications, h-index 8, 407 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/olga-beatrice-carcassi-a5020135/"
 layout: "researcher"
 lead: "Columbia University, United States"
@@ -43,7 +43,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2022" data-c="96" data-pw="Biomass Burial"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.3390/su14031384">Carbon Footprint Assessment of a Novel Bio-Based Composite for Building Insulation</a><small>with <a href="/cdr-researcher-census/researchers/francesco-pittau-a5067742/">Francesco Pittau</a>, <a href="/cdr-researcher-census/researchers/guillaume-habert-a5027931/">Guillaume Habert</a>, <a href="/cdr-researcher-census/researchers/ingrid-paoletti-a5008826/">Ingrid Paoletti</a>, <a href="/cdr-researcher-census/researchers/pietro-minotti-a5004390/">Pietro Minotti</a> and 1 more</small></td><td class="pw">Biomass Burial</td><td class="num">96</td></tr>
+<tr data-y="2022" data-c="96" data-pw="Biomass Burial"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.3390/su14031384">Carbon Footprint Assessment of a Novel Bio-Based Composite for Building Insulation</a><small>Sustainability · with <a href="/cdr-researcher-census/researchers/francesco-pittau-a5067742/">Francesco Pittau</a>, <a href="/cdr-researcher-census/researchers/guillaume-habert-a5027931/">Guillaume Habert</a>, <a href="/cdr-researcher-census/researchers/ingrid-paoletti-a5008826/">Ingrid Paoletti</a>, <a href="/cdr-researcher-census/researchers/pietro-minotti-a5004390/">Pietro Minotti</a> and 1 more</small></td><td class="pw">Biomass Burial</td><td class="num">96</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

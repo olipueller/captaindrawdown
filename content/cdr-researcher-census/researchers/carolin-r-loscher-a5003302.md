@@ -1,7 +1,7 @@
 ---
 title: "Carolin R. Löscher"
 description: "Carolin R. Löscher, University of Southern Denmark, Denmark. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 287 by activity, 76 by citations; Europe rank 119 by activity, 37 by citations). 151 publications, h-index 38, 4,756 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/carolin-r-loscher-a5003302/"
 layout: "researcher"
 lead: "University of Southern Denmark, Denmark"
@@ -46,8 +46,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2024</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="1" data-pw="Ocean CDR"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.isci.2026.116928">Tackling the technological, environmental, legal, and economic challenges of ocean alkalinity enhancement: A case study from the Baltic sea</a><small>with Anu Lahteenmäki‐Uutela, Anu Lähteenmäki-Uutela, Jari Silander, Jáchym Judl and 5 more</small></td><td class="pw">Ocean CDR</td><td class="num">1</td></tr>
-<tr data-y="2024" data-c="3" data-pw="Ocean CDR"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.5194/egusphere-2023-2884">Response of Marine Primary Producers to Olivine Additions</a><small>preprint · with <a href="/cdr-researcher-census/researchers/jakob-rnning-a5011278/">Jakob Rønning</a>, M. Jacobsen, Zarah J. Kofoed</small></td><td class="pw">Ocean CDR</td><td class="num">3</td></tr>
+<tr data-y="2026" data-c="1" data-pw="Ocean CDR"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.isci.2026.116928">Tackling the technological, environmental, legal, and economic challenges of ocean alkalinity enhancement: A case study from the Baltic sea</a><small>iScience · with Anu Lahteenmäki‐Uutela, Anu Lähteenmäki-Uutela, Jari Silander, Jáchym Judl and 5 more</small></td><td class="pw">Ocean CDR</td><td class="num">1</td></tr>
+<tr data-y="2024" data-c="3" data-pw="Ocean CDR"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.5194/egusphere-2023-2884">Response of Marine Primary Producers to Olivine Additions</a><small>with <a href="/cdr-researcher-census/researchers/jakob-rnning-a5011278/">Jakob Rønning</a>, M. Jacobsen, Zarah J. Kofoed</small></td><td class="pw">Ocean CDR</td><td class="num">3</td></tr>
 <tr data-y="2023" data-c="191" data-pw="Ocean CDR"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.5194/sp-2-oae2023-3-2023">Assessing the technical aspects of ocean-alkalinity-enhancement approaches</a><small>State of the Planet · with <a href="/cdr-researcher-census/researchers/matthew-d-eisaman-a5005365/">Matthew D. Eisaman</a>, <a href="/cdr-researcher-census/researchers/andrew-w-dale-a5042262/">Andrew W. Dale</a>, <a href="/cdr-researcher-census/researchers/greg-h-rau-a5035528/">Greg H. Rau</a>, <a href="/cdr-researcher-census/researchers/james-campbell-a5089134/">James Campbell</a> and 7 more</small></td><td class="pw">Ocean CDR</td><td class="num">191</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

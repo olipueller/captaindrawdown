@@ -1,7 +1,7 @@
 ---
 title: "Myles Allen"
 description: "Myles Allen, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 154 by activity, 29 by citations; Europe rank 97 by activity, 24 by citations). 422 publications, h-index 99, 45,307 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/myles-allen-a5090929/"
 layout: "researcher"
 lead: "University of Oxford, United Kingdom"

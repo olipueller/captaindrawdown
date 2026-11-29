@@ -1,7 +1,7 @@
 ---
 title: "Omar K. Farha"
 description: "Omar K. Farha, Northwestern University, United States. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 42 by activity, 66 by citations). 1,235 publications, h-index 173, 122,784 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/omar-k-farha-a5017714/"
 layout: "researcher"
 lead: "Northwestern University, United States"
@@ -48,7 +48,7 @@ robots: "index, follow"
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2026" data-c="16" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1038/s41560-026-01989-9">Electrified reversible surface mineralization of CO2 for direct air capture</a><small>Nature Energy · with Zeyan Liu, Bosi Peng, Charles B. Musgrave, Hengzhou Liu and 8 more</small></td><td class="pw">DAC</td><td class="num">16</td></tr>
 <tr data-y="2026" data-c="5" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1039/d5ta07025b">Unlocking liquid chemisorption in solid matrices: immobilized deep eutectic solvent-ZIF-8 composites for next-generation CO<sub>2</sub> capture</a><small>Journal of Materials Chemistry A · with Yunsung Yoo, Edward H. Sargent, Geun‐Ho Han, Haomiao Xie and 5 more</small></td><td class="pw">DAC</td><td class="num">5</td></tr>
-<tr data-y="2026" data-c="1" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1021/acs.est.5c16820">Structure–Property Relationships for Moisture-Swing Direct Air Capture</a><small>with J. Hegarty, Cayden Shen, Megan Burrill, Michael L. Barsoum and 2 more</small></td><td class="pw">DAC</td><td class="num">1</td></tr>
+<tr data-y="2026" data-c="1" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1021/acs.est.5c16820">Structure–Property Relationships for Moisture-Swing Direct Air Capture</a><small>Environmental Science &amp; Technology · with J. Hegarty, Cayden Shen, Megan Burrill, Michael L. Barsoum and 2 more</small></td><td class="pw">DAC</td><td class="num">1</td></tr>
 <tr data-y="2025" data-c="113" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/jacs.4c12200">Architecting Metal–Organic Frameworks at Molecular Level toward Direct Air Capture</a><small>Journal of the American Chemical Society · with <a href="/cdr-researcher-census/researchers/kent-o-kirlikovali-a5065187/">Kent O. Kirlikovali</a>, Zi‐Ming Ye, Shengchang Xiang, Yi Xie and 1 more</small></td><td class="pw">DAC</td><td class="num">113</td></tr>
 <tr data-y="2025" data-c="15" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/acs.est.4c11308">Platform Materials for Moisture-Swing Carbon Capture</a><small>Environmental Science &amp; Technology · with Benjamin Shindel, J. Hegarty, Juliana Davoglio Estradioto, Miao Yang and 2 more</small></td><td class="pw">DAC</td><td class="num">15</td></tr>
 <tr data-y="2024" data-c="31" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1021/jacs.3c11503">Probing Structural Transformations and Degradation Mechanisms by Direct Observation in SIFSIX-3-Ni for Direct Air Capture</a><small>Journal of the American Chemical Society · with Michael L. Barsoum, Haomiao Xie, J. Hofmann, Karena W. Chapman and 6 more</small></td><td class="pw">DAC</td><td class="num">31</td></tr>

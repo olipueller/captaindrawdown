@@ -1,7 +1,7 @@
 ---
 title: "Molly A. Crotteau"
 description: "Molly A. Crotteau, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 56 by citations). 12 publications, h-index 3, 45 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/molly-a-crotteau-a5065709/"
 layout: "researcher"
 lead: "University of California, Santa Barbara, United States"
@@ -43,7 +43,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2024" data-c="22" data-pw="Biomass Burial"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1029/2023av000950">Biomass Storage in Anoxic Marine Basins: Initial Estimates of Geochemical Impacts and CO2 Sequestration Capacity</a><small>with <a href="/cdr-researcher-census/researchers/ana-maria-martinez-a5038092/">Ana Maria Martinez</a>, <a href="/cdr-researcher-census/researchers/david-l-valentine-a5054505/">David L. Valentine</a>, <a href="/cdr-researcher-census/researchers/morgan-reed-raven-a5033457/">Morgan Reed Raven</a>, <a href="/cdr-researcher-census/researchers/natalya-evans-a5014323/">Natalya Evans</a> and 1 more</small></td><td class="pw">Biomass Burial</td><td class="num">22</td></tr>
+<tr data-y="2024" data-c="22" data-pw="Biomass Burial"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1029/2023av000950">Biomass Storage in Anoxic Marine Basins: Initial Estimates of Geochemical Impacts and CO2 Sequestration Capacity</a><small>AGU Advances · with <a href="/cdr-researcher-census/researchers/ana-maria-martinez-a5038092/">Ana Maria Martinez</a>, <a href="/cdr-researcher-census/researchers/david-l-valentine-a5054505/">David L. Valentine</a>, <a href="/cdr-researcher-census/researchers/morgan-reed-raven-a5033457/">Morgan Reed Raven</a>, <a href="/cdr-researcher-census/researchers/natalya-evans-a5014323/">Natalya Evans</a> and 1 more</small></td><td class="pw">Biomass Burial</td><td class="num">22</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

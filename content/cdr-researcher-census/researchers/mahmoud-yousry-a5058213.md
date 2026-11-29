@@ -1,7 +1,7 @@
 ---
 title: "Mahmoud Yousry"
 description: "Mahmoud Yousry, Ain Shams University, Egypt. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 47 by citations). 3 publications, h-index 2, 661 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/mahmoud-yousry-a5058213/"
 layout: "researcher"
 lead: "Ain Shams University, Egypt"

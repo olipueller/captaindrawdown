@@ -1,7 +1,7 @@
 ---
 title: "Caroline A. Masiello"
 description: "Caroline A. Masiello, Rice University, United States. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 1028 by activity, 26 by citations). 202 publications, h-index 51, 19,344 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/caroline-a-masiello-a5067862/"
 layout: "researcher"
 lead: "Rice University, United States"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.31223/x5x51w">Evaluating Biochar Crediting Protocols for Durable Carbon Removal</a><small>preprint · with <a href="/cdr-researcher-census/researchers/saran-sohi-a5082861/">Saran Sohi</a>, Shreya Mukhopadhyay, Julia Seay, Thembelihle Chaza and 2 more</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.31223/x5x51w">Evaluating Biochar Crediting Protocols for Durable Carbon Removal</a><small>EarthArXiv (preprint) · with <a href="/cdr-researcher-census/researchers/saran-sohi-a5082861/">Saran Sohi</a>, Shreya Mukhopadhyay, Julia Seay, Thembelihle Chaza and 2 more</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>
 <tr data-y="2021" data-c="1169" data-pw="Biochar"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1038/s41561-021-00852-8">Biochar in climate change mitigation</a><small>Nature Geoscience · with <a href="/cdr-researcher-census/researchers/johannes-lehmann-a5042699/">Johannes Lehmann</a>, <a href="/cdr-researcher-census/researchers/annette-cowie-a5018651/">Annette Cowie</a>, <a href="/cdr-researcher-census/researchers/claudia-kammann-a5061014/">Claudia Kammann</a>, <a href="/cdr-researcher-census/researchers/dominic-woolf-a5010625/">Dominic Woolf</a> and 4 more</small></td><td class="pw">Biochar</td><td class="num">1,169</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

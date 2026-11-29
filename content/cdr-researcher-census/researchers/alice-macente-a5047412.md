@@ -1,7 +1,7 @@
 ---
 title: "Alice Macente"
 description: "Alice Macente, University of Leeds, United Kingdom. CDR Researcher Census top lists (2026-12.1): Mineralization (Europe rank 57 by activity, 36 by citations). 45 publications, h-index 10, 562 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/alice-macente-a5047412/"
 layout: "researcher"
 lead: "University of Leeds, United Kingdom"
@@ -43,8 +43,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2023</option><option>2022</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2023" data-c="11" data-pw="Mineralization"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/j.micron.2023.103532">Microstructural analysis of slag properties associated with calcite precipitation due to passive CO2 mineralization</a><small>with <a href="/cdr-researcher-census/researchers/faisal-wk-khudhur-a5113985/">Faisal W.K. Khudhur</a>, <a href="/cdr-researcher-census/researchers/john-macdonald-a5040851/">John MacDonald</a>, Claire Wilson, Liene Spruženiece and 2 more</small></td><td class="pw">Mineralization</td><td class="num">11</td></tr>
-<tr data-y="2022" data-c="76" data-pw="Mineralization"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.scitotenv.2022.153553">The utilization of alkaline wastes in passive carbon capture and sequestration: Promises, challenges and environmental aspects</a><small>with <a href="/cdr-researcher-census/researchers/faisal-wk-khudhur-a5113985/">Faisal W.K. Khudhur</a>, <a href="/cdr-researcher-census/researchers/john-macdonald-a5040851/">John MacDonald</a>, Luke Daly</small></td><td class="pw">Mineralization</td><td class="num">76</td></tr>
+<tr data-y="2023" data-c="11" data-pw="Mineralization"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/j.micron.2023.103532">Microstructural analysis of slag properties associated with calcite precipitation due to passive CO2 mineralization</a><small>Micron · with <a href="/cdr-researcher-census/researchers/faisal-wk-khudhur-a5113985/">Faisal W.K. Khudhur</a>, <a href="/cdr-researcher-census/researchers/john-macdonald-a5040851/">John MacDonald</a>, Claire Wilson, Liene Spruženiece and 2 more</small></td><td class="pw">Mineralization</td><td class="num">11</td></tr>
+<tr data-y="2022" data-c="76" data-pw="Mineralization"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.scitotenv.2022.153553">The utilization of alkaline wastes in passive carbon capture and sequestration: Promises, challenges and environmental aspects</a><small>The Science of The Total Environment · with <a href="/cdr-researcher-census/researchers/faisal-wk-khudhur-a5113985/">Faisal W.K. Khudhur</a>, <a href="/cdr-researcher-census/researchers/john-macdonald-a5040851/">John MacDonald</a>, Luke Daly</small></td><td class="pw">Mineralization</td><td class="num">76</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

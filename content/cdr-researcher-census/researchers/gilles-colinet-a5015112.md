@@ -1,7 +1,7 @@
 ---
 title: "Gilles Colinet"
 description: "Gilles Colinet, University of Liège, Belgium. CDR Researcher Census top lists (2026-12.1): Biochar (Europe rank 240 by activity, 39 by citations). 476 publications, h-index 33, 3,472 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/gilles-colinet-a5015112/"
 layout: "researcher"
 lead: "University of Liège, Belgium"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1007/s42773-026-00656-2">Divergent pathways of straw versus biochar integration with manure to enhance SOC sequestration in coastal saline soils</a><small>with Xiaolong Bai, Haoruo Li, Hongyuan Zhang, Jie Zhou and 6 more</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1007/s42773-026-00656-2">Divergent pathways of straw versus biochar integration with manure to enhance SOC sequestration in coastal saline soils</a><small>Biochar · with Xiaolong Bai, Haoruo Li, Hongyuan Zhang, Jie Zhou and 6 more</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>
 <tr data-y="2021" data-c="263" data-pw="Biochar"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.still.2021.105125">Effects of biochar application on crop productivity, soil carbon sequestration, and global warming potential controlled by biochar C:N ratio and soil pH: A global meta-analysis</a><small>Soil and Tillage Research · with Hu Xu, Andong Cai, Dong Wu, Guopeng Liang and 3 more</small></td><td class="pw">Biochar</td><td class="num">263</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

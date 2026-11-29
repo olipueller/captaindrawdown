@@ -1,7 +1,7 @@
 ---
 title: "Eelco J. Rohling"
 description: "Eelco J. Rohling, Universiteit Utrecht, Netherlands. CDR Researcher Census top lists (2026-12.1): Biochar (Europe rank 238 by activity, 47 by citations). 597 publications, h-index 91, 32,709 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/eelco-j-rohling-a5076761/"
 layout: "researcher"
 lead: "Universiteit Utrecht, Netherlands"
@@ -50,7 +50,7 @@ robots: "index, follow"
 <tr data-y="2023" data-c="11" data-pw="Ocean CDR"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1093/oxfclm/kgad004">Marine methods for carbon dioxide removal: fundamentals and myth-busting for the wider community</a><small>Oxford Open Climate Change</small></td><td class="pw">Ocean CDR</td><td class="num">11</td></tr>
 <tr data-y="2022" data-c="140" data-pw="Biochar"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1038/s43247-022-00394-w">Mineral-enriched biochar delivers enhanced nutrient recovery and carbon dioxide removal</a><small>Communications Earth &amp; Environment · with <a href="/cdr-researcher-census/researchers/wolfram-buss-a5038598/">Wolfram Buss</a>, <a href="/cdr-researcher-census/researchers/david-ac-manning-a5016005/">David A.C. Manning</a>, <a href="/cdr-researcher-census/researchers/justin-borevitz-a5081111/">Justin Borevitz</a>, <a href="/cdr-researcher-census/researchers/ondrej-masek-a5087096/">Ondřej Mašek</a> and 1 more</small></td><td class="pw">Biochar</td><td class="num">140</td></tr>
 <tr data-y="2021" data-c="21" data-pw="Biochar; Enhanced Weathering"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1093/oxfclm/kgab006">Enhancing natural cycles in agro-ecosystems to boost plant carbon capture and soil storage</a><small>Oxford Open Climate Change · with <a href="/cdr-researcher-census/researchers/wolfram-buss-a5038598/">Wolfram Buss</a>, Kirsty Yeates, <a href="/cdr-researcher-census/researchers/justin-borevitz-a5081111/">Justin Borevitz</a></small></td><td class="pw">Biochar; Enhanced Weathering</td><td class="num">21</td></tr>
-<tr data-y="2021" data-c="0" data-pw="CDR in general"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1093/oso/9780197502556.003.0004">The New Kid on the Block: Negative Emissions through Greenhouse Gas Removal</a></td><td class="pw">CDR in general</td><td class="num">0</td></tr>
+<tr data-y="2021" data-c="0" data-pw="CDR in general"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1093/oso/9780197502556.003.0004">The New Kid on the Block: Negative Emissions through Greenhouse Gas Removal</a><small>Oxford University Press eBooks</small></td><td class="pw">CDR in general</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

@@ -1,7 +1,7 @@
 ---
 title: "Muftah H. El‐Naas"
 description: "Muftah H. El‐Naas, Qatar University, Qatar. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 1567 by activity, 69 by citations). 201 publications, h-index 53, 11,356 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/muftah-h-elnaas-a5011669/"
 layout: "researcher"
 lead: "Qatar University, Qatar"
@@ -47,7 +47,7 @@ robots: "index, follow"
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2023</option><option>2022</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2023" data-c="135" data-pw="DAC"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1039/d2ra07940b">Emerging trends in direct air capture of CO<sub>2</sub>: a review of technology options targeting net-zero emissions</a><small>RSC Advances · with <a href="/cdr-researcher-census/researchers/yasser-m-abdullatif-a5059366/">Yasser M. Abdullatif</a>, <a href="/cdr-researcher-census/researchers/ahmed-sodiq-a5005608/">Ahmed Sodiq</a>, <a href="/cdr-researcher-census/researchers/tareq-alansari-a5086098/">Tareq Al‐Ansari</a>, <a href="/cdr-researcher-census/researchers/abdulkarem-i-amhamed-a5037947/">Abdulkarem I. Amhamed</a> and 2 more</small></td><td class="pw">DAC</td><td class="num">135</td></tr>
-<tr data-y="2022" data-c="355" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.eti.2022.102991">A review on progress made in direct air capture of CO &lt;mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="inline" id="d1e1035" altimg="si1.svg"&gt; 2</a><small>Environmental Technology &amp; Innovation · with <a href="/cdr-researcher-census/researchers/ahmed-sodiq-a5005608/">Ahmed Sodiq</a>, <a href="/cdr-researcher-census/researchers/arash-ostovar-a5019334/">Arash Ostovar</a>, <a href="/cdr-researcher-census/researchers/brahim-aissa-a5078722/">Brahim Aïssa</a>, <a href="/cdr-researcher-census/researchers/nashaat-n-nassar-a5009532/">Nashaat N. Nassar</a> and 2 more</small></td><td class="pw">DAC</td><td class="num">355</td></tr>
+<tr data-y="2022" data-c="355" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.eti.2022.102991">A review on progress made in direct air capture of CO 2</a><small>Environmental Technology &amp; Innovation · with <a href="/cdr-researcher-census/researchers/ahmed-sodiq-a5005608/">Ahmed Sodiq</a>, <a href="/cdr-researcher-census/researchers/arash-ostovar-a5019334/">Arash Ostovar</a>, <a href="/cdr-researcher-census/researchers/brahim-aissa-a5078722/">Brahim Aïssa</a>, <a href="/cdr-researcher-census/researchers/nashaat-n-nassar-a5009532/">Nashaat N. Nassar</a> and 2 more</small></td><td class="pw">DAC</td><td class="num">355</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

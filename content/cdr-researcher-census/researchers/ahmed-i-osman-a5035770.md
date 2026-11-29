@@ -1,7 +1,7 @@
 ---
 title: "Ahmed I. Osman"
 description: "Ahmed I. Osman, Canterbury Christ Church University, United Kingdom. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 746 by activity, 22 by citations; Europe rank 173 by activity, 6 by citations). 306 publications, h-index 90, 33,043 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/ahmed-i-osman-a5035770/"
 layout: "researcher"
 lead: "Canterbury Christ Church University, United Kingdom"

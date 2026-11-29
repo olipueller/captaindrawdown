@@ -42,7 +42,7 @@ hideMeta: true
 </details>
 
 <details class="cd-sec" open>
-<summary><h2 id="papers">Most cited works <span class="cd-n">of 828</span></h2></summary>
+<summary><h2 id="papers">Most cited works <span class="cd-n">of 806</span></h2></summary>
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1002/2016rg000533" rel="noopener">Assessing ocean alkalinity for carbon sequestration</a></span><span class="v"><b>787</b> citations</span><span class="m">Phil Renforth, Gideon M. Henderson · 2017 · Reviews of Geophysics</span></li>
@@ -52,7 +52,7 @@ hideMeta: true
 <li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1038/ncomms4304" rel="noopener">Potential climate engineering effectiveness and side effects during a high carbon dioxide-emission scenario</a></span><span class="v"><b>408</b> citations</span><span class="m">David P. Keller, Ellias Yuming Feng, Andreas Oschlies · 2014 · Nature Communications</span></li>
 </ol>
 
-<p class="cd-more"><a href="/papers/?pathway=ocean-cdr">Search all 828 works →</a> · <a href="/papers/start-here/#ocean-cdr">Ten works to start with →</a></p>
+<p class="cd-more"><a href="/papers/?pathway=ocean-cdr">Search all 806 works →</a> · <a href="/papers/start-here/#ocean-cdr">Ten works to start with →</a></p>
 
 </details>
 

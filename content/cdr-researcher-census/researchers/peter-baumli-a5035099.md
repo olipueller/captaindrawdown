@@ -1,7 +1,7 @@
 ---
 title: "Péter Baumli"
 description: "Péter Baumli, University of Miskolc, Hungary. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 56 by citations; Europe rank 17 by citations). 76 publications, h-index 20, 1,504 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/peter-baumli-a5035099/"
 layout: "researcher"
 lead: "University of Miskolc, Hungary"
@@ -44,7 +44,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>DAC</option><option>Mineralization</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2022" data-c="113" data-pw="DAC; Mineralization"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1007/s11051-022-05518-z">Synthesis and characterization of calcium oxide nanoparticles for CO2 capture</a><small>with <a href="/cdr-researcher-census/researchers/daniel-konczhorvath-a5070239/">Dániel Koncz‐Horváth</a>, <a href="/cdr-researcher-census/researchers/ei-ei-khine-a5049594/">Ei Ei Khine</a>, <a href="/cdr-researcher-census/researchers/ferenc-kristaly-a5058387/">Ferenc Kristály</a>, <a href="/cdr-researcher-census/researchers/george-kaptay-a5018644/">George Kaptay</a> and 1 more</small></td><td class="pw">DAC; Mineralization</td><td class="num">113</td></tr>
+<tr data-y="2022" data-c="113" data-pw="DAC; Mineralization"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1007/s11051-022-05518-z">Synthesis and characterization of calcium oxide nanoparticles for CO2 capture</a><small>Journal of Nanoparticle Research · with <a href="/cdr-researcher-census/researchers/daniel-konczhorvath-a5070239/">Dániel Koncz‐Horváth</a>, <a href="/cdr-researcher-census/researchers/ei-ei-khine-a5049594/">Ei Ei Khine</a>, <a href="/cdr-researcher-census/researchers/ferenc-kristaly-a5058387/">Ferenc Kristály</a>, <a href="/cdr-researcher-census/researchers/george-kaptay-a5018644/">George Kaptay</a> and 1 more</small></td><td class="pw">DAC; Mineralization</td><td class="num">113</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

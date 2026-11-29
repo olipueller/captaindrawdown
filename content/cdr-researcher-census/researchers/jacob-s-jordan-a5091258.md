@@ -1,7 +1,7 @@
 ---
 title: "Jacob S. Jordan"
 description: "Jacob S. Jordan, Mati Carbon, United States. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 44 by activity, 33 by citations). 46 publications, h-index 11, 582 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/jacob-s-jordan-a5091258/"
 layout: "researcher"
 lead: "Mati Carbon, United States"

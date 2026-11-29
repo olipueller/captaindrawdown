@@ -1,7 +1,7 @@
 ---
 title: "Cristina Aracil"
 description: "Cristina Aracil, Universidad de Sevilla, Spain. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 95 by citations; Europe rank 21 by citations). 11 publications, h-index 5, 180 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/cristina-aracil-a5058250/"
 layout: "researcher"
 lead: "Universidad de Sevilla, Spain"

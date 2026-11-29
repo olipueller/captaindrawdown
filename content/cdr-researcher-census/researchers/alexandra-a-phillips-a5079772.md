@@ -1,7 +1,7 @@
 ---
 title: "Alexandra A. Phillips"
 description: "Alexandra A. Phillips, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 95 by citations). 32 publications, h-index 9, 318 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/alexandra-a-phillips-a5079772/"
 layout: "researcher"
 lead: "University of California, Santa Barbara, United States"
@@ -47,7 +47,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>Biomass Burial</option><option>Ocean CDR</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2025" data-c="6" data-pw="Biomass Burial; Ocean CDR"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1088/1748-9326/adc28d">Big decisions from small experiments: observational strategies for biomass-based marine carbon storage</a><small>with <a href="/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/">Aaron M. Martinez</a>, <a href="/cdr-researcher-census/researchers/morgan-reed-raven-a5033457/">Morgan Reed Raven</a>, <a href="/cdr-researcher-census/researchers/natalya-evans-a5014323/">Natalya Evans</a></small></td><td class="pw">Biomass Burial; Ocean CDR</td><td class="num">6</td></tr>
+<tr data-y="2025" data-c="6" data-pw="Biomass Burial; Ocean CDR"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1088/1748-9326/adc28d">Big decisions from small experiments: observational strategies for biomass-based marine carbon storage</a><small>Environmental Research Letters · with <a href="/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/">Aaron M. Martinez</a>, <a href="/cdr-researcher-census/researchers/morgan-reed-raven-a5033457/">Morgan Reed Raven</a>, <a href="/cdr-researcher-census/researchers/natalya-evans-a5014323/">Natalya Evans</a></small></td><td class="pw">Biomass Burial; Ocean CDR</td><td class="num">6</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

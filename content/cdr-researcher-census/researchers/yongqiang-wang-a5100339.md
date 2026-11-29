@@ -1,7 +1,7 @@
 ---
 title: "Yongqiang Wang"
 description: "Yongqiang Wang, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 100 by activity, 276 by citations; Europe rank 24 by activity, 102 by citations). 102 publications, h-index 20, 1,636 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/yongqiang-wang-a5100339/"
 layout: "researcher"
 lead: "University of Cambridge, United Kingdom"
@@ -46,13 +46,13 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1002/aic.70571">Promoting the regeneration of polyethylenimine‐impregnated sorbents through <i>in situ</i> vapor purge for direct air capture</a><small>with Guoping Hu, Paul A. Webley, Qiuran Yang, <a href="/cdr-researcher-census/researchers/gang-kevin-li-a5055340/">Gang Kevin Li</a></small></td><td class="pw">DAC</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1002/aic.70571">Promoting the regeneration of polyethylenimine‐impregnated sorbents through <i>in situ</i> vapor purge for direct air capture</a><small>AIChE Journal · with Guoping Hu, Paul A. Webley, Qiuran Yang, <a href="/cdr-researcher-census/researchers/gang-kevin-li-a5055340/">Gang Kevin Li</a></small></td><td class="pw">DAC</td><td class="num">0</td></tr>
 <tr data-y="2025" data-c="17" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1007/s10450-025-00615-6">Temperature-dependent kinetic analysis of direct air capture using a gravimetric approach in porous environments</a><small>Adsorption · with Dan Zhao, <a href="/cdr-researcher-census/researchers/gang-kevin-li-a5055340/">Gang Kevin Li</a></small></td><td class="pw">DAC</td><td class="num">17</td></tr>
 <tr data-y="2025" data-c="12" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.cej.2025.169247">Developing Joule-heating regeneration of carbon-based adsorbents for Direct Air Capture</a><small>Chemical Engineering Journal · with Kepler Petzall, Benjamin J. Rhodes, Hari K. Kukreja, Phillip J. Milner and 3 more</small></td><td class="pw">DAC</td><td class="num">12</td></tr>
 <tr data-y="2025" data-c="5" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.cej.2025.170831">The effect of hydroxyl groups and humidity on the adsorption capacity of amine-functionalized macroporous resins for direct air capture</a><small>Chemical Engineering Journal · with Jiaming Wang, Chao Zhou, Dong Xu, Jinning Yang and 3 more</small></td><td class="pw">DAC</td><td class="num">5</td></tr>
 <tr data-y="2024" data-c="85" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1038/s41467-024-53961-4">Distributed direct air capture of carbon dioxide by synergistic water harvesting</a><small>Nature Communications · with Hui Ding, Longbing Qu, Paul A. Webley, <a href="/cdr-researcher-census/researchers/gang-kevin-li-a5055340/">Gang Kevin Li</a></small></td><td class="pw">DAC</td><td class="num">85</td></tr>
 <tr data-y="2024" data-c="45" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.seppur.2024.129415">The impact of co-adsorbed water on energy consumption and CO2 productivity in direct air capture systems</a><small>Separation and Purification Technology · with <a href="/cdr-researcher-census/researchers/gang-kevin-li-a5055340/">Gang Kevin Li</a></small></td><td class="pw">DAC</td><td class="num">45</td></tr>
-<tr data-y="2023" data-c="0" data-pw="DAC"><td class="y">2023</td><td class="t"><a href="https://openalex.org/W7197755565">Promoted Direct Air Capture of Carbon Dioxide by Synergistic Water Harvesting</a></td><td class="pw">DAC</td><td class="num">0</td></tr>
+<tr data-y="2023" data-c="0" data-pw="DAC"><td class="y">2023</td><td class="t"><a href="https://hdl.handle.net/11343/345264">Promoted Direct Air Capture of Carbon Dioxide by Synergistic Water Harvesting</a></td><td class="pw">DAC</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

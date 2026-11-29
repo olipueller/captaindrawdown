@@ -1,7 +1,7 @@
 ---
 title: "C. R. Lawrence"
 description: "C. R. Lawrence, Andes Ag, Inc. (United States), United States. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 96 by activity, 815 by citations). 116 publications, h-index 29, 5,120 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/c-r-lawrence-a5079910/"
 layout: "researcher"
 lead: "Andes Ag, Inc. (United States), United States"
@@ -27,7 +27,7 @@ robots: "index, follow"
 }
 </script>
 
-<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>4</b> counted works since 2021</a></li><li><span><b>5,120</b> citations</span></li><li><span><b>29</b> h-index</span></li><li><span><b>116</b> publications</span></li></ul>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>3</b> counted works since 2021</a></li><li><span><b>5,120</b> citations</span></li><li><span><b>29</b> h-index</span></li><li><span><b>116</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0001-6143-7781">ORCID</a> · <a href="https://openalex.org/A5079910667">OpenAlex</a>.</p>
 
 <table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/enhanced-weathering/">Enhanced Weathering</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">96</a></td><td class="num off" title="beyond the end of the list">815</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
@@ -37,7 +37,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant works since 2021, by pathway: Enhanced Weathering 4.
+3 CDR-relevant works since 2021, by pathway: Enhanced Weathering 3.
 
 <details class="cd-more"><summary>How this list is counted</summary>
 <p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
@@ -49,7 +49,6 @@ robots: "index, follow"
 <tr data-y="2026" data-c="8" data-pw="Enhanced Weathering"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1111/gcb.70705">Synergistic Effects of a Microbial Amendment and Crushed Basalt: Soil Geochemical and Microbial Responses</a><small>Global Change Biology · with <a href="/cdr-researcher-census/researchers/daniel-dores-a5039332/">Daniel Dores</a>, <a href="/cdr-researcher-census/researchers/philip-d-weyman-a5019645/">Philip D. Weyman</a>, <a href="/cdr-researcher-census/researchers/tania-timmermann-a5054841/">Tania Timmermann</a>, Yun‐Ya Yang and 3 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">8</td></tr>
 <tr data-y="2026" data-c="0" data-pw="Enhanced Weathering"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.70212/cdrxiv.2026464.v1">From silicates to soil carbonates: Tracing the cation budget of microbially-accelerated weathering</a><small>with <a href="/cdr-researcher-census/researchers/daniel-dores-a5039332/">Daniel Dores</a>, <a href="/cdr-researcher-census/researchers/harun-niron-a5045276/">Harun Niron</a>, <a href="/cdr-researcher-census/researchers/philip-d-weyman-a5019645/">Philip D. Weyman</a>, <a href="/cdr-researcher-census/researchers/tania-timmermann-a5054841/">Tania Timmermann</a> and 2 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">0</td></tr>
 <tr data-y="2026" data-c="0" data-pw="Enhanced Weathering"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.70212/cdrxiv.2026480.v2">Bacillus subtilis-mediated weathering of basalt revealed through sporulation</a><small>with <a href="/cdr-researcher-census/researchers/philip-d-weyman-a5019645/">Philip D. Weyman</a>, <a href="/cdr-researcher-census/researchers/tania-timmermann-a5054841/">Tania Timmermann</a>, <a href="/cdr-researcher-census/researchers/gonzalo-fuenzalida-meriz-a5095372/">Gonzalo Fuenzalida-Meriz</a>, Christpher Yip and 2 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">0</td></tr>
-<tr data-y="2026" data-c="0" data-pw="Enhanced Weathering"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.70212/cdrxiv.2026464.v3">Evidence of microbially accelerated weathering from a laboratory mesocosm experiment with sequential selective dissolution</a><small>with <a href="/cdr-researcher-census/researchers/daniel-dores-a5039332/">Daniel Dores</a>, <a href="/cdr-researcher-census/researchers/harun-niron-a5045276/">Harun Niron</a>, <a href="/cdr-researcher-census/researchers/philip-d-weyman-a5019645/">Philip D. Weyman</a>, <a href="/cdr-researcher-census/researchers/tania-timmermann-a5054841/">Tania Timmermann</a> and 2 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

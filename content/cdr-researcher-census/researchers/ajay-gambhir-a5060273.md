@@ -1,7 +1,7 @@
 ---
 title: "Ajay Gambhir"
 description: "Ajay Gambhir, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 471 by activity, 80 by citations). 184 publications, h-index 47, 9,637 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/ajay-gambhir-a5060273/"
 layout: "researcher"
 lead: "Imperial College London, United Kingdom"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2022</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2022" data-c="60" data-pw="CDR in general"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.egycc.2022.100074">Policy incentives for Greenhouse Gas Removal Techniques: the risks of premature inclusion in carbon markets and the need for a multi-pronged policy framework</a></td><td class="pw">CDR in general</td><td class="num">60</td></tr>
+<tr data-y="2022" data-c="60" data-pw="CDR in general"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.egycc.2022.100074">Policy incentives for Greenhouse Gas Removal Techniques: the risks of premature inclusion in carbon markets and the need for a multi-pronged policy framework</a><small>Energy and Climate Change</small></td><td class="pw">CDR in general</td><td class="num">60</td></tr>
 <tr data-y="2021" data-c="101" data-pw="CDR in general"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.joule.2021.09.004">The policy implications of an uncertain carbon dioxide removal potential</a><small>Joule · with Neil Grant, <a href="/cdr-researcher-census/researchers/adam-hawkes-a5052354/">Adam Hawkes</a>, Shivika Mittal</small></td><td class="pw">CDR in general</td><td class="num">101</td></tr>
 <tr data-y="2021" data-c="100" data-pw="CDR in general"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1088/1748-9326/ac0749">Confronting mitigation deterrence in low-carbon scenarios</a><small>Environmental Research Letters · with Neil Grant, <a href="/cdr-researcher-census/researchers/adam-hawkes-a5052354/">Adam Hawkes</a>, Shivika Mittal</small></td><td class="pw">CDR in general</td><td class="num">100</td></tr>
 </tbody></table>

@@ -1,7 +1,7 @@
 ---
 title: "Tom W. Bell"
 description: "Tom W. Bell, Woods Hole Oceanographic Institution, United States. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 588 by activity, 62 by citations). 258 publications, h-index 32, 3,925 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/tom-w-bell-a5008288/"
 layout: "researcher"
 lead: "Woods Hole Oceanographic Institution, United States"
@@ -46,8 +46,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2023</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2023" data-c="3" data-pw="Ocean CDR"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.31223/x5m66b">Comparing Kelp Conveyance Strategies for Marine Carbon Dioxide Removal with Farmed Macroalgae</a><small>preprint · with <a href="/cdr-researcher-census/researchers/david-l-valentine-a5054505/">David L. Valentine</a>, <a href="/cdr-researcher-census/researchers/david-a-siegel-a5015835/">David A. Siegel</a>, Sebastian J. E. Krause, Daniel P. Dauhajre and 1 more</small></td><td class="pw">Ocean CDR</td><td class="num">3</td></tr>
-<tr data-y="2023" data-c="0" data-pw="Ocean CDR"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.31223/x52q1n">Considerations for Regional Simulations of Seaweed Carbon Dioxide Removal</a><small>preprint · with Daniel P. Dauhajre, <a href="/cdr-researcher-census/researchers/david-a-siegel-a5015835/">David A. Siegel</a></small></td><td class="pw">Ocean CDR</td><td class="num">0</td></tr>
+<tr data-y="2023" data-c="3" data-pw="Ocean CDR"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.31223/x5m66b">Comparing Kelp Conveyance Strategies for Marine Carbon Dioxide Removal with Farmed Macroalgae</a><small>EarthArXiv (preprint) · with <a href="/cdr-researcher-census/researchers/david-l-valentine-a5054505/">David L. Valentine</a>, <a href="/cdr-researcher-census/researchers/david-a-siegel-a5015835/">David A. Siegel</a>, Sebastian J. E. Krause, Daniel P. Dauhajre and 1 more</small></td><td class="pw">Ocean CDR</td><td class="num">3</td></tr>
+<tr data-y="2023" data-c="0" data-pw="Ocean CDR"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.31223/x52q1n">Considerations for Regional Simulations of Seaweed Carbon Dioxide Removal</a><small>EarthArXiv (preprint) · with Daniel P. Dauhajre, <a href="/cdr-researcher-census/researchers/david-a-siegel-a5015835/">David A. Siegel</a></small></td><td class="pw">Ocean CDR</td><td class="num">0</td></tr>
 <tr data-y="2021" data-c="218" data-pw="Ocean CDR"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1088/1748-9326/ac0be0">Assessing the sequestration time scales of some ocean-based carbon dioxide reduction strategies</a><small>Environmental Research Letters · with <a href="/cdr-researcher-census/researchers/david-a-siegel-a5015835/">David A. Siegel</a>, <a href="/cdr-researcher-census/researchers/scott-c-doney-a5019762/">Scott C. Doney</a>, <a href="/cdr-researcher-census/researchers/tim-devries-a5063318/">Tim DeVries</a></small></td><td class="pw">Ocean CDR</td><td class="num">218</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

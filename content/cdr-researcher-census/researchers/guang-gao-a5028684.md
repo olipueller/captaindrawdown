@@ -1,7 +1,7 @@
 ---
 title: "Guang Gao"
 description: "Guang Gao, State Key Laboratory of Marine Environmental Science, China. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 690 by activity, 38 by citations). 119 publications, h-index 38, 4,923 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/guang-gao-a5028684/"
 layout: "researcher"
 lead: "State Key Laboratory of Marine Environmental Science, China"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2022</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2022" data-c="119" data-pw="Ocean CDR"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1111/1365-2664.14173">A review of existing and potential blue carbon contributions to climate change mitigation in the Anthropocene</a><small>with <a href="/cdr-researcher-census/researchers/lin-gao-a5086694/">Lin Gao</a>, John Beardall, Kunshan Gao, Peng Jin and 1 more</small></td><td class="pw">Ocean CDR</td><td class="num">119</td></tr>
+<tr data-y="2022" data-c="119" data-pw="Ocean CDR"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1111/1365-2664.14173">A review of existing and potential blue carbon contributions to climate change mitigation in the Anthropocene</a><small>Journal of Applied Ecology · with <a href="/cdr-researcher-census/researchers/lin-gao-a5086694/">Lin Gao</a>, John Beardall, Kunshan Gao, Peng Jin and 1 more</small></td><td class="pw">Ocean CDR</td><td class="num">119</td></tr>
 <tr data-y="2021" data-c="190" data-pw="Ocean CDR"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1088/1748-9326/ac3fd9">The potential of seaweed cultivation to achieve carbon neutrality and mitigate deoxygenation and eutrophication</a><small>Environmental Research Letters · with <a href="/cdr-researcher-census/researchers/ao-jian-a5117711/">Ao Jian</a>, <a href="/cdr-researcher-census/researchers/lin-gao-a5086694/">Lin Gao</a>, <a href="/cdr-researcher-census/researchers/meijia-jiang-a5072765/">Meijia Jiang</a>, <a href="/cdr-researcher-census/researchers/linwen-he-a5113517/">Linwen He</a></small></td><td class="pw">Ocean CDR</td><td class="num">190</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

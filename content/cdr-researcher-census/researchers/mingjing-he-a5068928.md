@@ -1,7 +1,7 @@
 ---
 title: "Mingjing He"
 description: "Mingjing He, Hong Kong Polytechnic University, Hong Kong. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 1016 by activity, 64 by citations). 35 publications, h-index 23, 5,231 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/mingjing-he-a5068928/"
 layout: "researcher"
 lead: "Hong Kong Polytechnic University, Hong Kong"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2024</option><option>2022</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2024" data-c="5" data-pw="Biochar"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.scitotenv.2024.176708">Unlocking the solution-phase molecular transformation of biochar during intensive rainfall events: Implications for the long-term carbon cycle under climate change</a><small>with <a href="/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/">Daniel C.W. Tsang</a>, Daniel S. Alessi, Yuqing Sun, Zibo Xu</small></td><td class="pw">Biochar</td><td class="num">5</td></tr>
+<tr data-y="2024" data-c="5" data-pw="Biochar"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.scitotenv.2024.176708">Unlocking the solution-phase molecular transformation of biochar during intensive rainfall events: Implications for the long-term carbon cycle under climate change</a><small>The Science of The Total Environment · with <a href="/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/">Daniel C.W. Tsang</a>, Daniel S. Alessi, Yuqing Sun, Zibo Xu</small></td><td class="pw">Biochar</td><td class="num">5</td></tr>
 <tr data-y="2022" data-c="290" data-pw="Biochar"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.biortech.2022.127601">Life-cycle assessment of pyrolysis processes for sustainable production of biochar from agro-residues</a><small>Bioresource Technology · with <a href="/cdr-researcher-census/researchers/chunfei-wu-a5032589/">Chunfei Wu</a>, <a href="/cdr-researcher-census/researchers/claudia-labianca-a5077531/">Claudia Labianca</a>, <a href="/cdr-researcher-census/researchers/siming-you-a5083497/">Siming You</a>, <a href="/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/">Daniel C.W. Tsang</a> and 2 more</small></td><td class="pw">Biochar</td><td class="num">290</td></tr>
 <tr data-y="2021" data-c="179" data-pw="Biochar"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.biortech.2021.125555">Impacts of different activation processes on the carbon stability of biochar for oxidation resistance</a><small>Bioresource Technology · with Zibo Xu, <a href="/cdr-researcher-census/researchers/xiaoyun-xu-a5067165/">Xiaoyun Xu</a>, <a href="/cdr-researcher-census/researchers/xinde-cao-a5010856/">Xinde Cao</a>, <a href="/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/">Daniel C.W. Tsang</a></small></td><td class="pw">Biochar</td><td class="num">179</td></tr>
 </tbody></table>

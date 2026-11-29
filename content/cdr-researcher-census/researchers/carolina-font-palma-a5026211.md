@@ -1,7 +1,7 @@
 ---
 title: "Carolina Font-Palma"
 description: "Carolina Font-Palma, University of Hull, United Kingdom. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 243 by activity, 86 by citations; Europe rank 59 by activity, 26 by citations). 55 publications, h-index 19, 2,162 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/carolina-font-palma-a5026211/"
 layout: "researcher"
 lead: "University of Hull, United Kingdom"
@@ -46,8 +46,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="5" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ynexs.2026.100123">Techno-economic feasibility and environmental adaptability of moisture-swing adsorption for global carbon removal</a><small>with Sheng Chen, Renyu Xie, Tao Wang, Long Jiang</small></td><td class="pw">DAC</td><td class="num">5</td></tr>
-<tr data-y="2026" data-c="2" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ynexs.2026.100160">Direct air capture integrated with urban energy network for building decarbonization</a><small>with Sheng Chen, Binjian Nie, Jielin Luo, Mingchen Gao and 3 more</small></td><td class="pw">DAC</td><td class="num">2</td></tr>
+<tr data-y="2026" data-c="5" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ynexs.2026.100123">Techno-economic feasibility and environmental adaptability of moisture-swing adsorption for global carbon removal</a><small>Nexus · with Sheng Chen, Renyu Xie, Tao Wang, Long Jiang</small></td><td class="pw">DAC</td><td class="num">5</td></tr>
+<tr data-y="2026" data-c="2" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ynexs.2026.100160">Direct air capture integrated with urban energy network for building decarbonization</a><small>Nexus · with Sheng Chen, Binjian Nie, Jielin Luo, Mingchen Gao and 3 more</small></td><td class="pw">DAC</td><td class="num">2</td></tr>
 <tr data-y="2025" data-c="15" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.device.2024.100614">Scale-up strategies for adsorption-based reactors with efficient direct air capture</a><small>Device · with Sheng Chen, Renyu Xie, Ruiqi Wang, Tao Wang and 3 more</small></td><td class="pw">DAC</td><td class="num">15</td></tr>
 <tr data-y="2023" data-c="354" data-pw="DAC"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/j.pecs.2022.101069">Sorption direct air capture with CO2 utilization</a><small>Progress in Energy and Combustion Science · with <a href="/cdr-researcher-census/researchers/l-jiang-a5071854/">L. Jiang</a>, <a href="/cdr-researcher-census/researchers/abigail-gonzalez-diaz-a5019085/">Abigail González-Díaz</a>, <a href="/cdr-researcher-census/researchers/maria-fernanda-rojas-michaga-a5008537/">Maria Fernanda Rojas Michaga</a>, <a href="/cdr-researcher-census/researchers/mohamed-pourkashanian-a5052499/">Mohamed Pourkashanian</a> and 4 more</small></td><td class="pw">DAC</td><td class="num">354</td></tr>
 </tbody></table>

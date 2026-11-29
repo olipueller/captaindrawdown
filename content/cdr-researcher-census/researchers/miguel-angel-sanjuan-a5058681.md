@@ -1,7 +1,7 @@
 ---
 title: "Miguel Ángel Sanjuán"
 description: "Miguel Ángel Sanjuán, Universidad Politécnica de Madrid, Spain. CDR Researcher Census top lists (2026-12.1): Mineralization (Europe rank 31 by activity, 189 by citations). 171 publications, h-index 32, 3,789 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/miguel-angel-sanjuan-a5058681/"
 layout: "researcher"
 lead: "Universidad Politécnica de Madrid, Spain"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1080/19648189.2026.2658109">Development of carbon dioxide absorption by cement-based materials: a case study for Colombia</a><small>with Jorge Iván Tobón, Néstor Yezid Rojas Roa, Pedraza Vega, <a href="/cdr-researcher-census/researchers/pedro-mora-a5108759/">Pedro Mora</a></small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1080/19648189.2026.2658109">Development of carbon dioxide absorption by cement-based materials: a case study for Colombia</a><small>European Journal of Environmental and Civil engineering · with Jorge Iván Tobón, Néstor Yezid Rojas Roa, Pedraza Vega, <a href="/cdr-researcher-census/researchers/pedro-mora-a5108759/">Pedro Mora</a></small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
 <tr data-y="2024" data-c="6" data-pw="Mineralization"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.3390/ma17020326">Carbon Dioxide Uptake Estimation for Spanish Cement-Based Materials</a><small>Materials · with Natalia Sanjuán, <a href="/cdr-researcher-census/researchers/pedro-mora-a5108759/">Pedro Mora</a>, Aniceto Zaragoza</small></td><td class="pw">Mineralization</td><td class="num">6</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

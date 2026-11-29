@@ -1,7 +1,7 @@
 ---
 title: "Alexander Sauer"
 description: "Alexander Sauer, Fraunhofer Institute for Manufacturing Engineering and Automation, Germany. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 78 by activity, 79 by citations; Europe rank 56 by activity, 44 by citations). 335 publications, h-index 25, 2,606 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/alexander-sauer-a5037568/"
 layout: "researcher"
 lead: "Fraunhofer Institute for Manufacturing Engineering and Automation, Germany"

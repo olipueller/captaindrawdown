@@ -1,7 +1,7 @@
 ---
 title: "Kok Loong Yeong"
 description: "Kok Loong Yeong, Leverhulme Centre for Climate Change Mitigation, United Kingdom. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 535 by activity, 41 by citations; Europe rank 208 by activity, 31 by citations). 23 publications, h-index 10, 656 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/kok-loong-yeong-a5006137/"
 layout: "researcher"
 lead: "Leverhulme Centre for Climate Change Mitigation, United Kingdom"

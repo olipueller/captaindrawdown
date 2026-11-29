@@ -1,7 +1,7 @@
 ---
 title: "Rachel Warren"
 description: "Rachel Warren, University of East Anglia, United Kingdom. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 55 by citations). 235 publications, h-index 49, 11,417 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/rachel-warren-a5011529/"
 layout: "researcher"
 lead: "University of East Anglia, United Kingdom"

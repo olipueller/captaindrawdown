@@ -1,7 +1,7 @@
 ---
 title: "Solène Chiquier"
 description: "Solène Chiquier, Massachusetts Institute of Technology, United States. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 86 by activity, 95 by citations). 17 publications, h-index 6, 352 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/solene-chiquier-a5024511/"
 layout: "researcher"
 lead: "Massachusetts Institute of Technology, United States"
@@ -52,7 +52,7 @@ robots: "index, follow"
 <tr data-y="2023" data-c="8" data-pw="BECCS; DAC"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/j.isci.2023.106303">Assessing the impact of carbon dioxide removal on the power system</a><small>iScience · with Augustin Prado, <a href="/cdr-researcher-census/researchers/mathilde-fajardy-a5027334/">Mathilde Fajardy</a>, <a href="/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/">Niall Mac Dowell</a></small></td><td class="pw">BECCS; DAC</td><td class="num">8</td></tr>
 <tr data-y="2022" data-c="117" data-pw="CDR in general"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1039/d2ee01021f">A comparative analysis of the efficiency, timing, and permanence of CO<sub>2</sub> removal pathways</a><small>Energy &amp; Environmental Science · with Mai Bui, Nixon Sunny, Piera Patrizio, <a href="/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/">Niall Mac Dowell</a></small></td><td class="pw">CDR in general</td><td class="num">117</td></tr>
 <tr data-y="2022" data-c="32" data-pw="CDR in general"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1039/d2ya00108j">CO<sub>2</sub> removal and 1.5 °C: what, when, where, and how?</a><small>Energy Advances · with <a href="/cdr-researcher-census/researchers/mathilde-fajardy-a5027334/">Mathilde Fajardy</a>, <a href="/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/">Niall Mac Dowell</a></small></td><td class="pw">CDR in general</td><td class="num">32</td></tr>
-<tr data-y="2022" data-c="5" data-pw="CDR in general"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.2139/ssrn.4298436">The Efficiency, Timing and Permanence of CDR Pathways: A Comparative Analysis</a><small>SSRN Electronic Journal (repository) · with Mai Bui, Nixon Sunny, Piera Patrizio, <a href="/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/">Niall Mac Dowell</a></small></td><td class="pw">CDR in general</td><td class="num">5</td></tr>
+<tr data-y="2022" data-c="5" data-pw="CDR in general"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.2139/ssrn.4298436">The Efficiency, Timing and Permanence of CDR Pathways: A Comparative Analysis</a><small>SSRN (repository) · with Mai Bui, Nixon Sunny, Piera Patrizio, <a href="/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/">Niall Mac Dowell</a></small></td><td class="pw">CDR in general</td><td class="num">5</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

@@ -1,7 +1,7 @@
 ---
 title: "Zeynep Clulow"
 description: "Zeynep Clulow, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 1491 by activity, 24 by citations; Europe rank 303 by activity, 6 by citations). 17 publications, h-index 6, 942 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/zeynep-clulow-a5091372/"
 layout: "researcher"
 lead: "University of Cambridge, United Kingdom"
@@ -48,7 +48,7 @@ robots: "index, follow"
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2024" data-c="36" data-pw="BECCS; DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.3389/fclim.2024.1331901">Expert insights into future trajectories: assessing cost reductions and scalability of carbon dioxide removal technologies</a><small>Frontiers in Climate · with Manon Abegg, Lucrezia Nava, <a href="/cdr-researcher-census/researchers/david-reiner-a5085217/">David Reiner</a></small></td><td class="pw">BECCS; DAC</td><td class="num">36</td></tr>
 <tr data-y="2022" data-c="774" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1039/d1ee03523a">Direct air capture: process technology, techno-economic and socio-political challenges</a><small>Energy &amp; Environmental Science · with <a href="/cdr-researcher-census/researchers/maria-erans-a5025793/">María Erans</a>, <a href="/cdr-researcher-census/researchers/david-reiner-a5085217/">David Reiner</a>, <a href="/cdr-researcher-census/researchers/dawid-p-hanak-a5070456/">Dawid P. Hanak</a>, <a href="/cdr-researcher-census/researchers/eloy-s-sanz-perez-a5015931/">Eloy S. Sanz-Pérez</a> and 1 more</small></td><td class="pw">DAC</td><td class="num">774</td></tr>
-<tr data-y="2022" data-c="4" data-pw="CDR in general"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1039/9781839165245-00390">Political and Socio-economic Challenges of Greenhouse Gas Removal Technologies</a><small>with <a href="/cdr-researcher-census/researchers/david-reiner-a5085217/">David Reiner</a></small></td><td class="pw">CDR in general</td><td class="num">4</td></tr>
+<tr data-y="2022" data-c="4" data-pw="CDR in general"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1039/9781839165245-00390">Political and Socio-economic Challenges of Greenhouse Gas Removal Technologies</a><small>Royal Society of Chemistry eBooks · with <a href="/cdr-researcher-census/researchers/david-reiner-a5085217/">David Reiner</a></small></td><td class="pw">CDR in general</td><td class="num">4</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

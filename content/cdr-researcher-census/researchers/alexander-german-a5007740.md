@@ -1,7 +1,7 @@
 ---
 title: "Alexander German"
 description: "Alexander German, Empa, Switzerland. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 255 by activity, 14 by citations; Europe rank 57 by activity, 6 by citations). 18 publications, h-index 11, 681 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/alexander-german-a5007740/"
 layout: "researcher"
 lead: "Empa, Switzerland"
@@ -43,8 +43,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2023</option><option>2022</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2023" data-c="26" data-pw="Mineralization"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1002/cepa.2774">MgO‐based binders</a><small>with <a href="/cdr-researcher-census/researchers/barbara-lothenbach-a5073259/">Barbara Lothenbach</a>, Ellina Bernard, <a href="/cdr-researcher-census/researchers/frank-winnefeld-a5014761/">Frank Winnefeld</a></small></td><td class="pw">Mineralization</td><td class="num">26</td></tr>
-<tr data-y="2022" data-c="233" data-pw="Mineralization"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.cogsc.2022.100672">CO2 storage in cement and concrete by mineral carbonation</a><small>with <a href="/cdr-researcher-census/researchers/andreas-leemann-a5084088/">Andreas Leemann</a>, <a href="/cdr-researcher-census/researchers/barbara-lothenbach-a5073259/">Barbara Lothenbach</a>, <a href="/cdr-researcher-census/researchers/frank-winnefeld-a5014761/">Frank Winnefeld</a></small></td><td class="pw">Mineralization</td><td class="num">233</td></tr>
+<tr data-y="2023" data-c="26" data-pw="Mineralization"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1002/cepa.2774">MgO‐based binders</a><small>ce/papers · with <a href="/cdr-researcher-census/researchers/barbara-lothenbach-a5073259/">Barbara Lothenbach</a>, Ellina Bernard, <a href="/cdr-researcher-census/researchers/frank-winnefeld-a5014761/">Frank Winnefeld</a></small></td><td class="pw">Mineralization</td><td class="num">26</td></tr>
+<tr data-y="2022" data-c="233" data-pw="Mineralization"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.cogsc.2022.100672">CO2 storage in cement and concrete by mineral carbonation</a><small>Current Opinion in Green and Sustainable Chemistry · with <a href="/cdr-researcher-census/researchers/andreas-leemann-a5084088/">Andreas Leemann</a>, <a href="/cdr-researcher-census/researchers/barbara-lothenbach-a5073259/">Barbara Lothenbach</a>, <a href="/cdr-researcher-census/researchers/frank-winnefeld-a5014761/">Frank Winnefeld</a></small></td><td class="pw">Mineralization</td><td class="num">233</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

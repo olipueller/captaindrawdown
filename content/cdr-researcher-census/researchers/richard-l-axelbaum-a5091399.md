@@ -1,7 +1,7 @@
 ---
 title: "Richard L. Axelbaum"
 description: "Richard L. Axelbaum, Washington University in St. Louis, United States. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 48 by activity, 943 by citations). 212 publications, h-index 33, 4,254 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/richard-l-axelbaum-a5091399/"
 layout: "researcher"
 lead: "Washington University in St. Louis, United States"
@@ -48,8 +48,8 @@ robots: "index, follow"
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2025" data-c="10" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.energy.2025.136262">A full-scale staged, pressurized oxy-biomass combustion towards BECCS: Performance assessment via CFD approach</a><small>Energy · with Xiangdong Li, Gaofeng Dai, Guan Wang, Houzhang Tan and 6 more</small></td><td class="pw">BECCS</td><td class="num">10</td></tr>
 <tr data-y="2025" data-c="5" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.renene.2025.124534">Innovative performance evaluation and process simulation of a 550 MW staged, pressurized oxy-biomass combustion power plant for negative carbon emissions</a><small>Renewable Energy · with Xiangdong Li, Bin Liu, Gaofeng Dai, Guan Wang and 5 more</small></td><td class="pw">BECCS</td><td class="num">5</td></tr>
-<tr data-y="2025" data-c="1" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.eng.2025.11.016">The Staged, Pressurized Oxy-Combustion Technology: Status and Application to Boiler Retrofits to Yield Carbon-Negative Power via Biomass</a><small>with Duarte Magalhães, Mao Cheng, Zachariah Wargel</small></td><td class="pw">BECCS</td><td class="num">1</td></tr>
-<tr data-y="2024" data-c="0" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.2172/3023632">Process Design and Techno-Economic Analysis of the Modular Staged Pressurized Oxy-Combustion (SPOC) Power Plant for Biomass</a><small>with Andrew Maxson, Babul Patel, Duarte Magalhães, Gabrielle Farrell and 3 more</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
+<tr data-y="2025" data-c="1" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.eng.2025.11.016">The Staged, Pressurized Oxy-Combustion Technology: Status and Application to Boiler Retrofits to Yield Carbon-Negative Power via Biomass</a><small>Engineering · with Duarte Magalhães, Mao Cheng, Zachariah Wargel</small></td><td class="pw">BECCS</td><td class="num">1</td></tr>
+<tr data-y="2024" data-c="0" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.2172/3023632">Process Design and Techno-Economic Analysis of the Modular Staged Pressurized Oxy-Combustion (SPOC) Power Plant for Biomass</a><small>OSTI OAI (repository) · with Andrew Maxson, Babul Patel, Duarte Magalhães, Gabrielle Farrell and 3 more</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

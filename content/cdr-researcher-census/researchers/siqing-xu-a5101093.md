@@ -1,7 +1,7 @@
 ---
 title: "Siqing Xu"
-description: "Siqing Xu, Abu Dhabi National Oil (United Arab Emirates), United Arab Emirates. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 284 by activity, 30 by citations). 30 publications, h-index 9, 254 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+description: "Siqing Xu, Abu Dhabi National Oil (United Arab Emirates), United Arab Emirates. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 284 by activity, 30 by citations). 30 publications, h-index 9 (OpenAlex, all fields)."
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/siqing-xu-a5101093/"
 layout: "researcher"
 lead: "Abu Dhabi National Oil (United Arab Emirates), United Arab Emirates"
@@ -27,7 +27,7 @@ robots: "index, follow"
 }
 </script>
 
-<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>3</b> counted works since 2021</a></li><li><span><b>254</b> citations</span></li><li><span><b>9</b> h-index</span></li><li><span><b>30</b> publications</span></li></ul>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>3</b> counted works since 2021</a></li><li><span><b>9</b> h-index</span></li><li><span><b>30</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0009-0005-4075-0476">ORCID</a> · <a href="https://openalex.org/A5101093754">OpenAlex</a>.</p>
 
 <table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/beccs/">BECCS</a> <small>main pathway</small></th><td class="num off" title="beyond the end of the list">284</td><td class="num"><a href="/data/researchers/beccs/#most-cited-worldwide-top-100">30</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>

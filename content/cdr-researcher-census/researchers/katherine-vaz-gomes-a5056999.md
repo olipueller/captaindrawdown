@@ -1,7 +1,7 @@
 ---
 title: "Katherine Vaz Gomes"
-description: "Katherine Vaz Gomes, University of Pennsylvania, United States. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 20 by citations). 7 publications, h-index 5, 817 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+description: "Katherine Vaz Gomes, University of Pennsylvania, United States. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 20 by citations). 7 publications, h-index 5 (OpenAlex, all fields)."
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/katherine-vaz-gomes-a5056999/"
 layout: "researcher"
 lead: "University of Pennsylvania, United States"
@@ -27,7 +27,7 @@ robots: "index, follow"
 }
 </script>
 
-<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>1</b> counted work since 2021</a></li><li><span><b>817</b> citations</span></li><li><span><b>5</b> h-index</span></li><li><span><b>7</b> publications</span></li></ul>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>1</b> counted work since 2021</a></li><li><span><b>5</b> h-index</span></li><li><span><b>7</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0009-0009-2459-8442">ORCID</a> · <a href="https://openalex.org/A5056999020">OpenAlex</a>.</p>
 
 <table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/dac/">DAC</a> <small>main pathway</small></th><td class="num none">–</td><td class="num"><a href="/data/researchers/dac/#most-cited-worldwide-top-100">20</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>

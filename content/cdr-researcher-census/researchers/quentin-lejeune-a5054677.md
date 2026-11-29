@@ -1,7 +1,7 @@
 ---
 title: "Quentin Lejeune"
 description: "Quentin Lejeune, Vrije Universiteit Brussel, Belgium. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 55 by citations). 132 publications, h-index 25, 2,689 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/quentin-lejeune-a5054677/"
 layout: "researcher"
 lead: "Vrije Universiteit Brussel, Belgium"

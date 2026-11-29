@@ -1,7 +1,7 @@
 ---
 title: "Ahmed AlNouss"
 description: "Ahmed AlNouss, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 343 by activity, 18 by citations). 98 publications, h-index 28, 2,785 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/ahmed-alnouss-a5082948/"
 layout: "researcher"
 lead: "Hamad bin Khalifa University, Qatar"
@@ -48,7 +48,7 @@ robots: "index, follow"
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2023" data-c="77" data-pw="BECCS; DAC"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/j.enconman.2023.117687">Developing integrated direct air capture and bioenergy with carbon capture and storage systems: progress towards 2 °C and 1.5 °C climate goals</a><small>Energy Conversion and Management · with Eric C. Okonkwo, <a href="/cdr-researcher-census/researchers/muhammad-shahbaz-a5015276/">Muhammad Shahbaz</a>, <a href="/cdr-researcher-census/researchers/tareq-alansari-a5086098/">Tareq Al‐Ansari</a></small></td><td class="pw">BECCS; DAC</td><td class="num">77</td></tr>
 <tr data-y="2021" data-c="338" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.resconrec.2021.105734">A comprehensive review of biomass based thermochemical conversion technologies integrated with CO2 capture and utilisation within BECCS networks</a><small>Resources Conservation and Recycling · with <a href="/cdr-researcher-census/researchers/muhammad-shahbaz-a5015276/">Muhammad Shahbaz</a>, <a href="/cdr-researcher-census/researchers/gordon-mckay-a5022819/">Gordon McKay</a>, <a href="/cdr-researcher-census/researchers/hamish-r-mackey-a5032149/">Hamish R. Mackey</a>, <a href="/cdr-researcher-census/researchers/ikhlas-ghiat-a5037973/">Ikhlas Ghiat</a> and 2 more</small></td><td class="pw">BECCS</td><td class="num">338</td></tr>
-<tr data-y="2021" data-c="2" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/b978-0-323-88506-5.50110-8">Thermodynamic Optimization of a Biomass-based Integrated Gasification Combined Cycle with Post Combustion Carbon Capture using Potassium Carbonate</a><small>with <a href="/cdr-researcher-census/researchers/ikhlas-ghiat-a5037973/">Ikhlas Ghiat</a>, <a href="/cdr-researcher-census/researchers/tareq-alansari-a5086098/">Tareq Al‐Ansari</a></small></td><td class="pw">BECCS</td><td class="num">2</td></tr>
+<tr data-y="2021" data-c="2" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/b978-0-323-88506-5.50110-8">Thermodynamic Optimization of a Biomass-based Integrated Gasification Combined Cycle with Post Combustion Carbon Capture using Potassium Carbonate</a><small>Computer-aided chemical engineering/Computer aided chemical engineering · with <a href="/cdr-researcher-census/researchers/ikhlas-ghiat-a5037973/">Ikhlas Ghiat</a>, <a href="/cdr-researcher-census/researchers/tareq-alansari-a5086098/">Tareq Al‐Ansari</a></small></td><td class="pw">BECCS</td><td class="num">2</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

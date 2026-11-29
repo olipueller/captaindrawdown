@@ -1,7 +1,7 @@
 ---
 title: "Jesse Daystar"
 description: "Jesse Daystar, Cotton (United States), United States. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 87 by activity, 943 by citations). 57 publications, h-index 20, 1,746 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/jesse-daystar-a5063721/"
 layout: "researcher"
 lead: "Cotton (United States), United States"
@@ -44,7 +44,7 @@ robots: "index, follow"
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2025" data-c="11" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1007/s12155-025-10909-w">Environmental Life Cycle Assessment and Techno-Economic Analysis of Textile Waste Valorization via Modular Bioenergy with Carbon Capture, Utilization, and Storage</a><small>BioEnergy Research · with <a href="/cdr-researcher-census/researchers/kai-lan-a5077259/">Kai Lan</a>, <a href="/cdr-researcher-census/researchers/sunkyu-park-a5023893/">Sunkyu Park</a>, <a href="/cdr-researcher-census/researchers/william-joe-sagues-a5008564/">William Joe Sagues</a>, <a href="/cdr-researcher-census/researchers/yaojing-qiu-a5067493/">Yaojing Qiu</a> and 3 more</small></td><td class="pw">BECCS</td><td class="num">11</td></tr>
-<tr data-y="2025" data-c="4" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/acsomega.4c10158">Techno-Economic Assessment of Atmospheric Carbon Removal via Industrial Composting of Biomass Waste with CO2 Capture</a><small>with <a href="/cdr-researcher-census/researchers/ethan-woods-a5055067/">Ethan Woods</a>, <a href="/cdr-researcher-census/researchers/nicolas-m-clauser-a5072899/">Nicolás M. Clauser</a>, <a href="/cdr-researcher-census/researchers/william-joe-sagues-a5008564/">William Joe Sagues</a></small></td><td class="pw">BECCS</td><td class="num">4</td></tr>
+<tr data-y="2025" data-c="4" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/acsomega.4c10158">Techno-Economic Assessment of Atmospheric Carbon Removal via Industrial Composting of Biomass Waste with CO2 Capture</a><small>ACS Omega · with <a href="/cdr-researcher-census/researchers/ethan-woods-a5055067/">Ethan Woods</a>, <a href="/cdr-researcher-census/researchers/nicolas-m-clauser-a5072899/">Nicolás M. Clauser</a>, <a href="/cdr-researcher-census/researchers/william-joe-sagues-a5008564/">William Joe Sagues</a></small></td><td class="pw">BECCS</td><td class="num">4</td></tr>
 <tr data-y="2025" data-c="1" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.wasman.2025.115108">Gaseous carbon dioxide removal from composting of biomass and cotton textile waste</a><small>Waste Management · with <a href="/cdr-researcher-census/researchers/ethan-woods-a5055067/">Ethan Woods</a>, Perry Berlin, <a href="/cdr-researcher-census/researchers/william-joe-sagues-a5008564/">William Joe Sagues</a></small></td><td class="pw">BECCS</td><td class="num">1</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

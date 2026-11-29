@@ -1,7 +1,7 @@
 ---
 title: "Yuanfei Wang"
 description: "Yuanfei Wang, Qingdao University, China. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 51 by activity, 1113 by citations). 143 publications, h-index 34, 3,708 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/yuanfei-wang-a5101455/"
 layout: "researcher"
 lead: "Qingdao University, China"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="1" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.biortech.2026.135670">Shoot two birds with one stone: chemical and biological mechanisms of calcium-phosphorus modification for enhancing carbon sequestration and heavy metal stabilization of biochar</a><small>with Xiao Yang, Chong Peng, Gaoyuan Gu, Jianhua Li and 6 more</small></td><td class="pw">Biochar</td><td class="num">1</td></tr>
+<tr data-y="2026" data-c="1" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.biortech.2026.135670">Shoot two birds with one stone: chemical and biological mechanisms of calcium-phosphorus modification for enhancing carbon sequestration and heavy metal stabilization of biochar</a><small>Bioresource Technology · with Xiao Yang, Chong Peng, Gaoyuan Gu, Jianhua Li and 6 more</small></td><td class="pw">Biochar</td><td class="num">1</td></tr>
 <tr data-y="2025" data-c="9" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.jece.2025.116706">MnSO4-modified woodchip biochar “dual fixation” mechanism: Functional group-electron synergistic stabilization of heavy metals and carbon structure</a><small>Journal of environmental chemical engineering · with Jianhua Li, Chong Peng, Gaoyuan Gu, Jianing Zhang and 3 more</small></td><td class="pw">Biochar</td><td class="num">9</td></tr>
 <tr data-y="2025" data-c="7" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.ijbiomac.2025.143760">Study on the synergistic carbon sequestration mechanism of Firmicutes in soil induced by highly conjugated Fe2O3@leather scraps-derived collagen-based biochar</a><small>International Journal of Biological Macromolecules · with <a href="/cdr-researcher-census/researchers/tao-e-a5010028/">Tao E</a>, Jianhua Li, Chong Peng, J.P. Cheng and 2 more</small></td><td class="pw">Biochar</td><td class="num">7</td></tr>
 <tr data-y="2025" data-c="4" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.colsurfa.2025.138768">Oxygen-limited pyrolysis drives biochar-clay mineral interface composite for synergistic improvement of soil quality and carbon sequestration</a><small>Colloids and Surfaces A Physicochemical and Engineering Aspects · with Jianing Zhang, Chong Peng, Gaoyuan Gu, J.P. Cheng and 5 more</small></td><td class="pw">Biochar</td><td class="num">4</td></tr>

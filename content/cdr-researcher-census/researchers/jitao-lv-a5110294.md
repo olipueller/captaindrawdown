@@ -1,7 +1,7 @@
 ---
 title: "Jitao Lv"
 description: "Jitao Lv, Chinese Academy of Sciences, China. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 1321 by activity, 56 by citations). 122 publications, h-index 46, 6,931 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/jitao-lv-a5110294/"
 layout: "researcher"
 lead: "Chinese Academy of Sciences, China"

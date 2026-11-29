@@ -1,7 +1,7 @@
 ---
 title: "Hans Meerman"
 description: "Hans Meerman, Hogeschool van Arnhem en Nijmegen, Netherlands. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 409 by activity, 61 by citations; Europe rank 227 by activity, 33 by citations). 38 publications, h-index 22, 1,521 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/hans-meerman-a5050679/"
 layout: "researcher"
 lead: "Hogeschool van Arnhem en Nijmegen, Netherlands"
@@ -46,9 +46,9 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2021" data-c="188" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.rser.2021.111028">Carbon capture and biomass in industry: A techno-economic analysis and comparison of negative emission options</a><small>with <a href="/cdr-researcher-census/researchers/andre-faaij-a5068756/">André Faaij</a>, <a href="/cdr-researcher-census/researchers/fan-yang-a5114833/">Fan Yang</a></small></td><td class="pw">BECCS</td><td class="num">188</td></tr>
+<tr data-y="2021" data-c="188" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.rser.2021.111028">Carbon capture and biomass in industry: A techno-economic analysis and comparison of negative emission options</a><small>Renewable and Sustainable Energy Reviews · with <a href="/cdr-researcher-census/researchers/andre-faaij-a5068756/">André Faaij</a>, <a href="/cdr-researcher-census/researchers/fan-yang-a5114833/">Fan Yang</a></small></td><td class="pw">BECCS</td><td class="num">188</td></tr>
 <tr data-y="2021" data-c="36" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.ijggc.2021.103519">Harmonized comparison of virgin steel production using biomass with carbon capture and storage for negative emissions</a><small>International journal of greenhouse gas control · with <a href="/cdr-researcher-census/researchers/fan-yang-a5114833/">Fan Yang</a>, <a href="/cdr-researcher-census/researchers/andre-faaij-a5068756/">André Faaij</a></small></td><td class="pw">BECCS</td><td class="num">36</td></tr>
-<tr data-y="2021" data-c="1" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.2139/ssrn.3818159">Negative Emission Potentials in Industrial Sectors Due to Carbon Capture and Biomass</a><small>SSRN Electronic Journal (repository) · with <a href="/cdr-researcher-census/researchers/fan-yang-a5114833/">Fan Yang</a>, <a href="/cdr-researcher-census/researchers/andre-faaij-a5068756/">André Faaij</a></small></td><td class="pw">BECCS</td><td class="num">1</td></tr>
+<tr data-y="2021" data-c="1" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.2139/ssrn.3818159">Negative Emission Potentials in Industrial Sectors Due to Carbon Capture and Biomass</a><small>SSRN (repository) · with <a href="/cdr-researcher-census/researchers/fan-yang-a5114833/">Fan Yang</a>, <a href="/cdr-researcher-census/researchers/andre-faaij-a5068756/">André Faaij</a></small></td><td class="pw">BECCS</td><td class="num">1</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

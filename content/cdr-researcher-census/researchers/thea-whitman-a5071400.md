@@ -1,7 +1,7 @@
 ---
 title: "Thea Whitman"
 description: "Thea Whitman, University of Wisconsin–Madison, United States. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 1394 by activity, 21 by citations). h-index 33, 5,864 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/thea-whitman-a5071400/"
 layout: "researcher"
 lead: "University of Wisconsin–Madison, United States"

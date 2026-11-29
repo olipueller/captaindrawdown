@@ -1,7 +1,7 @@
 ---
 title: "Yuwei Weng"
 description: "Yuwei Weng, Tsinghua University, China. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 468 by activity, 52 by citations). 9 publications, h-index 7, 546 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/yuwei-weng-a5044770/"
 layout: "researcher"
 lead: "Tsinghua University, China"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2022</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2022" data-c="59" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1021/acs.est.2c06004">Alternative Pathway to Phase Down Coal Power and Achieve Negative Emission in China</a><small>with <a href="/cdr-researcher-census/researchers/can-wang-a5100428/">Can Wang</a>, Binbin Qi, Bowen Cao, Haoran Li and 16 more</small></td><td class="pw">BECCS</td><td class="num">59</td></tr>
+<tr data-y="2022" data-c="59" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1021/acs.est.2c06004">Alternative Pathway to Phase Down Coal Power and Achieve Negative Emission in China</a><small>Environmental Science &amp; Technology · with <a href="/cdr-researcher-census/researchers/can-wang-a5100428/">Can Wang</a>, Binbin Qi, Bowen Cao, Haoran Li and 16 more</small></td><td class="pw">BECCS</td><td class="num">59</td></tr>
 <tr data-y="2021" data-c="193" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.apenergy.2021.117263">Evaluating the use of BECCS and afforestation under China’s carbon-neutral target for 2060</a><small>Applied Energy · with <a href="/cdr-researcher-census/researchers/wenjia-cai-a5016144/">Wenjia Cai</a>, <a href="/cdr-researcher-census/researchers/can-wang-a5100428/">Can Wang</a></small></td><td class="pw">BECCS</td><td class="num">193</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

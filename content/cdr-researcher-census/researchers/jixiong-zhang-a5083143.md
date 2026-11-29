@@ -1,7 +1,7 @@
 ---
 title: "Jixiong Zhang"
 description: "Jixiong Zhang, China University of Mining and Technology, China. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 57 by activity, 642 by citations). 269 publications, h-index 52, 8,488 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/jixiong-zhang-a5083143/"
 layout: "researcher"
 lead: "China University of Mining and Technology, China"
@@ -43,8 +43,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="12" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.jcou.2026.103366">CO2 mineralization with fly ash for underground carbon-negative backfill: Carbon sequestration and heavy metal immobilization</a><small>with Hengfeng Liu, Jiayuan Ma, Kang Long, Yuan Gao</small></td><td class="pw">Mineralization</td><td class="num">12</td></tr>
-<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1021/acs.energyfuels.6c02010">Rheological, Carbon Sequestration, and Mechanical Properties of Solid Waste-Based Carbon-Negative Backfill Materials: Effect of Reaction Temperature</a><small>with Majid Sartaj, Meng Li, Peng Fei Huang, Shihao Xing and 2 more</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="12" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.jcou.2026.103366">CO2 mineralization with fly ash for underground carbon-negative backfill: Carbon sequestration and heavy metal immobilization</a><small>Journal of CO2 Utilization · with Hengfeng Liu, Jiayuan Ma, Kang Long, Yuan Gao</small></td><td class="pw">Mineralization</td><td class="num">12</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1021/acs.energyfuels.6c02010">Rheological, Carbon Sequestration, and Mechanical Properties of Solid Waste-Based Carbon-Negative Backfill Materials: Effect of Reaction Temperature</a><small>Energy &amp; Fuels · with Majid Sartaj, Meng Li, Peng Fei Huang, Shihao Xing and 2 more</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

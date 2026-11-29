@@ -1,7 +1,7 @@
 ---
 title: "Marwan M. Abduljawad"
 description: "Marwan M. Abduljawad, King Abdulaziz City for Science and Technology, Saudi Arabia. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 55 by citations). 31 publications, h-index 13, 1,197 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/marwan-m-abduljawad-a5080925/"
 layout: "researcher"
 lead: "King Abdulaziz City for Science and Technology, Saudi Arabia"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2024" data-c="576" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1038/s41586-024-08080-x">Carbon dioxide capture from open air using covalent organic frameworks</a><small>with <a href="/cdr-researcher-census/researchers/zihui-zhou-a5066774/">Zihui Zhou</a>, <a href="/cdr-researcher-census/researchers/ali-h-alawadhi-a5032842/">Ali H. Alawadhi</a>, <a href="/cdr-researcher-census/researchers/chuanshuai-li-a5003277/">Chuanshuai Li</a>, <a href="/cdr-researcher-census/researchers/h-zhang-a5004893/">H. Zhang</a> and 10 more</small></td><td class="pw">DAC</td><td class="num">576</td></tr>
+<tr data-y="2024" data-c="576" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1038/s41586-024-08080-x">Carbon dioxide capture from open air using covalent organic frameworks</a><small>Nature · with <a href="/cdr-researcher-census/researchers/zihui-zhou-a5066774/">Zihui Zhou</a>, <a href="/cdr-researcher-census/researchers/ali-h-alawadhi-a5032842/">Ali H. Alawadhi</a>, <a href="/cdr-researcher-census/researchers/chuanshuai-li-a5003277/">Chuanshuai Li</a>, <a href="/cdr-researcher-census/researchers/h-zhang-a5004893/">H. Zhang</a> and 10 more</small></td><td class="pw">DAC</td><td class="num">576</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

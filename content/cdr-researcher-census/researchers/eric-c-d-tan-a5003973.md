@@ -1,7 +1,7 @@
 ---
 title: "Eric C. D. Tan"
 description: "Eric C. D. Tan, National Laboratory of the Rockies, United States. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 60 by citations). 129 publications, h-index 37, 5,256 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/eric-c-d-tan-a5003973/"
 layout: "researcher"
 lead: "National Laboratory of the Rockies, United States"
@@ -48,8 +48,8 @@ robots: "index, follow"
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>BECCS</option><option>Biochar</option><option>Biomass Burial</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2025</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2025" data-c="17" data-pw="BECCS; Biochar; Biomass Burial"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.13140/rg.2.2.30891.81448">Best Practices for Life Cycle Assessment (LCA) of Biomass Carbon Removal and Storage (BiCRS) Technologies</a><small>with <a href="/cdr-researcher-census/researchers/greg-cooney-a5110104/">Greg Cooney</a>, <a href="/cdr-researcher-census/researchers/hao-cai-a5138781/">Hao Cai</a>, <a href="/cdr-researcher-census/researchers/michael-wang-a5138760/">Michael Wang</a>, <a href="/cdr-researcher-census/researchers/t-h-hawkins-a5022963/">T. H. Hawkins</a> and 4 more</small></td><td class="pw">BECCS; Biochar; Biomass Burial</td><td class="num">17</td></tr>
-<tr data-y="2025" data-c="0" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1002/bbb.2760">Carbon‐negative hydrogen from ethanol via catalytic oxidative reforming</a><small>with Jeffrey B. Harrison, Ryan Davis, Timothy Fogarty</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
-<tr data-y="2024" data-c="0" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://openalex.org/W4403995648">Decarbonizing Hydrogen Production: Assessing A Net-Negative Pathway</a><small>with Jefferey Harrison, Ryan Davis, Tim Fogarty</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
+<tr data-y="2025" data-c="0" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1002/bbb.2760">Carbon‐negative hydrogen from ethanol via catalytic oxidative reforming</a><small>Biofuels Bioproducts and Biorefining · with Jeffrey B. Harrison, Ryan Davis, Timothy Fogarty</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
+<tr data-y="2024" data-c="0" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://www.osti.gov/biblio/2460485">Decarbonizing Hydrogen Production: Assessing A Net-Negative Pathway</a><small>OSTI OAI (repository) · with Jefferey Harrison, Ryan Davis, Tim Fogarty</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

@@ -1,7 +1,7 @@
 ---
 title: "Sumukha Dhathri"
-description: "Sumukha Dhathri, University of Freiburg, Germany. CDR Researcher Census top lists (2026-12.1): DAC (Europe rank 41 by citations). 4 publications, h-index 2, 265 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+description: "Sumukha Dhathri, University of Freiburg, Germany. CDR Researcher Census top lists (2026-12.1): DAC (Europe rank 41 by citations). 4 publications, h-index 2 (OpenAlex, all fields)."
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/sumukha-dhathri-a5007885/"
 layout: "researcher"
 lead: "University of Freiburg, Germany"
@@ -24,7 +24,7 @@ robots: "index, follow"
 }
 </script>
 
-<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>1</b> counted work since 2021</a></li><li><span><b>265</b> citations</span></li><li><span><b>2</b> h-index</span></li><li><span><b>4</b> publications</span></li></ul>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>1</b> counted work since 2021</a></li><li><span><b>2</b> h-index</span></li><li><span><b>4</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://openalex.org/A5007885295">OpenAlex</a>.</p>
 
 <table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/dac/">DAC</a> <small>main pathway</small></th><td class="num none">–</td><td class="num none">–</td><td class="num none">–</td><td class="num"><a href="/data/researchers/dac/#most-cited-europe-top-50">41</a></td></tr></tbody></table>

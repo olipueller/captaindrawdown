@@ -1,7 +1,7 @@
 ---
 title: "Federico Viganò"
 description: "Federico Viganò, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 62 by activity, 924 by citations; Europe rank 45 by activity, 444 by citations). 43 publications, h-index 11, 656 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/federico-vigano-a5050500/"
 layout: "researcher"
 lead: "Politecnico di Milano, Italy"
@@ -46,10 +46,10 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2025</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2025" data-c="9" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.enconman.2025.120525">Decarbonizing pulp production: a techno-economic study of Carbon Capture from Tomlinson Recovery Boiler flue gas via Molten Carbonate Fuel Cells</a><small>with <a href="/cdr-researcher-census/researchers/eric-d-larson-a5101782/">Eric D. Larson</a>, <a href="/cdr-researcher-census/researchers/hongxi-luo-a5040314/">Hongxi Luo</a>, <a href="/cdr-researcher-census/researchers/letizia-cretarola-a5115779/">Letizia Cretarola</a>, Roberto Scaccabarozzi and 1 more</small></td><td class="pw">BECCS</td><td class="num">9</td></tr>
+<tr data-y="2025" data-c="9" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.enconman.2025.120525">Decarbonizing pulp production: a techno-economic study of Carbon Capture from Tomlinson Recovery Boiler flue gas via Molten Carbonate Fuel Cells</a><small>Energy Conversion and Management · with <a href="/cdr-researcher-census/researchers/eric-d-larson-a5101782/">Eric D. Larson</a>, <a href="/cdr-researcher-census/researchers/hongxi-luo-a5040314/">Hongxi Luo</a>, <a href="/cdr-researcher-census/researchers/letizia-cretarola-a5115779/">Letizia Cretarola</a>, Roberto Scaccabarozzi and 1 more</small></td><td class="pw">BECCS</td><td class="num">9</td></tr>
 <tr data-y="2025" data-c="3" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.3390/en18184800">Comparative Performance Analysis of Bioenergy with Carbon Capture and Storage (BECCS) Technologies</a><small>Energies · with <a href="/cdr-researcher-census/researchers/letizia-cretarola-a5115779/">Letizia Cretarola</a></small></td><td class="pw">BECCS</td><td class="num">3</td></tr>
-<tr data-y="2025" data-c="0" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.2139/ssrn.5069086">Achieving Negative CO2 Emissions through BECCS: Performance Analysis of Amine-based Post-Combustion Carbon Capture in Energy-from-Waste Plant</a><small>SSRN Electronic Journal (repository) · with <a href="/cdr-researcher-census/researchers/letizia-cretarola-a5115779/">Letizia Cretarola</a>, Manuele Gatti, Riccardo Cremona</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
-<tr data-y="2021" data-c="5" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.2139/ssrn.3821514">Application of CCUS to the WtE sector</a><small>preprint · with Manuele Gatti, Mónica García, Vincenzo Tota</small></td><td class="pw">BECCS</td><td class="num">5</td></tr>
+<tr data-y="2025" data-c="0" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.2139/ssrn.5069086">Achieving Negative CO2 Emissions through BECCS: Performance Analysis of Amine-based Post-Combustion Carbon Capture in Energy-from-Waste Plant</a><small>SSRN (repository) · with <a href="/cdr-researcher-census/researchers/letizia-cretarola-a5115779/">Letizia Cretarola</a>, Manuele Gatti, Riccardo Cremona</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
+<tr data-y="2021" data-c="5" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.2139/ssrn.3821514">Application of CCUS to the WtE sector</a><small>SSRN (preprint) · with Manuele Gatti, Mónica García, Vincenzo Tota</small></td><td class="pw">BECCS</td><td class="num">5</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

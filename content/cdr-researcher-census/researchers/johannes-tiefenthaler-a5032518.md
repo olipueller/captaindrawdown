@@ -1,7 +1,7 @@
 ---
 title: "Johannes Tiefenthaler"
 description: "Johannes Tiefenthaler, Neustark AG, Switzerland. CDR Researcher Census top lists (2026-12.1): Mineralization (Europe rank 47 by citations). 11 publications, h-index 6, 228 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/johannes-tiefenthaler-a5032518/"
 layout: "researcher"
 lead: "Neustark AG, Switzerland"
@@ -44,7 +44,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>BECCS</option><option>Mineralization</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2021" data-c="60" data-pw="BECCS; Mineralization"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.3389/fclim.2021.729259">Technological Demonstration and Life Cycle Assessment of a Negative Emission Value Chain in the Swiss Concrete Sector</a><small>with <a href="/cdr-researcher-census/researchers/christian-bauer-a5014902/">Christian Bauer</a>, <a href="/cdr-researcher-census/researchers/lisa-braune-a5038545/">Lisa Braune</a>, <a href="/cdr-researcher-census/researchers/marco-mazzotti-a5038211/">Marco Mazzotti</a>, <a href="/cdr-researcher-census/researchers/romain-sacchi-a5027573/">Romain Sacchi</a></small></td><td class="pw">BECCS; Mineralization</td><td class="num">60</td></tr>
+<tr data-y="2021" data-c="60" data-pw="BECCS; Mineralization"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.3389/fclim.2021.729259">Technological Demonstration and Life Cycle Assessment of a Negative Emission Value Chain in the Swiss Concrete Sector</a><small>Frontiers in Climate · with <a href="/cdr-researcher-census/researchers/christian-bauer-a5014902/">Christian Bauer</a>, <a href="/cdr-researcher-census/researchers/lisa-braune-a5038545/">Lisa Braune</a>, <a href="/cdr-researcher-census/researchers/marco-mazzotti-a5038211/">Marco Mazzotti</a>, <a href="/cdr-researcher-census/researchers/romain-sacchi-a5027573/">Romain Sacchi</a></small></td><td class="pw">BECCS; Mineralization</td><td class="num">60</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

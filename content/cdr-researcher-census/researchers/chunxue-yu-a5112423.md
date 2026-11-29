@@ -1,7 +1,7 @@
 ---
 title: "Chunxue Yu"
 description: "Chunxue Yu, Dongguan University of Technology, China. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 83 by citations). 39 publications, h-index 17, 756 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/chunxue-yu-a5112423/"
 layout: "researcher"
 lead: "Dongguan University of Technology, China"
@@ -43,7 +43,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2024" data-c="8" data-pw="Biomass Burial"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.indic.2024.100358">Carbon capture by phytomass storage and trading to mitigate climate change and preserve natural resources</a><small>with <a href="/cdr-researcher-census/researchers/xia-huang-a5080634/">Xia Huang</a>, <a href="/cdr-researcher-census/researchers/yali-zhang-a5100666/">Yali Zhang</a></small></td><td class="pw">Biomass Burial</td><td class="num">8</td></tr>
+<tr data-y="2024" data-c="8" data-pw="Biomass Burial"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.indic.2024.100358">Carbon capture by phytomass storage and trading to mitigate climate change and preserve natural resources</a><small>Environmental and Sustainability Indicators · with <a href="/cdr-researcher-census/researchers/xia-huang-a5080634/">Xia Huang</a>, <a href="/cdr-researcher-census/researchers/yali-zhang-a5100666/">Yali Zhang</a></small></td><td class="pw">Biomass Burial</td><td class="num">8</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

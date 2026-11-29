@@ -1,7 +1,7 @@
 ---
 title: "Ghislain Poisson"
-description: "Ghislain Poisson, Ministère de l'Agriculture, des Pêcheries et de l'Alimentation du Québec, Canada. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 32 by citations). 1 publications, h-index 1, 36 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+description: "Ghislain Poisson, Ministère de l'Agriculture, des Pêcheries et de l'Alimentation du Québec, Canada. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 32 by citations). 1 publications, h-index 1 (OpenAlex, all fields)."
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/ghislain-poisson-a5107514/"
 layout: "researcher"
 lead: "Ministère de l'Agriculture, des Pêcheries et de l'Alimentation du Québec, Canada"
@@ -27,7 +27,7 @@ robots: "index, follow"
 }
 </script>
 
-<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>1</b> counted work since 2021</a></li><li><span><b>36</b> citations</span></li><li><span><b>1</b> h-index</span></li><li><span><b>1</b> publications</span></li></ul>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>1</b> counted work since 2021</a></li><li><span><b>1</b> h-index</span></li><li><span><b>1</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0009-0002-5961-7550">ORCID</a> · <a href="https://openalex.org/A5107514932">OpenAlex</a>.</p>
 
 <table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/biomass-burial/">Biomass Burial</a> <small>main pathway</small></th><td class="num none">–</td><td class="num"><a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">32</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>

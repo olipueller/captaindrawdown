@@ -1,7 +1,7 @@
 ---
 title: "Henry Hausmann"
 description: "Henry Hausmann, University of Maryland, College Park, United States. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 22 by activity, 25 by citations). 5 publications, h-index 1, 65 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/henry-hausmann-a5020125/"
 layout: "researcher"
 lead: "University of Maryland, College Park, United States"
@@ -43,9 +43,9 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2024</option><option>2023</option><option>2022</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2024" data-c="0" data-pw="Biomass Burial"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1186/s13021-024-00270-4">Quantification of biomass availability for wood harvesting and storage in the continental United States with a carbon cycle model</a><small>with <a href="/cdr-researcher-census/researchers/ning-zeng-a5081386/">Ning Zeng</a>, Qixiang Cai</small></td><td class="pw">Biomass Burial</td><td class="num">0</td></tr>
-<tr data-y="2023" data-c="1" data-pw="Biomass Burial"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.48550/arxiv.2309.06529">Implementation Guidance for Wood Harvesting and Storage</a><small>preprint · with <a href="/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/">Daniel L. Sanchez</a>, Erica Belmont, <a href="/cdr-researcher-census/researchers/ning-zeng-a5081386/">Ning Zeng</a></small></td><td class="pw">Biomass Burial</td><td class="num">1</td></tr>
-<tr data-y="2022" data-c="64" data-pw="Biomass Burial"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1186/s13021-022-00202-0">Wood Vault: remove atmospheric CO2 with trees, store wood for carbon sequestration for now and as biomass, bioenergy and carbon reserve for the future</a><small>with <a href="/cdr-researcher-census/researchers/ning-zeng-a5081386/">Ning Zeng</a></small></td><td class="pw">Biomass Burial</td><td class="num">64</td></tr>
+<tr data-y="2024" data-c="0" data-pw="Biomass Burial"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1186/s13021-024-00270-4">Quantification of biomass availability for wood harvesting and storage in the continental United States with a carbon cycle model</a><small>Carbon Balance and Management · with <a href="/cdr-researcher-census/researchers/ning-zeng-a5081386/">Ning Zeng</a>, Qixiang Cai</small></td><td class="pw">Biomass Burial</td><td class="num">0</td></tr>
+<tr data-y="2023" data-c="1" data-pw="Biomass Burial"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.48550/arxiv.2309.06529">Implementation Guidance for Wood Harvesting and Storage</a><small>arXiv (preprint) · with <a href="/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/">Daniel L. Sanchez</a>, Erica Belmont, <a href="/cdr-researcher-census/researchers/ning-zeng-a5081386/">Ning Zeng</a></small></td><td class="pw">Biomass Burial</td><td class="num">1</td></tr>
+<tr data-y="2022" data-c="64" data-pw="Biomass Burial"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1186/s13021-022-00202-0">Wood Vault: remove atmospheric CO2 with trees, store wood for carbon sequestration for now and as biomass, bioenergy and carbon reserve for the future</a><small>Carbon Balance and Management · with <a href="/cdr-researcher-census/researchers/ning-zeng-a5081386/">Ning Zeng</a></small></td><td class="pw">Biomass Burial</td><td class="num">64</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

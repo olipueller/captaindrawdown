@@ -1,7 +1,7 @@
 ---
 title: "Junji Cao"
 description: "Junji Cao, Chinese Academy of Sciences, China. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 468 by activity, 39 by citations). 1,083 publications, h-index 123, 66,869 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/junji-cao-a5000320/"
 layout: "researcher"
 lead: "Chinese Academy of Sciences, China"

@@ -1,7 +1,7 @@
 ---
 title: "Harish Kumar Jeswani"
 description: "Harish Kumar Jeswani, University of Manchester, United Kingdom. CDR Researcher Census top lists (2026-12.1): Biomass Burial (Europe rank 26 by citations). 81 publications, h-index 35, 5,714 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/harish-kumar-jeswani-a5059938/"
 layout: "researcher"
 lead: "University of Manchester, United Kingdom"
@@ -48,7 +48,7 @@ robots: "index, follow"
 <tr data-y="2024" data-c="78" data-pw="Biochar"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.scitotenv.2024.170266">Biochar from agricultural wastes: Environmental sustainability, economic viability and the potential as a negative emissions technology in Malaysia</a><small>The Science of The Total Environment · with <a href="/cdr-researcher-census/researchers/djasmine-mastisya-saharudin-a5071508/">Djasmine Mastisya Saharudin</a>, <a href="/cdr-researcher-census/researchers/adisa-azapagic-a5061314/">Adisa Azapagic</a></small></td><td class="pw">Biochar</td><td class="num">78</td></tr>
 <tr data-y="2023" data-c="59" data-pw="BECCS"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/j.apenergy.2023.121506">Bioenergy with carbon capture and storage (BECSS): Life cycle environmental and economic assessment of electricity generated from palm oil wastes</a><small>Applied Energy · with <a href="/cdr-researcher-census/researchers/djasmine-mastisya-saharudin-a5071508/">Djasmine Mastisya Saharudin</a>, <a href="/cdr-researcher-census/researchers/adisa-azapagic-a5061314/">Adisa Azapagic</a></small></td><td class="pw">BECCS</td><td class="num">59</td></tr>
 <tr data-y="2022" data-c="132" data-pw="CDR in general"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.spc.2022.06.028">Environmental sustainability of negative emissions technologies: A review</a><small>Sustainable Production and Consumption · with <a href="/cdr-researcher-census/researchers/djasmine-mastisya-saharudin-a5071508/">Djasmine Mastisya Saharudin</a>, <a href="/cdr-researcher-census/researchers/adisa-azapagic-a5061314/">Adisa Azapagic</a></small></td><td class="pw">CDR in general</td><td class="num">132</td></tr>
-<tr data-y="2021" data-c="32" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.applthermaleng.2021.117254">Techno-economic-environmental assessment of biomass oxy-gasification staged oxy-combustion for negative emission combined heat and power</a><small>with <a href="/cdr-researcher-census/researchers/dawid-p-hanak-a5070456/">Dawid P. Hanak</a>, Navid Khallaghi, Vasilije Manović</small></td><td class="pw">BECCS</td><td class="num">32</td></tr>
+<tr data-y="2021" data-c="32" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.applthermaleng.2021.117254">Techno-economic-environmental assessment of biomass oxy-gasification staged oxy-combustion for negative emission combined heat and power</a><small>Applied Thermal Engineering · with <a href="/cdr-researcher-census/researchers/dawid-p-hanak-a5070456/">Dawid P. Hanak</a>, Navid Khallaghi, Vasilije Manović</small></td><td class="pw">BECCS</td><td class="num">32</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

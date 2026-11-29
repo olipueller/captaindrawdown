@@ -1,7 +1,7 @@
 ---
 title: "Abdulaziz A. Alturki"
 description: "Abdulaziz A. Alturki, King Abdulaziz University, Saudi Arabia. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 276 by activity, 23 by citations). 27 publications, h-index 9, 447 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/abdulaziz-a-alturki-a5002659/"
 layout: "researcher"
 lead: "King Abdulaziz University, Saudi Arabia"
@@ -43,8 +43,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>Mineralization</option><option>Ocean CDR</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2022</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2022" data-c="66" data-pw="Mineralization"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.3390/chemengineering6030044">The Global Carbon Footprint and How New Carbon Mineralization Technologies Can Be Used to Reduce CO2 Emissions</a></td><td class="pw">Mineralization</td><td class="num">66</td></tr>
-<tr data-y="2021" data-c="151" data-pw="Mineralization; Ocean CDR"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1021/acssuschemeng.0c08561">Saline Water-Based Mineralization Pathway for Gigatonne-Scale CO 2 Management</a><small>with <a href="/cdr-researcher-census/researchers/dante-simonetti-a5044603/">Dante Simonetti</a>, <a href="/cdr-researcher-census/researchers/david-jassby-a5039178/">David Jassby</a>, <a href="/cdr-researcher-census/researchers/erika-callagon-la-plante-a5071999/">Erika Callagon La Plante</a>, <a href="/cdr-researcher-census/researchers/gaurav-sant-a5044493/">Gaurav Sant</a> and 2 more</small></td><td class="pw">Mineralization; Ocean CDR</td><td class="num">151</td></tr>
+<tr data-y="2022" data-c="66" data-pw="Mineralization"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.3390/chemengineering6030044">The Global Carbon Footprint and How New Carbon Mineralization Technologies Can Be Used to Reduce CO2 Emissions</a><small>ChemEngineering</small></td><td class="pw">Mineralization</td><td class="num">66</td></tr>
+<tr data-y="2021" data-c="151" data-pw="Mineralization; Ocean CDR"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1021/acssuschemeng.0c08561">Saline Water-Based Mineralization Pathway for Gigatonne-Scale CO2 Management</a><small>ACS Sustainable Chemistry &amp; Engineering · with <a href="/cdr-researcher-census/researchers/dante-simonetti-a5044603/">Dante Simonetti</a>, <a href="/cdr-researcher-census/researchers/david-jassby-a5039178/">David Jassby</a>, <a href="/cdr-researcher-census/researchers/erika-callagon-la-plante-a5071999/">Erika Callagon La Plante</a>, <a href="/cdr-researcher-census/researchers/gaurav-sant-a5044493/">Gaurav Sant</a> and 2 more</small></td><td class="pw">Mineralization; Ocean CDR</td><td class="num">151</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

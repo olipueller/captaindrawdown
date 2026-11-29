@@ -1,7 +1,7 @@
 ---
 title: "Letizia Cretarola"
-description: "Letizia Cretarola, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 87 by activity, 1065 by citations). 7 publications, h-index 2, 9 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+description: "Letizia Cretarola, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 87 by activity, 1065 by citations). 7 publications, h-index 2 (OpenAlex, all fields)."
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/letizia-cretarola-a5115779/"
 layout: "researcher"
 lead: "Politecnico di Milano, Italy"
@@ -27,7 +27,7 @@ robots: "index, follow"
 }
 </script>
 
-<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>3</b> counted works since 2021</a></li><li><span><b>9</b> citations</span></li><li><span><b>2</b> h-index</span></li><li><span><b>7</b> publications</span></li></ul>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>3</b> counted works since 2021</a></li><li><span><b>2</b> h-index</span></li><li><span><b>7</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0009-0002-3007-971X">ORCID</a> · <a href="https://openalex.org/A5115779118">OpenAlex</a>.</p>
 
 <table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/beccs/">BECCS</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/beccs/#most-active-worldwide-top-100">87</a></td><td class="num off" title="beyond the end of the list">1,065</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
@@ -46,9 +46,9 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2025" data-c="9" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.enconman.2025.120525">Decarbonizing pulp production: a techno-economic study of Carbon Capture from Tomlinson Recovery Boiler flue gas via Molten Carbonate Fuel Cells</a><small>with <a href="/cdr-researcher-census/researchers/eric-d-larson-a5101782/">Eric D. Larson</a>, <a href="/cdr-researcher-census/researchers/federico-vigano-a5050500/">Federico Viganò</a>, <a href="/cdr-researcher-census/researchers/hongxi-luo-a5040314/">Hongxi Luo</a>, Roberto Scaccabarozzi and 1 more</small></td><td class="pw">BECCS</td><td class="num">9</td></tr>
+<tr data-y="2025" data-c="9" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.enconman.2025.120525">Decarbonizing pulp production: a techno-economic study of Carbon Capture from Tomlinson Recovery Boiler flue gas via Molten Carbonate Fuel Cells</a><small>Energy Conversion and Management · with <a href="/cdr-researcher-census/researchers/eric-d-larson-a5101782/">Eric D. Larson</a>, <a href="/cdr-researcher-census/researchers/federico-vigano-a5050500/">Federico Viganò</a>, <a href="/cdr-researcher-census/researchers/hongxi-luo-a5040314/">Hongxi Luo</a>, Roberto Scaccabarozzi and 1 more</small></td><td class="pw">BECCS</td><td class="num">9</td></tr>
 <tr data-y="2025" data-c="3" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.3390/en18184800">Comparative Performance Analysis of Bioenergy with Carbon Capture and Storage (BECCS) Technologies</a><small>Energies · with <a href="/cdr-researcher-census/researchers/federico-vigano-a5050500/">Federico Viganò</a></small></td><td class="pw">BECCS</td><td class="num">3</td></tr>
-<tr data-y="2025" data-c="0" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.2139/ssrn.5069086">Achieving Negative CO2 Emissions through BECCS: Performance Analysis of Amine-based Post-Combustion Carbon Capture in Energy-from-Waste Plant</a><small>SSRN Electronic Journal (repository) · with Manuele Gatti, Riccardo Cremona, <a href="/cdr-researcher-census/researchers/federico-vigano-a5050500/">Federico Viganò</a></small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
+<tr data-y="2025" data-c="0" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.2139/ssrn.5069086">Achieving Negative CO2 Emissions through BECCS: Performance Analysis of Amine-based Post-Combustion Carbon Capture in Energy-from-Waste Plant</a><small>SSRN (repository) · with Manuele Gatti, Riccardo Cremona, <a href="/cdr-researcher-census/researchers/federico-vigano-a5050500/">Federico Viganò</a></small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

@@ -1,7 +1,7 @@
 ---
 title: "Hans Joachim Schellnhuber"
 description: "Hans Joachim Schellnhuber, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 86 by citations; Europe rank 16 by citations). 413 publications, h-index 88, 66,197 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/hans-joachim-schellnhuber-a5010661/"
 layout: "researcher"
 lead: "International Institute for Applied Systems Analysis, Austria"
@@ -47,7 +47,7 @@ robots: "index, follow"
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>CDR in general</option><option>Biomass Burial</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2025</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2025" data-c="140" data-pw="CDR in general"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1038/s41586-025-09423-y">A prudent planetary limit for geologic carbon storage</a><small>Nature · with <a href="/cdr-researcher-census/researchers/matthew-gidden-a5012881/">Matthew Gidden</a>, <a href="/cdr-researcher-census/researchers/carlfriedrich-schleussner-a5033036/">Carl‐Friedrich Schleussner</a>, <a href="/cdr-researcher-census/researchers/elina-brutschin-a5005798/">Elina Brutschin</a>, Alexandre C. Köberle and 6 more</small></td><td class="pw">CDR in general</td><td class="num">140</td></tr>
-<tr data-y="2024" data-c="7" data-pw="Biomass Burial"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1007/978-3-031-58144-1_8">Bauhaus Earth: Sustainable Use of Wood in the Construction Sector</a></td><td class="pw">Biomass Burial</td><td class="num">7</td></tr>
+<tr data-y="2024" data-c="7" data-pw="Biomass Burial"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1007/978-3-031-58144-1_8">Bauhaus Earth: Sustainable Use of Wood in the Construction Sector</a><small>Springer eBooks</small></td><td class="pw">Biomass Burial</td><td class="num">7</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

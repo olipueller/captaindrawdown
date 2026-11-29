@@ -1,7 +1,7 @@
 ---
 title: "Yasmine Dominique Priore"
 description: "Yasmine Dominique Priore, HES-SO University of Applied Sciences and Arts Western Switzerland, Switzerland. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 86 by citations; Europe rank 16 by citations). 18 publications, h-index 5, 137 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/yasmine-dominique-priore-a5032735/"
 layout: "researcher"
 lead: "HES-SO University of Applied Sciences and Arts Western Switzerland, Switzerland"
@@ -43,7 +43,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="7" data-pw="Biomass Burial"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.jclepro.2026.147558">Potential contribution of biogenic materials in new and renovated buildings towards carbon budgets and storage in Switzerland</a><small>with <a href="/cdr-researcher-census/researchers/guillaume-habert-a5027931/">Guillaume Habert</a>, <a href="/cdr-researcher-census/researchers/lionel-rinquet-a5040008/">Lionel Rinquet</a>, <a href="/cdr-researcher-census/researchers/sarah-delmenico-a5114437/">Sarah Delmenico</a>, <a href="/cdr-researcher-census/researchers/thomas-jusselme-a5065368/">Thomas Jusselme</a></small></td><td class="pw">Biomass Burial</td><td class="num">7</td></tr>
+<tr data-y="2026" data-c="7" data-pw="Biomass Burial"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.jclepro.2026.147558">Potential contribution of biogenic materials in new and renovated buildings towards carbon budgets and storage in Switzerland</a><small>Journal of Cleaner Production · with <a href="/cdr-researcher-census/researchers/guillaume-habert-a5027931/">Guillaume Habert</a>, <a href="/cdr-researcher-census/researchers/lionel-rinquet-a5040008/">Lionel Rinquet</a>, <a href="/cdr-researcher-census/researchers/sarah-delmenico-a5114437/">Sarah Delmenico</a>, <a href="/cdr-researcher-census/researchers/thomas-jusselme-a5065368/">Thomas Jusselme</a></small></td><td class="pw">Biomass Burial</td><td class="num">7</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

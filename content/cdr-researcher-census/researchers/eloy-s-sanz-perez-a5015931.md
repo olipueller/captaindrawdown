@@ -1,7 +1,7 @@
 ---
 title: "Eloy S. Sanz-Pérez"
 description: "Eloy S. Sanz-Pérez, Universidad Rey Juan Carlos, Spain. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 1567 by activity, 27 by citations; Europe rank 327 by activity, 8 by citations). 45 publications, h-index 23, 5,224 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/eloy-s-sanz-perez-a5015931/"
 layout: "researcher"
 lead: "Universidad Rey Juan Carlos, Spain"

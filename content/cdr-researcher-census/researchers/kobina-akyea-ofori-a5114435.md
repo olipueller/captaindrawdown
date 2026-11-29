@@ -1,7 +1,7 @@
 ---
 title: "Kobina Akyea Ofori"
 description: "Kobina Akyea Ofori, Michigan Technological University, United States. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 25 by activity, 528 by citations). 9 publications, h-index 4, 46 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/kobina-akyea-ofori-a5114435/"
 layout: "researcher"
 lead: "Michigan Technological University, United States"
@@ -43,9 +43,9 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="4" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.cej.2026.172807">Passivation-free and carbon-negative extraction of nickel and cobalt from olivine using pressurized attrition-assisted carbonation leaching technology</a><small>with Lei Pan</small></td><td class="pw">Mineralization</td><td class="num">4</td></tr>
-<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.37099/mtu.dc.etdr/2128">Extraction of critical metals from nickel-bearing silicate minerals using carbon dioxide (CO2)</a></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
-<tr data-y="2025" data-c="12" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/acssusresmgt.5c00171">Selective Extraction of Nickel and Cobalt from Serpentine Minerals Using Carbon-Negative Carbonation-Assisted Leaching Technology</a><small>with Kaiwu Huang, Lei Pan, William E. Hanson</small></td><td class="pw">Mineralization</td><td class="num">12</td></tr>
+<tr data-y="2026" data-c="4" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.cej.2026.172807">Passivation-free and carbon-negative extraction of nickel and cobalt from olivine using pressurized attrition-assisted carbonation leaching technology</a><small>Chemical Engineering Journal · with Lei Pan</small></td><td class="pw">Mineralization</td><td class="num">4</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.37099/mtu.dc.etdr/2128">Extraction of critical metals from nickel-bearing silicate minerals using carbon dioxide (CO2)</a><small>Digital Commons - Michigan Tech (repository)</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
+<tr data-y="2025" data-c="12" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/acssusresmgt.5c00171">Selective Extraction of Nickel and Cobalt from Serpentine Minerals Using Carbon-Negative Carbonation-Assisted Leaching Technology</a><small>ACS Sustainable Resource Management · with Kaiwu Huang, Lei Pan, William E. Hanson</small></td><td class="pw">Mineralization</td><td class="num">12</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

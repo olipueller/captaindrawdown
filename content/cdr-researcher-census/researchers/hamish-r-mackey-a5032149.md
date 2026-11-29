@@ -1,7 +1,7 @@
 ---
 title: "Hamish R. Mackey"
 description: "Hamish R. Mackey, University of Canterbury, New Zealand. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 22 by citations). 190 publications, h-index 52, 9,582 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/hamish-r-mackey-a5032149/"
 layout: "researcher"
 lead: "University of Canterbury, New Zealand"
@@ -49,7 +49,7 @@ robots: "index, follow"
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2023" data-c="22" data-pw="Biochar"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.3389/frsus.2023.1200094">Assessing plastic and biomass-based biochar's potential for carbon sequestration: an energy-water-environment approach</a><small>Frontiers in Sustainability · with <a href="/cdr-researcher-census/researchers/gordon-mckay-a5022819/">Gordon McKay</a>, <a href="/cdr-researcher-census/researchers/tareq-alansari-a5086098/">Tareq Al‐Ansari</a>, Aisha Al-Rumaihi, Mohammad Alherbawi and 1 more</small></td><td class="pw">Biochar</td><td class="num">22</td></tr>
 <tr data-y="2021" data-c="338" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.resconrec.2021.105734">A comprehensive review of biomass based thermochemical conversion technologies integrated with CO2 capture and utilisation within BECCS networks</a><small>Resources Conservation and Recycling · with <a href="/cdr-researcher-census/researchers/muhammad-shahbaz-a5015276/">Muhammad Shahbaz</a>, <a href="/cdr-researcher-census/researchers/ahmed-alnouss-a5082948/">Ahmed AlNouss</a>, <a href="/cdr-researcher-census/researchers/gordon-mckay-a5022819/">Gordon McKay</a>, <a href="/cdr-researcher-census/researchers/ikhlas-ghiat-a5037973/">Ikhlas Ghiat</a> and 2 more</small></td><td class="pw">BECCS</td><td class="num">338</td></tr>
-<tr data-y="2021" data-c="9" data-pw="Biochar"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1504/ijgw.2021.119010">Biochar: a sustainable approach for water stress and plant growth</a><small>with <a href="/cdr-researcher-census/researchers/gordon-mckay-a5022819/">Gordon McKay</a>, Snigdhendubala Pradhan, <a href="/cdr-researcher-census/researchers/tareq-alansari-a5086098/">Tareq Al‐Ansari</a></small></td><td class="pw">Biochar</td><td class="num">9</td></tr>
+<tr data-y="2021" data-c="9" data-pw="Biochar"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1504/ijgw.2021.119010">Biochar: a sustainable approach for water stress and plant growth</a><small>International Journal of Global Warming · with <a href="/cdr-researcher-census/researchers/gordon-mckay-a5022819/">Gordon McKay</a>, Snigdhendubala Pradhan, <a href="/cdr-researcher-census/researchers/tareq-alansari-a5086098/">Tareq Al‐Ansari</a></small></td><td class="pw">Biochar</td><td class="num">9</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

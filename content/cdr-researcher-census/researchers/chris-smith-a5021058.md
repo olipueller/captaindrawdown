@@ -1,7 +1,7 @@
 ---
 title: "Chris Smith"
 description: "Chris Smith, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 55 by citations). 301 publications, h-index 67, 19,193 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/chris-smith-a5021058/"
 layout: "researcher"
 lead: "International Institute for Applied Systems Analysis, Austria"

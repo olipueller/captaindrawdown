@@ -1,7 +1,7 @@
 ---
 title: "Onni Linjala"
 description: "Onni Linjala, VTT Technical Research Centre of Finland, Finland. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 84 by activity, 1475 by citations). 8 publications, h-index 4, 30 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/onni-linjala-a5031628/"
 layout: "researcher"
 lead: "VTT Technical Research Centre of Finland, Finland"
@@ -47,8 +47,8 @@ robots: "index, follow"
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2022</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2026" data-c="0" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.31885/9789527457429">Bioperäisen hiilidioksidin tulevaisuus Suomessa – Arvonlisäystä metsäteollisuuden korkeamman jalostusasteen tuotteista ja hiilidioksiditaloudesta</a><small>with <a href="/cdr-researcher-census/researchers/kati-koponen-a5091330/">Kati Koponen</a>, Antti Arasto, Esa Vakkilainen, Jussi Lintunen and 8 more</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
-<tr data-y="2026" data-c="0" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ijggc.2026.104805">Geospatial allocation of biogenic CO2 supply and demand for CCUS in Finland: A scenario analysis</a><small>with <a href="/cdr-researcher-census/researchers/lauri-kujanpaa-a5013375/">Lauri Kujanpää</a></small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
-<tr data-y="2022" data-c="3" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.2139/ssrn.4282420">Experimenting bioenergy with carbon capture at small pilot scale using three novel scrubbing technologies based on water, sodium carbonate and Kleener-liquid</a><small>SSRN Electronic Journal (repository) · with Pekka Hiltunen, Tuula Kajolinna, Juha Silvennoinen</small></td><td class="pw">BECCS</td><td class="num">3</td></tr>
+<tr data-y="2026" data-c="0" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ijggc.2026.104805">Geospatial allocation of biogenic CO2 supply and demand for CCUS in Finland: A scenario analysis</a><small>International journal of greenhouse gas control · with <a href="/cdr-researcher-census/researchers/lauri-kujanpaa-a5013375/">Lauri Kujanpää</a></small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
+<tr data-y="2022" data-c="3" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.2139/ssrn.4282420">Experimenting bioenergy with carbon capture at small pilot scale using three novel scrubbing technologies based on water, sodium carbonate and Kleener-liquid</a><small>SSRN (repository) · with Pekka Hiltunen, Tuula Kajolinna, Juha Silvennoinen</small></td><td class="pw">BECCS</td><td class="num">3</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

@@ -1,7 +1,7 @@
 ---
 title: "Maren Haug Gvein"
-description: "Maren Haug Gvein, Cowi (Norway), Norway. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 422 by activity, 87 by citations; Europe rank 232 by activity, 50 by citations). 5 publications, h-index 3, 168 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+description: "Maren Haug Gvein, Cowi (Norway), Norway. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 422 by activity, 87 by citations; Europe rank 232 by activity, 50 by citations). 5 publications, h-index 3 (OpenAlex, all fields)."
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/maren-haug-gvein-a5036066/"
 layout: "researcher"
 lead: "Cowi (Norway), Norway"
@@ -27,7 +27,7 @@ robots: "index, follow"
 }
 </script>
 
-<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>2</b> counted works since 2021</a></li><li><span><b>168</b> citations</span></li><li><span><b>3</b> h-index</span></li><li><span><b>5</b> publications</span></li></ul>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>2</b> counted works since 2021</a></li><li><span><b>3</b> h-index</span></li><li><span><b>5</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0001-8875-0735">ORCID</a> · <a href="https://openalex.org/A5036066980">OpenAlex</a>.</p>
 
 <table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/beccs/">BECCS</a> <small>main pathway</small></th><td class="num off" title="beyond the end of the list">422</td><td class="num"><a href="/data/researchers/beccs/#most-cited-worldwide-top-100">87</a></td><td class="num off" title="beyond the end of the list">232</td><td class="num"><a href="/data/researchers/beccs/#most-cited-europe-top-50">50</a></td></tr></tbody></table>

@@ -1,7 +1,7 @@
 ---
 title: "Michiel Van Tendeloo"
 description: "Michiel Van Tendeloo, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 66 by activity, 279 by citations; Europe rank 39 by activity, 125 by citations). 24 publications, h-index 9, 311 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/michiel-van-tendeloo-a5075775/"
 layout: "researcher"
 lead: "University of Antwerp, Belgium"

@@ -1,7 +1,7 @@
 ---
 title: "Fanhe Kong"
 description: "Fanhe Kong, Shandong University, China. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 920 by activity, 79 by citations). 24 publications, h-index 15, 989 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/fanhe-kong-a5068059/"
 layout: "researcher"
 lead: "Shandong University, China"

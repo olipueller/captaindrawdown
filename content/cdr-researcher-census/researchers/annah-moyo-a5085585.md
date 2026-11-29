@@ -1,7 +1,7 @@
 ---
 title: "Annah Moyo"
 description: "Annah Moyo, University of Alberta, Canada. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 57 by activity, 1120 by citations). 26 publications, h-index 5, 117 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/annah-moyo-a5085585/"
 layout: "researcher"
 lead: "University of Alberta, Canada"
@@ -46,8 +46,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="2" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.21203/rs.3.rs-8049102/v1">Net negative carbon dioxide nickel mining examined through prospective technoeconomic assessment</a><small>preprint · with <a href="/cdr-researcher-census/researchers/phil-renforth-a5011758/">Phil Renforth</a>, <a href="/cdr-researcher-census/researchers/amy-mcbride-a5104254/">Amy McBride</a>, <a href="/cdr-researcher-census/researchers/andrew-j-frierdich-a5013085/">Andrew J. Frierdich</a>, <a href="/cdr-researcher-census/researchers/arif-hussain-a5021502/">Arif Hussain</a> and 11 more</small></td><td class="pw">Mineralization</td><td class="num">2</td></tr>
-<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1021/acs.est.6c02916">Acid Leaching for Carbon Sequestration with Prospects for Critical Metal Recovery</a><small>with <a href="/cdr-researcher-census/researchers/amy-mcbride-a5104254/">Amy McBride</a>, <a href="/cdr-researcher-census/researchers/andrew-j-frierdich-a5013085/">Andrew J. Frierdich</a>, <a href="/cdr-researcher-census/researchers/arif-hussain-a5021502/">Arif Hussain</a>, <a href="/cdr-researcher-census/researchers/connor-turvey-a5011973/">Connor Turvey</a> and 13 more</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="2" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.21203/rs.3.rs-8049102/v1">Net negative carbon dioxide nickel mining examined through prospective technoeconomic assessment</a><small>Research Square (preprint) · with <a href="/cdr-researcher-census/researchers/phil-renforth-a5011758/">Phil Renforth</a>, <a href="/cdr-researcher-census/researchers/amy-mcbride-a5104254/">Amy McBride</a>, <a href="/cdr-researcher-census/researchers/andrew-j-frierdich-a5013085/">Andrew J. Frierdich</a>, <a href="/cdr-researcher-census/researchers/arif-hussain-a5021502/">Arif Hussain</a> and 11 more</small></td><td class="pw">Mineralization</td><td class="num">2</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1021/acs.est.6c02916">Acid Leaching for Carbon Sequestration with Prospects for Critical Metal Recovery</a><small>Environmental Science &amp; Technology · with <a href="/cdr-researcher-census/researchers/amy-mcbride-a5104254/">Amy McBride</a>, <a href="/cdr-researcher-census/researchers/andrew-j-frierdich-a5013085/">Andrew J. Frierdich</a>, <a href="/cdr-researcher-census/researchers/arif-hussain-a5021502/">Arif Hussain</a>, <a href="/cdr-researcher-census/researchers/connor-turvey-a5011973/">Connor Turvey</a> and 13 more</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

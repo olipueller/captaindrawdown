@@ -1,7 +1,7 @@
 ---
 title: "Hua Deng"
 description: "Hua Deng, Guangxi Normal University, China. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 33 by activity, 687 by citations). 41 publications, h-index 18, 1,122 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/hua-deng-a5017874/"
 layout: "researcher"
 lead: "Guangxi Normal University, China"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.3390/agriculture16101122">Siraitia grosvenorii Vine Biochar for Enhancing Organic Carbon Content and Carbon Dioxide Release from Soils: Insights into Process and Mechanism</a><small>with <a href="/cdr-researcher-census/researchers/lening-hu-a5025163/">Lening Hu</a>, Anyu Li, Limei Pan, Linxuan Li and 3 more</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.3390/agriculture16101122">Siraitia grosvenorii Vine Biochar for Enhancing Organic Carbon Content and Carbon Dioxide Release from Soils: Insights into Process and Mechanism</a><small>Agriculture · with <a href="/cdr-researcher-census/researchers/lening-hu-a5025163/">Lening Hu</a>, Anyu Li, Limei Pan, Linxuan Li and 3 more</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>
 <tr data-y="2025" data-c="9" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.biombioe.2025.107823">Phosphorus-modified biochar regulates CO2 emissions and bacterial communities in an incubation study of manganese-contaminated soils</a><small>Biomass and Bioenergy · with Yang Yu, Anyu Li, Dong Zhao, Haiping Luo and 4 more</small></td><td class="pw">Biochar</td><td class="num">9</td></tr>
 <tr data-y="2025" data-c="2" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.apsoil.2025.106616">Coupled regulation mechanisms of carbon sequestration, microbial communities, and manganese stabilization in manganese-contaminated soil by phosphorus-modified biochar</a><small>Applied Soil Ecology · with Yanhong Deng, Anyu Li, Huimin Zhai, Lan N. Tu and 4 more</small></td><td class="pw">Biochar</td><td class="num">2</td></tr>
 <tr data-y="2025" data-c="0" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.3390/agronomy15081877">Effects of Modified Senna obtusifolia Straw Biochar on Organic Matter Mineralization and Nutrient Transformation in Siraitia grosvenorii Farmland</a><small>Agronomy · with <a href="/cdr-researcher-census/researchers/lening-hu-a5025163/">Lening Hu</a>, Anyu Li, G. C. Liu, Jie Liang and 5 more</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>

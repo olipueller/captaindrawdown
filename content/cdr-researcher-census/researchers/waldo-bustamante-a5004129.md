@@ -1,7 +1,7 @@
 ---
 title: "Waldo Bustamante"
 description: "Waldo Bustamante, Pontificia Universidad Católica de Chile, Chile. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 86 by citations). 98 publications, h-index 22, 1,586 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/waldo-bustamante-a5004129/"
 layout: "researcher"
 lead: "Pontificia Universidad Católica de Chile, Chile"
@@ -43,7 +43,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2025" data-c="7" data-pw="Biomass Burial"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.3390/su17020529">Timber Biogenic Carbon Stock in the Urban Environment: Santiago City as a Second Forest</a><small>with <a href="/cdr-researcher-census/researchers/felipe-victorero-a5064041/">Felipe Victorero</a></small></td><td class="pw">Biomass Burial</td><td class="num">7</td></tr>
+<tr data-y="2025" data-c="7" data-pw="Biomass Burial"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.3390/su17020529">Timber Biogenic Carbon Stock in the Urban Environment: Santiago City as a Second Forest</a><small>Sustainability · with <a href="/cdr-researcher-census/researchers/felipe-victorero-a5064041/">Felipe Victorero</a></small></td><td class="pw">Biomass Burial</td><td class="num">7</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

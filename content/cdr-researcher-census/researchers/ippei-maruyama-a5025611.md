@@ -1,7 +1,7 @@
 ---
 title: "Ippei Maruyama"
 description: "Ippei Maruyama, The University of Tokyo, Japan. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 57 by activity, 207 by citations). 379 publications, h-index 44, 7,009 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/ippei-maruyama-a5025611/"
 layout: "researcher"
 lead: "The University of Tokyo, Japan"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>Mineralization</option><option>DAC</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="5" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.cemconres.2025.108129">Evaluation of atmospheric CO₂ sequestration by 50-year-old concrete structures based on 14C and 13C measurements</a><small>with Abudushalamu Aili, Haruka Takahashi, Hidekazu Yoshida, Masayo Minami and 1 more</small></td><td class="pw">Mineralization</td><td class="num">5</td></tr>
+<tr data-y="2026" data-c="5" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.cemconres.2025.108129">Evaluation of atmospheric CO₂ sequestration by 50-year-old concrete structures based on 14C and 13C measurements</a><small>Cement and Concrete Research · with Abudushalamu Aili, Haruka Takahashi, Hidekazu Yoshida, Masayo Minami and 1 more</small></td><td class="pw">Mineralization</td><td class="num">5</td></tr>
 <tr data-y="2023" data-c="33" data-pw="DAC; Mineralization"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.3151/jact.21.166">Wet-carbonation-based Mineral Extraction and CO<sub>2</sub> Sequestration Using Concrete Waste Fines at a Low Temperature</a><small>Journal of Advanced Concrete Technology · with Ngoc Kien Bui, Hikotsugu Hyodo, Hiroshi HIRAO, Manabu Kanematsu and 4 more</small></td><td class="pw">DAC; Mineralization</td><td class="num">33</td></tr>
 <tr data-y="2023" data-c="12" data-pw="Mineralization"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.3151/jact.21.934">Verification Method of Direct Air Capture by Cementitious Material Using Carbon Isotopes</a><small>Journal of Advanced Concrete Technology · with Zhenzhen Wang, Abudushalamu Aili, Masayo Minami</small></td><td class="pw">Mineralization</td><td class="num">12</td></tr>
 </tbody></table>

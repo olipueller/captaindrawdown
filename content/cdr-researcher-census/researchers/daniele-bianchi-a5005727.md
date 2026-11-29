@@ -1,7 +1,7 @@
 ---
 title: "Daniele Bianchi"
 description: "Daniele Bianchi, University of California, Los Angeles, United States. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 90 by activity, 243 by citations). 159 publications, h-index 42, 6,800 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/daniele-bianchi-a5005727/"
 layout: "researcher"
 lead: "University of California, Los Angeles, United States"
@@ -50,7 +50,7 @@ robots: "index, follow"
 <tr data-y="2026" data-c="12" data-pw="Ocean CDR"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1177/29768659261420631">The case for ocean iron fertilization field trials</a><small>Dialogues on climate change. · with <a href="/cdr-researcher-census/researchers/benjamin-s-twining-a5088517/">Benjamin S. Twining</a>, <a href="/cdr-researcher-census/researchers/david-a-siegel-a5015835/">David A. Siegel</a>, Ken O. Buesseler, Angelicque White and 22 more</small></td><td class="pw">Ocean CDR</td><td class="num">12</td></tr>
 <tr data-y="2026" data-c="4" data-pw="Ocean CDR"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.3389/fclim.2025.1665329">Ocean alkalinity enhancement in an estuary</a><small>Frontiers in Climate · with <a href="/cdr-researcher-census/researchers/matthew-c-long-a5055580/">Matthew C. Long</a>, Minna Ho, M. Jeroen Molemaker, Pierre Damien and 1 more</small></td><td class="pw">Ocean CDR</td><td class="num">4</td></tr>
 <tr data-y="2024" data-c="30" data-pw="Ocean CDR"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.3389/fclim.2024.1430957">Next steps for assessing ocean iron fertilization for marine carbon dioxide removal</a><small>Frontiers in Climate · with <a href="/cdr-researcher-census/researchers/benjamin-s-twining-a5088517/">Benjamin S. Twining</a>, <a href="/cdr-researcher-census/researchers/david-a-siegel-a5015835/">David A. Siegel</a>, Ken O. Buesseler, Angelicque White and 18 more</small></td><td class="pw">Ocean CDR</td><td class="num">30</td></tr>
-<tr data-y="2023" data-c="5" data-pw="Ocean CDR"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1575/1912/67120">Paths forward for exploring ocean iron fertilization</a><small>with <a href="/cdr-researcher-census/researchers/benjamin-s-twining-a5088517/">Benjamin S. Twining</a>, <a href="/cdr-researcher-census/researchers/david-a-siegel-a5015835/">David A. Siegel</a>, Angelicaue White, Buessele Buesseler and 15 more</small></td><td class="pw">Ocean CDR</td><td class="num">5</td></tr>
+<tr data-y="2023" data-c="5" data-pw="Ocean CDR"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1575/1912/67120">Paths forward for exploring ocean iron fertilization</a><small>Woods Hole Open Access Server (WHOAS) · with <a href="/cdr-researcher-census/researchers/benjamin-s-twining-a5088517/">Benjamin S. Twining</a>, <a href="/cdr-researcher-census/researchers/david-a-siegel-a5015835/">David A. Siegel</a>, Angelicaue White, Buessele Buesseler and 15 more</small></td><td class="pw">Ocean CDR</td><td class="num">5</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

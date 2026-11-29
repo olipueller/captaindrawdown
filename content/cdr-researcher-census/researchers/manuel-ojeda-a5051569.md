@@ -1,7 +1,7 @@
 ---
 title: "Manuel Ojeda"
 description: "Manuel Ojeda, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12.1): DAC (Europe rank 327 by activity, 45 by citations). 112 publications, h-index 48, 8,688 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/manuel-ojeda-a5051569/"
 layout: "researcher"
 lead: "Heriot-Watt University, United Kingdom"
@@ -47,7 +47,7 @@ robots: "index, follow"
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2023</option><option>2022</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2023" data-c="274" data-pw="DAC"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/j.oneear.2023.06.004">The cost of direct air capture and storage can be reduced via strategic deployment but is unlikely to fall below stated cost targets</a><small>One Earth · with <a href="/cdr-researcher-census/researchers/john-f-young-a5108406/">John F. Young</a>, <a href="/cdr-researcher-census/researchers/charithea-charalambous-a5040855/">Charithea Charalambous</a>, <a href="/cdr-researcher-census/researchers/john-m-andresen-a5054622/">John M. Andrésen</a>, <a href="/cdr-researcher-census/researchers/noah-mcqueen-a5036880/">Noah McQueen</a> and 7 more</small></td><td class="pw">DAC</td><td class="num">274</td></tr>
-<tr data-y="2022" data-c="1" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.2139/ssrn.4277708">Driving down the cost of direct air capture with intelligent policy design and technology deployment</a><small>SSRN Electronic Journal (repository) · with <a href="/cdr-researcher-census/researchers/john-f-young-a5108406/">John F. Young</a>, <a href="/cdr-researcher-census/researchers/charithea-charalambous-a5040855/">Charithea Charalambous</a>, <a href="/cdr-researcher-census/researchers/noah-mcqueen-a5036880/">Noah McQueen</a>, <a href="/cdr-researcher-census/researchers/olivia-hawrot-a5085624/">Olivia Hawrot</a> and 7 more</small></td><td class="pw">DAC</td><td class="num">1</td></tr>
+<tr data-y="2022" data-c="1" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.2139/ssrn.4277708">Driving down the cost of direct air capture with intelligent policy design and technology deployment</a><small>SSRN (repository) · with <a href="/cdr-researcher-census/researchers/john-f-young-a5108406/">John F. Young</a>, <a href="/cdr-researcher-census/researchers/charithea-charalambous-a5040855/">Charithea Charalambous</a>, <a href="/cdr-researcher-census/researchers/noah-mcqueen-a5036880/">Noah McQueen</a>, <a href="/cdr-researcher-census/researchers/olivia-hawrot-a5085624/">Olivia Hawrot</a> and 7 more</small></td><td class="pw">DAC</td><td class="num">1</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

@@ -41,7 +41,7 @@ hideMeta: true
 </details>
 
 <details class="cd-sec" open>
-<summary><h2 id="papers">Most cited works <span class="cd-n">of 1,181</span></h2></summary>
+<summary><h2 id="papers">Most cited works <span class="cd-n">of 1,154</span></h2></summary>
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1038/s41586-019-1681-6" rel="noopener">The technological and economic prospects for CO2 utilization and removal</a></span><span class="v"><b>2,751</b> citations</span><span class="m">Cameron Hepburn … Charlotte K. Williams (9 authors) · 2019 · Nature</span></li>
@@ -51,7 +51,7 @@ hideMeta: true
 <li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1088/1748-9326/aabf9b" rel="noopener">Negative emissions—Part 1: Research landscape and synthesis</a></span><span class="v"><b>1,066</b> citations</span><span class="m">Jan C. Minx … Maria del Mar Zamora Dominguez (19 authors) · 2018 · Environmental Research Letters</span></li>
 </ol>
 
-<p class="cd-more"><a href="/papers/?pathway=cdr-in-general">Search all 1,181 works →</a> · <a href="/papers/start-here/#cdr-in-general">Ten works to start with →</a></p>
+<p class="cd-more"><a href="/papers/?pathway=cdr-in-general">Search all 1,154 works →</a> · <a href="/papers/start-here/#cdr-in-general">Ten works to start with →</a></p>
 
 </details>
 

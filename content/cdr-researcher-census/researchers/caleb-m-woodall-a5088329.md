@@ -1,7 +1,7 @@
 ---
 title: "Caleb M. Woodall"
 description: "Caleb M. Woodall. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 77 by citations). 15 publications, h-index 9, 596 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/caleb-m-woodall-a5088329/"
 layout: "researcher"
 lead: ""

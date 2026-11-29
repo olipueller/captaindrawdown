@@ -1,7 +1,7 @@
 ---
 title: "Pranjali Priyadarshini"
 description: "Pranjali Priyadarshini, Nanyang Technological University, Singapore. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 379 by activity, 37 by citations). 15 publications, h-index 14, 1,121 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/pranjali-priyadarshini-a5047724/"
 layout: "researcher"
 lead: "Nanyang Technological University, Singapore"

@@ -1,7 +1,7 @@
 ---
 title: "Alena Borisovna Kharissova"
-description: "Alena Borisovna Kharissova, Universidad Autónoma de Nuevo León, Mexico. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 29 by citations). 8 publications, h-index 3, 170 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+description: "Alena Borisovna Kharissova, Universidad Autónoma de Nuevo León, Mexico. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 29 by citations). 8 publications, h-index 3 (OpenAlex, all fields)."
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/alena-borisovna-kharissova-a5019205/"
 layout: "researcher"
 lead: "Universidad Autónoma de Nuevo León, Mexico"
@@ -25,7 +25,7 @@ robots: "index, follow"
 }
 </script>
 
-<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>1</b> counted work since 2021</a></li><li><span><b>170</b> citations</span></li><li><span><b>3</b> h-index</span></li><li><span><b>8</b> publications</span></li></ul>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>1</b> counted work since 2021</a></li><li><span><b>3</b> h-index</span></li><li><span><b>8</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://openalex.org/A5019205285">OpenAlex</a>.</p>
 
 <table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/mineralization/">Mineralization</a></th><td class="num none">–</td><td class="num"><a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">29</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>

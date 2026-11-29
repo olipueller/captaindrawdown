@@ -1,7 +1,7 @@
 ---
 title: "Carter M. Powis"
 description: "Carter M. Powis, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 293 by activity, 82 by citations). 12 publications, h-index 7, 2,304 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/carter-m-powis-a5038337/"
 layout: "researcher"
 lead: "University of Oxford, United Kingdom"
@@ -27,7 +27,7 @@ robots: "index, follow"
 }
 </script>
 
-<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>3</b> counted works since 2021</a></li><li><span><b>2,304</b> citations</span></li><li><span><b>7</b> h-index</span></li><li><span><b>12</b> publications</span></li></ul>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>2</b> counted works since 2021</a></li><li><span><b>2,304</b> citations</span></li><li><span><b>7</b> h-index</span></li><li><span><b>12</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-2391-824X">ORCID</a> · <a href="https://openalex.org/A5038337213">OpenAlex</a>.</p>
 
 <table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/cross-cutting-cdr/">CDR in general</a> <small>main pathway</small></th><td class="num off" title="beyond the end of the list">293</td><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">82</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
@@ -37,7 +37,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant works since 2021, by pathway: CDR in general 3.
+2 CDR-relevant works since 2021, by pathway: CDR in general 2.
 
 <details class="cd-more"><summary>How this list is counted</summary>
 <p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
@@ -47,7 +47,6 @@ robots: "index, follow"
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2024</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2024" data-c="161" data-pw="CDR in general"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1038/s41558-024-01984-6">The carbon dioxide removal gap</a><small>Nature Climate Change · with <a href="/cdr-researcher-census/researchers/william-f-lamb-a5002742/">William F. Lamb</a>, <a href="/cdr-researcher-census/researchers/giacomo-grassi-a5015410/">Giacomo Grassi</a>, <a href="/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/">Gregory F. Nemet</a>, <a href="/cdr-researcher-census/researchers/harry-smith-a5074711/">Harry Smith</a> and 10 more</small></td><td class="pw">CDR in general</td><td class="num">161</td></tr>
-<tr data-y="2024" data-c="13" data-pw="CDR in general"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1038/s41558-024-01993-5">Current national proposals are off track to meet carbon dioxide removal needs</a><small>Nature Climate Change · with <a href="/cdr-researcher-census/researchers/william-f-lamb-a5002742/">William F. Lamb</a>, <a href="/cdr-researcher-census/researchers/giacomo-grassi-a5015410/">Giacomo Grassi</a>, <a href="/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/">Gregory F. Nemet</a>, <a href="/cdr-researcher-census/researchers/harry-smith-a5074711/">Harry Smith</a> and 10 more</small></td><td class="pw">CDR in general</td><td class="num">13</td></tr>
 <tr data-y="2023" data-c="78" data-pw="CDR in general"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1088/1748-9326/acb450">Quantifying global carbon dioxide removal deployment</a><small>Environmental Research Letters · with <a href="/cdr-researcher-census/researchers/jan-c-minx-a5060648/">Jan C. Minx</a>, <a href="/cdr-researcher-census/researchers/stephen-m-smith-a5066553/">Stephen M. Smith</a>, <a href="/cdr-researcher-census/researchers/thomas-gasser-a5062044/">Thomas Gasser</a></small></td><td class="pw">CDR in general</td><td class="num">78</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

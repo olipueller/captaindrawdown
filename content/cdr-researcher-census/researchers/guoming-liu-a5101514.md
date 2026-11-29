@@ -1,7 +1,7 @@
 ---
 title: "Guoming Liu"
 description: "Guoming Liu, Shandong University of Science and Technology, China. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 232 by activity, 36 by citations). 128 publications, h-index 26, 2,203 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/guoming-liu-a5101514/"
 layout: "researcher"
 lead: "Shandong University of Science and Technology, China"

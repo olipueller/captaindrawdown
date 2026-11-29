@@ -1,7 +1,7 @@
 ---
 title: "Bingyao Ge"
-description: "Bingyao Ge, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 147 by activity, 34 by citations). 10 publications, h-index 9, 709 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+description: "Bingyao Ge, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 147 by activity, 34 by citations). 10 publications, h-index 9 (OpenAlex, all fields)."
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/bingyao-ge-a5024012/"
 layout: "researcher"
 lead: "Shanghai Jiao Tong University, China"
@@ -27,7 +27,7 @@ robots: "index, follow"
 }
 </script>
 
-<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>8</b> counted works since 2021</a></li><li><span><b>709</b> citations</span></li><li><span><b>9</b> h-index</span></li><li><span><b>10</b> publications</span></li></ul>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>8</b> counted works since 2021</a></li><li><span><b>9</b> h-index</span></li><li><span><b>10</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-8630-830X">ORCID</a> · <a href="https://openalex.org/A5024012454">OpenAlex</a>.</p>
 
 <table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/dac/">DAC</a> <small>main pathway</small></th><td class="num off" title="beyond the end of the list">147</td><td class="num"><a href="/data/researchers/dac/#most-cited-worldwide-top-100">34</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>

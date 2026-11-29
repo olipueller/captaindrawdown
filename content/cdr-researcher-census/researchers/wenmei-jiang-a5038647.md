@@ -1,7 +1,7 @@
 ---
 title: "Wenmei Jiang"
 description: "Wenmei Jiang, Chinese Academy of Sciences, China. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 74 by citations). 19 publications, h-index 8, 442 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/wenmei-jiang-a5038647/"
 layout: "researcher"
 lead: "Chinese Academy of Sciences, China"

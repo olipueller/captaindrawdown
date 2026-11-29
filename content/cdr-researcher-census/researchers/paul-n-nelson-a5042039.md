@@ -1,7 +1,7 @@
 ---
 title: "Paul N. Nelson"
 description: "Paul N. Nelson, James Cook University, Australia. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 417 by activity, 47 by citations). 195 publications, h-index 42, 8,193 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/paul-n-nelson-a5042039/"
 layout: "researcher"
 lead: "James Cook University, Australia"
@@ -27,7 +27,7 @@ robots: "index, follow"
 }
 </script>
 
-<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>3</b> counted works since 2021</a></li><li><span><b>8,193</b> citations</span></li><li><span><b>42</b> h-index</span></li><li><span><b>195</b> publications</span></li></ul>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>5</b> counted works since 2021</a></li><li><span><b>8,193</b> citations</span></li><li><span><b>42</b> h-index</span></li><li><span><b>195</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-0615-6407">ORCID</a> · <a href="https://openalex.org/A5042039532">OpenAlex</a>.</p>
 
 <table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/enhanced-weathering/">Enhanced Weathering</a> <small>main pathway</small></th><td class="num off" title="beyond the end of the list">417</td><td class="num"><a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">47</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
@@ -37,15 +37,17 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant works since 2021, by pathway: Enhanced Weathering 3.
+5 CDR-relevant works since 2021, by pathway: Enhanced Weathering 5.
 
 <details class="cd-more"><summary>How this list is counted</summary>
 <p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
 </details>
 
 <div class="cd-pp" data-first="10">
-<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2024</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2025</option><option>2024</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2025" data-c="1" data-pw="Enhanced Weathering"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1007/s42832-025-0322-2">Comment on ‘CO2 removal with enhanced wollastonite weathering in acidic and calcareous soils’</a><small>Soil Ecology Letters · with Hannah Green, F Holden</small></td><td class="pw">Enhanced Weathering</td><td class="num">1</td></tr>
+<tr data-y="2025" data-c="0" data-pw="Enhanced Weathering"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.jclepro.2025.147000">Comment on ‘Investigating CO2 sequestration via enhanced rock weathering: Effects of temperature and citric acid on dolomite and basalt’</a><small>Journal of Cleaner Production · with Hannah Green</small></td><td class="pw">Enhanced Weathering</td><td class="num">0</td></tr>
 <tr data-y="2024" data-c="63" data-pw="Enhanced Weathering"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.scitotenv.2024.176568">In-field carbon dioxide removal via weathering of crushed basalt applied to acidic tropical agricultural soil</a><small>The Science of The Total Environment · with <a href="/cdr-researcher-census/researchers/david-j-beerling-a5073877/">David J. Beerling</a>, <a href="/cdr-researcher-census/researchers/kalu-davies-a5004833/">Kalu Davies</a>, <a href="/cdr-researcher-census/researchers/michael-i-bird-a5061584/">Michael I. Bird</a>, F Holden and 2 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">63</td></tr>
 <tr data-y="2024" data-c="13" data-pw="Enhanced Weathering"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.apgeochem.2024.105940">Carbon dioxide removal via weathering of sugarcane mill ash under different soil conditions</a><small>Applied Geochemistry · with Hannah Green, P.L. Larsen, Peter H. Larsen, Yang Liu</small></td><td class="pw">Enhanced Weathering</td><td class="num">13</td></tr>
 <tr data-y="2021" data-c="219" data-pw="Enhanced Weathering"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.apgeochem.2021.105023">Effects of mineralogy, chemistry and physical properties of basalts on carbon capture potential and plant-nutrient element release via enhanced weathering</a><small>Applied Geochemistry · with <a href="/cdr-researcher-census/researchers/amy-l-lewis-a5050000/">Amy L. Lewis</a>, <a href="/cdr-researcher-census/researchers/binoy-sarkar-a5083577/">Binoy Sarkar</a>, <a href="/cdr-researcher-census/researchers/evan-h-delucia-a5044416/">Evan H. DeLucia</a>, <a href="/cdr-researcher-census/researchers/i-b-kantola-a5084112/">I. B. Kantola</a> and 11 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">219</td></tr>

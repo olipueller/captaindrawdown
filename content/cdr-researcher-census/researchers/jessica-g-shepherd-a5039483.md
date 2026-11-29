@@ -1,7 +1,7 @@
 ---
 title: "Jessica G. Shepherd"
 description: "Jessica G. Shepherd, University of Edinburgh, United Kingdom. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 16 by citations; Europe rank 5 by citations). 13 publications, h-index 11, 2,364 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/jessica-g-shepherd-a5039483/"
 layout: "researcher"
 lead: "University of Edinburgh, United Kingdom"
@@ -43,7 +43,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2021" data-c="1326" data-pw="Biochar"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1111/gcbb.12885">How biochar works, and when it doesn't: A review of mechanisms controlling soil and plant responses to biochar</a><small>with <a href="/cdr-researcher-census/researchers/alice-budai-a5036047/">Alice Budai</a>, <a href="/cdr-researcher-census/researchers/annette-cowie-a5018651/">Annette Cowie</a>, <a href="/cdr-researcher-census/researchers/ellen-r-graber-a5008172/">Ellen R. Gräber</a>, <a href="/cdr-researcher-census/researchers/james-anthony-ippolito-a5048558/">James Anthony Ippolito</a> and 12 more</small></td><td class="pw">Biochar</td><td class="num">1,326</td></tr>
+<tr data-y="2021" data-c="1326" data-pw="Biochar"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1111/gcbb.12885">How biochar works, and when it doesn't: A review of mechanisms controlling soil and plant responses to biochar</a><small>GCB Bioenergy · with <a href="/cdr-researcher-census/researchers/alice-budai-a5036047/">Alice Budai</a>, <a href="/cdr-researcher-census/researchers/annette-cowie-a5018651/">Annette Cowie</a>, <a href="/cdr-researcher-census/researchers/ellen-r-graber-a5008172/">Ellen R. Gräber</a>, <a href="/cdr-researcher-census/researchers/james-anthony-ippolito-a5048558/">James Anthony Ippolito</a> and 12 more</small></td><td class="pw">Biochar</td><td class="num">1,326</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

@@ -1,7 +1,7 @@
 ---
 title: "Matthias Poralla"
-description: "Matthias Poralla, Perspectives Climate Research gGmbH. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 179 by activity, 78 by citations). 17 publications, h-index 5, 253 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+description: "Matthias Poralla, Perspectives Climate Research gGmbH. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 179 by activity, 78 by citations). 17 publications, h-index 5 (OpenAlex, all fields)."
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/matthias-poralla-a5077202/"
 layout: "researcher"
 lead: "Perspectives Climate Research gGmbH"
@@ -27,7 +27,7 @@ robots: "index, follow"
 }
 </script>
 
-<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>6</b> counted works since 2021</a></li><li><span><b>253</b> citations</span></li><li><span><b>5</b> h-index</span></li><li><span><b>17</b> publications</span></li></ul>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>6</b> counted works since 2021</a></li><li><span><b>5</b> h-index</span></li><li><span><b>17</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0001-9760-6372">ORCID</a> · <a href="https://openalex.org/A5077202313">OpenAlex</a>.</p>
 
 <table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/cross-cutting-cdr/">CDR in general</a> <small>main pathway</small></th><td class="num off" title="beyond the end of the list">179</td><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">78</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
@@ -51,7 +51,7 @@ robots: "index, follow"
 <tr data-y="2023" data-c="76" data-pw="CDR in general"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1371/journal.pclm.0000118">International carbon markets for carbon dioxide removal</a><small>PLOS Climate · with <a href="/cdr-researcher-census/researchers/axel-michaelowa-a5033882/">Axel Michaelowa</a>, <a href="/cdr-researcher-census/researchers/malte-winkler-a5036188/">Malte Winkler</a>, <a href="/cdr-researcher-census/researchers/matthias-honegger-a5079084/">Matthias Honegger</a>, Sandra Dalfiume and 1 more</small></td><td class="pw">CDR in general</td><td class="num">76</td></tr>
 <tr data-y="2022" data-c="55" data-pw="CDR in general"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.3389/fclim.2022.884163">The ABC of Governance Principles for Carbon Dioxide Removal Policy</a><small>Frontiers in Climate · with <a href="/cdr-researcher-census/researchers/matthias-honegger-a5079084/">Matthias Honegger</a>, <a href="/cdr-researcher-census/researchers/axel-michaelowa-a5033882/">Axel Michaelowa</a>, Antonia Holland-Cunz, Benno Pokorny and 3 more</small></td><td class="pw">CDR in general</td><td class="num">55</td></tr>
 <tr data-y="2021" data-c="124" data-pw="CDR in general"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.3389/fclim.2021.672996">Who Is Paying for Carbon Dioxide Removal? Designing Policy Instruments for Mobilizing Negative Emissions Technologies</a><small>Frontiers in Climate · with <a href="/cdr-researcher-census/researchers/matthias-honegger-a5079084/">Matthias Honegger</a>, <a href="/cdr-researcher-census/researchers/axel-michaelowa-a5033882/">Axel Michaelowa</a>, Hanna-Mari Ahonen</small></td><td class="pw">CDR in general</td><td class="num">124</td></tr>
-<tr data-y="2021" data-c="10" data-pw="CDR in general"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.5167/uzh-208161">Sewage treatment for the skies: mobilising carbon dioxide removal through public policies and private financing</a><small>Zurich Open Repository and Archive (repository) · with <a href="/cdr-researcher-census/researchers/axel-michaelowa-a5033882/">Axel Michaelowa</a>, Hanna-Mari Ahonen, <a href="/cdr-researcher-census/researchers/matthias-honegger-a5079084/">Matthias Honegger</a>, Anne‐Kathrin Weber</small></td><td class="pw">CDR in general</td><td class="num">10</td></tr>
+<tr data-y="2021" data-c="10" data-pw="CDR in general"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.5167/uzh-208161">Sewage treatment for the skies: mobilising carbon dioxide removal through public policies and private financing</a><small>Utrecht University Repository (repository) · with <a href="/cdr-researcher-census/researchers/axel-michaelowa-a5033882/">Axel Michaelowa</a>, Hanna-Mari Ahonen, <a href="/cdr-researcher-census/researchers/matthias-honegger-a5079084/">Matthias Honegger</a>, Anne‐Kathrin Weber</small></td><td class="pw">CDR in general</td><td class="num">10</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

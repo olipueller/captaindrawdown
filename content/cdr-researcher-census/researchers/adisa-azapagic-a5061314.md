@@ -1,7 +1,7 @@
 ---
 title: "Adisa Azapagic"
 description: "Adisa Azapagic, University of Manchester, United Kingdom. CDR Researcher Census top lists (2026-12.1): Biomass Burial (Europe rank 26 by citations). 450 publications, h-index 86, 27,470 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/adisa-azapagic-a5061314/"
 layout: "researcher"
 lead: "University of Manchester, United Kingdom"

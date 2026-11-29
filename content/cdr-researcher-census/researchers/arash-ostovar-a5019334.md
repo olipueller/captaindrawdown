@@ -1,7 +1,7 @@
 ---
 title: "Arash Ostovar"
 description: "Arash Ostovar, Malek Ashtar University of Technology, Iran. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 94 by citations). 9 publications, h-index 4, 384 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/arash-ostovar-a5019334/"
 layout: "researcher"
 lead: "Malek Ashtar University of Technology, Iran"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2022" data-c="355" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.eti.2022.102991">A review on progress made in direct air capture of CO &lt;mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="inline" id="d1e1035" altimg="si1.svg"&gt; 2</a><small>Environmental Technology &amp; Innovation · with <a href="/cdr-researcher-census/researchers/ahmed-sodiq-a5005608/">Ahmed Sodiq</a>, <a href="/cdr-researcher-census/researchers/brahim-aissa-a5078722/">Brahim Aïssa</a>, <a href="/cdr-researcher-census/researchers/muftah-h-elnaas-a5011669/">Muftah H. El‐Naas</a>, <a href="/cdr-researcher-census/researchers/nashaat-n-nassar-a5009532/">Nashaat N. Nassar</a> and 2 more</small></td><td class="pw">DAC</td><td class="num">355</td></tr>
+<tr data-y="2022" data-c="355" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.eti.2022.102991">A review on progress made in direct air capture of CO 2</a><small>Environmental Technology &amp; Innovation · with <a href="/cdr-researcher-census/researchers/ahmed-sodiq-a5005608/">Ahmed Sodiq</a>, <a href="/cdr-researcher-census/researchers/brahim-aissa-a5078722/">Brahim Aïssa</a>, <a href="/cdr-researcher-census/researchers/muftah-h-elnaas-a5011669/">Muftah H. El‐Naas</a>, <a href="/cdr-researcher-census/researchers/nashaat-n-nassar-a5009532/">Nashaat N. Nassar</a> and 2 more</small></td><td class="pw">DAC</td><td class="num">355</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

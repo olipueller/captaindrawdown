@@ -1,7 +1,7 @@
 ---
 title: "Anton Kasprzhitskii"
 description: "Anton Kasprzhitskii, Novosibirsk State University, Russia. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 57 by activity, 1422 by citations). 105 publications, h-index 24, 2,007 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/anton-kasprzhitskii-a5079296/"
 layout: "researcher"
 lead: "Novosibirsk State University, Russia"
@@ -47,7 +47,7 @@ robots: "index, follow"
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>Mineralization</option><option>Enhanced Weathering</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2026" data-c="0" data-pw="Enhanced Weathering; Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.seppur.2026.137267">Enhanced mineral weathering as a carbon sequestration tool in the mining sector: Current and future field trials and experiments</a><small>Separation and Purification Technology · with <a href="/cdr-researcher-census/researchers/georgy-lazorenko-a5051810/">Georgy Lazorenko</a>, Alexander Kruglikov</small></td><td class="pw">Enhanced Weathering; Mineralization</td><td class="num">0</td></tr>
-<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ijggc.2026.104740">Carbon dioxide fixation within chrysotile mining residues from the Ak-Dovurak asbestos mine, Tuva Republic (Southern Siberia): Retrospective and prospective assessment</a><small>with Stepan Denisov, Dmitry Goryajnov, Matvey Trutnev, Sergey Tsvetkov and 3 more</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ijggc.2026.104740">Carbon dioxide fixation within chrysotile mining residues from the Ak-Dovurak asbestos mine, Tuva Republic (Southern Siberia): Retrospective and prospective assessment</a><small>International journal of greenhouse gas control · with Stepan Denisov, Dmitry Goryajnov, Matvey Trutnev, Sergey Tsvetkov and 3 more</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

@@ -1,7 +1,7 @@
 ---
 title: "Fabian Mayer"
 description: "Fabian Mayer, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12.1): Mineralization (Europe rank 40 by citations). 11 publications, h-index 5, 166 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/fabian-mayer-a5007814/"
 layout: "researcher"
 lead: "ETH Zurich, Switzerland"
@@ -43,7 +43,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2022" data-c="83" data-pw="Mineralization"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.jclepro.2022.131750">A climate-optimal supply chain for CO2 capture, utilization, and storage by mineralization</a><small>with <a href="/cdr-researcher-census/researchers/andre-bardow-a5054788/">André Bardow</a>, <a href="/cdr-researcher-census/researchers/hesam-ostovari-a5078071/">Hesam Ostovari</a>, <a href="/cdr-researcher-census/researchers/leonard-jan-muller-a5007621/">Leonard Jan Müller</a></small></td><td class="pw">Mineralization</td><td class="num">83</td></tr>
+<tr data-y="2022" data-c="83" data-pw="Mineralization"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.jclepro.2022.131750">A climate-optimal supply chain for CO2 capture, utilization, and storage by mineralization</a><small>Journal of Cleaner Production · with <a href="/cdr-researcher-census/researchers/andre-bardow-a5054788/">André Bardow</a>, <a href="/cdr-researcher-census/researchers/hesam-ostovari-a5078071/">Hesam Ostovari</a>, <a href="/cdr-researcher-census/researchers/leonard-jan-muller-a5007621/">Leonard Jan Müller</a></small></td><td class="pw">Mineralization</td><td class="num">83</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

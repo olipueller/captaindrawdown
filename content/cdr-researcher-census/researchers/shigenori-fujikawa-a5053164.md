@@ -1,7 +1,7 @@
 ---
 title: "Shigenori Fujikawa"
 description: "Shigenori Fujikawa, Kyushu University, Japan. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 42 by activity, 194 by citations). 251 publications, h-index 32, 3,905 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/shigenori-fujikawa-a5053164/"
 layout: "researcher"
 lead: "Kyushu University, Japan"
@@ -54,7 +54,7 @@ robots: "index, follow"
 <tr data-y="2024" data-c="0" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.5360/membrane.49.201">Membrane–based Direct Air Capture for Ubiquitous CO<sub>2</sub> capture</a><small>MEMBRANE</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
 <tr data-y="2024" data-c="0" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1295/kobunshi.73.10_511">Membrane Separations for Direct Air Capture</a><small>Kobunshi</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
 <tr data-y="2022" data-c="69" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1557/s43577-022-00313-6">Direct air capture by membranes</a><small>MRS Bulletin · with Roman Selyanchyn</small></td><td class="pw">DAC</td><td class="num">69</td></tr>
-<tr data-y="2022" data-c="3" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1246/cl.220296">Nanomembranes of Poly(dimethysiloxane) Reinforced with Carbon Nanotubes and Their Potential for CO2 Capture</a><small>with Miho Ariyoshi, Toyoki Kunitake</small></td><td class="pw">DAC</td><td class="num">3</td></tr>
+<tr data-y="2022" data-c="3" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1246/cl.220296">Nanomembranes of Poly(dimethysiloxane) Reinforced with Carbon Nanotubes and Their Potential for CO2 Capture</a><small>Chemistry Letters · with Miho Ariyoshi, Toyoki Kunitake</small></td><td class="pw">DAC</td><td class="num">3</td></tr>
 <tr data-y="2022" data-c="0" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.5360/membrane.47.310">Design of CO2 Separation Membranes with High Permeability</a><small>MEMBRANE · with Takeo Nakano</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
 <tr data-y="2021" data-c="45" data-pw="DAC"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1002/ghg.2099">Geological storage of CO<sub>2</sub>–N<sub>2</sub>–O<sub>2</sub> mixtures produced by membrane‐based direct air capture (DAC)</a><small>Greenhouse Gases Science and Technology · with Takeshi Tsuji, Masao Sorai, Masashige Shiga, Toyoki Kunitake</small></td><td class="pw">DAC</td><td class="num">45</td></tr>
 <tr data-y="2021" data-c="23" data-pw="DAC"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1021/acsami.1c19220">Robust, Hyper-Permeable Nanomembrane Composites of Poly(dimethylsiloxane) and Cellulose Nanofibers</a><small>ACS Applied Materials &amp; Interfaces · with Miho Ariyoshi, Toyoki Kunitake</small></td><td class="pw">DAC</td><td class="num">23</td></tr>

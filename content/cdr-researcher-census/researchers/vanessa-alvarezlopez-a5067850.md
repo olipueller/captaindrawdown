@@ -1,7 +1,7 @@
 ---
 title: "Vanessa Álvarez‐López"
 description: "Vanessa Álvarez‐López, University of A Coruña, Spain. CDR Researcher Census top lists (2026-12.1): Biochar (Europe rank 37 by activity, 246 by citations). 42 publications, h-index 12, 844 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/vanessa-alvarezlopez-a5067850/"
 layout: "researcher"
 lead: "University of A Coruña, Spain"
@@ -47,9 +47,9 @@ robots: "index, follow"
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2026" data-c="4" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.3390/pr14050849">Temperature-Driven Trade-Offs Between Carbon Stability and DTPA-Extractable Micronutrients in Vineyard-Pruning Biochars (NW Spain)</a><small>Processes · with Pedro A. Garzón‐Camacho, André Fischer Sbrissia, Antônio Paz González, Eliana Cárdenas-Aguiar</small></td><td class="pw">Biochar</td><td class="num">4</td></tr>
-<tr data-y="2026" data-c="0" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.3390/agriculture16232593">Pyrolysis Temperature-Driven Variations in Carbon Stabilization, Mineral Enrichment, and Pore Architecture of Vineyard Trimmings and Poultry Waste Biochars</a><small>with André Fischer Sbrissia, Antônio Paz González, Eliana Cárdenas-Aguiar, Pedro A. Garzón‐Camacho</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.3390/agriculture16232593">Pyrolysis Temperature-Driven Variations in Carbon Stabilization, Mineral Enrichment, and Pore Architecture of Vineyard Trimmings and Poultry Waste Biochars</a><small>Agriculture · with André Fischer Sbrissia, Antônio Paz González, Eliana Cárdenas-Aguiar, Pedro A. Garzón‐Camacho</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>
 <tr data-y="2025" data-c="0" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.30955/gnc2025.00062">Sustainable crop management through the use of biochar and manure based biofertilizers</a><small>Global NEST International Conference on Environmental Science &amp; Technology · with M. R. Mosquera‐Losada, Marcos Lado-Liñares, N. Ferreiro‐Domínguez, José Javier Santiago-Freijanes</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>
-<tr data-y="2023" data-c="47" data-pw="Biochar"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/j.spc.2023.02.019">Biochar production from late-harvest grass – Challenges and potential for farm-scale implementation</a><small>with Leopold Steinbeis, María Rosa Mosquera-Losada, Richard A. Orozco, Thomas Heinrich and 1 more</small></td><td class="pw">Biochar</td><td class="num">47</td></tr>
+<tr data-y="2023" data-c="47" data-pw="Biochar"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/j.spc.2023.02.019">Biochar production from late-harvest grass – Challenges and potential for farm-scale implementation</a><small>Sustainable Production and Consumption · with Leopold Steinbeis, María Rosa Mosquera-Losada, Richard A. Orozco, Thomas Heinrich and 1 more</small></td><td class="pw">Biochar</td><td class="num">47</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

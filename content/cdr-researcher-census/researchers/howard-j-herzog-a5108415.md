@@ -1,7 +1,7 @@
 ---
 title: "Howard J. Herzog"
 description: "Howard J. Herzog, Massachusetts Institute of Technology, United States. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 14 by citations). 268 publications, h-index 45, 15,952 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/howard-j-herzog-a5108415/"
 layout: "researcher"
 lead: "Massachusetts Institute of Technology, United States"
@@ -50,7 +50,7 @@ robots: "index, follow"
 <tr data-y="2023" data-c="40" data-pw="DAC"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/j.eneco.2023.107244">Deploying direct air capture at scale: How close to reality?</a><small>Energy Economics · with <a href="/cdr-researcher-census/researchers/angelo-gurgel-a5086031/">Angelo Gurgel</a>, <a href="/cdr-researcher-census/researchers/jennifer-morris-a5077783/">Jennifer Morris</a>, <a href="/cdr-researcher-census/researchers/sandrine-selosse-a5067314/">Sandrine Selosse</a>, Lucas Desport and 3 more</small></td><td class="pw">DAC</td><td class="num">40</td></tr>
 <tr data-y="2023" data-c="6" data-pw="DAC"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/j.compchemeng.2023.108472">Techno-economic analysis of a combined power plant CO2 capture and direct air capture concept for flexible power plant operation</a><small>Computers &amp; Chemical Engineering · with Moataz Sheha, Adam Goff, Dharik S. Mallapragada, Edward J. Graham and 4 more</small></td><td class="pw">DAC</td><td class="num">6</td></tr>
 <tr data-y="2023" data-c="0" data-pw="DAC"><td class="y">2023</td><td class="t"><a href="https://hal.science/hal-04298491">Exploring the conditions and implications of deploying direct air capture at scale</a><small>HAL (preprint) · with <a href="/cdr-researcher-census/researchers/angelo-gurgel-a5086031/">Angelo Gurgel</a>, <a href="/cdr-researcher-census/researchers/jennifer-morris-a5077783/">Jennifer Morris</a>, <a href="/cdr-researcher-census/researchers/sandrine-selosse-a5067314/">Sandrine Selosse</a>, Lucas Desport and 3 more</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
-<tr data-y="2022" data-c="32" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1039/9781839165245-00115">Direct Air Capture</a></td><td class="pw">DAC</td><td class="num">32</td></tr>
+<tr data-y="2022" data-c="32" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1039/9781839165245-00115">Direct Air Capture</a><small>Royal Society of Chemistry eBooks</small></td><td class="pw">DAC</td><td class="num">32</td></tr>
 <tr data-y="2021" data-c="429" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.gloenvcha.2021.102262">The economics of bioenergy with carbon capture and storage (BECCS) deployment in a 1.5 °C or 2 °C world</a><small>Global Environmental Change · with <a href="/cdr-researcher-census/researchers/mathilde-fajardy-a5027334/">Mathilde Fajardy</a>, <a href="/cdr-researcher-census/researchers/angelo-gurgel-a5086031/">Angelo Gurgel</a>, <a href="/cdr-researcher-census/researchers/jennifer-morris-a5077783/">Jennifer Morris</a>, <a href="/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/">Niall Mac Dowell</a> and 1 more</small></td><td class="pw">BECCS</td><td class="num">429</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

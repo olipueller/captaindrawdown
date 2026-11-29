@@ -1,7 +1,7 @@
 ---
 title: "Zhen Huang"
 description: "Zhen Huang, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 87 by activity, 258 by citations). 576 publications, h-index 60, 15,191 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/zhen-huang-a5100778/"
 layout: "researcher"
 lead: "Shanghai Jiao Tong University, China"

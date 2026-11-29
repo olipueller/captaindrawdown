@@ -1,7 +1,7 @@
 ---
 title: "Muir Freer"
 description: "Muir Freer, Tyndall Centre for Climate Change Research, United Kingdom. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 192 by activity, 25 by citations; Europe rank 111 by activity, 13 by citations). 11 publications, h-index 6, 470 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/muir-freer-a5002652/"
 layout: "researcher"
 lead: "Tyndall Centre for Climate Change Research, United Kingdom"
@@ -48,7 +48,7 @@ robots: "index, follow"
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2024" data-c="16" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.spc.2024.06.019">Co-deployment of bioenergy with carbon capture and storage in the UK: Growth or gridlock?</a><small>Sustainable Production and Consumption · with Abhilasha Fullonton, Daniel Clery, Sarah Mander, <a href="/cdr-researcher-census/researchers/clair-gough-a5052404/">Clair Gough</a></small></td><td class="pw">BECCS</td><td class="num">16</td></tr>
 <tr data-y="2022" data-c="21" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.3389/fclim.2022.826982">Putting Bioenergy With Carbon Capture and Storage in a Spatial Context: What Should Go Where?</a><small>Frontiers in Climate · with <a href="/cdr-researcher-census/researchers/andrew-welfle-a5045903/">Andrew Welfle</a>, <a href="/cdr-researcher-census/researchers/clair-gough-a5052404/">Clair Gough</a>, <a href="/cdr-researcher-census/researchers/amanda-lealangton-a5040421/">Amanda Lea‐Langton</a></small></td><td class="pw">BECCS</td><td class="num">21</td></tr>
-<tr data-y="2022" data-c="2" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://research.manchester.ac.uk/en/studentTheses/e1cbcb6c-5649-4899-91b5-04867c98a9d3">Carbon-Efficient Transportation via Spatially Explicit Modelling of Large-Scale Bioenergy with Carbon Capture and Storage Supply Chains</a><small>Research Explorer (The University of Manchester)</small></td><td class="pw">BECCS</td><td class="num">2</td></tr>
+<tr data-y="2022" data-c="2" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://research.manchester.ac.uk/en/studentTheses/e1cbcb6c-5649-4899-91b5-04867c98a9d3">Carbon-Efficient Transportation via Spatially Explicit Modelling of Large-Scale Bioenergy with Carbon Capture and Storage Supply Chains</a></td><td class="pw">BECCS</td><td class="num">2</td></tr>
 <tr data-y="2021" data-c="295" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.seta.2021.101406">Carbon optimal bioenergy with carbon capture and storage supply chain modelling: How far is too far?</a><small>Sustainable Energy Technologies and Assessments · with <a href="/cdr-researcher-census/researchers/andrew-welfle-a5045903/">Andrew Welfle</a>, <a href="/cdr-researcher-census/researchers/clair-gough-a5052404/">Clair Gough</a>, <a href="/cdr-researcher-census/researchers/amanda-lealangton-a5040421/">Amanda Lea‐Langton</a></small></td><td class="pw">BECCS</td><td class="num">295</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

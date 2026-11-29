@@ -1,7 +1,7 @@
 ---
 title: "John Doran"
 description: "John Doran, Letterkenny Institute of Technology, Ireland. CDR Researcher Census top lists (2026-12.1): Biochar (Europe rank 41 by citations). 32 publications, h-index 17, 2,704 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/john-doran-a5073985/"
 layout: "researcher"
 lead: "Letterkenny Institute of Technology, Ireland"

@@ -1,7 +1,7 @@
 ---
 title: "Veena Nagaraj"
 description: "Veena Nagaraj, CSIRO, Australia. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 33 by activity, 449 by citations). 13 publications, h-index 8, 366 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/veena-nagaraj-a5024487/"
 layout: "researcher"
 lead: "CSIRO, Australia"
@@ -46,9 +46,9 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>Mineralization</option><option>Ocean CDR</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="1" data-pw="Mineralization; Ocean CDR"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ccst.2026.100651">Thrombolites as a potential nature-based solution for carbon dioxide removal</a><small>with Anna H. Kaksonen, Daniel Gorman, David Renshaw, F. Hafna Ahmed and 10 more</small></td><td class="pw">Mineralization; Ocean CDR</td><td class="num">1</td></tr>
+<tr data-y="2026" data-c="1" data-pw="Mineralization; Ocean CDR"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ccst.2026.100651">Thrombolites as a potential nature-based solution for carbon dioxide removal</a><small>Carbon Capture Science &amp; Technology · with Anna H. Kaksonen, Daniel Gorman, David Renshaw, F. Hafna Ahmed and 10 more</small></td><td class="pw">Mineralization; Ocean CDR</td><td class="num">1</td></tr>
 <tr data-y="2025" data-c="12" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.biotechadv.2025.108644">Harnessing the biomolecular mechanisms of marine biomineralisation for carbon sequestration</a><small>Biotechnology Advances · with Sanjeev Sanyal, Colin Scott, Robert Speight, F. Hafna Ahmed</small></td><td class="pw">Mineralization</td><td class="num">12</td></tr>
-<tr data-y="2025" data-c="8" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.3389/fbioe.2025.1690042">Beyond carbonate biomineralization: why prokaryote-driven CO2 sequestration demands holistic evaluation</a><small>with David J. Midgley, Linda Stalker, Nai Tran‐Dinh, Richard Schinteie</small></td><td class="pw">Mineralization</td><td class="num">8</td></tr>
+<tr data-y="2025" data-c="8" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.3389/fbioe.2025.1690042">Beyond carbonate biomineralization: why prokaryote-driven CO2 sequestration demands holistic evaluation</a><small>Frontiers in Bioengineering and Biotechnology · with David J. Midgley, Linda Stalker, Nai Tran‐Dinh, Richard Schinteie</small></td><td class="pw">Mineralization</td><td class="num">8</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

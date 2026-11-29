@@ -1,7 +1,7 @@
 ---
 title: "Lorie Hamelin"
 description: "Lorie Hamelin, INSA Toulouse, France. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 26 by citations; Europe rank 12 by citations). 173 publications, h-index 33, 4,241 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/lorie-hamelin-a5085714/"
 layout: "researcher"
 lead: "INSA Toulouse, France"
@@ -49,7 +49,7 @@ robots: "index, follow"
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2024" data-c="16" data-pw="CDR in general"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1088/1748-9326/ad6d83">Responsible carbon dioxide removals and the EU’s 2040 climate target</a><small>Environmental Research Letters · with <a href="/cdr-researcher-census/researchers/kati-koponen-a5091330/">Kati Koponen</a>, <a href="/cdr-researcher-census/researchers/david-reiner-a5085217/">David Reiner</a>, A. J. Paul, Alice Evatt and 15 more</small></td><td class="pw">CDR in general</td><td class="num">16</td></tr>
 <tr data-y="2023" data-c="59" data-pw="CDR in general"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1088/1748-9326/acacb3">Sustainable scale-up of negative emissions technologies and practices: where to focus</a><small>Environmental Research Letters · with <a href="/cdr-researcher-census/researchers/selene-cobo-a5082806/">Selene Cobo</a>, <a href="/cdr-researcher-census/researchers/david-reiner-a5085217/">David Reiner</a>, <a href="/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/">Niall Mac Dowell</a>, <a href="/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/">Gonzalo Guillén‐Gosálbez</a> and 2 more</small></td><td class="pw">CDR in general</td><td class="num">59</td></tr>
-<tr data-y="2023" data-c="1" data-pw="Biochar"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.21203/rs.3.rs-3086337/v1">Modelling the long-term carbon storage potential from recalcitrant matter inputs in tropical arable croplands</a><small>preprint · with Christhel Andrade Díaz, Enrico Balugani, Ezequiel Zamora-Ledezma</small></td><td class="pw">Biochar</td><td class="num">1</td></tr>
+<tr data-y="2023" data-c="1" data-pw="Biochar"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.21203/rs.3.rs-3086337/v1">Modelling the long-term carbon storage potential from recalcitrant matter inputs in tropical arable croplands</a><small>Research Square (preprint) · with Christhel Andrade Díaz, Enrico Balugani, Ezequiel Zamora-Ledezma</small></td><td class="pw">Biochar</td><td class="num">1</td></tr>
 <tr data-y="2022" data-c="48" data-pw="Biomass Burial"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.scitotenv.2022.157331">From hemp grown on carbon-vulnerable lands to long-lasting bio-based products: Uncovering trade-offs between overall environmental impacts, sequestration in soil, and dynamic influences on global temperature</a><small>The Science of The Total Environment · with <a href="/cdr-researcher-census/researchers/zhou-shen-a5063784/">Zhou Shen</a>, <a href="/cdr-researcher-census/researchers/ligia-tiruta-barna-a5065775/">Ligia Tiruta-Barna</a></small></td><td class="pw">Biomass Burial</td><td class="num">48</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

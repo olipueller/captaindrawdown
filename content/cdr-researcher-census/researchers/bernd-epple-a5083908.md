@@ -1,7 +1,7 @@
 ---
 title: "Bernd Epple"
 description: "Bernd Epple, Technical University of Darmstadt, Germany. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 84 by activity, 1475 by citations). 342 publications, h-index 44, 6,944 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/bernd-epple-a5083908/"
 layout: "researcher"
 lead: "Technical University of Darmstadt, Germany"
@@ -46,9 +46,9 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2022</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="2" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ecmx.2026.101639">Chemical looping combustion for CO2 capture in waste-to-energy: A techno-economic analysis</a><small>with Alexander May, Falah Alobaid, Jochen Ströhle, Philipp Mohn and 2 more</small></td><td class="pw">BECCS</td><td class="num">2</td></tr>
-<tr data-y="2026" data-c="1" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.26083/tuda-7937">Post-combustion CO₂ capture in waste incineration plants</a><small>with Martin Greco-Coppi, Christian Tschiedel, Jochen Ströhle, Nils Roloff</small></td><td class="pw">BECCS</td><td class="num">1</td></tr>
-<tr data-y="2022" data-c="0" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://openalex.org/W6889699998">Negative CO₂ Emissions in the Lime Production Using an Indirectly Heated Carbonate Looping Process</a></td><td class="pw">BECCS</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="2" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ecmx.2026.101639">Chemical looping combustion for CO2 capture in waste-to-energy: A techno-economic analysis</a><small>Energy Conversion and Management X · with Alexander May, Falah Alobaid, Jochen Ströhle, Philipp Mohn and 2 more</small></td><td class="pw">BECCS</td><td class="num">2</td></tr>
+<tr data-y="2026" data-c="1" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.26083/tuda-7937">Post-combustion CO₂ capture in waste incineration plants</a><small>TUbilio (Technical University of Darmstadt) · with Martin Greco-Coppi, Christian Tschiedel, Jochen Ströhle, Nils Roloff</small></td><td class="pw">BECCS</td><td class="num">1</td></tr>
+<tr data-y="2022" data-c="0" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.26083/tuprints-00026539">Negative CO₂ Emissions in the Lime Production Using an Indirectly Heated Carbonate Looping Process</a><small>Technischen Universität Darmstadt</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

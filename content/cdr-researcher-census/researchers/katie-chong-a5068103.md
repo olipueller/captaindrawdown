@@ -1,7 +1,7 @@
 ---
 title: "Katie Chong"
 description: "Katie Chong, Aston University, United Kingdom. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 385 by activity, 10 by citations; Europe rank 212 by activity, 9 by citations). 93 publications, h-index 17, 1,317 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/katie-chong-a5068103/"
 layout: "researcher"
 lead: "Aston University, United Kingdom"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2024</option><option>2022</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2024" data-c="86" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.enconman.2024.118186">Reducing the environmental impact of international aviation through sustainable aviation fuel with integrated carbon capture and storage</a><small>with <a href="/cdr-researcher-census/researchers/alberto-almena-a5045274/">Alberto Almena</a>, <a href="/cdr-researcher-census/researchers/mirjam-roder-a5033669/">Mirjam Röder</a>, <a href="/cdr-researcher-census/researchers/patricia-thornley-a5023099/">Patricia Thornley</a>, Regina Siu</small></td><td class="pw">BECCS</td><td class="num">86</td></tr>
+<tr data-y="2024" data-c="86" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.enconman.2024.118186">Reducing the environmental impact of international aviation through sustainable aviation fuel with integrated carbon capture and storage</a><small>Energy Conversion and Management · with <a href="/cdr-researcher-census/researchers/alberto-almena-a5045274/">Alberto Almena</a>, <a href="/cdr-researcher-census/researchers/mirjam-roder-a5033669/">Mirjam Röder</a>, <a href="/cdr-researcher-census/researchers/patricia-thornley-a5023099/">Patricia Thornley</a>, Regina Siu</small></td><td class="pw">BECCS</td><td class="num">86</td></tr>
 <tr data-y="2022" data-c="393" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.biombioe.2022.106406">Carbon dioxide removal potential from decentralised bioenergy with carbon capture and storage (BECCS) and the relevance of operational choices</a><small>Biomass and Bioenergy · with <a href="/cdr-researcher-census/researchers/alberto-almena-a5045274/">Alberto Almena</a>, <a href="/cdr-researcher-census/researchers/patricia-thornley-a5023099/">Patricia Thornley</a>, <a href="/cdr-researcher-census/researchers/mirjam-roder-a5033669/">Mirjam Röder</a></small></td><td class="pw">BECCS</td><td class="num">393</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

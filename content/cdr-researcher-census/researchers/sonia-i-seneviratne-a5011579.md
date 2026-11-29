@@ -1,7 +1,7 @@
 ---
 title: "Sonia I. Seneviratne"
 description: "Sonia I. Seneviratne, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 378 by activity, 51 by citations; Europe rank 200 by activity, 40 by citations). 972 publications, h-index 146, 90,376 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/sonia-i-seneviratne-a5011579/"
 layout: "researcher"
 lead: "ETH Zurich, Switzerland"

@@ -1,7 +1,7 @@
 ---
 title: "Alejandro H. Buschmann"
 description: "Alejandro H. Buschmann, Universidad de Los Lagos, Chile. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 533 by activity, 64 by citations). 196 publications, h-index 60, 18,575 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/alejandro-h-buschmann-a5051684/"
 layout: "researcher"
 lead: "Universidad de Los Lagos, Chile"
@@ -46,8 +46,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2024</option><option>2023</option><option>2022</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2024" data-c="37" data-pw="Ocean CDR"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.oneear.2024.01.013">Deep-ocean seaweed dumping for carbon sequestration: Questionable, risky, and not the best use of valuable biomass</a><small>with <a href="/cdr-researcher-census/researchers/carlos-m-duarte-a5087569/">Carlos M. Duarte</a>, <a href="/cdr-researcher-census/researchers/catriona-l-hurd-a5042866/">Catriona L. Hurd</a>, Alexander O. Jueterbock, Aurora M. Ricart and 13 more</small></td><td class="pw">Ocean CDR</td><td class="num">37</td></tr>
-<tr data-y="2023" data-c="76" data-pw="Ocean CDR"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/j.marpol.2023.105747">Seaweed blue carbon: Ready? Or Not?</a><small>with Charles Yarish, James R. Collins, John Barry Gallagher, John R. Taylor and 11 more</small></td><td class="pw">Ocean CDR</td><td class="num">76</td></tr>
+<tr data-y="2024" data-c="37" data-pw="Ocean CDR"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.oneear.2024.01.013">Deep-ocean seaweed dumping for carbon sequestration: Questionable, risky, and not the best use of valuable biomass</a><small>One Earth · with <a href="/cdr-researcher-census/researchers/carlos-m-duarte-a5087569/">Carlos M. Duarte</a>, <a href="/cdr-researcher-census/researchers/catriona-l-hurd-a5042866/">Catriona L. Hurd</a>, Alexander O. Jueterbock, Aurora M. Ricart and 13 more</small></td><td class="pw">Ocean CDR</td><td class="num">37</td></tr>
+<tr data-y="2023" data-c="76" data-pw="Ocean CDR"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/j.marpol.2023.105747">Seaweed blue carbon: Ready? Or Not?</a><small>Marine Policy · with Charles Yarish, James R. Collins, John Barry Gallagher, John R. Taylor and 11 more</small></td><td class="pw">Ocean CDR</td><td class="num">76</td></tr>
 <tr data-y="2022" data-c="104" data-pw="Ocean CDR"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1080/23308249.2022.2048792">Farming the Ocean – Seaweeds as a Quick Fix for the Climate?</a><small>Reviews in Fisheries Science &amp; Aquaculture · with <a href="/cdr-researcher-census/researchers/max-troell-a5072886/">Max Troell</a>, Patrik J. G. Henriksson, Thierry Chopin, Sasha Quahe</small></td><td class="pw">Ocean CDR</td><td class="num">104</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

@@ -1,7 +1,7 @@
 ---
 title: "Lei Xing"
 description: "Lei Xing, University of Surrey, United Kingdom. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 54 by activity, 407 by citations; Europe rank 14 by activity, 101 by citations). 175 publications, h-index 42, 6,168 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/lei-xing-a5100452/"
 layout: "researcher"
 lead: "University of Surrey, United Kingdom"

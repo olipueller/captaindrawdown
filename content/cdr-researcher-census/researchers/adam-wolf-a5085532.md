@@ -1,7 +1,7 @@
 ---
 title: "Adam Wolf"
 description: "Adam Wolf, Eion, United States. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 124 by activity, 71 by citations). 62 publications, h-index 29, 5,294 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/adam-wolf-a5085532/"
 layout: "researcher"
 lead: "Eion, United States"
@@ -27,7 +27,7 @@ robots: "index, follow"
 }
 </script>
 
-<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>5</b> counted works since 2021</a></li><li><span><b>5,294</b> citations</span></li><li><span><b>29</b> h-index</span></li><li><span><b>62</b> publications</span></li></ul>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>6</b> counted works since 2021</a></li><li><span><b>5,294</b> citations</span></li><li><span><b>29</b> h-index</span></li><li><span><b>62</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0003-0335-9564">ORCID</a> · <a href="https://openalex.org/A5085532819">OpenAlex</a>.</p>
 
 <table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/enhanced-weathering/">Enhanced Weathering</a> <small>main pathway</small></th><td class="num off" title="beyond the end of the list">124</td><td class="num"><a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">71</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
@@ -37,7 +37,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: Enhanced Weathering 5.
+6 CDR-relevant works since 2021, by pathway: Enhanced Weathering 6.
 
 <details class="cd-more"><summary>How this list is counted</summary>
 <p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
@@ -47,10 +47,11 @@ robots: "index, follow"
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2025</option><option>2024</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2025" data-c="101" data-pw="Enhanced Weathering"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1038/s41586-024-08429-2">Transforming US agriculture for carbon removal with enhanced weathering</a><small>Nature · with <a href="/cdr-researcher-census/researchers/david-j-beerling-a5073877/">David J. Beerling</a>, <a href="/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/">Christopher T. Reinhard</a>, <a href="/cdr-researcher-census/researchers/dimitar-z-epihov-a5056786/">Dimitar Z. Epihov</a>, <a href="/cdr-researcher-census/researchers/euripides-p-kantzas-a5051479/">Euripides P. Kantzas</a> and 16 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">101</td></tr>
-<tr data-y="2025" data-c="1" data-pw="Enhanced Weathering"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.70212/cdrxiv.2025314.v1">Life Cycle Analysis and Full Carbon Accounting of Enhanced Rock Weathering</a><small>preprint · with A. John Woodill, Brian Krohn, Tim D. Smith</small></td><td class="pw">Enhanced Weathering</td><td class="num">1</td></tr>
-<tr data-y="2024" data-c="1" data-pw="Enhanced Weathering"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.70212/cdrxiv.2024309">A Direct-Measurement Framework for Enhanced Rock Weathering</a><small>preprint · with <a href="/cdr-researcher-census/researchers/elliot-chang-a5085507/">Elliot Chang</a>, Maria Mooshammer, A. John Woodill, Alison Marklein and 1 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">1</td></tr>
+<tr data-y="2025" data-c="1" data-pw="Enhanced Weathering"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.70212/cdrxiv.2025314.v1">Life Cycle Analysis and Full Carbon Accounting of Enhanced Rock Weathering</a><small>with A. John Woodill, Brian Krohn, Tim D. Smith</small></td><td class="pw">Enhanced Weathering</td><td class="num">1</td></tr>
+<tr data-y="2025" data-c="0" data-pw="Enhanced Weathering"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1111/gcb.70205">Statistical Analysis of Basalt Weathering Disproves the Null Hypothesis</a><small>Global Change Biology</small></td><td class="pw">Enhanced Weathering</td><td class="num">0</td></tr>
+<tr data-y="2024" data-c="1" data-pw="Enhanced Weathering"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.70212/cdrxiv.2024309">A Direct-Measurement Framework for Enhanced Rock Weathering</a><small>with <a href="/cdr-researcher-census/researchers/elliot-chang-a5085507/">Elliot Chang</a>, Maria Mooshammer, A. John Woodill, Alison Marklein and 1 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">1</td></tr>
 <tr data-y="2023" data-c="121" data-pw="Enhanced Weathering"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1111/gcb.16903">Improved net carbon budgets in the US Midwest through direct measured impacts of enhanced weathering</a><small>Global Change Biology · with <a href="/cdr-researcher-census/researchers/i-b-kantola-a5084112/">I. B. Kantola</a>, <a href="/cdr-researcher-census/researchers/david-j-beerling-a5073877/">David J. Beerling</a>, Adam C. von Haden, Alison Marklein and 7 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">121</td></tr>
-<tr data-y="2023" data-c="2" data-pw="Enhanced Weathering"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.48550/arxiv.2308.04302">Transforming U.S. agriculture with crushed rock for CO$_2$ sequestration and increased production</a><small>arXiv (preprint) · with <a href="/cdr-researcher-census/researchers/david-j-beerling-a5073877/">David J. Beerling</a>, <a href="/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/">Christopher T. Reinhard</a>, <a href="/cdr-researcher-census/researchers/dimitar-z-epihov-a5056786/">Dimitar Z. Epihov</a>, <a href="/cdr-researcher-census/researchers/euripides-p-kantzas-a5051479/">Euripides P. Kantzas</a> and 17 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">2</td></tr>
+<tr data-y="2023" data-c="5" data-pw="Enhanced Weathering"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1111/gcb.17031">Validating assumptions in calculating carbon dioxide removal by enhanced rock weathering in Kantola et al., 2023</a><small>Global Change Biology · with <a href="/cdr-researcher-census/researchers/elliot-chang-a5085507/">Elliot Chang</a>, <a href="/cdr-researcher-census/researchers/i-b-kantola-a5084112/">I. B. Kantola</a>, Alison Marklein, Caitlin E. Moore and 4 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">5</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

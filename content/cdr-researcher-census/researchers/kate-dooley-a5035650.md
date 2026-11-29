@@ -1,7 +1,7 @@
 ---
 title: "Kate Dooley"
 description: "Kate Dooley, The University of Melbourne, Australia. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 186 by activity, 41 by citations). 66 publications, h-index 20, 1,820 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/kate-dooley-a5035650/"
 layout: "researcher"
 lead: "The University of Melbourne, Australia"
@@ -48,7 +48,7 @@ robots: "index, follow"
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2026" data-c="5" data-pw="CDR in general"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.3389/fclim.2026.1744296">Beyond ‘doing both’—framing carbon removal carefully</a><small>Frontiers in Climate · with <a href="/cdr-researcher-census/researchers/nils-markusson-a5004419/">Nils Markusson</a>, Juanita von Rothkirch</small></td><td class="pw">CDR in general</td><td class="num">5</td></tr>
 <tr data-y="2024" data-c="77" data-pw="CDR in general"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1038/s41467-024-53466-0">Over-reliance on land for carbon dioxide removal in net-zero climate pledges</a><small>Nature Communications · with <a href="/cdr-researcher-census/researchers/jens-friis-lund-a5005629/">Jens Friis Lund</a>, Kirstine Lund Christiansen, <a href="/cdr-researcher-census/researchers/wim-carton-a5059900/">Wim Carton</a>, Angela Self</small></td><td class="pw">CDR in general</td><td class="num">77</td></tr>
-<tr data-y="2021" data-c="170" data-pw="CDR in general"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.3389/fclim.2021.664130">Undoing Equivalence: Rethinking Carbon Accounting for Just Carbon Removal</a><small>with <a href="/cdr-researcher-census/researchers/jens-friis-lund-a5005629/">Jens Friis Lund</a>, <a href="/cdr-researcher-census/researchers/wim-carton-a5059900/">Wim Carton</a></small></td><td class="pw">CDR in general</td><td class="num">170</td></tr>
+<tr data-y="2021" data-c="170" data-pw="CDR in general"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.3389/fclim.2021.664130">Undoing Equivalence: Rethinking Carbon Accounting for Just Carbon Removal</a><small>Frontiers in Climate · with <a href="/cdr-researcher-census/researchers/jens-friis-lund-a5005629/">Jens Friis Lund</a>, <a href="/cdr-researcher-census/researchers/wim-carton-a5059900/">Wim Carton</a></small></td><td class="pw">CDR in general</td><td class="num">170</td></tr>
 <tr data-y="2021" data-c="71" data-pw="CDR in general"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.envsci.2021.03.002">Climate policy decision making in contexts of deep uncertainty - from optimisation to robustness</a><small>Environmental Science &amp; Policy · with <a href="/cdr-researcher-census/researchers/mark-workman-a5041613/">Mark Workman</a>, <a href="/cdr-researcher-census/researchers/hector-pollitt-a5034117/">Hector Pollitt</a>, Geoff Darch, Guy Lomax and 1 more</small></td><td class="pw">CDR in general</td><td class="num">71</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

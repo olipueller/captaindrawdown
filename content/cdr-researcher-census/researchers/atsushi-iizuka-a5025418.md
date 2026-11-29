@@ -1,7 +1,7 @@
 ---
 title: "Atsushi Iizuka"
 description: "Atsushi Iizuka, Tohoku University, Japan. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 90 by activity, 407 by citations). 167 publications, h-index 34, 4,632 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/atsushi-iizuka-a5025418/"
 layout: "researcher"
 lead: "Tohoku University, Japan"
@@ -48,7 +48,7 @@ robots: "index, follow"
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2025" data-c="5" data-pw="DAC; Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.jece.2025.118458">Assessment of product carbon accounting associated with carbon dioxide-storing concrete via mineral carbonation and utilization</a><small>Journal of environmental chemical engineering · with Hsing‐Jung Ho, Yoshito Izumi</small></td><td class="pw">DAC; Mineralization</td><td class="num">5</td></tr>
 <tr data-y="2024" data-c="19" data-pw="DAC; Mineralization"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.eti.2024.103623">A CO2 removal technology based on mineral carbonation and the stability of product carbon storage in a cement matrix</a><small>Environmental Technology &amp; Innovation · with Hsing‐Jung Ho, Yoshito Izumi</small></td><td class="pw">DAC; Mineralization</td><td class="num">19</td></tr>
-<tr data-y="2023" data-c="0" data-pw="Mineralization"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.3985/mcwmr.34.428">Research and Development of Mineral Carbonation Techniques in the Republic of South Africa</a></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
+<tr data-y="2023" data-c="0" data-pw="Mineralization"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.3985/mcwmr.34.428">Research and Development of Mineral Carbonation Techniques in the Republic of South Africa</a><small>Material Cycles and Waste Management Research</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

@@ -1,7 +1,7 @@
 ---
 title: "Surendra P. Shah"
 description: "Surendra P. Shah, The University of Texas at Arlington, United States. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 232 by activity, 36 by citations). 733 publications, h-index 122, 44,952 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/surendra-p-shah-a5046452/"
 layout: "researcher"
 lead: "The University of Texas at Arlington, United States"
@@ -48,7 +48,7 @@ robots: "index, follow"
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>Biochar</option><option>Mineralization</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2024</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2024" data-c="17" data-pw="Biochar; Mineralization"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.jcou.2024.102986">Carbon sequestration, performance optimization and environmental impact assessment of functional materials in cementitious composites</a><small>Journal of CO2 Utilization · with Kailun Chen, Fulin Qu, Zhao Sun, Wengui Li</small></td><td class="pw">Biochar; Mineralization</td><td class="num">17</td></tr>
-<tr data-y="2023" data-c="116" data-pw="Biochar; Mineralization"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/j.cemconcomp.2023.105078">Carbon capture and storage potential of biochar-enriched cementitious systems</a><small>with <a href="/cdr-researcher-census/researchers/geetika-mishra-a5103254/">Geetika Mishra</a>, <a href="/cdr-researcher-census/researchers/maria-s-konsta-gdoutos-a5072463/">Maria S. Konsta-Gdoutos</a>, <a href="/cdr-researcher-census/researchers/panagiotis-a-danoglidis-a5023739/">Panagiotis A. Danoglidis</a></small></td><td class="pw">Biochar; Mineralization</td><td class="num">116</td></tr>
+<tr data-y="2023" data-c="116" data-pw="Biochar; Mineralization"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/j.cemconcomp.2023.105078">Carbon capture and storage potential of biochar-enriched cementitious systems</a><small>Cement and Concrete Composites · with <a href="/cdr-researcher-census/researchers/geetika-mishra-a5103254/">Geetika Mishra</a>, <a href="/cdr-researcher-census/researchers/maria-s-konsta-gdoutos-a5072463/">Maria S. Konsta-Gdoutos</a>, <a href="/cdr-researcher-census/researchers/panagiotis-a-danoglidis-a5023739/">Panagiotis A. Danoglidis</a></small></td><td class="pw">Biochar; Mineralization</td><td class="num">116</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

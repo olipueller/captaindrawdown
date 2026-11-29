@@ -1,7 +1,7 @@
 ---
 title: "Jost Kemper"
 description: "Jost Kemper, Christian-Albrechts-Universität zu Kiel, Germany. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 93 by activity, 992 by citations; Europe rank 43 by activity, 364 by citations). 17 publications, h-index 9, 230 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/jost-kemper-a5007782/"
 layout: "researcher"
 lead: "Christian-Albrechts-Universität zu Kiel, Germany"
@@ -46,11 +46,11 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="Ocean CDR"><td class="y">2026</td><td class="t"><a href="https://openalex.org/W7161934845">Numerische Strömungsmodellierung von künstlichem Auftrieb</a></td><td class="pw">Ocean CDR</td><td class="num">0</td></tr>
-<tr data-y="2026" data-c="0" data-pw="Ocean CDR"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.3389/fclim.2026.1938661">Artificial upwelling via Stommel pipes under present and future climate conditions: an Earth system model assessment</a><small>with Malte Jürchott</small></td><td class="pw">Ocean CDR</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Ocean CDR"><td class="y">2026</td><td class="t"><a href="https://macau.uni-kiel.de/servlets/MCRFileNodeServlet/macau_derivate_00009888/Kemper2026%20-%20Numerical%20Flow%20Modeling%20of%20Artificial%20Upwelling.pdf">Numerische Strömungsmodellierung von künstlichem Auftrieb</a><small>MACAU: Open Access Repository of Kiel University (repository)</small></td><td class="pw">Ocean CDR</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Ocean CDR"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.3389/fclim.2026.1938661">Artificial upwelling via Stommel pipes under present and future climate conditions: an Earth system model assessment</a><small>Frontiers in Climate · with Malte Jürchott</small></td><td class="pw">Ocean CDR</td><td class="num">0</td></tr>
 <tr data-y="2025" data-c="3" data-pw="Ocean CDR"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1088/1748-9326/ade0d3">On the potential of Stommel’s perpetual salt fountain for artificial upwelling</a><small>Environmental Research Letters · with <a href="/cdr-researcher-census/researchers/ulf-riebesell-a5005675/">Ulf Riebesell</a>, Jan Mense, Jörn Kröger, Kai Graf and 1 more</small></td><td class="pw">Ocean CDR</td><td class="num">3</td></tr>
 <tr data-y="2025" data-c="2" data-pw="Ocean CDR"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.apor.2025.104624">Performance prediction for Stommel’s perpetual salt fountain in the context of artificial ocean upwelling</a><small>Applied Ocean Research · with <a href="/cdr-researcher-census/researchers/ulf-riebesell-a5005675/">Ulf Riebesell</a>, Jan Mense, Jörn Kröger, Kai Graf and 1 more</small></td><td class="pw">Ocean CDR</td><td class="num">2</td></tr>
-<tr data-y="2023" data-c="6" data-pw="Ocean CDR"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.23967/marine.2023.018">Towards Reliable Performance Predictions for Stommel's Perpetual Salt Fountain</a><small>with Jan Mense, Kai Graf, <a href="/cdr-researcher-census/researchers/ulf-riebesell-a5005675/">Ulf Riebesell</a>, Jörn Kröger</small></td><td class="pw">Ocean CDR</td><td class="num">6</td></tr>
+<tr data-y="2023" data-c="6" data-pw="Ocean CDR"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.23967/marine.2023.018">Towards Reliable Performance Predictions for Stommel's Perpetual Salt Fountain</a><small>International Conference on Computational Methods in Marine Engineering (MARINE) · with Jan Mense, Kai Graf, <a href="/cdr-researcher-census/researchers/ulf-riebesell-a5005675/">Ulf Riebesell</a>, Jörn Kröger</small></td><td class="pw">Ocean CDR</td><td class="num">6</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

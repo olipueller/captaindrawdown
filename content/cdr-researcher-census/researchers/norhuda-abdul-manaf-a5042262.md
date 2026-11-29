@@ -1,7 +1,7 @@
 ---
 title: "Norhuda Abdul Manaf"
 description: "Norhuda Abdul Manaf, University of Technology Malaysia, Malaysia. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 50 by activity, 1294 by citations). 77 publications, h-index 15, 740 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/norhuda-abdul-manaf-a5042262/"
 layout: "researcher"
 lead: "University of Technology Malaysia, Malaysia"
@@ -46,9 +46,9 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>BECCS</option><option>DAC</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="5" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.energy.2026.140756">Operational insights into a biomass gasification with carbon capture as a CO2 removal technology</a><small>with <a href="/cdr-researcher-census/researchers/nilay-shah-a5078158/">Nilay Shah</a>, Liew Zheng Liang, Ahmad Aiman Azmi, Ali Abbas and 3 more</small></td><td class="pw">BECCS</td><td class="num">5</td></tr>
-<tr data-y="2026" data-c="1" data-pw="BECCS; DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1051/epjconf/202639001004">Investment and Operational Optimisation of a Dual Carbon Capture with Bioenergy System</a><small>with Muhammad Fitri Shahrim, Sharmila Loganathan, <a href="/cdr-researcher-census/researchers/nilay-shah-a5078158/">Nilay Shah</a></small></td><td class="pw">BECCS; DAC</td><td class="num">1</td></tr>
-<tr data-y="2026" data-c="0" data-pw="BECCS; DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.69997/sct.135980">Synergistic integration of direct air capture in bioenergy systems</a><small>with Nor Syuriaty Jaafar, Noor Fatina Emelin Nor Fadzil, <a href="/cdr-researcher-census/researchers/nilay-shah-a5078158/">Nilay Shah</a></small></td><td class="pw">BECCS; DAC</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="5" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.energy.2026.140756">Operational insights into a biomass gasification with carbon capture as a CO2 removal technology</a><small>Energy · with <a href="/cdr-researcher-census/researchers/nilay-shah-a5078158/">Nilay Shah</a>, Liew Zheng Liang, Ahmad Aiman Azmi, Ali Abbas and 3 more</small></td><td class="pw">BECCS</td><td class="num">5</td></tr>
+<tr data-y="2026" data-c="1" data-pw="BECCS; DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1051/epjconf/202639001004">Investment and Operational Optimisation of a Dual Carbon Capture with Bioenergy System</a><small>EPJ Web of Conferences · with Muhammad Fitri Shahrim, Sharmila Loganathan, <a href="/cdr-researcher-census/researchers/nilay-shah-a5078158/">Nilay Shah</a></small></td><td class="pw">BECCS; DAC</td><td class="num">1</td></tr>
+<tr data-y="2026" data-c="0" data-pw="BECCS; DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.69997/sct.135980">Synergistic integration of direct air capture in bioenergy systems</a><small>Systems and Control Transactions · with Nor Syuriaty Jaafar, Noor Fatina Emelin Nor Fadzil, <a href="/cdr-researcher-census/researchers/nilay-shah-a5078158/">Nilay Shah</a></small></td><td class="pw">BECCS; DAC</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

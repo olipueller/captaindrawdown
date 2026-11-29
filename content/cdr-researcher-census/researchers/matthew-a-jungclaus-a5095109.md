@@ -1,7 +1,7 @@
 ---
 title: "Matthew A. Jungclaus"
 description: "Matthew A. Jungclaus, University of Colorado Boulder, United States. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 44 by citations). 11 publications, h-index 5, 186 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/matthew-a-jungclaus-a5095109/"
 layout: "researcher"
 lead: "University of Colorado Boulder, United States"
@@ -44,7 +44,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>Biochar</option><option>Biomass Burial</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2024" data-c="34" data-pw="Biochar; Biomass Burial"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1021/acssuschemeng.4c01007">Effect of Algal Biomass on the Properties of Calcium Sulfoaluminate Cement</a><small>with <a href="/cdr-researcher-census/researchers/b-cansu-acarturk-a5089906/">B. Cansu Acarturk</a>, <a href="/cdr-researcher-census/researchers/brooklyn-lash-a5098945/">Brooklyn Lash</a>, <a href="/cdr-researcher-census/researchers/wil-v-srubar-a5076986/">Wil V. Srubar</a></small></td><td class="pw">Biochar; Biomass Burial</td><td class="num">34</td></tr>
+<tr data-y="2024" data-c="34" data-pw="Biochar; Biomass Burial"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1021/acssuschemeng.4c01007">Effect of Algal Biomass on the Properties of Calcium Sulfoaluminate Cement</a><small>ACS Sustainable Chemistry &amp; Engineering · with <a href="/cdr-researcher-census/researchers/b-cansu-acarturk-a5089906/">B. Cansu Acarturk</a>, <a href="/cdr-researcher-census/researchers/brooklyn-lash-a5098945/">Brooklyn Lash</a>, <a href="/cdr-researcher-census/researchers/wil-v-srubar-a5076986/">Wil V. Srubar</a></small></td><td class="pw">Biochar; Biomass Burial</td><td class="num">34</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

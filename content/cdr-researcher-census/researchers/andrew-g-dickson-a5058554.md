@@ -1,7 +1,7 @@
 ---
 title: "Andrew G. Dickson"
 description: "Andrew G. Dickson, Scripps Institution of Oceanography, United States. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 592 by activity, 96 by citations). 151 publications, h-index 54, 20,373 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/andrew-g-dickson-a5058554/"
 layout: "researcher"
 lead: "Scripps Institution of Oceanography, United States"

@@ -1,7 +1,7 @@
 ---
 title: "A. V. Gabrashitova"
-description: "A. V. Gabrashitova. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 57 by activity, 1253 by citations). h-index n/a, 0 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+description: "A. V. Gabrashitova. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 57 by activity, 1253 by citations)."
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/a-v-gabrashitova-a5158473/"
 layout: "researcher"
 lead: ""
@@ -20,7 +20,7 @@ robots: "index, follow"
 }
 </script>
 
-<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>2</b> counted works since 2021</a></li><li><span><b>0</b> citations</span></li><li><span><b>n/a</b> h-index</span></li></ul>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>2</b> counted works since 2021</a></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://openalex.org/A5158473589">OpenAlex</a>.</p>
 
 <table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/mineralization/">Mineralization</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/mineralization/#most-active-worldwide-top-100">57</a></td><td class="num off" title="beyond the end of the list">1,253</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
@@ -39,8 +39,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="1" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.18412/1816-0395-2026-8-11-17">Enhanced Weathering of Processing Tailings from the "Internationalnaya" Kimberlite Pipe as a Basis for CDR Project at the Mirny-Nyurba Mining and Processing Division</a><small>with <a href="/cdr-researcher-census/researchers/a-yu-masanov-a5158533/">A. Yu. Masanov</a>, A. S. Timofeev, A. Yu. Bychkov, <a href="/cdr-researcher-census/researchers/researcher-a5011476/">Г.П. ДВОЙЧЕНКОВА</a></small></td><td class="pw">Mineralization</td><td class="num">1</td></tr>
-<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.31242/2618-9712-2026-31-3-398-405">Negative carbon footprint in kimberlite diamond mining: ALROSA’s case</a><small>with <a href="/cdr-researcher-census/researchers/a-yu-masanov-a5158533/">A. Yu. Masanov</a>, E. V. Kuzminykh, N. A. Trofimov, <a href="/cdr-researcher-census/researchers/researcher-a5011476/">Г.П. ДВОЙЧЕНКОВА</a></small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="1" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.18412/1816-0395-2026-8-11-17">Enhanced Weathering of Processing Tailings from the "Internationalnaya" Kimberlite Pipe as a Basis for CDR Project at the Mirny-Nyurba Mining and Processing Division</a><small>Ecology and Industry of Russia · with <a href="/cdr-researcher-census/researchers/a-yu-masanov-a5158533/">A. Yu. Masanov</a>, A. S. Timofeev, A. Yu. Bychkov, <a href="/cdr-researcher-census/researchers/researcher-a5011476/">G.P. Dvoichenkova</a></small></td><td class="pw">Mineralization</td><td class="num">1</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.31242/2618-9712-2026-31-3-398-405">Negative carbon footprint in kimberlite diamond mining: ALROSA’s case</a><small>ARCTIC AND SUBARCTIC NATURAL RESOURCES · with <a href="/cdr-researcher-census/researchers/a-yu-masanov-a5158533/">A. Yu. Masanov</a>, E. V. Kuzminykh, N. A. Trofimov, <a href="/cdr-researcher-census/researchers/researcher-a5011476/">G.P. Dvoichenkova</a></small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

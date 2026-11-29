@@ -1,7 +1,7 @@
 ---
 title: "Alexander C. Forse"
 description: "Alexander C. Forse, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12.1): DAC (Europe rank 79 by activity, 50 by citations). 179 publications, h-index 47, 9,768 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/alexander-c-forse-a5005354/"
 layout: "researcher"
 lead: "University of Cambridge, United Kingdom"
@@ -49,7 +49,7 @@ robots: "index, follow"
 <tr data-y="2025" data-c="20" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/jacs.5c07336">Carbon Capture from Natural Gas Flue Emissions and Air via (Bi)Carbonate Formation in a Cyclodextrin-Based Metal–Organic Framework</a><small>Journal of the American Chemical Society · with Seng Lim, Benjamin J. Rhodes, Jaehwan Kim, Joharimanitra Randrianandraina and 5 more</small></td><td class="pw">DAC</td><td class="num">20</td></tr>
 <tr data-y="2025" data-c="12" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.cej.2025.169247">Developing Joule-heating regeneration of carbon-based adsorbents for Direct Air Capture</a><small>Chemical Engineering Journal · with Kepler Petzall, Benjamin J. Rhodes, Hari K. Kukreja, Phillip J. Milner and 3 more</small></td><td class="pw">DAC</td><td class="num">12</td></tr>
 <tr data-y="2024" data-c="227" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1038/s41586-024-07449-2">Capturing carbon dioxide from air with charged-sorbents</a><small>Nature · with Huaiguang Li, Cavan Farrow, Helen Eastmond, Jack Taylor and 10 more</small></td><td class="pw">DAC</td><td class="num">227</td></tr>
-<tr data-y="2024" data-c="0" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="http://arxiv.org/abs/2411.16444">Demonstrating Electrochemical CO$_2$ Capture on Redox-Active Metal-Organic Frameworks</a><small>arXiv (preprint) · with Iuliia Vetik, Akmal Kosimov, Enrique Herrero, Huilin Qing and 12 more</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
+<tr data-y="2024" data-c="0" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1039/d5ta08870d">Demonstrating Electrochemical CO2 Capture on Redox-Active Metal-Organic Frameworks</a><small>Journal of Materials Chemistry A (preprint) · with Iuliia Vetik, Akmal Kosimov, Enrique Herrero, Huilin Qing and 12 more</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

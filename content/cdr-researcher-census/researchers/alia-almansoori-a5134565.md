@@ -1,7 +1,7 @@
 ---
 title: "Alia Almansoori"
-description: "Alia Almansoori, Cornell University, United States. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 57 by activity, 1422 by citations). 2 publications, h-index n/a, 0 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+description: "Alia Almansoori, Cornell University, United States. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 57 by activity, 1422 by citations). 2 publications, 0 citations (OpenAlex, all fields)."
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/alia-almansoori-a5134565/"
 layout: "researcher"
 lead: "Cornell University, United States"
@@ -24,7 +24,7 @@ robots: "index, follow"
 }
 </script>
 
-<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>2</b> counted works since 2021</a></li><li><span><b>0</b> citations</span></li><li><span><b>n/a</b> h-index</span></li><li><span><b>2</b> publications</span></li></ul>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>2</b> counted works since 2021</a></li><li><span><b>0</b> citations</span></li><li><span><b>2</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://openalex.org/A5134565360">OpenAlex</a>.</p>
 
 <table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/mineralization/">Mineralization</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/mineralization/#most-active-worldwide-top-100">57</a></td><td class="num off" title="beyond the end of the list">1,422</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
@@ -43,8 +43,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.31224/6912">Techno-economic Assessment for Bio-accelerated Weathering for Carbon Sequestration</a><small>preprint · with <a href="/cdr-researcher-census/researchers/buz-barstow-a5008906/">Buz Barstow</a>, <a href="/cdr-researcher-census/researchers/esteban-gazel-a5038716/">Esteban Gazel</a>, Brian K. Richards, Enoch A. Nagelli and 8 more</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
-<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1038/s41598-026-63817-0">Bioleaching of olivine and enstatite with formation of Mg-oxalate mediated by engineered Gluconobacter oxydans</a><small>with <a href="/cdr-researcher-census/researchers/jacob-d-klug-a5087611/">Jacob D. Klug</a>, <a href="/cdr-researcher-census/researchers/buz-barstow-a5008906/">Buz Barstow</a>, <a href="/cdr-researcher-census/researchers/joseph-j-lee-a5144449/">Joseph J. Lee</a>, <a href="/cdr-researcher-census/researchers/luke-plante-a5041316/">Luke Plante</a> and 3 more</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.31224/6912">Techno-economic Assessment for Bio-accelerated Weathering for Carbon Sequestration</a><small>Engineering Archive (engrXiv) (preprint) · with <a href="/cdr-researcher-census/researchers/buz-barstow-a5008906/">Buz Barstow</a>, <a href="/cdr-researcher-census/researchers/esteban-gazel-a5038716/">Esteban Gazel</a>, Brian K. Richards, Enoch A. Nagelli and 8 more</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1038/s41598-026-63817-0">Bioleaching of olivine and enstatite with formation of Mg-oxalate mediated by engineered Gluconobacter oxydans</a><small>Scientific Reports · with <a href="/cdr-researcher-census/researchers/jacob-d-klug-a5087611/">Jacob D. Klug</a>, <a href="/cdr-researcher-census/researchers/buz-barstow-a5008906/">Buz Barstow</a>, <a href="/cdr-researcher-census/researchers/joseph-j-lee-a5144449/">Joseph J. Lee</a>, <a href="/cdr-researcher-census/researchers/luke-plante-a5041316/">Luke Plante</a> and 3 more</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

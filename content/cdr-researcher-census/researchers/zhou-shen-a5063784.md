@@ -1,7 +1,7 @@
 ---
 title: "Zhou Shen"
 description: "Zhou Shen, Shaoxing University, China. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 26 by citations). 27 publications, h-index 12, 406 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/zhou-shen-a5063784/"
 layout: "researcher"
 lead: "Shaoxing University, China"

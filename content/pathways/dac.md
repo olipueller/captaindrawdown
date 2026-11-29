@@ -42,7 +42,7 @@ hideMeta: true
 </details>
 
 <details class="cd-sec" open>
-<summary><h2 id="papers">Most cited works <span class="cd-n">of 2,527</span></h2></summary>
+<summary><h2 id="papers">Most cited works <span class="cd-n">of 2,455</span></h2></summary>
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1021/acs.chemrev.6b00173" rel="noopener">Direct Capture of CO2 from Ambient Air</a></span><span class="v"><b>2,632</b> citations</span><span class="m">Eloy S. Sanz-Pérez … Christopher W. Jones (4 authors) · 2016 · Chemical Reviews</span></li>
@@ -52,7 +52,7 @@ hideMeta: true
 <li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1088/2516-1083/abf1ce" rel="noopener">A review of direct air capture (DAC): scaling up commercial technologies and innovating for the future</a></span><span class="v"><b>852</b> citations</span><span class="m">Noah McQueen … Jennifer Wilcox (6 authors) · 2021 · Progress in Energy</span></li>
 </ol>
 
-<p class="cd-more"><a href="/papers/?pathway=dac">Search all 2,527 works →</a> · <a href="/papers/start-here/#dac">Ten works to start with →</a></p>
+<p class="cd-more"><a href="/papers/?pathway=dac">Search all 2,455 works →</a> · <a href="/papers/start-here/#dac">Ten works to start with →</a></p>
 
 </details>
 

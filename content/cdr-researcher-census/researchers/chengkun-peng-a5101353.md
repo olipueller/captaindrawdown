@@ -1,7 +1,7 @@
 ---
 title: "Chengkun Peng"
 description: "Chengkun Peng, Shenyang University of Technology, China. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 57 by activity, 1010 by citations). 17 publications, h-index 4, 33 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/chengkun-peng-a5101353/"
 layout: "researcher"
 lead: "Shenyang University of Technology, China"
@@ -43,8 +43,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="3" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1007/s12613-025-3326-0">Carbon-negative backfill design: Dual functionality of aluminum nanoparticles in strength enhancement and CO2 fixation</a><small>with <a href="/cdr-researcher-census/researchers/ichhuy-ngo-a5015058/">Ichhuy Ngo</a>, <a href="/cdr-researcher-census/researchers/liqiang-ma-a5045862/">Liqiang Ma</a>, Hassan Nasir Mangi, Hemeng Zhang and 3 more</small></td><td class="pw">Mineralization</td><td class="num">3</td></tr>
-<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.21203/rs.3.rs-8654806/v1">Multi-scale synergistic modification of CO2 carbonation coal-based solid waste backfill utilizing high-salinity mine water: Balancing carbon sequestration and engineering performance</a><small>preprint · with <a href="/cdr-researcher-census/researchers/ichhuy-ngo-a5015058/">Ichhuy Ngo</a>, <a href="/cdr-researcher-census/researchers/liqiang-ma-a5045862/">Liqiang Ma</a>, Zhenjie Zhang, Jiangtao Zhai and 3 more</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="3" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1007/s12613-025-3326-0">Carbon-negative backfill design: Dual functionality of aluminum nanoparticles in strength enhancement and CO2 fixation</a><small>International Journal of Minerals Metallurgy and Materials · with <a href="/cdr-researcher-census/researchers/ichhuy-ngo-a5015058/">Ichhuy Ngo</a>, <a href="/cdr-researcher-census/researchers/liqiang-ma-a5045862/">Liqiang Ma</a>, Hassan Nasir Mangi, Hemeng Zhang and 3 more</small></td><td class="pw">Mineralization</td><td class="num">3</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.21203/rs.3.rs-8654806/v1">Multi-scale synergistic modification of CO2 carbonation coal-based solid waste backfill utilizing high-salinity mine water: Balancing carbon sequestration and engineering performance</a><small>Research Square (preprint) · with <a href="/cdr-researcher-census/researchers/ichhuy-ngo-a5015058/">Ichhuy Ngo</a>, <a href="/cdr-researcher-census/researchers/liqiang-ma-a5045862/">Liqiang Ma</a>, Zhenjie Zhang, Jiangtao Zhai and 3 more</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

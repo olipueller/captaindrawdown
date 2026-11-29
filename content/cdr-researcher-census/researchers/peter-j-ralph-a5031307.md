@@ -1,7 +1,7 @@
 ---
 title: "Peter J. Ralph"
 description: "Peter J. Ralph, University of Technology Sydney, Australia. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 50 by citations). 442 publications, h-index 80, 23,518 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/peter-j-ralph-a5031307/"
 layout: "researcher"
 lead: "University of Technology Sydney, Australia"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2023" data-c="23" data-pw="Biomass Burial"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1007/s10811-023-03051-7">Biomasonry products from macroalgae: A design driven approach to developing biomaterials for carbon storage</a><small>with <a href="/cdr-researcher-census/researchers/geoff-isaac-a5061475/">Geoff Isaac</a>, <a href="/cdr-researcher-census/researchers/kate-scardifield-a5081874/">Kate Scardifield</a>, <a href="/cdr-researcher-census/researchers/nahum-mclean-a5071564/">Nahum McLean</a>, <a href="/cdr-researcher-census/researchers/tim-schork-a5089885/">Tim Schork</a> and 1 more</small></td><td class="pw">Biomass Burial</td><td class="num">23</td></tr>
+<tr data-y="2023" data-c="23" data-pw="Biomass Burial"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1007/s10811-023-03051-7">Biomasonry products from macroalgae: A design driven approach to developing biomaterials for carbon storage</a><small>Journal of Applied Phycology · with <a href="/cdr-researcher-census/researchers/geoff-isaac-a5061475/">Geoff Isaac</a>, <a href="/cdr-researcher-census/researchers/kate-scardifield-a5081874/">Kate Scardifield</a>, <a href="/cdr-researcher-census/researchers/nahum-mclean-a5071564/">Nahum McLean</a>, <a href="/cdr-researcher-census/researchers/tim-schork-a5089885/">Tim Schork</a> and 1 more</small></td><td class="pw">Biomass Burial</td><td class="num">23</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

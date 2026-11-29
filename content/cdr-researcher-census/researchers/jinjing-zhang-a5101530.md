@@ -1,7 +1,7 @@
 ---
 title: "Jinjing Zhang"
 description: "Jinjing Zhang, Jilin Agricultural University, China. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 80 by activity, 781 by citations). 81 publications, h-index 28, 2,217 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/jinjing-zhang-a5101530/"
 layout: "researcher"
 lead: "Jilin Agricultural University, China"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1007/s42729-026-03559-0">Impacts of Straw and Biochar Amendment on Content and Chemical Composition of Soil Dissolved Organic Matter</a><small>with Zhihan Zhang, Cuilan Li, Hongbin Ma, Xiuhong Xie</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1007/s42729-026-03559-0">Impacts of Straw and Biochar Amendment on Content and Chemical Composition of Soil Dissolved Organic Matter</a><small>Journal of soil science and plant nutrition · with Zhihan Zhang, Cuilan Li, Hongbin Ma, Xiuhong Xie</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>
 <tr data-y="2025" data-c="52" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1007/s42773-025-00431-9">Soil organic carbon accumulation mechanisms in soil amended with straw and biochar: entombing effect or biochemical protection?</a><small>Biochar · with Yuhan Yuan, Chang Zhang, Cuilan Li, Hang Liu and 4 more</small></td><td class="pw">Biochar</td><td class="num">52</td></tr>
 <tr data-y="2025" data-c="10" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1186/s13065-025-01418-0">Insight in the characteristics of humic substances with cotton straw derived organic materials amendments</a><small>BMC Chemistry · with Xiangyun Song, Jianwei Li, Qaiser Hussain, Xinwei Liu and 3 more</small></td><td class="pw">Biochar</td><td class="num">10</td></tr>
 <tr data-y="2025" data-c="8" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.17221/580/2024-pse">Influence of straw, compost, and biochar on soil carbon and aggregates in Chernozem</a><small>Plant Soil and Environment · with Yuhan Yuan, Chang Zhang, Hongguang Cai, Jianzhao Liu and 2 more</small></td><td class="pw">Biochar</td><td class="num">8</td></tr>

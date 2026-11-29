@@ -1,7 +1,7 @@
 ---
 title: "Philipp Swoboda"
 description: "Philipp Swoboda, InPlanet GmbH, Germany. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 396 by activity, 54 by citations; Europe rank 165 by activity, 38 by citations). 18 publications, h-index 4, 545 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/philipp-swoboda-a5038674/"
 layout: "researcher"
 lead: "InPlanet GmbH, Germany"
@@ -43,7 +43,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2025</option><option>2023</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2025" data-c="1" data-pw="Enhanced Weathering"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.31223/x56j15">Unlocking Gigatonne-scale Carbon Dioxide Removal with strategic tipping point frameworks</a><small>with <a href="/cdr-researcher-census/researchers/david-ac-manning-a5016005/">David A.C. Manning</a>, Matthew O Clarkson, Bruno Ramos, David W. Manning and 13 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">1</td></tr>
+<tr data-y="2025" data-c="1" data-pw="Enhanced Weathering"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.31223/x56j15">Unlocking Gigatonne-scale Carbon Dioxide Removal with strategic tipping point frameworks</a><small>EarthArXiv (repository) · with <a href="/cdr-researcher-census/researchers/david-ac-manning-a5016005/">David A.C. Manning</a>, Matthew O Clarkson, Bruno Ramos, David W. Manning and 13 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">1</td></tr>
 <tr data-y="2023" data-c="96" data-pw="Enhanced Weathering"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.3389/fclim.2024.1345224">A review of measurement for quantification of carbon dioxide removal by enhanced weathering in soil</a><small>Frontiers in Climate · with <a href="/cdr-researcher-census/researchers/cara-nichole-maesano-a5016028/">Cara Nichole Maesano</a>, <a href="/cdr-researcher-census/researchers/christina-larkin-a5074798/">Christina Larkin</a>, <a href="/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/">Tim Jesper Suhrhoff</a>, <a href="/cdr-researcher-census/researchers/tom-reershemius-a5008768/">Tom Reershemius</a> and 2 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">96</td></tr>
 <tr data-y="2021" data-c="172" data-pw="Enhanced Weathering"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1111/gcb.15993">Is the climate change mitigation effect of enhanced silicate weathering governed by biological processes?</a><small>Global Change Biology · with <a href="/cdr-researcher-census/researchers/sara-vicca-a5006929/">Sara Vicca</a>, <a href="/cdr-researcher-census/researchers/anna-neubeck-a5004740/">Anna Neubeck</a>, <a href="/cdr-researcher-census/researchers/arthur-vienne-a5086565/">Arthur Vienne</a>, <a href="/cdr-researcher-census/researchers/daniel-s-goll-a5063381/">Daniel S. Goll</a> and 10 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">172</td></tr>
 </tbody></table>

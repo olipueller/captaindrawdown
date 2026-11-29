@@ -1,7 +1,7 @@
 ---
 title: "Alexandre Babin"
 description: "Alexandre Babin, University of British Columbia, Canada. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 58 by citations). 12 publications, h-index 7, 543 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/alexandre-babin-a5081732/"
 layout: "researcher"
 lead: "University of British Columbia, Canada"

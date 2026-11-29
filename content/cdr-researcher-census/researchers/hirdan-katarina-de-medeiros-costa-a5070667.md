@@ -1,7 +1,7 @@
 ---
 title: "Hirdan Katarina de Medeiros Costa"
 description: "Hirdan Katarina de Medeiros Costa, Universidade de São Paulo, Brazil. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 29 by activity, 490 by citations). 58 publications, h-index 7, 961 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/hirdan-katarina-de-medeiros-costa-a5070667/"
 layout: "researcher"
 lead: "Universidade de São Paulo, Brazil"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2023</option><option>2022</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.48072/2525-7579.roge.2026.7361">Regulatory Divergence in BECCS Deployment — A Comparative Analysis of Policy Frameworks in Brazilian State of São Paulo and the North Sea Regions</a><small>with <a href="/cdr-researcher-census/researchers/edmilson-moutinho-dos-santos-a5110936/">Edmilson Moutinho Dos Santos</a>, Marcos Eduardo Melo dos Santos, Dalmo de Souza Amorim, Fernando de Paiva Pieroni and 2 more</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.48072/2525-7579.roge.2026.7361">Regulatory Divergence in BECCS Deployment — A Comparative Analysis of Policy Frameworks in Brazilian State of São Paulo and the North Sea Regions</a><small>Technical Papers ... Rio Oil &amp; Gas · with <a href="/cdr-researcher-census/researchers/edmilson-moutinho-dos-santos-a5110936/">Edmilson Moutinho Dos Santos</a>, Marcos Eduardo Melo dos Santos, Dalmo de Souza Amorim, Fernando de Paiva Pieroni and 2 more</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
 <tr data-y="2025" data-c="0" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.54033/cadpedv22n10-149">Pesquisa e disseminação do conhecimento sobre BECCS no Brasil</a><small>Caderno Pedagógico · with Lívia Maria Pires de Campos, Edmilson Moutinho dos Santos</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
 <tr data-y="2023" data-c="43" data-pw="BECCS"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.3390/en16042021">Bioenergy with Carbon Capture and Storage (BECCS) in Brazil: A Review</a><small>Energies · with Brenda Honório Mazzeu Silveira, <a href="/cdr-researcher-census/researchers/edmilson-moutinho-dos-santos-a5110936/">Edmilson Moutinho Dos Santos</a></small></td><td class="pw">BECCS</td><td class="num">43</td></tr>
 <tr data-y="2023" data-c="5" data-pw="BECCS"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.55905/rdelosv16.n46-016">Análise do CBIO como passo inicial ao desenvolvimento de BECCS no Brasil</a><small>DELOS Desarrollo Local Sostenible · with Brenda Honório Mazzeu Silveira, <a href="/cdr-researcher-census/researchers/edmilson-moutinho-dos-santos-a5110936/">Edmilson Moutinho Dos Santos</a></small></td><td class="pw">BECCS</td><td class="num">5</td></tr>

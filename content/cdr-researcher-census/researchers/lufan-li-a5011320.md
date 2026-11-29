@@ -1,10 +1,10 @@
 ---
 title: "Lufan Li"
-description: "Lufan Li, China. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 76 by citations). 48 publications, h-index 17, 1,383 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+description: "Lufan Li. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 76 by citations). 48 publications, h-index 17, 1,383 citations (OpenAlex, all fields)."
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/lufan-li-a5011320/"
 layout: "researcher"
-lead: "China"
+lead: ""
 pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -39,7 +39,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2021" data-c="108" data-pw="Mineralization"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.conbuildmat.2021.123876">Comparative life cycle assessment to maximize CO2 sequestration of steel slag products</a><small>with <a href="/cdr-researcher-census/researchers/shu-yuan-pan-a5073623/">Shu-Yuan Pan</a>, <a href="/cdr-researcher-census/researchers/tungchai-ling-a5043422/">Tung‐Chai Ling</a>, <a href="/cdr-researcher-census/researchers/yi-jiang-a5010788/">Yi Jiang</a></small></td><td class="pw">Mineralization</td><td class="num">108</td></tr>
+<tr data-y="2021" data-c="108" data-pw="Mineralization"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.conbuildmat.2021.123876">Comparative life cycle assessment to maximize CO2 sequestration of steel slag products</a><small>Construction and Building Materials · with <a href="/cdr-researcher-census/researchers/shu-yuan-pan-a5073623/">Shu-Yuan Pan</a>, <a href="/cdr-researcher-census/researchers/tungchai-ling-a5043422/">Tung‐Chai Ling</a>, <a href="/cdr-researcher-census/researchers/yi-jiang-a5010788/">Yi Jiang</a></small></td><td class="pw">Mineralization</td><td class="num">108</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

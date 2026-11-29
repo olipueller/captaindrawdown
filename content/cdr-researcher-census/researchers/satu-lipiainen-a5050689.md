@@ -1,7 +1,7 @@
 ---
 title: "Satu Lipiäinen"
 description: "Satu Lipiäinen, Lappeenranta-Lahti University of Technology, Finland. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 61 by activity, 560 by citations; Europe rank 44 by activity, 268 by citations). 20 publications, h-index 8, 421 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/satu-lipiainen-a5050689/"
 layout: "researcher"
 lead: "Lappeenranta-Lahti University of Technology, Finland"
@@ -46,8 +46,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2022</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="1" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ijggc.2026.104790">Integrating carbon capture in pulp mills towards negative CO2 emissions: a review and case study on technologies and capture potential</a><small>with Daniel Klüh, Eemeli Anetjärvi, Ekaterina Sermyagina, Esa Vakkilainen and 4 more</small></td><td class="pw">BECCS</td><td class="num">1</td></tr>
-<tr data-y="2026" data-c="0" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ijggc.2026.104813">Decision-making and coordination in bio-CCUS value chains: Finnish companies, municipalities, and the role of national and EU-level policy</a><small>with <a href="/cdr-researcher-census/researchers/lauri-kujanpaa-a5013375/">Lauri Kujanpää</a>, Aapo Rautiainen, Aino Assmuth, Antti Mutanen and 5 more</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="1" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ijggc.2026.104790">Integrating carbon capture in pulp mills towards negative CO2 emissions: a review and case study on technologies and capture potential</a><small>International journal of greenhouse gas control · with Daniel Klüh, Eemeli Anetjärvi, Ekaterina Sermyagina, Esa Vakkilainen and 4 more</small></td><td class="pw">BECCS</td><td class="num">1</td></tr>
+<tr data-y="2026" data-c="0" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ijggc.2026.104813">Decision-making and coordination in bio-CCUS value chains: Finnish companies, municipalities, and the role of national and EU-level policy</a><small>International journal of greenhouse gas control · with <a href="/cdr-researcher-census/researchers/lauri-kujanpaa-a5013375/">Lauri Kujanpää</a>, Aapo Rautiainen, Aino Assmuth, Antti Mutanen and 5 more</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
 <tr data-y="2022" data-c="33" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1007/s10668-021-02074-9">Effect of biomass-based carbon capture on the sustainability and economics of pulp and paper production in the Nordic mills</a><small>Environment Development and Sustainability · with Katja Kuparinen, Esa Vakkilainen, Timo Laukkanen</small></td><td class="pw">BECCS</td><td class="num">33</td></tr>
 <tr data-y="2021" data-c="6" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.32964/tj20.8.527">Can carbon capture be a new revenue opportunity for the pulp and paper sector?</a><small>TAPPI Journal · with Katja Kuparinen, Esa Vakkilainen</small></td><td class="pw">BECCS</td><td class="num">6</td></tr>
 </tbody></table>

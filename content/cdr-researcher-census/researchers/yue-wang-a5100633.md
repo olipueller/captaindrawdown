@@ -1,7 +1,7 @@
 ---
 title: "Yue Wang"
 description: "Yue Wang, Nanjing University of Science and Technology, China. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 57 by activity, 1422 by citations). h-index 64, 22,813 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/yue-wang-a5100633/"
 layout: "researcher"
 lead: "Nanjing University of Science and Technology, China"
@@ -47,10 +47,10 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>DAC</option><option>Mineralization</option><option>Biochar</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="1" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ccst.2026.100615">In-depth direct air capture integration to achieve zero-carbon and water data center</a><small>with Yuxuan Zhang, Binjian Nie, Mingchen Gao, Sheng Chen and 3 more</small></td><td class="pw">DAC</td><td class="num">1</td></tr>
-<tr data-y="2026" data-c="1" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.envres.2026.124832">Fe-modified tea waste biochar enhances short-term soil organic carbon sequestration: Mechanisms and economic benefit</a><small>with Weifeng Chen, Abdallah Abdelfattahe, Hui Jia, Huiying Zhang and 4 more</small></td><td class="pw">Biochar</td><td class="num">1</td></tr>
-<tr data-y="2026" data-c="0" data-pw="DAC; Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.conbuildmat.2026.146720">Study on the carbon mineralization mechanism of ultrafine steel slag slurry during the DAC process and its application in foam concrete</a><small>with Ying Su, Jin Yang, Tianliang Ni, Xingyang He and 3 more</small></td><td class="pw">DAC; Mineralization</td><td class="num">0</td></tr>
-<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1007/s10668-026-07979-x">Study on the dynamic mechanism of long-term CO₂-water-coal-rock system interactions in underground coal mine goafs of the Tashan coal mine, Datong</a><small>with Cunbao Deng, Jun Li, Ling Qiao, Qingsheng Xu and 1 more</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="1" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ccst.2026.100615">In-depth direct air capture integration to achieve zero-carbon and water data center</a><small>Carbon Capture Science &amp; Technology · with Yuxuan Zhang, Binjian Nie, Mingchen Gao, Sheng Chen and 3 more</small></td><td class="pw">DAC</td><td class="num">1</td></tr>
+<tr data-y="2026" data-c="1" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.envres.2026.124832">Fe-modified tea waste biochar enhances short-term soil organic carbon sequestration: Mechanisms and economic benefit</a><small>Environmental Research · with Weifeng Chen, Abdallah Abdelfattahe, Hui Jia, Huiying Zhang and 4 more</small></td><td class="pw">Biochar</td><td class="num">1</td></tr>
+<tr data-y="2026" data-c="0" data-pw="DAC; Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.conbuildmat.2026.146720">Study on the carbon mineralization mechanism of ultrafine steel slag slurry during the DAC process and its application in foam concrete</a><small>Construction and Building Materials · with Ying Su, Jin Yang, Tianliang Ni, Xingyang He and 3 more</small></td><td class="pw">DAC; Mineralization</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1007/s10668-026-07979-x">Study on the dynamic mechanism of long-term CO₂-water-coal-rock system interactions in underground coal mine goafs of the Tashan coal mine, Datong</a><small>Environment Development and Sustainability · with Cunbao Deng, Jun Li, Ling Qiao, Qingsheng Xu and 1 more</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

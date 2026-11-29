@@ -1,7 +1,7 @@
 ---
 title: "Emily T. Nienhuis"
 description: "Emily T. Nienhuis, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 39 by activity, 298 by citations). 98 publications, h-index 15, 620 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/emily-t-nienhuis-a5076183/"
 layout: "researcher"
 lead: "Pacific Northwest National Laboratory, United States"
@@ -46,9 +46,9 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2025" data-c="23" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/acssusresmgt.4c00541">Technoeconomic Potential for Carbon Mineralization with Enhanced Recovery of Critical Minerals in the Pacific Northwest</a><small>with <a href="/cdr-researcher-census/researchers/herbert-t-schaef-a5038521/">Herbert T. Schaef</a>, Brad T. Gooch, C. Heath Stanfield, Ellen G. Polites and 8 more</small></td><td class="pw">Mineralization</td><td class="num">23</td></tr>
+<tr data-y="2025" data-c="23" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/acssusresmgt.4c00541">Technoeconomic Potential for Carbon Mineralization with Enhanced Recovery of Critical Minerals in the Pacific Northwest</a><small>ACS Sustainable Resource Management · with <a href="/cdr-researcher-census/researchers/herbert-t-schaef-a5038521/">Herbert T. Schaef</a>, Brad T. Gooch, C. Heath Stanfield, Ellen G. Polites and 8 more</small></td><td class="pw">Mineralization</td><td class="num">23</td></tr>
 <tr data-y="2025" data-c="11" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/acs.estlett.5c00603">CO<sub>2</sub>-Based Leaching of Sulfidic Peridotite Drives Critical Mineral Mobilization and Carbonate Precipitation</a><small>Environmental Science &amp; Technology Letters · with Madeline Murchland, Alexandra B. Nagurney, C. Heath Stanfield, Connor Mulcahy and 6 more</small></td><td class="pw">Mineralization</td><td class="num">11</td></tr>
-<tr data-y="2025" data-c="0" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.2139/ssrn.5070948">Top-down life cycle assessment protocols for all mineralization-based CO2 removal methods</a><small>SSRN Electronic Journal (repository) · with <a href="/cdr-researcher-census/researchers/corey-myers-a5065047/">Corey Myers</a>, <a href="/cdr-researcher-census/researchers/chinmayee-v-subban-a5062579/">Chinmayee V. Subban</a>, <a href="/cdr-researcher-census/researchers/hannah-goldstein-a5078253/">Hannah Goldstein</a>, <a href="/cdr-researcher-census/researchers/herbert-t-schaef-a5038521/">Herbert T. Schaef</a> and 2 more</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
+<tr data-y="2025" data-c="0" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.2139/ssrn.5070948">Top-down life cycle assessment protocols for all mineralization-based CO2 removal methods</a><small>SSRN (repository) · with <a href="/cdr-researcher-census/researchers/corey-myers-a5065047/">Corey Myers</a>, <a href="/cdr-researcher-census/researchers/chinmayee-v-subban-a5062579/">Chinmayee V. Subban</a>, <a href="/cdr-researcher-census/researchers/hannah-goldstein-a5078253/">Hannah Goldstein</a>, <a href="/cdr-researcher-census/researchers/herbert-t-schaef-a5038521/">Herbert T. Schaef</a> and 2 more</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

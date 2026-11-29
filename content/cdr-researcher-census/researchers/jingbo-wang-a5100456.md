@@ -1,7 +1,7 @@
 ---
 title: "Jingbo Wang"
 description: "Jingbo Wang, University of Liverpool, United Kingdom. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 34 by citations; Europe rank 14 by citations), Ocean CDR (Europe rank 47 by citations). 82 publications, h-index 20, 1,592 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/jingbo-wang-a5100456/"
 layout: "researcher"
 lead: "University of Liverpool, United Kingdom"
@@ -43,7 +43,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>Mineralization</option><option>Ocean CDR</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2021" data-c="151" data-pw="Mineralization; Ocean CDR"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1021/acssuschemeng.0c08561">Saline Water-Based Mineralization Pathway for Gigatonne-Scale CO 2 Management</a><small>with <a href="/cdr-researcher-census/researchers/abdulaziz-a-alturki-a5002659/">Abdulaziz A. Alturki</a>, <a href="/cdr-researcher-census/researchers/dante-simonetti-a5044603/">Dante Simonetti</a>, <a href="/cdr-researcher-census/researchers/david-jassby-a5039178/">David Jassby</a>, <a href="/cdr-researcher-census/researchers/erika-callagon-la-plante-a5071999/">Erika Callagon La Plante</a> and 2 more</small></td><td class="pw">Mineralization; Ocean CDR</td><td class="num">151</td></tr>
+<tr data-y="2021" data-c="151" data-pw="Mineralization; Ocean CDR"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1021/acssuschemeng.0c08561">Saline Water-Based Mineralization Pathway for Gigatonne-Scale CO2 Management</a><small>ACS Sustainable Chemistry &amp; Engineering · with <a href="/cdr-researcher-census/researchers/abdulaziz-a-alturki-a5002659/">Abdulaziz A. Alturki</a>, <a href="/cdr-researcher-census/researchers/dante-simonetti-a5044603/">Dante Simonetti</a>, <a href="/cdr-researcher-census/researchers/david-jassby-a5039178/">David Jassby</a>, <a href="/cdr-researcher-census/researchers/erika-callagon-la-plante-a5071999/">Erika Callagon La Plante</a> and 2 more</small></td><td class="pw">Mineralization; Ocean CDR</td><td class="num">151</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

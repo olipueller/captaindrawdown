@@ -1,7 +1,7 @@
 ---
 title: "Raynald Giovine"
 description: "Raynald Giovine, University of California, Berkeley, United States. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 514 by activity, 51 by citations). 93 publications, h-index 24, 2,329 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/raynald-giovine-a5041154/"
 layout: "researcher"
 lead: "University of California, Berkeley, United States"
@@ -46,8 +46,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="0" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1021/jacs.6c12824">Isothermal Capture and Release of Carbon Dioxide with a Porous Molecular Hexaamine</a><small>with Adrian J. Huang, Henry Z. H. Jiang, Hiroyasu Furukawa, Jeffrey R. Long and 4 more</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
-<tr data-y="2024" data-c="576" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1038/s41586-024-08080-x">Carbon dioxide capture from open air using covalent organic frameworks</a><small>with <a href="/cdr-researcher-census/researchers/zihui-zhou-a5066774/">Zihui Zhou</a>, <a href="/cdr-researcher-census/researchers/ali-h-alawadhi-a5032842/">Ali H. Alawadhi</a>, <a href="/cdr-researcher-census/researchers/chuanshuai-li-a5003277/">Chuanshuai Li</a>, <a href="/cdr-researcher-census/researchers/h-zhang-a5004893/">H. Zhang</a> and 10 more</small></td><td class="pw">DAC</td><td class="num">576</td></tr>
+<tr data-y="2026" data-c="0" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1021/jacs.6c12824">Isothermal Capture and Release of Carbon Dioxide with a Porous Molecular Hexaamine</a><small>Journal of the American Chemical Society · with Adrian J. Huang, Henry Z. H. Jiang, Hiroyasu Furukawa, Jeffrey R. Long and 4 more</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
+<tr data-y="2024" data-c="576" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1038/s41586-024-08080-x">Carbon dioxide capture from open air using covalent organic frameworks</a><small>Nature · with <a href="/cdr-researcher-census/researchers/zihui-zhou-a5066774/">Zihui Zhou</a>, <a href="/cdr-researcher-census/researchers/ali-h-alawadhi-a5032842/">Ali H. Alawadhi</a>, <a href="/cdr-researcher-census/researchers/chuanshuai-li-a5003277/">Chuanshuai Li</a>, <a href="/cdr-researcher-census/researchers/h-zhang-a5004893/">H. Zhang</a> and 10 more</small></td><td class="pw">DAC</td><td class="num">576</td></tr>
 <tr data-y="2024" data-c="30" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1039/d4ta05578k">Discerning molecular-level CO<sub>2</sub> adsorption behavior in amine-modified sorbents within a controlled CO<sub>2</sub>/H<sub>2</sub>O environment towards direct air capture</a><small>Journal of Materials Chemistry A · with <a href="/cdr-researcher-census/researchers/john-f-young-a5108406/">John F. Young</a>, <a href="/cdr-researcher-census/researchers/mijndert-van-der-spek-a5062642/">Mijndert van der Spek</a>, Ah‐Young Song, Jie‐Yu Wang and 4 more</small></td><td class="pw">DAC</td><td class="num">30</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

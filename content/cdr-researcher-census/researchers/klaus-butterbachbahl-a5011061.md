@@ -1,7 +1,7 @@
 ---
 title: "Klaus Butterbach‐Bahl"
 description: "Klaus Butterbach‐Bahl, Aarhus University, Denmark. CDR Researcher Census top lists (2026-12.1): Biochar (Europe rank 152 by activity, 31 by citations). 799 publications, h-index 102, 42,279 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/klaus-butterbachbahl-a5011061/"
 layout: "researcher"
 lead: "Aarhus University, Denmark"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2025</option><option>2023</option><option>2022</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2025" data-c="82" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1073/pnas.2509237122">Sustained benefits of long-term biochar application for food security and climate change mitigation</a><small>with Chaopu Ti, Guangmu Tang, Hongguang Cai, Jia Liu and 17 more</small></td><td class="pw">Biochar</td><td class="num">82</td></tr>
+<tr data-y="2025" data-c="82" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1073/pnas.2509237122">Sustained benefits of long-term biochar application for food security and climate change mitigation</a><small>Proceedings of the National Academy of Sciences · with Chaopu Ti, Guangmu Tang, Hongguang Cai, Jia Liu and 17 more</small></td><td class="pw">Biochar</td><td class="num">82</td></tr>
 <tr data-y="2023" data-c="262" data-pw="Biochar"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1038/s43016-023-00694-0">Integrated biochar solutions can achieve carbon-neutral staple crop production</a><small>Nature Food · with <a href="/cdr-researcher-census/researchers/longlong-xia-a5055554/">Longlong Xia</a>, <a href="/cdr-researcher-census/researchers/johannes-lehmann-a5042699/">Johannes Lehmann</a>, <a href="/cdr-researcher-census/researchers/kees-jan-van-groenigen-a5048463/">Kees Jan van Groenigen</a>, Chaopu Ti and 9 more</small></td><td class="pw">Biochar</td><td class="num">262</td></tr>
 <tr data-y="2022" data-c="7" data-pw="Biochar"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.3390/agronomy12071661">Increasing the Environmental Sustainability of Greenhouse Vegetable Production by Combining Biochar Application and Drip Fertigation—Effects on Soil N2O Emissions and Carbon Sequestrations</a><small>Agronomy · with Yiming Zhao, Guoyuan Li, Haofeng Lv, Jing Hu and 2 more</small></td><td class="pw">Biochar</td><td class="num">7</td></tr>
 </tbody></table>

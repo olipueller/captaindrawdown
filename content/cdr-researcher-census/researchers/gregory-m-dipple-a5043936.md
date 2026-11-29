@@ -1,7 +1,7 @@
 ---
 title: "Gregory M. Dipple"
 description: "Gregory M. Dipple, University of British Columbia, Canada. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 267 by activity, 81 by citations). 208 publications, h-index 51, 8,947 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/gregory-m-dipple-a5043936/"
 layout: "researcher"
 lead: "University of British Columbia, Canada"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2022" data-c="63" data-pw="Mineralization"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.apgeochem.2022.105285">Rate and capacity of cation release from ultramafic mine tailings for carbon capture and storage</a><small>with Xueya Lu, <a href="/cdr-researcher-census/researchers/connor-turvey-a5011973/">Connor Turvey</a>, Kate Carroll</small></td><td class="pw">Mineralization</td><td class="num">63</td></tr>
+<tr data-y="2022" data-c="63" data-pw="Mineralization"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.apgeochem.2022.105285">Rate and capacity of cation release from ultramafic mine tailings for carbon capture and storage</a><small>Applied Geochemistry · with Xueya Lu, <a href="/cdr-researcher-census/researchers/connor-turvey-a5011973/">Connor Turvey</a>, Kate Carroll</small></td><td class="pw">Mineralization</td><td class="num">63</td></tr>
 <tr data-y="2022" data-c="38" data-pw="Mineralization"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.3389/fclim.2022.913632">Cation Exchange in Smectites as a New Approach to Mineral Carbonation</a><small>Frontiers in Climate · with <a href="/cdr-researcher-census/researchers/nina-zeyen-a5054079/">Nina Zeyen</a>, <a href="/cdr-researcher-census/researchers/amanda-stubbs-a5041395/">Amanda Stubbs</a>, <a href="/cdr-researcher-census/researchers/baolin-wang-a5100648/">Baolin Wang</a>, <a href="/cdr-researcher-census/researchers/carlos-paulo-a5077581/">Carlos Paulo</a> and 10 more</small></td><td class="pw">Mineralization</td><td class="num">38</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

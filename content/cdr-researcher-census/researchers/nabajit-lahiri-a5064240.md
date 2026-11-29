@@ -1,7 +1,7 @@
 ---
 title: "Nabajit Lahiri"
 description: "Nabajit Lahiri, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 39 by activity, 180 by citations). 115 publications, h-index 20, 1,829 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/nabajit-lahiri-a5064240/"
 layout: "researcher"
 lead: "Pacific Northwest National Laboratory, United States"
@@ -46,7 +46,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2025" data-c="23" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/acssusresmgt.4c00541">Technoeconomic Potential for Carbon Mineralization with Enhanced Recovery of Critical Minerals in the Pacific Northwest</a><small>with <a href="/cdr-researcher-census/researchers/emily-t-nienhuis-a5076183/">Emily T. Nienhuis</a>, <a href="/cdr-researcher-census/researchers/herbert-t-schaef-a5038521/">Herbert T. Schaef</a>, Brad T. Gooch, C. Heath Stanfield and 8 more</small></td><td class="pw">Mineralization</td><td class="num">23</td></tr>
+<tr data-y="2025" data-c="23" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/acssusresmgt.4c00541">Technoeconomic Potential for Carbon Mineralization with Enhanced Recovery of Critical Minerals in the Pacific Northwest</a><small>ACS Sustainable Resource Management · with <a href="/cdr-researcher-census/researchers/emily-t-nienhuis-a5076183/">Emily T. Nienhuis</a>, <a href="/cdr-researcher-census/researchers/herbert-t-schaef-a5038521/">Herbert T. Schaef</a>, Brad T. Gooch, C. Heath Stanfield and 8 more</small></td><td class="pw">Mineralization</td><td class="num">23</td></tr>
 <tr data-y="2025" data-c="20" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1038/s43247-025-02273-6">Complex carbonate phases drive geologic CO2 mineralization</a><small>Communications Earth &amp; Environment · with <a href="/cdr-researcher-census/researchers/quin-r-s-miller-a5045026/">Quin R. S. Miller</a>, Charles T. Depp, Eugene S. Ilton, Jarrod V. Crum and 3 more</small></td><td class="pw">Mineralization</td><td class="num">20</td></tr>
 <tr data-y="2025" data-c="11" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/acs.estlett.5c00603">CO<sub>2</sub>-Based Leaching of Sulfidic Peridotite Drives Critical Mineral Mobilization and Carbonate Precipitation</a><small>Environmental Science &amp; Technology Letters · with <a href="/cdr-researcher-census/researchers/emily-t-nienhuis-a5076183/">Emily T. Nienhuis</a>, Madeline Murchland, Alexandra B. Nagurney, C. Heath Stanfield and 6 more</small></td><td class="pw">Mineralization</td><td class="num">11</td></tr>
 </tbody></table>

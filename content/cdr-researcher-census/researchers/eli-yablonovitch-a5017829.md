@@ -1,7 +1,7 @@
 ---
 title: "Eli Yablonovitch"
 description: "Eli Yablonovitch, University of California, Berkeley, United States. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 42 by citations). 628 publications, h-index 92, 60,479 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/eli-yablonovitch-a5017829/"
 layout: "researcher"
 lead: "University of California, Berkeley, United States"
@@ -43,7 +43,7 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2022" data-c="38" data-pw="Biomass Burial"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1073/pnas.2217695120">Scalable, Economical, and Stable Sequestration of Agricultural Fixed Carbon</a><small>with <a href="/cdr-researcher-census/researchers/harry-william-deckman-a5113995/">Harry William Deckman</a></small></td><td class="pw">Biomass Burial</td><td class="num">38</td></tr>
+<tr data-y="2022" data-c="38" data-pw="Biomass Burial"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1073/pnas.2217695120">Scalable, Economical, and Stable Sequestration of Agricultural Fixed Carbon</a><small>Proceedings of the National Academy of Sciences · with <a href="/cdr-researcher-census/researchers/harry-william-deckman-a5113995/">Harry William Deckman</a></small></td><td class="pw">Biomass Burial</td><td class="num">38</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

@@ -1,7 +1,7 @@
 ---
 title: "Malte Meinshausen"
 description: "Malte Meinshausen, The University of Melbourne, Australia. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 430 by activity, 21 by citations). 326 publications, h-index 70, 54,387 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/malte-meinshausen-a5008924/"
 layout: "researcher"
 lead: "The University of Melbourne, Australia"

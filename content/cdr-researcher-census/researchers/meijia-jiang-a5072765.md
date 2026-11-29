@@ -1,7 +1,7 @@
 ---
 title: "Meijia Jiang"
 description: "Meijia Jiang, Xiamen University, China. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 79 by citations). 5 publications, h-index 4, 342 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/meijia-jiang-a5072765/"
 layout: "researcher"
 lead: "Xiamen University, China"

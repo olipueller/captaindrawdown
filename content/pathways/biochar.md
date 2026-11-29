@@ -42,7 +42,7 @@ hideMeta: true
 </details>
 
 <details class="cd-sec" open>
-<summary><h2 id="papers">Most cited works <span class="cd-n">of 3,125</span></h2></summary>
+<summary><h2 id="papers">Most cited works <span class="cd-n">of 3,087</span></h2></summary>
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1021/es9031419" rel="noopener">Dynamic Molecular Structure of Plant Biomass-Derived Black Carbon (Biochar)</a></span><span class="v"><b>3,591</b> citations</span><span class="m">Marco Keiluweit … Markus Kleber (4 authors) · 2010 · Environmental Science &amp; Technology</span></li>
@@ -52,7 +52,7 @@ hideMeta: true
 <li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1111/gcbb.12266" rel="noopener">Biochar stability in soil: meta‐analysis of decomposition and priming effects</a></span><span class="v"><b>1,502</b> citations</span><span class="m">Jinyang Wang, Zhengqin Xiong, Yakov Kuzyakov · 2015 · GCB Bioenergy</span></li>
 </ol>
 
-<p class="cd-more"><a href="/papers/?pathway=biochar">Search all 3,125 works →</a> · <a href="/papers/start-here/#biochar">Ten works to start with →</a></p>
+<p class="cd-more"><a href="/papers/?pathway=biochar">Search all 3,087 works →</a> · <a href="/papers/start-here/#biochar">Ten works to start with →</a></p>
 
 </details>
 

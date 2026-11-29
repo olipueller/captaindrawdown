@@ -1,7 +1,7 @@
 ---
 title: "Michael B. McElroy"
 description: "Michael B. McElroy, Harvard University, United States. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 71 by citations). 405 publications, h-index 96, 30,820 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/michael-b-mcelroy-a5100443/"
 layout: "researcher"
 lead: "Harvard University, United States"

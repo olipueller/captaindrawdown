@@ -1,7 +1,7 @@
 ---
 title: "Dror L. Angel"
 description: "Dror L. Angel, University of Haifa, Israel. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 13 by activity, 105 by citations). 151 publications, h-index 36, 4,004 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/dror-l-angel-a5021596/"
 layout: "researcher"
 lead: "University of Haifa, Israel"
@@ -46,8 +46,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="4" data-pw="Biomass Burial"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.5194/bg-23-3755-2026">Ideas and perspectives: Max MACS – constraining the potential global scale of Marine Anoxic Carbon Storage for CO 2 removal</a><small>with <a href="/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/">Aaron M. Martinez</a>, <a href="/cdr-researcher-census/researchers/adrian-stanica-a5081011/">Adrian Stănică</a>, <a href="/cdr-researcher-census/researchers/andreas-neumann-a5119531/">Andreas Neumann</a>, <a href="/cdr-researcher-census/researchers/andrew-k-sweetman-a5136150/">Andrew K. Sweetman</a> and 27 more</small></td><td class="pw">Biomass Burial</td><td class="num">4</td></tr>
-<tr data-y="2025" data-c="0" data-pw="Biomass Burial"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.31223/x5xf21">Long-term incubations reveal geochemical controls on wood biomass preservation at the anoxic sediment-water interface</a><small>with <a href="/cdr-researcher-census/researchers/nitai-amiel-a5062583/">Nitai Amiel</a>, Haim Lahovitski, Maxim Rubin‐Blum, <a href="/cdr-researcher-census/researchers/peter-krost-a5070793/">Peter Krost</a></small></td><td class="pw">Biomass Burial</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="4" data-pw="Biomass Burial"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.5194/bg-23-3755-2026">Ideas and perspectives: Max MACS – constraining the potential global scale of Marine Anoxic Carbon Storage for CO2 removal</a><small>Biogeosciences · with <a href="/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/">Aaron M. Martinez</a>, <a href="/cdr-researcher-census/researchers/adrian-stanica-a5081011/">Adrian Stănică</a>, <a href="/cdr-researcher-census/researchers/andreas-neumann-a5119531/">Andreas Neumann</a>, <a href="/cdr-researcher-census/researchers/andrew-k-sweetman-a5136150/">Andrew K. Sweetman</a> and 27 more</small></td><td class="pw">Biomass Burial</td><td class="num">4</td></tr>
+<tr data-y="2025" data-c="0" data-pw="Biomass Burial"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.31223/x5xf21">Long-term incubations reveal geochemical controls on wood biomass preservation at the anoxic sediment-water interface</a><small>EarthArXiv (repository) · with <a href="/cdr-researcher-census/researchers/nitai-amiel-a5062583/">Nitai Amiel</a>, Haim Lahovitski, Maxim Rubin‐Blum, <a href="/cdr-researcher-census/researchers/peter-krost-a5070793/">Peter Krost</a></small></td><td class="pw">Biomass Burial</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

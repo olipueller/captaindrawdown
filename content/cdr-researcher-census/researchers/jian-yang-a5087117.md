@@ -1,7 +1,7 @@
 ---
 title: "Jian Yang"
 description: "Jian Yang, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 1360 by activity, 95 by citations). 1,050 publications, h-index 74, 23,620 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:10+00:00
+date: 2026-11-29T05:23:40+00:00
 url: "/cdr-researcher-census/researchers/jian-yang-a5087117/"
 layout: "researcher"
 lead: "Shanghai Jiao Tong University, China"
@@ -47,7 +47,7 @@ robots: "index, follow"
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2023</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2023" data-c="48" data-pw="Biochar"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/b978-0-323-91873-2.00015-7">Biochar for sustainable construction industry</a><small>Elsevier eBooks · with <a href="/cdr-researcher-census/researchers/huanyu-li-a5020963/">Huanyu Li</a>, <a href="/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/">Daniel C.W. Tsang</a>, <a href="/cdr-researcher-census/researchers/lei-wang-a5100435/">Lei Wang</a>, <a href="/cdr-researcher-census/researchers/yuying-zhang-a5100661/">Yuying Zhang</a> and 1 more</small></td><td class="pw">Biochar</td><td class="num">48</td></tr>
-<tr data-y="2021" data-c="346" data-pw="Biochar"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.cej.2021.133946">Biochar-augmented carbon-negative concrete</a><small>with <a href="/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/">Daniel C.W. Tsang</a>, <a href="/cdr-researcher-census/researchers/huanyu-li-a5020963/">Huanyu Li</a>, <a href="/cdr-researcher-census/researchers/lei-wang-a5100435/">Lei Wang</a>, <a href="/cdr-researcher-census/researchers/shaoqin-ruan-a5007188/">Shaoqin Ruan</a> and 4 more</small></td><td class="pw">Biochar</td><td class="num">346</td></tr>
+<tr data-y="2021" data-c="346" data-pw="Biochar"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.cej.2021.133946">Biochar-augmented carbon-negative concrete</a><small>Chemical Engineering Journal · with <a href="/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/">Daniel C.W. Tsang</a>, <a href="/cdr-researcher-census/researchers/huanyu-li-a5020963/">Huanyu Li</a>, <a href="/cdr-researcher-census/researchers/lei-wang-a5100435/">Lei Wang</a>, <a href="/cdr-researcher-census/researchers/shaoqin-ruan-a5007188/">Shaoqin Ruan</a> and 4 more</small></td><td class="pw">Biochar</td><td class="num">346</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

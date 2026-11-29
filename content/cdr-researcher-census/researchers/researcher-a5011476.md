@@ -1,7 +1,7 @@
 ---
-title: "Г.П. ДВОЙЧЕНКОВА"
-description: "Г.П. ДВОЙЧЕНКОВА, Russian Academy of Sciences, Russia. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 57 by activity, 1253 by citations). 18 publications, h-index 2, 42 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+title: "G.P. Dvoichenkova"
+description: "G.P. Dvoichenkova, Russian Academy of Sciences, Russia. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 57 by activity, 1253 by citations). 18 publications, h-index 2, 42 citations (OpenAlex, all fields)."
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/researcher-a5011476/"
 layout: "researcher"
 lead: "Russian Academy of Sciences, Russia"
@@ -14,7 +14,7 @@ robots: "index, follow"
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "name": "\u0413.\u041f. \u0414\u0412\u041e\u0419\u0427\u0415\u041d\u041a\u041e\u0412\u0410",
+  "name": "G.P. Dvoichenkova",
   "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/researcher-a5011476/",
   "affiliation": {
     "@type": "Organization",
@@ -46,8 +46,8 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="1" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.18412/1816-0395-2026-8-11-17">Enhanced Weathering of Processing Tailings from the "Internationalnaya" Kimberlite Pipe as a Basis for CDR Project at the Mirny-Nyurba Mining and Processing Division</a><small>with <a href="/cdr-researcher-census/researchers/a-yu-masanov-a5158533/">A. Yu. Masanov</a>, A. S. Timofeev, A. Yu. Bychkov, <a href="/cdr-researcher-census/researchers/a-v-gabrashitova-a5158473/">A. V. Gabrashitova</a></small></td><td class="pw">Mineralization</td><td class="num">1</td></tr>
-<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.31242/2618-9712-2026-31-3-398-405">Negative carbon footprint in kimberlite diamond mining: ALROSA’s case</a><small>with <a href="/cdr-researcher-census/researchers/a-yu-masanov-a5158533/">A. Yu. Masanov</a>, E. V. Kuzminykh, N. A. Trofimov, <a href="/cdr-researcher-census/researchers/a-v-gabrashitova-a5158473/">A. V. Gabrashitova</a></small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="1" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.18412/1816-0395-2026-8-11-17">Enhanced Weathering of Processing Tailings from the "Internationalnaya" Kimberlite Pipe as a Basis for CDR Project at the Mirny-Nyurba Mining and Processing Division</a><small>Ecology and Industry of Russia · with <a href="/cdr-researcher-census/researchers/a-yu-masanov-a5158533/">A. Yu. Masanov</a>, A. S. Timofeev, A. Yu. Bychkov, <a href="/cdr-researcher-census/researchers/a-v-gabrashitova-a5158473/">A. V. Gabrashitova</a></small></td><td class="pw">Mineralization</td><td class="num">1</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.31242/2618-9712-2026-31-3-398-405">Negative carbon footprint in kimberlite diamond mining: ALROSA’s case</a><small>ARCTIC AND SUBARCTIC NATURAL RESOURCES · with <a href="/cdr-researcher-census/researchers/a-yu-masanov-a5158533/">A. Yu. Masanov</a>, E. V. Kuzminykh, N. A. Trofimov, <a href="/cdr-researcher-census/researchers/a-v-gabrashitova-a5158473/">A. V. Gabrashitova</a></small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

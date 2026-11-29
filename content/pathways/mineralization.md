@@ -42,7 +42,7 @@ hideMeta: true
 </details>
 
 <details class="cd-sec" open>
-<summary><h2 id="papers">Most cited works <span class="cd-n">of 653</span></h2></summary>
+<summary><h2 id="papers">Most cited works <span class="cd-n">of 639</span></h2></summary>
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1146/annurev-earth-092010-152509" rel="noopener">Rates and Mechanisms of Mineral Carbonation in Peridotite: Natural Processes and Recipes for Enhanced, in situ CO2 Capture and Storage</a></span><span class="v"><b>630</b> citations</span><span class="m">P. B. Kelemen … Jerzy Blusztajn (6 authors) · 2011 · Annual Review of Earth and Planetary Sciences</span></li>
@@ -52,7 +52,7 @@ hideMeta: true
 <li><span class="n">5</span><span class="t"><a href="https://doi.org/10.2138/rmg.2013.77.9" rel="noopener">Carbon Mineralization: From Natural Analogues to Engineered Systems</a></span><span class="v"><b>353</b> citations</span><span class="m">Ian Power … Gordon Southam (7 authors) · 2013 · Reviews in Mineralogy and Geochemistry</span></li>
 </ol>
 
-<p class="cd-more"><a href="/papers/?pathway=mineralization">Search all 653 works →</a> · <a href="/papers/start-here/#mineralization">Ten works to start with →</a></p>
+<p class="cd-more"><a href="/papers/?pathway=mineralization">Search all 639 works →</a> · <a href="/papers/start-here/#mineralization">Ten works to start with →</a></p>
 
 </details>
 

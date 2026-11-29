@@ -1,7 +1,7 @@
 ---
 title: "Dawid P. Hanak"
 description: "Dawid P. Hanak, Teesside University, United Kingdom. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 30 by citations; Europe rank 10 by citations). 95 publications, h-index 37, 4,212 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/dawid-p-hanak-a5070456/"
 layout: "researcher"
 lead: "Teesside University, United Kingdom"
@@ -47,9 +47,9 @@ robots: "index, follow"
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>BECCS</option><option>DAC</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2024</option><option>2022</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2024" data-c="16" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1093/ce/zkae089">Transforming carbon-intensive coal-fired power plants into negative emission technologies via biomass-fired calcium looping retrofit</a></td><td class="pw">BECCS</td><td class="num">16</td></tr>
+<tr data-y="2024" data-c="16" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1093/ce/zkae089">Transforming carbon-intensive coal-fired power plants into negative emission technologies via biomass-fired calcium looping retrofit</a><small>Clean Energy</small></td><td class="pw">BECCS</td><td class="num">16</td></tr>
 <tr data-y="2022" data-c="774" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1039/d1ee03523a">Direct air capture: process technology, techno-economic and socio-political challenges</a><small>Energy &amp; Environmental Science · with <a href="/cdr-researcher-census/researchers/maria-erans-a5025793/">María Erans</a>, <a href="/cdr-researcher-census/researchers/david-reiner-a5085217/">David Reiner</a>, <a href="/cdr-researcher-census/researchers/eloy-s-sanz-perez-a5015931/">Eloy S. Sanz-Pérez</a>, <a href="/cdr-researcher-census/researchers/zeynep-clulow-a5091372/">Zeynep Clulow</a> and 1 more</small></td><td class="pw">DAC</td><td class="num">774</td></tr>
-<tr data-y="2021" data-c="32" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.applthermaleng.2021.117254">Techno-economic-environmental assessment of biomass oxy-gasification staged oxy-combustion for negative emission combined heat and power</a><small>with <a href="/cdr-researcher-census/researchers/harish-kumar-jeswani-a5059938/">Harish Kumar Jeswani</a>, Navid Khallaghi, Vasilije Manović</small></td><td class="pw">BECCS</td><td class="num">32</td></tr>
+<tr data-y="2021" data-c="32" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.applthermaleng.2021.117254">Techno-economic-environmental assessment of biomass oxy-gasification staged oxy-combustion for negative emission combined heat and power</a><small>Applied Thermal Engineering · with <a href="/cdr-researcher-census/researchers/harish-kumar-jeswani-a5059938/">Harish Kumar Jeswani</a>, Navid Khallaghi, Vasilije Manović</small></td><td class="pw">BECCS</td><td class="num">32</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

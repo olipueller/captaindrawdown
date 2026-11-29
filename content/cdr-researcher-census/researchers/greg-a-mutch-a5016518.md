@@ -1,7 +1,7 @@
 ---
 title: "Greg A. Mutch"
 description: "Greg A. Mutch, Newcastle University, United Kingdom. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 30 by citations; Europe rank 10 by citations). 60 publications, h-index 12, 1,215 citations (OpenAlex, all fields)."
-date: 2026-11-29T02:00:11+00:00
+date: 2026-11-29T05:23:41+00:00
 url: "/cdr-researcher-census/researchers/greg-a-mutch-a5016518/"
 layout: "researcher"
 lead: "Newcastle University, United Kingdom"
